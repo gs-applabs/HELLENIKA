@@ -1,0 +1,78 @@
+name: Hellenika BETA release
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-beta.yml'
+  workflow_dispatch:
+    inputs:
+      build_full:
+        description: 'Build full offline beta from uploaded audited data asset'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: hellenika-beta-release
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create prerelease draft (never publish a fixture)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view v1.0.5-beta --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create v1.0.5-beta --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HELLENIKA 1.0.5 BETA" --draft --prerelease --notes-file docs/RELEASE-1.0.5-BETA.md
+          fi
+  full:
+    if: github.event_name == 'workflow_dispatch' && inputs.build_full
+    needs: draft
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HELLENIKA_PRODUCTION: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Download and validate audited data
+        shell: pwsh
+        run: |
+          gh release download v1.0.5-beta --pattern HELLENIKA-1.0.5-BETA-offline-data.zip --repo $env:GITHUB_REPOSITORY
+          if ($LASTEXITCODE -ne 0) { throw 'Audited data asset unavailable' }
+          python tools/prepare_offline.py HELLENIKA-1.0.5-BETA-offline-data.zip
+          if ($LASTEXITCODE -ne 0) { throw 'Data verification failed' }
+          python tests/check_visual_contract.py
+          if ($LASTEXITCODE -ne 0) { throw 'Visual contract failed' }
+          python tests/check_print_contract.py
+          if ($LASTEXITCODE -ne 0) { throw 'Print contract failed' }
+      - name: Publish Windows x64
+        shell: pwsh
+        run: |
+          dotnet restore Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -r win-x64
+          if ($LASTEXITCODE -ne 0) { throw 'Restore failed' }
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=None -o dist
+          if ($LASTEXITCODE -ne 0) { throw 'Publish failed' }
+          Copy-Item dist/Hellenika.Desktop.Wpf.exe dist/HELLENIKA-1.0.5-BETA.exe
+          python tests/append_overlay.py --exe dist/HELLENIKA-1.0.5-BETA.exe --corpus Hellenika.Desktop.Wpf/Data/hellenika-content.zip --pdf-a Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf --pdf-b Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf
+          if ($LASTEXITCODE -ne 0) { throw 'Overlay failed' }
+      - name: Verify production and UI
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'HELLENIKA-1.0.5-BETA.exe'
+          foreach ($arg in @('--verify-production','--smoke-ui','--smoke-print')) {
+            $r=Start-Process -FilePath $exe -ArgumentList $arg -Wait -PassThru
+            if ($r.ExitCode -ne 0) { Get-ChildItem "$env:TEMP/Hellenika-WPF-*-error.txt" | Get-Content; throw "Failed: $arg" }
+          }
+          $hash=(Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  HELLENIKA-1.0.5-BETA.exe" | Set-Content dist/HELLENIKA-1.0.5-BETA.exe.sha256 -Encoding ascii
+      - name: Attach verified beta to draft
+        shell: pwsh
+        run: |
+          gh release upload v1.0.5-beta dist/HELLENIKA-1.0.5-BETA.exe dist/HELLENIKA-1.0.5-BETA.exe.sha256 --repo $env:GITHUB_REPOSITORY --clobber
+          if ($LASTEXITCODE -ne 0) { throw 'Release upload failed' }

@@ -28,7 +28,16 @@ assert 'Stretch="Uniform"' in book and 'BackcoverOne' in book and 'BackcoverTwo'
 assert 'BookBackcoverView' in main and 'SelectedAuthorUpper' in main and 'SelectedTitleUpper' in main
 assert 'A5BookPrintService' in code and 'BookBackcoverView' in main
 assert 'ΣΗΜΕΙΩΣΕΙΣ' in printcode and 'footerNote' in printcode
-assert (base/'Resources/Hellenika.ico').stat().st_size > 50000, 'Real branded icon required'
+import os, struct, hashlib
+icon=(base/'Resources/Hellenika.ico').read_bytes()
+reserved,kind,count=struct.unpack_from('<HHH',icon)
+assert reserved==0 and kind==1 and count>0, 'Valid ICO required'
+for i in range(count):
+    size,offset=struct.unpack_from('<II',icon,6+16*i+8)
+    assert size>0 and offset+size<=len(icon), 'Invalid icon image range'
+if os.environ.get('HELLENIKA_PRODUCTION')=='1':
+    assert hashlib.sha256(icon).hexdigest()=='396fbc303ba106d43a4a0739fc0a37d8ac1bb808513515e6aca0f579877abb81', 'Original full-resolution branded icon required'
+
 print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
 # Reading-first WPF layout and shared Opsis resources.
 app=(base/'App.xaml').read_text(encoding='utf-8')
