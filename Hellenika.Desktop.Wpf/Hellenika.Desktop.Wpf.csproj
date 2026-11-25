@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Hellenika.Desktop.Wpf</AssemblyName>
+    <RootNamespace>Hellenika.Desktop.Wpf</RootNamespace>
+    <Version>1.0.5-beta</Version>
+    <AssemblyVersion>1.0.5.0</AssemblyVersion>
+    <FileVersion>1.0.5.0</FileVersion>
+    <Product>HELLENIKA BETA</Product>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ApplicationIcon>Resources\Hellenika.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
+    <Resource Include="Resources\Hellenika.ico" />
+    <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
+    <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
+    <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
+  </ItemGroup>
+  <!-- Collect native binaries after restore and fail fast instead of shipping a broken executable. -->
+  <Target Name="BundleWebPForOffline" BeforeTargets="AssignTargetPaths" DependsOnTargets="ResolvePackageAssets">
+    <ItemGroup>
+      <WebPNative Include="$(NuGetPackageRoot)imazen.webp.nativeruntime.win-x64\1.6.1\runtimes\win-x64\native\*.dll" />
+      <EmbeddedResource Include="@(WebPNative)">
+        <LogicalName>Hellenika.Native.%(Filename)%(Extension)</LogicalName>
+        <WithCulture>false</WithCulture>
+      </EmbeddedResource>
+    </ItemGroup>
+    <Message Importance="high" Text="Bundled WebP native files: @(WebPNative)" />
+    <Error Condition="'@(WebPNative)' == ''" Text="WebP package contains no native DLLs at $(NuGetPackageRoot)imazen.webp.nativeruntime.win-x64/1.6.1/runtimes/win-x64/native. Inspect restored package before publishing." />
+  </Target>
+</Project>

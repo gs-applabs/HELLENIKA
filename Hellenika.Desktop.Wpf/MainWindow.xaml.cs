@@ -1,0 +1,499 @@
+using System.Diagnostics;
+using System.IO;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using Microsoft.Win32;
+using Hellenika.Desktop.Wpf.Services;
+using Hellenika.Desktop.Wpf.ViewModels;
+using Hellenika.Desktop.Wpf.Views;
+using System.Windows.Controls.Primitives;
+using System.Printing;
+namespace Hellenika.Desktop.Wpf;
+
+public partial class MainWindow : Window
+{
+    private readonly LibraryRepository _repository;
+    private readonly MainViewModel _viewModel;
+    private readonly LocalSpeech _speech=new();
+    private string _selectedWord="";
+    private TextBox? _selectionReader;
+    private int _selectionStart;
+    private string _selectionQuote="";
+    private bool _focused;
+    private bool _syncing;
+    private bool _distractionFree;
+    private Visibility _oldTocVisibility;
+    private GridLength _navigationWidth=new(222);
+    private GridLength[]? _previousWidths;
+    public MainWindow()
+    {
+        InitializeComponent();
+        var resourceStream=OverlayResources.OpenLibrary();
+        _repository=new LibraryRepository(resourceStream);
+        _viewModel=new MainViewModel(_repository);
+        DataContext=_viewModel;
+        ThemeManager.Apply(ThemeManager.Load());
+        ThemeButton.Content=ThemeManager.Label;
+        LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
+        RightReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
+        ThirdReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
+        ReaderTypography_OnChanged(this,new SelectionChangedEventArgs(Selector.SelectionChangedEvent,new List<object>(),new List<object>()));
+        _viewModel.PropertyChanged+=(_,args)=>{if(args.PropertyName==nameof(MainViewModel.TocSelectedIndex)||args.PropertyName==nameof(MainViewModel.SelectedWork))_speech.Stop();};
+        Closed+=(_,_)=>{_speech.Dispose();_viewModel.PersistState();_repository.Dispose();};
+    }
+    private void ThemeButton_OnClick(object sender,RoutedEventArgs e)
+    {
+        ThemeManager.Cycle(); ThemeButton.Content=ThemeManager.Label;
+    }
+    private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
+    private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_focused)return;
+        bool hide=NavColumn.Width.Value>0;
+        if(hide)_navigationWidth=NavColumn.Width;
+        NavColumn.Width=hide?new GridLength(0):_navigationWidth;
+        LeftSplitterColumn.Width=new GridLength(hide?0:6);
+        NavigationPanel.Visibility=hide?Visibility.Collapsed:Visibility.Visible;
+    }
+    private void ToggleToc_OnClick(object sender,RoutedEventArgs e)=>TocPanel.Visibility=TocPanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
+    private void ReaderScroll_OnChanged(object sender,ScrollChangedEventArgs e)
+    {
+        if(_syncing || SyncScroll.IsChecked!=true || e.VerticalChange==0 || !RightReader.IsVisible || !_focused)return;
+        if(sender is not TextBox source || e.OriginalSource is not ScrollViewer scroll)return;
+        if(scroll.ScrollableHeight<=0 || !source.IsVisible)return;
+        double fraction=Math.Clamp(scroll.VerticalOffset/scroll.ScrollableHeight,0,1);
+        _syncing=true;
+        try
+        {
+            foreach(var target in new[]{LeftReader,RightReader,ThirdReader})
+            {
+                if(ReferenceEquals(target,source)||!target.IsVisible)continue;
+                double offset=fraction*Math.Max(0,target.ExtentHeight-target.ViewportHeight);
+                if(Math.Abs(target.VerticalOffset-offset)>=2)target.ScrollToVerticalOffset(offset);
+            }
+        }
+        finally{Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Background,new Action(()=>_syncing=false));}
+    }
+    private void LibrarySelection_OnChanged(object sender,SelectionChangedEventArgs e)
+    {
+        if(_viewModel==null || _focused || sender is not ListBox list || !list.IsVisible)return;
+        if(e.AddedItems.Count>0 && e.AddedItems[0] is Hellenika.Desktop.Wpf.Models.WorkRecord work)
+            _viewModel.SelectedWork=work;
+    }
+    private void ReaderTab_OnChanged(object sender,SelectionChangedEventArgs e)
+    {
+        if(_viewModel==null || !_focused || e.AddedItems.Count==0)return;
+        if(e.AddedItems[0] is Hellenika.Desktop.Wpf.Models.WorkRecord work && !ReferenceEquals(_viewModel.SelectedWork,work))
+            _viewModel.ActiveTab=work;
+    }
+    private void Speak_OnClick(object sender,RoutedEventArgs e)
+    {
+        string lang=(sender as Button)?.Tag as string??"el";
+        try{_speech.Speak(_viewModel.SpeechText(lang=="en"),lang);}
+        catch(Exception ex){MessageBox.Show(this,ex.Message,"Εκφώνηση",MessageBoxButton.OK,MessageBoxImage.Information);}
+    }
+    private void StopSpeech_OnClick(object sender,RoutedEventArgs e)=>_speech.Stop();
+    private void ReaderSelection_OnChanged(object sender,RoutedEventArgs e)
+    {
+        if(sender is not TextBox box||!box.IsVisible)return;
+        if(box.SelectionLength>0)
+        {
+            _selectionReader=box;_selectionStart=box.SelectionStart;_selectionQuote=box.SelectedText;
+            _selectedWord=box.SelectedText.Trim() is {Length:>0 and <=100} text?text:"";
+        }
+    }
+    private Window ReferenceWindow(string title,object content,double width=720,double height=560)=>new()
+    {
+        Title=title,Owner=this,Width=width,Height=height,MinWidth=420,MinHeight=320,
+        WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content,
+        Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")
+    };
+    private void ParagraphComparison_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.CurrentSection is not { } section)return;
+        var comparison=ParagraphComparison.Create(section);
+        var panel=new StackPanel{Margin=new Thickness(16)};
+        panel.Children.Add(new TextBlock{Text=comparison.CanPair?
+            "Προσωρινή αντιπαραβολή EL/EN ανά σειρά παραγράφου. Η αγγλική απόδοση προέρχεται από τη νεοελληνική· απαιτείται φιλολογική επαλήθευση.":
+            "Δεν υπάρχει επαρκής τεκμηρίωση αντιστοίχισης παραγράφων. Τα κείμενα εμφανίζονται χωριστά στην ίδια ενότητα.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,12)});
+        var original=new Expander{Header="Αρχαίο πρωτότυπο · πλήρης ενότητα",Content=new TextBlock{Text=section.Ancient,TextWrapping=TextWrapping.Wrap,FontFamily=new FontFamily("Georgia"),FontSize=18},Margin=new Thickness(0,0,0,12)};
+        panel.Children.Add(original);
+        void AddRow(string left,string right,int number)
+        {
+            var row=new Grid{Margin=new Thickness(0,0,0,12)};
+            row.ColumnDefinitions.Add(new ColumnDefinition());row.ColumnDefinitions.Add(new ColumnDefinition());
+            var el=new TextBlock{Text=left,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(8),FontFamily=new FontFamily("Georgia"),FontSize=18};
+            var en=new TextBlock{Text=right,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(8),FontFamily=new FontFamily("Georgia"),FontSize=18};
+            Grid.SetColumn(en,1);row.Children.Add(el);row.Children.Add(en);
+            if(number>0)panel.Children.Add(new TextBlock{Text=$"§ {number}",Foreground=(Brush)FindResource("MutedBrush")});
+            panel.Children.Add(row);panel.Children.Add(new Separator());
+        }
+        AddRow("ΝΕΑ ΕΛΛΗΝΙΚΑ","ENGLISH",0);
+        if(comparison.CanPair)
+            for(int i=0;i<comparison.Modern.Count;i++)AddRow(comparison.Modern[i],comparison.English[i],i+1);
+        else AddRow(string.IsNullOrWhiteSpace(section.Modern)?"[Δεν διατίθεται απόδοση]":section.Modern,
+            string.IsNullOrWhiteSpace(section.English)?"[Translation unavailable]":section.English,0);
+        ReferenceWindow("Αντιπαραβολή παραγράφων",new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto},1100,780).ShowDialog();
+    }
+    private string ReaderLanguage(TextBox reader)
+    {
+        if(ReferenceEquals(reader,ThirdReader))return "en";
+        if(ReferenceEquals(reader,RightReader))return _viewModel.ReaderMode=="Παράλληλα · English"?"en":"el";
+        return _viewModel.ReaderMode switch{"Νέα ελληνικά"=>"el","English"=>"en",_=>"grc"};
+    }
+    private void Highlights_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.CurrentSection==null)return;
+        string[] languages=["grc","el","en"];
+        string[] colors=["#F7E39C","#B9E3CA","#BFDDF5","#E9C6E5"];
+        var layout=new DockPanel{Margin=new Thickness(16)};
+        var tools=new StackPanel();DockPanel.SetDock(tools,Dock.Top);layout.Children.Add(tools);
+        var note=new TextBlock{Text="Επιλέξτε χωρίο στο αναγνωστήριο πριν ανοίξετε τις επισημάνσεις. Οι αποθηκευμένες επισημάνσεις παραμένουν τοπικά, με έλεγχο ακεραιότητας του κειμένου.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)};
+        tools.Children.Add(note);
+        var chooser=new ComboBox{ItemsSource=new[]{"Κίτρινο","Πράσινο","Γαλάζιο","Μωβ"},SelectedIndex=0,Width=130,Margin=new Thickness(3)};
+        var save=new Button{Content="Αποθήκευση επιλογής",IsEnabled=_selectionReader!=null&&!string.IsNullOrWhiteSpace(_selectionQuote)};
+        var remove=new Button{Content="Διαγραφή επιλεγμένης επισήμανσης"};
+        var bar=new WrapPanel();bar.Children.Add(chooser);bar.Children.Add(save);bar.Children.Add(remove);tools.Children.Add(bar);
+        var list=new ListBox{MaxHeight=150,DisplayMemberPath="Caption",Margin=new Thickness(0,8,0,8)};
+        tools.Children.Add(list);
+        var languageBox=new ComboBox{ItemsSource=new[]{"Αρχαία","Νέα ελληνικά","English"},SelectedIndex=0,Width=180,HorizontalAlignment=HorizontalAlignment.Left,Margin=new Thickness(3)};
+        if(_selectionReader!=null)languageBox.SelectedIndex=Array.IndexOf(languages,ReaderLanguage(_selectionReader));
+        tools.Children.Add(languageBox);
+        var document=new FlowDocumentScrollViewer{VerticalScrollBarVisibility=ScrollBarVisibility.Auto,IsToolBarVisible=false};
+        layout.Children.Add(document);
+        var dialog=ReferenceWindow("Χρωματικές επισημάνσεις",layout,820,650);
+        void Render()
+        {
+            string language=languages[Math.Max(0,languageBox.SelectedIndex)];
+            string content=_viewModel.TextForLanguage(language);
+            var all=_viewModel.CurrentHighlights;
+            var valid=all.Where(h=>h.Language==language&&AnnotationText.Valid(h,content)).OrderBy(h=>h.Start).ToArray();
+            var para=new Paragraph{FontFamily=new FontFamily("Georgia"),FontSize=18,LineHeight=28};
+            int cursor=0;
+            foreach(var mark in valid)
+            {
+                if(mark.Start<cursor)continue; // overlapping marks remain in list; first visible range wins
+                if(mark.Start>cursor)para.Inlines.Add(new Run(content.Substring(cursor,mark.Start-cursor)));
+                var brush=new SolidColorBrush((Color)ColorConverter.ConvertFromString(colors.Contains(mark.Color)?mark.Color:colors[0]));
+                para.Inlines.Add(new Run(mark.Quote){Background=brush,Foreground=Brushes.Black});
+                cursor=mark.Start+mark.Length;
+            }
+            if(cursor<content.Length)para.Inlines.Add(new Run(content[cursor..]));
+            document.Document=new FlowDocument(para){PagePadding=new Thickness(12),Foreground=(Brush)FindResource("ForegroundBrush")};
+            list.ItemsSource=all;
+            note.Text=all.Any(h=>h.Language==language&&!AnnotationText.Valid(h,content))?
+                "Ορισμένες επισημάνσεις αφορούν παλαιότερη έκδοση κειμένου. Διατηρούνται στη λίστα χωρίς λανθασμένη χρωματική εφαρμογή.":
+                "Οι επισημάνσεις αποθηκεύονται τοπικά και εμφανίζονται στο παρακάτω κείμενο.";
+        }
+        save.Click+=(_,_)=>{
+            if(_selectionReader==null)return;
+            string language=ReaderLanguage(_selectionReader);
+            bool ok=_viewModel.AddHighlight(language,_selectionStart,_selectionQuote.Length,_selectionQuote,colors[Math.Max(0,chooser.SelectedIndex)]);
+            if(ok){save.IsEnabled=false;languageBox.SelectedIndex=Array.IndexOf(languages,language);Render();}
+            else note.Text="Δεν ήταν δυνατή η αντιστοίχιση της επιλογής στο κείμενο.";
+        };
+        remove.Click+=(_,_)=>{if(list.SelectedItem is ReadingHighlight mark){_viewModel.RemoveHighlight(mark.Id);Render();}};
+        languageBox.SelectionChanged+=(_,_)=>Render();
+        Render();dialog.ShowDialog();
+    }
+    private void Reference_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.CurrentBook is not { } book)return;
+        var layout=new DockPanel{Margin=new Thickness(16)};
+        var header=new StackPanel();DockPanel.SetDock(header,Dock.Top);layout.Children.Add(header);
+        header.Children.Add(new TextBlock{Text="Εισαγωγικό αριστοτελικό γλωσσάρι · 20 όροι. Η συμφραστική αναζήτηση χρησιμοποιεί το πραγματικό αρχαίο κείμενο του ανοιχτού έργου, χωρίς λημματοποίηση.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
+        var query=new TextBox{Text=_selectedWord,MaxLength=100};
+        var button=new Button{Content="Αναζήτηση"};
+        header.Children.Add(query);header.Children.Add(button);
+        var tabs=new TabControl();
+        var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
+        var glossaryTemplate=new DataTemplate(typeof(GlossaryEntry));
+        var visual=new FrameworkElementFactory(typeof(TextBlock));
+        visual.SetValue(TextBlock.TextWrappingProperty,TextWrapping.Wrap);
+        var binding=new System.Windows.Data.MultiBinding{StringFormat="{0} — {1}"};
+        binding.Bindings.Add(new System.Windows.Data.Binding("Term"));binding.Bindings.Add(new System.Windows.Data.Binding("Meaning"));
+        visual.SetBinding(TextBlock.TextProperty,binding);glossaryTemplate.VisualTree=visual;definitions.ItemTemplate=glossaryTemplate;
+        tabs.Items.Add(new TabItem{Header="Γλωσσάρι",Content=definitions});
+        tabs.Items.Add(new TabItem{Header="Χωρία · διπλό κλικ για μετάβαση",Content=hits});layout.Children.Add(tabs);
+        var dialog=ReferenceWindow("Γλωσσάρι και συμφραστική αναζήτηση",layout);
+        void Search()
+        {
+            definitions.ItemsSource=ReferenceTools.Lookup(query.Text).ToArray();
+            hits.ItemsSource=ReferenceTools.Find(book,query.Text);
+        }
+        button.Click+=(_,_)=>Search();
+        query.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Search();args.Handled=true;}};
+        hits.MouseDoubleClick+=(_,_)=>{if(hits.SelectedItem is ConcordanceHit hit){_viewModel.TocSelectedIndex=hit.Index;dialog.Close();}};
+        Search();dialog.ShowDialog();
+    }
+    private void Chronology_OnClick(object sender,RoutedEventArgs e)
+    {
+        var layout=new DockPanel{Margin=new Thickness(16)};
+        var note=new TextBlock{Text="Αρχικό χρονολόγιο 12 συγγραφέων. Οι χρονολογήσεις κατά προσέγγιση δεν αποτελούν ακριβή έτη γέννησης και θανάτου.\n"+AuthorPeriod.Source,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,12)};
+        DockPanel.SetDock(note,Dock.Top);layout.Children.Add(note);
+        var list=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var items=ReferenceTools.Chronology.OrderBy(p=>p.Start).Select(p=>new
+        {
+            Period=p,Name=_viewModel.AllAuthors.FirstOrDefault(a=>a.Id==p.Id)?.Name
+        }).Where(x=>x.Name!=null).ToArray();
+        foreach(var item in items)
+        {
+            var row=new Button{Content=item.Name+" · "+item.Period.Dates+" · "+item.Period.Note,HorizontalContentAlignment=HorizontalAlignment.Left,Tag=item.Period.Id};
+            list.Items.Add(row);
+        }
+        layout.Children.Add(list);
+        var dialog=ReferenceWindow("Χρονολόγιο συγγραφέων",layout);
+        foreach(Button row in list.Items)
+            row.Click+=(_,_)=>{if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor((string)row.Tag);dialog.Close();};
+        dialog.ShowDialog();
+    }
+    private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
+    private void Collections_OnClick(object sender,RoutedEventArgs e)
+    {
+        var dialog=new Window{Title="Προσωπικές συλλογές",Owner=this,WindowStartupLocation=WindowStartupLocation.CenterOwner,
+            Width=520,Height=460,MinWidth=420,MinHeight=360,Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")};
+        var layout=new DockPanel{Margin=new Thickness(16)};
+        var controls=new StackPanel();
+        DockPanel.SetDock(controls,Dock.Bottom);
+        var name=new TextBox{MaxLength=80,Margin=new Thickness(0,8,0,4),ToolTip="Όνομα νέας συλλογής"};
+        var list=new ListBox{ItemsSource=_viewModel.CollectionNames,MinHeight=100,Background=(Brush)FindResource("PanelBrush")};
+        var feedback=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
+        var buttons=new WrapPanel();
+        Button ActionButton(string caption,Action action)
+        {
+            var button=new Button{Content=caption};button.Click+=(_,_)=>action();buttons.Children.Add(button);return button;
+        }
+        string? Selected()=>list.SelectedItem as string;
+        void Reload(string? selected){list.ItemsSource=_viewModel.CollectionNames;list.SelectedItem=selected;}
+        ActionButton("Νέα συλλογή",()=>{
+            string value=name.Text.Trim();
+            if(_viewModel.CreateCollection(value)){Reload(value);name.Clear();feedback.Text="Η συλλογή δημιουργήθηκε.";}
+            else feedback.Text="Χρειάζεται μοναδικό όνομα 1–80 χαρακτήρων.";
+        });
+        var membership=ActionButton("Προσθήκη / αφαίρεση βιβλίου",()=>{
+            if(Selected() is { } n && _viewModel.ToggleCollectionWork(n))
+                feedback.Text=_viewModel.InCollection(n)?"Το βιβλίο προστέθηκε.":"Το βιβλίο αφαιρέθηκε.";
+        });
+        membership.IsEnabled=_viewModel.SelectedWork!=null;
+        ActionButton("Προβολή",()=>{
+            if(Selected() is not { } n)return;
+            if(_focused)ToggleReaderFocus();
+            _viewModel.ShowCollection(n);dialog.Close();
+        });
+        ActionButton("Διαγραφή συλλογής",()=>{
+            if(Selected() is not { } n)return;
+            if(MessageBox.Show(dialog,"Να διαγραφεί η συλλογή «"+n+"»; Τα έργα και οι σημειώσεις δεν διαγράφονται.","Επιβεβαίωση",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;
+            if(_viewModel.RemoveCollection(n)){Reload(null);feedback.Text="Η συλλογή αφαιρέθηκε.";}
+        });
+        list.SelectionChanged+=(_,_)=>{if(Selected() is { } n)feedback.Text=_viewModel.InCollection(n)?"Το επιλεγμένο βιβλίο ανήκει στη συλλογή.":"Το επιλεγμένο βιβλίο δεν ανήκει στη συλλογή.";};
+        controls.Children.Add(new TextBlock{Text="Όνομα νέας συλλογής"});controls.Children.Add(name);controls.Children.Add(buttons);controls.Children.Add(feedback);
+        layout.Children.Add(controls);layout.Children.Add(list);dialog.Content=layout;dialog.ShowDialog();
+    }
+    private void CloseReaderTab_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.CloseTabCommand.CanExecute(null))_viewModel.CloseTabCommand.Execute(null);
+        if(_viewModel.OpenTabs.Count==0 && _focused)ToggleReaderFocus();
+    }
+    private void DistractionFree_OnClick(object sender,RoutedEventArgs e)=>ToggleDistractionFree();
+    private void ToggleDistractionFree()
+    {
+        if(!_focused)return;
+        _distractionFree=!_distractionFree;
+        if(_distractionFree){_oldTocVisibility=TocPanel.Visibility;TocPanel.Visibility=Visibility.Collapsed;}
+        else TocPanel.Visibility=_oldTocVisibility;
+        foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderTools,ReaderActions,NotesPanel,BackcoverPanel,CoverPanel})
+            element.Visibility=_distractionFree?Visibility.Collapsed:Visibility.Visible;
+        if(_distractionFree)LeftReader.Focus();
+    }
+    private void ReaderTypography_OnChanged(object sender,SelectionChangedEventArgs e)
+    {
+        if(LeftReader==null||RightReader==null||ThirdReader==null||FontChoice==null||MarginChoice==null)return;
+        string family=(FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString()??"Georgia";
+        double padding=MarginChoice.SelectedIndex switch{0=>8,2=>36,_=>18};
+        foreach(var box in new[]{LeftReader,RightReader,ThirdReader}){box.FontFamily=new FontFamily(family);box.Padding=new Thickness(padding,12,padding,12);}
+    }
+    private void ToggleReaderFocus()
+    {
+        if(_distractionFree)ToggleDistractionFree();
+        var columns=new[]{NavColumn,LeftSplitterColumn,LibraryColumn,RightSplitterColumn,ReaderColumn};
+        if(!_focused)
+        {
+            if(!_viewModel.CanExport)return;
+            _previousWidths=columns.Select(c=>c.Width).ToArray();
+            for(int i=0;i<4;i++)columns[i].Width=new GridLength(0);
+            ReaderColumn.Width=new GridLength(1,GridUnitType.Star);
+        }
+        else if(_previousWidths!=null)
+            for(int i=0;i<columns.Length;i++)columns[i].Width=_previousWidths[i];
+        _focused=!_focused;
+        if(_focused)_viewModel.OpenCurrentTab();
+        ReaderPanel.Visibility=_focused?Visibility.Visible:Visibility.Collapsed;
+        LibraryPanel.Visibility=_focused?Visibility.Collapsed:Visibility.Visible;
+        NavigationPanel.Visibility=!_focused && NavColumn.Width.Value>0?Visibility.Visible:Visibility.Collapsed;
+        NavigationButton.IsEnabled=!_focused;
+        FocusButton.Content=_focused?"↩  Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
+    }
+    private void Library_OnDoubleClick(object sender,MouseButtonEventArgs e)
+    {
+        if(e.OriginalSource is DependencyObject element &&
+            ItemsControl.ContainerFromElement((ItemsControl)sender,element) is ListBoxItem &&
+            _viewModel.CanExport && !_focused)ToggleReaderFocus();
+    }
+    private void ReaderText_OnChanged(object sender,TextChangedEventArgs e)
+    {
+        _selectedWord="";_selectionReader=null;_selectionQuote="";
+        if(sender is TextBox box)box.ScrollToHome();
+    }
+    private void ResetFont_OnClick(object sender,RoutedEventArgs e)=>_viewModel.ReaderFontSize=20;
+    private void Window_OnKeyDown(object sender,KeyEventArgs e)
+    {
+        if(e.Key==Key.F10 && _focused){ToggleDistractionFree();e.Handled=true;}
+        else if(e.Key==Key.Escape && _distractionFree){ToggleDistractionFree();e.Handled=true;}
+        else if(e.Key==Key.F11 || (e.Key==Key.Escape && _focused))
+        {ToggleReaderFocus();e.Handled=true;}
+        else if(Keyboard.Modifiers==ModifierKeys.Alt && (e.Key==Key.Left || e.Key==Key.Right || e.SystemKey==Key.Left || e.SystemKey==Key.Right))
+        {var command=(e.Key==Key.Left || e.SystemKey==Key.Left)?_viewModel.PreviousSectionCommand:_viewModel.NextSectionCommand;if(command.CanExecute(null))command.Execute(null);e.Handled=true;}
+        else if(Keyboard.Modifiers==(ModifierKeys.Control|ModifierKeys.Shift) && e.Key==Key.F)
+        {if(!_focused)ToggleReaderFocus();if(_distractionFree)ToggleDistractionFree();FindBox.Focus();FindBox.SelectAll();e.Handled=true;}
+        else if(Keyboard.Modifiers.HasFlag(ModifierKeys.Control) && e.Key==Key.F)
+        { if(_focused)ToggleReaderFocus();SearchBox.Focus();SearchBox.SelectAll();e.Handled=true; }
+        else if(Keyboard.Modifiers.HasFlag(ModifierKeys.Control) && e.Key==Key.D)
+        {if(_viewModel.ToggleBookmarkCommand.CanExecute(null))_viewModel.ToggleBookmarkCommand.Execute(null);e.Handled=true;}
+        else if(Keyboard.Modifiers.HasFlag(ModifierKeys.Control) && e.Key==Key.S)
+        {if(_viewModel.SaveNoteCommand.CanExecute(null))_viewModel.SaveNoteCommand.Execute(null);e.Handled=true;}
+        else if(Keyboard.Modifiers.HasFlag(ModifierKeys.Control) && e.Key==Key.E)
+        {ExportMenu_OnClick(sender,new RoutedEventArgs());e.Handled=true;}
+    }
+    private void ExportMenu_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(!_viewModel.CanExport)return;
+        var menu=ExportMenuButton.ContextMenu;
+        if(menu==null)return;
+        menu.PlacementTarget=ExportMenuButton;
+        menu.Placement=PlacementMode.Bottom;
+        menu.IsOpen=true;
+    }
+    private void ExportFormat_OnClick(object sender,RoutedEventArgs e)
+    {
+        string selection=(sender as MenuItem)?.Tag as string ?? "";
+        var parts=selection.Split('|',2);
+        if(parts.Length!=2)return;
+        string format=parts[0], exportMode=parts[1];
+        if(format=="pdf") { PrintPdf_OnClick(exportMode);return; }
+        var book=_viewModel.CurrentBook;
+        var work=_viewModel.SelectedWork;
+        if(book==null||work==null)return;
+        string filter=format switch
+        {
+            "epub"=>"EPUB (*.epub)|*.epub",
+            "docx"=>"Word DOCX (*.docx)|*.docx",
+            "html"=>"HTML (*.html)|*.html",
+            "txt"=>"Κείμενο UTF-8 (*.txt)|*.txt",
+            _=>""
+        };
+        if(string.IsNullOrEmpty(filter))return;
+        var dialog=new SaveFileDialog
+        {
+            Title="Εξαγωγή έργου · Ἑλληνικὴ Γραμματεία",
+            FileName="Hellenika-"+string.Concat(work.Id.Where(c=>char.IsLetterOrDigit(c)||c=='-')),
+            Filter=filter,DefaultExt="."+format,AddExtension=true,OverwritePrompt=true
+        };
+        if(dialog.ShowDialog(this)!=true)return;
+        try
+        {
+            work.CoverImage??=_repository.CoverFor(work);
+            ReadingExportService.Save(work,book,exportMode,dialog.FileName);
+            MessageBox.Show(this,"Το βιβλίο εξήχθη επιτυχώς:\n"+dialog.FileName,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
+        }
+        catch(Exception ex)
+        {MessageBox.Show(this,"Αποτυχία εξαγωγής: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
+    }
+    private void PreviewA5_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentBook is not { } detail)return;
+        try
+        {
+            work.CoverImage??=_repository.CoverFor(work);
+            var viewer=new DocumentViewer();
+            var preview=new Window {Title="ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),
+               Width=1020,Height=870,MinWidth=690,MinHeight=520,Owner=this,
+               WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=viewer};
+            // Each TOC entry points to its computed physical page in this viewer.
+            // The A5 layout supports up to two languages; triple mode remains a screen-only view.
+            if(_viewModel.IsTriple) MessageBox.Show(this,"Η τριγλωσσική προβολή αφορά την οθόνη. Η προεπισκόπηση Α5 χρησιμοποιεί αρχαία και νέα ελληνικά.","Προεπισκόπηση Α5");
+            viewer.Document=A5BookPrintService.Build(work,detail,_viewModel.IsTriple?"Παράλληλα":_viewModel.ReaderMode,p=>viewer.GoToPage(p));
+            preview.Show();
+        }
+        catch(Exception ex){MessageBox.Show(this,"Αποτυχία προεπισκόπησης: "+ex.Message,
+          "Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
+    }
+    private void PrintPdf_OnClick(string exportMode)
+    {
+        var book=_viewModel.CurrentBook;var work=_viewModel.SelectedWork;
+        if(book==null||work==null)return;
+        try
+        {
+            work.CoverImage??=_repository.CoverFor(work);
+            // Paginate BEFORE showing the printer dialog. Never fit A5 contents
+            // to an unknown printer page size (the former source of clipped margins).
+            var document=A5BookPrintService.Build(work,book,exportMode);
+            var dialog=new PrintDialog();
+            var ticket=dialog.PrintTicket??new PrintTicket();
+            ticket.PageMediaSize=new PageMediaSize(PageMediaSizeName.ISOA5);
+            ticket.PageOrientation=PageOrientation.Portrait;
+            dialog.PrintTicket=ticket;
+            if(dialog.ShowDialog()!=true)return;
+            var media=dialog.PrintTicket?.PageMediaSize;
+            if(media?.Width is double w && media.Height is double h &&
+               (Math.Abs(w-A5BookPrintService.Width)>10 || Math.Abs(h-A5BookPrintService.Height)>10))
+            {
+                MessageBox.Show(this,"Επέλεξε χαρτί ISO A5 (148 × 210 mm) στις ιδιότητες του εκτυπωτή/PDF. Η εξαγωγή ακυρώθηκε για να μη χαλάσουν τα περιθώρια.",
+                    "Έλεγχος μεγέθους χαρτιού",MessageBoxButton.OK,MessageBoxImage.Warning);
+                return;
+            }
+            dialog.PrintDocument(document.DocumentPaginator,"Ἑλληνικὴ Γραμματεία · A5 · "+work.Title);
+        }
+        catch(Exception ex)
+        {MessageBox.Show(this,"Αποτυχία εκτύπωσης/PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
+    }
+    private void ManuscriptsA_OnClick(object sender,RoutedEventArgs e)=>OpenLocalPdf("Manuscripts-Volume-A.pdf");
+    private static bool SameContent(string path,Stream embedded)
+    {
+        using var current=File.OpenRead(path);
+        if(current.Length!=embedded.Length)return false;
+        embedded.Position=0;
+        var first=System.Security.Cryptography.SHA256.HashData(current);
+        var second=System.Security.Cryptography.SHA256.HashData(embedded);
+        return first.SequenceEqual(second);
+    }
+    private static void OpenLocalPdf(string file)
+    {
+        using var embedded=OverlayResources.OpenManuscript(file.Contains("Volume-A",StringComparison.Ordinal));
+        if(embedded==null)
+        {
+            MessageBox.Show("Δεν βρέθηκε ο ενσωματωμένος τόμος: "+file,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Warning);
+            return;
+        }
+        try
+        {
+            string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika","Manuscripts");
+            Directory.CreateDirectory(directory);
+            string path=Path.Combine(directory,file);
+            // Reuse an already extracted identical manuscript; avoid repeated disk writes.
+            if (!File.Exists(path) || !SameContent(path,embedded))
+            {
+                embedded.Position=0;
+                string temporary=path+"."+Guid.NewGuid().ToString("N")+".tmp";
+                try { using(var output=File.Create(temporary))embedded.CopyTo(output);File.Move(temporary,path,true); }
+                finally { if(File.Exists(temporary))File.Delete(temporary); }
+            }
+            Process.Start(new ProcessStartInfo(path){UseShellExecute=true});
+        }
+        catch(Exception ex)
+        {MessageBox.Show("Δεν ανοίχτηκε το αρχείο PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Warning);}
+    }
+}

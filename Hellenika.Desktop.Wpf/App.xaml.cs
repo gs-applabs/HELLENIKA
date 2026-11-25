@@ -1,0 +1,295 @@
+using System.IO;
+using System.Windows;
+using System.Windows.Threading;
+using Hellenika.Desktop.Wpf.Services;
+
+namespace Hellenika.Desktop.Wpf;
+public partial class App : Application
+{
+    private static void UiTrace(string stage)
+    {
+        try {File.AppendAllText(Path.Combine(Path.GetTempPath(), "Hellenika-WPF-ui-trace.txt"), stage+Environment.NewLine);} catch{}
+    }
+    public App()
+    {
+        AppDomain.CurrentDomain.UnhandledException += (_,e)=>UiTrace("UNHANDLED: "+e.ExceptionObject);
+        DispatcherUnhandledException += (_,e)=>{UiTrace("DISPATCHER: "+e.Exception);};
+    }
+    protected override void OnStartup(StartupEventArgs e)
+    {
+        // A non-interactive integrity gate for Windows release builds.
+        // Run: Hellenika.Desktop.Wpf.exe --verify-corpus
+        if (e.Args.Any(x=>x.Equals("--verify-corpus",StringComparison.OrdinalIgnoreCase) || x.Equals("--verify-overlay",StringComparison.OrdinalIgnoreCase) || x.Equals("--verify-production",StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                if(e.Args.Any(x=>x.Equals("--verify-overlay",StringComparison.OrdinalIgnoreCase)) && !OverlayResources.IsAvailable)
+                    throw new InvalidDataException("The real overlay is not accessible");
+                using var resource=OverlayResources.OpenLibrary();
+                using var repository=new LibraryRepository(resource);
+                if(repository.Works.Count!=4067)throw new InvalidDataException("Incorrect work count");
+                if(repository.Works[0].Id.StartsWith("ci-",StringComparison.Ordinal))
+                {
+                    var art=repository.CoverFor(repository.Works[0]);
+                    if(art==null || art.PixelWidth!=16 || art.PixelHeight!=16)throw new InvalidDataException("WebP fixture decoding failed.");
+                    using var a=OverlayResources.OpenManuscript(true);
+                    using var b=OverlayResources.OpenManuscript(false);
+                    if(a==null || b==null || !System.Security.Cryptography.SHA256.HashData(a).SequenceEqual(System.Security.Cryptography.SHA256.HashData(b)))
+                        throw new InvalidDataException("Deduplicated manuscript alias failed.");
+                }
+                if(e.Args.Any(x=>x.Equals("--verify-production",StringComparison.OrdinalIgnoreCase)))
+                {
+                    if(!OverlayResources.IsAvailable || repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)))
+                        throw new InvalidDataException("Production corpus required; fixture rejected.");
+                    var aristotle=repository.Works.First(w=>w.Id=="hgw-bg");
+                    foreach(var sample in new[]{repository.Works[0],aristotle})
+                    {
+                        if(repository.CoverFor(sample)==null||sample.SeriesSeal==null)
+                            throw new InvalidDataException("Missing production artwork: "+sample.Id);
+                    }
+                    foreach(bool volume in new[]{true,false})
+                    {
+                        using var pdf=OverlayResources.OpenManuscript(volume)??throw new InvalidDataException("Missing manuscript resource.");
+                        var header=new byte[5];pdf.ReadExactly(header);
+                        if(System.Text.Encoding.ASCII.GetString(header)!="%PDF-")throw new InvalidDataException("Invalid manuscript PDF.");
+                    }
+                }
+                foreach(var work in repository.Works)
+                {
+                    var detail=repository.ReadBook(work);
+                    if(detail.Sections.Count==0)throw new InvalidDataException("Empty edition: "+work.Id);
+                }
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-success.txt"),
+                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable}");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-error.txt"),ex.ToString());
+                Shutdown(1);
+            }
+            return;
+        }
+        if (e.Args.Any(x=>x.Equals("--smoke-toc",StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                using var stream=OverlayResources.OpenLibrary();
+                using var repository=new LibraryRepository(stream);
+                var work=repository.Works[0];
+                var detail=repository.ReadBook(work);
+                if(detail.Sections.Count==0)throw new InvalidDataException("Missing source sections");
+                // The real main-view-model navigation is exercised with the same corpus.
+                var vm=new ViewModels.MainViewModel(repository);
+                vm.SelectedWork=work;
+                if(vm.TableOfContents.Count!=detail.Sections.Count)
+                    throw new InvalidDataException("Reader TOC does not match real source sections");
+                vm.TocSelectedIndex=0;
+                if(vm.TocSelectedIndex!=0)throw new InvalidDataException("TOC navigation failed");
+                vm.PersistState();
+                var folder=Path.Combine(Path.GetTempPath(),"Hellenika-Toc-Smoke-"+Guid.NewGuid().ToString("N"));
+                Directory.CreateDirectory(folder);
+                try
+                {
+                    foreach(var extension in new[]{"txt","html","epub","docx"})
+                    {
+                        string output=Path.Combine(folder,"toc."+extension);
+                        ReadingExportService.Save(work,detail,"Αρχαίο",output);
+                        if(!File.Exists(output)||new FileInfo(output).Length==0)
+                            throw new InvalidDataException("Missing export: "+extension);
+                        if(extension=="txt"||extension=="html")
+                        {
+                            string content=File.ReadAllText(output);
+                            if(!content.Contains("ΠΕΡΙΕΧΟΜΕΝΑ"))throw new InvalidDataException("TOC heading missing in "+extension);
+                            if(extension=="html" && !content.Contains("href='#section-00001'"))
+                                throw new InvalidDataException("HTML section anchor missing");
+                        }
+                        else
+                        {
+                            using var zip=System.IO.Compression.ZipFile.OpenRead(output);
+                            var name=extension=="epub"?"OEBPS/nav.xhtml":"word/document.xml";
+                            var member=zip.GetEntry(name)??throw new InvalidDataException(name+" missing");
+                            using var reader=new StreamReader(member.Open());
+                            string content=reader.ReadToEnd();
+                            if(extension=="epub"&&!content.Contains("book.xhtml#section-00001"))
+                                throw new InvalidDataException("EPUB nav anchor missing");
+                            if(extension=="docx"&&!content.Contains("sec_00001"))
+                                throw new InvalidDataException("Word TOC bookmark missing");
+                        }
+                    }
+                }
+                finally {Directory.Delete(folder,true);}
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-toc-success.txt"),
+                    $"TOC=OK;works={repository.Works.Count};sectionLabels={detail.Sections.Count};exports=4");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-toc-error.txt"),ex.ToString());
+                Shutdown(4);
+            }
+            return;
+        }
+        if (e.Args.Any(x=>x.Equals("--smoke-print",StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                var doc=new System.Windows.Documents.FlowDocument(
+                    new System.Windows.Documents.Paragraph(new System.Windows.Documents.Run("ΔΟΚΙΜΗ ΕΚΤΥΠΩΣΗΣ · Ἑλληνικὴ Γραμματεία")))
+                {PageHeight=842,PageWidth=595,PagePadding=new Thickness(30,54,30,75)};
+                var paginator=new BookHeaderFooterPaginator(((System.Windows.Documents.IDocumentPaginatorSource)doc).DocumentPaginator,
+                    "Ἀριστοτέλης","Περὶ Ψυχῆς","Σημειώσεις του χωρίου");
+                paginator.ComputePageCount();
+                var p=paginator.GetPage(0);
+                if(p==System.Windows.Documents.DocumentPage.Missing||p.Visual==null)
+                    throw new InvalidDataException("Print paginator failed");
+                if(GreekAlphabet.Key("Ἀριστοτέλης")!="ΑΡΙΣΤΟΤΕΛΗΣ")
+                    throw new InvalidDataException("Polytonic alphabet folding failed");
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-print-success.txt"),
+                    "Paginator=OK;Alphabet=OK");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-print-error.txt"),ex.ToString());
+                Shutdown(3);
+            }
+            return;
+        }
+        if (e.Args.Any(x=>x.Equals("--smoke-a5",StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                using var resource=OverlayResources.OpenLibrary();
+                using var repository=new LibraryRepository(resource);
+                var work=repository.Works[0];var detail=repository.ReadBook(work);
+                work.CoverImage??=repository.CoverFor(work);
+                foreach(var mode in new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα · Νέα ελληνικά","Παράλληλα · English"})
+                {
+                    var book=A5BookPrintService.Build(work,detail,mode);
+                    if(book.Pages.Count<4)throw new InvalidDataException("Insufficient printed A5 leaves in "+mode);
+                    if(Math.Abs(book.DocumentPaginator.PageSize.Width-A5BookPrintService.Width)>0.1 ||
+                       Math.Abs(book.DocumentPaginator.PageSize.Height-A5BookPrintService.Height)>0.1)
+                        throw new InvalidDataException("Wrong ISO A5 dimensions in "+mode);
+                    for(int index=0;index<book.Pages.Count;index++)
+                    {
+                        var page=book.DocumentPaginator.GetPage(index);
+                        if(page==System.Windows.Documents.DocumentPage.Missing || page.Visual==null)
+                            throw new InvalidDataException("Missing physical page");
+                    }
+                }
+                string dir=Path.Combine(Path.GetTempPath(),"Hellenika-A5-Smoke-"+Guid.NewGuid().ToString("N"));
+                Directory.CreateDirectory(dir);
+                try
+                {
+                    var word=Path.Combine(dir,"a5.docx");var html=Path.Combine(dir,"a5.html");
+                    ReadingExportService.Save(work,detail,"Παράλληλα · Νέα ελληνικά",word);
+                    ReadingExportService.Save(work,detail,"Παράλληλα · Νέα ελληνικά",html);
+                    using(var archive=System.IO.Compression.ZipFile.OpenRead(word))
+                    {
+                        using var sr=new StreamReader(archive.GetEntry("word/document.xml")!.Open());
+                        var xml=sr.ReadToEnd();
+                        if(!xml.Contains("w:w=\"8391\"") || !xml.Contains("w:h=\"11906\""))
+                            throw new InvalidDataException("DOCX A5 margins missing");
+                    }
+                    if(!File.ReadAllText(html).Contains("size:148mm 210mm"))
+                        throw new InvalidDataException("HTML A5 paper missing");
+                }
+                finally{Directory.Delete(dir,true);}
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-a5-success.txt"),"A5=OK;fiveModeExport=OK;parallelFacing=OK");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-a5-error.txt"),ex.ToString());
+                Shutdown(5);
+            }
+            return;
+        }
+        if (e.Args.Any(x=>x.Equals("--smoke-book-layout",StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                if(GreekTypography.UpperTitle("Ἑλληνικὴ Γραμματεία")!="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ" ||
+                   GreekTypography.UpperTitle("Περὶ ψυχῆς")!="ΠΕΡΙ ΨΥΧΗΣ")
+                    throw new InvalidDataException("Accentless uppercase headings failed");
+                var work=new Models.WorkRecord {Id="layout-test",Title="Περὶ ψυχῆς",
+                    AuthorName="Ἀριστοτέλης",AuthorId="test",Genre="Φιλοσοφία",Bundle="test"};
+                var ancient=string.Join(" ",Enumerable.Repeat("ἀρχαῖος λόγος",460));
+                var modern=string.Join(" ",Enumerable.Repeat("νεοελληνική απόδοση",460));
+                var detail=new Models.BookDetail {
+                  Sections=[new Models.ReadingSection {Ref="r1",Label="Ραψωδία 1",Ancient=ancient,Modern=modern},
+                            new Models.ReadingSection {Ref="r2",Label="Ραψωδία 2",Ancient="Ἀρετή.",Modern="Αρετή."}],
+                  BackcoverParagraphs=["Η πρώτη τεκμηριωμένη περίληψη της έκδοσης.","Η δεύτερη παράγραφος της περίληψης."]
+                };
+                int target=0;
+                var document=A5BookPrintService.Build(work,detail,"Παράλληλα · Νέα ελληνικά",page=>target=page);
+                if(document.Pages.Count<7)throw new InvalidDataException("The pagination has too few pages");
+                var toc=document.Pages[2].Child;
+                var buttons=toc.Children.OfType<System.Windows.Controls.Button>().ToList();
+                if(buttons.Count<2)throw new InvalidDataException("No clickable TOC rows");
+                buttons[0].RaiseEvent(new RoutedEventArgs(System.Windows.Controls.Primitives.ButtonBase.ClickEvent));
+                if(target<4)throw new InvalidDataException("TOC click did not navigate to a physical leaf");
+                var pageText=buttons[0].Content as System.Windows.Controls.Grid;
+                if(pageText==null || !pageText.Children.OfType<System.Windows.Controls.TextBlock>().Any(t=>int.TryParse(t.Text,out int n)&&n==target))
+                    throw new InvalidDataException("Page number in TOC does not match target");
+                if(!document.Pages[^1].Child.Children.OfType<Views.BookBackcoverView>().Any())
+                    throw new InvalidDataException("Printed back-cover is not the visual design");
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-book-layout-success.txt"),
+                    $"TOC=clickable;page={target};pageCount={document.Pages.Count};backcover=illustrated;uppercase=unaccented");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-book-layout-error.txt"),ex.ToString());
+                Shutdown(6);
+            }
+            return;
+        }
+        if (e.Args.Any(x=>x.Equals("--smoke-ui",StringComparison.OrdinalIgnoreCase)))
+        {
+            UiTrace("entered --smoke-ui");
+            try
+            {
+                UiTrace("before ctor");
+                var main=new MainWindow();
+                UiTrace("after ctor");
+                MainWindow=main;
+                main.Show();
+                UiTrace("after Show");
+                var timer=new DispatcherTimer { Interval=TimeSpan.FromMilliseconds(1200) };
+                timer.Tick+=(_,_)=>
+                {
+                    timer.Stop();
+                    UiTrace("timer firing");
+                    try
+                    {
+                        if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
+                        File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
+                            $"WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable}");
+                        main.Close();
+                        UiTrace("window closed");
+                        Shutdown(0);
+                    }
+                    catch(Exception ex)
+                    {
+                        File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-error.txt"),ex.ToString());
+                        Shutdown(2);
+                    }
+                };
+                timer.Start();
+            }
+            catch(Exception ex)
+            {
+                UiTrace("caught startup: "+ex);
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-error.txt"),ex.ToString());
+                Shutdown(2);
+            }
+            return;
+        }
+        base.OnStartup(e);
+        var window=new MainWindow();
+        MainWindow=window;
+        window.Show();
+    }
+}
