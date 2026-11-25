@@ -1,0 +1,33 @@
+"""Static regression checks for book-layout requirements. Runtime tests run in Windows GitHub Actions."""
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]/'Hellenika.Desktop.Wpf'
+files={n:(root/'Services'/n).read_text(encoding='utf-8') for n in ['A5BookPrintService.cs','GreekTypography.cs','ReadingExportService.cs']}
+printcode=files['A5BookPrintService.cs']
+assert 'continuation==0' in printcode and 'label+" · συνέχεια"' not in printcode
+assert 'TextAlignment.Center' in printcode
+assert 'tocPageText' in printcode and 'sectionPages' in printcode
+assert 'button.Click+=' in printcode and 'navigate?.Invoke(target)' in printcode
+assert 'new BookBackcoverView' in printcode and 'BackcoverPrintData' in printcode
+assert 'GreekTypography.UpperTitle(work.Title)' in printcode
+assert 'NonSpacingMark' in files['GreekTypography.cs']
+assert 'PAGEREF' in files['ReadingExportService.cs']
+assert 'header1.xml' in files['ReadingExportService.cs'] and 'footer1.xml' in files['ReadingExportService.cs']
+assert '@top-center' in files['ReadingExportService.cs'] and '@bottom-center' in files['ReadingExportService.cs']
+assert 'DisplayMemberPath="DisplayLabel"' in (root/'MainWindow.xaml').read_text(encoding='utf-8')
+print('PASS A5 layout, click TOC with page numbers, no continued headings, actual backcover, centered running heads')
+# 2026-11-25 recovered editorial requirements.
+cover=(root/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
+lib=(root/'Services/LibraryRepository.cs').read_text(encoding='utf-8')
+export=files['ReadingExportService.cs']
+art=(root/'Services/CoverArtworkExport.cs').read_text(encoding='utf-8')
+assert 'SeriesSeal' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' in cover
+assert 'TryGetProperty("seal"' in lib and 'ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ' in lib
+assert 'SeriesSeal' in printcode and 'ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ' in printcode
+assert 'At(page,footer,Mm(19)' in printcode and 'At(page,running,Mm(19)' in printcode
+assert 'Διαθέσιμες ενότητες' in printcode and 'Διαθέσιμες ενότητες' in export
+assert 'word/styles.xml' in export and 'mirrorMargins' in export
+assert 'File.Move(temporary,full,true)' in export
+assert 'OEBPS/cover.png' in export and 'OEBPS/backcover.png' in export
+assert 'properties=\'cover-image\'' in export and 'RenderTargetBitmap' in art
+assert (root.parent/'docs/HELLENIKA-BOOK-EDITORIAL-CONTRACT-EL.md').exists()
+print('PASS: recovered editorial contract, actual seal, shared cover rendering, centered page furniture and export consistency (static)')

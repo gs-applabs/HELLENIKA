@@ -1,0 +1,92 @@
+"""Fail fast on accidental regression to cropped covers and separate PDF button."""
+from pathlib import Path
+import xml.etree.ElementTree as ET
+base=Path(__file__).resolve().parents[1]/'Hellenika.Desktop.Wpf'
+main=(base/'MainWindow.xaml').read_text(encoding='utf-8')
+cover=(base/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
+code=(base/'MainWindow.xaml.cs').read_text(encoding='utf-8')
+ET.fromstring(main);ET.fromstring(cover)
+assert 'Stretch="UniformToFill"' not in main+cover, 'Cover image must never crop'
+assert 'Stretch="Uniform"' in cover, 'Missing full-scene layout'
+assert 'BookCoverView' in main and 'BookCoverView' in (base/'Services/A5BookPrintService.cs').read_text(encoding='utf-8'), 'Use same cover on screen and print'
+assert 'PrintPdf_OnClick(exportMode)' in code and 'ExportFormat_OnClick' in code
+assert 'ExportMenuButton' in main and 'Content="⎙  PDF"' not in main, 'Export buttons must be merged'
+assert main.count('Tag="pdf|')==5
+assert 'Α5' in main and 'CoverImage' in cover
+print('PASS: WPF cover/export visual contract')
+
+# v0.6: Alphabetical author/work catalogs, editorial backcovers, notes and running print heads.
+book=(base/'Views/BookBackcoverView.xaml').read_text(encoding='utf-8')
+ET.fromstring(book)
+models=(base/'ViewModels/MainViewModel.cs').read_text(encoding='utf-8')
+printcode=(base/'Services/BookHeaderFooterPaginator.cs').read_text(encoding='utf-8')
+index=(base/'Services/GreekAlphabet.cs').read_text(encoding='utf-8')
+for expected in ['ShowAuthorsCommand','AuthorItems','AlphabetLetters','WorksVisibility','AuthorsVisibility','FilterLetterCommand','SelectedAuthorUpper','SelectedTitleUpper','SectionExplanation']:
+    assert expected in models,expected
+assert 'GreekAlphabet.Key' in models and 'NormalizationForm.FormD' in index
+assert 'Stretch="Uniform"' in book and 'BackcoverOne' in book and 'BackcoverTwo' in book
+assert 'BookBackcoverView' in main and 'SelectedAuthorUpper' in main and 'SelectedTitleUpper' in main
+assert 'A5BookPrintService' in code and 'BookBackcoverView' in main
+assert 'ΣΗΜΕΙΩΣΕΙΣ' in printcode and 'footerNote' in printcode
+assert (base/'Resources/Hellenika.ico').stat().st_size > 50000, 'Real branded icon required'
+print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
+# Reading-first WPF layout and shared Opsis resources.
+app=(base/'App.xaml').read_text(encoding='utf-8')
+ET.fromstring(app); ET.parse(base/'Resources/OpsisUI.xaml')
+for fragment in ['Resources/OpsisUI.xaml','OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
+    assert fragment in app,fragment
+for fragment in ['NavigationPanel','LibraryPanel','ReaderPanel','TocPanel','SyncScroll','OpsisCardStyle']:
+    assert fragment in main,fragment
+for fragment in ['ToggleNavigation_OnClick','ToggleToc_OnClick','ReaderScroll_OnChanged','ScrollToVerticalOffset']:
+    assert fragment in code,fragment
+assert 'EnglishTranslated' in (base/'Models/LibraryModels.cs').read_text(encoding='utf-8')
+print('PASS: shared Opsis WPF resources, reader-first layout, bilingual coverage and scroll controls')
+
+# Reader state, tabs and safe keyboard navigation.
+state=(base/'Services/ReaderStateStore.cs').read_text(encoding='utf-8')
+for marker in ['Positions','PositionFor','Favorites','ToggleFavorite']:
+    assert marker in state,marker
+for marker in ['OpenTabs','ActiveTab','CloseTabCommand','FavoritesCommand','SelectedGenre','SelectedCoverage']:
+    assert marker in models,marker
+for marker in ['DistractionFree_OnClick','ReaderTab_OnChanged','ReaderTypography_OnChanged','LibrarySelection_OnChanged','Key.F10']:
+    assert marker in code,marker
+for marker in ['ShellHeader','ShellFooter','ReaderTools','ReaderActions','FontChoice','MarginChoice']:
+    assert marker in main,marker
+# Verify that named event handlers in XAML actually exist in the code-behind.
+import re
+for event in re.findall(r'(?:Click|KeyDown|SelectionChanged|TextChanged|MouseDoubleClick)="([A-Za-z_][A-Za-z_0-9]*)"',main):
+    assert re.search(r'\b'+re.escape(event)+r'\s*\(',code),event
+print('PASS: per-work position persistence, reader tabs, favorites, focus and event wiring')
+
+# Triple reading, local collections and installed speech engines.
+for marker in ['ThirdReader','ThirdColumnWidth','SetTripleCommand','Collections_OnClick','Speak_OnClick','StopSpeech_OnClick']:
+    assert marker in main,marker
+for marker in ['IsTriple','ThirdText','SpeechText','CollectionNames','ShowCollection','ToggleCollectionWork']:
+    assert marker in models,marker
+for marker in ['CreateCollection','DeleteCollection','CollectionContains','ToggleCollectionWork']:
+    assert marker in state,marker
+speech=(base/'Services/LocalSpeech.cs').read_text(encoding='utf-8')
+assert 'SAPI.SpVoice' in speech and 'GetVoices' in speech and 'TwoLetterISOLanguageName' in speech
+assert 'http://' not in speech and 'https://' not in speech
+print('PASS: three-language screen mode, local collections and installed speech voices (static contract)')
+
+# Offline reference tools and sourced chronology.
+refs=(base/'Services/ReferenceTools.cs').read_text(encoding='utf-8')
+repo=(base/'Services/LibraryRepository.cs').read_text(encoding='utf-8')
+for marker in ['Reference_OnClick','Chronology_OnClick','RelatedWork_OnClick','ReaderSelection_OnChanged']:
+    assert marker in main and marker in code,marker
+for marker in ['Normalize','ConcordanceHit','AuthorPeriod','Brooklyn College Library']:
+    assert marker in refs,marker
+assert 'RelatedWorkId' in repo and 'OpenRelatedWork' in models
+print('PASS: offline reference tools, source attribution, and related-work navigation (static contract)')
+
+# Paragraph comparison and durable color annotations.
+annotations=(base/'Services/ReadingAnnotations.cs').read_text(encoding='utf-8')
+for marker in ['ParagraphComparison_OnClick','Highlights_OnClick']:
+    assert marker in main and marker in code,marker
+for marker in ['EnglishSource','modern_greek','el.Length==en.Length','SHA256.HashData','Fingerprint','ReadingHighlight']:
+    assert marker in annotations,marker
+for marker in ['HighlightsFor','AddHighlight','RemoveHighlight']:
+    assert marker in state,marker
+assert 'EnglishSource=englishSources' in repo
+print('PASS: provenance-aware comparison and persistent annotation contract')

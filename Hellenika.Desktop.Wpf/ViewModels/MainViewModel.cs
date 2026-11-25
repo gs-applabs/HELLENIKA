@@ -1,0 +1,406 @@
+using System.Collections.ObjectModel;
+using System.ComponentModel;
+using System.Globalization;
+using System.Runtime.CompilerServices;
+using System.Windows;
+using System.Windows.Input;
+using Hellenika.Desktop.Wpf.Models;
+using Hellenika.Desktop.Wpf.Services;
+
+namespace Hellenika.Desktop.Wpf.ViewModels;
+
+public sealed class MainViewModel : INotifyPropertyChanged
+{
+    private readonly LibraryRepository _repository;
+    // The offline catalogue is immutable during a reader session. Sort once, not for every search/filter.
+    private readonly IReadOnlyList<WorkRecord> _sortedWorks;
+    private readonly ReaderStateStore _state=ReaderStateStore.Open();
+    private IReadOnlyList<WorkRecord> _filtered=[];
+    private BookDetail? _detail;
+    private WorkRecord? _selectedWork;
+    private string _query="";
+    private string? _authorFilter;
+    private string _genre="Όλα τα είδη";
+    private string _coverage="Όλες οι μεταφράσεις";
+    private bool _listMode;
+    private string _mode="Παράλληλα";
+    private string _findText="";
+    private string _findStatus="";
+    private string _noteText="";
+    private string _readError="";
+    private bool _bookmarksOnly;
+    private bool _favoritesOnly;
+    private string? _collectionFilter;
+    public IReadOnlyList<string> CollectionNames=>_state.CollectionNames;
+    public bool CreateCollection(string name)
+    {
+        if(!_state.CreateCollection(name))return false;
+        Changed(nameof(CollectionNames));return true;
+    }
+    public bool RemoveCollection(string name)
+    {
+        if(!_state.DeleteCollection(name))return false;
+        if(string.Equals(_collectionFilter,name,StringComparison.OrdinalIgnoreCase))SelectAuthor(null);
+        Changed(nameof(CollectionNames));return true;
+    }
+    public bool InCollection(string name)=>SelectedWork!=null&&_state.CollectionContains(name,SelectedWork.Id);
+    public bool ToggleCollectionWork(string name)
+    {
+        if(SelectedWork==null||!_state.ToggleCollectionWork(name,SelectedWork.Id))return false;
+        if(_collectionFilter!=null)RefreshFilter();
+        return true;
+    }
+    public void ShowCollection(string name)
+    {
+        _bookmarksOnly=false;_favoritesOnly=false;_collectionFilter=name;_authorFilter=null;_letterFilter=null;
+        _genre="Όλα τα είδη";_coverage="Όλες οι μεταφράσεις";_query="";
+        Changed(nameof(SelectedGenre));Changed(nameof(SelectedCoverage));Changed(nameof(SearchText));
+        ChangeView(false);RefreshFilter();
+    }
+    private bool _openingTab;
+    public ObservableCollection<WorkRecord> OpenTabs {get;}=[];
+    public WorkRecord? ActiveTab {get=>_selectedWork;set{if(value!=null)SelectedWork=value;}}
+    public string FavoriteLabel=>SelectedWork!=null&&_state.IsFavorite(SelectedWork.Id)?"♥ Αγαπημένο":"♡ Αγαπημένο";
+    public ICommand FavoritesCommand {get;}
+    public ICommand ToggleFavoriteCommand {get;}
+    public ICommand CloseTabCommand {get;}
+    public void OpenCurrentTab()
+    {
+        if(SelectedWork==null||!CanExport)return;
+        if(!OpenTabs.Contains(SelectedWork))OpenTabs.Add(SelectedWork);
+        Changed(nameof(ActiveTab));
+    }
+    private void CloseTab()
+    {
+        if(SelectedWork==null||_openingTab)return;
+        var old=SelectedWork;int index=OpenTabs.IndexOf(old);if(index<0)return;
+        _openingTab=true;
+        try{OpenTabs.Remove(old);if(OpenTabs.Count>0)SelectedWork=OpenTabs[Math.Clamp(index-1,0,OpenTabs.Count-1)];}
+        finally{_openingTab=false;Changed(nameof(ActiveTab));}
+    }
+    private int _page;
+    private string? _letterFilter;
+    private bool _isAuthorView;
+    private int _sectionIndex;
+    private double _readerFontSize=20;
+    private const int PageSize=30;
+
+    public event PropertyChangedEventHandler? PropertyChanged;
+    private void Changed([CallerMemberName]string? name=null)=>PropertyChanged?.Invoke(this,new PropertyChangedEventArgs(name));
+    public ObservableCollection<WorkRecord> PageItems { get; }=[];
+    public ObservableCollection<AuthorIndexItem> AuthorItems {get;}=[];
+    public IReadOnlyList<AuthorIndexItem> AllAuthors {get;}
+    public IReadOnlyList<AlphabetEntry> AlphabetLetters {get;}=
+       [new AlphabetEntry{Label="Όλα",Letter=null}, ..GreekAlphabet.Letters.Select(c=>new AlphabetEntry{Label=c.ToString(),Letter=c.ToString()})];
+    public IReadOnlyList<string> GenreOptions {get;}
+    public IReadOnlyList<string> CoverageOptions {get;}=["Όλες οι μεταφράσεις","Νέα ελληνικά πλήρη","English πλήρη","Και οι δύο πλήρεις","Χωρίς πλήρεις μεταφράσεις"];
+    public string SelectedGenre {get=>_genre;set{if(string.IsNullOrWhiteSpace(value)||_genre==value)return;_genre=value;Changed();RefreshFilter();}}
+    public string SelectedCoverage {get=>_coverage;set{if(string.IsNullOrWhiteSpace(value)||_coverage==value)return;_coverage=value;Changed();RefreshFilter();}}
+    public bool IsListMode {get=>_listMode;set{if(_listMode==value)return;_listMode=value;Changed();Changed(nameof(TilesVisibility));Changed(nameof(ListVisibility));}}
+    public Visibility TilesVisibility=>!_isAuthorView&&!_listMode?Visibility.Visible:Visibility.Collapsed;
+    public Visibility ListVisibility=>!_isAuthorView&&_listMode?Visibility.Visible:Visibility.Collapsed;
+    public ICommand ShowAuthorsCommand {get;}
+    public ICommand FilterLetterCommand {get;}
+    public ICommand AllWorksCommand { get; }
+    public ICommand AristotleCommand { get; }
+    public ICommand BookmarkedWorksCommand { get; }
+    public ICommand PreviousPageCommand { get; }
+    public ICommand NextPageCommand { get; }
+    public ICommand PreviousSectionCommand { get; }
+    public ICommand NextSectionCommand { get; }
+    public ICommand SetAncientCommand { get; }
+    public ICommand SetModernCommand { get; }
+    public ICommand SetEnglishCommand { get; }
+    public ICommand SetParallelCommand { get; }
+    public ICommand SetParallelEnglishCommand { get; }
+    public ICommand SetTripleCommand { get; }
+    public ICommand IncreaseFontCommand { get; }
+    public ICommand DecreaseFontCommand { get; }
+    public ICommand ToggleBookmarkCommand { get; }
+    public ICommand SaveNoteCommand { get; }
+    public ICommand FindNextCommand { get; }
+
+    public MainViewModel(LibraryRepository repository)
+    {
+        _repository=repository;
+        _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.Key(w.Title),StringComparer.Ordinal)
+            .ThenBy(w=>GreekAlphabet.Key(w.AuthorName),StringComparer.Ordinal).ToArray();
+        GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
+        AllAuthors=repository.Works.GroupBy(w=>w.AuthorId).Select(g=>new AuthorIndexItem {
+            Id=g.Key, Name=g.First().AuthorName, WorkCount=g.Count()
+        }).OrderBy(a=>GreekAlphabet.Key(a.Name),StringComparer.Ordinal).ToList();
+        ShowAuthorsCommand=new RelayCommand(_=>ShowAuthors());
+        FilterLetterCommand=new RelayCommand(o=>SelectLetter((o as AlphabetEntry)?.Letter));
+        _mode=new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα","Παράλληλα · English","Τρεις γλώσσες"}.Contains(_state.Mode)?_state.Mode:"Παράλληλα";
+        _readerFontSize=Math.Clamp(_state.FontSize,14,34);
+        AllWorksCommand=new RelayCommand(_=>SelectAuthor(null));
+        AristotleCommand=new RelayCommand(_=>SelectAuthor("hgw"));
+        BookmarkedWorksCommand=new RelayCommand(_=>ShowBookmarkedWorks());
+        FavoritesCommand=new RelayCommand(_=>{_collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=true;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();});
+        ToggleFavoriteCommand=new RelayCommand(_=>{if(SelectedWork is { } w){_state.ToggleFavorite(w.Id);Changed(nameof(FavoriteLabel));if(_favoritesOnly)RefreshFilter();}},_=>SelectedWork!=null);
+        CloseTabCommand=new RelayCommand(_=>CloseTab(),_=>SelectedWork!=null&&OpenTabs.Contains(SelectedWork));
+        PreviousPageCommand=new RelayCommand(_=>ChangePage(-1),_=>_page>0);
+        NextPageCommand=new RelayCommand(_=>ChangePage(1),_=>_page+1<PageCount);
+        PreviousSectionCommand=new RelayCommand(_=>ChangeSection(-1),_=>_sectionIndex>0);
+        NextSectionCommand=new RelayCommand(_=>ChangeSection(1),_=>_detail!=null && _sectionIndex<_detail.Sections.Count-1);
+        SetAncientCommand=new RelayCommand(_=>SetMode("Αρχαίο"));
+        SetModernCommand=new RelayCommand(_=>SetMode("Νέα ελληνικά"));
+        SetEnglishCommand=new RelayCommand(_=>SetMode("English"));
+        SetParallelCommand=new RelayCommand(_=>SetMode("Παράλληλα"));
+        SetParallelEnglishCommand=new RelayCommand(_=>SetMode("Παράλληλα · English"));
+        SetTripleCommand=new RelayCommand(_=>SetMode("Τρεις γλώσσες"));
+        IncreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Min(34,ReaderFontSize+2));
+        DecreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Max(14,ReaderFontSize-2));
+        ToggleBookmarkCommand=new RelayCommand(_=>ToggleBookmark(),_=>Current!=null);
+        SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>Current!=null);
+        FindNextCommand=new RelayCommand(_=>FindNext(),_=>Current!=null&&!string.IsNullOrWhiteSpace(_findText));
+        RefreshFilter();
+        var last=_repository.Works.FirstOrDefault(w=>w.Id==_state.LastWork);
+        if(last!=null)
+        {
+            if(!PageItems.Contains(last)) { _authorFilter=null;RefreshFilter(); }
+            int index=_filtered.ToList().FindIndex(w=>w.Id==last.Id);
+            if(index>=0) { _page=index/PageSize; ShowPage(); }
+            SelectedWork=last;
+        }
+        else SelectedWork=PageItems.FirstOrDefault();
+    }
+    public bool IsAuthorView => _isAuthorView;
+    public Visibility AuthorsVisibility=>_isAuthorView?Visibility.Visible:Visibility.Collapsed;
+    public Visibility WorksVisibility=>_isAuthorView?Visibility.Collapsed:Visibility.Visible;
+    public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
+    public AuthorIndexItem? SelectedAuthorEntry
+    {
+        get=>null;
+        set{if(value!=null){SelectAuthor(value.Id);Changed();}}
+    }
+    public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
+    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
+    public int TotalWorkCount=>_repository.Works.Count;
+    public string PageCaption=>_filtered.Count==0?"Κανένα αποτέλεσμα":$"{_page*PageSize+1}–{Math.Min((_page+1)*PageSize,_filtered.Count)} από {_filtered.Count} έργα";
+    private int PageCount=>Math.Max(1,(_filtered.Count+PageSize-1)/PageSize);
+    public WorkRecord? SelectedWork
+    {
+        get=>_selectedWork;
+        set
+        {
+            if(ReferenceEquals(_selectedWork,value))return;
+            _selectedWork=value;Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
+            _detail=null;_sectionIndex=0;ReadError="";
+            if(value!=null)
+            {
+                try
+                {
+                    _detail=_repository.ReadBook(value);
+                    string saved=_state.PositionFor(value.Id);
+                    var idx=_detail.Sections.ToList().FindIndex(s=>s.Ref==saved);
+                    if(idx>=0) _sectionIndex=idx;
+                }
+                catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
+            }
+            Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
+            Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
+            Changed(nameof(TableOfContents));
+            Changed(nameof(TocSelectedIndex));
+            Changed(nameof(ContentsHeading));
+            RefreshSection();
+        }
+    }
+    // Every work has a catalogued section list; the list is the authoritative TOC.
+    public IReadOnlyList<ReadingSection> TableOfContents => _detail?.Sections ?? Array.Empty<ReadingSection>();
+    public int TocSelectedIndex
+    {
+        get => _detail == null || _detail.Sections.Count == 0 ? -1 : _sectionIndex;
+        set
+        {
+            if (_detail == null || value < 0 || value >= _detail.Sections.Count || value == _sectionIndex) return;
+            _sectionIndex = value;
+            RefreshSection();
+        }
+    }
+    public string ContentsHeading => _detail == null ? "ΠΕΡΙΕΧΟΜΕΝΑ" : $"ΠΕΡΙΕΧΟΜΕΝΑ · {_detail.Sections.Count} ενότητες";
+    public BookDetail? CurrentBook =>_detail;
+    public ReadingSection? CurrentSection=>Current;
+    public IReadOnlyList<ReadingHighlight> CurrentHighlights=>SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
+    public string TextForLanguage(string language)=>language switch{"grc"=>Current?.Ancient??"","el"=>Current?.Modern??"","en"=>Current?.English??"",_=>""};
+    public bool AddHighlight(string language,int start,int length,string quote,string color)
+    {
+        if(SelectedWork is not { } work||Current is not { } section||length<=0||length>4000)return false;
+        string text=TextForLanguage(language);
+        if(start<0||start>text.Length||length>text.Length-start||text.Substring(start,length)!=quote||string.IsNullOrWhiteSpace(quote))return false;
+        _state.AddHighlight(new(Guid.NewGuid().ToString("N"),work.Id,section.Ref,language,start,length,quote,color,AnnotationText.Fingerprint(text)));
+        return true;
+    }
+    public void RemoveHighlight(string id)=>_state.RemoveHighlight(id);
+    public WorkRecord? RelatedWork=>SelectedWork?.RelatedWorkId is { } id?_repository.Works.FirstOrDefault(w=>w.Id==id):null;
+    public bool HasRelatedWork=>RelatedWork!=null;
+    public void OpenRelatedWork()
+    {
+        if(RelatedWork is not { } work)return;
+        SelectedWork=work;OpenCurrentTab();
+    }
+    public void BrowseAuthor(string authorId)=>SelectAuthor(authorId);
+    public void PersistState()=>_state.Flush();
+    public string ReadError {get=>_readError;private set{_readError=value;Changed();}}
+    public string SelectedTitle=>SelectedWork?.Title??"Επιλέξτε ένα βιβλίο";
+    public string SelectedAuthor=>SelectedWork?.AuthorName??"";
+    public System.Windows.Media.Imaging.BitmapImage? SelectedPortrait=>SelectedWork==null?null:_repository.PortraitFor(SelectedWork);
+    public string BackcoverText=>_detail?.BackcoverParagraphs.Count>0?string.Join("\n\n",_detail.BackcoverParagraphs):"Δεν έχει καταχωριστεί ακόμη εξακριβωμένο οπισθόφυλλο για αυτό το έργο.";
+    public string BackcoverOne=>_detail?.BackcoverParagraphs.FirstOrDefault()??"";
+    public string BackcoverTwo=>_detail?.BackcoverParagraphs.Skip(1).FirstOrDefault()??"";
+    public string SelectedTitleUpper=>GreekTypography.UpperTitle(SelectedTitle);
+    public string SelectedAuthorUpper=>GreekTypography.UpperTitle(SelectedAuthor);
+    public string SectionExplanation=>Current?.Explanation??"";
+    public bool HasBackcover=>_detail?.BackcoverParagraphs.Count>0;
+    public string EditorNote=>_detail?.EditorialNote??"";
+    public bool CanExport=>SelectedWork!=null && _detail!=null;
+    public double ReaderFontSize{get=>_readerFontSize;set{_readerFontSize=value;Changed();SavePosition();}}
+    public string ReaderMode=>_mode;
+    public string SectionCaption=>_detail==null||_detail.Sections.Count==0?"":$"{GreekTypography.UpperTitle(_detail.Sections[_sectionIndex].Label)} · {_sectionIndex+1}/{_detail.Sections.Count}";
+    public double ReadingProgress=>_detail==null||_detail.Sections.Count==0?0:100.0*(_sectionIndex+1)/_detail.Sections.Count;
+    public string TranslationCaption=>Current==null?"":$"Νέα ελληνικά: {(string.IsNullOrWhiteSpace(Current.Modern)?"εκκρεμεί":"διαθέσιμα")} · English: {(string.IsNullOrWhiteSpace(Current.English)?"εκκρεμεί":"διαθέσιμα")}";
+    public string LeftHeader=>_mode switch{"Αρχαίο"=>"Αρχαίο πρωτότυπο","Νέα ελληνικά"=>"Νεοελληνική απόδοση","English"=>"English translation",_=>"Αρχαίο πρωτότυπο"};
+    public string RightHeader=>_mode=="Παράλληλα · English"?"English translation":"Νεοελληνική απόδοση";
+    public bool IsTriple=>_mode=="Τρεις γλώσσες";
+    public Visibility RightVisibility=>IsTriple||_mode.StartsWith("Παράλληλα",StringComparison.Ordinal)?Visibility.Visible:Visibility.Collapsed;
+    public GridLength RightColumnWidth=>RightVisibility==Visibility.Visible?new GridLength(1,GridUnitType.Star):new GridLength(0);
+    public Visibility ThirdVisibility=>IsTriple?Visibility.Visible:Visibility.Collapsed;
+    public GridLength ThirdColumnWidth=>IsTriple?new GridLength(1,GridUnitType.Star):new GridLength(0);
+    public string ThirdText=>Available(Current?.English,"Δεν υπάρχει αγγλική απόδοση αυτής της ενότητας.");
+    public string SpeechText(bool english)=>english?Current?.English??"":Current?.Modern??"";
+    private ReadingSection? Current=>_detail!=null&&_detail.Sections.Count>0?_detail.Sections[_sectionIndex]:null;
+    public string LeftText=>_mode switch
+    {
+        "Νέα ελληνικά"=>Available(Current?.Modern,"Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα."),
+        "English"=>Available(Current?.English,"Δεν υπάρχει ενσωματωμένη αγγλική απόδοση γι' αυτή την ενότητα."),
+        _=>Current?.Ancient??""
+    };
+    public string RightText=>_mode=="Παράλληλα · English"
+        ?Available(Current?.English,"Δεν υπάρχει αγγλική απόδοση αυτής της ενότητας.")
+        :Available(Current?.Modern,"Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα.");
+    private static string Available(string? text,string missing)=>string.IsNullOrWhiteSpace(text)?"["+missing+"]":text;
+    public string BookmarkButtonLabel=>Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"★  Αφαίρεση σελιδοδείκτη":"☆  Σελιδοδείκτης";
+    public string BookmarkCountText=>$"{_state.BookmarkCount} σελιδοδείκτες";
+    public string NoteText {get=>_noteText;set{_noteText=value;Changed();}}
+    public string FindText {get=>_findText;set{_findText=value;Changed();CommandManager.InvalidateRequerySuggested();}}
+    public string FindStatus {get=>_findStatus;private set{_findStatus=value;Changed();}}
+
+    private void SetMode(string mode){_mode=mode;Changed(nameof(ReaderMode));RefreshSection();}
+    private void SavePosition()
+    {
+        if(SelectedWork!=null&&Current!=null)_state.SavePosition(SelectedWork.Id,Current.Ref,_mode,_readerFontSize);
+    }
+    private void RefreshSection()
+    {
+        NoteText=SelectedWork!=null && Current!=null?_state.GetNote(SelectedWork.Id,Current.Ref):"";
+        Changed(nameof(TocSelectedIndex));
+        Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));
+        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));
+        SavePosition();CommandManager.InvalidateRequerySuggested();
+    }
+    private void ChangeSection(int delta)
+    {
+        if(_detail==null)return;
+        _sectionIndex=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));RefreshSection();
+    }
+    private void ToggleBookmark()
+    {
+        if(SelectedWork==null||Current==null)return;
+        _state.ToggleBookmark(SelectedWork.Id,Current.Ref);
+        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));
+        if(_bookmarksOnly) RefreshFilter();
+    }
+    private void SaveNote()
+    {
+        if(SelectedWork==null||Current==null)return;
+        _state.SaveNote(SelectedWork.Id,Current.Ref,NoteText);
+        FindStatus="Η σημείωση αποθηκεύτηκε τοπικά.";
+    }
+    private void FindNext()
+    {
+        if(_detail==null||_detail.Sections.Count==0||string.IsNullOrWhiteSpace(FindText))return;
+        for(var step=1;step<=_detail.Sections.Count;step++)
+        {
+            var index=(_sectionIndex+step)%_detail.Sections.Count;
+            var s=_detail.Sections[index];
+            if(Contains(s.Ancient,FindText)||Contains(s.Modern,FindText)||Contains(s.English,FindText)||Contains(s.Label,FindText))
+            {
+                _sectionIndex=index;RefreshSection();
+                FindStatus=$"Βρέθηκε στην ενότητα {_sectionIndex+1}/{_detail.Sections.Count}.";
+                return;
+            }
+        }
+        FindStatus="Δεν βρέθηκε στο επιλεγμένο έργο.";
+    }
+    private void ChangeView(bool authors)
+    {
+        _isAuthorView=authors;Changed(nameof(IsAuthorView));Changed(nameof(AuthorsVisibility));
+        Changed(nameof(WorksVisibility));Changed(nameof(TilesVisibility));Changed(nameof(ListVisibility));Changed(nameof(LibraryHeader));
+    }
+    private void ShowAuthors()
+    {
+        _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;ChangeView(true);RefreshFilter();
+    }
+    private void SelectLetter(string? letter)
+    {
+        _letterFilter=letter;RefreshFilter();
+    }
+    private void SelectAuthor(string? author)
+    {
+        _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=author;_letterFilter=null;ChangeView(false);RefreshFilter();
+    }
+    private void ShowBookmarkedWorks(){_collectionFilter=null;_bookmarksOnly=true;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();}
+    private static bool Contains(string? haystack,string needle) =>
+        CultureInfo.GetCultureInfo("el-GR").CompareInfo.IndexOf(haystack??"",needle,CompareOptions.IgnoreCase|CompareOptions.IgnoreNonSpace)>=0;
+    private void RefreshFilter()
+    {
+        IEnumerable<WorkRecord> q=_sortedWorks;
+        if(!string.IsNullOrEmpty(_authorFilter))q=q.Where(w=>w.AuthorId==_authorFilter);
+        if(_bookmarksOnly)q=q.Where(w=>_state.HasBookmarks(w.Id));
+        if(_favoritesOnly)q=q.Where(w=>_state.IsFavorite(w.Id));
+        if(_collectionFilter is { } collection)q=q.Where(w=>_state.CollectionContains(collection,w.Id));
+        if(_genre!="Όλα τα είδη")q=q.Where(w=>string.Equals(w.Genre,_genre,StringComparison.OrdinalIgnoreCase));
+        q=_coverage switch
+        {
+            "Νέα ελληνικά πλήρη"=>q.Where(w=>w.GreekTotal>0&&w.GreekTranslated==w.GreekTotal),
+            "English πλήρη"=>q.Where(w=>w.EnglishTotal>0&&w.EnglishTranslated==w.EnglishTotal),
+            "Και οι δύο πλήρεις"=>q.Where(w=>w.GreekTotal>0&&w.EnglishTotal>0&&w.GreekTranslated==w.GreekTotal&&w.EnglishTranslated==w.EnglishTotal),
+            "Χωρίς πλήρεις μεταφράσεις"=>q.Where(w=>(w.GreekTotal<=0||w.GreekTranslated<w.GreekTotal)&&(w.EnglishTotal<=0||w.EnglishTranslated<w.EnglishTotal)),
+            _=>q
+        };
+        if(!string.IsNullOrWhiteSpace(_query))
+        {
+            string s=_query.Trim();q=q.Where(w=>Contains(w.Title,s)||Contains(w.EnglishTitle,s)||Contains(w.AuthorName,s)||Contains(w.Genre,s));
+        }
+        if(_letterFilter!=null&&!_isAuthorView)q=q.Where(w=>GreekAlphabet.StartsWith(w.Title,_letterFilter));
+        _filtered=q.ToList();
+        AuthorItems.Clear();
+        if(_isAuthorView)
+        {
+            var authors=AllAuthors.AsEnumerable();
+            if(_letterFilter!=null)authors=authors.Where(a=>GreekAlphabet.StartsWith(a.Name,_letterFilter));
+            if(!string.IsNullOrWhiteSpace(_query))authors=authors.Where(a=>Contains(a.Name,_query));
+            foreach(var a in authors)AuthorItems.Add(a);
+        }
+        Changed(nameof(AuthorCaption));_page=0;ShowPage();
+    }
+    private void ChangePage(int change){_page=Math.Clamp(_page+change,0,PageCount-1);ShowPage();}
+    private void ShowPage()
+    {
+        var previous=PageItems.ToArray();
+        PageItems.Clear();
+        foreach(var old in previous)if(!ReferenceEquals(old,SelectedWork)){old.CoverImage=null;old.AuthorPortrait=null;old.SeriesSeal=null;}
+        foreach(var work in _filtered.Skip(_page*PageSize).Take(PageSize))
+        {
+            work.CoverImage??=_repository.CoverFor(work);
+            PageItems.Add(work);
+        }
+        Changed(nameof(PageCaption));CommandManager.InvalidateRequerySuggested();
+    }
+}
+public sealed class RelayCommand(Action<object?> execute,Func<object?,bool>? canExecute=null):ICommand
+{
+    public bool CanExecute(object? p)=>canExecute?.Invoke(p)??true;
+    public void Execute(object? p)=>execute(p);
+    public event EventHandler? CanExecuteChanged { add=>CommandManager.RequerySuggested+=value;remove=>CommandManager.RequerySuggested-=value; }
+}
