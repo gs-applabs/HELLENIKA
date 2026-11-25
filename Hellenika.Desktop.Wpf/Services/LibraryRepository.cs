@@ -1,0 +1,193 @@
+using System.Globalization;
+using System.IO;
+using System.IO.Compression;
+using System.Text.Json;
+using System.Windows.Media.Imaging;
+using Hellenika.Desktop.Wpf.Models;
+namespace Hellenika.Desktop.Wpf.Services;
+
+/// <summary>Read-only offline archive. No HTTP, background data synchronization, or cloud dependency.</summary>
+public sealed class LibraryRepository : IDisposable
+{
+    private readonly ZipArchive _archive;
+    private readonly Dictionary<string, BitmapImage?> _artCache = new(StringComparer.OrdinalIgnoreCase);
+    private readonly LinkedList<string> _artLru = new();
+    private const int MaxCachedArt = 40;
+    private string _sealFile="delphic-epsilon-series.jpg";
+    private readonly Dictionary<string, string> _specific = new();
+    private readonly Dictionary<string, string> _themes = new();
+    private readonly Dictionary<string, string> _genres = new();
+    private readonly Dictionary<string, string> _scenes = new();
+    private readonly Dictionary<string, string> _portraits = new();
+    private readonly Dictionary<string, string[]> _backcovers = new();
+    public IReadOnlyList<WorkRecord> Works { get; }
+
+    public LibraryRepository(Stream source)
+    {
+        if (!source.CanSeek)
+        {
+            var memory = new MemoryStream();
+            source.CopyTo(memory); source.Dispose(); memory.Position = 0; source = memory;
+        }
+        _archive = new ZipArchive(source, ZipArchiveMode.Read, leaveOpen:false);
+        using var catalog = ReadJson("catalog.json");
+        var authors = new Dictionary<string, string>();
+        foreach (var author in catalog.RootElement.GetProperty("authors").EnumerateObject())
+            authors[author.Name] = GetString(author.Value, "name") ?? author.Name;
+        var works = new List<WorkRecord>(4067);
+        foreach (var work in catalog.RootElement.GetProperty("works").EnumerateArray())
+        {
+            string aid = GetString(work, "author") ?? "";
+            int total = GetNestedInt(work, "translationCoverage", "el", "total");
+            int translated = GetNestedInt(work, "translationCoverage", "el", "translated");
+            // Legacy works may only expose fullTranslation and directGreekSections.
+            if (total == 0)
+            {
+                translated = GetInt(work, "directGreekSections");
+                if (GetNestedBool(work, "fullTranslation", "el")) total = translated;
+            }
+            works.Add(new WorkRecord {
+                Id = GetString(work, "id") ?? "", Title = GetString(work, "title") ?? "", AuthorId = aid,
+                AuthorName = authors.GetValueOrDefault(aid, aid), Genre = GetString(work, "genre") ?? "",
+                Bundle = GetString(work, "bundle") ?? "", EnglishTitle = GetString(work,"en"), RelatedWorkId = GetString(work,"relatedWork"),
+                GreekTranslated = translated, GreekTotal = total,
+                EnglishTranslated = GetNestedInt(work, "translationCoverage", "en", "translated"),
+                EnglishTotal = GetNestedInt(work, "translationCoverage", "en", "total")
+            });
+        }
+        Works = works;
+        using var covers = ReadJson("cover-designs.json");
+        if(covers.RootElement.TryGetProperty("seal",out var seal))_sealFile=GetString(seal,"file")??_sealFile;
+        ParseStringMap(covers.RootElement, "specific", _specific);
+        ParseStringMap(covers.RootElement, "themes", _themes);
+        ParseStringMap(covers.RootElement, "genres", _genres);
+        if (covers.RootElement.TryGetProperty("scenes", out var sceneMap))
+            foreach (var p in sceneMap.EnumerateObject()) _scenes[p.Name] = GetString(p.Value, "file") ?? "";
+        if (covers.RootElement.TryGetProperty("portraits", out var portraitMap))
+            foreach (var p in portraitMap.EnumerateObject()) _portraits[p.Name] = GetString(p.Value, "file") ?? "";
+        var editorial = _archive.Entries.Where(x => x.FullName.StartsWith("editorial/backcovers-v", StringComparison.Ordinal) && x.FullName.EndsWith(".json", StringComparison.Ordinal))
+            .OrderBy(x => ParseVersion(x.FullName)).ThenBy(x=>x.FullName,StringComparer.Ordinal);
+        // Editorial snapshots can be incomplete. Preserve valid older entries,
+        // while allowing newer, complete two-paragraph entries to supersede them.
+        foreach (var snapshot in editorial)
+        {
+            using var doc = ReadJson(snapshot.FullName);
+            if(!doc.RootElement.TryGetProperty("entries",out var entries)||entries.ValueKind!=JsonValueKind.Object)continue;
+            foreach (var p in entries.EnumerateObject())
+            {
+                if(!p.Value.TryGetProperty("paragraphs",out var items)||items.ValueKind!=JsonValueKind.Array)continue;
+                var paragraphs=items.EnumerateArray().Where(x=>x.ValueKind==JsonValueKind.String).Select(x=>x.GetString()??"").ToArray();
+                if(paragraphs.Length==2&&paragraphs.All(x=>!string.IsNullOrWhiteSpace(x)))
+                    _backcovers[p.Name]=paragraphs;
+            }
+        }
+    }
+    private static Version ParseVersion(string name)
+    {
+        var m = System.Text.RegularExpressions.Regex.Match(name, @"v(\d+)\.(\d+)");
+        return m.Success ? new Version(int.Parse(m.Groups[1].Value), int.Parse(m.Groups[2].Value)) : new Version(0,0);
+    }
+    private static void ParseStringMap(JsonElement root, string key, Dictionary<string,string> target)
+    {
+        if(root.TryGetProperty(key,out var obj)) foreach(var x in obj.EnumerateObject()) if(x.Value.ValueKind==JsonValueKind.String) target[x.Name]=x.Value.GetString()??"";
+    }
+    private static string? GetString(JsonElement obj,string property) => obj.ValueKind==JsonValueKind.Object && obj.TryGetProperty(property,out var val) && val.ValueKind==JsonValueKind.String ? val.GetString() : null;
+    private static int GetInt(JsonElement obj,string property) => obj.ValueKind==JsonValueKind.Object && obj.TryGetProperty(property,out var val) && val.TryGetInt32(out int n) ? n:0;
+    private static int GetNestedInt(JsonElement obj,string key1,string key2,string key3) => obj.TryGetProperty(key1,out var a)&&a.TryGetProperty(key2,out var b)&&b.TryGetProperty(key3,out var c)&&c.TryGetInt32(out var n) ? n:0;
+    private static bool GetNestedBool(JsonElement obj,string key1,string key2) => obj.TryGetProperty(key1,out var a)&&a.TryGetProperty(key2,out var b)&&b.ValueKind==JsonValueKind.True;
+    private JsonDocument ReadJson(string name)
+    {
+        var entry = _archive.GetEntry(name) ?? throw new InvalidDataException("Λείπει αρχείο: " + name);
+        using var s=entry.Open(); return JsonDocument.Parse(s);
+    }
+    public BitmapImage? CoverFor(WorkRecord work)
+    {
+        work.SeriesSeal??=ImageByName(_sealFile);
+        work.AuthorPortrait??=PortraitFor(work);
+        bool exact=_specific.ContainsKey(work.Id);
+        bool thematic=_themes.ContainsKey(work.Id);
+        work.IllustrationCaption=exact?"ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΕΡΓΟΥ":thematic?"ΘΕΜΑΤΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ":"ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ";
+        var theme = _specific.GetValueOrDefault(work.Id) ?? _themes.GetValueOrDefault(work.Id) ?? _genres.GetValueOrDefault(work.Genre) ?? "lyceum";
+        var file = _scenes.GetValueOrDefault(theme) ?? "lyceum.jpg";
+        return ImageByName(file);
+    }
+    public BitmapImage? PortraitFor(WorkRecord work) => ImageByName(_portraits.GetValueOrDefault(work.AuthorId) ?? _sealFile);
+    private BitmapImage? ImageByName(string file)
+    {
+        if (_artCache.TryGetValue(file,out var cached))
+        {
+            _artLru.Remove(file); _artLru.AddLast(file); return cached;
+        }
+        // Prefer WebP siblings while preserving original source/credit references.
+        var preferred="art/"+Path.ChangeExtension(file,".webp");
+        var entry=_archive.GetEntry(preferred) ?? _archive.GetEntry("art/"+file);
+        BitmapImage? image=null;
+        if(entry!=null)
+        {
+            if(entry.Length<=0 || entry.Length>16*1024*1024) throw new InvalidDataException("Invalid artwork size: "+entry.FullName);
+            using var stream=entry.Open(); using var bytes=new MemoryStream();stream.CopyTo(bytes);
+            if(entry.FullName.EndsWith(".webp",StringComparison.OrdinalIgnoreCase))
+                image=WebPArtwork.Decode(bytes.ToArray());
+            else
+            {
+                bytes.Position=0; image=new BitmapImage();image.BeginInit();image.CacheOption=BitmapCacheOption.OnLoad;
+                image.StreamSource=bytes;image.DecodePixelWidth=1024;image.EndInit();image.Freeze();
+            }
+        }
+        _artCache[file]=image;_artLru.AddLast(file);
+        while(_artCache.Count>MaxCachedArt && _artLru.First is { } first)
+        { _artCache.Remove(first.Value);_artLru.RemoveFirst(); }
+        return image;
+    }
+    public BookDetail ReadBook(WorkRecord work)
+    {
+        using var doc=ReadJson("editions/"+work.Bundle+".json");var root=doc.RootElement;
+        var greek=new Dictionary<string,string>();var english=new Dictionary<string,string>();
+        var englishSources=new Dictionary<string,string>();
+        if(root.TryGetProperty("directGreek",out var direct) && direct.TryGetProperty("sections",out var elSections))
+        {
+            foreach(var p in elSections.EnumerateObject())
+                greek[p.Name]=p.Value.ValueKind==JsonValueKind.Array?string.Join("\n\n",p.Value.EnumerateArray().Select(x=>GetString(x,"text")??"")):"";
+        }
+        if(root.TryGetProperty("views",out var views)&&views.TryGetProperty("en",out var enViews))
+        {
+            foreach(var row in enViews.EnumerateArray())
+            {
+                var key=GetString(row,"ref")??"";
+                english[key]=GetString(row,"en")??"";
+                englishSources[key]=GetString(row,"source")??"";
+            }
+        }
+        var sections=new List<ReadingSection>();
+        foreach(var sec in root.GetProperty("sections").EnumerateArray())
+        {
+            string reference=GetString(sec,"ref")??"";
+            sections.Add(new ReadingSection {
+                Ref=reference, Label=GetString(sec,"label")??reference,
+                Ancient=GetString(sec,"grc")??"",
+                Modern=greek.GetValueOrDefault(reference)??"",
+                English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
+                EnglishSource=englishSources.GetValueOrDefault(reference)??"",
+                Explanation=NoteText(sec)
+            });
+        }
+        var editorial=root.TryGetProperty("editorialNote",out var notes)?GetString(notes,"el")??"":"";
+        return new BookDetail { Sections=sections, BackcoverParagraphs=_backcovers.GetValueOrDefault(work.Id)??[], EditorialNote=editorial };
+    }
+    private static string NoteText(JsonElement section)
+    {
+        var notes=new List<string>();
+        foreach(var name in new[]{"notes","note","credit"})
+        {
+            if(!section.TryGetProperty(name,out var value))continue;
+            if(value.ValueKind==JsonValueKind.String && !string.IsNullOrWhiteSpace(value.GetString()))
+                notes.Add(value.GetString()!);
+            else if(value.ValueKind==JsonValueKind.Array)
+            {
+                foreach(var line in value.EnumerateArray()) if(line.ValueKind==JsonValueKind.String && !string.IsNullOrWhiteSpace(line.GetString()))notes.Add(line.GetString()!);
+            }
+        }
+        return string.Join("\n\n",notes);
+    }
+    public void Dispose()=>_archive.Dispose();
+}

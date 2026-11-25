@@ -1,0 +1,90 @@
+using System.Globalization;
+using System.Text;
+using System.Text.RegularExpressions;
+using Hellenika.Desktop.Wpf.Models;
+
+namespace Hellenika.Desktop.Wpf.Services;
+
+public sealed record GlossaryEntry(string Term,string Meaning);
+public sealed record ConcordanceHit(int Index,string Label,string Excerpt)
+{
+    public string Caption=>$"{Label} · {Excerpt}";
+}
+public sealed record AuthorPeriod(string Id,int Start,string Dates,string Note)
+{
+    public const string Source="Brooklyn College Library, CLAS 1110 — Greek Authors (CC BY 4.0), https://libguides.brooklyn.cuny.edu/classics1110/authors";
+}
+public static class ReferenceTools
+{
+    // Introductory editorial glossary; not a comprehensive historical or morphological lexicon.
+    public static readonly GlossaryEntry[] Glossary=[
+        new("οὐσία","Οντότητα ή ουσία· στο αριστοτελικό πλαίσιο, αυτό που υπάρχει καθαυτό."),
+        new("δύναμις","Δυνατότητα ή ικανότητα να ενεργεί ή να υποστεί κάτι ένα ον."),
+        new("ἐνέργεια","Πραγμάτωση ή ενεργός άσκηση μιας δυνατότητας."),
+        new("ἐντελέχεια","Πραγμάτωση ή ολοκληρωμένη κατάσταση ενός όντος, ανάλογα με το χωρίο."),
+        new("ὕλη","Το υλικό ή υπόστρωμα από το οποίο συγκροτείται κάτι."),
+        new("εἶδος","Μορφή ή είδος· η σημασία εξαρτάται από το συμφραζόμενο."),
+        new("τέλος","Σκοπός ή ολοκλήρωση μιας διαδικασίας."),
+        new("αἰτία","Εξηγητικός λόγος, αιτία ή αρχή ενός πράγματος."),
+        new("ψυχή","Αρχή της ζωής· στον Αριστοτέλη συνδέεται με τις λειτουργίες του έμβιου σώματος."),
+        new("νοῦς","Νους, νοητική ικανότητα ή αρχή της νόησης."),
+        new("αἴσθησις","Αισθητηριακή αντίληψη ή αντίστοιχη δύναμη."),
+        new("φαντασία","Ικανότητα εμφάνισης ή διατήρησης παραστάσεων."),
+        new("ἀρετή","Αριστεία ή αρετή, η καλή κατάσταση μιας ικανότητας."),
+        new("εὐδαιμονία","Ευημερία ή ευδαιμονία του ανθρώπινου βίου, όχι απλώς ευχάριστο συναίσθημα."),
+        new("προαίρεσις","Συνειδητή επιλογή που συνδέεται με τη βούλευση."),
+        new("φρόνησις","Πρακτική σοφία ή ορθότητα κρίσης για την πράξη."),
+        new("ἕξις","Σταθερή κατάσταση ή επίκτητη διάθεση."),
+        new("λόγος","Λόγος, διατύπωση, λογική εξήγηση ή αναλογία, ανάλογα με τα συμφραζόμενα."),
+        new("φύσις","Φύση ή εσωτερική αρχή ανάπτυξης και μεταβολής."),
+        new("κίνησις","Κίνηση ή μεταβολή, ανάλογα με τη χρήση.")
+    ];
+    public static readonly AuthorPeriod[] Chronology=[
+        new("abe",-800,"περ. 800–700 π.Χ.","Ενδεικτική περίοδος· όχι ασφαλείς βιογραφικές χρονολογίες."),
+        new("aau",-750,"περ. 750–650 π.Χ.","Ενδεικτική περίοδος."),
+        new("apu",-620,"περ. 620–570 π.Χ.","Κατά προσέγγιση."),
+        new("emo",-525,"περ. 525–456 π.Χ.","Κατά προσέγγιση."),
+        new("buo",-497,"περ. 497–405 π.Χ.","Κατά προσέγγιση."),
+        new("elu",-484,"περ. 484–425 π.Χ.","Κατά προσέγγιση."),
+        new("cbm",-480,"περ. 480–406 π.Χ.","Κατά προσέγγιση."),
+        new("dny",-460,"περ. 460–400 π.Χ.","Κατά προσέγγιση."),
+        new("daw",-446,"περ. 446–385 π.Χ.","Κατά προσέγγιση."),
+        new("ffk",-428,"περ. 428–347 π.Χ.","Κατά προσέγγιση."),
+        new("hgw",-384,"384–322 π.Χ.","Συμβατική χρονολόγηση."),
+        new("hps",-342,"342–292 π.Χ.","Συμβατική χρονολόγηση.")
+    ];
+    public static string Normalize(string value)
+    {
+        var result=new StringBuilder();
+        foreach(char c in value.Normalize(NormalizationForm.FormD))
+            if(CharUnicodeInfo.GetUnicodeCategory(c)!=UnicodeCategory.NonSpacingMark)
+                result.Append(char.ToLowerInvariant(c)=='ς'?'σ':char.ToLowerInvariant(c));
+        return result.ToString().Normalize(NormalizationForm.FormC).Trim();
+    }
+    public static IEnumerable<GlossaryEntry> Lookup(string query)
+    {
+        string q=Normalize(query);
+        if(q.Length==0)return Glossary;
+        return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal));
+    }
+    public static IReadOnlyList<ConcordanceHit> Find(BookDetail book,string query,int limit=250)
+    {
+        string q=Normalize(query);
+        if(q.Length==0||q.Length>100)return [];
+        var results=new List<ConcordanceHit>();
+        for(int i=0;i<book.Sections.Count&&results.Count<limit;i++)
+        {
+            var section=book.Sections[i];
+            // Exact normalized word form; no fabricated lemma or paragraph correspondence.
+            foreach(var match in Regex.Matches(section.Ancient,@"[\p{L}\p{M}]+").Cast<Match>())
+            {
+                if(Normalize(match.Value)!=q)continue;
+                int start=Math.Max(0,match.Index-45);
+                int length=Math.Min(section.Ancient.Length-start,100+match.Length);
+                results.Add(new(i,section.Label,section.Ancient.Substring(start,length).Replace('\n',' ')));
+                break;
+            }
+        }
+        return results;
+    }
+}
