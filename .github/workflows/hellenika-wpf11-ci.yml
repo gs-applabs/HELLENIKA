@@ -1,0 +1,106 @@
+name: Hellenika WPF .NET 11 Windows CI
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-build:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install .NET 11 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Create *synthetic* build fixture (not production library)
+        shell: pwsh
+        run: |
+          python tests/make_ci_fixture.py
+      - name: Check A5 covers and unified export menu
+        shell: pwsh
+        run: |
+          python tests/check_visual_contract.py
+      - name: Verify edition typography and TOC contract
+        shell: pwsh
+        run: |
+          python tests/check_print_contract.py
+      - name: Restore and build WPF
+        shell: pwsh
+        run: |
+          dotnet --info
+          dotnet restore Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -r win-x64
+          dotnet build Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj --no-restore -c Release -warnaserror
+      - name: Release publish Windows x64
+        shell: pwsh
+        run: |
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=None -o dist
+      - name: Append synthetic overlay to a separate CI test executable
+        shell: pwsh
+        run: |
+          Copy-Item dist/Hellenika.Desktop.Wpf.exe dist/Hellenika-CI-overlay-test.exe
+          python tests/append_overlay.py --exe dist/Hellenika-CI-overlay-test.exe --corpus Hellenika.Desktop.Wpf/Data/hellenika-content.zip --pdf-a Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf --pdf-b Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-B.pdf
+      - name: Noninteractive corpus smoke test on Windows
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--verify-overlay' -Wait -PassThru
+          Write-Host "WPF process exit code: $($result.ExitCode)"
+          if (Test-Path "$env:TEMP/Hellenika-WPF-verify-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-verify-success.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-verify-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-verify-error.txt" }
+          if ($result.ExitCode -ne 0) { throw "WPF overlay verification failed with $($result.ExitCode)" }
+          if (!(Test-Path "$env:TEMP/Hellenika-WPF-verify-success.txt")) { throw "No WPF success receipt" }
+          Get-Item $exe | Select-Object Name,Length
+      - name: XAML and window startup smoke test on Windows
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-ui' -Wait -PassThru
+          Write-Host "Window smoke exit code: $($result.ExitCode)"
+          if (Test-Path "$env:TEMP/Hellenika-WPF-ui-trace.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-trace.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-ui-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-error.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-ui-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-success.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-ui-success.txt")) { throw 'UI startup smoke test failed' }
+      - name: Print paginator and polytonic alphabet smoke test on Windows
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-print' -Wait -PassThru
+          if (Test-Path "$env:TEMP/Hellenika-WPF-print-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-print-error.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-print-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-print-success.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-print-success.txt")) { throw 'Print paginator / alphabet smoke failed' }
+      - name: Validate TOC and local exports on Windows
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-toc' -Wait -PassThru
+          if (Test-Path "$env:TEMP/Hellenika-WPF-toc-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-toc-error.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-toc-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-toc-success.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-toc-success.txt")) { throw 'Table-of-contents export test failed' }
+      - name: A5 margins, facing pages and all export modes on Windows
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-a5' -Wait -PassThru
+          if (Test-Path "$env:TEMP/Hellenika-WPF-a5-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-a5-error.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-a5-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-a5-success.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-a5-success.txt")) { throw 'A5 export and facing-page smoke failed' }
+      - name: Verify printed page numbering, clickable contents and full back-cover
+        shell: pwsh
+        run: |
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-book-layout' -Wait -PassThru
+          if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-error.txt" }
+          if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-success.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt")) { throw 'A5 book layout failed' }
+      - name: Preserve test-only build
+        uses: actions/upload-artifact@v4
+        with:
+          name: hellenika-wpf11-CI-FIXTURE-NOT-FULL-LIBRARY
+          path: dist/Hellenika.Desktop.Wpf.exe
+          retention-days: 3

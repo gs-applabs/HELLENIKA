@@ -1,1 +1,54 @@
-# HELLENIKA
+# HELLENIKA — ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ · 1.0.5 BETA
+
+[![Windows CI](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml/badge.svg)](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml)
+
+Ανεξάρτητη εφαρμογή Windows για την αρχαία ελληνική γραμματεία. Πλήρης βιβλιοθήκη χωρίς σύνδεση στο διαδίκτυο, με πρωτότυπα κείμενα, νεοελληνικές και αγγλικές αποδόσεις.
+
+*An independent offline classical Greek literature library for Windows. **BETA**, not a certified final edition.*
+
+## Περιεχόμενα / Contents
+- [Ελληνικά](#ελληνικά)
+- [English](#english)
+- [Τεκμηρίωση](#τεκμηρίωση)
+
+## Ελληνικά
+### Λειτουργίες
+| Ενότητα | Δυνατότητες |
+|---|---|
+| Βιβλιοθήκη | Πλακίδια εξωφύλλων, κατάλογοι συγγραφέων και έργων, αναζήτηση, φίλτρα, συλλογές |
+| Αναγνωστήριο | Αρχαίο, νέα ελληνικά, αγγλικά, παράλληλη ανάγνωση με αρχαίο αριστερά |
+| Προσωποποίηση | Φωτεινό, σκούρο και σεπία, σελιδοδείκτες, σημειώσεις, επισημάνσεις |
+| Έκδοση βιβλίου | A5, εξώφυλλο, σελίδα τίτλου, περιεχόμενα, κεφαλίδες, οπισθόφυλλο |
+| Εξαγωγή | TXT, HTML, EPUB, DOCX, εκτύπωση/PDF μέσω Windows |
+| Χειρόγραφα | Ενσωματωμένο PDF χειρογράφων (η διάκριση των τόμων απαιτεί τελική επαλήθευση) |
+
+### Κατάσταση περιεχομένου (25 Νοεμβρίου 2026)
+Τα στοιχεία αφορούν το ελεγμένο offline πακέτο, όχι το συνθετικό CI fixture.
+| | Σύνολο | Πλήρη |
+|---|---:|---:|
+| Έργα | 4.067 | — |
+| Συγγραφείς | 1.362 | — |
+| Νέα ελληνικά | 4.067 | 1.353 |
+| Αγγλικά | 4.067 | 1.182 |
+| Αριστοτέλης ανά γλώσσα | 5.754 ενότητες | 2.952 |
+Οι μεταφράσεις που χρειάζονται φιλολογική επιμέλεια δεν παρουσιάζονται ως οριστικές.
+
+### Εγκατάσταση
+Windows x64 και .NET 11 Desktop Runtime. Η έκδοση beta δεν έχει ακόμη πιστοποιηθεί με πραγματικό corpus στο νέο repository. Μην χρησιμοποιείτε τα CI fixtures ως πλήρη βιβλιοθήκη. Το αποθετήριο είναι αρχικά ιδιωτικό. Βλ. [οδηγό build](docs/BUILD-EL.md).
+
+### Απόρρητο
+Η ανάγνωση, η αναζήτηση και οι τοπικές εξαγωγές δεν χρειάζονται δίκτυο. Δεν προϋποτίθεται εξωτερικό API μετάφρασης.
+
+## English
+The Windows WPF application provides an offline catalogue, parallel Greek/English reading where translations exist, local annotations, collections, cover art, book layout and local exports. The audited corpus contains 4,067 works by 1,362 authors. Translation coverage is incomplete; draft status is preserved. A5 export and all Windows functionality remain subject to beta acceptance testing with real content. Install the x64 .NET 11 Desktop Runtime and follow the [build guide](docs/BUILD-EL.md).
+
+## Τεκμηρίωση
+- [Build και offline δεδομένα](docs/BUILD-EL.md)
+- [Εκδοτικές προδιαγραφές](docs/HELLENIKA-BOOK-EDITORIAL-CONTRACT-EL.md)
+- [Οδηγός χρήσης](docs/USER-GUIDE-EL.md)
+- [Ιστορικό](CHANGELOG.md)
+- [Μεταφορά και εκκαθάριση](docs/MIGRATION-EL.md)
+- [Άδεια κώδικα](LICENSE) — η άδεια του κώδικα δεν εκχωρεί αυτομάτως δικαιώματα τρίτων για κείμενα, μεταφράσεις ή εικόνες.
+- [Ιστότοπος](https://elliniki-grammateia.mistywillow16.chatgpt.site)
+
+Προέλευση κώδικα: [Opsis.UI b9b36fd](https://github.com/gs-applabs/Opsis.UI/commit/b9b36fd4844cf92e21472ec3e0d6bff4ade5062e). Το κοινό OpsisUI διατηρείται ως ανεξάρτητο έργο. Η ενσωματωμένη WPF παλέτα προέρχεται από 0.6.0· δεν δηλώνεται ως πιστοποιημένη 0.6.1.
