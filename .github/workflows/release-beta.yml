@@ -44,7 +44,12 @@ jobs:
         shell: pwsh
         run: |
           gh release download v1.0.5-beta --pattern HELLENIKA-1.0.5-BETA-offline-data.zip --repo $env:GITHUB_REPOSITORY
-          if ($LASTEXITCODE -ne 0) { throw 'Audited data asset unavailable' }
+          if ($LASTEXITCODE -ne 0) {
+            gh release download v1.0.5-beta --pattern 'HELLENIKA-1.0.5-BETA-offline-data.zip.part*' --repo $env:GITHUB_REPOSITORY
+            if ($LASTEXITCODE -ne 0) { throw 'Audited data assets unavailable' }
+            python tools/join_offline_parts.py
+            if ($LASTEXITCODE -ne 0) { throw 'Multipart verification failed' }
+          }
           python tools/prepare_offline.py HELLENIKA-1.0.5-BETA-offline-data.zip
           if ($LASTEXITCODE -ne 0) { throw 'Data verification failed' }
           python tests/check_visual_contract.py
@@ -76,3 +81,5 @@ jobs:
         run: |
           gh release upload v1.0.5-beta dist/HELLENIKA-1.0.5-BETA.exe dist/HELLENIKA-1.0.5-BETA.exe.sha256 --repo $env:GITHUB_REPOSITORY --clobber
           if ($LASTEXITCODE -ne 0) { throw 'Release upload failed' }
+          gh release edit v1.0.5-beta --repo $env:GITHUB_REPOSITORY --draft=false --prerelease=true
+          if ($LASTEXITCODE -ne 0) { throw 'Beta publication failed' }

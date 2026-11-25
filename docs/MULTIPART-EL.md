@@ -1,0 +1,2 @@
+# Τμηματική μεταφορά offline δεδομένων
+Τέσσερα release assets: part01–part04 του HELLENIKA-1.0.5-BETA-offline-data.zip. Ανάρτηση στο ίδιο draft release (όχι στο Git). Έπειτα Actions → Hellenika BETA release → Run workflow → build_full. Ο μηχανισμός υποστηρίζει είτε το πλήρες ZIP είτε τα 4 τμήματα και ελέγχει SHA-256 ανά τμήμα και συνολικά. Το EXE επισυνάπτεται και το beta δημοσιεύεται μόνο μετά τις απαιτούμενες παραγωγικές δοκιμές. Τα CI fixtures δεν δημοσιεύονται ως κανονική έκδοση.
