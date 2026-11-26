@@ -1,0 +1,93 @@
+name: Hellenika 1.1.0 BETA installer CI
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Hellenika.Desktop.Wpf/**'
+      - 'installer/**'
+      - 'tests/**'
+      - '.github/workflows/installer-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Static contracts and synthetic data only
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8='1'
+          python tests/make_ci_fixture.py
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture failed' }
+          foreach ($script in @('check_visual_contract.py','check_print_contract.py','check_toc_contract.py')) {
+            python "tests/$script"
+            if ($LASTEXITCODE -ne 0) { throw "Contract failed: $script" }
+          }
+      - name: Build self-contained Windows x64 production shell
+        shell: pwsh
+        run: |
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o shell
+          if ($LASTEXITCODE -ne 0) { throw 'Publish failed' }
+          New-Item -ItemType Directory -Force ci-fixture,external-setup,fixture-setup | Out-Null
+          Copy-Item shell/Hellenika.Desktop.Wpf.exe ci-fixture/HELLENIKA.exe
+          python tests/append_overlay.py --exe ci-fixture/HELLENIKA.exe --corpus Hellenika.Desktop.Wpf/Data/hellenika-content.zip --pdf-a Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf --pdf-b Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-B.pdf
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture overlay failed' }
+          (Get-FileHash ci-fixture/HELLENIKA.exe -Algorithm SHA256).Hash.ToLowerInvariant() | Set-Content ci-fixture/HELLENIKA.exe.sha256 -Encoding ascii
+      - name: Verify all reader and book modes
+        shell: pwsh
+        run: |
+          $app=Join-Path (Resolve-Path ci-fixture) 'HELLENIKA.exe'
+          foreach ($arg in @('--verify-overlay','--smoke-ui','--smoke-reader','--smoke-print','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
+            Remove-Item "$env:TEMP/Hellenika-WPF-*.txt" -Force -ErrorAction SilentlyContinue
+            $p=Start-Process $app -ArgumentList $arg -Wait -PassThru
+            Get-ChildItem "$env:TEMP/Hellenika-WPF-*.txt" -ErrorAction SilentlyContinue | Get-Content
+            if ($p.ExitCode -ne 0) { throw "Failed: $arg ($($p.ExitCode))" }
+          }
+          $p=Start-Process $app -ArgumentList '--verify-production' -Wait -PassThru
+          if ($p.ExitCode -eq 0) { throw 'Production check accepted a fixture' }
+          $p=Start-Process (Join-Path (Resolve-Path shell) 'Hellenika.Desktop.Wpf.exe') -ArgumentList '--verify-corpus' -Wait -PassThru
+          if ($p.ExitCode -eq 0) { throw 'Production shell accepted missing overlay' }
+      - name: Compile Inno Setup installers
+        shell: pwsh
+        run: |
+          $iscc = @('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (!$iscc) {
+            choco install innosetup -y --no-progress
+            if ($LASTEXITCODE -ne 0) { throw 'Inno Setup install failed' }
+            $iscc = @('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
+          }
+          if (!$iscc) { throw 'ISCC.exe not found' }
+          & $iscc /DExternalPayload /O"$pwd/external-setup" installer/HELLENIKA.iss
+          if ($LASTEXITCODE -ne 0) { throw 'External production setup failed' }
+          & $iscc /DExternalPayload /DFixture /O"$pwd/ci-fixture" installer/HELLENIKA.iss
+          if ($LASTEXITCODE -ne 0) { throw 'External fixture setup failed' }
+          & $iscc /DFixture /DPayloadDir="$pwd/ci-fixture" /O"$pwd/fixture-setup" installer/HELLENIKA.iss
+          if ($LASTEXITCODE -ne 0) { throw 'Embedded fixture setup failed' }
+      - name: Exercise silent install, run, uninstall
+        shell: pwsh
+        run: |
+          foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe')) {
+            $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
+            $p=Start-Process (Join-Path $pwd $setup) -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
+            if ($p.ExitCode -ne 0) { throw "Setup failed: $($p.ExitCode)" }
+            if ((Get-FileHash "$target/HELLENIKA.exe").Hash -ne (Get-FileHash ci-fixture/HELLENIKA.exe).Hash) { throw 'Installed file mismatch' }
+            $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList '--smoke-ui' -Wait -PassThru
+            if ($p.ExitCode -ne 0) { throw 'Installed app failed' }
+            $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+            if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Uninstall failed' }
+          }
+      - name: Preserve production shell and external installer, without synthetic overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: HELLENIKA-1.1.0-BETA-shell-NOT-A-FULL-RELEASE
+          path: |
+            shell/Hellenika.Desktop.Wpf.exe
+            external-setup/HELLENIKA-1.1.0-BETA-Setup.exe
+          retention-days: 7
+          if-no-files-found: error

@@ -283,7 +283,7 @@ public partial class App : Application
                 if(vm.PageItems.Count!=1||vm.PageItems[0].Id!=work.Id)throw new InvalidDataException("Collection filter failed");
                 vm.PersistState();
                 var state=ReaderStateStore.Open();
-                if(!state.IsFavorite(work.Id)||!state.IsBookmarked(work.Id,vm.CurrentSection.Ref)||state.GetNote(work.Id,vm.CurrentSection.Ref)!="HELLENIKA CI note")throw new InvalidDataException("Profile persistence failed");
+                if(!state.IsFavorite(work.Id)||!state.IsBookmarked(work.Id,vm.CurrentSection!.Ref)||state.GetNote(work.Id,vm.CurrentSection!.Ref)!="HELLENIKA CI note")throw new InvalidDataException("Profile persistence failed");
                 foreach(ThemeMode mode in Enum.GetValues<ThemeMode>())
                 {ThemeManager.Apply(mode);if(ThemeManager.Load()!=mode)throw new InvalidDataException("Theme failed");}
                 File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-reader-success.txt"),"Search=OK;Tabs=OK;Triple=OK;Favorites=OK;Bookmarks=OK;Notes=OK;Collections=OK;Themes=OK");
