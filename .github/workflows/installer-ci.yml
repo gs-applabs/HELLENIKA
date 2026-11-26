@@ -69,12 +69,21 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'External fixture setup failed' }
           & $iscc /DFixture /DPayloadDir="$pwd/ci-fixture" /O"$pwd/fixture-setup" installer/HELLENIKA.iss
           if ($LASTEXITCODE -ne 0) { throw 'Embedded fixture setup failed' }
+      - name: Build and verify single-file installer wrapper
+        shell: pwsh
+        run: |
+          $csc="$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe"
+          if (!(Test-Path $csc)) { throw 'Windows .NET Framework C# compiler not found' }
+          & $csc /nologo /target:winexe /optimize+ /r:System.Windows.Forms.dll /win32icon:Hellenika.Desktop.Wpf/Resources/Hellenika.ico /out:external-setup/Bootstrap.exe installer/Bootstrap.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Installer bootstrap failed' }
+          python tools/pack_setup.py --bootstrap external-setup/Bootstrap.exe --setup ci-fixture/HELLENIKA-CI-Setup.exe --corpus ci-fixture/Data/hellenika-content.zip --manuscript ci-fixture/Data/Manuscripts-Volume-A.pdf --output fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Wrapper packing failed' }
       - name: Exercise silent install, run, uninstall
         shell: pwsh
         run: |
           $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.0-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
-          foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe')) {
+          foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe')) {
             $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
             $p=Start-Process (Join-Path $pwd $setup) -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
             if ($p.ExitCode -ne 0) { throw "Setup failed: $($p.ExitCode)" }
@@ -89,8 +98,9 @@ jobs:
       - name: Preserve external installer only; real data required
         uses: actions/upload-artifact@v4
         with:
-          name: HELLENIKA-1.1.0-BETA-external-Setup-REQUIRES-PINNED-DATA
+          name: HELLENIKA-1.1.0-BETA-setup-components-REQUIRE-PINNED-DATA
           path: |
             external-setup/HELLENIKA-1.1.0-BETA-Setup.exe
+            external-setup/Bootstrap.exe
           retention-days: 7
           if-no-files-found: error
