@@ -7,8 +7,7 @@ namespace Hellenika.Desktop.Wpf.Services;
 public sealed class ReaderStateStore
 {
     private static readonly string StatePath = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "Hellenika", "reader-state.json");
+        ProfilePaths.Root, "reader-state.json");
     private sealed class State
     {
         public string LastWork { get; set; } = "";
@@ -123,9 +122,11 @@ public sealed class ReaderStateStore
         {
             var dir=Path.GetDirectoryName(StatePath)!;
             Directory.CreateDirectory(dir);
-            var tmp=StatePath+".tmp";
-            File.WriteAllText(tmp, JsonSerializer.Serialize(_state,new JsonSerializerOptions{WriteIndented=true}));
-            File.Move(tmp,StatePath,true);
+            var tmp=StatePath+"."+Guid.NewGuid().ToString("N")+".tmp";
+            try {
+                File.WriteAllText(tmp, JsonSerializer.Serialize(_state,new JsonSerializerOptions{WriteIndented=true}));
+                File.Move(tmp,StatePath,true);
+            } finally { if(File.Exists(tmp))File.Delete(tmp); }
         }
         catch (IOException) { /* Keep reading when profile or disk is read-only. */ }
         catch (UnauthorizedAccessException) { }

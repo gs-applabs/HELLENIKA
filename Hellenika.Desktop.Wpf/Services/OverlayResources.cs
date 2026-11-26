@@ -46,8 +46,12 @@ public static class OverlayResources
     {
         var layout=Find();
         if(layout is { } l) return new FileSliceStream(l.Path,l.CorpusOffset,l.CorpusLength);
+        #if HELLENIKA_PRODUCTION
+        throw new InvalidDataException("Missing production corpus overlay. Reinstall HELLENIKA.");
+        #else
         return Assembly.GetExecutingAssembly().GetManifestResourceStream("Hellenika.Content.Zip")
             ?? throw new InvalidDataException("Δεν βρέθηκε η ενσωματωμένη βιβλιοθήκη.");
+        #endif
     }
     public static Stream? OpenManuscript(bool volumeA)
     {

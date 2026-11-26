@@ -185,7 +185,10 @@ public sealed class MainViewModel : INotifyPropertyChanged
         set
         {
             if(ReferenceEquals(_selectedWork,value))return;
-            _selectedWork=value;Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
+            var previous=_selectedWork;
+            _selectedWork=value;
+            if(previous!=null&&!PageItems.Contains(previous)){previous.CoverImage=null;previous.AuthorPortrait=null;previous.SeriesSeal=null;}
+            Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
             _detail=null;_sectionIndex=0;ReadError="";
             if(value!=null)
             {
@@ -254,7 +257,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public bool HasBackcover=>_detail?.BackcoverParagraphs.Count>0;
     public string EditorNote=>_detail?.EditorialNote??"";
     public bool CanExport=>SelectedWork!=null && _detail!=null;
-    public double ReaderFontSize{get=>_readerFontSize;set{_readerFontSize=value;Changed();SavePosition();}}
+    public double ReaderFontSize{get=>_readerFontSize;set{if(!double.IsFinite(value))return;_readerFontSize=Math.Clamp(value,14,34);Changed();SavePosition();}}
     public string ReaderMode=>_mode;
     public string SectionCaption=>_detail==null||_detail.Sections.Count==0?"":$"{GreekTypography.UpperTitle(_detail.Sections[_sectionIndex].Label)} · {_sectionIndex+1}/{_detail.Sections.Count}";
     public double ReadingProgress=>_detail==null||_detail.Sections.Count==0?0:100.0*(_sectionIndex+1)/_detail.Sections.Count;

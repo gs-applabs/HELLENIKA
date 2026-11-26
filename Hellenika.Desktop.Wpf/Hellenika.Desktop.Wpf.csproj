@@ -8,10 +8,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>Hellenika.Desktop.Wpf</AssemblyName>
     <RootNamespace>Hellenika.Desktop.Wpf</RootNamespace>
-    <Version>1.0.5-beta</Version>
-    <AssemblyVersion>1.0.5.0</AssemblyVersion>
-    <FileVersion>1.0.5.0</FileVersion>
+    <Version>1.1.0-beta</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
     <Product>HELLENIKA BETA</Product>
+    <DefineConstants Condition="'$(HellenikaProduction)' == 'true'">$(DefineConstants);HELLENIKA_PRODUCTION</DefineConstants>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <ApplicationIcon>Resources\Hellenika.ico</ApplicationIcon>
   </PropertyGroup>

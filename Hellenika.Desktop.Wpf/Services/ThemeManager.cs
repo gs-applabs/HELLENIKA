@@ -6,7 +6,7 @@ namespace Hellenika.Desktop.Wpf.Services;
 public enum ThemeMode { Dark=0, Light=1, Parchment=2 }
 public static class ThemeManager
 {
-    private static readonly string PreferencesPath=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),"Hellenika","settings.json");
+    private static readonly string PreferencesPath=Path.Combine(ProfilePaths.Root,"settings.json");
     public static ThemeMode Current {get;private set;}=ThemeMode.Parchment;
     public static string Label=>Current switch{ThemeMode.Dark=>"☾  Σκοτεινό",ThemeMode.Light=>"☼  Φωτεινό",_=>"▤  Σεπίια"};
     public static ThemeMode Load()
@@ -36,7 +36,9 @@ public static class ThemeManager
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PreferencesPath)!);
-            File.WriteAllText(PreferencesPath,JsonSerializer.Serialize(new {theme=(int)Current}));
+            var temp=PreferencesPath+"."+Guid.NewGuid().ToString("N")+".tmp";
+            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current}));File.Move(temp,PreferencesPath,true);}
+            finally {if(File.Exists(temp))File.Delete(temp);}
         }
         catch { /* Read-only profile: keep the current session's theme. */ }
     }

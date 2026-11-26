@@ -15,6 +15,11 @@ public partial class App : Application
         AppDomain.CurrentDomain.UnhandledException += (_,e)=>UiTrace("UNHANDLED: "+e.ExceptionObject);
         DispatcherUnhandledException += (_,e)=>{UiTrace("DISPATCHER: "+e.Exception);};
     }
+    protected override void OnExit(ExitEventArgs e)
+    {
+        ProfilePaths.CleanTestProfile();
+        base.OnExit(e);
+    }
     protected override void OnStartup(StartupEventArgs e)
     {
         // A non-interactive integrity gate for Windows release builds.
@@ -58,6 +63,12 @@ public partial class App : Application
                 {
                     var detail=repository.ReadBook(work);
                     if(detail.Sections.Count==0)throw new InvalidDataException("Empty edition: "+work.Id);
+                    if(e.Args.Contains("--verify-production",StringComparer.OrdinalIgnoreCase))
+                    {
+                        var source=detail.Sections.Where(s=>!string.IsNullOrWhiteSpace(s.Ancient)).ToArray();
+                        if(source.Length!=work.GreekTotal||source.Length!=work.EnglishTotal||source.Count(s=>!string.IsNullOrWhiteSpace(s.Modern))!=work.GreekTranslated||source.Count(s=>!string.IsNullOrWhiteSpace(s.English))!=work.EnglishTranslated)
+                            throw new InvalidDataException("Translation coverage differs from catalog: "+work.Id);
+                    }
                 }
                 File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-success.txt"),
                     $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable}");
@@ -246,8 +257,48 @@ public partial class App : Application
             }
             return;
         }
+        if (e.Args.Contains("--smoke-reader",StringComparer.OrdinalIgnoreCase))
+        {
+            try
+            {
+                using var repository=new LibraryRepository(OverlayResources.OpenLibrary());
+                var vm=new ViewModels.MainViewModel(repository);
+                var work=repository.Works.First();
+                vm.SelectedWork=work; vm.TocSelectedIndex=0;
+                if(!vm.CanExport||vm.CurrentSection==null)throw new InvalidDataException("Reader selection failed");
+                vm.SearchText=work.Title;
+                if(vm.PageItems.Count==0)throw new InvalidDataException("Search returned no matches");
+                vm.SearchText="";
+                vm.SetTripleCommand.Execute(null);
+                if(!vm.IsTriple||vm.RightVisibility!=Visibility.Visible||vm.ThirdVisibility!=Visibility.Visible)throw new InvalidDataException("Triple reading failed");
+                vm.OpenCurrentTab();
+                if(!vm.OpenTabs.Contains(work))throw new InvalidDataException("Reader tab failed");
+                vm.ToggleFavoriteCommand.Execute(null);
+                if(!vm.FavoriteLabel.StartsWith("♥"))throw new InvalidDataException("Favorite failed");
+                vm.ToggleBookmarkCommand.Execute(null);
+                if(!vm.BookmarkButtonLabel.StartsWith("★"))throw new InvalidDataException("Bookmark failed");
+                vm.NoteText="HELLENIKA CI note";vm.SaveNoteCommand.Execute(null);
+                if(!vm.CreateCollection("CI collection")||!vm.ToggleCollectionWork("CI collection")||!vm.InCollection("CI collection"))throw new InvalidDataException("Collection failed");
+                vm.ShowCollection("CI collection");
+                if(vm.PageItems.Count!=1||vm.PageItems[0].Id!=work.Id)throw new InvalidDataException("Collection filter failed");
+                vm.PersistState();
+                var state=ReaderStateStore.Open();
+                if(!state.IsFavorite(work.Id)||!state.IsBookmarked(work.Id,vm.CurrentSection.Ref)||state.GetNote(work.Id,vm.CurrentSection.Ref)!="HELLENIKA CI note")throw new InvalidDataException("Profile persistence failed");
+                foreach(ThemeMode mode in Enum.GetValues<ThemeMode>())
+                {ThemeManager.Apply(mode);if(ThemeManager.Load()!=mode)throw new InvalidDataException("Theme failed");}
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-reader-success.txt"),"Search=OK;Tabs=OK;Triple=OK;Favorites=OK;Bookmarks=OK;Notes=OK;Collections=OK;Themes=OK");
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-reader-error.txt"),ex.ToString());
+                Shutdown(7);
+            }
+            return;
+        }
         if (e.Args.Any(x=>x.Equals("--smoke-ui",StringComparison.OrdinalIgnoreCase)))
         {
+            var clock=System.Diagnostics.Stopwatch.StartNew();
             UiTrace("entered --smoke-ui");
             try
             {
@@ -266,7 +317,7 @@ public partial class App : Application
                     {
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
-                            $"WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable}");
+                            $"WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
                         main.Close();
                         UiTrace("window closed");
                         Shutdown(0);
