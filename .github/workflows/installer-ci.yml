@@ -29,21 +29,21 @@ jobs:
             python "tests/$script"
             if ($LASTEXITCODE -ne 0) { throw "Contract failed: $script" }
           }
-      - name: Build self-contained Windows x64 production shell
+      - name: Build self-contained Windows x64 directory
         shell: pwsh
         run: |
-          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o shell
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o shell
           if ($LASTEXITCODE -ne 0) { throw 'Publish failed' }
           New-Item -ItemType Directory -Force ci-fixture,external-setup,fixture-setup | Out-Null
-          Copy-Item shell/Hellenika.Desktop.Wpf.exe ci-fixture/HELLENIKA.exe
-          python tests/append_overlay.py --exe ci-fixture/HELLENIKA.exe --corpus Hellenika.Desktop.Wpf/Data/hellenika-content.zip --pdf-a Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf --pdf-b Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-B.pdf
-          if ($LASTEXITCODE -ne 0) { throw 'Fixture overlay failed' }
-          (Get-FileHash ci-fixture/HELLENIKA.exe -Algorithm SHA256).Hash.ToLowerInvariant() | Set-Content ci-fixture/HELLENIKA.exe.sha256 -Encoding ascii
+          Rename-Item shell/Hellenika.Desktop.Wpf.exe HELLENIKA.exe
+          Copy-Item shell/* ci-fixture -Recurse
+          Copy-Item Hellenika.Desktop.Wpf/Data ci-fixture -Recurse
+          Copy-Item Hellenika.Desktop.Wpf/Data external-setup -Recurse
       - name: Verify all reader and book modes
         shell: pwsh
         run: |
           $app=Join-Path (Resolve-Path ci-fixture) 'HELLENIKA.exe'
-          foreach ($arg in @('--verify-overlay','--smoke-ui','--smoke-reader','--smoke-print','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
+          foreach ($arg in @('--verify-corpus','--smoke-ui','--smoke-reader','--smoke-print','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
             Remove-Item "$env:TEMP/Hellenika-WPF-*.txt" -Force -ErrorAction SilentlyContinue
             $p=Start-Process $app -ArgumentList $arg -Wait -PassThru
             Get-ChildItem "$env:TEMP/Hellenika-WPF-*.txt" -ErrorAction SilentlyContinue | Get-Content
@@ -51,7 +51,7 @@ jobs:
           }
           $p=Start-Process $app -ArgumentList '--verify-production' -Wait -PassThru
           if ($p.ExitCode -eq 0) { throw 'Production check accepted a fixture' }
-          $p=Start-Process (Join-Path (Resolve-Path shell) 'Hellenika.Desktop.Wpf.exe') -ArgumentList '--verify-corpus' -Wait -PassThru
+          $p=Start-Process (Join-Path (Resolve-Path shell) 'HELLENIKA.exe') -ArgumentList '--verify-corpus' -Wait -PassThru
           if ($p.ExitCode -eq 0) { throw 'Production shell accepted missing overlay' }
       - name: Compile Inno Setup installers
         shell: pwsh
@@ -63,31 +63,34 @@ jobs:
             $iscc = @('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
           }
           if (!$iscc) { throw 'ISCC.exe not found' }
-          & $iscc /DExternalPayload /O"$pwd/external-setup" installer/HELLENIKA.iss
+          & $iscc /DExternalPayload /DPayloadDir="$pwd/shell" /O"$pwd/external-setup" installer/HELLENIKA.iss
           if ($LASTEXITCODE -ne 0) { throw 'External production setup failed' }
-          & $iscc /DExternalPayload /DFixture /O"$pwd/ci-fixture" installer/HELLENIKA.iss
+          & $iscc /DExternalPayload /DFixture /DPayloadDir="$pwd/shell" /O"$pwd/ci-fixture" installer/HELLENIKA.iss
           if ($LASTEXITCODE -ne 0) { throw 'External fixture setup failed' }
           & $iscc /DFixture /DPayloadDir="$pwd/ci-fixture" /O"$pwd/fixture-setup" installer/HELLENIKA.iss
           if ($LASTEXITCODE -ne 0) { throw 'Embedded fixture setup failed' }
       - name: Exercise silent install, run, uninstall
         shell: pwsh
         run: |
+          $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.0-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+          if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
           foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe')) {
             $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
             $p=Start-Process (Join-Path $pwd $setup) -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
             if ($p.ExitCode -ne 0) { throw "Setup failed: $($p.ExitCode)" }
             if ((Get-FileHash "$target/HELLENIKA.exe").Hash -ne (Get-FileHash ci-fixture/HELLENIKA.exe).Hash) { throw 'Installed file mismatch' }
-            $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList '--smoke-ui' -Wait -PassThru
-            if ($p.ExitCode -ne 0) { throw 'Installed app failed' }
+            foreach ($arg in @('--verify-corpus','--smoke-ui','--smoke-reader')) {
+              $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+              if ($p.ExitCode -ne 0) { throw "Installed app failed: $arg" }
+            }
             $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
             if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Uninstall failed' }
           }
-      - name: Preserve production shell and external installer, without synthetic overlay
+      - name: Preserve external installer only; real data required
         uses: actions/upload-artifact@v4
         with:
-          name: HELLENIKA-1.1.0-BETA-shell-NOT-A-FULL-RELEASE
+          name: HELLENIKA-1.1.0-BETA-external-Setup-REQUIRES-PINNED-DATA
           path: |
-            shell/Hellenika.Desktop.Wpf.exe
             external-setup/HELLENIKA-1.1.0-BETA-Setup.exe
           retention-days: 7
           if-no-files-found: error

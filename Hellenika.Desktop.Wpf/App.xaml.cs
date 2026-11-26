@@ -28,7 +28,7 @@ public partial class App : Application
         {
             try
             {
-                if(e.Args.Any(x=>x.Equals("--verify-overlay",StringComparison.OrdinalIgnoreCase)) && !OverlayResources.IsAvailable)
+                if(e.Args.Any(x=>x.Equals("--verify-overlay",StringComparison.OrdinalIgnoreCase)) && !OverlayResources.IsOverlayAvailable)
                     throw new InvalidDataException("The real overlay is not accessible");
                 using var resource=OverlayResources.OpenLibrary();
                 using var repository=new LibraryRepository(resource);

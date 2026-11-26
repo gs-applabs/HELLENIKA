@@ -41,11 +41,15 @@ public static class OverlayResources
         catch(UnauthorizedAccessException) {return null;}
     }
 
-    public static bool IsAvailable => Find().HasValue;
+    private static string DataPath(string name)=>Path.Combine(AppContext.BaseDirectory,"Data",name);
+    private static Stream? OpenData(string name)=>File.Exists(DataPath(name))?new FileStream(DataPath(name),FileMode.Open,FileAccess.Read,FileShare.Read):null;
+    public static bool IsOverlayAvailable => Find().HasValue;
+    public static bool IsAvailable => IsOverlayAvailable || (File.Exists(DataPath("hellenika-content.zip")) && File.Exists(DataPath("Manuscripts-Volume-A.pdf")));
     public static Stream OpenLibrary()
     {
         var layout=Find();
         if(layout is { } l) return new FileSliceStream(l.Path,l.CorpusOffset,l.CorpusLength);
+        if(OpenData("hellenika-content.zip") is { } sidecar)return sidecar;
         #if HELLENIKA_PRODUCTION
         throw new InvalidDataException("Missing production corpus overlay. Reinstall HELLENIKA.");
         #else
@@ -62,9 +66,15 @@ public static class OverlayResources
             long start=l.CorpusOffset+l.CorpusLength+(useA?0:l.PdfALength);
             return new FileSliceStream(l.Path,start,useA?l.PdfALength:l.PdfBLength);
         }
+        if(OpenData(volumeA?"Manuscripts-Volume-A.pdf":"Manuscripts-Volume-B.pdf") is { } external)return external;
+        if(!volumeA && OpenData("Manuscripts-Volume-A.pdf") is { } combined)return combined;
+        #if HELLENIKA_PRODUCTION
+        throw new InvalidDataException("Missing production manuscript data.");
+        #else
         var assembly=Assembly.GetExecutingAssembly();
         return assembly.GetManifestResourceStream(volumeA?"Hellenika.Manuscripts.A":"Hellenika.Manuscripts.B")
             ?? assembly.GetManifestResourceStream("Hellenika.Manuscripts.A");
+        #endif
     }
 
     private sealed class FileSliceStream : Stream

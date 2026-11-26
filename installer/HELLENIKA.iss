@@ -41,10 +41,10 @@ Name: "greek"; MessagesFile: "compiler:Languages\Greek.isl"
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 [Files]
+Source: "{#PayloadDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 #ifdef ExternalPayload
-Source: "{src}\HELLENIKA.exe"; DestDir: "{app}"; Flags: external ignoreversion
-#else
-Source: "{#PayloadDir}\HELLENIKA.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{src}\Data\hellenika-content.zip"; DestDir: "{app}\Data"; Flags: external ignoreversion
+Source: "{src}\Data\Manuscripts-Volume-A.pdf"; DestDir: "{app}\Data"; Flags: external ignoreversion
 #endif
 [Icons]
 Name: "{autoprograms}\{#ProductID}"; Filename: "{app}\HELLENIKA.exe"
@@ -55,33 +55,20 @@ Filename: "{app}\HELLENIKA.exe"; Description: "{cm:LaunchProgram,HELLENIKA}"; Fl
 #ifdef ExternalPayload
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
-  Payload, HashPath, Expected: String;
-  Raw: AnsiString;
-  Code: Integer;
+  Corpus, Manuscript: String;
 begin
   Result := '';
-  Payload := ExpandConstant('{src}\HELLENIKA.exe');
-  HashPath := ExpandConstant('{src}\HELLENIKA.exe.sha256');
-  if (not FileExists(Payload)) or (not LoadStringFromFile(HashPath, Raw)) then
+  Corpus := ExpandConstant('{src}\Data\hellenika-content.zip');
+  Manuscript := ExpandConstant('{src}\Data\Manuscripts-Volume-A.pdf');
+  if (not FileExists(Corpus)) or (not FileExists(Manuscript)) then
   begin
-    Result := 'Missing HELLENIKA.exe or its SHA-256 file. Extract the complete package.';
+    Result := 'Missing offline library files. Extract the complete package.';
     exit;
   end;
-  Expected := Trim(String(Raw));
-  if (Length(Expected) <> 64) or (CompareText(GetSHA256OfFile(Payload), Expected) <> 0) then
-  begin
-    Result := 'Payload SHA-256 mismatch.';
-    exit;
-  end;
-  #ifdef Fixture
-  if not Exec(Payload, '--verify-overlay', ExpandConstant('{src}'), SW_HIDE, ewWaitUntilTerminated, Code) then
-  #else
-  if not Exec(Payload, '--verify-production', ExpandConstant('{src}'), SW_HIDE, ewWaitUntilTerminated, Code) then
+  #ifndef Fixture
+  if (CompareText(GetSHA256OfFile(Corpus), '478c90a6f13e10b156f32c3c810e0258c6a30d6ecf2b222128b9d3fba8f9961e') <> 0) or
+     (CompareText(GetSHA256OfFile(Manuscript), '7b58d559a92e18176a6b9fcebab94d430091ffdaef34c0b9626fda4e69099fd5') <> 0) then
+    Result := 'Offline library SHA-256 mismatch. Installation cancelled.';
   #endif
-  begin
-    Result := 'Cannot start payload verification.';
-    exit;
-  end;
-  if Code <> 0 then Result := 'The application library failed verification. Installation cancelled.';
 end;
 #endif
