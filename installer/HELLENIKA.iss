@@ -37,7 +37,7 @@ RestartApplications=no
 SetupIconFile=..\Hellenika.Desktop.Wpf\Resources\Hellenika.ico
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
-Name: "greek"; MessagesFile: "compiler:Languages\Greek.isl"
+Name: "greek"; MessagesFile: "languages\Greek.isl"
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 [Files]
