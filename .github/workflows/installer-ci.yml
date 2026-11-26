@@ -74,7 +74,10 @@ jobs:
         run: |
           $csc="$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe"
           if (!(Test-Path $csc)) { throw 'Windows .NET Framework C# compiler not found' }
-          & $csc /nologo /target:winexe /optimize+ /r:System.Windows.Forms.dll /win32icon:Hellenika.Desktop.Wpf/Resources/Hellenika.ico /out:external-setup/Bootstrap.exe installer/Bootstrap.cs
+          $icon=Join-Path $pwd 'Hellenika.Desktop.Wpf\Resources\Hellenika.ico'
+          $out=Join-Path $pwd 'external-setup\Bootstrap.exe'
+          $source=Join-Path $pwd 'installer\Bootstrap.cs'
+          & $csc /nologo /target:winexe /optimize+ /r:System.Windows.Forms.dll "/win32icon:$icon" "/out:$out" $source
           if ($LASTEXITCODE -ne 0) { throw 'Installer bootstrap failed' }
           python tools/pack_setup.py --bootstrap external-setup/Bootstrap.exe --setup ci-fixture/HELLENIKA-CI-Setup.exe --corpus ci-fixture/Data/hellenika-content.zip --manuscript ci-fixture/Data/Manuscripts-Volume-A.pdf --output fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe
           if ($LASTEXITCODE -ne 0) { throw 'Wrapper packing failed' }
