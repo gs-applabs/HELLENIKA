@@ -1,4 +1,4 @@
-# HELLENIKA — ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ · 1.0.5 BETA
+# HELLENIKA — ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ · 1.1.0 BETA
 
 [![Windows CI](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml/badge.svg)](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml)
 
@@ -22,28 +22,28 @@
 | Εξαγωγή | TXT, HTML, EPUB, DOCX, εκτύπωση/PDF μέσω Windows |
 | Χειρόγραφα | Ενσωματωμένο PDF χειρογράφων (η διάκριση των τόμων απαιτεί τελική επαλήθευση) |
 
-### Κατάσταση περιεχομένου (25 Νοεμβρίου 2026)
+### Κατάσταση περιεχομένου (26 Νοεμβρίου 2026)
 Τα στοιχεία αφορούν το ελεγμένο offline πακέτο, όχι το συνθετικό CI fixture.
 | | Σύνολο | Πλήρη |
 |---|---:|---:|
 | Έργα | 4.067 | — |
 | Συγγραφείς | 1.362 | — |
-| Νέα ελληνικά | 4.067 | 1.353 |
-| Αγγλικά | 4.067 | 1.182 |
-| Αριστοτέλης ανά γλώσσα | 5.754 ενότητες | 2.952 |
+| Νέα ελληνικά | 4.067 | 1.354 |
+| Αγγλικά | 4.067 | 1.183 |
+| Αριστοτέλης ανά γλώσσα | 5.754 ενότητες | 3.099 |
 Οι μεταφράσεις που χρειάζονται φιλολογική επιμέλεια δεν παρουσιάζονται ως οριστικές.
 
 ### Εγκατάσταση
-Windows x64 και .NET 11 Desktop Runtime. Η έκδοση beta δεν έχει ακόμη πιστοποιηθεί με πραγματικό corpus στο νέο repository. Μην χρησιμοποιείτε τα CI fixtures ως πλήρη βιβλιοθήκη. Το αποθετήριο είναι αρχικά ιδιωτικό. Βλ. [οδηγό build](docs/BUILD-EL.md).
+Windows x64. Ο στόχος του νέου installer είναι αυτοτελές .NET 11 runtime. Η έκδοση beta δεν έχει ακόμη πιστοποιηθεί με πραγματικό corpus στο νέο repository. Μην χρησιμοποιείτε τα CI fixtures ως πλήρη βιβλιοθήκη. Το αποθετήριο είναι αρχικά ιδιωτικό. Βλ. [οδηγό build](docs/BUILD-1.1.0-EL.md).
 
 ### Απόρρητο
 Η ανάγνωση, η αναζήτηση και οι τοπικές εξαγωγές δεν χρειάζονται δίκτυο. Δεν προϋποτίθεται εξωτερικό API μετάφρασης.
 
 ## English
-The Windows WPF application provides an offline catalogue, parallel Greek/English reading where translations exist, local annotations, collections, cover art, book layout and local exports. The audited corpus contains 4,067 works by 1,362 authors. Translation coverage is incomplete; draft status is preserved. A5 export and all Windows functionality remain subject to beta acceptance testing with real content. Install the x64 .NET 11 Desktop Runtime and follow the [build guide](docs/BUILD-EL.md).
+The Windows WPF application provides an offline catalogue, parallel Greek/English reading where translations exist, local annotations, collections, cover art, book layout and local exports. The audited corpus contains 4,067 works by 1,362 authors. Translation coverage is incomplete; draft status is preserved. A5 export and all Windows functionality remain subject to beta acceptance testing with real content. Follow the [1.1.0 build guide](docs/BUILD-1.1.0-EL.md).
 
 ## Τεκμηρίωση
-- [Build και offline δεδομένα](docs/BUILD-EL.md)
+- [Build και offline δεδομένα](docs/BUILD-1.1.0-EL.md)
 - [Εκδοτικές προδιαγραφές](docs/HELLENIKA-BOOK-EDITORIAL-CONTRACT-EL.md)
 - [Οδηγός χρήσης](docs/USER-GUIDE-EL.md)
 - [Ιστορικό](CHANGELOG.md)

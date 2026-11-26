@@ -2,7 +2,7 @@ name: Export standalone source snapshot
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/source-snapshot.yml']
+    paths: ['.github/workflows/source-snapshot.yml', 'Hellenika.Desktop.Wpf/**', 'installer/**', 'docs/**', 'Build-Windows.ps1']
   workflow_dispatch:
 permissions:
   contents: read
