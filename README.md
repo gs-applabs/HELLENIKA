@@ -79,3 +79,9 @@ The Windows WPF application provides an offline catalogue, parallel Greek/Englis
 - [Ιστότοπος](https://elliniki-grammateia.mistywillow16.chatgpt.site)
 
 Προέλευση κώδικα: [Opsis.UI b9b36fd](https://github.com/gs-applabs/Opsis.UI/commit/b9b36fd4844cf92e21472ec3e0d6bff4ade5062e). Το κοινό OpsisUI διατηρείται ως ανεξάρτητο έργο. Η ενσωματωμένη WPF παλέτα προέρχεται από 0.6.0· δεν δηλώνεται ως πιστοποιημένη 0.6.1.
+
+
+## Current screenshot gallery / Νέα στιγμιότυπα
+
+[Browse application screenshots / Προβολή στιγμιοτύπων](docs/product-snapshots/README.md)
+
