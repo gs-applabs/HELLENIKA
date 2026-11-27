@@ -6,6 +6,9 @@ using Hellenika.Desktop.Wpf.Services;
 namespace Hellenika.Desktop.Wpf;
 public partial class App : Application
 {
+    private SingleInstance? _instance;
+    private bool _interactive; // smoke and verification runs must never wait on a dialog
+    private bool _reporting;
     private static void UiTrace(string stage)
     {
         try {File.AppendAllText(Path.Combine(Path.GetTempPath(), "Hellenika-WPF-ui-trace.txt"), stage+Environment.NewLine);} catch{}
@@ -13,10 +16,33 @@ public partial class App : Application
     public App()
     {
         AppDomain.CurrentDomain.UnhandledException += (_,e)=>UiTrace("UNHANDLED: "+e.ExceptionObject);
-        DispatcherUnhandledException += (_,e)=>{UiTrace("DISPATCHER: "+e.Exception);};
+        DispatcherUnhandledException += (_,e)=>
+        {
+            UiTrace("DISPATCHER: "+e.Exception);
+            if(!_interactive){SaveReader();return;}
+            e.Handled=true;
+            if(_reporting)return;
+            Fail(false,e.Exception);
+        };
+        SessionEnding += (_,_)=>SaveReader();
+    }
+    /// <summary>Saves what it can, tells the reader what happened and closes.</summary>
+    private void Fail(bool starting,Exception error)
+    {
+        _reporting=true;
+        SaveReader();
+        bool logged=FailureReport.Log(starting?"startup":"unhandled",error);
+        MessageBox.Show(FailureReport.Message(starting,error,logged),"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);
+        Shutdown(1);
+    }
+    private void SaveReader()
+    {
+        try {(MainWindow as MainWindow)?.SaveNow();}
+        catch(Exception ex){UiTrace("SAVE: "+ex);}
     }
     protected override void OnExit(ExitEventArgs e)
     {
+        _instance?.Dispose();
         ProfilePaths.CleanTestProfile();
         base.OnExit(e);
     }
@@ -316,8 +342,11 @@ public partial class App : Application
                     try
                     {
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
+                        var readerHeight=main.ReaderHeightAtMinimumSize();
+                        if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
+                        UiTrace($"reader height at minimum size: {readerHeight:0}");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
-                            $"WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
+                            $"ReaderHeight={readerHeight:0};WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
                         main.Close();
                         UiTrace("window closed");
                         Shutdown(0);
@@ -338,9 +367,22 @@ public partial class App : Application
             }
             return;
         }
+        _instance=new SingleInstance();
+        if(!_instance.IsFirst)
+        {
+            if(!SingleInstance.ActivateRunning())
+                MessageBox.Show("Η Ελληνική Γραμματεία είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
+            Shutdown(0);
+            return;
+        }
         base.OnStartup(e);
-        var window=new MainWindow();
-        MainWindow=window;
-        window.Show();
+        _interactive=true;
+        try
+        {
+            var window=new MainWindow();
+            MainWindow=window;
+            window.Show();
+        }
+        catch(Exception ex){Fail(true,ex);}
     }
 }

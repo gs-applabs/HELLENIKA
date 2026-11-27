@@ -15,6 +15,9 @@ public sealed class WorkRecord
     public int GreekTotal { get; init; }
     public int EnglishTranslated { get; init; }
     public int EnglishTotal { get; init; }
+    private string? _searchKey;
+    /// <summary>Everything the library search looks at, folded once per work.</summary>
+    public string SearchKey => _searchKey ??= GreekAlphabet.Key($"{Title} {EnglishTitle} {AuthorName} {Genre}");
     public string DisplayTitle => GreekTypography.UpperTitle(Title);
     public string DisplayAuthor => GreekTypography.UpperTitle(AuthorName);
     public string CoverageText => $"EL {(GreekTotal>0?$"{GreekTranslated}/{GreekTotal}":"—")} · EN {(EnglishTotal>0?$"{EnglishTranslated}/{EnglishTotal}":"—")}";
@@ -45,10 +48,40 @@ public sealed class ReadingSection
     public string English { get; init; } = "";
     public string EnglishSource { get; init; } = "";
     public string Explanation { get; init; } = "";
+    /// <summary>The corpus marks these translations as not yet philologically reviewed.</summary>
+    public bool ModernDraft { get; init; }
+    public bool EnglishDraft { get; init; }
+    public const string ModernDraftNotice = "[Πρόχειρη μετάφραση · χωρίς φιλολογικό έλεγχο]";
+    public const string EnglishDraftNotice = "[Draft translation · not philologically reviewed]";
+    /// <summary>Text for exports and print: a draft always carries its notice with it.</summary>
+    public string ModernForEdition => ModernDraft && !string.IsNullOrWhiteSpace(Modern) ? ModernDraftNotice + "\n" + Modern : Modern;
+    public string EnglishForEdition => EnglishDraft && !string.IsNullOrWhiteSpace(English) ? EnglishDraftNotice + "\n" + English : English;
+}
+/// <summary>Where a text of the edition comes from and under which licence, as recorded in the corpus.</summary>
+public sealed record SourceCredit(string Language, string Role, string Label, string License, string Url, string LicenseUrl, string Credit)
+{
+    public string Text => string.Join("\n", new[] {
+        Role + (Label.Length > 0 ? ": " + Label : ""),
+        Credit,
+        License.Length > 0 ? "Άδεια: " + License : "",
+        LicenseUrl,
+        Url.Length > 0 ? "Πηγή: " + Url : ""
+    }.Where(line => !string.IsNullOrWhiteSpace(line)));
 }
 public sealed class BookDetail
 {
     public IReadOnlyList<ReadingSection> Sections { get; init; } = [];
     public IReadOnlyList<string> BackcoverParagraphs { get; init; } = [];
     public string EditorialNote { get; init; } = "";
+    public IReadOnlyList<SourceCredit> Sources { get; init; } = [];
+    public const string SourcesHeading = "ΠΗΓΕΣ ΚΑΙ ΑΔΕΙΕΣ";
+    /// <summary>The credits an edition in this reading mode must carry: the original and every translation it prints.</summary>
+    public IReadOnlyList<SourceCredit> SourcesFor(string mode)
+    {
+        bool english = mode.Contains("English", StringComparison.Ordinal);
+        bool modern = mode.Contains("Νέα ελληνικά", StringComparison.Ordinal) || (mode.StartsWith("Παράλληλα", StringComparison.Ordinal) && !english);
+        // The original is always credited: translations are made from it.
+        return Sources.Where(s => s.Language == "grc" || (s.Language == "en" && english) || (s.Language == "el" && modern)).ToArray();
+    }
+    public string SourcesText(string mode) => string.Join("\n\n", SourcesFor(mode).Select(s => s.Text));
 }

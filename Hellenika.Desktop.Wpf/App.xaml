@@ -6,6 +6,7 @@
   <ResourceDictionary>
    <ResourceDictionary.MergedDictionaries>
     <ResourceDictionary Source="Resources/OpsisUI.xaml"/>
+    <ResourceDictionary Source="Resources/OpsisControls.xaml"/>
    </ResourceDictionary.MergedDictionaries>
   <SolidColorBrush x:Key="ShellBrush" Color="#F5F2EB"/>
   <SolidColorBrush x:Key="PanelBrush" Color="#E9E4D9"/>
@@ -18,6 +19,10 @@
   <SolidColorBrush x:Key="StrokeBrush" Color="#CFC3A8"/>
   <SolidColorBrush x:Key="BrandBrush" Color="#263A40"/>
   <SolidColorBrush x:Key="GoldBrush" Color="#C6AD81"/>
+  <SolidColorBrush x:Key="AccentFillBrush" Color="#806239"/>
+  <SolidColorBrush x:Key="OnAccentBrush" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="HoverBrush" Color="#EEEFEF"/>
+  <SolidColorBrush x:Key="SelectionBrush" Color="#EBE6DF"/>
   <BooleanToVisibilityConverter x:Key="BoolVis"/>
   <Style TargetType="Button" BasedOn="{StaticResource OpsisPrimaryButtonStyle}">
    <Setter Property="Background" Value="{DynamicResource PanelAltBrush}"/>
@@ -28,8 +33,23 @@
    <Setter Property="Margin" Value="3"/>
    <Setter Property="MinHeight" Value="34"/>
    <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template" Value="{StaticResource OpsisButtonTemplate}"/>
   </Style>
-  <Style TargetType="TextBox">
+  <!-- The one main action of an area. -->
+  <Style x:Key="MainActionButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Background" Value="{DynamicResource AccentFillBrush}"/>
+   <Setter Property="Foreground" Value="{DynamicResource OnAccentBrush}"/>
+   <Setter Property="BorderBrush" Value="{DynamicResource AccentFillBrush}"/>
+   <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <!-- Side navigation: quiet until pointed at. -->
+  <Style x:Key="NavigationButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Background" Value="Transparent"/>
+   <Setter Property="BorderBrush" Value="Transparent"/>
+   <Setter Property="HorizontalContentAlignment" Value="Left"/>
+   <Setter Property="Margin" Value="0,1"/>
+  </Style>
+  <Style TargetType="TextBox" BasedOn="{StaticResource OpsisTextBoxBase}">
    <Setter Property="Background" Value="{DynamicResource PanelAltBrush}"/>
    <Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
    <Setter Property="BorderBrush" Value="{DynamicResource StrokeBrush}"/>
@@ -43,6 +63,7 @@
    <Setter Property="Padding" Value="0"/>
    <Setter Property="Background" Value="Transparent"/>
    <Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
+   <Setter Property="Template" Value="{StaticResource OpsisListItemTemplate}"/>
   </Style>
    </ResourceDictionary>
  </Application.Resources>

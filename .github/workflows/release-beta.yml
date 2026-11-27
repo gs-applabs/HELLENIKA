@@ -1,24 +1,29 @@
 name: Hellenika 1.1.0 BETA release
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/release-beta.yml']
   workflow_dispatch:
     inputs:
       build_full:
         description: 'Build from verified full offline data asset'
         type: boolean
         default: false
+      publish:
+        description: 'Make the release public after every check passes (otherwise it stays a draft)'
+        type: boolean
+        default: false
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: hellenika-110-beta-release
   cancel-in-progress: false
 jobs:
   draft:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
       - name: Create beta draft
         env:
           GH_TOKEN: ${{ github.token }}
@@ -27,15 +32,19 @@ jobs:
             gh release create v1.1.0-beta --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HELLENIKA 1.1.0 BETA" --draft --prerelease --notes-file docs/RELEASE-1.1.0-BETA.md
           fi
   full:
-    if: github.event_name == 'workflow_dispatch' && inputs.build_full
+    if: inputs.build_full
     needs: draft
     runs-on: windows-latest
+    permissions:
+      contents: write
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
         with:
           dotnet-version: '11.0.x'
       - name: Import manifest-pinned data asset
@@ -50,7 +59,7 @@ jobs:
         run: |
           $iscc=@('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
           if (!$iscc) {
-            choco install innosetup -y --no-progress
+            choco install innosetup --version=6.7.1 -y --no-progress
             if ($LASTEXITCODE -ne 0) { throw 'Inno Setup install failed' }
           }
           ./Build-Windows.ps1
@@ -67,10 +76,17 @@ jobs:
           }
           $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Production uninstall failed' }
-      - name: Publish verified beta
+      - name: Attach the verified installer
         shell: pwsh
+        env:
+          PUBLISH: ${{ inputs.publish }}
         run: |
+          $draft = gh release view v1.1.0-beta --repo $env:GITHUB_REPOSITORY --json isDraft --jq .isDraft
+          if ($LASTEXITCODE -ne 0) { throw 'Release not found' }
+          if ($draft -ne 'true' -and $env:PUBLISH -ne 'true') { throw 'The release is already public. Tick "publish" to replace its files.' }
           gh release upload v1.1.0-beta dist/HELLENIKA-1.1.0-BETA-Setup.exe dist/HELLENIKA-1.1.0-BETA-Setup.exe.sha256 --repo $env:GITHUB_REPOSITORY --clobber
           if ($LASTEXITCODE -ne 0) { throw 'Release upload failed' }
-          gh release edit v1.1.0-beta --repo $env:GITHUB_REPOSITORY --draft=false --prerelease=true
-          if ($LASTEXITCODE -ne 0) { throw 'Release publication failed' }
+          if ($env:PUBLISH -eq 'true') {
+            gh release edit v1.1.0-beta --repo $env:GITHUB_REPOSITORY --draft=false --prerelease=true
+            if ($LASTEXITCODE -ne 0) { throw 'Release publication failed' }
+          }

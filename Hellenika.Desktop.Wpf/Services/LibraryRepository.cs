@@ -144,8 +144,11 @@ public sealed class LibraryRepository : IDisposable
         using var doc=ReadJson("editions/"+work.Bundle+".json");var root=doc.RootElement;
         var greek=new Dictionary<string,string>();var english=new Dictionary<string,string>();
         var englishSources=new Dictionary<string,string>();
+        var greekDrafts=new HashSet<string>();var englishDrafts=new HashSet<string>();
         if(root.TryGetProperty("directGreek",out var direct) && direct.TryGetProperty("sections",out var elSections))
         {
+            foreach(var p in elSections.EnumerateObject())
+                if(p.Value.ValueKind==JsonValueKind.Array&&p.Value.EnumerateArray().Any(IsDraft))greekDrafts.Add(p.Name);
             foreach(var p in elSections.EnumerateObject())
                 greek[p.Name]=p.Value.ValueKind==JsonValueKind.Array?string.Join("\n\n",p.Value.EnumerateArray().Select(x=>GetString(x,"text")??"")):"";
         }
@@ -156,6 +159,7 @@ public sealed class LibraryRepository : IDisposable
                 var key=GetString(row,"ref")??"";
                 english[key]=GetString(row,"en")??"";
                 englishSources[key]=GetString(row,"source")??"";
+                if(IsDraft(row))englishDrafts.Add(key);
             }
         }
         var sections=new List<ReadingSection>();
@@ -168,11 +172,34 @@ public sealed class LibraryRepository : IDisposable
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=NoteText(sec)
+                Explanation=NoteText(sec),
+                ModernDraft=greekDrafts.Contains(reference),
+                EnglishDraft=englishDrafts.Contains(reference)
             });
         }
         var editorial=root.TryGetProperty("editorialNote",out var notes)?GetString(notes,"el")??"":"";
-        return new BookDetail { Sections=sections, BackcoverParagraphs=_backcovers.GetValueOrDefault(work.Id)??[], EditorialNote=editorial };
+        return new BookDetail { Sections=sections, BackcoverParagraphs=_backcovers.GetValueOrDefault(work.Id)??[], EditorialNote=editorial, Sources=Credits(root) };
+    }
+    private static bool IsDraft(JsonElement row)=>
+        GetString(row,"status")?.Contains("DRAFT",StringComparison.OrdinalIgnoreCase)==true||
+        (row.ValueKind==JsonValueKind.Object&&row.TryGetProperty("requires_philological_review",out var review)&&review.ValueKind==JsonValueKind.True);
+    private static List<SourceCredit> Credits(JsonElement root)
+    {
+        var list=new List<SourceCredit>();
+        void Add(string language,string role,JsonElement entry)
+        {
+            if(entry.ValueKind!=JsonValueKind.Object)return;
+            string Value(string name)=>GetString(entry,name)??"";
+            var credit=new SourceCredit(language,role,Value("label"),Value("license"),Value("url"),Value("licenseUrl"),Value("credit"));
+            if((credit.Label+credit.License+credit.Url+credit.Credit).Length>0)list.Add(credit);
+        }
+        if(root.TryGetProperty("original",out var original))Add("grc","Αρχαίο κείμενο",original);
+        if(root.TryGetProperty("translations",out var translations)&&translations.ValueKind==JsonValueKind.Object)
+        {
+            if(translations.TryGetProperty("el",out var modern))Add("el","Νεοελληνική απόδοση",modern);
+            if(translations.TryGetProperty("en",out var english))Add("en","English translation",english);
+        }
+        return list;
     }
     private static string NoteText(JsonElement section)
     {

@@ -1,14 +1,26 @@
 using System.IO;
+using System.Runtime.InteropServices;
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Interop;
 using System.Windows.Media;
 namespace Hellenika.Desktop.Wpf.Services;
-public enum ThemeMode { Dark=0, Light=1, Parchment=2 }
+/// <summary>The stored numbers of the first three themes never change; the rest are the named Opsis.UI palettes.</summary>
+public enum ThemeMode { Dark=0, Light=1, Parchment=2, Midnight=3, Forest=4, Dawn=5, Contrast=6 }
+/// <summary>The brushes of one theme. AccentFill is the palette accent; Accent is that colour made readable as text.</summary>
+public sealed record ThemePalette(bool IsDark,Color Shell,Color Panel,Color PanelAlt,Color Reader,Color ReaderText,
+    Color Foreground,Color Muted,Color Accent,Color Stroke,Color AccentFill,Color OnAccent,Color Hover,Color Selection);
 public static class ThemeManager
 {
     private static readonly string PreferencesPath=Path.Combine(ProfilePaths.Root,"settings.json");
     public static ThemeMode Current {get;private set;}=ThemeMode.Parchment;
-    public static string Label=>Current switch{ThemeMode.Dark=>"☾  Σκοτεινό",ThemeMode.Light=>"☼  Φωτεινό",_=>"▤  Σεπίια"};
+    public static bool IsDark {get;private set;}
+    public static string NameOf(ThemeMode mode)=>mode switch
+    {
+        ThemeMode.Dark=>"Σκοτεινό",ThemeMode.Light=>"Φωτεινό",ThemeMode.Midnight=>"Μεσάνυχτα",ThemeMode.Forest=>"Δάσος",
+        ThemeMode.Dawn=>"Αυγή",ThemeMode.Contrast=>"Υψηλή αντίθεση",_=>"Περγαμηνή"
+    };
+    public static string Label=>"◐  "+NameOf(Current)+" ▾";
     public static ThemeMode Load()
     {
         try {if(File.Exists(PreferencesPath))
@@ -16,23 +28,57 @@ public static class ThemeManager
             using var json=JsonDocument.Parse(File.ReadAllText(PreferencesPath));
             int mode=json.RootElement.GetProperty("theme").GetInt32();return Enum.IsDefined(typeof(ThemeMode),mode)?(ThemeMode)mode:ThemeMode.Parchment;
         }}catch{ /* Corrupt preferences should not prevent reading offline books. */ }
-        return ThemeMode.Parchment;
+        return SystemParameters.HighContrast?ThemeMode.Contrast:ThemeMode.Parchment;
     }
-    public static void Cycle()=>Apply((ThemeMode)(((int)Current+1)%3));
+    public static ThemePalette Palette(ThemeMode mode)=>mode switch
+    {
+        // Opsis.UI 0.6.0 palettes: background, surface, border, text, muted text, accent.
+        ThemeMode.Dark=>Opsis(true,"#18181C","#24242A","#3E3E48","#EBEBF0","#A0A0AC","#00BCD4"),
+        ThemeMode.Light=>Opsis(false,"#F3F3F7","#FFFFFF","#D6D6DE","#1C1C20","#60606C","#00BCD4"),
+        ThemeMode.Midnight=>Opsis(true,"#0B1020","#161F3A","#2D3A60","#E8EEFF","#7886AA","#6EA8FF"),
+        ThemeMode.Forest=>Opsis(true,"#0D1410","#18261E","#30483A","#E8F5EC","#7A9484","#48D68C"),
+        ThemeMode.Dawn=>Opsis(false,"#FBF6F0","#F5ECE2","#E0D0BE","#2C2018","#927C6A","#D66028"),
+        ThemeMode.Contrast=>Opsis(true,"#000000","#0E0E0E","#FFFFFF","#FFFFFF","#C8C8C8","#FFDD00"),
+        // HELLENIKA's own parchment, the default.
+        _=>Build(false,C("#F5F2EB"),C("#E9E4D9"),C("#FFFFFF"),C("#F2E8D1"),C("#514330"),C("#263A40"),C("#625B50"),C("#806239"),C("#CFC3A8"))
+    };
+    private static ThemePalette Opsis(bool dark,string background,string surface,string border,string text,string muted,string accent)
+        =>Build(dark,C(background),C(surface),Blend(C(surface),C(text),0.04),C(background),C(text),C(text),C(muted),C(accent),C(border));
+    private static ThemePalette Build(bool dark,Color shell,Color panel,Color alt,Color reader,Color readerText,Color text,Color muted,Color accent,Color stroke)
+    {
+        var selection=Blend(alt,accent,0.16);var hover=Blend(alt,text,0.08);
+        Color[] under=[shell,panel,alt,reader,hover,selection];
+        var onAccent=Contrast(accent,Colors.White)>=Contrast(accent,Colors.Black)?Colors.White:Colors.Black;
+        return new(dark,shell,panel,alt,reader,readerText,text,Readable(muted,under,dark),Readable(accent,under,dark),stroke,accent,onAccent,hover,selection);
+    }
+    private static Color C(string hex)=>(Color)ColorConverter.ConvertFromString(hex);
+    private static Color Blend(Color from,Color to,double amount)=>Color.FromRgb(
+        (byte)Math.Round(from.R+(to.R-from.R)*amount),(byte)Math.Round(from.G+(to.G-from.G)*amount),(byte)Math.Round(from.B+(to.B-from.B)*amount));
+    public static double Contrast(Color a,Color b)
+    {
+        static double Channel(byte v){var s=v/255.0;return s<=0.04045?s/12.92:Math.Pow((s+0.055)/1.055,2.4);}
+        static double Luminance(Color c)=>0.2126*Channel(c.R)+0.7152*Channel(c.G)+0.0722*Channel(c.B);
+        double first=Luminance(a),second=Luminance(b);
+        return (Math.Max(first,second)+0.05)/(Math.Min(first,second)+0.05);
+    }
+    // Moves a text colour towards white or black until it reads (4.5:1) on every surface it is used on.
+    private static Color Readable(Color color,Color[] surfaces,bool dark)
+    {
+        for(int step=0;step<30&&surfaces.Any(s=>Contrast(color,s)<4.5);step++)color=Blend(color,dark?Colors.White:Colors.Black,0.08);
+        return color;
+    }
     public static void Apply(ThemeMode mode)
     {
         Current=mode;
-        var p=mode switch
-        {
-            ThemeMode.Light=>new[]{"#F5F2EB","#FFFFFF","#E9E4D9","#FFFFFF","#263A40","#263A40","#625B50","#806239","#CFC3A8"},
-            ThemeMode.Parchment=>new[]{"#F5F2EB","#E9E4D9","#FFFFFF","#F2E8D1","#514330","#263A40","#625B50","#806239","#CFC3A8"},
-            _=>new[]{"#202327","#292E32","#343A3E","#202327","#D6D7D8","#E9E4D9","#B8B9B8","#C6AD81","#51565A"}
-        };
-        string[] keys=["ShellBrush","PanelBrush","PanelAltBrush","ReaderBrush","ReaderTextBrush","ForegroundBrush","MutedBrush","AccentBrush","StrokeBrush"];
-        for(int i=0;i<keys.Length;i++) Application.Current.Resources[keys[i]]=new SolidColorBrush((Color)ColorConverter.ConvertFromString(p[i]));
-        string[] opsisKeys=["OpsisBackgroundBrush","OpsisSurfaceBrush","OpsisBorderBrush","OpsisTextBrush","OpsisTextMutedBrush","OpsisAccentBrush"];
-        int[] map=[0,1,8,5,6,7];
-        for(int i=0;i<opsisKeys.Length;i++) Application.Current.Resources[opsisKeys[i]]=new SolidColorBrush((Color)ColorConverter.ConvertFromString(p[map[i]]));
+        var p=Palette(mode);IsDark=p.IsDark;
+        void Set(string key,Color color)=>Application.Current.Resources[key]=new SolidColorBrush(color);
+        Set("ShellBrush",p.Shell);Set("PanelBrush",p.Panel);Set("PanelAltBrush",p.PanelAlt);Set("ReaderBrush",p.Reader);
+        Set("ReaderTextBrush",p.ReaderText);Set("ForegroundBrush",p.Foreground);Set("MutedBrush",p.Muted);Set("AccentBrush",p.Accent);
+        Set("StrokeBrush",p.Stroke);Set("AccentFillBrush",p.AccentFill);Set("OnAccentBrush",p.OnAccent);Set("HoverBrush",p.Hover);Set("SelectionBrush",p.Selection);
+        Set("OpsisBackgroundBrush",p.Shell);Set("OpsisSurfaceBrush",p.Panel);Set("OpsisBorderBrush",p.Stroke);
+        Set("OpsisTextBrush",p.Foreground);Set("OpsisTextMutedBrush",p.Muted);Set("OpsisAccentBrush",p.AccentFill);
+        // A find result stays marked while the keyboard is still in the search box.
+        Application.Current.Resources[SystemColors.InactiveSelectionHighlightBrushKey]=new SolidColorBrush(p.AccentFill);
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PreferencesPath)!);
@@ -42,4 +88,13 @@ public static class ThemeManager
         }
         catch { /* Read-only profile: keep the current session's theme. */ }
     }
+    /// <summary>Matches the Windows title bar to the theme (ignored by Windows versions without the setting).</summary>
+    public static void ApplyTitleBar(Window window)
+    {
+        var handle=new WindowInteropHelper(window).Handle;
+        if(handle==IntPtr.Zero)return;
+        int dark=IsDark?1:0;
+        _=DwmSetWindowAttribute(handle,20,ref dark,sizeof(int));
+    }
+    [DllImport("dwmapi.dll")] private static extern int DwmSetWindowAttribute(IntPtr window,int attribute,ref int value,int size);
 }

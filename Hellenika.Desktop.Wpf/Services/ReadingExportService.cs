@@ -12,11 +12,19 @@ public static class ReadingExportService
 {
     private static bool IsParallel(string mode)=>mode.StartsWith("Παράλληλα",StringComparison.Ordinal);
     private static bool IsParallelEnglish(string mode)=>mode.Contains("English",StringComparison.Ordinal);
-    private static string Target(ReadingSection s,string mode)=>IsParallelEnglish(mode)?s.English:s.Modern;
+    private static string Target(ReadingSection s,string mode)=>IsParallelEnglish(mode)?s.EnglishForEdition:s.ModernForEdition;
+    /// <summary>The languages of the book text in this mode; the first is the main one.</summary>
+    private static string[] Languages(string mode)=>mode switch
+    {
+        "Νέα ελληνικά"=>["el"],"English"=>["en"],
+        _ when IsParallel(mode)=>["grc",IsParallelEnglish(mode)?"en":"el"],
+        _=>["grc"]
+    };
+    private static string LangAttributes(string language)=>$" lang='{language}' xml:lang='{language}'";
     private static string Selected(ReadingSection s,string mode)=>mode switch
     {
-        "Νέα ελληνικά"=>s.Modern,
-        "English"=>s.English,
+        "Νέα ελληνικά"=>s.ModernForEdition,
+        "English"=>s.EnglishForEdition,
         _ when IsParallel(mode)=>!string.IsNullOrWhiteSpace(s.Ancient)&&!string.IsNullOrWhiteSpace(Target(s,mode))
           ?"Αρχαίο πρωτότυπο:\n"+s.Ancient+"\n\n"+(IsParallelEnglish(mode)?"English translation:\n":"Νεοελληνική απόδοση:\n")+Target(s,mode):"",
         _=>s.Ancient
@@ -68,12 +76,20 @@ public static class ReadingExportService
             if(!string.IsNullOrWhiteSpace(section.Explanation))
                 sb.AppendLine("ΣΗΜΕΙΩΣΕΙΣ · ΕΠΕΞΗΓΗΣΕΙΣ").AppendLine(section.Explanation).AppendLine();
         }
+        if(detail.SourcesFor(mode).Count>0)sb.AppendLine(BookDetail.SourcesHeading).AppendLine().AppendLine(detail.SourcesText(mode)).AppendLine();
         sb.AppendLine("ΟΠΙΣΘΟΦΥΛΛΟ").AppendLine();
         foreach(var paragraph in detail.BackcoverParagraphs.Take(2))sb.AppendLine(paragraph).AppendLine();
         if(detail.BackcoverParagraphs.Count<2)sb.AppendLine("Εκκρεμεί η τεκμηριωμένη σύνοψη δύο παραγράφων.");
         File.WriteAllText(path,sb.ToString(),new UTF8Encoding(true));
     }
     private static string H(string text)=>WebUtility.HtmlEncode(text);
+    // Only whole https lines become links; everything else stays encoded text.
+    private static string Linked(string text)=>string.Join("<br/>",text.Replace("\r\n","\n").Split('\n').Select(line=>
+    {
+        int at=line.IndexOf("https://",StringComparison.Ordinal);
+        if(at<0||!Uri.TryCreate(line[at..].Trim(),UriKind.Absolute,out var uri)||line[at..].Trim().Contains(' '))return H(line);
+        return H(line[..at])+"<a href='"+H(uri.AbsoluteUri).Replace("'","&#39;")+"'>"+H(line[at..].Trim())+"</a>";
+    }));
     private static string ContentsHtml(BookDetail detail,string mode)
     {
         var sb=new StringBuilder("<nav id='toc' aria-label='Περιεχόμενα'><h2>ΠΕΡΙΕΧΟΜΕΝΑ</h2><ol>");
@@ -98,22 +114,30 @@ public static class ReadingExportService
               .Append(H(ChapterLabel(sec,index))).Append("</h2>");
             if(IsParallel(mode))
             {
-                sb.Append("<section class='verso' lang='grc'><h3>Αρχαίο πρωτότυπο · αριστερή σελίδα</h3><p>")
+                sb.Append("<section class='verso'").Append(LangAttributes("grc")).Append("><h3>Αρχαίο πρωτότυπο · αριστερή σελίδα</h3><p>")
                   .Append(H(sec.Ancient).Replace("\r\n","\n").Replace("\n","<br/>"))
-                  .Append("</p></section><section class='recto' lang='")
-                  .Append(IsParallelEnglish(mode)?"en":"el")
-                  .Append("'><h3>").Append(IsParallelEnglish(mode)?"English translation":"Νεοελληνική απόδοση")
+                  .Append("</p></section><section class='recto'")
+                  .Append(LangAttributes(IsParallelEnglish(mode)?"en":"el"))
+                  .Append("><h3>").Append(IsParallelEnglish(mode)?"English translation":"Νεοελληνική απόδοση")
                   .Append(" · δεξιά σελίδα</h3><p>")
                   .Append(H(Target(sec,mode)).Replace("\r\n","\n").Replace("\n","<br/>"))
                   .Append("</p></section>");
             }
-            else sb.Append("<p>").Append(H(text).Replace("\r\n","\n").Replace("\n","<br/>"))
+            else sb.Append("<p").Append(LangAttributes(Languages(mode)[0])).Append('>')
+                   .Append(H(text).Replace("\r\n","\n").Replace("\n","<br/>"))
                    .Append("</p>");
             if(!string.IsNullOrWhiteSpace(sec.Explanation))
                 sb.Append("<aside class='notes'><h3>Σημειώσεις – επεξηγήσεις</h3><p>")
                   .Append(H(sec.Explanation).Replace("\r\n","\n").Replace("\n","<br/>"))
                   .Append("</p></aside>");
             sb.Append("</article>");
+        }
+        if(detail.SourcesFor(mode).Count>0)
+        {
+            sb.Append("<section class='sources'><h2>").Append(BookDetail.SourcesHeading).Append("</h2>");
+            foreach(var source in detail.SourcesFor(mode))
+                sb.Append("<p>").Append(Linked(source.Text)).Append("</p>");
+            sb.Append("</section>");
         }
         // A printable last page, in the same dark scholarly palette as the WPF backcover.
         sb.Append("<aside class='backcover'><figure class='cover-face'><img src='").Append(H(back)).Append("' alt='Οπισθόφυλλο'/></figure><div class='backcover-text'><h2>").Append(H(GreekTypography.UpperTitle(work.Title))).Append("</h2>");
@@ -124,6 +148,16 @@ public static class ReadingExportService
         sb.Append("</div></aside>");
         return sb.ToString();
     }
+    private static string CssString(string text)
+    {
+        var sb=new StringBuilder("\"");
+        foreach(char c in text)
+        {
+            if(c is '"' or '\\' or '<' or '>'||char.IsControl(c))sb.Append('\\').Append(((int)c).ToString("x")).Append(' ');
+            else sb.Append(c);
+        }
+        return sb.Append('"').ToString();
+    }
     private static void SaveHtml(WorkRecord work,BookDetail detail,string mode,string path)
     {
         string front="data:image/png;base64,"+Convert.ToBase64String(CoverArtworkExport.Front(work));
@@ -133,9 +167,9 @@ public static class ReadingExportService
             "*{box-sizing:border-box}body{font:10.6pt/1.42 Georgia,serif;max-width:148mm;margin:0 auto;padding:15mm;background:#fdfaf1;color:#253044}"+
             "h1{font-size:17pt;color:#744e22;text-align:center}h2{font-size:12pt;border-bottom:.3pt solid #bba67f}h3{font-size:10pt}"+
             ".author{font-size:9pt;letter-spacing:.06em}.cover-face{margin:0;break-after:page}.cover-face img{display:block;width:100%;height:auto;object-fit:contain}.backcover{break-before:page}.backcover-text{font-size:10pt}"+
-            ".notes{font-size:9pt;border-top:.3pt solid #bba67f;margin-top:8mm;break-inside:avoid}.spread{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm}"+
+            ".sources{font-size:9pt;overflow-wrap:anywhere}.notes{font-size:9pt;border-top:.3pt solid #bba67f;margin-top:8mm;break-inside:avoid}.spread{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm}"+
             ".spread>h2,.spread>.notes{grid-column:1/-1}.verso,.recto{min-width:0}#toc{break-after:page}"+
-            "@page{size:148mm 210mm;margin:23mm 14mm 21mm 19mm;@top-center{content:\""+H(GreekTypography.UpperTitle(work.AuthorName)+" | "+GreekTypography.UpperTitle(work.Title)).Replace("\"", "")+"\";font:8pt Georgia;color:#334455}@bottom-center{content:counter(page);font:8pt Georgia;color:#334455}}"+
+            "@page{size:148mm 210mm;margin:23mm 14mm 21mm 19mm;@top-center{content:"+CssString(GreekTypography.UpperTitle(work.AuthorName)+" | "+GreekTypography.UpperTitle(work.Title))+";font:8pt Georgia;color:#334455}@bottom-center{content:counter(page);font:8pt Georgia;color:#334455}}"+
             "@page:left{margin-left:14mm;margin-right:19mm}"+
             "@page:right{margin-left:19mm;margin-right:14mm}"+
             "@media print{body{max-width:none;padding:0;background:white}"+
@@ -172,9 +206,20 @@ public static class ReadingExportService
         var nav="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' xmlns:epub='http://www.idpf.org/2007/ops'><head><title>Περιεχόμενα</title></head><body><nav epub:type='toc' id='toc'><h1>Περιεχόμενα</h1><ol>"+links+"</ol></nav></body></html>";
         Entry(zip,"OEBPS/nav.xhtml",nav);
         var id=Guid.NewGuid().ToString("N");
-        var opf="<?xml version='1.0' encoding='UTF-8'?><package xmlns='http://www.idpf.org/2007/opf' version='3.0' unique-identifier='bookid'><metadata xmlns:dc='http://purl.org/dc/elements/1.1/'><dc:identifier id='bookid'>urn:uuid:"+id+"</dc:identifier><dc:title>"+H(work.Title)+"</dc:title><dc:creator>"+H(work.AuthorName)+"</dc:creator><dc:language>"+(mode=="English"?"en":"el")+"</dc:language><meta property='dcterms:modified'>"+DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ")+"</meta></metadata><manifest><item id='cover' href='cover.png' media-type='image/png' properties='cover-image'/><item id='backcover' href='backcover.png' media-type='image/png'/><item id='text' href='book.xhtml' media-type='application/xhtml+xml'/><item id='nav' href='nav.xhtml' media-type='application/xhtml+xml' properties='nav'/></manifest><spine><itemref idref='text'/></spine></package>";
+        var opf="<?xml version='1.0' encoding='UTF-8'?><package xmlns='http://www.idpf.org/2007/opf' version='3.0' unique-identifier='bookid'><metadata xmlns:dc='http://purl.org/dc/elements/1.1/'><dc:identifier id='bookid'>urn:uuid:"+id+"</dc:identifier><dc:title>"+H(work.Title)+"</dc:title><dc:creator>"+H(work.AuthorName)+"</dc:creator>"+string.Concat(Languages(mode).Select(l=>"<dc:language>"+l+"</dc:language>"))+"<meta property='dcterms:modified'>"+DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ")+"</meta></metadata><manifest><item id='cover' href='cover.png' media-type='image/png' properties='cover-image'/><item id='backcover' href='backcover.png' media-type='image/png'/><item id='text' href='book.xhtml' media-type='application/xhtml+xml'/><item id='nav' href='nav.xhtml' media-type='application/xhtml+xml' properties='nav'/></manifest><spine><itemref idref='text'/></spine></package>";
         Entry(zip,"OEBPS/content.opf",opf);
     }
+    private static XElement HeadingStyle(XNamespace ns,string id,string name,int halfPoints,int? outline)=>
+        new(ns+"style",new XAttribute(ns+"type","paragraph"),new XAttribute(ns+"styleId",id),
+            new XElement(ns+"name",new XAttribute(ns+"val",name)),
+            new XElement(ns+"basedOn",new XAttribute(ns+"val","Normal")),
+            new XElement(ns+"next",new XAttribute(ns+"val","Normal")),
+            new XElement(ns+"qFormat"),
+            new XElement(ns+"pPr",new XElement(ns+"keepNext"),
+              new XElement(ns+"spacing",new XAttribute(ns+"before","200"),new XAttribute(ns+"after","120")),
+              outline is { } level?new XElement(ns+"outlineLvl",new XAttribute(ns+"val",level)):new XElement(ns+"jc",new XAttribute(ns+"val","center"))),
+            new XElement(ns+"rPr",new XElement(ns+"b"),new XElement(ns+"color",new XAttribute(ns+"val","744E22")),
+              new XElement(ns+"sz",new XAttribute(ns+"val",halfPoints))));
     private static void SaveDocx(WorkRecord work,BookDetail detail,string mode,string path)
     {
         // A minimum-valid OOXML Word package (no third-party dependency or online requirement).
@@ -195,7 +240,12 @@ public static class ReadingExportService
           new XElement(ns+"mirrorMargins"),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
         Entry(zip,"word/styles.xml",new XDocument(new XElement(ns+"styles",new XElement(ns+"docDefaults",
           new XElement(ns+"rPrDefault",new XElement(ns+"rPr",new XElement(ns+"rFonts",new XAttribute(ns+"ascii","Georgia"),new XAttribute(ns+"hAnsi","Georgia"),new XAttribute(ns+"cs","Georgia")),new XElement(ns+"sz",new XAttribute(ns+"val","21")))),
-          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","80"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto"))))))).ToString());
+          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","80"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto"))))),
+          new XElement(ns+"style",new XAttribute(ns+"type","paragraph"),new XAttribute(ns+"default","1"),new XAttribute(ns+"styleId","Normal"),
+            new XElement(ns+"name",new XAttribute(ns+"val","Normal")),new XElement(ns+"qFormat")),
+          HeadingStyle(ns,"Title","Title",32,null),
+          HeadingStyle(ns,"Heading1","heading 1",26,0),
+          HeadingStyle(ns,"Heading2","heading 2",22,1))).ToString());
         Entry(zip,"word/header1.xml",new XDocument(new XElement(ns+"hdr",
           new XElement(ns+"p",new XElement(ns+"pPr",new XElement(ns+"jc",new XAttribute(ns+"val","center"))),
            new XElement(ns+"r",new XElement(ns+"t",GreekTypography.UpperTitle(work.AuthorName)+" | "+GreekTypography.UpperTitle(work.Title)))))).ToString());
@@ -203,11 +253,12 @@ public static class ReadingExportService
           new XElement(ns+"p",new XElement(ns+"pPr",new XElement(ns+"jc",new XAttribute(ns+"val","center"))),
            new XElement(ns+"fldSimple",new XAttribute(ns+"instr","PAGE"),
             new XElement(ns+"r",new XElement(ns+"t","1")))))).ToString());
-        XElement paragraph(string t)=>new(ns+"p",new XElement(ns+"r",new XElement(ns+"t",new XAttribute(XNamespace.Xml+"space","preserve"),t)));
-        var body=new XElement(ns+"body",paragraph(GreekTypography.UpperTitle(work.AuthorName)),paragraph(GreekTypography.UpperTitle(work.Title)));
+        XElement? Style(string? id)=>id==null?null:new XElement(ns+"pPr",new XElement(ns+"pStyle",new XAttribute(ns+"val",id)));
+        XElement paragraph(string t,string? style=null)=>new(ns+"p",Style(style),new XElement(ns+"r",new XElement(ns+"t",new XAttribute(XNamespace.Xml+"space","preserve"),t)));
+        var body=new XElement(ns+"body",paragraph(GreekTypography.UpperTitle(work.AuthorName),"Title"),paragraph(GreekTypography.UpperTitle(work.Title),"Title"));
         body.Add(paragraph($"Διαθέσιμες ενότητες: {Entries(detail,mode).Count}/{detail.Sections.Count}"));
-        if(!string.IsNullOrWhiteSpace(detail.EditorialNote)){body.Add(paragraph("ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ"));body.Add(paragraph(detail.EditorialNote));}
-        body.Add(paragraph("ΠΕΡΙΕΧΟΜΕΝΑ"));
+        if(!string.IsNullOrWhiteSpace(detail.EditorialNote)){body.Add(paragraph("ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ","Heading1"));body.Add(paragraph(detail.EditorialNote));}
+        body.Add(paragraph("ΠΕΡΙΕΧΟΜΕΝΑ","Heading1"));
         var contents=Entries(detail,mode);
         foreach(var (index,section,_) in contents)
         {
@@ -227,29 +278,36 @@ public static class ReadingExportService
         {
             var bookmarkId=(index+1).ToString();
             var heading=new XElement(ns+"p",
+                Style("Heading1"),
                 new XElement(ns+"bookmarkStart",new XAttribute(ns+"id",bookmarkId),new XAttribute(ns+"name",$"sec_{index+1:D5}")),
                 new XElement(ns+"r",new XElement(ns+"t",ChapterLabel(section,index))),
                 new XElement(ns+"bookmarkEnd",new XAttribute(ns+"id",bookmarkId)));
             body.Add(heading);
             if(IsParallel(mode))
             {
-                body.Add(paragraph("ΑΡΧΑΙΟ ΚΕΙΜΕΝΟ · ΑΡΙΣΤΕΡΗ ΣΕΛΙΔΑ"));
+                body.Add(paragraph("ΑΡΧΑΙΟ ΚΕΙΜΕΝΟ · ΑΡΙΣΤΕΡΗ ΣΕΛΙΔΑ","Heading2"));
                 foreach(var line in section.Ancient.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
                 body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
-                body.Add(paragraph(IsParallelEnglish(mode)?"ENGLISH · RIGHT PAGE":"ΝΕΑ ΕΛΛΗΝΙΚΑ · ΔΕΞΙΑ ΣΕΛΙΔΑ"));
+                body.Add(paragraph(IsParallelEnglish(mode)?"ENGLISH · RIGHT PAGE":"ΝΕΑ ΕΛΛΗΝΙΚΑ · ΔΕΞΙΑ ΣΕΛΙΔΑ","Heading2"));
                 foreach(var line in Target(section,mode).Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
                 body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
             }
             else foreach(var line in text.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
             if(!string.IsNullOrWhiteSpace(section.Explanation))
             {
-                body.Add(paragraph("ΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ"));
-                body.Add(paragraph(section.Explanation));
+                body.Add(paragraph("ΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ","Heading2"));
+                foreach(var line in section.Explanation.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
             }
         }
         body.Add(new XElement(ns+"p",new XElement(ns+"r",
           new XElement(ns+"br",new XAttribute(ns+"type","page")))));
-        body.Add(paragraph("ΟΠΙΣΘΟΦΥΛΛΟ"));
+        if(detail.SourcesFor(mode).Count>0)
+        {
+            body.Add(paragraph(BookDetail.SourcesHeading,"Heading1"));
+            foreach(var line in detail.SourcesText(mode).Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
+            body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
+        }
+        body.Add(paragraph("ΟΠΙΣΘΟΦΥΛΛΟ","Heading1"));
         if(detail.BackcoverParagraphs.Count>=2)
           foreach(var para in detail.BackcoverParagraphs.Take(2))body.Add(paragraph(para));
         else body.Add(paragraph("Δεν έχει καταχωριστεί τεκμηριωμένη σύνοψη δύο παραγράφων."));

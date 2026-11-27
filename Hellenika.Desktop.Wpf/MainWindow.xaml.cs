@@ -18,6 +18,7 @@ public partial class MainWindow : Window
     private readonly LibraryRepository _repository;
     private readonly MainViewModel _viewModel;
     private readonly LocalSpeech _speech=new();
+    private readonly CancellationTokenSource _closed=new();
     private string _selectedWord="";
     private TextBox? _selectionReader;
     private int _selectionStart;
@@ -26,6 +27,8 @@ public partial class MainWindow : Window
     private bool _syncing;
     private bool _distractionFree;
     private Visibility _oldTocVisibility;
+    private Visibility _oldSideVisibility;
+    private readonly System.Windows.Threading.DispatcherTimer _autosave=new(){Interval=TimeSpan.FromSeconds(2)};
     private GridLength _navigationWidth=new(222);
     private GridLength[]? _previousWidths;
     public MainWindow()
@@ -37,16 +40,100 @@ public partial class MainWindow : Window
         DataContext=_viewModel;
         ThemeManager.Apply(ThemeManager.Load());
         ThemeButton.Content=ThemeManager.Label;
+        SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(this);
         LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         RightReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         ThirdReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         ReaderTypography_OnChanged(this,new SelectionChangedEventArgs(Selector.SelectionChangedEvent,new List<object>(),new List<object>()));
         _viewModel.PropertyChanged+=(_,args)=>{if(args.PropertyName==nameof(MainViewModel.TocSelectedIndex)||args.PropertyName==nameof(MainViewModel.SelectedWork))_speech.Stop();};
-        Closed+=(_,_)=>{_speech.Dispose();_viewModel.PersistState();_repository.Dispose();};
+        _viewModel.FindHit+=ShowFindHit;
+        _autosave.Tick+=(_,_)=>SaveNow();
+        _autosave.Start();
+        Closing+=(_,args)=>
+        {
+            if(SaveNow())return;
+            args.Cancel=MessageBox.Show(this,_viewModel.StateWarning+"\n\nΝα κλείσει η εφαρμογή χωρίς να αποθηκευτούν οι αλλαγές;",
+                "Μη αποθηκευμένες αλλαγές",MessageBoxButton.YesNo,MessageBoxImage.Warning,MessageBoxResult.No)!=MessageBoxResult.Yes;
+        };
+        ContentRendered+=(_,_)=>
+        {
+            if(_viewModel.LoadWarning.Length>0)
+                MessageBox.Show(this,_viewModel.LoadWarning,"Σημειώσεις και ρυθμίσεις",MessageBoxButton.OK,MessageBoxImage.Warning);
+            CheckLibraryFile();
+        };
+        Closed+=(_,_)=>{_closed.Cancel();_autosave.Stop();_speech.Dispose();_repository.Dispose();};
+    }
+    internal bool SaveNow()=>_viewModel.PersistState();
+    /// <summary>Installed releases compare the library with its audited hash, without delaying the start.</summary>
+    private async void CheckLibraryFile()
+    {
+        if(!DataIntegrity.Enforced||ProfilePaths.IsTest||OverlayResources.IsOverlayAvailable)return;
+        bool intact;
+        try
+        {
+            intact=await Task.Run(()=>{using var library=OverlayResources.OpenLibrary();return DataIntegrity.Matches(library,DataIntegrity.CorpusSha256);});
+        }
+        catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or InvalidDataException)
+        {FailureReport.Log("library check",ex);intact=false;}
+        if(intact||_closed.IsCancellationRequested)return;
+        MessageBox.Show(this,"Το αρχείο της βιβλιοθήκης διαφέρει από την ελεγμένη έκδοση. Τα κείμενα μπορεί να είναι κατεστραμμένα ή αλλαγμένα. Εγκαταστήστε ξανά την εφαρμογή· οι σημειώσεις σας δεν επηρεάζονται.",
+            "Έλεγχος ακεραιότητας",MessageBoxButton.OK,MessageBoxImage.Warning);
+    }
+    /// <summary>Smoke check: the height left for the text when the window is as small as it can be.</summary>
+    internal double ReaderHeightAtMinimumSize()
+    {
+        Width=MinWidth;Height=MinHeight;
+        if(!_focused)ToggleReaderFocus();
+        _viewModel.SetTripleCommand.Execute(null);
+        UpdateLayout();
+        return LeftReader.ActualHeight;
+    }
+    private void ShowFindHit(int pane,int start,int length)
+    {
+        // After the new section's text is in place, which also scrolls it back to the top.
+        Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Background,new Action(()=>
+        {
+            TextBox[] readers=[LeftReader,RightReader,ThirdReader];
+            if(pane>=readers.Length||start+length>readers[pane].Text.Length)return;
+            foreach(var other in readers)other.SelectionLength=0;
+            var box=readers[pane];
+            // WPF draws the highlight of a text box only once it has had the keyboard.
+            var focused=Keyboard.FocusedElement;
+            box.Focus();
+            box.Select(start,length);
+            box.UpdateLayout();
+            int line=box.GetLineIndexFromCharacterIndex(start);
+            if(line>=0)box.ScrollToLine(line);
+            // Back to the search box or button, so Enter goes to the next match.
+            focused?.Focus();
+        }));
+    }
+    private void SidePanel_OnClick(object sender,RoutedEventArgs e)=>SidePanel.Visibility=SidePanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
+    private void Typography_OnClick(object sender,RoutedEventArgs e)=>TypographyPopup.IsOpen=!TypographyPopup.IsOpen;
+    private void ToolsMenu_OnClick(object sender,RoutedEventArgs e)
+    {
+        var menu=ToolsButton.ContextMenu;
+        if(menu==null)return;
+        RelatedWorkItem.IsEnabled=_viewModel.HasRelatedWork;
+        menu.PlacementTarget=ToolsButton;
+        menu.Placement=PlacementMode.Bottom;
+        menu.IsOpen=true;
     }
     private void ThemeButton_OnClick(object sender,RoutedEventArgs e)
     {
-        ThemeManager.Cycle(); ThemeButton.Content=ThemeManager.Label;
+        var menu=new ContextMenu{PlacementTarget=ThemeButton,Placement=PlacementMode.Bottom};
+        foreach(var mode in Enum.GetValues<Services.ThemeMode>())
+        {
+            var item=new MenuItem{Header=ThemeManager.NameOf(mode),IsChecked=mode==ThemeManager.Current};
+            item.Click+=(_,_)=>SelectTheme(mode);
+            menu.Items.Add(item);
+        }
+        menu.IsOpen=true;
+    }
+    private void SelectTheme(Services.ThemeMode mode)
+    {
+        ThemeManager.Apply(mode);ThemeButton.Content=ThemeManager.Label;
+        foreach(Window window in Application.Current.Windows)ThemeManager.ApplyTitleBar(window);
     }
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
@@ -91,7 +178,7 @@ public partial class MainWindow : Window
     }
     private void Speak_OnClick(object sender,RoutedEventArgs e)
     {
-        string lang=(sender as Button)?.Tag as string??"el";
+        string lang=(sender as FrameworkElement)?.Tag as string??"el";
         try{_speech.Speak(_viewModel.SpeechText(lang=="en"),lang);}
         catch(Exception ex){MessageBox.Show(this,ex.Message,"Εκφώνηση",MessageBoxButton.OK,MessageBoxImage.Information);}
     }
@@ -105,12 +192,17 @@ public partial class MainWindow : Window
             _selectedWord=box.SelectedText.Trim() is {Length:>0 and <=100} text?text:"";
         }
     }
-    private Window ReferenceWindow(string title,object content,double width=720,double height=560)=>new()
+    private Window ReferenceWindow(string title,object content,double width=720,double height=560)
     {
-        Title=title,Owner=this,Width=width,Height=height,MinWidth=420,MinHeight=320,
-        WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content,
-        Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")
-    };
+        var window=new Window
+        {
+            Title=title,Owner=this,Width=width,Height=height,MinWidth=420,MinHeight=320,
+            WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content,
+            Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")
+        };
+        window.SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(window);
+        return window;
+    }
     private void ParagraphComparison_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.CurrentSection is not { } section)return;
@@ -254,8 +346,8 @@ public partial class MainWindow : Window
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
     private void Collections_OnClick(object sender,RoutedEventArgs e)
     {
-        var dialog=new Window{Title="Προσωπικές συλλογές",Owner=this,WindowStartupLocation=WindowStartupLocation.CenterOwner,
-            Width=520,Height=460,MinWidth=420,MinHeight=360,Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")};
+        var dialog=ReferenceWindow("Προσωπικές συλλογές",new Grid(),520,460);
+        dialog.MinHeight=360;
         var layout=new DockPanel{Margin=new Thickness(16)};
         var controls=new StackPanel();
         DockPanel.SetDock(controls,Dock.Bottom);
@@ -303,9 +395,9 @@ public partial class MainWindow : Window
     {
         if(!_focused)return;
         _distractionFree=!_distractionFree;
-        if(_distractionFree){_oldTocVisibility=TocPanel.Visibility;TocPanel.Visibility=Visibility.Collapsed;}
-        else TocPanel.Visibility=_oldTocVisibility;
-        foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderTools,ReaderActions,NotesPanel,BackcoverPanel,CoverPanel})
+        if(_distractionFree){_oldTocVisibility=TocPanel.Visibility;_oldSideVisibility=SidePanel.Visibility;TocPanel.Visibility=SidePanel.Visibility=Visibility.Collapsed;}
+        else{TocPanel.Visibility=_oldTocVisibility;SidePanel.Visibility=_oldSideVisibility;}
+        foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderTools,ReaderActions})
             element.Visibility=_distractionFree?Visibility.Collapsed:Visibility.Visible;
         if(_distractionFree)LeftReader.Focus();
     }
@@ -347,6 +439,23 @@ public partial class MainWindow : Window
     {
         _selectedWord="";_selectionReader=null;_selectionQuote="";
         if(sender is TextBox box)box.ScrollToHome();
+    }
+    // Arrows browse the lists; Enter (or a click on an author) opens.
+    private void Library_OnKeyDown(object sender,KeyEventArgs e)
+    {
+        if(e.Key!=Key.Enter||_focused||!_viewModel.CanExport)return;
+        ToggleReaderFocus();LeftReader.Focus();e.Handled=true;
+    }
+    private void Authors_OnMouseUp(object sender,MouseButtonEventArgs e)
+    {
+        if(e.OriginalSource is DependencyObject element &&
+            ItemsControl.ContainerFromElement((ItemsControl)sender,element) is ListBoxItem { DataContext:Models.AuthorIndexItem author })
+            _viewModel.BrowseAuthor(author.Id);
+    }
+    private void Authors_OnKeyDown(object sender,KeyEventArgs e)
+    {
+        if(e.Key!=Key.Enter||((ListBox)sender).SelectedItem is not Models.AuthorIndexItem author)return;
+        _viewModel.BrowseAuthor(author.Id);e.Handled=true;
     }
     private void ResetFont_OnClick(object sender,RoutedEventArgs e)=>_viewModel.ReaderFontSize=20;
     private void Window_OnKeyDown(object sender,KeyEventArgs e)
@@ -412,26 +521,56 @@ public partial class MainWindow : Window
         catch(Exception ex)
         {MessageBox.Show(this,"Αποτυχία εξαγωγής: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
     }
-    private void PreviewA5_OnClick(object sender,RoutedEventArgs e)
+    private async void PreviewA5_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentBook is not { } detail)return;
         try
         {
             work.CoverImage??=_repository.CoverFor(work);
             var viewer=new DocumentViewer();
-            var preview=new Window {Title="ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),
-               Width=1020,Height=870,MinWidth=690,MinHeight=520,Owner=this,
-               WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=viewer};
             // Each TOC entry points to its computed physical page in this viewer.
             // The A5 layout supports up to two languages; triple mode remains a screen-only view.
             if(_viewModel.IsTriple) MessageBox.Show(this,"Η τριγλωσσική προβολή αφορά την οθόνη. Η προεπισκόπηση Α5 χρησιμοποιεί αρχαία και νέα ελληνικά.","Προεπισκόπηση Α5");
-            viewer.Document=A5BookPrintService.Build(work,detail,_viewModel.IsTriple?"Παράλληλα":_viewModel.ReaderMode,p=>viewer.GoToPage(p));
-            preview.Show();
+            var document=await BuildBook(work,detail,_viewModel.IsTriple?"Παράλληλα":_viewModel.ReaderMode,p=>viewer.GoToPage(p));
+            if(document==null)return;
+            viewer.Document=document;
+            new Window {Title="ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),
+               Width=1020,Height=870,MinWidth=690,MinHeight=520,Owner=this,
+               WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=viewer}.Show();
         }
         catch(Exception ex){MessageBox.Show(this,"Αποτυχία προεπισκόπησης: "+ex.Message,
           "Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
     }
-    private void PrintPdf_OnClick(string exportMode)
+    /// <summary>Paginates the book in short slices, with progress and a cancel button. Null when cancelled.</summary>
+    private async Task<FixedDocument?> BuildBook(Models.WorkRecord work,Models.BookDetail detail,string mode,Action<int>? navigate)
+    {
+        using var cancel=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);
+        var bar=new ProgressBar{Height=8,Maximum=1,Margin=new Thickness(0,10,0,10),Foreground=(Brush)FindResource("AccentBrush")};
+        var status=new TextBlock{Text="Σελιδοποίηση…",TextWrapping=TextWrapping.Wrap};
+        var stop=new Button{Content="Ακύρωση",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right};
+        var panel=new StackPanel{Margin=new Thickness(18)};
+        panel.Children.Add(status);panel.Children.Add(bar);panel.Children.Add(stop);
+        var progress=ReferenceWindow("Ετοιμασία σελίδων Α5",panel,430,170);
+        progress.MinHeight=150;
+        stop.Click+=(_,_)=>cancel.Cancel();
+        bool finished=false;
+        progress.Closed+=(_,_)=>{if(!finished)cancel.Cancel();};
+        // The main window stays responsive for painting, but cannot change the book meanwhile.
+        var content=(UIElement)Content;content.IsEnabled=false;
+        var timer=System.Diagnostics.Stopwatch.StartNew();
+        try
+        {
+            return await A5BookPrintService.BuildAsync(work,detail,mode,navigate,(done,pages)=>
+            {
+                // Short books finish before a progress window would be worth showing.
+                if(!progress.IsVisible&&timer.ElapsedMilliseconds>600)progress.Show();
+                bar.Value=done;status.Text=$"Σελιδοποίηση… {pages:N0} σελίδες ({done:P0})";
+            },cancel.Token);
+        }
+        catch(OperationCanceledException){return null;}
+        finally{finished=true;if(!_closed.IsCancellationRequested){progress.Close();content.IsEnabled=true;}}
+    }
+    private async void PrintPdf_OnClick(string exportMode)
     {
         var book=_viewModel.CurrentBook;var work=_viewModel.SelectedWork;
         if(book==null||work==null)return;
@@ -440,7 +579,8 @@ public partial class MainWindow : Window
             work.CoverImage??=_repository.CoverFor(work);
             // Paginate BEFORE showing the printer dialog. Never fit A5 contents
             // to an unknown printer page size (the former source of clipped margins).
-            var document=A5BookPrintService.Build(work,book,exportMode);
+            var document=await BuildBook(work,book,exportMode,null);
+            if(document==null)return;
             var dialog=new PrintDialog();
             var ticket=dialog.PrintTicket??new PrintTicket();
             ticket.PageMediaSize=new PageMediaSize(PageMediaSizeName.ISOA5);
@@ -480,6 +620,9 @@ public partial class MainWindow : Window
         }
         try
         {
+            if(DataIntegrity.Enforced&&file.Contains("Volume-A",StringComparison.Ordinal)&&!OverlayResources.IsOverlayAvailable
+               &&!DataIntegrity.Matches(embedded,DataIntegrity.ManuscriptASha256))
+                throw new InvalidDataException("Ο τόμος διαφέρει από την ελεγμένη έκδοση. Εγκαταστήστε ξανά την εφαρμογή.");
             string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika","Manuscripts");
             Directory.CreateDirectory(directory);
             string path=Path.Combine(directory,file);
