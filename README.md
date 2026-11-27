@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/gs-applabs-banner.svg" width="100%" alt="HELLENIKA — GS App Labs"/></p>
 
+<p align="center"><a href="docs/GS-APP-LABS-FAQ.md">Private FAQ / Συχνές ερωτήσεις</a> · <a href="../../issues/new/choose">Feedback / Προτάσεις</a></p>
+
 <p align="center"><b>Classical Greek literature</b><br/>Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας και μεταφράσεων.</p>
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
 

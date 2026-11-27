@@ -1,0 +1,29 @@
+name: Bug report / Αναφορά σφάλματος
+description: Private development feedback.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic or redacted data only. / Χρησιμοποίησε μόνο δοκιμαστικά ή ανωνυμοποιημένα δεδομένα. Do not include credentials.
+  - type: input
+    id: version
+    attributes:
+      label: Source commit or application version / Έκδοση
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Environment and reproduction steps / Περιβάλλον και αναπαραγωγή
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior / Αναμενόμενο και πραγματικό αποτέλεσμα
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted screenshots or logs / Ανωνυμοποιημένα στοιχεία

@@ -1,0 +1,16 @@
+name: Feature request / Πρόταση λειτουργίας
+description: Private development proposal.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User need / Ανάγκη χρήστη
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and acceptance criteria / Πρόταση και κριτήρια αποδοχής
+    validations:
+      required: true
