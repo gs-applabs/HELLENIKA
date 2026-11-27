@@ -41,7 +41,7 @@ if os.environ.get('HELLENIKA_PRODUCTION')=='1':
 print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
 # Reading-first WPF layout and shared Opsis resources.
 app=(base/'App.xaml').read_text(encoding='utf-8')
-ET.fromstring(app); ET.parse(base/'Resources/OpsisUI.xaml')
+ET.fromstring(app); ET.parse(base/'Resources/OpsisUI.xaml'); ET.parse(base/'Resources/OpsisControls.xaml')
 for fragment in ['Resources/OpsisUI.xaml','OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
     assert fragment in app,fragment
 for fragment in ['NavigationPanel','LibraryPanel','ReaderPanel','TocPanel','SyncScroll','OpsisCardStyle']:

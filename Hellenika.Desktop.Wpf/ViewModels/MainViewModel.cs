@@ -1,6 +1,5 @@
 using System.Collections.ObjectModel;
 using System.ComponentModel;
-using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Input;
@@ -14,7 +13,11 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private readonly LibraryRepository _repository;
     // The offline catalogue is immutable during a reader session. Sort once, not for every search/filter.
     private readonly IReadOnlyList<WorkRecord> _sortedWorks;
-    private readonly ReaderStateStore _state=ReaderStateStore.Open();
+    private readonly ReaderStateStore _state;
+    private (string Work,string Section)? _noteTarget; // the section the note box belongs to
+    private bool _noteDirty;
+    public string StateWarning=>_state.SaveError.Length>0?_state.SaveError:_state.LoadWarning;
+    public string LoadWarning=>_state.LoadWarning;
     private IReadOnlyList<WorkRecord> _filtered=[];
     private BookDetail? _detail;
     private WorkRecord? _selectedWork;
@@ -120,15 +123,17 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public ICommand SaveNoteCommand { get; }
     public ICommand FindNextCommand { get; }
 
-    public MainViewModel(LibraryRepository repository)
+    public MainViewModel(LibraryRepository repository,ReaderStateStore? state=null)
     {
         _repository=repository;
-        _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.Key(w.Title),StringComparer.Ordinal)
-            .ThenBy(w=>GreekAlphabet.Key(w.AuthorName),StringComparer.Ordinal).ToArray();
+        _state=state??ReaderStateStore.Open();
+        _state.StatusChanged+=()=>Changed(nameof(StateWarning));
+        _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.Ordinal)
+            .ThenBy(w=>GreekAlphabet.SortKey(w.AuthorName),StringComparer.Ordinal).ToArray();
         GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
         AllAuthors=repository.Works.GroupBy(w=>w.AuthorId).Select(g=>new AuthorIndexItem {
             Id=g.Key, Name=g.First().AuthorName, WorkCount=g.Count()
-        }).OrderBy(a=>GreekAlphabet.Key(a.Name),StringComparer.Ordinal).ToList();
+        }).OrderBy(a=>GreekAlphabet.SortKey(a.Name),StringComparer.Ordinal).ToList();
         ShowAuthorsCommand=new RelayCommand(_=>ShowAuthors());
         FilterLetterCommand=new RelayCommand(o=>SelectLetter((o as AlphabetEntry)?.Letter));
         _mode=new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα","Παράλληλα · English","Τρεις γλώσσες"}.Contains(_state.Mode)?_state.Mode:"Παράλληλα";
@@ -169,11 +174,6 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Visibility AuthorsVisibility=>_isAuthorView?Visibility.Visible:Visibility.Collapsed;
     public Visibility WorksVisibility=>_isAuthorView?Visibility.Collapsed:Visibility.Visible;
     public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
-    public AuthorIndexItem? SelectedAuthorEntry
-    {
-        get=>null;
-        set{if(value!=null){SelectAuthor(value.Id);Changed();}}
-    }
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
     public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
@@ -188,6 +188,11 @@ public sealed class MainViewModel : INotifyPropertyChanged
             var previous=_selectedWork;
             _selectedWork=value;
             if(previous!=null&&!PageItems.Contains(previous)){previous.CoverImage=null;previous.AuthorPortrait=null;previous.SeriesSeal=null;}
+            if(value!=null&&value.CoverImage==null)
+            {
+                try{value.CoverImage=_repository.CoverFor(value);}
+                catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
+            }
             Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
             _detail=null;_sectionIndex=0;ReadError="";
             if(value!=null)
@@ -201,7 +206,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 }
                 catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
             }
-            Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
+            Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
             Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
             Changed(nameof(TableOfContents));
             Changed(nameof(TocSelectedIndex));
@@ -243,11 +248,19 @@ public sealed class MainViewModel : INotifyPropertyChanged
         SelectedWork=work;OpenCurrentTab();
     }
     public void BrowseAuthor(string authorId)=>SelectAuthor(authorId);
-    public void PersistState()=>_state.Flush();
+    /// <summary>Saves the typed note and any buffered reading position. False when something could not be written.</summary>
+    public bool PersistState(){bool note=CommitNote();return _state.Flush()&&note;}
+    private bool CommitNote()
+    {
+        if(!_noteDirty||_noteTarget is not { } target)return true;
+        _noteDirty=false; // the store keeps the text even if the write fails, and Flush retries it
+        return _state.SaveNote(target.Work,target.Section,_noteText);
+    }
     public string ReadError {get=>_readError;private set{_readError=value;Changed();}}
     public string SelectedTitle=>SelectedWork?.Title??"Επιλέξτε ένα βιβλίο";
     public string SelectedAuthor=>SelectedWork?.AuthorName??"";
     public System.Windows.Media.Imaging.BitmapImage? SelectedPortrait=>SelectedWork==null?null:_repository.PortraitFor(SelectedWork);
+    public string SourcesText=>_detail?.Sources.Count>0?string.Join("\n\n",_detail.Sources.Select(s=>s.Text)):"Δεν έχουν καταχωριστεί στοιχεία πηγής για αυτό το έργο.";
     public string BackcoverText=>_detail?.BackcoverParagraphs.Count>0?string.Join("\n\n",_detail.BackcoverParagraphs):"Δεν έχει καταχωριστεί ακόμη εξακριβωμένο οπισθόφυλλο για αυτό το έργο.";
     public string BackcoverOne=>_detail?.BackcoverParagraphs.FirstOrDefault()??"";
     public string BackcoverTwo=>_detail?.BackcoverParagraphs.Skip(1).FirstOrDefault()??"";
@@ -261,9 +274,14 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string ReaderMode=>_mode;
     public string SectionCaption=>_detail==null||_detail.Sections.Count==0?"":$"{GreekTypography.UpperTitle(_detail.Sections[_sectionIndex].Label)} · {_sectionIndex+1}/{_detail.Sections.Count}";
     public double ReadingProgress=>_detail==null||_detail.Sections.Count==0?0:100.0*(_sectionIndex+1)/_detail.Sections.Count;
-    public string TranslationCaption=>Current==null?"":$"Νέα ελληνικά: {(string.IsNullOrWhiteSpace(Current.Modern)?"εκκρεμεί":"διαθέσιμα")} · English: {(string.IsNullOrWhiteSpace(Current.English)?"εκκρεμεί":"διαθέσιμα")}";
-    public string LeftHeader=>_mode switch{"Αρχαίο"=>"Αρχαίο πρωτότυπο","Νέα ελληνικά"=>"Νεοελληνική απόδοση","English"=>"English translation",_=>"Αρχαίο πρωτότυπο"};
-    public string RightHeader=>_mode=="Παράλληλα · English"?"English translation":"Νεοελληνική απόδοση";
+    public string TranslationCaption=>Current==null?"":$"Νέα ελληνικά: {Availability(Current.Modern,Current.ModernDraft)} · English: {Availability(Current.English,Current.EnglishDraft)}";
+    private static string Availability(string text,bool draft)=>string.IsNullOrWhiteSpace(text)?"εκκρεμεί":draft?"πρόχειρη":"διαθέσιμα";
+    private const string DraftSuffix=" · ΠΡΟΧΕΙΡΗ (χωρίς φιλολογικό έλεγχο)";
+    private string ModernHeader=>"Νεοελληνική απόδοση"+(Current is { ModernDraft:true } s&&!string.IsNullOrWhiteSpace(s.Modern)?DraftSuffix:"");
+    private string EnglishHeader=>"English translation"+(Current is { EnglishDraft:true } s&&!string.IsNullOrWhiteSpace(s.English)?" · DRAFT (unreviewed)":"");
+    public string ThirdHeader=>EnglishHeader;
+    public string LeftHeader=>_mode switch{"Νέα ελληνικά"=>ModernHeader,"English"=>EnglishHeader,_=>"Αρχαίο πρωτότυπο"};
+    public string RightHeader=>_mode=="Παράλληλα · English"?EnglishHeader:ModernHeader;
     public bool IsTriple=>_mode=="Τρεις γλώσσες";
     public Visibility RightVisibility=>IsTriple||_mode.StartsWith("Παράλληλα",StringComparison.Ordinal)?Visibility.Visible:Visibility.Collapsed;
     public GridLength RightColumnWidth=>RightVisibility==Visibility.Visible?new GridLength(1,GridUnitType.Star):new GridLength(0);
@@ -284,7 +302,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private static string Available(string? text,string missing)=>string.IsNullOrWhiteSpace(text)?"["+missing+"]":text;
     public string BookmarkButtonLabel=>Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"★  Αφαίρεση σελιδοδείκτη":"☆  Σελιδοδείκτης";
     public string BookmarkCountText=>$"{_state.BookmarkCount} σελιδοδείκτες";
-    public string NoteText {get=>_noteText;set{_noteText=value;Changed();}}
+    public string NoteText {get=>_noteText;set{if(_noteText==value)return;_noteText=value;_noteDirty=true;Changed();}}
     public string FindText {get=>_findText;set{_findText=value;Changed();CommandManager.InvalidateRequerySuggested();}}
     public string FindStatus {get=>_findStatus;private set{_findStatus=value;Changed();}}
 
@@ -295,9 +313,12 @@ public sealed class MainViewModel : INotifyPropertyChanged
     }
     private void RefreshSection()
     {
-        NoteText=SelectedWork!=null && Current!=null?_state.GetNote(SelectedWork.Id,Current.Ref):"";
+        CommitNote();
+        _noteTarget=SelectedWork!=null && Current!=null?(SelectedWork.Id,Current.Ref):null;
+        _noteText=_noteTarget is { } target?_state.GetNote(target.Work,target.Section):"";
+        _noteDirty=false;Changed(nameof(NoteText));
         Changed(nameof(TocSelectedIndex));
-        Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));
+        Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));Changed(nameof(ThirdHeader));
         Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));
         SavePosition();CommandManager.InvalidateRequerySuggested();
     }
@@ -316,24 +337,52 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void SaveNote()
     {
         if(SelectedWork==null||Current==null)return;
-        _state.SaveNote(SelectedWork.Id,Current.Ref,NoteText);
-        FindStatus="Η σημείωση αποθηκεύτηκε τοπικά.";
+        _noteDirty=false;
+        FindStatus=_state.SaveNote(SelectedWork.Id,Current.Ref,NoteText)?"Η σημείωση αποθηκεύτηκε τοπικά.":"Η σημείωση ΔΕΝ αποθηκεύτηκε.";
     }
+    /// <summary>A match to highlight: reading column (0 = left), first character and length.</summary>
+    public event Action<int,int,int>? FindHit;
+    private (string Query,string Mode,ReadingSection Section,int Pane,int End)? _found;
+    private string[] PaneLanguages=>_mode switch
+    {
+        "Αρχαίο"=>["grc"],"Νέα ελληνικά"=>["el"],"English"=>["en"],
+        "Παράλληλα · English"=>["grc","en"],"Τρεις γλώσσες"=>["grc","el","en"],_=>["grc","el"]
+    };
     private void FindNext()
     {
         if(_detail==null||_detail.Sections.Count==0||string.IsNullOrWhiteSpace(FindText))return;
-        for(var step=1;step<=_detail.Sections.Count;step++)
+        // Continue after the previous match while the same text is still on screen.
+        bool resume=_found is { } last&&last.Query==FindText&&last.Mode==_mode&&ReferenceEquals(last.Section,Current);
+        if(ShowMatch(resume?_found!.Value.Pane:0,resume?_found!.Value.End:0))return;
+        int count=_detail.Sections.Count,start=_sectionIndex;
+        for(var step=1;step<=count;step++)
         {
-            var index=(_sectionIndex+step)%_detail.Sections.Count;
+            var index=(start+step)%count;
             var s=_detail.Sections[index];
-            if(Contains(s.Ancient,FindText)||Contains(s.Modern,FindText)||Contains(s.English,FindText)||Contains(s.Label,FindText))
-            {
-                _sectionIndex=index;RefreshSection();
-                FindStatus=$"Βρέθηκε στην ενότητα {_sectionIndex+1}/{_detail.Sections.Count}.";
-                return;
-            }
+            if(!(Matches(s.Ancient)||Matches(s.Modern)||Matches(s.English)||Matches(s.Label)))continue;
+            if(index!=_sectionIndex){_sectionIndex=index;RefreshSection();}
+            if(ShowMatch(0,0))return;
+            _found=null;
+            FindStatus=$"Βρέθηκε στην ενότητα {index+1}/{count}, σε τίτλο ή γλώσσα που δεν εμφανίζεται τώρα.";
+            return;
         }
+        _found=null;
         FindStatus="Δεν βρέθηκε στο επιλεγμένο έργο.";
+    }
+    private bool Matches(string text)=>TextSearch.Find(text,FindText,0,out _)>=0;
+    private bool ShowMatch(int firstPane,int offset)
+    {
+        var languages=PaneLanguages;
+        for(int pane=firstPane;pane<languages.Length;pane++)
+        {
+            int at=TextSearch.Find(TextForLanguage(languages[pane]),FindText,pane==firstPane?offset:0,out int length);
+            if(at<0)continue;
+            _found=(FindText,_mode,Current!,pane,at+Math.Max(1,length));
+            FindStatus=$"Βρέθηκε στην ενότητα {_sectionIndex+1}/{_detail!.Sections.Count}.";
+            FindHit?.Invoke(pane,at,length);
+            return true;
+        }
+        return false;
     }
     private void ChangeView(bool authors)
     {
@@ -353,8 +402,6 @@ public sealed class MainViewModel : INotifyPropertyChanged
         _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=author;_letterFilter=null;ChangeView(false);RefreshFilter();
     }
     private void ShowBookmarkedWorks(){_collectionFilter=null;_bookmarksOnly=true;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();}
-    private static bool Contains(string? haystack,string needle) =>
-        CultureInfo.GetCultureInfo("el-GR").CompareInfo.IndexOf(haystack??"",needle,CompareOptions.IgnoreCase|CompareOptions.IgnoreNonSpace)>=0;
     private void RefreshFilter()
     {
         IEnumerable<WorkRecord> q=_sortedWorks;
@@ -371,10 +418,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
             "Χωρίς πλήρεις μεταφράσεις"=>q.Where(w=>(w.GreekTotal<=0||w.GreekTranslated<w.GreekTotal)&&(w.EnglishTotal<=0||w.EnglishTranslated<w.EnglishTotal)),
             _=>q
         };
-        if(!string.IsNullOrWhiteSpace(_query))
-        {
-            string s=_query.Trim();q=q.Where(w=>Contains(w.Title,s)||Contains(w.EnglishTitle,s)||Contains(w.AuthorName,s)||Contains(w.Genre,s));
-        }
+        var words=GreekAlphabet.Words(_query);
+        if(words.Length>0)q=q.Where(w=>GreekAlphabet.HasAll(w.SearchKey,words));
         if(_letterFilter!=null&&!_isAuthorView)q=q.Where(w=>GreekAlphabet.StartsWith(w.Title,_letterFilter));
         _filtered=q.ToList();
         AuthorItems.Clear();
@@ -382,7 +427,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         {
             var authors=AllAuthors.AsEnumerable();
             if(_letterFilter!=null)authors=authors.Where(a=>GreekAlphabet.StartsWith(a.Name,_letterFilter));
-            if(!string.IsNullOrWhiteSpace(_query))authors=authors.Where(a=>Contains(a.Name,_query));
+            if(words.Length>0)authors=authors.Where(a=>GreekAlphabet.HasAll(GreekAlphabet.Key(a.Name),words));
             foreach(var a in authors)AuthorItems.Add(a);
         }
         Changed(nameof(AuthorCaption));_page=0;ShowPage();

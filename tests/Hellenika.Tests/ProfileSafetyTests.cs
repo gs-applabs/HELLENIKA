@@ -1,0 +1,170 @@
+using System.IO;
+using System.IO.Compression;
+using System.Text;
+using Hellenika.Desktop.Wpf.Services;
+using Hellenika.Desktop.Wpf.ViewModels;
+using Xunit;
+
+namespace Hellenika.Tests;
+
+/// <summary>Notes and reading positions must survive damaged files, failed writes and navigation.
+/// Every test works in its own temporary folder, never in the real profile.</summary>
+public sealed class ProfileSafetyTests : IDisposable
+{
+    private readonly string _folder = Path.Combine(Path.GetTempPath(), "HellenikaTests-" + Guid.NewGuid().ToString("N"));
+    private string State => Path.Combine(_folder, "reader-state.json");
+    public ProfileSafetyTests() => Directory.CreateDirectory(_folder);
+    public void Dispose()
+    {
+        foreach (var file in Directory.GetFiles(_folder)) File.SetAttributes(file, FileAttributes.Normal);
+        Directory.Delete(_folder, true);
+    }
+    private ReaderStateStore Open() => ReaderStateStore.Open(State);
+    private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
+
+    [Fact]
+    public void ADamagedFileIsKeptAndTheBackupIsRestored()
+    {
+        var store = Open();
+        store.SaveNote("w", "1", "first");
+        store.SaveNote("w", "2", "second");
+        File.WriteAllText(State, "{ not json");
+
+        var restored = Open();
+
+        Assert.Equal("first", restored.GetNote("w", "1"));
+        Assert.NotEmpty(restored.LoadWarning);
+        Assert.Equal("{ not json", File.ReadAllText(Assert.Single(Damaged())));
+        Assert.True(restored.Flush());
+        Assert.Equal("first", Open().GetNote("w", "1"));
+    }
+
+    [Fact]
+    public void ADamagedFileWithoutBackupIsNeverOverwritten()
+    {
+        File.WriteAllText(State, "{\"Notes\":{\"w::1\":\"precious\"");
+        var store = Open();
+        store.ToggleFavorite("w");
+        Assert.NotEmpty(store.LoadWarning);
+        Assert.Contains("precious", File.ReadAllText(Assert.Single(Damaged())));
+    }
+
+    [Fact]
+    public void AMissingFileIsRestoredFromTheBackup()
+    {
+        var store = Open();
+        store.SaveNote("w", "1", "first");
+        store.SaveNote("w", "1", "second");
+        File.Delete(State);
+        Assert.Equal("first", Open().GetNote("w", "1"));
+    }
+
+    [Fact]
+    public void AnUnreadableFileBlocksSaving()
+    {
+        Open().SaveNote("w", "1", "precious");
+        var before = File.ReadAllText(State);
+        ReaderStateStore store;
+        using (new FileStream(State, FileMode.Open, FileAccess.Read, FileShare.None)) store = Open();
+        Assert.False(store.SaveNote("w", "1", "other"));
+        Assert.NotEmpty(store.SaveError);
+        Assert.Equal(before, File.ReadAllText(State));
+    }
+
+    [Fact]
+    public void AFailedWriteIsReportedAndRetried()
+    {
+        var store = Open();
+        Assert.True(store.SaveNote("w", "1", "a"));
+        File.SetAttributes(State, FileAttributes.ReadOnly);
+
+        Assert.False(store.SaveNote("w", "1", "b"));
+        Assert.NotEmpty(store.SaveError);
+        Assert.True(store.HasUnsavedChanges);
+
+        File.SetAttributes(State, FileAttributes.Normal);
+        Assert.True(store.Flush());
+        Assert.Empty(store.SaveError);
+        Assert.Equal("b", Open().GetNote("w", "1"));
+        Assert.Empty(Directory.GetFiles(_folder, "*.tmp"));
+    }
+
+    [Fact]
+    public void ATypedNoteSurvivesNavigationWithoutPressingSave()
+    {
+        using var repository = Library();
+        var model = new MainViewModel(repository, Open());
+        model.NoteText = "unsaved thought";
+        model.TocSelectedIndex = 1;
+        Assert.Equal("", model.NoteText);
+        model.NoteText = "on the second";
+        model.SelectedWork = repository.Works[1];
+        Assert.Equal("", model.NoteText);
+
+        var disk = Open();
+        Assert.Equal("unsaved thought", disk.GetNote("w0", "1"));
+        Assert.Equal("on the second", disk.GetNote("w0", "2"));
+    }
+
+    [Fact]
+    public void AutosaveWritesTheNoteAndThePosition()
+    {
+        using var repository = Library();
+        var model = new MainViewModel(repository, Open());
+        model.TocSelectedIndex = 2;
+        model.NoteText = "while typing";
+        Assert.True(model.PersistState());
+
+        var disk = Open();
+        Assert.Equal("3", disk.PositionFor("w0"));
+        Assert.Equal("while typing", disk.GetNote("w0", "3"));
+    }
+
+    [Fact]
+    public void AFailedNoteSaveIsShownToTheReader()
+    {
+        using var repository = Library();
+        var store = Open();
+        store.SaveNote("x", "1", "creates the file");
+        var model = new MainViewModel(repository, store);
+        File.SetAttributes(State, FileAttributes.ReadOnly);
+        model.NoteText = "cannot be written";
+        model.SaveNoteCommand.Execute(null);
+        Assert.Contains("ΔΕΝ", model.FindStatus);
+        Assert.NotEmpty(model.StateWarning);
+        Assert.False(model.PersistState());
+    }
+
+    [Fact]
+    public void OnlyTheFirstReaderIsAllowedToRun()
+    {
+        var name = @"Local\HellenikaTests-" + Guid.NewGuid().ToString("N");
+        using (var first = new SingleInstance(name))
+        {
+            using var second = new SingleInstance(name);
+            Assert.True(first.IsFirst);
+            Assert.False(second.IsFirst);
+        }
+        using var afterClose = new SingleInstance(name);
+        Assert.True(afterClose.IsFirst);
+    }
+
+    /// <summary>Two synthetic works with three sections each.</summary>
+    private static LibraryRepository Library()
+    {
+        var memory = new MemoryStream();
+        using (var zip = new ZipArchive(memory, ZipArchiveMode.Create, true))
+        {
+            void Add(string name, string json)
+            {
+                using var writer = new StreamWriter(zip.CreateEntry(name).Open(), new UTF8Encoding(false));
+                writer.Write(json);
+            }
+            Add("catalog.json", """{"authors":{"a":{"name":"Α"}},"works":[{"id":"w0","author":"a","title":"Α","bundle":"b"},{"id":"w1","author":"a","title":"Β","bundle":"b"}]}""");
+            Add("cover-designs.json", "{}");
+            Add("editions/b.json", """{"sections":[{"ref":"1","grc":"α"},{"ref":"2","grc":"β"},{"ref":"3","grc":"γ"}]}""");
+        }
+        memory.Position = 0;
+        return new LibraryRepository(memory);
+    }
+}

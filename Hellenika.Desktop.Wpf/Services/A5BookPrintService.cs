@@ -5,6 +5,8 @@ using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
+using System.Windows.Media.TextFormatting;
+using System.Windows.Threading;
 using Hellenika.Desktop.Wpf.Models;
 using Hellenika.Desktop.Wpf.Views;
 
@@ -30,11 +32,11 @@ public static class A5BookPrintService
     private static readonly Brush Rule=new SolidColorBrush(Color.FromRgb(185,159,114));
     private static bool IsParallel(string mode)=>mode.StartsWith("Παράλληλα",StringComparison.Ordinal);
     private static bool IsEnglish(string mode)=>mode.Contains("English",StringComparison.Ordinal);
-    private static string Translation(ReadingSection section,string mode)=>IsEnglish(mode)?section.English:section.Modern;
+    private static string Translation(ReadingSection section,string mode)=>IsEnglish(mode)?section.EnglishForEdition:section.ModernForEdition;
     private static string SelectText(ReadingSection section,string mode)=>mode switch
     {
-        "Νέα ελληνικά"=>section.Modern,
-        "English"=>section.English,
+        "Νέα ελληνικά"=>section.ModernForEdition,
+        "English"=>section.EnglishForEdition,
         _=>section.Ancient
     };
     private static string Label(ReadingSection s,int i)=>string.IsNullOrWhiteSpace(s.Label)?$"Ενότητα {i+1}":s.Label;
@@ -54,32 +56,106 @@ public static class A5BookPrintService
         tb.Measure(new Size(width,double.PositiveInfinity));
         return tb.DesiredSize.Height;
     }
-    private static List<string> PaginateText(string text,double width,double availableHeight)
+    /// <summary>Splits a text into page-sized pieces, one at a time, so that the cost of a page
+    /// does not grow with the length of the section.</summary>
+    private static IEnumerable<string> PaginateText(string text,double width,double availableHeight)
     {
         text=(text??"").Replace("\r\n","\n").Trim();
-        if(text.Length==0)return [];
-        var chunks=new List<string>();int offset=0;
+        var lines=new LineBreaker(text,width);
+        int offset=0;
         while(offset<text.Length)
         {
-            var remaining=text[offset..];
-            if(MeasureBody(remaining,width)<=availableHeight){chunks.Add(remaining);break;}
-            int low=1,high=remaining.Length,best=0;
-            while(low<=high)
+            // Usual case: the text formatter says where the first line that does not fit begins,
+            // and one layout of that piece confirms it.
+            int length=lines.Fitting(offset,availableHeight);
+            string chunk=text.Substring(offset,length).TrimEnd();
+            if(chunk.Length==0||MeasureBody(chunk,width)>availableHeight)
             {
-                int mid=(low+high)/2;
-                if(MeasureBody(remaining[..mid],width)<=availableHeight){best=mid;low=mid+1;}
-                else high=mid-1;
+                length=SearchLength(text,offset,width,availableHeight);
+                chunk=text.Substring(offset,length).TrimEnd();
+                if(chunk.Length==0)throw new InvalidOperationException("Μη έγκυρη διάσπαση σελίδας.");
             }
-            if(best<=0)throw new InvalidOperationException("Ανεπαρκής χώρος Α5 για κείμενο.");
-            int boundary=best;
-            while(boundary>best/2 && !char.IsWhiteSpace(remaining[boundary-1]))boundary--;
-            if(boundary<best/2)boundary=best;
-            string chunk=remaining[..boundary].TrimEnd();
-            if(chunk.Length==0)throw new InvalidOperationException("Μη έγκυρη διάσπαση σελίδας.");
-            chunks.Add(chunk);offset+=boundary;
+            yield return chunk;
+            offset+=length;
             while(offset<text.Length && char.IsWhiteSpace(text[offset]))offset++;
         }
-        return chunks;
+    }
+    /// <summary>Fallback: search for the longest piece that fits, measuring only a window slightly larger than a page.</summary>
+    private static int SearchLength(string text,int offset,double width,double availableHeight)
+    {
+        int left=text.Length-offset,fits=0,probe=Math.Min(left,2048);
+        while(MeasureBody(text.Substring(offset,probe),width)<=availableHeight)
+        {
+            if(probe==left)return left;
+            fits=probe;probe=Math.Min(left,probe*2);
+        }
+        int low=fits+1,high=probe-1,best=fits;
+        while(low<=high)
+        {
+            int mid=(low+high)/2;
+            if(MeasureBody(text.Substring(offset,mid),width)<=availableHeight){best=mid;low=mid+1;}
+            else high=mid-1;
+        }
+        if(best<=0)throw new InvalidOperationException("Ανεπαρκής χώρος Α5 για κείμενο.");
+        int boundary=best;
+        while(boundary>best/2 && !char.IsWhiteSpace(text[offset+boundary-1]))boundary--;
+        return boundary<best/2?best:boundary;
+    }
+    /// <summary>Breaks lines with the same fonts, width and line height as the page's TextBlock.</summary>
+    private sealed class LineBreaker(string text,double width):TextSource
+    {
+        private const double Size=10.6*Pt;
+        private readonly TextFormatter _formatter=TextFormatter.Create();
+        private readonly Style _style=new();
+        public int Fitting(int offset,double availableHeight)
+        {
+            int lines=(int)Math.Floor((availableHeight+0.01)/(Size*1.42)),position=offset;
+            for(int i=0;i<lines&&position<text.Length;i++)
+            {
+                using var line=_formatter.FormatLine(this,position,width,_style.Paragraph,null);
+                position+=line.Length;
+            }
+            return Math.Min(position,text.Length)-offset;
+        }
+        public override TextRun GetTextRun(int index)
+        {
+            if(index>=text.Length)return new TextEndOfParagraph(1);
+            if(text[index]=='\n')return new TextEndOfLine(1);
+            int window=Math.Min(512,text.Length-index);
+            int end=text.IndexOf('\n',index,window);
+            return new TextCharacters(text,index,end<0?window:end-index,_style.Run);
+        }
+        public override TextSpan<CultureSpecificCharacterBufferRange> GetPrecedingText(int limit)=>
+            new(0,new CultureSpecificCharacterBufferRange(CultureInfo.InvariantCulture,new CharacterBufferRange(string.Empty,0,0)));
+        public override int GetTextEffectCharacterIndexFromTextSourceCharacterIndex(int index)=>index;
+        private sealed class Style
+        {
+            public TextRunProperties Run {get;}=new RunStyle();
+            public TextParagraphProperties Paragraph {get;}
+            public Style(){Paragraph=new ParagraphStyle(Run);}
+        }
+        private sealed class RunStyle:TextRunProperties
+        {
+            public override Typeface Typeface {get;}=new(new FontFamily("Georgia"),FontStyles.Normal,FontWeights.Normal,FontStretches.Normal);
+            public override double FontRenderingEmSize=>Size;
+            public override double FontHintingEmSize=>Size;
+            public override TextDecorationCollection? TextDecorations=>null;
+            public override Brush ForegroundBrush=>Ink;
+            public override Brush? BackgroundBrush=>null;
+            public override CultureInfo CultureInfo {get;}=CultureInfo.GetCultureInfo("en-US");
+            public override TextEffectCollection? TextEffects=>null;
+        }
+        private sealed class ParagraphStyle(TextRunProperties run):TextParagraphProperties
+        {
+            public override FlowDirection FlowDirection=>FlowDirection.LeftToRight;
+            public override TextAlignment TextAlignment=>TextAlignment.Left;
+            public override double LineHeight=>Size*1.42;
+            public override bool FirstLineInParagraph=>false;
+            public override TextRunProperties DefaultTextRunProperties=>run;
+            public override TextWrapping TextWrapping=>TextWrapping.Wrap;
+            public override TextMarkerProperties? TextMarkerProperties=>null;
+            public override double Indent=>0;
+        }
     }
     private static (double left,double bodyWidth) InnerMargins(int pageNumber)
     {
@@ -131,11 +207,15 @@ public static class A5BookPrintService
         At(page,footer,Mm(19),Height-Mm(15));
         Add(doc,page);
     }
-    private static void AddPageText(FixedDocument document,WorkRecord work,string label,string text)
+    private static IEnumerable<int> AddPageText(FixedDocument document,WorkRecord work,string label,string text)
     {
-        var (left,width)=InnerMargins(document.Pages.Count+1);
-        foreach(var (chunk,index) in PaginateText(text,width,Mm(148)).Select((v,i)=>(v,i)))
-            AddLeaf(document,work,label,chunk,index);
+        var (_,width)=InnerMargins(document.Pages.Count+1);
+        int index=0;
+        foreach(var chunk in PaginateText(text,width,Mm(148)))
+        {
+            AddLeaf(document,work,label,chunk,index++);
+            yield return document.Pages.Count;
+        }
     }
     private static void AddCover(FixedDocument doc,WorkRecord work)
     {
@@ -152,12 +232,11 @@ public static class A5BookPrintService
         },0,0);
         Add(doc,page);
     }
-    private static Dictionary<int,TextBlock> AddContents(
+    private static IEnumerable<int> AddContents(
         FixedDocument doc,WorkRecord work,List<(int index,ReadingSection section)> sections,
-        Dictionary<int,int> actualPages,Action<int>? navigate)
+        Dictionary<int,int> actualPages,Action<int>? navigate,Dictionary<int,TextBlock> entries)
     {
-        var entries=new Dictionary<int,TextBlock>();
-        if(sections.Count==0)return entries;
+        if(sections.Count==0)yield break;
         FixedPage? page=null;
         double x=0,width=0,y=0;
         void StartPage()
@@ -200,12 +279,40 @@ public static class A5BookPrintService
             int captured=index;
             button.Click+=(_,_)=>{if(actualPages.TryGetValue(captured,out var target))navigate?.Invoke(target);};
             At(page!,button,x,y);entries[index]=pageNumber;y+=height;
+            yield return doc.Pages.Count;
         }
-        return entries;
     }
     public static FixedDocument Build(WorkRecord work,BookDetail detail,string mode,Action<int>? navigate=null)
     {
+        var document=NewDocument();
+        foreach(var _ in Compose(document,work,detail,mode,navigate)){}
+        return document;
+    }
+    /// <summary>The same book, built on the UI thread in slices short enough to keep the window responsive.
+    /// <paramref name="progress"/> receives the fraction of sections done and the pages so far.</summary>
+    public static async Task<FixedDocument> BuildAsync(WorkRecord work,BookDetail detail,string mode,Action<int>? navigate,
+        Action<double,int>? progress,CancellationToken cancel)
+    {
+        var document=NewDocument();
+        var slice=System.Diagnostics.Stopwatch.StartNew();
+        foreach(var done in Compose(document,work,detail,mode,navigate))
+        {
+            if(slice.ElapsedMilliseconds<50)continue;
+            progress?.Invoke(done,document.Pages.Count);
+            await Dispatcher.Yield(DispatcherPriority.Background);
+            cancel.ThrowIfCancellationRequested();
+            slice.Restart();
+        }
+        cancel.ThrowIfCancellationRequested();
+        return document;
+    }
+    private static FixedDocument NewDocument()
+    {
         var document=new FixedDocument();document.DocumentPaginator.PageSize=new Size(Width,Height);
+        return document;
+    }
+    private static IEnumerable<double> Compose(FixedDocument document,WorkRecord work,BookDetail detail,string mode,Action<int>? navigate)
+    {
         AddCover(document,work);
         var title=MakePage();
         var titlePanel=new StackPanel{Width=Width-Mm(38)};
@@ -228,9 +335,12 @@ public static class A5BookPrintService
         if(sections.Count==0)throw new InvalidOperationException("Δεν υπάρχει κείμενο για την επιλεγμένη γλώσσα. Δεν δημιουργήθηκε κενή εξαγωγή.");
         var coverage=Text($"Διαθέσιμες ενότητες στην παρούσα έκδοση: {sections.Count}/{detail.Sections.Count}",8.5,false,SoftInk);coverage.Width=Width-Mm(38);coverage.TextAlignment=TextAlignment.Center;
         At(title,coverage,Mm(19),Mm(183));
-        if(!string.IsNullOrWhiteSpace(detail.EditorialNote))AddPageText(document,work,"ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ",detail.EditorialNote);
+        if(!string.IsNullOrWhiteSpace(detail.EditorialNote))
+            foreach(var _ in AddPageText(document,work,"ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ",detail.EditorialNote))yield return 0;
         var sectionPages=new Dictionary<int,int>();
-        var tocPageText=AddContents(document,work,sections.Select(x=>(x.index,x.section)).ToList(),sectionPages,navigate);
+        var tocPageText=new Dictionary<int,TextBlock>();
+        foreach(var _ in AddContents(document,work,sections.Select(x=>(x.index,x.section)).ToList(),sectionPages,navigate,tocPageText))yield return 0;
+        int completed=0;
         if(IsParallel(mode))
         {
             // The first original leaf must be a physical verso (even numbered) page.
@@ -241,17 +351,21 @@ public static class A5BookPrintService
                 if((document.Pages.Count+1)%2!=0)AddBlank(document);
                 sectionPages[index]=document.Pages.Count+1;
                 var (_,leafWidth)=InnerMargins(2);
-                var leftPages=PaginateText(section.Ancient,leafWidth,Mm(148));
+                var leftPages=new List<string>();
+                foreach(var chunk in PaginateText(section.Ancient,leafWidth,Mm(148))){leftPages.Add(chunk);yield return (double)completed/sections.Count;}
                 string targetText=Translation(section,mode);
                 if(!string.IsNullOrWhiteSpace(section.Explanation))
                     targetText+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
-                var rightPages=PaginateText(targetText,leafWidth,Mm(148));
+                var rightPages=new List<string>();
+                foreach(var chunk in PaginateText(targetText,leafWidth,Mm(148))){rightPages.Add(chunk);yield return (double)completed/sections.Count;}
                 for(int i=0;i<Math.Max(leftPages.Count,rightPages.Count);i++)
                 {
                     if((document.Pages.Count+1)%2!=0)AddBlank(document);
                     AddLeaf(document,work,label,i<leftPages.Count?leftPages[i]:"",i);
                     AddLeaf(document,work,IsEnglish(mode)?"ENGLISH":"ΝΕΑ ΕΛΛΗΝΙΚΑ",i<rightPages.Count?rightPages[i]:"",i);
+                    yield return (double)completed/sections.Count;
                 }
+                completed++;
             }
         }
         else
@@ -261,12 +375,16 @@ public static class A5BookPrintService
                 var body=SelectText(section,mode);
                 if(!string.IsNullOrWhiteSpace(section.Explanation))body+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
                 sectionPages[index]=document.Pages.Count+1;
-                AddPageText(document,work,Label(section,index),body);
+                foreach(var _ in AddPageText(document,work,Label(section,index),body))yield return (double)completed/sections.Count;
+                completed++;
             }
         }
+        var credits=detail.SourcesText(mode);
+        if(credits.Length>0)
+            foreach(var _ in AddPageText(document,work,BookDetail.SourcesHeading,credits))yield return 1;
         AddBackcover(document,work,detail);
         foreach(var pair in tocPageText)
            pair.Value.Text=sectionPages.TryGetValue(pair.Key,out int page)?page.ToString(Greek):"–";
-        return document;
+        yield return 1;
     }
 }

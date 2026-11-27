@@ -1,6 +1,7 @@
 // Windows .NET Framework bootstrap. Installs only the three bounded, hashed
 // embedded files; the actual installer is Inno Setup. No network or elevation.
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Text;
 using System.Diagnostics;
@@ -40,6 +41,19 @@ internal static class Bootstrap
             if(!Equal(hash.Hash,expected))throw new InvalidDataException("Installer payload SHA-256 mismatch.");
         }
     }
+    // Re-reads the file through a handle that stays open until Setup ends. While it is open,
+    // no other process can rewrite, delete or rename the file, or rename its folder.
+    private static FileStream Lock(string path,byte[] expected)
+    {
+        var held=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read);
+        try
+        {
+            using(var hash=SHA256.Create())
+                if(!Equal(hash.ComputeHash(held),expected))throw new InvalidDataException("Installer payload changed after extraction.");
+            return held;
+        }
+        catch{held.Dispose();throw;}
+    }
     private static bool Equal(byte[] a,byte[] b)
     {
         if(a.Length!=b.Length)return false;
@@ -49,6 +63,7 @@ internal static class Bootstrap
     public static int Main(string[] args)
     {
         string temp=null;
+        var held=new List<FileStream>();
         bool silent=Array.Exists(args,a=>a.Equals("/SILENT",StringComparison.OrdinalIgnoreCase)||a.Equals("/VERYSILENT",StringComparison.OrdinalIgnoreCase));
         try
         {
@@ -69,9 +84,9 @@ internal static class Bootstrap
                 temp=Path.Combine(Path.GetTempPath(),"HellenikaSetup-"+Guid.NewGuid().ToString("N"));
                 Directory.CreateDirectory(temp);Directory.CreateDirectory(Path.Combine(temp,"Data"));
                 file.Position=file.Length-FooterSize-total;
-                Extract(file,sizes[0],hashes[0],Path.Combine(temp,"Setup.exe"));
-                Extract(file,sizes[1],hashes[1],Path.Combine(temp,"Data","hellenika-content.zip"));
-                Extract(file,sizes[2],hashes[2],Path.Combine(temp,"Data","Manuscripts-Volume-A.pdf"));
+                string[] outputs={Path.Combine(temp,"Setup.exe"),Path.Combine(temp,"Data","hellenika-content.zip"),Path.Combine(temp,"Data","Manuscripts-Volume-A.pdf")};
+                for(int i=0;i<outputs.Length;i++)Extract(file,sizes[i],hashes[i],outputs[i]);
+                for(int i=0;i<outputs.Length;i++)held.Add(Lock(outputs[i],hashes[i]));
             }
             string arguments=String.Join(" ",Array.ConvertAll(args,Quote));
             using(var process=Process.Start(new ProcessStartInfo(Path.Combine(temp,"Setup.exe"),arguments)
@@ -89,6 +104,7 @@ internal static class Bootstrap
         }
         finally
         {
+            foreach(var stream in held)stream.Dispose();
             if(temp!=null)try{Directory.Delete(temp,true);}catch(IOException){}catch(UnauthorizedAccessException){}
         }
     }

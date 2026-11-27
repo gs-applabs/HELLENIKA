@@ -6,8 +6,6 @@ namespace Hellenika.Desktop.Wpf.Services;
 /// <summary>Local-only reading progress, notes and bookmarks. Nothing is uploaded.</summary>
 public sealed class ReaderStateStore
 {
-    private static readonly string StatePath = Path.Combine(
-        ProfilePaths.Root, "reader-state.json");
     private sealed class State
     {
         public string LastWork { get; set; } = "";
@@ -22,30 +20,74 @@ public sealed class ReaderStateStore
         public Dictionary<string, string> Notes { get; set; } = new(StringComparer.Ordinal);
     }
     private readonly State _state;
-    private ReaderStateStore(State state) { _state = state; }
-    public static ReaderStateStore Open()
+    private readonly string _path;
+    private bool _dirty;
+    private bool _blocked; // an existing profile that cannot be read or set aside is never overwritten
+    /// <summary>Set when the profile on disk was damaged or unreadable at start-up.</summary>
+    public string LoadWarning {get;private set;}="";
+    /// <summary>Empty after a successful write.</summary>
+    public string SaveError {get;private set;}="";
+    public bool HasUnsavedChanges=>_dirty;
+    public event Action? StatusChanged;
+    private ReaderStateStore(State state,string path) { _state = state; _path = path; }
+    private enum LoadProblem { None, Missing, Damaged, Unreadable }
+    public static ReaderStateStore Open(string? path=null)
     {
+        path??=Path.Combine(ProfilePaths.Root,"reader-state.json");
+        var current=TryLoad(path,out var problem);
+        if(current!=null)return new ReaderStateStore(current,path);
+        if(problem==LoadProblem.Unreadable)return Blocked(path);
+        string warning="";
+        if(problem==LoadProblem.Damaged)
+        {
+            if(SetAside(path) is not { } kept)return Blocked(path);
+            warning=$"Το αρχείο σημειώσεων και ρυθμίσεων ήταν κατεστραμμένο. Διατηρήθηκε ως «{kept}». ";
+        }
+        string backup=path+".bak";
+        var previous=TryLoad(backup,out var backupProblem);
+        if(previous!=null)
+            return new ReaderStateStore(previous,path){_dirty=true,
+                LoadWarning=(warning.Length>0?warning:"Έλειπε το αρχείο σημειώσεων. ")+"Επαναφέρθηκε το τελευταίο αντίγραφο ασφαλείας."};
+        if(backupProblem==LoadProblem.Unreadable)return Blocked(path);
+        if(backupProblem==LoadProblem.Damaged&&SetAside(backup)==null)return Blocked(path);
+        return new ReaderStateStore(new State(),path){LoadWarning=warning.Length>0?warning+"Δεν υπάρχει χρησιμοποιήσιμο αντίγραφο ασφαλείας.":""};
+    }
+    private static ReaderStateStore Blocked(string path)=>new(new State(),path){_blocked=true,
+        LoadWarning="Δεν ήταν δυνατή η ανάγνωση των αποθηκευμένων σημειώσεων. Για να μη χαθούν, δεν θα γραφτεί τίποτα πάνω τους: κλείστε την εφαρμογή και δοκιμάστε ξανά ("+path+")."};
+    private static string? SetAside(string path)
+    {
+        string kept=path+".damaged-"+DateTime.Now.ToString("yyyyMMdd-HHmmss-fff");
+        try{File.Move(path,kept);return Path.GetFileName(kept);}
+        catch(IOException){return null;}
+        catch(UnauthorizedAccessException){return null;}
+    }
+    private static State? TryLoad(string path,out LoadProblem problem)
+    {
+        problem=LoadProblem.None;
+        string json;
+        try{json=File.ReadAllText(path);}
+        catch(FileNotFoundException){problem=LoadProblem.Missing;return null;}
+        catch(DirectoryNotFoundException){problem=LoadProblem.Missing;return null;}
+        catch(IOException){problem=LoadProblem.Unreadable;return null;}
+        catch(UnauthorizedAccessException){problem=LoadProblem.Unreadable;return null;}
         try
         {
-            if (File.Exists(StatePath))
+            var parsed = JsonSerializer.Deserialize<State>(json);
+            if (parsed != null)
             {
-                var parsed = JsonSerializer.Deserialize<State>(File.ReadAllText(StatePath));
-                if (parsed != null)
-                {
-                    parsed.Positions ??= new(StringComparer.Ordinal);
-                    parsed.Favorites ??= new(StringComparer.Ordinal);
-                    parsed.Highlights ??= [];
-                    parsed.Collections = new Dictionary<string,HashSet<string>>(parsed.Collections ?? new(),StringComparer.OrdinalIgnoreCase);
-                    parsed.Bookmarks ??= new(StringComparer.Ordinal);
-                    parsed.Notes ??= new(StringComparer.Ordinal);
-                    if(!string.IsNullOrEmpty(parsed.LastWork) && !string.IsNullOrEmpty(parsed.LastSection))
-                        parsed.Positions.TryAdd(parsed.LastWork,parsed.LastSection);
-                    return new ReaderStateStore(parsed);
-                }
+                parsed.Positions ??= new(StringComparer.Ordinal);
+                parsed.Favorites ??= new(StringComparer.Ordinal);
+                parsed.Highlights ??= [];
+                parsed.Collections = new Dictionary<string,HashSet<string>>(parsed.Collections ?? new(),StringComparer.OrdinalIgnoreCase);
+                parsed.Bookmarks ??= new(StringComparer.Ordinal);
+                parsed.Notes ??= new(StringComparer.Ordinal);
+                if(!string.IsNullOrEmpty(parsed.LastWork) && !string.IsNullOrEmpty(parsed.LastSection))
+                    parsed.Positions.TryAdd(parsed.LastWork,parsed.LastSection);
+                return parsed;
             }
         }
-        catch (Exception) { /* Damaged preferences cannot prevent offline reading. */ }
-        return new ReaderStateStore(new State());
+        catch (Exception) { /* Any unusable content counts as damaged; the file itself is kept. */ }
+        problem=LoadProblem.Damaged;return null;
     }
     public string LastWork => _state.LastWork;
     public string LastSection => _state.LastSection;
@@ -97,38 +139,53 @@ public sealed class ReaderStateStore
         if (!_state.Bookmarks.Add(key)) _state.Bookmarks.Remove(key);
         Save();
     }
-    public void SaveNote(string workId, string sectionRef, string text)
+    public bool SaveNote(string workId, string sectionRef, string text)
     {
         var key=Key(workId,sectionRef);
         if (string.IsNullOrWhiteSpace(text)) _state.Notes.Remove(key);
         else _state.Notes[key]=text;
-        Save();
+        return Save();
     }
     public void SavePosition(string workId, string sectionRef, string mode, double fontSize)
     {
+        if(_state.LastWork==workId && _state.LastSection==sectionRef && _state.Mode==mode && _state.FontSize==fontSize)return;
         _state.LastWork=workId; _state.LastSection=sectionRef;
         _state.Positions[workId]=sectionRef;
         _state.Mode=mode; _state.FontSize=fontSize;
-        // Reading-position changes are buffered to avoid repeated writes to SSD.
+        // Reading-position changes are buffered; the periodic autosave writes them.
+        _dirty=true;
     }
-    public void Flush()
-    {
-        Save();
-    }
+    /// <summary>Writes pending changes. False when they are still only in memory.</summary>
+    public bool Flush() => !_dirty || Save();
     private static string Key(string workId, string sectionRef) => workId+"::"+sectionRef;
-    private void Save()
+    private bool Save()
     {
+        _dirty=true;
+        if(_blocked)return Report("Οι αλλαγές δεν αποθηκεύονται, γιατί το υπάρχον αρχείο σημειώσεων δεν διαβάστηκε.");
         try
         {
-            var dir=Path.GetDirectoryName(StatePath)!;
+            var dir=Path.GetDirectoryName(_path)!;
             Directory.CreateDirectory(dir);
-            var tmp=StatePath+"."+Guid.NewGuid().ToString("N")+".tmp";
+            var tmp=_path+"."+Guid.NewGuid().ToString("N")+".tmp";
             try {
-                File.WriteAllText(tmp, JsonSerializer.Serialize(_state,new JsonSerializerOptions{WriteIndented=true}));
-                File.Move(tmp,StatePath,true);
+                using(var stream=new FileStream(tmp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
+                {
+                    JsonSerializer.Serialize(stream,_state,new JsonSerializerOptions{WriteIndented=true});
+                    stream.Flush(true);
+                }
+                // Replace keeps the previous good profile as .bak.
+                if(File.Exists(_path))File.Replace(tmp,_path,_path+".bak");
+                else File.Move(tmp,_path);
             } finally { if(File.Exists(tmp))File.Delete(tmp); }
+            _dirty=false;
+            return Report("");
         }
-        catch (IOException) { /* Keep reading when profile or disk is read-only. */ }
-        catch (UnauthorizedAccessException) { }
+        catch (IOException ex) { return Report("Δεν αποθηκεύτηκαν οι αλλαγές: "+ex.Message); }
+        catch (UnauthorizedAccessException ex) { return Report("Δεν αποθηκεύτηκαν οι αλλαγές: "+ex.Message); }
+    }
+    private bool Report(string error)
+    {
+        if(SaveError!=error){SaveError=error;StatusChanged?.Invoke();}
+        return error.Length==0;
     }
 }

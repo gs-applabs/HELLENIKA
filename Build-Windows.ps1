@@ -16,6 +16,9 @@ try {
   New-Item -ItemType Directory -Path $stage,$dist -Force | Out-Null
   Copy-Item "$root/Hellenika.Desktop.Wpf" $stage -Recurse
   Copy-Item "$root/tests" $stage -Recurse
+  Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE" $stage
+  New-Item -ItemType Directory -Path "$stage/installer/languages" -Force | Out-Null
+  Copy-Item "$root/installer/languages/INNO-LICENSE.txt" "$stage/installer/languages"
   Remove-Item "$stage/Hellenika.Desktop.Wpf/Data" -Recurse -Force
   python "$stage/tests/make_ci_fixture.py"
   CheckExit 'Fixture creation failed'

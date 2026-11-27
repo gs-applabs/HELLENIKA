@@ -23,6 +23,14 @@
     <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
     <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
   </ItemGroup>
+  <!-- Licences travel with every published build. -->
+  <ItemGroup>
+    <None Include="..\THIRD_PARTY_NOTICES.md;..\LICENSE;..\installer\languages\INNO-LICENSE.txt" Condition="Exists('..\THIRD_PARTY_NOTICES.md')">
+      <Link>licenses\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </None>
+  </ItemGroup>
   <!-- Collect native binaries after restore and fail fast instead of shipping a broken executable. -->
   <Target Name="BundleWebPForOffline" BeforeTargets="AssignTargetPaths" DependsOnTargets="ResolvePackageAssets">
     <ItemGroup>
