@@ -53,11 +53,11 @@ jobs:
                       var png=new PngBitmapEncoder();png.Frames.Add(BitmapFrame.Create(bitmap));
                       using var stream=File.Create(Path.Combine(output,name+".png"));png.Save(stream);
                   }
-                  foreach(var theme in Enum.GetValues<ThemeMode>())
+                  foreach(var theme in Enum.GetValues<Services.ThemeMode>())
                   {
                       SelectTheme(theme);_viewModel.AllWorksCommand.Execute(null);_viewModel.IsListMode=false;Save(theme+"-library");
                   }
-                  SelectTheme(ThemeMode.Parchment);
+                  SelectTheme(Services.ThemeMode.Parchment);
                   _viewModel.IsListMode=true;Save("library-list");
                   _viewModel.ShowAuthorsCommand.Execute(null);Save("authors");
                   _viewModel.AllWorksCommand.Execute(null);_viewModel.IsListMode=false;
