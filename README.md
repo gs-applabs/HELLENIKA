@@ -1,23 +1,25 @@
 <p align="center"><img src="docs/gs-applabs-banner.svg" width="100%" alt="HELLENIKA — GS App Labs"/></p>
 
+<p align="center"><b>PRIVATE DEVELOPMENT · ΙΔΙΩΤΙΚΗ ΑΝΑΠΤΥΞΗ</b><br/><sub>Prepared for a future launch only after explicit owner approval.</sub></p>
+
 <p align="center"><a href="docs/GS-APP-LABS-FAQ.md">Private FAQ / Συχνές ερωτήσεις</a> · <a href="../../issues/new/choose">Feedback / Προτάσεις</a></p>
 
 <p align="center"><b>Classical Greek literature</b><br/>Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας και μεταφράσεων.</p>
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
 
 
-## Current screenshot gallery / Νέα στιγμιότυπα
+## Product showcase / Παρουσίαση προϊόντος
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="docs/product-snapshots/Parchment-library.png"><img src="docs/product-snapshots/Parchment-library.png" width="100%" alt="Library / Βιβλιοθήκη"/></a><br/><sub>Library / Βιβλιοθήκη</sub></td>
-<td width="50%" valign="top"><a href="docs/product-snapshots/reader-triple.png"><img src="docs/product-snapshots/reader-triple.png" width="100%" alt="Three-language reader / Τρεις γλώσσες"/></a><br/><sub>Three-language reader / Τρεις γλώσσες</sub></td>
+<td width="50%" valign="top"><a href="docs/SHOWCASE.md"><img src="docs/product-snapshots/Parchment-library.png" alt="Parchment / Περγαμηνή" width="100%"/></a><br/><sub>Parchment / Περγαμηνή</sub></td>
+<td width="50%" valign="top"><a href="docs/SHOWCASE.md"><img src="docs/product-snapshots/Dark-library.png" alt="Dark / Σκούρο" width="100%"/></a><br/><sub>Dark / Σκούρο</sub></td>
 </tr>
 </table>
 
-**[Browse application screenshots / Προβολή στιγμιοτύπων](docs/product-snapshots/README.md)** · [Capture workflow / Μηχανισμός λήψης](../../actions/workflows/product-snapshots.yml)
+**[Explore the visual gallery / Εξερεύνηση της συλλογής (15)](docs/SHOWCASE.md)** · [Original snapshots / Αρχικά στιγμιότυπα](docs/product-snapshots/README.md)
 
-<sub>Screenshots use synthetic CI test texts and covers. / Δοκιμαστικά κείμενα και εξώφυλλα, όχι η πλήρης βιβλιοθήκη.</sub>
+<sub>Actual interface with synthetic CI test texts and covers. These images do not depict the complete library or certify translations. / Πραγματική διεπαφή με συνθετικά δοκιμαστικά κείμενα και εξώφυλλα· όχι πλήρης βιβλιοθήκη ή φιλολογική πιστοποίηση. Capture source: `1b3164c7fc51`. This preview may predate the current development branch.</sub>
 
 ## Product overview / Επισκόπηση προϊόντος
 
