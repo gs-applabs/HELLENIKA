@@ -4,6 +4,19 @@
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
 
 
+## Current screenshot gallery / Νέα στιγμιότυπα
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="docs/product-snapshots/Parchment-library.png"><img src="docs/product-snapshots/Parchment-library.png" width="100%" alt="Library / Βιβλιοθήκη"/></a><br/><sub>Library / Βιβλιοθήκη</sub></td>
+<td width="50%" valign="top"><a href="docs/product-snapshots/reader-triple.png"><img src="docs/product-snapshots/reader-triple.png" width="100%" alt="Three-language reader / Τρεις γλώσσες"/></a><br/><sub>Three-language reader / Τρεις γλώσσες</sub></td>
+</tr>
+</table>
+
+**[Browse application screenshots / Προβολή στιγμιοτύπων](docs/product-snapshots/README.md)** · [Capture workflow / Μηχανισμός λήψης](../../actions/workflows/product-snapshots.yml)
+
+<sub>Screenshots use synthetic CI test texts and covers. / Δοκιμαστικά κείμενα και εξώφυλλα, όχι η πλήρης βιβλιοθήκη.</sub>
+
 ## Product overview / Επισκόπηση προϊόντος
 
 An offline library of ancient Greek literature, designed for study and parallel reading. / Βιβλιοθήκη αρχαίας ελληνικής γραμματείας για μελέτη και παράλληλη ανάγνωση.
@@ -79,9 +92,3 @@ The Windows WPF application provides an offline catalogue, parallel Greek/Englis
 - [Ιστότοπος](https://elliniki-grammateia.mistywillow16.chatgpt.site)
 
 Προέλευση κώδικα: [Opsis.UI b9b36fd](https://github.com/gs-applabs/Opsis.UI/commit/b9b36fd4844cf92e21472ec3e0d6bff4ade5062e). Το κοινό OpsisUI διατηρείται ως ανεξάρτητο έργο. Η ενσωματωμένη WPF παλέτα προέρχεται από 0.6.0· δεν δηλώνεται ως πιστοποιημένη 0.6.1.
-
-
-## Current screenshot gallery / Νέα στιγμιότυπα
-
-[Browse application screenshots / Προβολή στιγμιοτύπων](docs/product-snapshots/README.md)
-
