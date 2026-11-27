@@ -1,0 +1,136 @@
+name: Product snapshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/product-snapshots.yml']
+permissions:
+  contents: write
+concurrency:
+  group: product-snapshots
+  cancel-in-progress: false
+jobs:
+  capture:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build temporary screenshot harness and fixture
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python tests/make_ci_fixture.py
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture failed' }
+          $source = @'
+          using System;
+          using System.IO;
+          using System.Linq;
+          using System.Windows;
+          using System.Windows.Media;
+          using System.Windows.Media.Imaging;
+          using Hellenika.Desktop.Wpf.Services;
+          namespace Hellenika.Desktop.Wpf;
+          public partial class MainWindow
+          {
+              internal void CaptureProductGallery(string output)
+              {
+                  Directory.CreateDirectory(output);
+                  Width=1400;Height=850;
+                  void Save(string name)
+                  {
+                      UpdateLayout();
+                      int w=(int)Math.Ceiling(ActualWidth),h=(int)Math.Ceiling(ActualHeight);
+                      if(w<400||h<300)throw new InvalidOperationException("Window too small");
+                      var bitmap=new RenderTargetBitmap(w,h,96,96,PixelFormats.Pbgra32);
+                      bitmap.Render(this);
+                      var png=new PngBitmapEncoder();png.Frames.Add(BitmapFrame.Create(bitmap));
+                      using var stream=File.Create(Path.Combine(output,name+".png"));png.Save(stream);
+                  }
+                  foreach(var theme in Enum.GetValues<ThemeMode>())
+                  {
+                      SelectTheme(theme);_viewModel.AllWorksCommand.Execute(null);_viewModel.IsListMode=false;Save(theme+"-library");
+                  }
+                  SelectTheme(ThemeMode.Parchment);
+                  _viewModel.IsListMode=true;Save("library-list");
+                  _viewModel.ShowAuthorsCommand.Execute(null);Save("authors");
+                  _viewModel.AllWorksCommand.Execute(null);_viewModel.IsListMode=false;
+                  _viewModel.SelectedWork=_repository.Works.First();
+                  if(!_viewModel.CanExport)throw new InvalidOperationException("Missing readable fixture");
+                  ToggleReaderFocus();
+                  _viewModel.SetAncientCommand.Execute(null);Save("reader-ancient");
+                  _viewModel.SetModernCommand.Execute(null);Save("reader-modern");
+                  _viewModel.SetEnglishCommand.Execute(null);Save("reader-english");
+                  _viewModel.SetParallelCommand.Execute(null);Save("reader-parallel-modern");
+                  _viewModel.SetParallelEnglishCommand.Execute(null);Save("reader-parallel-english");
+                  _viewModel.SetTripleCommand.Execute(null);Save("reader-triple");
+                  ToggleReaderFocus();
+              }
+          }
+          '@
+          Set-Content Hellenika.Desktop.Wpf/ProductGallery.cs -Value $source -Encoding utf8
+          $path = 'Hellenika.Desktop.Wpf/App.xaml.cs'
+          $code = Get-Content $path -Raw
+          $needle = 'var readerHeight=main.ReaderHeightAtMinimumSize();'
+          if (!$code.Contains($needle)) { throw 'Smoke UI hook not found' }
+          $code = $code.Replace($needle,'if (Environment.GetEnvironmentVariable("GS_SNAPSHOT_DIR") is { } gallery) main.CaptureProductGallery(gallery);' + "`n" + $needle)
+          Set-Content $path $code -Encoding utf8
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o "$env:RUNNER_TEMP/hellenika-capture-build"
+          if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
+          $exe = Join-Path $env:RUNNER_TEMP 'hellenika-capture-build/Hellenika.Desktop.Wpf.exe'
+          python tests/append_overlay.py --exe $exe --corpus Hellenika.Desktop.Wpf/Data/hellenika-content.zip --pdf-a Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-A.pdf --pdf-b Hellenika.Desktop.Wpf/Data/Manuscripts-Volume-B.pdf
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture overlay failed' }
+          $env:GS_SNAPSHOT_DIR = Join-Path $env:RUNNER_TEMP 'product-snapshots'
+          $p = Start-Process -FilePath $exe -ArgumentList '--smoke-ui' -PassThru
+          if (!$p.WaitForExit(180000)) { Stop-Process -Id $p.Id -Force; throw 'Screenshot timeout' }
+          if ($p.ExitCode -ne 0) { throw "Screenshot capture failed: $($p.ExitCode)" }
+      - name: Validate and publish gallery
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $src = Join-Path $env:RUNNER_TEMP 'product-snapshots'
+          $files = @(Get-ChildItem $src -Recurse -File -Filter '*.png')
+          if ($files.Count -lt 15) { throw "Too few screenshots: $($files.Count)" }
+          Add-Type -AssemblyName System.Drawing
+          foreach ($file in $files) {
+            $image = [Drawing.Image]::FromFile($file.FullName)
+            try { if ($image.Width -lt 32 -or $image.Height -lt 32) { throw "Invalid image: $($file.Name)" } } finally { $image.Dispose() }
+          }
+          $dest = 'docs/product-snapshots'
+          if (Test-Path $dest) { Remove-Item $dest -Recurse -Force }
+          New-Item -ItemType Directory -Force $dest | Out-Null
+          $lines = @('# Application screenshots / Στιγμιότυπα εφαρμογής', '', "Source commit: $env:GITHUB_SHA", '', 'Actual WPF library and reader with SYNTHETIC CI FIXTURE texts and covers. Private UI preview only; not a production library or verified literary content.', '')
+          foreach ($file in ($files | Sort-Object FullName)) {
+            $relative = [IO.Path]::GetRelativePath($src, $file.FullName).Replace('\','/')
+            $target = Join-Path $dest $relative
+            New-Item -ItemType Directory -Force (Split-Path $target) | Out-Null
+            Copy-Item $file.FullName $target
+            $lines += @("### $relative", '', "![$relative]($relative)", '')
+          }
+          $lines | Set-Content "$dest/README.md" -Encoding utf8
+          $readme = Get-Content README.md -Raw
+          if (!$readme.Contains('docs/product-snapshots/README.md')) {
+            $readme += "`n`n## Current screenshot gallery / Νέα στιγμιότυπα`n`n[Browse application screenshots / Προβολή στιγμιοτύπων](docs/product-snapshots/README.md)`n"
+            Set-Content README.md $readme -Encoding utf8
+          }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/product-snapshots README.md
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          git commit -m 'docs: refresh application screenshots'
+          if ($LASTEXITCODE -ne 0) { throw 'Commit failed' }
+          git push origin HEAD:main
+          if ($LASTEXITCODE -ne 0) { throw 'Push rejected; no forced update' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-snapshots
+          path: ${{ runner.temp }}/product-snapshots/**/*.png
+          if-no-files-found: warn
