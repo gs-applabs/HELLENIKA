@@ -1,3 +1,10 @@
+<p align="center"><img src="docs/gs-applabs-banner.svg" width="100%" alt="HELLENIKA — GS App Labs"/></p>
+
+<p align="center"><b>Classical Greek literature</b><br/>Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας και μεταφράσεων.</p>
+<p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
+
+---
+
 # HELLENIKA — ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ · 1.1.0 BETA
 
 [![Windows CI](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml/badge.svg)](https://github.com/gs-applabs/HELLENIKA/actions/workflows/hellenika-wpf11-ci.yml)
