@@ -3,7 +3,27 @@
 <p align="center"><b>Classical Greek literature</b><br/>Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας και μεταφράσεων.</p>
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
 
+
+## Product overview / Επισκόπηση προϊόντος
+
+An offline library of ancient Greek literature, designed for study and parallel reading. / Βιβλιοθήκη αρχαίας ελληνικής γραμματείας για μελέτη και παράλληλη ανάγνωση.
+
+| Area / Ενότητα | Capabilities / Δυνατότητες |
+|---|---|
+| **Read / Ανάγνωση** | Original texts, modern Greek and English where available / Πρωτότυπο και μεταφράσεις όπου υπάρχουν |
+| **Explore / Εξερεύνηση** | Authors, works, collections and search / Συγγραφείς, έργα, συλλογές και αναζήτηση |
+| **Publish / Έκδοση** | A5 book layout, local annotations and export / Σελιδοποίηση A5, σημειώσεις και εξαγωγές |
+
+### Technical profile / Τεχνικά στοιχεία
+
+- **Platform / Πλατφόρμα:** Windows x64 · WPF · .NET 11.
+- **Status / Κατάσταση:** 1.1.0 BETA per current README. Translation and acceptance testing remain incomplete; not a certified final edition.
+- **Documentation / Τεκμηρίωση:** Use the build guide and offline data instructions below.
+- **Access / Πρόσβαση:** Private repository; no public distribution is implied. / Ιδιωτικό αποθετήριο, χωρίς δημόσια διάθεση.
+
 ---
+
+## Full documentation / Αναλυτική τεκμηρίωση
 
 # HELLENIKA — ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ · 1.1.0 BETA
 
