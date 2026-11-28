@@ -1,7 +1,7 @@
 {
-  "pass": 99,
-  "master_sha256": "40c044c64b3d58d8e420953df67a709e14a205e0a51532421bd9d8552999577b",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P99-CONSOLIDATED.zip",
+  "pass": 100,
+  "master_sha256": "a3bf136eda3d262524609c76890b31adc24c7d6f4117eff3a2b98dbfa120f7ed",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P100.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,52 +9,51 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40853,
+    "el": 40859,
     "en": 51340,
-    "aristotle_el": 4143,
+    "aristotle_el": 4149,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-aa",
     "refs": [
-      "91",
-      "92",
-      "93",
-      "94",
-      "95",
-      "96",
-      "97"
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103"
     ],
-    "new_el": 7,
-    "words": 2937,
+    "new_el": 6,
+    "words": 2565,
     "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "98",
+    "next_ref": "104",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; ref 90 exact SHA-256 match. Difficult readings at 905b and 906a marked. Historical acoustics and olfaction."
+    "source_note": "Pinned Eulogikon source; ref 97 exact SHA-256 match. Difficult readings at 908a, 908b, 909a and 910a marked. Historical medical and climatic theories, not modern guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P99_CONSOLIDATED",
+    "full_master_validation": "PASS_LOCAL_P100",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
     "production_corpus": "NOT_RUN",
-    "history_successor": "PASS_LOCAL_P98_P99C_P99_P99C",
+    "history_successor": "PASS_LOCAL_P99_CONSOLIDATED_TO_P100",
     "history_regression_rejection": "PASS_LOCAL_P99_TO_P98"
   },
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 166,
-    "remaining_target": 334
+    "completed": 172,
+    "remaining_target": 328
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P99-CONSOLIDATED.bundle",
-    "commit": "b62a2567eb3369265e8f9bc9594342abae397ca8",
+    "filename": "HELLENIKA-TRANSLATIONS-P100.bundle",
+    "commit": "3ba3c3ecbc1cfa3e689e8e1394374739a238ec76",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
   },
-  "consolidation_revision": 1,
+  "consolidation_revision": 0,
   "consolidation": {
     "base_pass": 99,
     "archives_verified": 35,
