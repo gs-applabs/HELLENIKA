@@ -1,7 +1,7 @@
 {
   "pass": 99,
-  "master_sha256": "e730a069e8696784b7cb4788590868214912180f8e965d01c7fe5cd864e3c09b",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P99.zip",
+  "master_sha256": "40c044c64b3d58d8e420953df67a709e14a205e0a51532421bd9d8552999577b",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P99-CONSOLIDATED.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -35,11 +35,13 @@
     "source_note": "Pinned Eulogikon source; ref 90 exact SHA-256 match. Difficult readings at 905b and 906a marked. Historical acoustics and olfaction."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P99",
+    "full_master_validation": "PASS_LOCAL_P99_CONSOLIDATED",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
-    "production_corpus": "NOT_RUN"
+    "production_corpus": "NOT_RUN",
+    "history_successor": "PASS_LOCAL_P98_P99C_P99_P99C",
+    "history_regression_rejection": "PASS_LOCAL_P99_TO_P98"
   },
   "active_batch": {
     "number": 4,
@@ -48,8 +50,33 @@
     "remaining_target": 334
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P99.bundle",
-    "commit": "d7e7b67c1ca457eeaa5a94a601cf86ef9ffb1f47",
+    "filename": "HELLENIKA-TRANSLATIONS-P99-CONSOLIDATED.bundle",
+    "commit": "b62a2567eb3369265e8f9bc9594342abae397ca8",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
+  },
+  "consolidation_revision": 1,
+  "consolidation": {
+    "base_pass": 99,
+    "archives_verified": 35,
+    "missing_previous_translations": 0,
+    "changed_previous_translations": 0,
+    "empty_blocks": 0,
+    "duplicate_aristotle_entries": 0,
+    "english_variant_refs": 80,
+    "variant_works": {
+      "pfk-cn": 55,
+      "pfk-cc": 25
+    },
+    "report_path_in_master": "workflow/consolidation-audit.json",
+    "report_sha256": "86666934f28fdd95b6afb7bb280b68ac5f02c479794895bdd77f0da9499dd2b3",
+    "scope": "Accessible archives and searchable conversations; not exhaustive account export or fresh full original corpus audit.",
+    "metadata_correction": "1368 -> 1369 full EL works",
+    "works_with_gaps": 2824,
+    "el_complete_works": 1369,
+    "en_complete_works": 1250,
+    "bilingual_complete_works": 1243,
+    "aristotle_el_missing": 1611,
+    "aristotle_en_missing": 2463,
+    "source_only_candidates_from_previous_audit": 1708
   }
 }
