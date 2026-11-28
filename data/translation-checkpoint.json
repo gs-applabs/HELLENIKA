@@ -1,7 +1,7 @@
 {
-  "pass": 77,
-  "master_sha256": "f1f2a26023512e8e743ddc9738ae6fb4bb5b39eb785bd6abe8522f4e5d0696ba",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P77.zip",
+  "pass": 78,
+  "master_sha256": "7c25b875f0328ba317529dd98d26f6da400a4f6372cf3f5fd09baf204b065cbe",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P78.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,29 +9,28 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40699,
+    "el": 40704,
     "en": 51340,
-    "aristotle_el": 3989,
+    "aristotle_el": 3994,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-bz",
     "refs": [
-      "118",
-      "119",
-      "120",
-      "121",
-      "122",
-      "123"
+      "125",
+      "126",
+      "127",
+      "128",
+      "129"
     ],
-    "new_el": 6,
-    "words": 2787,
-    "next_ref": "125",
+    "new_el": 5,
+    "words": 2538,
+    "next_ref": "130",
     "editorial_status": "DRAFT_UNREVIEWED"
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P77",
+    "full_master_validation": "PASS_LOCAL_P78",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -40,7 +39,7 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 12,
-    "remaining_target": 488
+    "completed": 17,
+    "remaining_target": 483
   }
 }
