@@ -1,7 +1,7 @@
 {
-  "pass": 88,
-  "master_sha256": "025f0407b9c863ff1ce02616788e083585c3253fd763d39b3a34ed0277da0870",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P88.zip",
+  "pass": 89,
+  "master_sha256": "545fc5951e9c98334f9910486e68b240048ab033f274787bc4ae58f9457d64b5",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P89.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,32 +9,33 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40779,
+    "el": 40786,
     "en": 51340,
-    "aristotle_el": 4069,
+    "aristotle_el": 4076,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-aa",
     "refs": [
-      "18",
-      "19",
-      "20",
-      "21",
-      "22",
-      "23"
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
     ],
-    "new_el": 6,
-    "words": 2374,
+    "new_el": 7,
+    "words": 2971,
     "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "24",
+    "next_ref": "31",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; ref 17 exact SHA-256 match. Historical physiology, not medical guidance."
+    "source_note": "Pinned Eulogikon source; ref 23 exact SHA-256 match. Historical physiology, not medical guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P88",
+    "full_master_validation": "PASS_LOCAL_P89",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -43,12 +44,12 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 92,
-    "remaining_target": 408
+    "completed": 99,
+    "remaining_target": 401
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P88.bundle",
-    "commit": "889a98ccbc977ad8faa8af4367a74c73529a9833",
+    "filename": "HELLENIKA-TRANSLATIONS-P89.bundle",
+    "commit": "50a1e13038ee2b3336d67604d43d3eba74bba129",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
   }
 }
