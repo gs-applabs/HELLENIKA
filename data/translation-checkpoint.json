@@ -1,7 +1,7 @@
 {
-  "pass": 85,
-  "master_sha256": "60e8f2b14c527ef262af1d295bc9cdb6600456e059a6137dcb5dca2e24134cf8",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P85.zip",
+  "pass": 86,
+  "master_sha256": "b1243d5a38321e81f7e340441067f3a78e0a968a2abce17a2d65fccb9f387f0d",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P86.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,36 +9,35 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40756,
+    "el": 40765,
     "en": 51340,
-    "aristotle_el": 4046,
+    "aristotle_el": 4055,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
-    "work": "hgw-bz",
+    "work": "hgw-aa",
     "refs": [
-      "172",
-      "173",
-      "174",
-      "175",
-      "176",
-      "177",
-      "178",
-      "179",
-      "180",
-      "181"
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
     ],
-    "new_el": 10,
-    "words": 4335,
-    "complete_el": true,
+    "new_el": 9,
+    "words": 3372,
+    "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "1",
+    "next_ref": "10",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Crux annotation at 1338a and license footer after 1342b excluded from semantic translation."
+    "source_note": "Pinned Eulogikon source; existing ref 218 retained. Historical medicine, not medical guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P85",
+    "full_master_validation": "PASS_LOCAL_P86",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -47,7 +46,7 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 69,
-    "remaining_target": 431
+    "completed": 78,
+    "remaining_target": 422
   }
 }
