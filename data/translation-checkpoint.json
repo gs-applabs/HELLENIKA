@@ -1,7 +1,7 @@
 {
-  "pass": 84,
-  "master_sha256": "9f9b396d045ed035bbe6f6f99e89ec124ea0e6b1d2d1277cd4e876a95f8fbc27",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P84.zip",
+  "pass": 85,
+  "master_sha256": "60e8f2b14c527ef262af1d295bc9cdb6600456e059a6137dcb5dca2e24134cf8",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P85.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,31 +9,36 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40746,
+    "el": 40756,
     "en": 51340,
-    "aristotle_el": 4036,
+    "aristotle_el": 4046,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-bz",
     "refs": [
-      "165",
-      "166",
-      "167",
-      "168",
-      "169",
-      "170",
-      "171"
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "180",
+      "181"
     ],
-    "new_el": 7,
-    "words": 3140,
-    "next_ref": "172",
+    "new_el": 10,
+    "words": 4335,
+    "complete_el": true,
+    "next_work": "hgw-aa",
+    "next_ref": "1",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Lacuna at start of Pol 1334b retained; source book marker Θ preserved."
+    "source_note": "Crux annotation at 1338a and license footer after 1342b excluded from semantic translation."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P84",
+    "full_master_validation": "PASS_LOCAL_P85",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -42,7 +47,7 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 59,
-    "remaining_target": 441
+    "completed": 69,
+    "remaining_target": 431
   }
 }
