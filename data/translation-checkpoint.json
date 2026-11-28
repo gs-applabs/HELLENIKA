@@ -1,7 +1,7 @@
 {
-  "pass": 97,
-  "master_sha256": "96a4b949a94fadb31c9501eaea668ba3741832e7168f0438004dbc68a4f7bfe1",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P97.zip",
+  "pass": 98,
+  "master_sha256": "05481c4fe1d4e4ef8123c65ee52056612998d6ad7633ede05b67c445a941f91b",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P98.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,33 +9,33 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40839,
+    "el": 40846,
     "en": 51340,
-    "aristotle_el": 4129,
+    "aristotle_el": 4136,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-aa",
     "refs": [
-      "77",
-      "78",
-      "79",
-      "80",
-      "81",
-      "82",
-      "83"
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90"
     ],
     "new_el": 7,
-    "words": 2892,
+    "words": 2798,
     "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "84",
+    "next_ref": "91",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; ref 76 exact SHA-256 match. Difficult readings at 897a, 898a, 898b and 900a explicitly marked. Historical physiology, not medical guidance."
+    "source_note": "Pinned Eulogikon source; ref 83 exact SHA-256 match. Difficult readings at 902a, 902b and 903b marked. Historical acoustics and physiology, not modern guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P97",
+    "full_master_validation": "PASS_LOCAL_P98",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -44,12 +44,12 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 152,
-    "remaining_target": 348
+    "completed": 159,
+    "remaining_target": 341
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P97.bundle",
-    "commit": "ad2bf44e16ea0db749a3c9ac05cfc9a8804a60ee",
+    "filename": "HELLENIKA-TRANSLATIONS-P98.bundle",
+    "commit": "d2cad7d1c4e5241883b68a69a094397aa05deb6b",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
   }
 }
