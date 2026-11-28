@@ -11,6 +11,7 @@ import subprocess
 import sys
 import zipfile
 from import_translation_master import validate, import_corpus
+from verify_translation_successor import verify_successor
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / "data/translation-master.zip"
@@ -54,12 +55,13 @@ def main():
         f, i, editions, counts = validate(z)
     require(f["last_consolidated_pass"]["number"] == d["pass"], "Pass mismatch")
     require(all(counts[l] == d["counts"][l] for l in ("el", "en")), "Coverage mismatch")
-    if TARGET.exists():
-        require(digest(TARGET) == h, "Different MASTER already present; reconcile before replacement")
+    replace = not TARGET.exists() or digest(TARGET) != h
+    if TARGET.exists() and replace:
+        print(json.dumps({"history_verification": verify_successor(TARGET, args.master)}, ensure_ascii=False))
     if args.corpus:
         result = import_corpus(args.master, args.corpus, args.output, args.allow_rebase)
         print(json.dumps(result, ensure_ascii=False))
-    if not TARGET.exists():
+    if replace:
         temp = TARGET.with_suffix(".zip.tmp")
         require(not temp.exists(), "Temporary file exists")
         try:
