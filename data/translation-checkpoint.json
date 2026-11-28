@@ -1,7 +1,7 @@
 {
-  "pass": 83,
-  "master_sha256": "e3a0ea588458ded42a62e79634bcd2f61a004ad9387d1590f0fa1ea0af4fa947",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P83.zip",
+  "pass": 84,
+  "master_sha256": "9f9b396d045ed035bbe6f6f99e89ec124ea0e6b1d2d1277cd4e876a95f8fbc27",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P84.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,32 +9,31 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40739,
+    "el": 40746,
     "en": 51340,
-    "aristotle_el": 4029,
+    "aristotle_el": 4036,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-bz",
     "refs": [
-      "157",
-      "158",
-      "159",
-      "160",
-      "161",
-      "162",
-      "163",
-      "164"
+      "165",
+      "166",
+      "167",
+      "168",
+      "169",
+      "170",
+      "171"
     ],
-    "new_el": 8,
-    "words": 3788,
-    "next_ref": "165",
+    "new_el": 7,
+    "words": 3140,
+    "next_ref": "172",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Lacuna at end of Pol 1334a retained."
+    "source_note": "Lacuna at start of Pol 1334b retained; source book marker Θ preserved."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P83",
+    "full_master_validation": "PASS_LOCAL_P84",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -43,7 +42,7 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 52,
-    "remaining_target": 448
+    "completed": 59,
+    "remaining_target": 441
   }
 }
