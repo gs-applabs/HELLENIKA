@@ -1,7 +1,7 @@
 {
-  "pass": 91,
-  "master_sha256": "6947018016f70b1ad0ecac3bc762238e10edd9fe92ffb96ff01bb0d7eee66e97",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P91.zip",
+  "pass": 92,
+  "master_sha256": "22a4b988d2e5da2f6a15b1ed3cf52086456f074a91594219e9181cce172f1a94",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P92.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,32 +9,32 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40798,
+    "el": 40804,
     "en": 51340,
-    "aristotle_el": 4088,
+    "aristotle_el": 4094,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-aa",
     "refs": [
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48"
     ],
     "new_el": 6,
-    "words": 2652,
+    "words": 2504,
     "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "43",
+    "next_ref": "49",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; ref 36 exact SHA-256 match. Historical physiology, not medical guidance."
+    "source_note": "Pinned Eulogikon source; ref 42 exact SHA-256 match. Historical physiology, not medical guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P91",
+    "full_master_validation": "PASS_LOCAL_P92",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -43,12 +43,12 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 111,
-    "remaining_target": 389
+    "completed": 117,
+    "remaining_target": 383
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P91.bundle",
-    "commit": "384e1ce843fa5f84226712b2ae71c6d4a8ecf1e3",
+    "filename": "HELLENIKA-TRANSLATIONS-P92.bundle",
+    "commit": "1bd7bc9af4eb17a0d4ac0478c632bc50b82b3ff2",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
   }
 }
