@@ -1,7 +1,7 @@
 {
-  "pass": 86,
-  "master_sha256": "b1243d5a38321e81f7e340441067f3a78e0a968a2abce17a2d65fccb9f387f0d",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P86.zip",
+  "pass": 87,
+  "master_sha256": "6a7fb8006d924950c1b9fbc352fd7f274de231aed34fd08a4ee4bb5a73818591",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P87.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,35 +9,34 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40765,
+    "el": 40773,
     "en": 51340,
-    "aristotle_el": 4055,
+    "aristotle_el": 4063,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
     "work": "hgw-aa",
     "refs": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
     ],
-    "new_el": 9,
-    "words": 3372,
+    "new_el": 8,
+    "words": 3211,
     "complete_el": false,
     "next_work": "hgw-aa",
-    "next_ref": "10",
+    "next_ref": "18",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; existing ref 218 retained. Historical medicine, not medical guidance."
+    "source_note": "Pinned Eulogikon source; ref 9 exact SHA-256 match. Historical medicine, not medical guidance."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P86",
+    "full_master_validation": "PASS_LOCAL_P87",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
@@ -46,7 +45,7 @@
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 78,
-    "remaining_target": 422
+    "completed": 86,
+    "remaining_target": 414
   }
 }
