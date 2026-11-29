@@ -124,5 +124,24 @@
     "remote_master_git_blob": "1df30e91949cc2f68946b7278cf0c636a6b9df4f",
     "remote_offline_sha256": "ce2dc92819b2ea0a3e9e26737df3de173d34f92f0f79e3db49144aed75887fc4",
     "cleanup_receipt_sha256": "eef276f1562536321f7b52be40d0eb7b00f4845700f1e3bc93f3b2ea596151c5"
+  },
+  "library_cleanup": {
+    "verified_remote_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+    "trashed_count": 2,
+    "trashed_bytes": 74272200,
+    "trashed_names": [
+      "HELLENIKA-TRANSLATIONS-BACKUP.zip",
+      "HELLENIKA-TRANSLATIONS-MASTER.zip"
+    ],
+    "verified_identical_archive_sha256": "73f5694ac8c34e3eb9c3ffa34dcc4a73b94e836c6b18fe54e8271cc730f3fb60",
+    "verification": "All historical translation records preserved; zero conflicts with the published P110 MASTER",
+    "blocked_project_deletions": [
+      "HELLENIKA-TRANSLATIONS-MASTER-P67.zip",
+      "HELLENIKA-TRANSLATIONS-MASTER-P66.zip",
+      "HELLENIKA-TRANSLATIONS-MASTER(20261128-042240).zip"
+    ],
+    "additional_project_archives_raw_access_denied": 5,
+    "unified_pack_library_save": "BLOCKED_STORAGE_LIMIT; latest pack preserved in conversation and complete data verified in Git",
+    "other_historical_files": "RETAINED_NOT_FULLY_VERIFIED"
   }
 }
