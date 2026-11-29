@@ -29,22 +29,48 @@
       ],
       "new_el": 14,
       "words": 5905
+    },
+    {
+      "pass": 112,
+      "path": "data/translation-deltas/P112.json",
+      "git_blob": "17bddb69e0802dcf81d93153cee00402dd69a2ec",
+      "commit": "d1d4557f4285ee36e3546260b7b37a714aac2b9a",
+      "work_id": "hgw-bj",
+      "refs": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58"
+      ],
+      "new_el": 14,
+      "words": 6188
     }
   ],
   "effective_counts": {
-    "el": 41015,
+    "el": 41029,
     "en": 51340,
-    "aristotle_el": 4305,
+    "aristotle_el": 4319,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 328,
-    "remaining_target": 172
+    "completed": 342,
+    "remaining_target": 158
   },
   "next_work": "hgw-bj",
-  "next_ref": "45",
-  "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS"
+  "next_ref": "59",
+  "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
+  "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP"
 }
