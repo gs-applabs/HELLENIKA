@@ -3,8 +3,8 @@
   "master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
   "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P110-CONSOLIDATED.zip",
   "expected_git_path": "data/translation-master.zip",
-  "master_status": "TRACKED_IN_GIT",
-  "runtime_status": "PRODUCTION_DATA_TRACKED_IN_PARTS_NOT_WINDOWS_TESTED",
+  "master_status": "REMOTE_VERIFIED",
+  "runtime_status": "PRODUCTION_DATA_REMOTE_VERIFIED_NOT_WINDOWS_TESTED",
   "counts": {
     "authors": 1362,
     "works": 4067,
@@ -55,11 +55,14 @@
     "history_regression_rejection": "PASS_LOCAL_P99_TO_P98",
     "artwork_preservation": "PASS_94_EXACT_SHA256",
     "publisher_prepare": "PASS_ACTUAL_UNIFIED_PACK_5_PARTS",
-    "remote_binary_push": "NOT_RUN",
+    "remote_binary_push": "PASS_USER_PUSH_AND_REMOTE_BLOB_MATCH_6_OF_6",
     "windows_runtime": "NOT_RUN",
     "offline_parts_rejoin": "PASS_ACTUAL_5_PARTS",
     "release_data_import": "PASS_ACTUAL_STAGED_DATA",
-    "production_data_verify": "PASS_ACTUAL_STAGED_DATA"
+    "production_data_verify": "PASS_ACTUAL_STAGED_DATA",
+    "windows_zip_platform_marker": "PASS_REPRODUCED_EXACT_PART05",
+    "cleanup": "PASS_47_HASH_MATCHED_LOCAL_ARCHIVES_DELETED",
+    "windows_publisher_fix": "COMMITTED_NOT_END_TO_END_RETESTED"
   },
   "active_batch": {
     "number": 4,
@@ -113,7 +116,13 @@
     "archive_audit_sha256": "e5e2ebe5187af8b6aca9974e91b30418f7253175d5b972bd8224a006b30c7378",
     "prepared_parts": 5,
     "publisher": "tools/publish_unified_data.py",
-    "status": "TRACKED_IN_GIT",
-    "old_archives_deleted": 0
+    "status": "REMOTE_VERIFIED",
+    "old_archives_deleted": 47,
+    "old_archives_deleted_scope": "47 local audited translation ZIPs only; library and historical source packages retained",
+    "local_bytes_freed": 1756775948,
+    "verified_remote_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+    "remote_master_git_blob": "1df30e91949cc2f68946b7278cf0c636a6b9df4f",
+    "remote_offline_sha256": "ce2dc92819b2ea0a3e9e26737df3de173d34f92f0f79e3db49144aed75887fc4",
+    "cleanup_receipt_sha256": "eef276f1562536321f7b52be40d0eb7b00f4845700f1e3bc93f3b2ea596151c5"
   }
 }
