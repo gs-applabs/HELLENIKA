@@ -1,10 +1,10 @@
 {
   "pass": 110,
-  "master_sha256": "beff083b83d0ebf40b29e459ddbeabe0b26f255b41ef3e50436c4b9696fcee89",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P110.zip",
+  "master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P110-CONSOLIDATED.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
-  "runtime_status": "NOT_IMPORTED",
+  "runtime_status": "STAGED_PRODUCTION_CORPUS_VERIFIED_NOT_UPLOADED",
   "counts": {
     "authors": 1362,
     "works": 4067,
@@ -46,13 +46,17 @@
     "source_note": "Pinned Eulogikon source; ref 16 exact SHA-256 match. Difficult readings at 990b, 991b, 992b and 994b noted for review; 988a/988b comparative wording retained."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P110",
+    "full_master_validation": "PASS_LOCAL_P110_CONSOLIDATED",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
-    "production_corpus": "NOT_RUN",
-    "history_successor": "PASS_LOCAL_P109_TO_P110",
-    "history_regression_rejection": "PASS_LOCAL_P99_TO_P98"
+    "production_corpus": "PASS_STAGED_PRODUCTION_CORPUS",
+    "history_successor": "PASS_LOCAL_47_ARCHIVES",
+    "history_regression_rejection": "PASS_LOCAL_P99_TO_P98",
+    "artwork_preservation": "PASS_94_EXACT_SHA256",
+    "publisher_prepare": "PASS_ACTUAL_UNIFIED_PACK_5_PARTS",
+    "remote_binary_push": "NOT_RUN",
+    "windows_runtime": "NOT_RUN"
   },
   "active_batch": {
     "number": 4,
@@ -63,12 +67,12 @@
   "local_git_bundle": {
     "filename": "HELLENIKA-TRANSLATIONS-P110.bundle",
     "commit": "1a7cc0490704d763e2a0fb26437799bf484de063",
-    "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
+    "status": "VERIFIED_PRECONSOLIDATION_P110_ONLY"
   },
-  "consolidation_revision": 0,
+  "consolidation_revision": 1,
   "consolidation": {
-    "base_pass": 99,
-    "archives_verified": 35,
+    "base_pass": 110,
+    "archives_verified": 47,
     "missing_previous_translations": 0,
     "changed_previous_translations": 0,
     "empty_blocks": 0,
@@ -78,16 +82,35 @@
       "pfk-cn": 55,
       "pfk-cc": 25
     },
-    "report_path_in_master": "workflow/consolidation-audit.json",
-    "report_sha256": "86666934f28fdd95b6afb7bb280b68ac5f02c479794895bdd77f0da9499dd2b3",
-    "scope": "Accessible archives and searchable conversations; not exhaustive account export or fresh full original corpus audit.",
-    "metadata_correction": "1368 -> 1369 full EL works",
+    "report_path_in_master": "workflow/consolidation-audit-P110.json",
+    "report_sha256": "e5e2ebe5187af8b6aca9974e91b30418f7253175d5b972bd8224a006b30c7378",
+    "scope": "47 accessible historical translation ZIPs and exact recovered 27-Nov reference corpus; not exhaustive account export",
+    "metadata_correction": "Structured last_consolidated_pass corrected from 109 to 110",
     "works_with_gaps": 2824,
-    "el_complete_works": 1369,
+    "el_complete_works": 1370,
     "en_complete_works": 1250,
     "bilingual_complete_works": 1243,
-    "aristotle_el_missing": 1611,
-    "aristotle_en_missing": 2463,
-    "source_only_candidates_from_previous_audit": 1708
+    "aristotle_el_missing": 1463,
+    "aristotle_en_missing": 2463
+  },
+  "unified_pack": {
+    "pass": 110,
+    "filename": "HELLENIKA-P110-UNIFIED-OFFLINE-DATA.zip",
+    "sha256": "e18f14755bfeac73e79034298e0de72467c59e626bd6aad14c356f453a27a15d",
+    "bytes": 264632027,
+    "master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+    "corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+    "corpus_bytes": 207282760,
+    "source_corpus_sha256": "26a2f9f853d7223628bba30a70b613be6f33b5960e1bb34d77f3d7d8dd431ca1",
+    "source_archive_sha256": "5711580df9241430c2d40523f98a240bbe99f08b349bc52b07ed8bf2c7f48cf5",
+    "original_sections_preserved": 735090,
+    "assets_preserved": 94,
+    "editorial_files_preserved": 38,
+    "production_audit_sha256": "6cd9becdf454c9dba076e4fe39a997708bddffeabe7cbd37174f3ef43280bc17",
+    "archive_audit_sha256": "e5e2ebe5187af8b6aca9974e91b30418f7253175d5b972bd8224a006b30c7378",
+    "prepared_parts": 5,
+    "publisher": "tools/publish_unified_data.py",
+    "status": "VERIFIED_LOCAL_NOT_UPLOADED",
+    "old_archives_deleted": 0
   }
 }
