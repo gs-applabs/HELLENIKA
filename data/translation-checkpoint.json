@@ -56,7 +56,10 @@
     "artwork_preservation": "PASS_94_EXACT_SHA256",
     "publisher_prepare": "PASS_ACTUAL_UNIFIED_PACK_5_PARTS",
     "remote_binary_push": "NOT_RUN",
-    "windows_runtime": "NOT_RUN"
+    "windows_runtime": "NOT_RUN",
+    "offline_parts_rejoin": "PASS_ACTUAL_5_PARTS",
+    "release_data_import": "PASS_ACTUAL_STAGED_DATA",
+    "production_data_verify": "PASS_ACTUAL_STAGED_DATA"
   },
   "active_batch": {
     "number": 4,
