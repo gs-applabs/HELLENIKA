@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Materialize committed Greek translation deltas into a separate offline corpus.
+The published binary base and its manifest are never modified. Python 3.11+.
+"""
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE_NAME = "Hellenika.Desktop.Wpf/Data/hellenika-content.zip"
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+def encode(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+def coverage(edition):
+    el = edition.get("directGreek", {}).get("sections", {})
+    en = {str(s["ref"]) for s in edition.get("views", {}).get("en", []) if s.get("en", "").strip()}
+    en |= {str(s["ref"]) for s in edition.get("sections", []) if s.get("en", "").strip()}
+    require(all(any(b.get("text", "").strip() for b in rows) for rows in el.values()), "Empty Greek block")
+    return len(el), len(en)
+
+def stage(corpus, output, index, verify_only=False):
+    require(verify_only or output is not None, "Separate output required")
+    require(output is None or (output.resolve() != corpus.resolve() and not output.exists()), "Refusing to overwrite")
+    base_manifest = load(ROOT / "data/consolidated-manifest.json")
+    require(digest(corpus) == base_manifest[BASE_NAME] == index["base_corpus_sha256"], "Wrong binary corpus base")
+    require(digest(ROOT / "data/translation-master.zip") == index["base_master_sha256"], "Wrong binary translation MASTER base")
+    changes = {}
+    seen = set()
+    added = 0
+    with zipfile.ZipFile(corpus) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) and z.testzip() is None, "Invalid base ZIP")
+        catalog = json.loads(z.read("catalog.json"))
+        works = {w["id"]: w for w in catalog["works"]}
+        require(len(works) == len(catalog["works"]), "Duplicate catalog ID")
+        editions = {}
+        last_pass = index["base_pass"]
+        for item in index["deltas"]:
+            path = ROOT / item["path"]
+            raw = path.read_bytes()
+            # Git blob identity, checked independently of textual newline settings.
+            require(hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == item["git_blob"], "Delta blob mismatch: " + item["path"])
+            d = json.loads(raw)
+            require(d["pass"] == item["pass"] == last_pass + 1 and d["base_pass"] == index["base_pass"], "Unexpected pass sequence")
+            require(d["base_master_sha256"] == index["base_master_sha256"] and d["source_corpus_sha256"] == index["base_corpus_sha256"], "Wrong delta base")
+            require(d["language"] == "el" and d["status"] == "TRANSLATED_DRAFT_UNREVIEWED", "Unsupported language/status")
+            require(len(d["entries"]) == item["new_el"], "Delta count mismatch")
+            wid = d["work_id"]
+            w = works[wid]
+            name = "editions/" + w["bundle"] + ".json"
+            require(name == d["edition_file"] and w["author"] == "hgw", "Edition identity mismatch")
+            if name not in editions:
+                editions[name] = json.loads(z.read(name))
+            ed = editions[name]
+            source = {str(s["ref"]): s for s in ed["sections"]}
+            require(len(source) == len(ed["sections"]), "Duplicate source ref")
+            greek = ed.setdefault("directGreek", {}).setdefault("sections", {})
+            before = len(greek)
+            for e in d["entries"]:
+                ref = e["ref"]
+                key = (wid, ref)
+                require(key not in seen and ref not in greek, "Duplicate or existing translation: " + str(key))
+                seen.add(key)
+                s = source[ref]
+                require(s["label"] == e["label"] and len(s["grc"]) == e["grc_characters"], "Source identity mismatch: " + str(key))
+                require(sha(s["grc"].encode("utf-8")) == e["source_grc_sha256"], "Source hash mismatch: " + str(key))
+                require(e["modern_greek"].strip() and e["requires_philological_review"] is True, "Invalid translation: " + str(key))
+                greek[ref] = [{"start":1,"end":1,"text":e["modern_greek"],"status":"TRANSLATED_DRAFT_UNREVIEWED","requires_philological_review":True}]
+                added += 1
+            require(len(greek) == before + item["new_el"], "Unexpected coverage change")
+            el, en = coverage(ed)
+            require(en == w["translationCoverage"]["en"]["translated"], "English coverage changed")
+            w["translationCoverage"]["el"]["translated"] = el
+            w["fullTranslation"]["el"] = el == w["translationCoverage"]["el"]["total"]
+            w["directGreekSections"] = el
+            last_pass = d["pass"]
+        require(added == sum(x["new_el"] for x in index["deltas"]), "Total delta count mismatch")
+        totals = {l:sum(w["translationCoverage"][l]["translated"] for w in works.values()) for l in ("el","en")}
+        ar = sum(w["translationCoverage"]["el"]["translated"] for w in works.values() if w["author"] == "hgw")
+        require(totals == {"el":index["effective_counts"]["el"],"en":index["effective_counts"]["en"]} and ar == index["effective_counts"]["aristotle_el"], "Effective count mismatch")
+        for name, ed in editions.items():
+            original = json.loads(z.read(name))
+            require(ed["sections"] == original["sections"] and ed["views"] == original["views"], "Original or views changed")
+            require(all(ed["directGreek"]["sections"][k] == v for k,v in original["directGreek"]["sections"].items()), "Existing Greek changed")
+            changes[name] = encode(ed)
+        changes["catalog.json"] = encode(catalog)
+        if not verify_only:
+            output.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
+                staged = Path(tmp) / "corpus.zip"
+                with zipfile.ZipFile(staged, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1) as out:
+                    for info in z.infolist():
+                        out.writestr(copy.copy(info), changes[info.filename] if info.filename in changes else z.read(info.filename))
+                with zipfile.ZipFile(staged) as out:
+                    require(out.namelist() == names and out.testzip() is None, "Staged ZIP invalid")
+                    for name in names:
+                        require(out.read(name) == (changes[name] if name in changes else z.read(name)), "Staged content mismatch: " + name)
+                staged.replace(output)
+    return {"pass":last_pass,"new_el":added,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--corpus", type=Path, default=ROOT / BASE_NAME)
+    p.add_argument("--output", type=Path)
+    p.add_argument("--verify-only", action="store_true")
+    a = p.parse_args()
+    require(a.verify_only != bool(a.output), "Choose --verify-only or --output")
+    result = stage(a.corpus, a.output, load(ROOT / "data/translation-deltas/index.json"), a.verify_only)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+if __name__ == "__main__":
+    main()
