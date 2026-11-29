@@ -1,0 +1,667 @@
+{
+  "scope": "47 locally accessible translation archives, not complete account history or production corpus",
+  "verification_method": "SHA256 all archive files, SHA256 all current edition payloads and changed historical edition payloads; unchanged historical editions checked via manifest SHA and central directory CRC/size; historical master text comparison",
+  "base": "HELLENIKA-TRANSLATIONS-MASTER-P110.zip",
+  "base_sha256": "beff083b83d0ebf40b29e459ddbeabe0b26f255b41ef3e50436c4b9696fcee89",
+  "archives": [
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER(20261128-042240).zip",
+      "sha256": "27628387db89726769d4c2f2fdd88bc29864d80cd6fc440afa8efa8efec23ade",
+      "bytes": 36960259,
+      "edition_files": 1384,
+      "master_entries": 1433,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P100.zip",
+      "sha256": "a3bf136eda3d262524609c76890b31adc24c7d6f4117eff3a2b98dbfa120f7ed",
+      "bytes": 37630246,
+      "edition_files": 1384,
+      "master_entries": 1672,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P101.zip",
+      "sha256": "53ce046237d15aff9af5811e4c37dbc995ae440b42f0839a3d98fdd7471f17ab",
+      "bytes": 37663350,
+      "edition_files": 1384,
+      "master_entries": 1686,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P102.zip",
+      "sha256": "6617968048999f9f29177a54ffea78281240851cd8988d573eb3461456ad86fa",
+      "bytes": 37693097,
+      "edition_files": 1384,
+      "master_entries": 1700,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P103.zip",
+      "sha256": "01c46373270c01ac4e098b3ba95131f60aa134b9cab8b04a2616cfebd4dd238d",
+      "bytes": 37724488,
+      "edition_files": 1384,
+      "master_entries": 1714,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P104.zip",
+      "sha256": "8df1fa71b0e1a74c70630529e074966c9550f846e4d346b2c54874651612f592",
+      "bytes": 37753643,
+      "edition_files": 1384,
+      "master_entries": 1728,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P105.zip",
+      "sha256": "02f460d5ccf0680efa2b8a308fe9bd2f6dbc3ed1b5534fe29f4c9ffbcd75ade3",
+      "bytes": 37782874,
+      "edition_files": 1384,
+      "master_entries": 1742,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P106.zip",
+      "sha256": "28464bffff5ca28a9d9a451dd54be8c8974098d1748dfd3edcb4eb547271cb59",
+      "bytes": 37815393,
+      "edition_files": 1384,
+      "master_entries": 1756,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P107.zip",
+      "sha256": "585af193bf864e363506c20a97dbc8d292d9e47fbc0e13e4a65da50eceddba61",
+      "bytes": 37848228,
+      "edition_files": 1384,
+      "master_entries": 1770,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P108.zip",
+      "sha256": "0d5f2b3b62b88aa14ef7197b3cf7686b0aebb53d63ffd489c88a2df833fcb7a0",
+      "bytes": 37886535,
+      "edition_files": 1384,
+      "master_entries": 1786,
+      "changed_editions": [
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P109.zip",
+      "sha256": "88c1570025bc724128d4461a16d038e902498ea47459e570e58e103dbeb1e694",
+      "bytes": 37916227,
+      "edition_files": 1384,
+      "master_entries": 1800,
+      "changed_editions": [
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P110.zip",
+      "sha256": "beff083b83d0ebf40b29e459ddbeabe0b26f255b41ef3e50436c4b9696fcee89",
+      "bytes": 37945230,
+      "edition_files": 1384,
+      "master_entries": 1814,
+      "changed_editions": [],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P66.zip",
+      "sha256": "926c03f1693a8fc8f987aecd6217ba3955cb4dddaea23d6a89156d165d1f0dff",
+      "bytes": 36982296,
+      "edition_files": 1384,
+      "master_entries": 1441,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P67.zip",
+      "sha256": "710e19aa390922ecf19512a76efe925d161a69dc81f30833e4e032137ce943d1",
+      "bytes": 36997797,
+      "edition_files": 1384,
+      "master_entries": 1449,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P68.zip",
+      "sha256": "dd82a5dbe7cc24b0274aad0b24ac7da779bf8d5b004fa717698f994faaca16f1",
+      "bytes": 37013764,
+      "edition_files": 1384,
+      "master_entries": 1455,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P69.zip",
+      "sha256": "2b76ffa51a1dc304addf549130b912ea27c9257d00e3c2ed22e4bc49ac28a0b9",
+      "bytes": 37029476,
+      "edition_files": 1384,
+      "master_entries": 1461,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P70.zip",
+      "sha256": "0d43d785d3956c727e319ecac455fd039e7bc2f0b96ee618f934393ded2d57cc",
+      "bytes": 37044371,
+      "edition_files": 1384,
+      "master_entries": 1467,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P71.zip",
+      "sha256": "858635ccfdd081afd386d060849466d68deafa91ee4a7f139a32b3159fb9a546",
+      "bytes": 37053345,
+      "edition_files": 1384,
+      "master_entries": 1471,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P72.zip",
+      "sha256": "a33e25820d3ad01a9475004547a182b71b5d74a1e28ece2dec91f36b6e1d05ea",
+      "bytes": 37067979,
+      "edition_files": 1384,
+      "master_entries": 1477,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P73.zip",
+      "sha256": "2b6f5a12637fed740f5974081d4558c4935854f8087cde09e799db8a37183d55",
+      "bytes": 37082355,
+      "edition_files": 1384,
+      "master_entries": 1483,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P74.zip",
+      "sha256": "ece5292cd7d556e12f86bc8f7f616865a675e5df2e80fb8531c8ee85e53c9f68",
+      "bytes": 37097343,
+      "edition_files": 1384,
+      "master_entries": 1489,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P75.zip",
+      "sha256": "4c37f10d750c6773b644a6d500214a07c06c89c40ef73762abb5504142aa77c2",
+      "bytes": 37124574,
+      "edition_files": 1384,
+      "master_entries": 1500,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P76.zip",
+      "sha256": "4fed3db3b26f8d9a497eb8ce4f7aae841c4b74175ccc64c490aba9bc0d06d43c",
+      "bytes": 37137836,
+      "edition_files": 1384,
+      "master_entries": 1506,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P77.zip",
+      "sha256": "f1f2a26023512e8e743ddc9738ae6fb4bb5b39eb785bd6abe8522f4e5d0696ba",
+      "bytes": 37155576,
+      "edition_files": 1384,
+      "master_entries": 1512,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P78.zip",
+      "sha256": "7c25b875f0328ba317529dd98d26f6da400a4f6372cf3f5fd09baf204b065cbe",
+      "bytes": 37170817,
+      "edition_files": 1384,
+      "master_entries": 1517,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P79.zip",
+      "sha256": "b5fe78dc30f3b92ecf6b0a13d9919906424be37f297b5d88087823efbf9fc628",
+      "bytes": 37186261,
+      "edition_files": 1384,
+      "master_entries": 1523,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P80.zip",
+      "sha256": "64dd2e2fd04c73cfc719a1a9d737c950329e522d390b102bd8939c181fd01ad1",
+      "bytes": 37202987,
+      "edition_files": 1384,
+      "master_entries": 1530,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P81.zip",
+      "sha256": "6d0838ca03ad3ad5fa555fe62c367a7db2ac2798ab567819e69684e422262c65",
+      "bytes": 37220878,
+      "edition_files": 1384,
+      "master_entries": 1537,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P82.zip",
+      "sha256": "e337a4a3a8c2df8f4e7e20a0a3d8ce09534e44547a71b758bc61f83b1dd3d076",
+      "bytes": 37238898,
+      "edition_files": 1384,
+      "master_entries": 1544,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P83.zip",
+      "sha256": "e3a0ea588458ded42a62e79634bcd2f61a004ad9387d1590f0fa1ea0af4fa947",
+      "bytes": 37259894,
+      "edition_files": 1384,
+      "master_entries": 1552,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P84.zip",
+      "sha256": "9f9b396d045ed035bbe6f6f99e89ec124ea0e6b1d2d1277cd4e876a95f8fbc27",
+      "bytes": 37276873,
+      "edition_files": 1384,
+      "master_entries": 1559,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json",
+        "editions/eulogikon-hgw-bz.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P85.zip",
+      "sha256": "60e8f2b14c527ef262af1d295bc9cdb6600456e059a6137dcb5dca2e24134cf8",
+      "bytes": 37302586,
+      "edition_files": 1384,
+      "master_entries": 1569,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P86.zip",
+      "sha256": "b1243d5a38321e81f7e340441067f3a78e0a968a2abce17a2d65fccb9f387f0d",
+      "bytes": 37322551,
+      "edition_files": 1384,
+      "master_entries": 1578,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P87.zip",
+      "sha256": "6a7fb8006d924950c1b9fbc352fd7f274de231aed34fd08a4ee4bb5a73818591",
+      "bytes": 37340141,
+      "edition_files": 1384,
+      "master_entries": 1586,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P88.zip",
+      "sha256": "025f0407b9c863ff1ce02616788e083585c3253fd763d39b3a34ed0277da0870",
+      "bytes": 37352577,
+      "edition_files": 1384,
+      "master_entries": 1592,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P89.zip",
+      "sha256": "545fc5951e9c98334f9910486e68b240048ab033f274787bc4ae58f9457d64b5",
+      "bytes": 37368224,
+      "edition_files": 1384,
+      "master_entries": 1599,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P90.zip",
+      "sha256": "197a2ff0c0b2cd6e3d08265c6d347c93d1a00a691851641c0da8b5cba69e03da",
+      "bytes": 37382533,
+      "edition_files": 1384,
+      "master_entries": 1605,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P91.zip",
+      "sha256": "6947018016f70b1ad0ecac3bc762238e10edd9fe92ffb96ff01bb0d7eee66e97",
+      "bytes": 37397285,
+      "edition_files": 1384,
+      "master_entries": 1611,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P92.zip",
+      "sha256": "22a4b988d2e5da2f6a15b1ed3cf52086456f074a91594219e9181cce172f1a94",
+      "bytes": 37410799,
+      "edition_files": 1384,
+      "master_entries": 1617,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P93.zip",
+      "sha256": "fe6e36f16d47fb096e24cffc124e37619052a4c4988f71b757041bad7b9e1283",
+      "bytes": 37427082,
+      "edition_files": 1384,
+      "master_entries": 1624,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P94.zip",
+      "sha256": "88888deab36d2ae0e35b6c9fc7bfa4c888f54763b4135a260ed80b09c7d4adf5",
+      "bytes": 37442467,
+      "edition_files": 1384,
+      "master_entries": 1631,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P95.zip",
+      "sha256": "0a638c1a0978358bcbfdf8889c9b5ca1503797df7d7f6e1c30d29c35e736ea59",
+      "bytes": 37458082,
+      "edition_files": 1384,
+      "master_entries": 1638,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P96.zip",
+      "sha256": "beae33df076fde6fb213d6703f4a41edd2685943ff7c669d97921583359642e1",
+      "bytes": 37475556,
+      "edition_files": 1384,
+      "master_entries": 1645,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P97.zip",
+      "sha256": "96a4b949a94fadb31c9501eaea668ba3741832e7168f0438004dbc68a4f7bfe1",
+      "bytes": 37491172,
+      "edition_files": 1384,
+      "master_entries": 1652,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P98.zip",
+      "sha256": "05481c4fe1d4e4ef8123c65ee52056612998d6ad7633ede05b67c445a941f91b",
+      "bytes": 37506379,
+      "edition_files": 1384,
+      "master_entries": 1659,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P99-CONSOLIDATED.zip",
+      "sha256": "40c044c64b3d58d8e420953df67a709e14a205e0a51532421bd9d8552999577b",
+      "bytes": 37615876,
+      "edition_files": 1384,
+      "master_entries": 1666,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    },
+    {
+      "archive": "HELLENIKA-TRANSLATIONS-MASTER-P99.zip",
+      "sha256": "e730a069e8696784b7cb4788590868214912180f8e965d01c7fe5cd864e3c09b",
+      "bytes": 37519748,
+      "edition_files": 1384,
+      "master_entries": 1666,
+      "changed_editions": [
+        "editions/eulogikon-hgw-aa.json",
+        "editions/eulogikon-hgw-bj.json"
+      ],
+      "conflicts": 0
+    }
+  ],
+  "archive_count": 47,
+  "edition_files": 1384,
+  "checked_historical_master_records_including_repeats": 139449,
+  "unique_changed_edition_versions": 45,
+  "conflicts": [],
+  "coverage": {
+    "el": 41001,
+    "en": 51340,
+    "total_per_language": 735090,
+    "full_el": 1370,
+    "full_en": 1250,
+    "full_bilingual": 1243,
+    "works_with_gaps": 2824,
+    "authors": 1362,
+    "works": 4067,
+    "aristotle": {
+      "el": 4291,
+      "en": 3291,
+      "total": 5754,
+      "master_entries": 1814,
+      "baseline_english_entries": 1371,
+      "active_batch": {
+        "number": 4,
+        "target": 500,
+        "completed": 314,
+        "remaining_target": 186,
+        "note": "Greek coverage target; existing English count unchanged."
+      },
+      "next_work_id": "hgw-bj",
+      "next_ref": "31"
+    }
+  },
+  "empty_greek_blocks": [],
+  "coverage_mismatches": [],
+  "english_representation_variants": [
+    {
+      "work": "pfk-cn",
+      "refs": 55
+    },
+    {
+      "work": "pfk-cc",
+      "refs": 25
+    }
+  ],
+  "image_or_book_files_found": [],
+  "production_corpus_status": "NOT_AVAILABLE",
+  "remote_binary_status": "NOT_UPLOADED",
+  "deletion_status": "BLOCKED_UNTIL_REMOTE_DATA_VERIFIED",
+  "metadata_corrections": [
+    "last_consolidated_pass retained structured schema and corrected from 109 to 110 using P110 library-gap-audit.json"
+  ],
+  "last_consolidated_pass": {
+    "number": 110,
+    "new_translations": {
+      "EL": 14,
+      "EN": 0
+    },
+    "words": {
+      "EL": 5554,
+      "EN": 0
+    },
+    "works": {
+      "hgw-bj": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ]
+    }
+  }
+}

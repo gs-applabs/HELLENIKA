@@ -3,8 +3,8 @@
   "master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
   "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P110-CONSOLIDATED.zip",
   "expected_git_path": "data/translation-master.zip",
-  "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
-  "runtime_status": "STAGED_PRODUCTION_CORPUS_VERIFIED_NOT_UPLOADED",
+  "master_status": "TRACKED_IN_GIT",
+  "runtime_status": "PRODUCTION_DATA_TRACKED_IN_PARTS_NOT_WINDOWS_TESTED",
   "counts": {
     "authors": 1362,
     "works": 4067,
@@ -113,7 +113,7 @@
     "archive_audit_sha256": "e5e2ebe5187af8b6aca9974e91b30418f7253175d5b972bd8224a006b30c7378",
     "prepared_parts": 5,
     "publisher": "tools/publish_unified_data.py",
-    "status": "VERIFIED_LOCAL_NOT_UPLOADED",
+    "status": "TRACKED_IN_GIT",
     "old_archives_deleted": 0
   }
 }
