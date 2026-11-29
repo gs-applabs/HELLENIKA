@@ -1,7 +1,7 @@
 {
-  "pass": 108,
-  "master_sha256": "0d5f2b3b62b88aa14ef7197b3cf7686b0aebb53d63ffd489c88a2df833fcb7a0",
-  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P108.zip",
+  "pass": 109,
+  "master_sha256": "88c1570025bc724128d4461a16d038e902498ea47459e570e58e103dbeb1e694",
+  "master_filename": "HELLENIKA-TRANSLATIONS-MASTER-P109.zip",
   "expected_git_path": "data/translation-master.zip",
   "master_status": "LOCAL_VALIDATED_NOT_UPLOADED",
   "runtime_status": "NOT_IMPORTED",
@@ -9,62 +9,60 @@
     "authors": 1362,
     "works": 4067,
     "edition_files": 1384,
-    "el": 40973,
+    "el": 40987,
     "en": 51340,
-    "aristotle_el": 4263,
+    "aristotle_el": 4277,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "last_pass": {
-    "work": "hgw-aa",
+    "work": "hgw-bj",
     "refs": [
-      "202",
-      "203",
-      "204",
-      "205",
-      "206",
-      "207",
-      "208",
-      "209",
-      "210",
-      "211",
-      "212",
-      "213",
-      "214",
-      "215",
-      "216",
-      "217"
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
     ],
-    "new_el": 16,
-    "words": 6553,
-    "complete_el": true,
+    "new_el": 14,
+    "words": 5219,
+    "complete_el": false,
     "coverage_el": {
-      "translated": 218,
-      "total": 218
+      "translated": 16,
+      "total": 228
     },
     "next_work": "hgw-bj",
-    "next_ref": "3",
+    "next_ref": "17",
     "editorial_status": "DRAFT_UNREVIEWED",
-    "source_note": "Pinned Eulogikon source; ref 201 exact SHA-256 match. Existing ref 218 retained and compared with original. Lacuna at 964b preserved; difficult readings marked. Historical medical theories, not modern guidance."
+    "source_note": "Pinned Eulogikon source; refs 1 and 2 exact SHA-256 matches. Difficult readings and duplicate H/H glyph at 985b marked. Philosophical terminology preserved."
   },
   "tests": {
-    "full_master_validation": "PASS_LOCAL_P108",
+    "full_master_validation": "PASS_LOCAL_P109",
     "synthetic_merge": "PASS_LOCAL_P71",
     "reimport": "PASS_LOCAL_P71",
     "conflict_and_hash_rejection": "PASS_LOCAL_P71",
     "production_corpus": "NOT_RUN",
-    "history_successor": "PASS_LOCAL_P107_TO_P108",
+    "history_successor": "PASS_LOCAL_P108_TO_P109",
     "history_regression_rejection": "PASS_LOCAL_P99_TO_P98"
   },
   "active_batch": {
     "number": 4,
     "target": 500,
-    "completed": 286,
-    "remaining_target": 214
+    "completed": 300,
+    "remaining_target": 200
   },
   "local_git_bundle": {
-    "filename": "HELLENIKA-TRANSLATIONS-P108.bundle",
-    "commit": "dbc68c7de26eb28a867ea290a3cbd02b36fb4a58",
+    "filename": "HELLENIKA-TRANSLATIONS-P109.bundle",
+    "commit": "2525b0f4476fb09694a881080756b6d5a6268551",
     "status": "VERIFIED_FETCH_AND_BLOB_HASH_LOCAL"
   },
   "consolidation_revision": 0,
