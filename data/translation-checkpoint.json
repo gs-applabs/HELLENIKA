@@ -62,7 +62,9 @@
     "production_data_verify": "PASS_ACTUAL_STAGED_DATA",
     "windows_zip_platform_marker": "PASS_REPRODUCED_EXACT_PART05",
     "cleanup": "PASS_47_HASH_MATCHED_LOCAL_ARCHIVES_DELETED",
-    "windows_publisher_fix": "COMMITTED_NOT_END_TO_END_RETESTED"
+    "windows_publisher_fix": "COMMITTED_NOT_END_TO_END_RETESTED",
+    "p111_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS",
+    "delta_materializer": "COMMITTED_NOT_END_TO_END_TESTED"
   },
   "active_batch": {
     "number": 4,
@@ -143,5 +145,30 @@
     "additional_project_archives_raw_access_denied": 5,
     "unified_pack_library_save": "BLOCKED_STORAGE_LIMIT; latest pack preserved in conversation and complete data verified in Git",
     "other_historical_files": "RETAINED_NOT_FULLY_VERIFIED"
+  },
+  "pending_translation_deltas": {
+    "index": "data/translation-deltas/index.json",
+    "latest_pass": 111,
+    "base_binary_pass": 110,
+    "committed_sections_el": 14,
+    "committed_words_el": 5905,
+    "effective_counts": {
+      "el": 41015,
+      "en": 51340,
+      "aristotle_el": 4305,
+      "aristotle_en": 3291,
+      "aristotle_total": 5754
+    },
+    "active_batch": {
+      "number": 4,
+      "target": 500,
+      "completed": 328,
+      "remaining_target": 172
+    },
+    "next_work": "hgw-bj",
+    "next_ref": "45",
+    "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
+    "materializer": "tools/apply_translation_deltas.py",
+    "note": "Use the delta index for continuation. Do not retranslate refs 31–44. The base checkpoint counts and hashes remain unchanged until a new binary corpus is materialized and published."
   }
 }
