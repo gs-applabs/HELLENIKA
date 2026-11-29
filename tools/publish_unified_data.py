@@ -31,7 +31,7 @@ def digest(p):
 
 def write_json(p, d):
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    p.write_bytes((json.dumps(d, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
 
 
 def extract_checked(z, name, target, expected):
@@ -59,7 +59,9 @@ def prepare(pack, dest, expected):
         offline = dest / ('HELLENIKA-P%d-offline-data.zip' % p['pass'])
         with zipfile.ZipFile(offline, 'w', compression=zipfile.ZIP_STORED) as out:
             for name, h in manifest.items():
-                with z.open(name) as src, out.open(name, 'w', force_zip64=True) as dst:
+                info = zipfile.ZipInfo(name)
+                info.create_system = 0  # Canonical platform marker: identical on Windows and Linux.
+                with z.open(name) as src, out.open(info, 'w', force_zip64=True) as dst:
                     sha = hashlib.sha256()
                     while chunk := src.read(1024 * 1024):
                         sha.update(chunk)
