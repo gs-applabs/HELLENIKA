@@ -1,6 +1,6 @@
 # Application screenshots / Στιγμιότυπα εφαρμογής
 
-Source commit: 1b3164c7fc5142e9d48127959cf6fcc3e602686a
+Source commit: fd60a5f265e3d1eb60e45780e2af989ad948dac9
 
 Actual WPF library and reader with SYNTHETIC CI FIXTURE texts and covers. Private UI preview only; not a production library or verified literary content.
 
