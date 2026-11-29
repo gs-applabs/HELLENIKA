@@ -69,7 +69,7 @@ jobs:
           $target=Join-Path $env:TEMP ('Hellenika-production-'+[Guid]::NewGuid().ToString('N'))
           $p=Start-Process (Join-Path $pwd 'dist/HELLENIKA-1.1.0-BETA-Setup.exe') -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw 'Production install failed' }
-          if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne '478c90a6f13e10b156f32c3c810e0258c6a30d6ecf2b222128b9d3fba8f9961e') { throw 'Installed corpus mismatch' }
+          if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne '77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716') { throw 'Installed corpus mismatch' }
           foreach ($arg in @('--verify-production','--smoke-ui','--smoke-reader')) {
             $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
             if ($p.ExitCode -ne 0) { throw "Installed app failed: $arg" }

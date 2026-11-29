@@ -66,7 +66,7 @@ begin
     exit;
   end;
   #ifndef Fixture
-  if (CompareText(GetSHA256OfFile(Corpus), '478c90a6f13e10b156f32c3c810e0258c6a30d6ecf2b222128b9d3fba8f9961e') <> 0) or
+  if (CompareText(GetSHA256OfFile(Corpus), '77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716') <> 0) or
      (CompareText(GetSHA256OfFile(Manuscript), '7b58d559a92e18176a6b9fcebab94d430091ffdaef34c0b9626fda4e69099fd5') <> 0) then
     Result := 'Offline library SHA-256 mismatch. Installation cancelled.';
   #endif
