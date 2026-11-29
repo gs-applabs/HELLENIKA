@@ -75,7 +75,9 @@
     "p119_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_15_REFS_AND_PINNED_SOURCE_SHA256_15_OF_15_ANCHOR_145",
     "p120_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_16_REFS_AND_PINNED_SOURCE_SHA256_16_OF_16_ANCHOR_160",
     "p121_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_17_REFS_AND_PINNED_SOURCE_SHA256_17_OF_17_ANCHOR_176",
-    "p122_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_17_REFS_AND_PINNED_SOURCE_SHA256_17_OF_17_ANCHOR_193"
+    "p122_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_17_REFS_AND_PINNED_SOURCE_SHA256_17_OF_17_ANCHOR_193",
+    "p123_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_18_REFS_AND_PINNED_SOURCE_SHA256_18_OF_18_ANCHOR_210_BODY_EXCLUDING_SEPARATE_CRUX_AND_LICENSE",
+    "metaphysics_el_coverage": "PASS_PINNED_P110_MASTER_30_BASE_REFS_PLUS_198_UNIQUE_INDEXED_REFS_228_OF_228_DRAFT_COVERAGE"
   },
   "active_batch": {
     "number": 4,
@@ -159,28 +161,51 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 122,
+    "latest_pass": 123,
     "base_binary_pass": 110,
-    "committed_sections_el": 180,
-    "committed_words_el": 84633,
+    "committed_sections_el": 198,
+    "committed_words_el": 92653,
     "effective_counts": {
-      "el": 41181,
+      "el": 41199,
       "en": 51340,
-      "aristotle_el": 4471,
+      "aristotle_el": 4489,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
-      "number": 4,
+      "number": 5,
       "target": 500,
-      "completed": 494,
-      "remaining_target": 6
+      "completed": 12,
+      "remaining_target": 488
     },
-    "next_work": "hgw-bj",
-    "next_ref": "211",
+    "next_work": "hgw-bx",
+    "next_ref": "1",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "Continue from the delta index. Do not retranslate refs 31–210. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs."
+    "note": "Metaphysics Greek draft coverage complete: verified P110 master SHA256 and base refs 1–30 plus unique indexed delta refs 31–228. Continue from hgw-bx ref 1; skip base Greek refs 81,101,378. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs.",
+    "completed_batches": [
+      {
+        "number": 4,
+        "target": 500,
+        "completed": 500,
+        "remaining_target": 0,
+        "completed_at_pass": 123,
+        "completion_ref": "216",
+        "work_id": "hgw-bj"
+      }
+    ],
+    "completed_works": {
+      "hgw-bj": {
+        "title": "Μετά τα Φυσικά",
+        "language": "el",
+        "total": 228,
+        "covered": 228,
+        "base_refs": 30,
+        "delta_refs": 198,
+        "completed_at_pass": 123,
+        "status": "DRAFT_COVERAGE_COMPLETE_NOT_PHILOLOGICALLY_REVIEWED_OR_MATERIALIZED"
+      }
+    }
   },
   "translation_storage_policy": {
     "mode": "GITHUB_ONLY",
