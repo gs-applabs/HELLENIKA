@@ -64,7 +64,8 @@
     "cleanup": "PASS_47_HASH_MATCHED_LOCAL_ARCHIVES_DELETED",
     "windows_publisher_fix": "COMMITTED_NOT_END_TO_END_RETESTED",
     "p111_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS",
-    "delta_materializer": "COMMITTED_NOT_END_TO_END_TESTED"
+    "delta_materializer": "COMMITTED_NOT_END_TO_END_TESTED",
+    "p112_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS_PINNED_SOURCE_ANCHOR_44"
   },
   "active_batch": {
     "number": 4,
@@ -148,27 +149,35 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 111,
+    "latest_pass": 112,
     "base_binary_pass": 110,
-    "committed_sections_el": 14,
-    "committed_words_el": 5905,
+    "committed_sections_el": 28,
+    "committed_words_el": 12093,
     "effective_counts": {
-      "el": 41015,
+      "el": 41029,
       "en": 51340,
-      "aristotle_el": 4305,
+      "aristotle_el": 4319,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 4,
       "target": 500,
-      "completed": 328,
-      "remaining_target": 172
+      "completed": 342,
+      "remaining_target": 158
     },
     "next_work": "hgw-bj",
-    "next_ref": "45",
+    "next_ref": "59",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "Use the delta index for continuation. Do not retranslate refs 31–44. The base checkpoint counts and hashes remain unchanged until a new binary corpus is materialized and published."
+    "note": "Continue from the delta index. Do not retranslate refs 31–58. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs."
+  },
+  "translation_storage_policy": {
+    "mode": "GITHUB_ONLY",
+    "path": "data/translation-deltas/",
+    "base_binary": "data/translation-master.zip",
+    "no_new_local_or_library_zip": true,
+    "commit_and_read_back_each_pass": true,
+    "continuation": "data/translation-deltas/index.json"
   }
 }
