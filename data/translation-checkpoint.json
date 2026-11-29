@@ -71,7 +71,8 @@
     "p115_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS_AND_PINNED_SOURCE_SHA256_14_OF_14_ANCHOR_88",
     "p116_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS_AND_PINNED_SOURCE_SHA256_14_OF_14_ANCHOR_102",
     "p117_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_14_REFS_AND_PINNED_SOURCE_SHA256_14_OF_14_ANCHOR_116",
-    "p118_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_15_REFS_AND_PINNED_SOURCE_SHA256_15_OF_15_ANCHOR_130"
+    "p118_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_15_REFS_AND_PINNED_SOURCE_SHA256_15_OF_15_ANCHOR_130",
+    "p119_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_15_REFS_AND_PINNED_SOURCE_SHA256_15_OF_15_ANCHOR_145"
   },
   "active_batch": {
     "number": 4,
@@ -155,28 +156,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 118,
+    "latest_pass": 119,
     "base_binary_pass": 110,
-    "committed_sections_el": 115,
-    "committed_words_el": 53508,
+    "committed_sections_el": 130,
+    "committed_words_el": 61016,
     "effective_counts": {
-      "el": 41116,
+      "el": 41131,
       "en": 51340,
-      "aristotle_el": 4406,
+      "aristotle_el": 4421,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 4,
       "target": 500,
-      "completed": 429,
-      "remaining_target": 71
+      "completed": 444,
+      "remaining_target": 56
     },
     "next_work": "hgw-bj",
-    "next_ref": "146",
+    "next_ref": "161",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "Continue from the delta index. Do not retranslate refs 31–145. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs."
+    "note": "Continue from the delta index. Do not retranslate refs 31–160. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs."
   },
   "translation_storage_policy": {
     "mode": "GITHUB_ONLY",
