@@ -316,23 +316,75 @@
       ],
       "new_el": 17,
       "words": 7693
+    },
+    {
+      "pass": 123,
+      "path": "data/translation-deltas/P123.json",
+      "git_blob": "1180198d530451bade3f0822dc8eacf3442b72f3",
+      "commit": "0a7a6e1b190fb2c8af39db0b8697f1849a10bd7a",
+      "work_id": "hgw-bj",
+      "refs": [
+        "211",
+        "212",
+        "213",
+        "214",
+        "215",
+        "216",
+        "217",
+        "218",
+        "219",
+        "220",
+        "221",
+        "222",
+        "223",
+        "224",
+        "225",
+        "226",
+        "227",
+        "228"
+      ],
+      "new_el": 18,
+      "words": 8020
     }
   ],
   "effective_counts": {
-    "el": 41181,
+    "el": 41199,
     "en": 51340,
-    "aristotle_el": 4471,
+    "aristotle_el": 4489,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
-    "number": 4,
+    "number": 5,
     "target": 500,
-    "completed": 494,
-    "remaining_target": 6
+    "completed": 12,
+    "remaining_target": 488
   },
-  "next_work": "hgw-bj",
-  "next_ref": "211",
+  "next_work": "hgw-bx",
+  "next_ref": "1",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
-  "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP"
+  "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
+  "completed_batches": [
+    {
+      "number": 4,
+      "target": 500,
+      "completed": 500,
+      "remaining_target": 0,
+      "completed_at_pass": 123,
+      "completion_ref": "216",
+      "work_id": "hgw-bj"
+    }
+  ],
+  "completed_works": {
+    "hgw-bj": {
+      "title": "Μετά τα Φυσικά",
+      "language": "el",
+      "total": 228,
+      "covered": 228,
+      "base_refs": 30,
+      "delta_refs": 198,
+      "completed_at_pass": 123,
+      "status": "DRAFT_COVERAGE_COMPLETE_NOT_PHILOLOGICALLY_REVIEWED_OR_MATERIALIZED"
+    }
+  }
 }
