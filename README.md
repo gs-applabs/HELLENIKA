@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/gs-applabs-banner.svg" width="100%" alt="HELLENIKA — GS App Labs"/></p>
 
-<p align="center"><b>PRIVATE DEVELOPMENT · ΙΔΙΩΤΙΚΗ ΑΝΑΠΤΥΞΗ</b><br/><sub>Prepared for a future launch only after explicit owner approval.</sub></p>
+<p align="center"><b>BETA DEVELOPMENT · ΑΝΑΠΤΥΞΗ BETA</b><br/><sub>No release has been published yet. / Δεν έχει δημοσιευτεί ακόμη έκδοση.</sub></p>
 
-<p align="center"><a href="docs/GS-APP-LABS-FAQ.md">Private FAQ / Συχνές ερωτήσεις</a> · <a href="../../issues/new/choose">Feedback / Προτάσεις</a></p>
+<p align="center"><a href="docs/GS-APP-LABS-FAQ.md">FAQ / Συχνές ερωτήσεις</a> · <a href="../../issues/new/choose">Feedback / Προτάσεις</a></p>
 
 <p align="center"><b>Classical Greek literature</b><br/>Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας και μεταφράσεων.</p>
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
@@ -36,7 +36,7 @@ An offline library of ancient Greek literature, designed for study and parallel 
 - **Platform / Πλατφόρμα:** Windows x64 · WPF · .NET 11.
 - **Status / Κατάσταση:** 1.1.0 BETA per current README. Translation and acceptance testing remain incomplete; not a certified final edition.
 - **Documentation / Τεκμηρίωση:** Use the build guide and offline data instructions below.
-- **Access / Πρόσβαση:** Private repository; no public distribution is implied. / Ιδιωτικό αποθετήριο, χωρίς δημόσια διάθεση.
+- **Access / Πρόσβαση:** Public repository, no published release. The MIT licence covers the program code only; see `THIRD_PARTY_NOTICES.md`. / Δημόσιο αποθετήριο, χωρίς δημοσιευμένη έκδοση. Η άδεια MIT καλύπτει μόνο τον κώδικα του προγράμματος.
 
 ---
 
