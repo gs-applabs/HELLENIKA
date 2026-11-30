@@ -84,7 +84,10 @@
     "p125_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_88_REFS_PINNED_EULOGIKON_SOURCE_SHA256_88_OF_88_AND_44_EXACT_REUSE_PAIRS; P124_ANCHORS_114_OF_114_MATCH; BINARY_P110_AND_WINDOWS_P125_NOT_YET_RETESTED",
     "p126_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_108_REFS_PINNED_EULOGIKON_SOURCE_SHA256_108_OF_108_AND_54_EXACT_REUSE_PAIRS; P125_ANCHORS_88_OF_88_MATCH; BINARY_P110_AND_WINDOWS_P126_NOT_YET_RETESTED",
     "p127_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_171_REFS_PINNED_EULOGIKON_SOURCE_SHA256_171_OF_171_AND_85_EXACT_REUSE_PAIRS; P126_ANCHORS_108_OF_108_MATCH; BINARY_P110_AND_WINDOWS_P127_NOT_YET_RETESTED",
-    "on_plants_el_coverage": "PASS_INDEX_UNION_481_DELTA_REFS_PLUS_3_RECORDED_BASE_REFS_484_OF_484; BINARY_RETEST_PENDING"
+    "on_plants_el_coverage": "PASS_INDEX_UNION_481_DELTA_REFS_PLUS_3_RECORDED_BASE_REFS_484_OF_484; BINARY_RETEST_PENDING",
+    "p127_production": "PASS_REAL_CANONICAL_WINDOWS_BUILD_INSTALL_RUNTIME_UNINSTALL_RUN_46348923161",
+    "aristotle_gap_inventory": "PASS_CANONICAL_784_GAPS_3_WORKS_RUN_46350419442",
+    "p128_p129_delta": "PASS_CANONICAL_GAP_RECORDS_AND_GITHUB_TEXT_ROUNDTRIP_3_EDITORIAL_REFS_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -168,28 +171,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 127,
+    "latest_pass": 129,
     "base_binary_pass": 110,
-    "committed_sections_el": 679,
-    "committed_words_el": 117972,
+    "committed_sections_el": 682,
+    "committed_words_el": 117999,
     "effective_counts": {
-      "el": 41680,
+      "el": 41683,
       "en": 51340,
-      "aristotle_el": 4970,
+      "aristotle_el": 4973,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 5,
       "target": 500,
-      "completed": 493,
-      "remaining_target": 7
+      "completed": 496,
+      "remaining_target": 4
     },
-    "next_work": null,
-    "next_ref": null,
+    "next_work": "hgw-az",
+    "next_ref": "1",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "On Plants Greek draft coverage complete by union of indexed refs 1–484 excluding base 81,101,378, plus those three recorded base refs. P127 adds 171 refs (86 distinct drafts and 85 exact reuses); ref 388 is an independent translation of the same Greek text as pre-existing ref 378, whose translation was not read. Ref 484 excludes upstream license footer and needs P110 corpus identity retest. Next: select next Aristotle gap from P110 corpus plus deltas; seven refs remain in batch 5. P124 production installer passed; P127 binary and Windows build not yet verified. GitHub only; no new local/Library ZIPs.",
+    "note": "P127 real Windows production verified. P128–P129 close three editorial records: Protrepticus ref 5 lacuna; Prior Analytics refs 1,96 bibliographic headings. Remaining 781 Aristotle Greek gaps are all hgw-az. Exact canonical P127 inventory at data/aristotle-gap-inventory/P127/index.json. No missing ancient words invented. Four refs remain in batch 5. GitHub only.",
     "completed_batches": [
       {
         "number": 4,
@@ -221,6 +224,26 @@
         "delta_refs": 481,
         "completed_at_pass": 127,
         "status": "DRAFT_COVERAGE_COMPLETE_PINNED_UPSTREAM_VERIFIED_BINARY_AND_PHILOLOGICAL_REVIEW_PENDING"
+      },
+      "hgw-bi": {
+        "title": "Προτρεπτικός",
+        "language": "el",
+        "total": 78,
+        "covered": 78,
+        "base_refs": 77,
+        "delta_refs": 1,
+        "completed_at_pass": 128,
+        "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
+      },
+      "hgw-bb": {
+        "title": "Ἀναλυτικὰ Πρότερα",
+        "language": "el",
+        "total": 156,
+        "covered": 156,
+        "base_refs": 154,
+        "delta_refs": 2,
+        "completed_at_pass": 129,
+        "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
       }
     },
     "source_duplicate_audit": {
@@ -234,20 +257,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 127,
-      "integrated_sections_el": 679,
+      "latest_pass": 129,
+      "integrated_sections_el": 682,
       "expected_counts": {
-        "el": 41680,
+        "el": 41683,
         "en": 51340,
-        "aristotle_el": 4970,
+        "aristotle_el": 4973,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P127_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P129_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 124
+      "last_certified_pass": 127
     }
   },
   "translation_storage_policy": {
