@@ -35,4 +35,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish canonical Aristotle gap inventory for ${GAP_PATH##*/}"
+          git fetch origin main
+          git diff --quiet HEAD origin/main -- data/translation-deltas/index.json data/consolidated-manifest.json data/offline-parts.json data/translation-checkpoint.json || { echo 'Translation snapshot changed; refusing to publish stale inventory'; exit 1; }
+          git rebase origin/main
           git push origin HEAD:main
