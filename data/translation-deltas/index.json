@@ -2041,23 +2041,84 @@
       "unique_new_words": 4227,
       "reused_exact_source_refs": 0,
       "editorial_records": 6
+    },
+    {
+      "pass": 155,
+      "path": "data/translation-deltas/P155.json",
+      "git_blob": "e5475c3f1bd5786e9cc19f331384ec4b4df0f003",
+      "commit": "e7de1e585d593ad7a03207fac3de7127f32c3958",
+      "work_id": "hgw-az",
+      "refs": [
+        "766",
+        "767",
+        "768",
+        "769",
+        "770",
+        "771",
+        "772",
+        "773",
+        "774",
+        "775",
+        "776",
+        "777",
+        "778",
+        "779",
+        "780",
+        "781",
+        "782",
+        "783",
+        "784",
+        "785",
+        "786",
+        "787",
+        "788",
+        "789",
+        "790",
+        "791",
+        "792",
+        "793",
+        "794",
+        "795"
+      ],
+      "new_el": 30,
+      "words": 3061,
+      "unique_new_translations": 30,
+      "unique_new_words": 3061,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 3
+    },
+    {
+      "pass": 156,
+      "path": "data/translation-deltas/P156.json",
+      "git_blob": "eaecf1e0747fe2b82150259a5b580bbab769baf8",
+      "commit": "a4a2bf99076bb9b3a59735246d9775edc113a96e",
+      "work_id": "hgw-az",
+      "refs": [
+        "796"
+      ],
+      "new_el": 1,
+      "words": 133,
+      "unique_new_translations": 1,
+      "unique_new_words": 133,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 0
     }
   ],
   "effective_counts": {
-    "el": 42433,
+    "el": 42464,
     "en": 51340,
-    "aristotle_el": 5723,
+    "aristotle_el": 5754,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
     "number": 7,
     "target": 500,
-    "completed": 246,
-    "remaining_target": 254
+    "completed": 277,
+    "remaining_target": 223
   },
-  "next_work": "hgw-az",
-  "next_ref": "766",
+  "next_work": null,
+  "next_ref": null,
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
@@ -2129,6 +2190,16 @@
       "delta_refs": 2,
       "completed_at_pass": 129,
       "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
+    },
+    "hgw-az": {
+      "title": "Διάφορα Αποσπάσματα",
+      "language": "el",
+      "total": 796,
+      "covered": 796,
+      "base_refs": 15,
+      "delta_refs": 781,
+      "completed_at_pass": 156,
+      "status": "DRAFT_COVERAGE_COMPLETE_CANONICAL_GAPS_VERIFIED_WINDOWS_AND_PHILOLOGICAL_REVIEW_PENDING"
     }
   },
   "source_duplicate_audit": {
@@ -2140,5 +2211,5 @@
       "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
     }
   },
-  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 31 refs. Continue canonical P129 shard 026 at ref 766. P154 runtime validation pending."
+  "continuation_note": "Greek Aristotle coverage complete: 5754/5754, hgw-az 796/796. All 781 P129 gaps exactly covered by unique indexed refs P130–P156. Next phase English Aristotle: 2463 gaps; export canonical English gap inventory before translation. No Greek fill-ins or placeholders. Philological review and final Windows certification pending. Batch 7 at 277/500; Greek phase ended before target."
 }
