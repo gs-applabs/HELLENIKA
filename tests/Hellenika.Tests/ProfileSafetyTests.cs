@@ -165,6 +165,6 @@ public sealed class ProfileSafetyTests : IDisposable
             Add("editions/b.json", """{"sections":[{"ref":"1","grc":"α"},{"ref":"2","grc":"β"},{"ref":"3","grc":"γ"}]}""");
         }
         memory.Position = 0;
-        return new LibraryRepository(memory);
+        return new LibraryRepository(memory, includeEmbeddedTranslations: false);
     }
 }

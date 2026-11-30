@@ -25,7 +25,10 @@ public sealed class LibraryRepository : IDisposable
     private readonly Dictionary<string, string[]> _backcovers = new();
     public IReadOnlyList<WorkRecord> Works { get; }
 
-    public LibraryRepository(Stream source)
+    public LibraryRepository(Stream source) : this(source, true) { }
+
+    // Only the friend test assembly may explicitly construct an isolated test catalogue.
+    internal LibraryRepository(Stream source, bool includeEmbeddedTranslations)
     {
         if (!source.CanSeek)
         {
@@ -34,7 +37,7 @@ public sealed class LibraryRepository : IDisposable
         }
         _archive = new ZipArchive(source, ZipArchiveMode.Read, leaveOpen:false);
         using var catalog = ReadJson("catalog.json");
-        try { _translationDeltas = TranslationDeltaOverlay.Load(_archive,catalog.RootElement); }
+        try { _translationDeltas = includeEmbeddedTranslations ? TranslationDeltaOverlay.Load(_archive,catalog.RootElement) : new TranslationDeltaOverlay(); }
         catch { _archive.Dispose(); throw; }
         var authors = new Dictionary<string, string>();
         foreach (var author in catalog.RootElement.GetProperty("authors").EnumerateObject())

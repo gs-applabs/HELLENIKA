@@ -244,6 +244,6 @@ public sealed class ReaderFixesTests : IDisposable
             art.Write(Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="));
         }
         memory.Position = 0;
-        return new LibraryRepository(memory);
+        return new LibraryRepository(memory, includeEmbeddedTranslations: false);
     }
 }

@@ -17,6 +17,7 @@
     <ApplicationIcon>Resources\Hellenika.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="Hellenika.Tests" />
     <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
     <Resource Include="Resources\Hellenika.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />

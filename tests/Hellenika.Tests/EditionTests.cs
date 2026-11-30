@@ -161,6 +161,6 @@ public sealed class EditionTests
                 """);
         }
         memory.Position = 0;
-        return new LibraryRepository(memory);
+        return new LibraryRepository(memory, includeEmbeddedTranslations: false);
     }
 }
