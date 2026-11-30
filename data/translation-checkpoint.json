@@ -89,7 +89,9 @@
     "aristotle_gap_inventory": "PASS_CANONICAL_784_GAPS_3_WORKS_RUN_46350419442",
     "p128_p129_delta": "PASS_CANONICAL_GAP_RECORDS_AND_GITHUB_TEXT_ROUNDTRIP_3_EDITORIAL_REFS_WINDOWS_PENDING",
     "p130_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_AND_15_UPSTREAM_ANCHOR_MATCHES_WINDOWS_PENDING",
-    "aristotle_gap_shards": "PASS_CANONICAL_P129_INVENTORY_RUN_46350736491"
+    "aristotle_gap_shards": "PASS_CANONICAL_P129_INVENTORY_RUN_46350736491",
+    "p130_production": "PASS_WINDOWS_WPF_CI_46351475071_AND_REAL_OFFLINE_INSTALLER_46351475042",
+    "p131_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -173,28 +175,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 130,
+    "latest_pass": 131,
     "base_binary_pass": 110,
-    "committed_sections_el": 712,
-    "committed_words_el": 123461,
+    "committed_sections_el": 742,
+    "committed_words_el": 130313,
     "effective_counts": {
-      "el": 41713,
+      "el": 41743,
       "en": 51340,
-      "aristotle_el": 5003,
+      "aristotle_el": 5033,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 6,
       "target": 500,
-      "completed": 26,
-      "remaining_target": 474
+      "completed": 56,
+      "remaining_target": 444
     },
     "next_work": "hgw-az",
-    "next_ref": "35",
+    "next_ref": "67",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P128–P130 add 33 covered records, including one lacuna and three headings (29 substantive testimonia and fragments). P129 canonical inventory successfully exported to readable shards, first shard fully translated P130. Batch 5 completed and batch 6 started. Only 751 hgw-az gaps remain; continue ref 35 from P129 shard 002. P127 Windows production certified, P130 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P131 adds 30 substantive Dialogic Fragments translations, 6852 words, refs 35–66 excluding existing 37 and 49. Canonical P129 second shard fully covered. Only 721 hgw-az Greek gaps remain; continue ref 67 from shard 003. P130 Windows production certified, P131 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -268,20 +270,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 130,
-      "integrated_sections_el": 712,
+      "latest_pass": 131,
+      "integrated_sections_el": 742,
       "expected_counts": {
-        "el": 41713,
+        "el": 41743,
         "en": 51340,
-        "aristotle_el": 5003,
+        "aristotle_el": 5033,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P130_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P131_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 127
+      "last_certified_pass": 130
     }
   },
   "translation_storage_policy": {
