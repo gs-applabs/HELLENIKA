@@ -130,7 +130,10 @@
     "p148_production": "46389979698_SUCCESS; 46389979821_SUCCESS",
     "p149_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p149_production": "46391162701_SUCCESS; 46391162823_SUCCESS",
-    "p150_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p150_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p150_production": "46392595295_SUCCESS; 46392595457_SUCCESS",
+    "p151_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p152_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -214,28 +217,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 150,
+    "latest_pass": 152,
     "base_binary_pass": 110,
-    "committed_sections_el": 1312,
-    "committed_words_el": 205341,
+    "committed_sections_el": 1372,
+    "committed_words_el": 212246,
     "effective_counts": {
-      "el": 42313,
+      "el": 42373,
       "en": 51340,
-      "aristotle_el": 5603,
+      "aristotle_el": 5663,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 7,
       "target": 500,
-      "completed": 126,
-      "remaining_target": 374
+      "completed": 186,
+      "remaining_target": 314
     },
     "next_work": "hgw-az",
-    "next_ref": "646",
+    "next_ref": "706",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P150 adds 30 Greek fragment records, 4275 words, refs 616–645, including four predominantly editorial records 624, 631, 633, 638. Canonical P129 twenty-first shard fully covered. Only 151 hgw-az Greek gaps remain; continue ref 646 from shard 022. Regional constitutions and historical testimonia including Spartan institutions, Locri, Massalia, Miletus, Naxos and Hesiod traditions translated; philological review pending. P149 CI status recorded; P150 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P151–P152 add 60 records, 6905 words, refs 646–705, 10 primarily editorial. Only 91 gaps remain in Greek Aristotle; continue canonical shard 024 at 706. Philological review pending; all data GitHub only. P150 CI tracked; P152 runtime certification pending.",
     "completed_batches": [
       {
         "number": 4,
@@ -318,20 +321,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 150,
-      "integrated_sections_el": 1312,
+      "latest_pass": 152,
+      "integrated_sections_el": 1372,
       "expected_counts": {
-        "el": 42313,
+        "el": 42373,
         "en": 51340,
-        "aristotle_el": 5603,
+        "aristotle_el": 5663,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P150_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P152_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 149
+      "last_certified_pass": 150
     }
   },
   "translation_storage_policy": {
