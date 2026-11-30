@@ -883,23 +883,56 @@
       "unique_new_translations": 86,
       "unique_new_words": 4399,
       "reused_exact_source_refs": 85
+    },
+    {
+      "pass": 128,
+      "path": "data/translation-deltas/P128.json",
+      "git_blob": "c61412864577044914d414652f39ca77d4b4aaf3",
+      "commit": "8259f67847ad8036082c572436247cbc62fe372b",
+      "work_id": "hgw-bi",
+      "refs": [
+        "5"
+      ],
+      "new_el": 1,
+      "words": 11,
+      "unique_new_translations": 1,
+      "unique_new_words": 11,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 1
+    },
+    {
+      "pass": 129,
+      "path": "data/translation-deltas/P129.json",
+      "git_blob": "e3859a3e6a5993bc198999ac2992577ab9b0176e",
+      "commit": "9e561a48f18c3c273c332d7446178fa9aa689610",
+      "work_id": "hgw-bb",
+      "refs": [
+        "1",
+        "96"
+      ],
+      "new_el": 2,
+      "words": 16,
+      "unique_new_translations": 2,
+      "unique_new_words": 16,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 2
     }
   ],
   "effective_counts": {
-    "el": 41680,
+    "el": 41683,
     "en": 51340,
-    "aristotle_el": 4970,
+    "aristotle_el": 4973,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
     "number": 5,
     "target": 500,
-    "completed": 493,
-    "remaining_target": 7
+    "completed": 496,
+    "remaining_target": 4
   },
-  "next_work": null,
-  "next_ref": null,
+  "next_work": "hgw-az",
+  "next_ref": "1",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
@@ -933,6 +966,26 @@
       "delta_refs": 481,
       "completed_at_pass": 127,
       "status": "DRAFT_COVERAGE_COMPLETE_PINNED_UPSTREAM_VERIFIED_BINARY_AND_PHILOLOGICAL_REVIEW_PENDING"
+    },
+    "hgw-bi": {
+      "title": "Προτρεπτικός",
+      "language": "el",
+      "total": 78,
+      "covered": 78,
+      "base_refs": 77,
+      "delta_refs": 1,
+      "completed_at_pass": 128,
+      "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
+    },
+    "hgw-bb": {
+      "title": "Ἀναλυτικὰ Πρότερα",
+      "language": "el",
+      "total": 156,
+      "covered": 156,
+      "base_refs": 154,
+      "delta_refs": 2,
+      "completed_at_pass": 129,
+      "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
     }
   },
   "source_duplicate_audit": {
@@ -944,5 +997,5 @@
       "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
     }
   },
-  "continuation_note": "Select the next Aristotle work and missing ref using the verified P110 master plus indexed deltas; batch 5 has seven refs remaining. Do not retranslate covered work hgw-bx."
+  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 781 refs in canonical P127 inventory. Exclude 15 existing base translations; preserve exact source labels and SHA256. P128–P129 account for 1 lacuna and 2 headings, not substantive passages. Batch 5 needs four refs."
 }
