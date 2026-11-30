@@ -119,7 +119,9 @@
     "p143_production": "46376668055_SUCCESS; 46376668071_SUCCESS",
     "p144_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p144_production": "46382265342_SUCCESS; 46382265446_SUCCESS",
-    "p145_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p145_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p145_production": "46383234243_SUCCESS; 46383234340_SUCCESS",
+    "p146_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -203,28 +205,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 145,
+    "latest_pass": 146,
     "base_binary_pass": 110,
-    "committed_sections_el": 1162,
-    "committed_words_el": 188958,
+    "committed_sections_el": 1192,
+    "committed_words_el": 192867,
     "effective_counts": {
-      "el": 42163,
+      "el": 42193,
       "en": 51340,
-      "aristotle_el": 5453,
+      "aristotle_el": 5483,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
-      "number": 6,
+      "number": 7,
       "target": 500,
-      "completed": 476,
-      "remaining_target": 24
+      "completed": 6,
+      "remaining_target": 494
     },
     "next_work": "hgw-az",
-    "next_ref": "496",
+    "next_ref": "526",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P145 adds 30 Greek fragment records, 2765 words, refs 466–495, no heading-only records. Canonical P129 sixteenth shard fully covered. Only 301 hgw-az Greek gaps remain; continue ref 496 from shard 017. Athenian constitutional, legal, religious and military institutional testimonia translated; philological review pending. P144 CI status recorded; P145 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P146 adds 30 Greek fragment records, 3909 words, refs 496–525, no heading-only records. Batch 6 completed at ref 519; batch 7 starts ref 520 with 6/500. Canonical P129 seventeenth shard fully covered. Only 271 hgw-az Greek gaps remain; continue ref 526 from shard 018. Athenian administrative, financial, religious and judicial testimonia translated; philological review pending. P145 CI status recorded; P146 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -242,6 +244,15 @@
         "remaining_target": 0,
         "completed_at_pass": 130,
         "completion_ref": "4",
+        "work_id": "hgw-az"
+      },
+      {
+        "number": 6,
+        "target": 500,
+        "completed": 500,
+        "remaining_target": 0,
+        "completed_at_pass": 146,
+        "completion_ref": "519",
         "work_id": "hgw-az"
       }
     ],
@@ -298,20 +309,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 145,
-      "integrated_sections_el": 1162,
+      "latest_pass": 146,
+      "integrated_sections_el": 1192,
       "expected_counts": {
-        "el": 42163,
+        "el": 42193,
         "en": 51340,
-        "aristotle_el": 5453,
+        "aristotle_el": 5483,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P145_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P146_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 144
+      "last_certified_pass": 145
     }
   },
   "translation_storage_policy": {
