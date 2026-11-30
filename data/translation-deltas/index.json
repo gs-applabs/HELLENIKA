@@ -2102,10 +2102,43 @@
       "unique_new_words": 133,
       "reused_exact_source_refs": 0,
       "editorial_records": 0
+    },
+    {
+      "pass": 157,
+      "path": "data/translation-deltas/P157.json",
+      "git_blob": "7757c19bab5276a6d00581408f181c3e2318b0cf",
+      "work_id": "dny-aa",
+      "refs": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3",
+        "1.2.1",
+        "1.2.2",
+        "1.2.3",
+        "1.2.4",
+        "1.2.5",
+        "1.2.6",
+        "1.3.1",
+        "1.3.2",
+        "1.3.3",
+        "1.3.4",
+        "1.4.1",
+        "1.5.1",
+        "1.5.2",
+        "1.5.3",
+        "1.6.1",
+        "1.6.2",
+        "1.6.3",
+        "1.6.4",
+        "1.6.5",
+        "1.6.6"
+      ],
+      "new_el": 23,
+      "words": 1210
     }
   ],
   "effective_counts": {
-    "el": 42464,
+    "el": 42487,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -2117,8 +2150,8 @@
     "completed": 277,
     "remaining_target": 223
   },
-  "next_work": null,
-  "next_ref": null,
+  "next_work": "dny-aa",
+  "next_ref": "1.7.1",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [

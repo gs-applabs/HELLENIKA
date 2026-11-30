@@ -87,7 +87,7 @@ internal sealed class TranslationDeltaOverlay
             Require(wid == S(item,"work_id") && works.ContainsKey(wid), "unknown work: " + wid);
             var work = works[wid];
             string edition = "editions/" + S(work,"bundle") + ".json";
-            Require(edition == S(delta,"edition_file") && S(work,"author") == "hgw", "edition identity mismatch");
+            Require(edition == S(delta,"edition_file"), "edition identity mismatch");
             if (loadedWork != wid)
             {
                 var member = archive.GetEntry(edition) ?? throw new InvalidDataException("Missing edition: " + edition);
@@ -139,7 +139,7 @@ internal sealed class TranslationDeltaOverlay
         }
         Require(works.Values.Sum(w => Coverage(w,"el","translated")) + result.Count == N(expected,"el")
             && works.Values.Sum(w => Coverage(w,"en","translated")) == N(expected,"en")
-            && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"el","translated")) + result.Count == N(expected,"aristotle_el")
+            && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"el","translated")) + result._texts.Where(pair => S(works[pair.Key],"author") == "hgw").Sum(pair => pair.Value.Count) == N(expected,"aristotle_el")
             && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"en","translated")) == N(expected,"aristotle_en")
             && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"el","total")) == N(expected,"aristotle_total"),
             "catalogue effective totals mismatch");

@@ -67,7 +67,7 @@ def stage(corpus, output, index, verify_only=False):
             wid = d["work_id"]
             w = works[wid]
             name = "editions/" + w["bundle"] + ".json"
-            require(name == d["edition_file"] and w["author"] == "hgw", "Edition identity mismatch")
+            require(wid == item["work_id"] and name == d["edition_file"], "Edition identity mismatch")
             if name not in editions:
                 editions[name] = json.loads(z.read(name))
             ed = editions[name]
@@ -99,8 +99,8 @@ def stage(corpus, output, index, verify_only=False):
         require(totals == {"el":index["effective_counts"]["el"],"en":index["effective_counts"]["en"]} and ar == index["effective_counts"]["aristotle_el"], "Effective count mismatch")
         for name, ed in editions.items():
             original = json.loads(z.read(name))
-            require(ed["sections"] == original["sections"] and ed["views"] == original["views"], "Original or views changed")
-            require(all(ed["directGreek"]["sections"][k] == v for k,v in original["directGreek"]["sections"].items()), "Existing Greek changed")
+            require(ed["sections"] == original["sections"] and ed.get("views") == original.get("views"), "Original or views changed")
+            require(all(ed["directGreek"]["sections"][k] == v for k,v in original.get("directGreek", {}).get("sections", {}).items()), "Existing Greek changed")
             changes[name] = encode(ed)
         changes["catalog.json"] = encode(catalog)
         if not verify_only:
