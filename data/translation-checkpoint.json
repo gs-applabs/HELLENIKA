@@ -133,7 +133,13 @@
     "p150_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p150_production": "46392595295_SUCCESS; 46392595457_SUCCESS",
     "p151_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
-    "p152_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p152_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p152_production": "46394743399_SUCCESS; 46394743394_SUCCESS",
+    "p153_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p154_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p155_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p156_delta": "PASS_CANONICAL_GAP_SHARD_1_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "aristotle_el_final_inventory": "PASS_P129_HGW_AZ_ALL_781_GAP_REFS_EXACTLY_MATCH_INDEXED_P130_P156_NO_DUPLICATES_NO_MISSING_REFS_EFFECTIVE_EL_5754_OF_5754"
   },
   "active_batch": {
     "number": 4,
@@ -217,28 +223,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 152,
+    "latest_pass": 156,
     "base_binary_pass": 110,
-    "committed_sections_el": 1372,
-    "committed_words_el": 212246,
+    "committed_sections_el": 1463,
+    "committed_words_el": 222973,
     "effective_counts": {
-      "el": 42373,
+      "el": 42464,
       "en": 51340,
-      "aristotle_el": 5663,
+      "aristotle_el": 5754,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 7,
       "target": 500,
-      "completed": 186,
-      "remaining_target": 314
+      "completed": 277,
+      "remaining_target": 223
     },
-    "next_work": "hgw-az",
-    "next_ref": "706",
+    "next_work": null,
+    "next_ref": null,
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P151–P152 add 60 records, 6905 words, refs 646–705, 10 primarily editorial. Only 91 gaps remain in Greek Aristotle; continue canonical shard 024 at 706. Philological review pending; all data GitHub only. P150 CI tracked; P152 runtime certification pending.",
+    "note": "Greek Aristotle coverage COMPLETE at P156: 5754/5754, final work hgw-az 796/796. P151–P156 add 151 entries, 17632 words including 19 editorial records. All 781 P129 hgw-az gap refs exactly match indexed P130–P156, zero missing and zero duplicate refs. English remaining 2463. Next export canonical English gap inventory and extend checked English translation delta integration. Philological review and final P156 Windows runtime certification remain pending. GitHub only. Batch 7 at 277/500; Greek phase ended before target.",
     "completed_batches": [
       {
         "number": 4,
@@ -308,6 +314,16 @@
         "delta_refs": 2,
         "completed_at_pass": 129,
         "status": "DRAFT_COVERAGE_COMPLETE_EDITORIAL_RECORDS_CANONICAL_GAPS_VERIFIED_WINDOWS_PENDING"
+      },
+      "hgw-az": {
+        "title": "Διάφορα Αποσπάσματα",
+        "language": "el",
+        "total": 796,
+        "covered": 796,
+        "base_refs": 15,
+        "delta_refs": 781,
+        "completed_at_pass": 156,
+        "status": "DRAFT_COVERAGE_COMPLETE_CANONICAL_GAPS_VERIFIED_WINDOWS_AND_PHILOLOGICAL_REVIEW_PENDING"
       }
     },
     "source_duplicate_audit": {
@@ -321,20 +337,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 152,
-      "integrated_sections_el": 1372,
+      "latest_pass": 156,
+      "integrated_sections_el": 1463,
       "expected_counts": {
-        "el": 42373,
+        "el": 42464,
         "en": 51340,
-        "aristotle_el": 5663,
+        "aristotle_el": 5754,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P152_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P156_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 150
+      "last_certified_pass": 152
     }
   },
   "translation_storage_policy": {
