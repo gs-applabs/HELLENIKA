@@ -1,0 +1,92 @@
+{
+  "pass": 156,
+  "status": "VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "index_sha256": "ccc556b2c1ece039b662b647a607bf6d5ac32669ed3ec05a7c085067ed6347a2",
+  "library": {
+    "works": 4067,
+    "original_records": 735090,
+    "source_sections": 735090,
+    "el": {
+      "covered": 42464,
+      "missing": 692626,
+      "draft_marked": 2203,
+      "phases": {
+        "NOT_STARTED": 2692,
+        "COMPLETE_COVERAGE": 1375
+      },
+      "percent": 5.7767
+    },
+    "en": {
+      "covered": 51340,
+      "missing": 683750,
+      "draft_marked": 2250,
+      "phases": {
+        "NOT_STARTED": 2793,
+        "COMPLETE_COVERAGE": 1250,
+        "PARTIAL": 24
+      },
+      "percent": 6.9842
+    },
+    "bilingual_complete": 1243,
+    "front_assets_present": 4067,
+    "portraits": {
+      "SERIES_SEAL": 3371,
+      "AUTHOR_PORTRAIT": 696
+    },
+    "illustrations": {
+      "GENRE": 3835,
+      "THEMATIC": 195,
+      "SPECIFIC": 36,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 52,
+    "missing_two_paragraphs": 4015,
+    "individually_render_certified": 0
+  },
+  "aristotle": {
+    "works": 56,
+    "original_records": 5754,
+    "source_sections": 5754,
+    "el": {
+      "covered": 5754,
+      "missing": 0,
+      "draft_marked": 2203,
+      "phases": {
+        "COMPLETE_COVERAGE": 56
+      },
+      "percent": 100.0
+    },
+    "en": {
+      "covered": 3291,
+      "missing": 2463,
+      "draft_marked": 2185,
+      "phases": {
+        "PARTIAL": 11,
+        "COMPLETE_COVERAGE": 45
+      },
+      "percent": 57.195
+    },
+    "bilingual_complete": 45,
+    "front_assets_present": 56,
+    "portraits": {
+      "AUTHOR_PORTRAIT": 56
+    },
+    "illustrations": {
+      "GENRE": 40,
+      "THEMATIC": 15,
+      "SPECIFIC": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 21,
+    "missing_two_paragraphs": 35,
+    "individually_render_certified": 0
+  },
+  "distinct_asset_files": 94,
+  "scope": "Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation."
+}
