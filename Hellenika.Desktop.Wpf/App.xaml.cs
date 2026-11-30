@@ -97,7 +97,7 @@ public partial class App : Application
                     }
                 }
                 File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-success.txt"),
-                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable}");
+                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable};translationPass={repository.TranslationPass};integratedTranslations={repository.IntegratedTranslationCount};el={repository.Works.Sum(w=>w.GreekTranslated)};en={repository.Works.Sum(w=>w.EnglishTranslated)}");
                 Shutdown(0);
             }
             catch(Exception ex)

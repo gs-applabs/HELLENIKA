@@ -20,9 +20,17 @@
     <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
     <Resource Include="Resources\Hellenika.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
+    <!-- Git is the canonical translation store; each build embeds the indexed text deltas. -->
+    <EmbeddedResource Include="..\data\translation-deltas\*.json">
+      <LogicalName>Hellenika.Translations.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
     <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
     <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
   </ItemGroup>
+  <Target Name="RequireTranslationIndex" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('..\data\translation-deltas\index.json')" Text="Missing canonical translation delta index. Build from the complete Git checkout." />
+  </Target>
   <!-- Licences travel with every published build. -->
   <ItemGroup>
     <None Include="..\THIRD_PARTY_NOTICES.md;..\LICENSE;..\installer\languages\INNO-LICENSE.txt" Condition="Exists('..\THIRD_PARTY_NOTICES.md')">

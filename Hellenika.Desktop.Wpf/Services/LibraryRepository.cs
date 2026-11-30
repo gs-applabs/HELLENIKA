@@ -10,6 +10,9 @@ namespace Hellenika.Desktop.Wpf.Services;
 public sealed class LibraryRepository : IDisposable
 {
     private readonly ZipArchive _archive;
+    private readonly TranslationDeltaOverlay _translationDeltas;
+    public int TranslationPass => _translationDeltas.Pass;
+    public int IntegratedTranslationCount => _translationDeltas.Count;
     private readonly Dictionary<string, BitmapImage?> _artCache = new(StringComparer.OrdinalIgnoreCase);
     private readonly LinkedList<string> _artLru = new();
     private const int MaxCachedArt = 40;
@@ -31,6 +34,8 @@ public sealed class LibraryRepository : IDisposable
         }
         _archive = new ZipArchive(source, ZipArchiveMode.Read, leaveOpen:false);
         using var catalog = ReadJson("catalog.json");
+        try { _translationDeltas = TranslationDeltaOverlay.Load(_archive,catalog.RootElement); }
+        catch { _archive.Dispose(); throw; }
         var authors = new Dictionary<string, string>();
         foreach (var author in catalog.RootElement.GetProperty("authors").EnumerateObject())
             authors[author.Name] = GetString(author.Value, "name") ?? author.Name;
@@ -46,6 +51,7 @@ public sealed class LibraryRepository : IDisposable
                 translated = GetInt(work, "directGreekSections");
                 if (GetNestedBool(work, "fullTranslation", "el")) total = translated;
             }
+            translated += _translationDeltas.CountFor(GetString(work,"id") ?? "");
             works.Add(new WorkRecord {
                 Id = GetString(work, "id") ?? "", Title = GetString(work, "title") ?? "", AuthorId = aid,
                 AuthorName = authors.GetValueOrDefault(aid, aid), Genre = GetString(work, "genre") ?? "",
@@ -162,6 +168,7 @@ public sealed class LibraryRepository : IDisposable
                 if(IsDraft(row))englishDrafts.Add(key);
             }
         }
+        _translationDeltas.AddTo(work.Id,greek,greekDrafts);
         var sections=new List<ReadingSection>();
         foreach(var sec in root.GetProperty("sections").EnumerateArray())
         {

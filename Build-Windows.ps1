@@ -6,8 +6,18 @@ $stage=Join-Path ([IO.Path]::GetTempPath()) ('Hellenika-build-'+[Guid]::NewGuid(
 function CheckExit([string]$message) { if($LASTEXITCODE -ne 0){throw $message} }
 try {
   $env:PYTHONUTF8='1'
+  # Reconstruct the verified immutable base from Git when a fresh checkout lacks Data.
+  if (!(Test-Path "$root/Hellenika.Desktop.Wpf/Data/hellenika-content.zip")) {
+    python "$root/tools/join_offline_parts.py"
+    CheckExit 'Git offline data reconstruction failed'
+    $parts=Get-Content "$root/data/offline-parts.json" -Raw | ConvertFrom-Json
+    python "$root/tools/import_release_data.py" (Join-Path $root $parts.filename)
+    CheckExit 'Git offline data import failed'
+  }
   python "$root/tools/verify_consolidated.py"
   CheckExit 'Production data verification failed'
+  python "$root/tools/apply_translation_deltas.py" --verify-only
+  CheckExit 'Canonical translation verification failed'
   $env:HELLENIKA_PRODUCTION='1'
   foreach($script in @('check_visual_contract.py','check_print_contract.py','check_toc_contract.py')) {
     python "$root/tests/$script"
@@ -16,6 +26,8 @@ try {
   New-Item -ItemType Directory -Path $stage,$dist -Force | Out-Null
   Copy-Item "$root/Hellenika.Desktop.Wpf" $stage -Recurse
   Copy-Item "$root/tests" $stage -Recurse
+  New-Item -ItemType Directory -Path "$stage/data" -Force | Out-Null
+  Copy-Item "$root/data/translation-deltas" "$stage/data" -Recurse
   Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE" $stage
   New-Item -ItemType Directory -Path "$stage/installer/languages" -Force | Out-Null
   Copy-Item "$root/installer/languages/INNO-LICENSE.txt" "$stage/installer/languages"
