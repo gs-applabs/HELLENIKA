@@ -1636,23 +1636,68 @@
       "unique_new_words": 2765,
       "reused_exact_source_refs": 0,
       "editorial_records": 0
+    },
+    {
+      "pass": 146,
+      "path": "data/translation-deltas/P146.json",
+      "git_blob": "68a7c791d39f2d6570950266bd97ae455cebfef1",
+      "commit": "73e239d9163a955487e828f23f340a832e83daca",
+      "work_id": "hgw-az",
+      "refs": [
+        "496",
+        "497",
+        "498",
+        "499",
+        "500",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "513",
+        "514",
+        "515",
+        "516",
+        "517",
+        "518",
+        "519",
+        "520",
+        "521",
+        "522",
+        "523",
+        "524",
+        "525"
+      ],
+      "new_el": 30,
+      "words": 3909,
+      "unique_new_translations": 30,
+      "unique_new_words": 3909,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 0
     }
   ],
   "effective_counts": {
-    "el": 42163,
+    "el": 42193,
     "en": 51340,
-    "aristotle_el": 5453,
+    "aristotle_el": 5483,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
-    "number": 6,
+    "number": 7,
     "target": 500,
-    "completed": 476,
-    "remaining_target": 24
+    "completed": 6,
+    "remaining_target": 494
   },
   "next_work": "hgw-az",
-  "next_ref": "496",
+  "next_ref": "526",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
@@ -1672,6 +1717,15 @@
       "remaining_target": 0,
       "completed_at_pass": 130,
       "completion_ref": "4",
+      "work_id": "hgw-az"
+    },
+    {
+      "number": 6,
+      "target": 500,
+      "completed": 500,
+      "remaining_target": 0,
+      "completed_at_pass": 146,
+      "completion_ref": "519",
       "work_id": "hgw-az"
     }
   ],
@@ -1726,5 +1780,5 @@
       "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
     }
   },
-  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 301 refs. Canonical P129 inventory source shards under data/aristotle-gap-inventory/P129; first sixteen shards fully covered P130–P145, continue seventeenth shard; filter indexed refs. P144 CI status tracked in checkpoint; P145 pending runtime verification."
+  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 271 refs. Batch 6 completed at ref 519, batch 7 starts ref 520 with 6/500. Canonical P129 inventory source shards under data/aristotle-gap-inventory/P129; first seventeen shards fully covered P130–P146, continue eighteenth shard; filter indexed refs. P145 CI and installer succeeded; P146 pending runtime verification."
 }
