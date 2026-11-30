@@ -109,7 +109,9 @@
     "p138_production": "46368622990_SUCCESS; 46368622980_SUCCESS",
     "p139_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p139_production": "46371011642_SUCCESS; 46371011754_SUCCESS",
-    "p140_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p140_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p140_production": "46372515242_SUCCESS; 46372515241_SUCCESS",
+    "p141_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -193,28 +195,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 140,
+    "latest_pass": 141,
     "base_binary_pass": 110,
-    "committed_sections_el": 1012,
-    "committed_words_el": 173995,
+    "committed_sections_el": 1042,
+    "committed_words_el": 176007,
     "effective_counts": {
-      "el": 42013,
+      "el": 42043,
       "en": 51340,
-      "aristotle_el": 5303,
+      "aristotle_el": 5333,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 6,
       "target": 500,
-      "completed": 326,
-      "remaining_target": 174
+      "completed": 356,
+      "remaining_target": 144
     },
     "next_work": "hgw-az",
-    "next_ref": "342",
+    "next_ref": "375",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P140 adds 30 Greek fragment records, 4451 words, refs 312–341, including two predominantly editorial records. Canonical P129 eleventh shard fully covered. Only 451 hgw-az Greek gaps remain; continue ref 342 from shard 012. Metallurgical, botanical and zoological testimonia, disputed attribution and historical reproductive theories translated; philological review pending. P139 CI status recorded; P140 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P141 adds 30 Greek fragment records, 2012 words, refs 342–374 excluding already covered 343, 350, 357. Canonical P129 twelfth shard fully covered. Only 421 hgw-az Greek gaps remain; continue ref 375 from shard 013. Ancient zoology and ichthyology translated; rare species terms retained for philological review. P140 CI status recorded; P141 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -288,20 +290,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 140,
-      "integrated_sections_el": 1012,
+      "latest_pass": 141,
+      "integrated_sections_el": 1042,
       "expected_counts": {
-        "el": 42013,
+        "el": 42043,
         "en": 51340,
-        "aristotle_el": 5303,
+        "aristotle_el": 5333,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P140_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P141_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 139
+      "last_certified_pass": 140
     }
   },
   "translation_storage_policy": {
