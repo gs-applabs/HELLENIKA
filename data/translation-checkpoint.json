@@ -81,7 +81,8 @@
     "p124_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_114_REFS_PINNED_SOURCE_SHA256_114_OF_114_AND_57_EXACT_REUSE_PAIRS",
     "p122_source_metadata_correction": "PASS_EXACT_PINNED_P110_CORPUS_REF_210_WITH_CRUX_BODY_UNCHANGED",
     "delta_runtime": "SOURCE_INTEGRATED_WINDOWS_TEST_PENDING",
-    "p125_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_88_REFS_PINNED_EULOGIKON_SOURCE_SHA256_88_OF_88_AND_44_EXACT_REUSE_PAIRS; P124_ANCHORS_114_OF_114_MATCH; BINARY_P110_AND_WINDOWS_P125_NOT_YET_RETESTED"
+    "p125_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_88_REFS_PINNED_EULOGIKON_SOURCE_SHA256_88_OF_88_AND_44_EXACT_REUSE_PAIRS; P124_ANCHORS_114_OF_114_MATCH; BINARY_P110_AND_WINDOWS_P125_NOT_YET_RETESTED",
+    "p126_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_108_REFS_PINNED_EULOGIKON_SOURCE_SHA256_108_OF_108_AND_54_EXACT_REUSE_PAIRS; P125_ANCHORS_88_OF_88_MATCH; BINARY_P110_AND_WINDOWS_P126_NOT_YET_RETESTED"
   },
   "active_batch": {
     "number": 4,
@@ -165,28 +166,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 125,
+    "latest_pass": 126,
     "base_binary_pass": 110,
-    "committed_sections_el": 400,
-    "committed_words_el": 103467,
+    "committed_sections_el": 508,
+    "committed_words_el": 109193,
     "effective_counts": {
-      "el": 41401,
+      "el": 41509,
       "en": 51340,
-      "aristotle_el": 4691,
+      "aristotle_el": 4799,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 5,
       "target": 500,
-      "completed": 214,
-      "remaining_target": 286
+      "completed": 322,
+      "remaining_target": 178
     },
     "next_work": "hgw-bx",
-    "next_ref": "205",
+    "next_ref": "313",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "On Plants P125 covers refs 117–204, 44 distinct drafts plus 44 exact-source reuses. Total work coverage 205/484 including pre-existing base ref 378. Continue at ref 205, skip pre-existing ref 378. Pinned Eulogikon source: eulogikon/ancient-greek-texts at 3ed7f74a2078969fc238c94be3824c1c2d6387c4, grc/aristotle-plants-hgw-bx.grc.md. All 114 P124 source identities matched the pinned source. Preserve P110 binary and use runtime overlay. P124 production installer passed; P125 Windows build not yet verified. GitHub only; no new local/Library ZIPs.",
+    "note": "On Plants P126 covers refs 205–312, 54 distinct drafts plus 54 exact-source reuses. Total work coverage 313/484 including pre-existing base ref 378. Continue at ref 313, skip pre-existing ref 378. Pinned Eulogikon source: eulogikon/ancient-greek-texts at 3ed7f74a2078969fc238c94be3824c1c2d6387c4, grc/aristotle-plants-hgw-bx.grc.md. All 88 P125 source identities matched the pinned source. Preserve P110 binary and use runtime overlay. P124 production installer passed; P126 Windows build not yet verified. GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -221,16 +222,16 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 125,
-      "integrated_sections_el": 400,
+      "latest_pass": 126,
+      "integrated_sections_el": 508,
       "expected_counts": {
-        "el": 41401,
+        "el": 41509,
         "en": 51340,
-        "aristotle_el": 4691,
+        "aristotle_el": 4799,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P125_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P126_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
