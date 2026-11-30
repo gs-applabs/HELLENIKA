@@ -97,7 +97,9 @@
     "p132_production": "46355456711_CANCELLED; 46355456738_SUCCESS",
     "p133_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p133_production": "46356354732_PENDING; 46356354724_QUEUED",
-    "p134_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p134_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p134_production": "46356975301_SUCCESS; 46356975247_SUCCESS",
+    "p135_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -181,28 +183,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 134,
+    "latest_pass": 135,
     "base_binary_pass": 110,
-    "committed_sections_el": 832,
-    "committed_words_el": 144660,
+    "committed_sections_el": 862,
+    "committed_words_el": 148430,
     "effective_counts": {
-      "el": 41833,
+      "el": 41863,
       "en": 51340,
-      "aristotle_el": 5123,
+      "aristotle_el": 5153,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 6,
       "target": 500,
-      "completed": 146,
-      "remaining_target": 354
+      "completed": 176,
+      "remaining_target": 324
     },
     "next_work": "hgw-az",
-    "next_ref": "161",
+    "next_ref": "191",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P134 adds 30 Dialogic Fragments Greek records, 3738 words, refs 131–160, including one heading continued in ref 145. Canonical P129 fifth shard fully covered. Only 631 hgw-az Greek gaps remain; continue ref 161 from shard 006. P132 and P133 CI status recorded; P134 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P135 adds 30 Dialogic Fragments Greek records, 3770 words, refs 161–190, including one bibliographic testimony. Canonical P129 sixth shard fully covered. Only 601 hgw-az Greek gaps remain; continue ref 191 from shard 007. P134 real installer success; P135 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -276,20 +278,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 134,
-      "integrated_sections_el": 832,
+      "latest_pass": 135,
+      "integrated_sections_el": 862,
       "expected_counts": {
-        "el": 41833,
+        "el": 41863,
         "en": 51340,
-        "aristotle_el": 5123,
+        "aristotle_el": 5153,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P134_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P135_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 131
+      "last_certified_pass": 134
     }
   },
   "translation_storage_policy": {
