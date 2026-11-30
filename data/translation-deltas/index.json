@@ -2106,7 +2106,7 @@
     {
       "pass": 157,
       "path": "data/translation-deltas/P157.json",
-      "git_blob": "8b91611b386b82123f92edafcbd8f1c4e240dd14",
+      "git_blob": "ea8e35962ca287343bdc6c5ad6b246b0d6ffe9cf",
       "work_id": "dny-aa",
       "refs": [
         "1.1.1",
@@ -2134,7 +2134,7 @@
         "1.6.6"
       ],
       "new_el": 23,
-      "words": 1214
+      "words": 1220
     },
     {
       "pass": 158,
@@ -2928,10 +2928,33 @@
       ],
       "new_el": 42,
       "words": 1770
+    },
+    {
+      "pass": 176,
+      "path": "data/translation-deltas/P176.json",
+      "git_blob": "9e5d8a2cefdf1ea050e7cf8c97bc5bf414f3204f",
+      "commit": "4ad99e975e5c09310d0cc065c2510a9de29897fc",
+      "work_id": "dny-aa",
+      "refs": [
+        "2.12.2",
+        "2.12.3",
+        "2.12.4",
+        "2.12.5",
+        "2.13.1",
+        "2.13.2",
+        "2.13.3",
+        "2.13.4",
+        "2.13.5",
+        "2.13.6",
+        "2.13.7",
+        "2.13.8"
+      ],
+      "new_el": 12,
+      "words": 710
     }
   ],
   "effective_counts": {
-    "el": 43099,
+    "el": 43111,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -2944,7 +2967,7 @@
     "remaining_target": 223
   },
   "next_work": "dny-aa",
-  "next_ref": "2.12.2",
+  "next_ref": "2.13.9",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
