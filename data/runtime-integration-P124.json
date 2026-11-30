@@ -1,0 +1,59 @@
+{
+  "pass": 124,
+  "base_pass": 110,
+  "method": "EMBEDDED_GIT_DELTAS",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "index_git_blob": "5e7755a720ee23594004cc700fc02aebe73a3b91",
+  "verified_passes": 14,
+  "verified_source_refs": 312,
+  "distinct_new_translations": 255,
+  "reused_exact_source_refs": 57,
+  "duplicate_new_refs": 0,
+  "expected_counts": {
+    "works": 4067,
+    "authors": 1362,
+    "el": 41313,
+    "en": 51340,
+    "aristotle_el": 4603,
+    "aristotle_en": 3291,
+    "aristotle_total": 5754
+  },
+  "production_run": {
+    "commit": "7e9c747342d8f05505b2a778f3f927d7474c9013",
+    "run_id": 46345760180,
+    "job_id": 141607543494,
+    "conclusion": "success",
+    "receipt": "works=4067;overlay=True;translationPass=124;integratedTranslations=312;el=41313;en=51340",
+    "checks": [
+      "verified reconstructed Git offline corpus and master",
+      "strict canonical delta verification",
+      "full Windows self-contained build",
+      "real corpus runtime all-work coverage",
+      "reader, search, tabs, triple-view, persistence",
+      "print and TOC, four exports, A5 five modes",
+      "full Inno installer compilation",
+      "silent install and installed reader verification",
+      "silent uninstall",
+      "upload full installer artifact"
+    ],
+    "artifact": {
+      "id": 15344038178,
+      "name": "HELLENIKA-BETA-real-offline-installer",
+      "bytes": 264568748,
+      "expires_at": "2026-12-07T03:16:15Z"
+    }
+  },
+  "fixture_test_fix": {
+    "commit": "1a9fbe090949005db2ff5d439a0c17481088a833",
+    "previous_fixture_run": 46345760129,
+    "reason": "In-memory unit-test catalogues have non-production IDs; explicit internal friend-test opt-out, production remains strict.",
+    "rerun": 46346119243,
+    "reader_profile_safety_tests": "success",
+    "full_rerun": "in_progress"
+  },
+  "status": "PRODUCTION_INSTALLER_VERIFIED",
+  "philological_review": "pending",
+  "binary_base_rewritten": false,
+  "public_release_published": false
+}

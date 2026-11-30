@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       build_full:
-        description: 'Build from verified full offline data asset'
+        description: 'Build from verified Git offline data and indexed translations'
         type: boolean
         default: false
       publish:
@@ -47,13 +47,6 @@ jobs:
       - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
         with:
           dotnet-version: '11.0.x'
-      - name: Import manifest-pinned data asset
-        shell: pwsh
-        run: |
-          gh release download v1.1.0-beta --pattern HELLENIKA-1.1.0-BETA-data.zip --repo $env:GITHUB_REPOSITORY
-          if ($LASTEXITCODE -ne 0) { throw 'Real data asset unavailable' }
-          python tools/import_release_data.py HELLENIKA-1.1.0-BETA-data.zip
-          if ($LASTEXITCODE -ne 0) { throw 'Data import failed' }
       - name: Build and verify full release
         shell: pwsh
         run: |
