@@ -1951,23 +1951,68 @@
       "unique_new_words": 4072,
       "reused_exact_source_refs": 0,
       "editorial_records": 4
+    },
+    {
+      "pass": 153,
+      "path": "data/translation-deltas/P153.json",
+      "git_blob": "4e9f2ef5cfda19d36e45d5d631b54f07fd098f2a",
+      "commit": "353badd203bbf53a2b1fcf686c27fa95e719ed7f",
+      "work_id": "hgw-az",
+      "refs": [
+        "706",
+        "707",
+        "708",
+        "709",
+        "710",
+        "711",
+        "712",
+        "713",
+        "714",
+        "715",
+        "716",
+        "717",
+        "718",
+        "719",
+        "720",
+        "721",
+        "722",
+        "723",
+        "724",
+        "725",
+        "726",
+        "727",
+        "728",
+        "729",
+        "730",
+        "731",
+        "732",
+        "733",
+        "734",
+        "735"
+      ],
+      "new_el": 30,
+      "words": 3306,
+      "unique_new_translations": 30,
+      "unique_new_words": 3306,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 0
     }
   ],
   "effective_counts": {
-    "el": 42373,
+    "el": 42403,
     "en": 51340,
-    "aristotle_el": 5663,
+    "aristotle_el": 5693,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
     "number": 7,
     "target": 500,
-    "completed": 186,
-    "remaining_target": 314
+    "completed": 216,
+    "remaining_target": 284
   },
   "next_work": "hgw-az",
-  "next_ref": "706",
+  "next_ref": "736",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
@@ -2050,5 +2095,5 @@
       "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
     }
   },
-  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 91 refs. Continue canonical P129 shard 024 at ref 706. P151–P152 runtime validation pending."
+  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 61 refs. Continue canonical P129 shard 025 at ref 736. P153 runtime validation pending."
 }
