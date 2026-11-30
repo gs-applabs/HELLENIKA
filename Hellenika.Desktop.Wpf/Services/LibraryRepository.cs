@@ -23,6 +23,7 @@ public sealed class LibraryRepository : IDisposable
     private readonly Dictionary<string, string> _scenes = new();
     private readonly Dictionary<string, string> _portraits = new();
     private readonly Dictionary<string, string[]> _backcovers = new();
+    private readonly Dictionary<string, string> _editorialScenes = new();
     public IReadOnlyList<WorkRecord> Works { get; }
 
     public LibraryRepository(Stream source) : this(source, true) { }
@@ -90,6 +91,37 @@ public sealed class LibraryRepository : IDisposable
                     _backcovers[p.Name]=paragraphs;
             }
         }
+        if(includeEmbeddedTranslations) LoadEditorialSupplements();
+    }
+    private void LoadEditorialSupplements()
+    {
+        var assembly=typeof(LibraryRepository).Assembly;
+        var works=Works.ToDictionary(w=>w.Id,StringComparer.Ordinal);
+        foreach(var name in assembly.GetManifestResourceNames()
+            .Where(n=>n.StartsWith("Hellenika.Editorial.backcovers-E",StringComparison.Ordinal)&&n.EndsWith(".json",StringComparison.Ordinal))
+            .OrderBy(n=>n,StringComparer.Ordinal))
+        {
+            using var stream=assembly.GetManifestResourceStream(name) ?? throw new InvalidDataException("Missing editorial resource "+name);
+            using var doc=JsonDocument.Parse(stream);
+            foreach(var entry in doc.RootElement.GetProperty("entries").EnumerateObject())
+            {
+                if(!works.TryGetValue(entry.Name,out var work))continue; // isolated CI fixture
+                if(work.GreekTranslated+work.EnglishTranslated<=0)throw new InvalidDataException("Editorial supplement for untranslated work: "+entry.Name);
+                if(GetString(entry.Value,"author_id")!=work.AuthorId||GetString(entry.Value,"bundle")!=work.Bundle)
+                    throw new InvalidDataException("Editorial edition identity mismatch: "+entry.Name);
+                var paragraphs=entry.Value.GetProperty("paragraphs").EnumerateArray().Select(p=>p.GetString()??"").ToArray();
+                if(paragraphs.Length!=2||paragraphs.Any(string.IsNullOrWhiteSpace))
+                    throw new InvalidDataException("Invalid two-paragraph supplement: "+entry.Name);
+                _backcovers.TryAdd(entry.Name,paragraphs); // never overwrite earlier valid editorial work
+                if(GetString(entry.Value,"thematic_asset") is {} file&&!_specific.ContainsKey(entry.Name)&&!_themes.ContainsKey(entry.Name))
+                {
+                    if(Path.GetFileName(file)!=file||!_scenes.Values.Contains(file,StringComparer.OrdinalIgnoreCase)||
+                        (_archive.GetEntry("art/"+file)==null&&_archive.GetEntry("art/"+Path.ChangeExtension(file,".webp"))==null))
+                        throw new InvalidDataException("Unverified thematic artwork: "+file);
+                    _editorialScenes.TryAdd(entry.Name,file);
+                }
+            }
+        }
     }
     private static Version ParseVersion(string name)
     {
@@ -114,10 +146,10 @@ public sealed class LibraryRepository : IDisposable
         work.SeriesSeal??=ImageByName(_sealFile);
         work.AuthorPortrait??=PortraitFor(work);
         bool exact=_specific.ContainsKey(work.Id);
-        bool thematic=_themes.ContainsKey(work.Id);
+        bool thematic=_themes.ContainsKey(work.Id)||_editorialScenes.ContainsKey(work.Id);
         work.IllustrationCaption=exact?"ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΕΡΓΟΥ":thematic?"ΘΕΜΑΤΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ":"ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ";
         var theme = _specific.GetValueOrDefault(work.Id) ?? _themes.GetValueOrDefault(work.Id) ?? _genres.GetValueOrDefault(work.Genre) ?? "lyceum";
-        var file = _scenes.GetValueOrDefault(theme) ?? "lyceum.jpg";
+        var file = _editorialScenes.GetValueOrDefault(work.Id) ?? _scenes.GetValueOrDefault(theme) ?? "lyceum.jpg";
         return ImageByName(file);
     }
     public BitmapImage? PortraitFor(WorkRecord work) => ImageByName(_portraits.GetValueOrDefault(work.AuthorId) ?? _sealFile);

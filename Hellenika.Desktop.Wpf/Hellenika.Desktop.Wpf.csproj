@@ -26,6 +26,11 @@
       <LogicalName>Hellenika.Translations.%(Filename)%(Extension)</LogicalName>
       <WithCulture>false</WithCulture>
     </EmbeddedResource>
+    <!-- Editable Git-native backcover supplements, embedded for offline reading and exports. -->
+    <EmbeddedResource Include="Editorial\backcovers-E*.json">
+      <LogicalName>Hellenika.Editorial.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
     <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
     <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
   </ItemGroup>

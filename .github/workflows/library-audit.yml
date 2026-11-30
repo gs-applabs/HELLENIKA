@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/audit_library_works.py'
+      - 'Hellenika.Desktop.Wpf/Editorial/backcovers-E*.json'
       - '.github/workflows/library-audit.yml'
   workflow_dispatch:
 permissions:
@@ -24,7 +25,7 @@ jobs:
       - name: Verify and inventory every work
         run: |
           pass=$(python3 -c 'import json; print(json.load(open("data/translation-deltas/index.json"))["deltas"][-1]["pass"])')
-          echo "REPORT_PATH=data/library-audit/P$pass" >> "$GITHUB_ENV"
+          echo "REPORT_PATH=data/library-audit/P$pass/E001" >> "$GITHUB_ENV"
           python3 tools/audit_library_works.py --output "$RUNNER_TEMP/library-audit"
       - name: Publish audit only, refuse stale data
         run: |
@@ -36,6 +37,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish per-work library inventory for ${REPORT_PATH##*/}"
           git fetch origin main
-          git diff --quiet HEAD origin/main -- data/translation-deltas/index.json data/consolidated-manifest.json data/offline-parts.json data/translation-checkpoint.json tools/audit_library_works.py || { echo 'Snapshot changed; refusing stale report'; exit 1; }
+          git diff --quiet HEAD origin/main -- data/translation-deltas/index.json data/consolidated-manifest.json data/offline-parts.json data/translation-checkpoint.json tools/audit_library_works.py Hellenika.Desktop.Wpf/Editorial || { echo 'Snapshot changed; refusing stale report'; exit 1; }
           git rebase origin/main
           git push origin HEAD:main
