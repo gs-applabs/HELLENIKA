@@ -1,0 +1,38 @@
+name: Canonical Aristotle translation gap inventory
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/export_aristotle_gaps.py'
+      - '.github/workflows/aristotle-gap-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aristotle-gap-inventory
+  cancel-in-progress: false
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Reconstruct and verify immutable production data
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+      - name: Export exact missing refs and original source text
+        run: |
+          pass=$(python3 -c 'import json; print(json.load(open("data/translation-deltas/index.json"))["deltas"][-1]["pass"])')
+          echo "GAP_PATH=data/aristotle-gap-inventory/P$pass" >> "$GITHUB_ENV"
+          python3 tools/export_aristotle_gaps.py --output "$RUNNER_TEMP/gaps"
+      - name: Persist verified inventory in Git only
+        run: |
+          mkdir -p "$GAP_PATH"
+          cp "$RUNNER_TEMP/gaps/"*.json "$GAP_PATH/"
+          git add -- "$GAP_PATH"
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish canonical Aristotle gap inventory for ${GAP_PATH##*/}"
+          git push origin HEAD:main
