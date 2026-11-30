@@ -60,6 +60,8 @@ def main():
                     assert file in [scene.get("file") for scene in covers.get("scenes",{}).values()] and art(file),file
                     extra_themes.setdefault(wid,file)
         fragment_source=None
+        editorial_sources={}
+        exact_source_ids={'emo-ai','cbm-ab','cbm-bc','cbm-ar','dny-ab','ffk-az'}
         for w in catalog["works"]:
             wid=w["id"]; aid=w["author"]; title=w.get("title",""); genre=w.get("genre","")
             ed=json.loads(z.read("editions/"+w["bundle"]+".json"))
@@ -88,6 +90,8 @@ def main():
             scene=covers.get("scenes",{}).get(theme,{}).get("file") or "lyceum.jpg"
             if wid in extra_themes: kind="THEMATIC"; scene=extra_themes[wid]
             if wid=="hgw-bt": fragment_source={"work_id":wid,"bundle":w["bundle"],"sections":source}
+            if wid in exact_source_ids and (elc or enc):
+                editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest()} for x in source]}
             back=summaries.get(wid)
             row={"work_id":wid,"author_id":aid,"author":catalog["authors"].get(aid,{}).get("name",aid),"title":title,"genre":genre,"bundle":w["bundle"],"original_records":len(sections),"source_sections":total,"el_covered":elc,"el_missing":total-elc,"el_percent":pct(elc,total),"el_phase":phase(elc,total),"el_draft_marked":eld,"en_covered":enc,"en_missing":total-enc,"en_percent":pct(enc,total),"en_phase":phase(enc,total),"en_draft_marked":end,"el_delta_count":len(added),"seal_asset":art(seal),"portrait_kind":"AUTHOR_PORTRAIT" if portrait else "SERIES_SEAL","portrait_asset":art(portrait or seal),"illustration_kind":kind,"illustration_asset":art(scene),"front_assets_present":bool(art(seal) and art(portrait or seal) and art(scene)),"backcover_paragraphs":2 if back else 0,"backcover_source":back[0] if back else "","backcover_phase":"TWO_NONEMPTY_PARAGRAPHS_UNREVIEWED" if back else "MISSING","per_work_render_and_export_certification":"NOT_CERTIFIED_INDIVIDUALLY"}
             rows.append(row)
@@ -113,6 +117,7 @@ def main():
     write_json(args.output/"summary.json",summary)
     write_json(args.output/"aristotle.json",ar)
     if fragment_source is not None: write_json(args.output/"hgw-bt-source.json",fragment_source)
+    for wid,src in editorial_sources.items(): write_json(args.output/f"{wid}-source.json",src)
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
     # Compact, connector-readable editorial queue: only translated works.
     queue=[r for r in translated if not r["backcover_paragraphs"]]
