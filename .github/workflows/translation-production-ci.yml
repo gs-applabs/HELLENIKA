@@ -1,0 +1,85 @@
+name: Hellenika real offline translations and installer
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/translation-checkpoint.json'
+      - 'Hellenika.Desktop.Wpf/**'
+      - 'Build-Windows.ps1'
+      - 'tools/apply_translation_deltas.py'
+      - '.github/workflows/translation-production-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hellenika-real-translations
+  cancel-in-progress: true
+jobs:
+  production:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Validate committed translation snapshot
+        shell: pwsh
+        run: |
+          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          $cp=Get-Content data/translation-checkpoint.json -Raw | ConvertFrom-Json
+          if ($index.deltas[-1].pass -ne $cp.pending_translation_deltas.latest_pass) { throw 'Checkpoint and index disagree' }
+          if (($index.deltas | Measure-Object -Property new_el -Sum).Sum -ne $cp.pending_translation_deltas.committed_sections_el) { throw 'Translation count mismatch' }
+      - name: Prepare Inno Setup
+        shell: pwsh
+        run: |
+          $iscc=@('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (!$iscc) {
+            choco install innosetup --version=6.7.1 -y --no-progress
+            if ($LASTEXITCODE -ne 0) { throw 'Inno Setup install failed' }
+          }
+      - name: Verify real Git corpus and build self-contained offline setup
+        shell: pwsh
+        run: |
+          ./Build-Windows.ps1
+      - name: Install and verify actual integrated reader
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          $expected=$index.effective_counts
+          $pass=$index.deltas[-1].pass
+          $n=($index.deltas | Measure-Object -Property new_el -Sum).Sum
+          $target=Join-Path $env:TEMP ('Hellenika-real-'+[Guid]::NewGuid().ToString('N'))
+          $setup=Join-Path $pwd 'dist/HELLENIKA-1.1.0-BETA-Setup.exe'
+          $p=Start-Process $setup -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw 'Real installer failed' }
+          try {
+            if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne $index.base_corpus_sha256) { throw 'Installed base corpus differs' }
+            Remove-Item "$env:TEMP/Hellenika-WPF-verify-*.txt" -Force -ErrorAction SilentlyContinue
+            $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList '--verify-production' -Wait -PassThru
+            if ($p.ExitCode -ne 0) { Get-Content "$env:TEMP/Hellenika-WPF-verify-error.txt" -ErrorAction SilentlyContinue; throw 'Real reader verification failed' }
+            $receipt=Get-Content "$env:TEMP/Hellenika-WPF-verify-success.txt" -Raw
+            $required="translationPass=$pass;integratedTranslations=$n;el=$($expected.el);en=$($expected.en)"
+            if (!$receipt.Contains($required)) { throw "Runtime translation receipt mismatch: $receipt" }
+            $receipt | Set-Content dist/translation-runtime-receipt.txt -Encoding utf8
+            foreach($arg in @('--smoke-ui','--smoke-reader','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
+              $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+              if ($p.ExitCode -ne 0) { throw "Installed reader test failed: $arg" }
+            }
+          } finally {
+            $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+            if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Real uninstall failed' }
+          }
+      - name: Keep verified full offline installer on GitHub
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-BETA-real-offline-installer
+          path: |
+            dist/HELLENIKA-1.1.0-BETA-Setup.exe
+            dist/HELLENIKA-1.1.0-BETA-Setup.exe.sha256
+            dist/translation-runtime-receipt.txt
+          if-no-files-found: error
+          retention-days: 7
