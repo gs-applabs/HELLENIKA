@@ -1546,23 +1546,68 @@
       "unique_new_words": 2456,
       "reused_exact_source_refs": 0,
       "editorial_records": 2
+    },
+    {
+      "pass": 144,
+      "path": "data/translation-deltas/P144.json",
+      "git_blob": "5b242257fbeb9f36f5a5abf906f8d3806597f31b",
+      "commit": "82bd496faf550b288fc9c81af3fbb1c8a77d697e",
+      "work_id": "hgw-az",
+      "refs": [
+        "436",
+        "437",
+        "438",
+        "439",
+        "440",
+        "441",
+        "442",
+        "443",
+        "444",
+        "445",
+        "446",
+        "447",
+        "448",
+        "449",
+        "450",
+        "451",
+        "452",
+        "453",
+        "454",
+        "455",
+        "456",
+        "457",
+        "458",
+        "459",
+        "460",
+        "461",
+        "462",
+        "463",
+        "464",
+        "465"
+      ],
+      "new_el": 30,
+      "words": 4387,
+      "unique_new_translations": 30,
+      "unique_new_words": 4387,
+      "reused_exact_source_refs": 0,
+      "editorial_records": 2
     }
   ],
   "effective_counts": {
-    "el": 42103,
+    "el": 42133,
     "en": 51340,
-    "aristotle_el": 5393,
+    "aristotle_el": 5423,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
     "number": 6,
     "target": 500,
-    "completed": 416,
-    "remaining_target": 84
+    "completed": 446,
+    "remaining_target": 54
   },
   "next_work": "hgw-az",
-  "next_ref": "436",
+  "next_ref": "466",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
@@ -1636,5 +1681,5 @@
       "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
     }
   },
-  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 361 refs. Canonical P129 inventory source shards under data/aristotle-gap-inventory/P129; first fourteen shards fully covered P130–P143, continue fifteenth shard; filter indexed refs. P142 CI and installer succeeded; P143 pending runtime verification."
+  "continuation_note": "Remaining Aristotle Greek gaps exclusively hgw-az, 331 refs. Canonical P129 inventory source shards under data/aristotle-gap-inventory/P129; first fifteen shards fully covered P130–P144, continue sixteenth shard; filter indexed refs. P143 CI and installer succeeded; P144 pending runtime verification."
 }
