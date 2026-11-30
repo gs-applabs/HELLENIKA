@@ -77,7 +77,8 @@
     "p121_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_17_REFS_AND_PINNED_SOURCE_SHA256_17_OF_17_ANCHOR_176",
     "p122_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_17_REFS_AND_PINNED_SOURCE_SHA256_17_OF_17_ANCHOR_193",
     "p123_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_18_REFS_AND_PINNED_SOURCE_SHA256_18_OF_18_ANCHOR_210_BODY_EXCLUDING_SEPARATE_CRUX_AND_LICENSE",
-    "metaphysics_el_coverage": "PASS_PINNED_P110_MASTER_30_BASE_REFS_PLUS_198_UNIQUE_INDEXED_REFS_228_OF_228_DRAFT_COVERAGE"
+    "metaphysics_el_coverage": "PASS_PINNED_P110_MASTER_30_BASE_REFS_PLUS_198_UNIQUE_INDEXED_REFS_228_OF_228_DRAFT_COVERAGE",
+    "p124_delta": "PASS_REMOTE_TEXT_ROUNDTRIP_114_REFS_PINNED_SOURCE_SHA256_114_OF_114_AND_57_EXACT_REUSE_PAIRS"
   },
   "active_batch": {
     "number": 4,
@@ -161,28 +162,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 123,
+    "latest_pass": 124,
     "base_binary_pass": 110,
-    "committed_sections_el": 198,
-    "committed_words_el": 92653,
+    "committed_sections_el": 312,
+    "committed_words_el": 99075,
     "effective_counts": {
-      "el": 41199,
+      "el": 41313,
       "en": 51340,
-      "aristotle_el": 4489,
+      "aristotle_el": 4603,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 5,
       "target": 500,
-      "completed": 12,
-      "remaining_target": 488
+      "completed": 126,
+      "remaining_target": 374
     },
     "next_work": "hgw-bx",
-    "next_ref": "1",
+    "next_ref": "117",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "Metaphysics Greek draft coverage complete: verified P110 master SHA256 and base refs 1–30 plus unique indexed delta refs 31–228. Continue from hgw-bx ref 1; skip base Greek refs 81,101,378. Keep P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs.",
+    "note": "On Plants P124 covers refs 1–116 excluding pre-existing base refs 81 and 101. 57 distinct new translations and 57 exact-source reuse records. Preserve all original refs; next ref 117, skip pre-existing ref 378. Counts track record coverage, not unique text. P110 binary manifest unchanged until materialization and publication. New translation texts only in GitHub; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -204,6 +205,15 @@
         "delta_refs": 198,
         "completed_at_pass": 123,
         "status": "DRAFT_COVERAGE_COMPLETE_NOT_PHILOLOGICALLY_REVIEWED_OR_MATERIALIZED"
+      }
+    },
+    "source_duplicate_audit": {
+      "hgw-bx": {
+        "source_records": 484,
+        "distinct_texts": 242,
+        "repeated_records": 242,
+        "source_pin": "3ed7f74a2078969fc238c94be3824c1c2d6387c4",
+        "policy": "Preserve all original refs; reuse translation only when source text is identical; distinguish new translations from new record coverage."
       }
     }
   },
