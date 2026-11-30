@@ -1,0 +1,36 @@
+{
+  "pass": 127,
+  "base_pass": 110,
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "index_sha256": "6bab3e3b0ac1291b08957f3f5bf27dd548ee18aa64356b2435ee90f7a47cf65c",
+  "work_id": "hgw-bb",
+  "edition_file": "editions/eulogikon-hgw-bb.json",
+  "title": "Ἀναλυτικὰ Πρότερα",
+  "total": 156,
+  "base_covered": 154,
+  "indexed_covered": 0,
+  "covered": 154,
+  "missing": 2,
+  "missing_refs": [
+    "1",
+    "96"
+  ],
+  "source_file": "hgw-bb.json",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "2c29a8a0afdc864b9aabd0e233fdc7a2846e0eee51117733a3422d04250266b4",
+      "grc_characters": 65,
+      "grc": "*Analytica priora (24a10–31b38): pp. 3–113 ΑΝΑΛΥΤΙΚΩΝ ΠΡΟΤΕΡΩΝ Α."
+    },
+    {
+      "ref": "96",
+      "label": "2",
+      "source_grc_sha256": "df4ae70d9e1e0493c9cb626f190a1c5528fcd0b6cefc47911be90e239e792f50",
+      "grc_characters": 70,
+      "grc": "*Analytica posteriora (71a1–100b17): pp. 114–183 ΑΝΑΛΥΤΙΚΩΝ ΥΣΤΕΡΩΝ Α."
+    }
+  ]
+}
