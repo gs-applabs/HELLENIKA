@@ -103,7 +103,9 @@
     "p135_production": "46359265614_SUCCESS; 46359265693_SUCCESS",
     "p136_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_INDEX_REFETCH_WINDOWS_PENDING",
     "p136_production": "46360618129_SUCCESS; 46360618130_SUCCESS",
-    "p137_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p137_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p137_production": "46362185070_SUCCESS; 46362185116_SUCCESS",
+    "p138_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -187,28 +189,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 137,
+    "latest_pass": 138,
     "base_binary_pass": 110,
-    "committed_sections_el": 922,
-    "committed_words_el": 159023,
+    "committed_sections_el": 952,
+    "committed_words_el": 162914,
     "effective_counts": {
-      "el": 41923,
+      "el": 41953,
       "en": 51340,
-      "aristotle_el": 5213,
+      "aristotle_el": 5243,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 6,
       "target": 500,
-      "completed": 236,
-      "remaining_target": 264
+      "completed": 266,
+      "remaining_target": 234
     },
     "next_work": "hgw-az",
-    "next_ref": "251",
+    "next_ref": "282",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P137 adds 30 Greek fragment records, 4440 words, refs 221–250, including one editorial heading. Canonical P129 eighth shard fully covered. Only 541 hgw-az Greek gaps remain; continue ref 251 from shard 009. Pythagorean testimonia, Archytas, Democritus and physical problems; philological review pending. P136 CI status recorded; P137 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P138 adds 30 Greek fragment records, 3891 words, refs 251–281 excluding previously covered 270, including one editorial manuscript introduction. Canonical P129 ninth shard fully covered. Only 511 hgw-az Greek gaps remain; continue ref 282 from shard 010. Ancient natural and medical problems translated; philological review pending. P137 CI status recorded; P138 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -282,20 +284,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 137,
-      "integrated_sections_el": 922,
+      "latest_pass": 138,
+      "integrated_sections_el": 952,
       "expected_counts": {
-        "el": 41923,
+        "el": 41953,
         "en": 51340,
-        "aristotle_el": 5213,
+        "aristotle_el": 5243,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P137_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P138_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 136
+      "last_certified_pass": 137
     }
   },
   "translation_storage_policy": {
