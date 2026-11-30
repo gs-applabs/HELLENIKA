@@ -1,0 +1,43 @@
+{
+  "pass": 127,
+  "base_pass": 110,
+  "method": "EMBEDDED_GIT_DELTAS",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "index_git_blob": "3efb049c0afd2550b5f4709a408636d1ad32f827",
+  "verified_source_refs": 679,
+  "expected_counts": {
+    "works": 4067,
+    "authors": 1362,
+    "el": 41680,
+    "en": 51340,
+    "aristotle_el": 4970,
+    "aristotle_en": 3291,
+    "aristotle_total": 5754
+  },
+  "production_run": {
+    "commit": "bf4b031348fdeeae995057c3e56b1be3552262fd",
+    "run_id": 46348923161,
+    "job_id": 141617686136,
+    "conclusion": "success",
+    "receipt": "works=4067;overlay=True;translationPass=127;integratedTranslations=679;el=41680;en=51340",
+    "artifact": {
+      "id": 15345681467,
+      "name": "HELLENIKA-BETA-real-offline-installer",
+      "bytes": 264601951
+    }
+  },
+  "windows_ci": {
+    "run_id": 46348923143,
+    "conclusion": "success"
+  },
+  "on_plants": {
+    "work_id": "hgw-bx",
+    "covered": 484,
+    "total": 484,
+    "status": "DRAFT_COVERAGE_COMPLETE_CANONICAL_BUILD_VERIFIED"
+  },
+  "status": "PRODUCTION_INSTALLER_VERIFIED",
+  "philological_review": "pending",
+  "binary_base_rewritten": false,
+  "public_release_published": false
+}
