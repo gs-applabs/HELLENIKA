@@ -1,0 +1,204 @@
+using System.Globalization;
+using System.IO;
+using System.Text;
+using System.Text.Json;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Documents;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using Hellenika.Desktop.Wpf.Models;
+using Hellenika.Desktop.Wpf.Views;
+
+namespace Hellenika.Desktop.Wpf.Services;
+
+/// <summary>Production-only edition audit: every actual face rendered and
+/// independently inspectable final-format samples. No corpus mutation.</summary>
+internal static class EditorialAudit
+{
+    private static readonly string[] Modes=["Αρχαίο","Νέα ελληνικά","English","Παράλληλα · Νέα ελληνικά","Παράλληλα · English"];
+    private sealed record FaceResult(int width,int height,int colors,double opaqueFraction,double minimumDynamicFontPt,bool outsidePage);
+    private sealed record SampleResult(string name,string workId,string mode,int pages,int[] tocTargets,string probe,string pdf,string docx,string epub,string html);
+    private static IEnumerable<DependencyObject> Visuals(DependencyObject node)
+    {
+        yield return node;
+        if(node is UIElement e&&e.Visibility!=Visibility.Visible)yield break;
+        for(int i=0;i<VisualTreeHelper.GetChildrenCount(node);i++)
+            foreach(var child in Visuals(VisualTreeHelper.GetChild(node,i)))yield return child;
+    }
+    private static FaceResult CheckFace(FrameworkElement view,IReadOnlyCollection<string> dynamicText)
+    {
+        var bitmap=CoverArtworkExport.RenderBitmap(view,96);
+        int stride=bitmap.PixelWidth*4;
+        byte[] pixels=new byte[stride*bitmap.PixelHeight];
+        bitmap.CopyPixels(pixels,stride,0);
+        int opaque=0,count=0;
+        var colors=new HashSet<uint>();
+        for(int y=0;y<bitmap.PixelHeight;y+=5)
+        for(int x=0;x<bitmap.PixelWidth;x+=5)
+        {
+            int offset=y*stride+x*4;
+            if(pixels[offset+3]>=240)opaque++;
+            colors.Add(BitConverter.ToUInt32(pixels,offset));count++;
+        }
+        double min=double.PositiveInfinity;bool outside=false;
+        foreach(var block in Visuals(view).OfType<TextBlock>())
+        {
+            if(block.Visibility!=Visibility.Visible||!dynamicText.Contains(block.Text)||block.RenderSize.Height<=0)continue;
+            var bounds=block.TransformToAncestor(view).TransformBounds(new Rect(new Point(),block.RenderSize));
+            min=Math.Min(min,block.FontSize*72/96*bounds.Height/block.RenderSize.Height);
+            if(bounds.Left< -1||bounds.Top< -1||bounds.Right>view.Width+1||bounds.Bottom>view.Height+1)outside=true;
+        }
+        double fraction=(double)opaque/count;
+        if(bitmap.PixelWidth!=(int)Math.Ceiling(A5BookPrintService.Width)||bitmap.PixelHeight!=(int)Math.Ceiling(A5BookPrintService.Height)||
+           colors.Count<8||fraction<0.97)throw new InvalidDataException("Blank, transparent or wrongly sized cover.");
+        return new FaceResult(bitmap.PixelWidth,bitmap.PixelHeight,colors.Count,fraction,double.IsFinite(min)?min:0,outside);
+    }
+    private static string Csv(string s)=>"\""+s.Replace("\"","\"\"")+"\"";
+    private static string Num(double n)=>n.ToString("0.####",CultureInfo.InvariantCulture);
+    private static string Normalize(string s)=>string.Concat(s.Where(c=>!char.IsWhiteSpace(c)));
+    private static string Chosen(ReadingSection s,string mode)=>mode switch
+    {
+        "Νέα ελληνικά"=>s.ModernForEdition,
+        "English"=>s.EnglishForEdition,
+        _=>s.Ancient
+    };
+    private static SampleResult Sample(string folder,string name,WorkRecord work,BookDetail detail,string mode)
+    {
+        var plan=A5BookPrintService.Build(work,detail,mode);
+        var targets=new List<int>();
+        bool parallel=mode.StartsWith("Παράλληλα",StringComparison.Ordinal);
+        bool english=mode.Contains("English",StringComparison.Ordinal);
+        var originals=new Dictionary<int,List<string>>();
+        var translations=new Dictionary<int,List<string>>();
+        for(int n=0;n<plan.Pages.Count;n++)
+        {
+            var page=plan.Pages[n].Child;
+            foreach(var button in page.Children.OfType<Button>())
+            {
+                if(button.Tag is not A5BookPrintService.TocTarget t)continue;
+                if(t.PageNumber<=n+1||t.PageNumber>=plan.Pages.Count)
+                    throw new InvalidDataException("TOC points outside the body.");
+                if(plan.Pages[t.PageNumber-1].Child.Tag is not A5BookPrintService.LeafInfo leaf||
+                   leaf.SectionIndex!=t.SectionIndex||leaf.IsTranslation||leaf.Continuation!=0)
+                    throw new InvalidDataException("TOC points to the wrong chapter.");
+                targets.Add(t.PageNumber);
+            }
+            if(page.Tag is not A5BookPrintService.LeafInfo info||info.SectionIndex is not int index)continue;
+            if(parallel&&(n+1)%2!=(info.IsTranslation?1:0))
+                throw new InvalidDataException("Wrong physical language parity.");
+            var dictionary=info.IsTranslation?translations:originals;
+            if(!dictionary.TryGetValue(index,out var list))dictionary[index]=list=[];
+            list.Add(info.Body);
+        }
+        foreach(var pair in originals)
+        {
+            var section=detail.Sections[pair.Key];
+            var expected=Chosen(section,mode);
+            if(!parallel&&!string.IsNullOrWhiteSpace(section.Explanation))
+                expected+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
+            if(Normalize(string.Concat(pair.Value))!=Normalize(expected))
+                throw new InvalidDataException("Shared page plan lost source text.");
+            if(parallel)
+            {
+                var target=english?section.EnglishForEdition:section.ModernForEdition;
+                if(!string.IsNullOrWhiteSpace(section.Explanation))
+                    target+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
+                if(!translations.TryGetValue(pair.Key,out var leaves)||Normalize(string.Concat(leaves))!=Normalize(target))
+                    throw new InvalidDataException("Shared page plan lost translation text.");
+            }
+        }
+        if(targets.Count!=originals.Count||targets.Count==0)
+            throw new InvalidDataException("Incomplete physical TOC.");
+        string pdf=name+".pdf",docx=name+".docx",epub=name+".epub",html=name+".html";
+        DirectPdfExport.Save(plan,work.Title,Path.Combine(folder,pdf));
+        ReadingExportService.Save(work,detail,mode,Path.Combine(folder,docx));
+        ReadingExportService.Save(work,detail,mode,Path.Combine(folder,epub));
+        ReadingExportService.Save(work,detail,mode,Path.Combine(folder,html));
+        var probe=Chosen(detail.Sections[originals.Keys.First()],mode).Trim();
+        if(probe.Length>50)probe=probe[..50];
+        return new SampleResult(name,work.Id,mode,plan.Pages.Count,targets.ToArray(),probe,pdf,docx,epub,html);
+    }
+    internal static void Run(string output)
+    {
+        if(!OverlayResources.IsAvailable)throw new InvalidDataException("Production corpus required.");
+        Directory.CreateDirectory(output);
+        using var repository=new LibraryRepository(OverlayResources.OpenLibrary());
+        if(repository.Works.Count!=4067||repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)))
+            throw new InvalidDataException("Production catalogue required.");
+        int good=0,bad=0,small=0,missing=0;
+        using(var csv=new StreamWriter(Path.Combine(output,"faces.csv"),false,new UTF8Encoding(true)))
+        {
+            csv.WriteLine("work_id,front_rendered,back_rendered,has_two_paragraphs,front_min_font_pt,back_min_font_pt,warning");
+            foreach(var work in repository.Works)
+            {
+                bool front=false,back=false,synopsis=false;double minFront=0,minBack=0;
+                var warnings=new List<string>();
+                try
+                {
+                    work.CoverImage=repository.CoverFor(work);
+                    if(work.SeriesSeal==null||work.AuthorPortrait==null||work.CoverImage==null)
+                        throw new InvalidDataException("Missing resolved image.");
+                    var detail=repository.ReadBook(work);
+                    synopsis=detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
+                    if(!synopsis)missing++;
+                    var dynamic=new[]{work.DisplayTitle,work.DisplayAuthor};
+                    var frontResult=CheckFace(new BookCoverView{DataContext=work},dynamic);
+                    front=true;minFront=frontResult.minimumDynamicFontPt;
+                    var backResult=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},dynamic.Concat(detail.BackcoverParagraphs).ToArray());
+                    back=true;minBack=backResult.minimumDynamicFontPt;
+                    if(frontResult.outsidePage||backResult.outsidePage)throw new InvalidDataException("Dynamic text outside page bounds.");
+                    if(minFront<=0||minBack<=0)throw new InvalidDataException("No visible dynamic title text.");
+                    if(minFront<7||minBack<7){small++;warnings.Add("DYNAMIC_FONT_BELOW_7PT_REVIEW");}
+                    good++;
+                }
+                catch(Exception ex){bad++;warnings.Add(ex.GetType().Name+": "+ex.Message);}
+                finally
+                {
+                    work.CoverImage=null;work.SeriesSeal=null;work.AuthorPortrait=null;
+                }
+                csv.WriteLine(string.Join(",",Csv(work.Id),front?"1":"0",back?"1":"0",synopsis?"1":"0",Num(minFront),Num(minBack),Csv(string.Join("; ",warnings))));
+            }
+        }
+        var samples=new List<SampleResult>();
+        foreach(var id in new[]{"hgw-by","hgw-bp"})
+        {
+            var work=repository.Works.First(w=>w.Id==id);work.CoverImage=repository.CoverFor(work);
+            var detail=repository.ReadBook(work);
+            for(int i=0;i<Modes.Length;i++)samples.Add(Sample(output,id+"-"+i,work,detail,Modes[i]));
+        }
+        var baseWork=repository.Works.First(w=>w.Id=="hgw-bp");
+        var stress=new WorkRecord{Id="layout-stress",AuthorId=baseWork.AuthorId,AuthorName=baseWork.AuthorName,
+            Title="ΔΟΚΙΜΗ ΜΑΚΡΟΣΚΕΛΟΥΣ ΤΙΤΛΟΥ — "+string.Join(" ",Enumerable.Repeat("ΕΚΔΟΤΙΚΗ ΔΙΑΤΑΞΗ ΚΑΙ ΑΝΤΙΠΑΡΑΒΟΛΗ",5)),
+            Genre=baseWork.Genre,Bundle=baseWork.Bundle,CoverImage=baseWork.CoverImage,SeriesSeal=baseWork.SeriesSeal,AuthorPortrait=baseWork.AuthorPortrait,
+            IllustrationCaption=baseWork.IllustrationCaption};
+        var fixture=new BookDetail{Sections=[
+            new ReadingSection{Ref="stress1",Label="Ραψωδία 1",Ancient=string.Join(" ",Enumerable.Repeat("Ἀρετὴ καὶ λόγος δοκιμή.",400)),
+                Modern="Σύντομη απόδοση.",English="Short translation.",ModernDraft=true,EnglishDraft=true,Explanation="Σημείωση δοκιμής."},
+            new ReadingSection{Ref="stress2",Label="Ραψωδία 2",Ancient="Ἕτερος λόγος.",Modern="Άλλος λόγος.",English="Another passage."},
+            new ReadingSection{Ref="stress3",Label="Χωρίς μετάφραση",Ancient="Μόνον ἀρχαῖον κείμενον."}],
+            BackcoverParagraphs=["Πρώτη παράγραφος αποκλειστικά για τη δοκιμή.","Δεύτερη παράγραφος αποκλειστικά για τη δοκιμή."],
+            EditorialNote="Δοκιμαστικό κείμενο σελιδοποίησης, όχι ιστορική έκδοση."};
+        samples.Add(Sample(output,"synthetic-facing",stress,fixture,Modes[3]));
+        samples.Add(Sample(output,"synthetic-facing-en",stress,fixture,Modes[4]));
+        // A missing language must not destroy an existing destination.
+        string rejected=Path.Combine(output,"rejected.docx");
+        File.WriteAllText(rejected,"KEEP");
+        try
+        {
+            ReadingExportService.Save(stress,new BookDetail{Sections=[new ReadingSection{Ref="1",Ancient="λόγος"}]},"English",rejected);
+            throw new InvalidDataException("Unexpected empty export.");
+        }
+        catch(InvalidOperationException)
+        {
+            if(File.ReadAllText(rejected)!="KEEP")throw new InvalidDataException("Existing destination was overwritten.");
+        }
+        finally{File.Delete(rejected);}
+        File.WriteAllText(Path.Combine(output,"visual-audit.json"),JsonSerializer.Serialize(new{
+            translationPass=repository.TranslationPass,works=repository.Works.Count,facesRenderedBoth=good,
+            failures=bad,smallDynamicFontWarnings=small,missingTwoParagraphSummaries=missing,
+            scope="All work cover/backcover faces rendered at 96 DPI; sample final files for independent validation. No individual full-book visual certification.",
+            samples},new JsonSerializerOptions{WriteIndented=true}));
+        if(bad>0)throw new InvalidDataException($"Cover rendering failures: {bad}; inspect faces.csv.");
+    }
+}

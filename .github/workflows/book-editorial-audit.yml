@@ -1,0 +1,87 @@
+name: P0 real book editorial and export certification
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Hellenika.Desktop.Wpf/Services/A5BookPrintService.cs'
+      - 'Hellenika.Desktop.Wpf/Services/DirectPdfExport.cs'
+      - 'Hellenika.Desktop.Wpf/Services/DocxBookArtwork.cs'
+      - 'Hellenika.Desktop.Wpf/Services/ReadingExportService.cs'
+      - 'Hellenika.Desktop.Wpf/Services/CoverArtworkExport.cs'
+      - 'Hellenika.Desktop.Wpf/Services/EditorialAudit.cs'
+      - 'Hellenika.Desktop.Wpf/Views/Book*View.xaml'
+      - 'Hellenika.Desktop.Wpf/App.xaml.cs'
+      - 'tests/validate_editorial_artifacts.py'
+      - '.github/workflows/book-editorial-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: real-book-editorial-audit
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Reconstruct and verify the full production corpus
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          python tools/join_offline_parts.py
+          if ($LASTEXITCODE -ne 0) { throw 'Data reconstruction failed' }
+          python tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+          if ($LASTEXITCODE -ne 0) { throw 'Data import failed' }
+          python tools/verify_consolidated.py
+          if ($LASTEXITCODE -ne 0) { throw 'Data manifest failed' }
+          python tools/apply_translation_deltas.py --verify-only
+          if ($LASTEXITCODE -ne 0) { throw 'Translation verification failed' }
+      - name: Build Windows reader with immutable production sidecar
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $stage=Join-Path $env:RUNNER_TEMP 'hellenika-editorial-stage'
+          New-Item -ItemType Directory -Force $stage | Out-Null
+          Copy-Item Hellenika.Desktop.Wpf,tests,installer $stage -Recurse
+          New-Item -ItemType Directory -Force "$stage/data" | Out-Null
+          Copy-Item data/translation-deltas "$stage/data" -Recurse
+          Copy-Item LICENSE,THIRD_PARTY_NOTICES.md $stage
+          Remove-Item "$stage/Hellenika.Desktop.Wpf/Data" -Recurse -Force
+          python "$stage/tests/make_ci_fixture.py"
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture creation failed' }
+          dotnet publish "$stage/Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj" -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o "$stage/publish"
+          if ($LASTEXITCODE -ne 0) { throw 'Windows publish failed' }
+          Copy-Item Hellenika.Desktop.Wpf/Data "$stage/publish" -Recurse
+          echo "EDITORIAL_EXE=$stage/publish/Hellenika.Desktop.Wpf.exe" >> $env:GITHUB_ENV
+      - name: Render every production book face and produce real export files
+        shell: pwsh
+        run: |
+          $output=Join-Path $env:RUNNER_TEMP 'editorial-audit'
+          New-Item -ItemType Directory -Force $output | Out-Null
+          echo "EDITORIAL_OUTPUT=$output" >> $env:GITHUB_ENV
+          $p=Start-Process $env:EDITORIAL_EXE -ArgumentList @('--audit-edition-visuals', ('"'+$output+'"')) -Wait -PassThru
+          if ($p.ExitCode -ne 0) {
+            Get-Content "$output/audit-error.txt" -ErrorAction SilentlyContinue
+            throw 'Real visual audit failed; inspect the artifact'
+          }
+      - name: Independently parse and render final exported files
+        shell: pwsh
+        run: |
+          python -m pip install pypdf==5.4.0 PyMuPDF==1.26.5
+          if ($LASTEXITCODE -ne 0) { throw 'Independent renderer install failed' }
+          python tests/validate_editorial_artifacts.py "$env:EDITORIAL_OUTPUT"
+          if ($LASTEXITCODE -ne 0) { throw 'Final file validation failed' }
+      - name: Keep per-work evidence and generated samples
+        if: always() && env.EDITORIAL_OUTPUT != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-P0-editorial-audit
+          path: ${{ env.EDITORIAL_OUTPUT }}
+          if-no-files-found: warn
+          retention-days: 7

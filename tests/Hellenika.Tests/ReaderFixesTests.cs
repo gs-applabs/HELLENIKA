@@ -117,8 +117,12 @@ public sealed class ReaderFixesTests : IDisposable
         Assert.Subset(defined.ToHashSet(), used.ToHashSet());
         Assert.Contains("Title", used);
         Assert.Contains("Heading2", used);
-        // Contents, two sections and the back cover at least.
-        Assert.True(used.Count(s => s == "Heading1") >= 4);
+        // Contents and two source sections; the last face is a full-page picture.
+        Assert.True(used.Count(s => s == "Heading1") >= 3);
+        XNamespace wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing";
+        Assert.Equal(2,document.Descendants(wp+"anchor").Count());
+        Assert.All(document.Descendants(wp+"anchor"),a=>Assert.Equal("page",(string?)a.Element(wp+"positionH")?.Attribute("relativeFrom")));
+        Assert.Equal(3,document.Descendants(w+"sectPr").Count());
         // The paragraph properties must come first, or Word reports the file as damaged.
         Assert.All(document.Descendants(w + "pPr"), p => Assert.Same(p, p.Parent!.Elements().First()));
     });

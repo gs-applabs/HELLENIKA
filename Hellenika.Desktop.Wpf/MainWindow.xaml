@@ -28,12 +28,19 @@
      <Button x:Name="ExportMenuButton" Content="⇩  Εξαγωγή ▾" Click="ExportMenu_OnClick" ToolTip="Όλες οι μορφές εξαγωγής, μαζί με PDF/εκτύπωση">
       <Button.ContextMenu>
        <ContextMenu>
-        <MenuItem Header="PDF Α5 / Εκτύπωση">
+        <MenuItem Header="PDF Α5 · αποθήκευση αρχείου">
          <MenuItem Header="Μόνο Αρχαία Ελληνικά" Tag="pdf|Αρχαίο" Click="ExportFormat_OnClick"/>
          <MenuItem Header="Μόνο Νέα Ελληνικά" Tag="pdf|Νέα ελληνικά" Click="ExportFormat_OnClick"/>
          <MenuItem Header="Μόνο English" Tag="pdf|English" Click="ExportFormat_OnClick"/>
          <MenuItem Header="Αντιπαραβολή: Αρχαία αριστερά / Νέα Ελληνικά δεξιά" Tag="pdf|Παράλληλα · Νέα ελληνικά" Click="ExportFormat_OnClick"/>
          <MenuItem Header="Αντιπαραβολή: Αρχαία αριστερά / English δεξιά" Tag="pdf|Παράλληλα · English" Click="ExportFormat_OnClick"/>
+        </MenuItem>
+        <MenuItem Header="Φυσική εκτύπωση Α5">
+         <MenuItem Header="Μόνο Αρχαία Ελληνικά" Tag="print|Αρχαίο" Click="ExportFormat_OnClick"/>
+         <MenuItem Header="Μόνο Νέα Ελληνικά" Tag="print|Νέα ελληνικά" Click="ExportFormat_OnClick"/>
+         <MenuItem Header="Μόνο English" Tag="print|English" Click="ExportFormat_OnClick"/>
+         <MenuItem Header="Αντιπαραβολή: Αρχαία αριστερά / Νέα Ελληνικά δεξιά" Tag="print|Παράλληλα · Νέα ελληνικά" Click="ExportFormat_OnClick"/>
+         <MenuItem Header="Αντιπαραβολή: Αρχαία αριστερά / English δεξιά" Tag="print|Παράλληλα · English" Click="ExportFormat_OnClick"/>
         </MenuItem>
         <MenuItem Header="EPUB (.epub)">
          <MenuItem Header="Μόνο Αρχαία Ελληνικά" Tag="epub|Αρχαίο" Click="ExportFormat_OnClick"/>

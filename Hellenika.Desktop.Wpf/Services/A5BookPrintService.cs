@@ -21,6 +21,9 @@ namespace Hellenika.Desktop.Wpf.Services;
 /// </summary>
 public static class A5BookPrintService
 {
+    // Metadata belongs to the same physical page plan used by preview, print and exports.
+    internal sealed record LeafInfo(string Label,string Body,int Continuation,int? SectionIndex,bool IsTranslation);
+    internal sealed record TocTarget(int SectionIndex,int PageNumber);
     public const double Width = 148.0 * 96.0 / 25.4;
     public const double Height = 210.0 * 96.0 / 25.4;
     private const double Pt = 96.0 / 72.0;
@@ -61,7 +64,7 @@ public static class A5BookPrintService
     private static IEnumerable<string> PaginateText(string text,double width,double availableHeight)
     {
         text=(text??"").Replace("\r\n","\n").Trim();
-        var lines=new LineBreaker(text,width);
+        using var lines=new LineBreaker(text,width);
         int offset=0;
         while(offset<text.Length)
         {
@@ -102,11 +105,12 @@ public static class A5BookPrintService
         return boundary<best/2?best:boundary;
     }
     /// <summary>Breaks lines with the same fonts, width and line height as the page's TextBlock.</summary>
-    private sealed class LineBreaker(string text,double width):TextSource
+    private sealed class LineBreaker(string text,double width):TextSource,IDisposable
     {
         private const double Size=10.6*Pt;
         private readonly TextFormatter _formatter=TextFormatter.Create();
         private readonly Style _style=new();
+        public void Dispose()=>_formatter.Dispose();
         public int Fitting(int offset,double availableHeight)
         {
             int lines=(int)Math.Floor((availableHeight+0.01)/(Size*1.42)),position=offset;
@@ -179,12 +183,12 @@ public static class A5BookPrintService
     }
     private static void AddBlank(FixedDocument doc)
     {
-        Add(doc,MakePage());
+        var blank=MakePage();blank.Tag="blank";Add(doc,blank);
     }
-    private static void AddLeaf(FixedDocument doc,WorkRecord work,string label,string content,int continuation=0)
+    private static void AddLeaf(FixedDocument doc,WorkRecord work,string label,string content,int continuation=0,int? sectionIndex=null,bool isTranslation=false)
     {
         int number=doc.Pages.Count+1;
-        var page=MakePage();var (left,bodyWidth)=InnerMargins(number);
+        var page=MakePage();page.Tag=new LeafInfo(label,content,continuation,sectionIndex,isTranslation);var (left,bodyWidth)=InnerMargins(number);
         string author=GreekTypography.UpperTitle(work.AuthorName);
         string title=GreekTypography.UpperTitle(work.Title);
         var running=Text(author+"  |  "+title,8.5,true,SoftInk);
@@ -207,26 +211,26 @@ public static class A5BookPrintService
         At(page,footer,Mm(19),Height-Mm(15));
         Add(doc,page);
     }
-    private static IEnumerable<int> AddPageText(FixedDocument document,WorkRecord work,string label,string text)
+    private static IEnumerable<int> AddPageText(FixedDocument document,WorkRecord work,string label,string text,int? sectionIndex=null)
     {
         var (_,width)=InnerMargins(document.Pages.Count+1);
         int index=0;
         foreach(var chunk in PaginateText(text,width,Mm(148)))
         {
-            AddLeaf(document,work,label,chunk,index++);
+            AddLeaf(document,work,label,chunk,index++,sectionIndex);
             yield return document.Pages.Count;
         }
     }
     private static void AddCover(FixedDocument doc,WorkRecord work)
     {
-        var page=MakePage();
+        var page=MakePage();page.Tag="cover";
         At(page,new BookCoverView {DataContext=work,Width=Width,Height=Height},0,0);
         Add(doc,page);
     }
     private static void AddBackcover(FixedDocument doc,WorkRecord work,BookDetail detail)
     {
         // Same navy-and-gold, A5-ratio user-control as the reader; not a white sheet.
-        var page=MakePage();
+        var page=MakePage();page.Tag="backcover";
         At(page,new BookBackcoverView {
            Width=Width, Height=Height, DataContext=new BackcoverPrintData(work,detail)
         },0,0);
@@ -234,7 +238,7 @@ public static class A5BookPrintService
     }
     private static IEnumerable<int> AddContents(
         FixedDocument doc,WorkRecord work,List<(int index,ReadingSection section)> sections,
-        Dictionary<int,int> actualPages,Action<int>? navigate,Dictionary<int,TextBlock> entries)
+        Dictionary<int,int> actualPages,Action<int>? navigate,Dictionary<int,(TextBlock Number,Button Button)> entries)
     {
         if(sections.Count==0)yield break;
         FixedPage? page=null;
@@ -242,7 +246,7 @@ public static class A5BookPrintService
         void StartPage()
         {
             int number=doc.Pages.Count+1;
-            page=MakePage(); (x,width)=InnerMargins(number);
+            page=MakePage();page.Tag="toc"; (x,width)=InnerMargins(number);
             var heading=Text("ΠΕΡΙΕΧΟΜΕΝΑ",14,true);heading.Width=width;
             heading.TextAlignment=TextAlignment.Center;
             At(page!,heading,x,Mm(22));FillRule(page!,x,Mm(34),width);
@@ -278,7 +282,7 @@ public static class A5BookPrintService
               Focusable=false};
             int captured=index;
             button.Click+=(_,_)=>{if(actualPages.TryGetValue(captured,out var target))navigate?.Invoke(target);};
-            At(page!,button,x,y);entries[index]=pageNumber;y+=height;
+            At(page!,button,x,y);entries[index]=(pageNumber,button);y+=height;
             yield return doc.Pages.Count;
         }
     }
@@ -314,7 +318,7 @@ public static class A5BookPrintService
     private static IEnumerable<double> Compose(FixedDocument document,WorkRecord work,BookDetail detail,string mode,Action<int>? navigate)
     {
         AddCover(document,work);
-        var title=MakePage();
+        var title=MakePage();title.Tag="title";
         var titlePanel=new StackPanel{Width=Width-Mm(38)};
         if(work.SeriesSeal!=null)titlePanel.Children.Add(new Image{Source=work.SeriesSeal,Width=Mm(24),Height=Mm(24),Stretch=Stretch.Uniform,HorizontalAlignment=HorizontalAlignment.Center,Margin=new Thickness(0,0,0,Mm(10))});
         void TitleLine(string value,double size,double bottom)
@@ -338,7 +342,7 @@ public static class A5BookPrintService
         if(!string.IsNullOrWhiteSpace(detail.EditorialNote))
             foreach(var _ in AddPageText(document,work,"ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ",detail.EditorialNote))yield return 0;
         var sectionPages=new Dictionary<int,int>();
-        var tocPageText=new Dictionary<int,TextBlock>();
+        var tocPageText=new Dictionary<int,(TextBlock Number,Button Button)>();
         foreach(var _ in AddContents(document,work,sections.Select(x=>(x.index,x.section)).ToList(),sectionPages,navigate,tocPageText))yield return 0;
         int completed=0;
         if(IsParallel(mode))
@@ -361,8 +365,8 @@ public static class A5BookPrintService
                 for(int i=0;i<Math.Max(leftPages.Count,rightPages.Count);i++)
                 {
                     if((document.Pages.Count+1)%2!=0)AddBlank(document);
-                    AddLeaf(document,work,label,i<leftPages.Count?leftPages[i]:"",i);
-                    AddLeaf(document,work,IsEnglish(mode)?"ENGLISH":"ΝΕΑ ΕΛΛΗΝΙΚΑ",i<rightPages.Count?rightPages[i]:"",i);
+                    AddLeaf(document,work,label,i<leftPages.Count?leftPages[i]:"",i,index);
+                    AddLeaf(document,work,IsEnglish(mode)?"ENGLISH":"ΝΕΑ ΕΛΛΗΝΙΚΑ",i<rightPages.Count?rightPages[i]:"",i,index,true);
                     yield return (double)completed/sections.Count;
                 }
                 completed++;
@@ -375,7 +379,7 @@ public static class A5BookPrintService
                 var body=SelectText(section,mode);
                 if(!string.IsNullOrWhiteSpace(section.Explanation))body+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
                 sectionPages[index]=document.Pages.Count+1;
-                foreach(var _ in AddPageText(document,work,Label(section,index),body))yield return (double)completed/sections.Count;
+                foreach(var _ in AddPageText(document,work,Label(section,index),body,index))yield return (double)completed/sections.Count;
                 completed++;
             }
         }
@@ -384,7 +388,12 @@ public static class A5BookPrintService
             foreach(var _ in AddPageText(document,work,BookDetail.SourcesHeading,credits))yield return 1;
         AddBackcover(document,work,detail);
         foreach(var pair in tocPageText)
-           pair.Value.Text=sectionPages.TryGetValue(pair.Key,out int page)?page.ToString(Greek):"–";
+        {
+            if(!sectionPages.TryGetValue(pair.Key,out int page))
+                throw new InvalidOperationException("Missing physical TOC destination.");
+            pair.Value.Number.Text=page.ToString(Greek);
+            pair.Value.Button.Tag=new TocTarget(pair.Key,page);
+        }
         yield return 1;
     }
 }

@@ -492,7 +492,8 @@ public partial class MainWindow : Window
         var parts=selection.Split('|',2);
         if(parts.Length!=2)return;
         string format=parts[0], exportMode=parts[1];
-        if(format=="pdf") { PrintPdf_OnClick(exportMode);return; }
+        if(format=="pdf") { ExportPdf_OnClick(exportMode);return; }
+        if(format=="print") { PrintPdf_OnClick(exportMode);return; }
         var book=_viewModel.CurrentBook;
         var work=_viewModel.SelectedWork;
         if(book==null||work==null)return;
@@ -569,6 +570,40 @@ public partial class MainWindow : Window
         }
         catch(OperationCanceledException){return null;}
         finally{finished=true;if(!_closed.IsCancellationRequested){progress.Close();content.IsEnabled=true;}}
+    }
+    private async void ExportPdf_OnClick(string exportMode)
+    {
+        if(_viewModel.SelectedWork is not { } work||_viewModel.CurrentBook is not { } book)return;
+        var dialog=new SaveFileDialog { Title="Εξαγωγή βιβλίου PDF Α5",Filter="PDF (*.pdf)|*.pdf",
+            FileName="Hellenika-"+string.Concat(work.Id.Where(c=>char.IsLetterOrDigit(c)||c=='-')),
+            DefaultExt=".pdf",AddExtension=true,OverwritePrompt=true };
+        if(dialog.ShowDialog(this)!=true)return;
+        try
+        {
+            work.CoverImage??=_repository.CoverFor(work);
+            var document=await BuildBook(work,book,exportMode,null);
+            if(document==null)return;
+            using var cancel=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);
+            var bar=new ProgressBar{Minimum=0,Maximum=document.Pages.Count,Height=8,Margin=new Thickness(0,8,0,8)};
+            var label=new TextBlock{Text="Δημιουργία PDF Α5…"};
+            var stop=new Button{Content="Ακύρωση",HorizontalAlignment=HorizontalAlignment.Right};
+            var panel=new StackPanel{Margin=new Thickness(18)};panel.Children.Add(label);panel.Children.Add(bar);panel.Children.Add(stop);
+            var progress=ReferenceWindow("Εξαγωγή PDF",panel,430,170);
+            bool finished=false;stop.Click+=(_,_)=>cancel.Cancel();progress.Closed+=(_,_)=>{if(!finished)cancel.Cancel();};
+            var content=(UIElement)Content;content.IsEnabled=false;
+            try
+            {
+                progress.Show();
+                await DirectPdfExport.SaveAsync(document,work.Title,dialog.FileName,(n,total)=>
+                {bar.Value=n;label.Text=$"Δημιουργία PDF Α5… {n:N0}/{total:N0} σελίδες";},cancel.Token);
+            }
+            catch(OperationCanceledException){return;}
+            finally {finished=true;if(!_closed.IsCancellationRequested){progress.Close();content.IsEnabled=true;}}
+            MessageBox.Show(this,"Το PDF Α5 δημιουργήθηκε με ενεργά περιεχόμενα:\n"+dialog.FileName,
+                "Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
+        }
+        catch(Exception ex)
+        {MessageBox.Show(this,"Αποτυχία εξαγωγής PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
     }
     private async void PrintPdf_OnClick(string exportMode)
     {

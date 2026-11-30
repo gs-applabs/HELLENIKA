@@ -6,7 +6,7 @@ public partial class BookBackcoverView : UserControl
 {
     public BookBackcoverView()=>InitializeComponent();
     public const double DesignWidth=420;
-    public const double DesignHeight=594;
+    public const double DesignHeight=420.0*210/148;
 }
 /// <summary>The exact on-screen back-cover composition is reused for A5 printing.</summary>
 public sealed class BackcoverPrintData(WorkRecord work, BookDetail detail)

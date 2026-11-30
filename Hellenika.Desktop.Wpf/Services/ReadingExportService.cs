@@ -3,6 +3,8 @@ using System.IO.Compression;
 using System.Net;
 using System.Text;
 using System.Xml.Linq;
+using System.Windows.Controls;
+using System.Windows.Media.Imaging;
 using Hellenika.Desktop.Wpf.Models;
 
 namespace Hellenika.Desktop.Wpf.Services;
@@ -52,6 +54,7 @@ public static class ReadingExportService
                 case ".html": SaveHtml(work,detail,mode,temporary);break;
                 case ".epub": SaveEpub(work,detail,mode,temporary);break;
                 case ".docx": SaveDocx(work,detail,mode,temporary);break;
+                case ".pdf": DirectPdfExport.Save(A5BookPrintService.Build(work,detail,mode),work.Title,temporary);break;
                 default:throw new ArgumentException("Μη υποστηριζόμενη μορφή εξαγωγής.");
             }
             File.Move(temporary,full,true);
@@ -82,6 +85,9 @@ public static class ReadingExportService
         if(detail.BackcoverParagraphs.Count<2)sb.AppendLine("Εκκρεμεί η τεκμηριωμένη σύνοψη δύο παραγράφων.");
         File.WriteAllText(path,sb.ToString(),new UTF8Encoding(true));
     }
+    internal static string BackcoverDescription(BookDetail detail)=>detail.BackcoverParagraphs.Count>=2
+        ?string.Join("\n\n",detail.BackcoverParagraphs.Take(2))
+        :"Δεν έχει καταχωριστεί τεκμηριωμένη σύνοψη δύο παραγράφων.";
     private static string H(string text)=>WebUtility.HtmlEncode(text);
     // Only whole https lines become links; everything else stays encoded text.
     private static string Linked(string text)=>string.Join("<br/>",text.Replace("\r\n","\n").Split('\n').Select(line=>
@@ -139,13 +145,11 @@ public static class ReadingExportService
                 sb.Append("<p>").Append(Linked(source.Text)).Append("</p>");
             sb.Append("</section>");
         }
-        // A printable last page, in the same dark scholarly palette as the WPF backcover.
-        sb.Append("<aside class='backcover'><figure class='cover-face'><img src='").Append(H(back)).Append("' alt='Οπισθόφυλλο'/></figure><div class='backcover-text'><h2>").Append(H(GreekTypography.UpperTitle(work.Title))).Append("</h2>");
-        if(detail.BackcoverParagraphs.Count>=2)
-           foreach(var para in detail.BackcoverParagraphs.Take(2))
-               sb.Append("<p>").Append(H(para)).Append("</p>");
-        else sb.Append("<p>Δεν έχει καταχωριστεί τεκμηριωμένη σύνοψη δύο παραγράφων.</p>");
-        sb.Append("</div></aside>");
+        // The summary already belongs to the composed backcover. Keep it
+        // accessible as the image description, without displaying it twice.
+        sb.Append("<aside class='backcover'><figure class='cover-face'><img src='").Append(H(back))
+          .Append("' alt='").Append(H("Οπισθόφυλλο · "+BackcoverDescription(detail)).Replace("'","&#39;"))
+          .Append("'/></figure></aside>");
         return sb.ToString();
     }
     private static string CssString(string text)
@@ -172,7 +176,9 @@ public static class ReadingExportService
             "@page{size:148mm 210mm;margin:23mm 14mm 21mm 19mm;@top-center{content:"+CssString(GreekTypography.UpperTitle(work.AuthorName)+" | "+GreekTypography.UpperTitle(work.Title))+";font:8pt Georgia;color:#334455}@bottom-center{content:counter(page);font:8pt Georgia;color:#334455}}"+
             "@page:left{margin-left:14mm;margin-right:19mm}"+
             "@page:right{margin-left:19mm;margin-right:14mm}"+
-            "@media print{body{max-width:none;padding:0;background:white}"+
+            "@page cover{size:148mm 210mm;margin:0;@top-center{content:none}@bottom-center{content:none}}"+
+            "@media print{body{max-width:none;margin:0;padding:0;background:white}"+
+            ".cover-face{page:cover;break-before:page;break-after:page;margin:0}.cover-face img{width:148mm;height:210mm;object-fit:contain}.backcover{page:cover;break-before:page}.backcover .cover-face{break-before:auto;break-after:auto}"+
             ".spread{display:block;break-before:left}.spread>.verso{break-before:left}.spread>.recto{break-before:right}"+
             "article.chapter{break-before:page}h2,h3{break-after:avoid}}"+
             "</style></head><body>"+Body(work,detail,mode,front,back)+"</body></html>";
@@ -224,7 +230,7 @@ public static class ReadingExportService
     {
         // A minimum-valid OOXML Word package (no third-party dependency or online requirement).
         using var zip=ZipFile.Open(path,ZipArchiveMode.Create);
-        Entry(zip,"[Content_Types].xml","<?xml version='1.0' encoding='UTF-8'?><Types xmlns='http://schemas.openxmlformats.org/package/2006/content-types'><Default Extension='rels' ContentType='application/vnd.openxmlformats-package.relationships+xml'/><Default Extension='xml' ContentType='application/xml'/><Override PartName='/word/document.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml'/><Override PartName='/word/header1.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml'/><Override PartName='/word/footer1.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml'/><Override PartName='/word/styles.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml'/><Override PartName='/word/settings.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml'/></Types>");
+        Entry(zip,"[Content_Types].xml","<?xml version='1.0' encoding='UTF-8'?><Types xmlns='http://schemas.openxmlformats.org/package/2006/content-types'><Default Extension='rels' ContentType='application/vnd.openxmlformats-package.relationships+xml'/><Default Extension='xml' ContentType='application/xml'/><Default Extension='png' ContentType='image/png'/><Override PartName='/word/blankHeader.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml'/><Override PartName='/word/blankFooter.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml'/><Override PartName='/word/document.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml'/><Override PartName='/word/header1.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml'/><Override PartName='/word/footer1.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml'/><Override PartName='/word/styles.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml'/><Override PartName='/word/settings.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml'/></Types>");
         Entry(zip,"_rels/.rels","<?xml version='1.0' encoding='UTF-8'?><Relationships xmlns='http://schemas.openxmlformats.org/package/2006/relationships'><Relationship Id='rId1' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' Target='word/document.xml'/></Relationships>");
         const string W="http://schemas.openxmlformats.org/wordprocessingml/2006/main";
         var ns=XNamespace.Get(W);
@@ -235,12 +241,27 @@ public static class ReadingExportService
           "<Relationship Id='rIdFooter' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer' Target='footer1.xml'/>"+
           "<Relationship Id='rIdStyles' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles' Target='styles.xml'/>"+
           "<Relationship Id='rIdSettings' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings' Target='settings.xml'/>"+
+          "<Relationship Id='rIdBlankHeader' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/header' Target='blankHeader.xml'/>"+
+          "<Relationship Id='rIdBlankFooter' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer' Target='blankFooter.xml'/>"+
+          "<Relationship Id='rIdFront' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/image' Target='media/cover.png'/>"+
+          "<Relationship Id='rIdBack' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/image' Target='media/backcover.png'/>"+
+          (work.SeriesSeal!=null?"<Relationship Id='rIdSeal' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/image' Target='media/seal.png'/>":"")+
           "</Relationships>");
+        Entry(zip,"word/blankHeader.xml",new XElement(ns+"hdr",new XElement(ns+"p")).ToString());
+        Entry(zip,"word/blankFooter.xml",new XElement(ns+"ftr",new XElement(ns+"p")).ToString());
+        BinaryEntry(zip,"word/media/cover.png",CoverArtworkExport.Front(work));
+        BinaryEntry(zip,"word/media/backcover.png",CoverArtworkExport.Back(work,detail));
+        if(work.SeriesSeal is {} seal)
+        {
+            var encoder=new PngBitmapEncoder();encoder.Frames.Add(BitmapFrame.Create(seal));
+            using var png=new MemoryStream();encoder.Save(png);
+            BinaryEntry(zip,"word/media/seal.png",png.ToArray());
+        }
         Entry(zip,"word/settings.xml",new XDocument(new XElement(ns+"settings",
           new XElement(ns+"mirrorMargins"),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
         Entry(zip,"word/styles.xml",new XDocument(new XElement(ns+"styles",new XElement(ns+"docDefaults",
           new XElement(ns+"rPrDefault",new XElement(ns+"rPr",new XElement(ns+"rFonts",new XAttribute(ns+"ascii","Georgia"),new XAttribute(ns+"hAnsi","Georgia"),new XAttribute(ns+"cs","Georgia")),new XElement(ns+"sz",new XAttribute(ns+"val","21")))),
-          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","80"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto"))))),
+          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","0"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto"))))),
           new XElement(ns+"style",new XAttribute(ns+"type","paragraph"),new XAttribute(ns+"default","1"),new XAttribute(ns+"styleId","Normal"),
             new XElement(ns+"name",new XAttribute(ns+"val","Normal")),new XElement(ns+"qFormat")),
           HeadingStyle(ns,"Title","Title",32,null),
@@ -255,73 +276,79 @@ public static class ReadingExportService
             new XElement(ns+"r",new XElement(ns+"t","1")))))).ToString());
         XElement? Style(string? id)=>id==null?null:new XElement(ns+"pPr",new XElement(ns+"pStyle",new XAttribute(ns+"val",id)));
         XElement paragraph(string t,string? style=null)=>new(ns+"p",Style(style),new XElement(ns+"r",new XElement(ns+"t",new XAttribute(XNamespace.Xml+"space","preserve"),t)));
-        var body=new XElement(ns+"body",paragraph(GreekTypography.UpperTitle(work.AuthorName),"Title"),paragraph(GreekTypography.UpperTitle(work.Title),"Title"));
-        body.Add(paragraph($"Διαθέσιμες ενότητες: {Entries(detail,mode).Count}/{detail.Sections.Count}"));
-        if(!string.IsNullOrWhiteSpace(detail.EditorialNote)){body.Add(paragraph("ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ","Heading1"));body.Add(paragraph(detail.EditorialNote));}
-        body.Add(paragraph("ΠΕΡΙΕΧΟΜΕΝΑ","Heading1"));
-        var contents=Entries(detail,mode);
-        foreach(var (index,section,_) in contents)
+        XElement bodyText(string text)
         {
-            var link=new XElement(ns+"hyperlink",new XAttribute(ns+"anchor",$"sec_{index+1:D5}"),
-                new XElement(ns+"r",new XElement(ns+"t",ChapterLabel(section,index))));
-            body.Add(new XElement(ns+"p",
-              new XElement(ns+"pPr",new XElement(ns+"tabs",
-                new XElement(ns+"tab",new XAttribute(ns+"val","right"),
-                  new XAttribute(ns+"leader","dot"),new XAttribute(ns+"pos","6500")))),
-              link,
-              new XElement(ns+"r",new XElement(ns+"tab")),
-              new XElement(ns+"fldSimple",new XAttribute(ns+"instr",$"PAGEREF sec_{index+1:D5} \\h"),
-                new XElement(ns+"r",new XElement(ns+"t","…")))));
-        }
-        if(contents.Count==0)body.Add(paragraph("Δεν υπάρχουν ενότητες στην επιλεγμένη γλώσσα."));
-        foreach(var (index,section,text) in contents)
-        {
-            var bookmarkId=(index+1).ToString();
-            var heading=new XElement(ns+"p",
-                Style("Heading1"),
-                new XElement(ns+"bookmarkStart",new XAttribute(ns+"id",bookmarkId),new XAttribute(ns+"name",$"sec_{index+1:D5}")),
-                new XElement(ns+"r",new XElement(ns+"t",ChapterLabel(section,index))),
-                new XElement(ns+"bookmarkEnd",new XAttribute(ns+"id",bookmarkId)));
-            body.Add(heading);
-            if(IsParallel(mode))
+            var p=paragraph("");
+            p.Elements(ns+"r").Remove();
+            var run=new XElement(ns+"r");
+            var lines=text.Replace("\r\n","\n").Replace('\r','\n').Split('\n');
+            for(int i=0;i<lines.Length;i++)
             {
-                body.Add(paragraph("ΑΡΧΑΙΟ ΚΕΙΜΕΝΟ · ΑΡΙΣΤΕΡΗ ΣΕΛΙΔΑ","Heading2"));
-                foreach(var line in section.Ancient.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
-                body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
-                body.Add(paragraph(IsParallelEnglish(mode)?"ENGLISH · RIGHT PAGE":"ΝΕΑ ΕΛΛΗΝΙΚΑ · ΔΕΞΙΑ ΣΕΛΙΔΑ","Heading2"));
-                foreach(var line in Target(section,mode).Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
-                body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
+                if(i>0)run.Add(new XElement(ns+"br"));
+                run.Add(new XElement(ns+"t",new XAttribute(XNamespace.Xml+"space","preserve"),lines[i]));
             }
-            else foreach(var line in text.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
-            if(!string.IsNullOrWhiteSpace(section.Explanation))
-            {
-                body.Add(paragraph("ΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ","Heading2"));
-                foreach(var line in section.Explanation.Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
-            }
+            p.Add(run);return p;
         }
-        body.Add(new XElement(ns+"p",new XElement(ns+"r",
-          new XElement(ns+"br",new XAttribute(ns+"type","page")))));
-        if(detail.SourcesFor(mode).Count>0)
+        // The editable text, physical page breaks, TOC targets and facing
+        // pairs are derived from the exact same measured plan as preview/PDF.
+        var plan=A5BookPrintService.Build(work,detail,mode);
+        var body=new XElement(ns+"body");
+        var front=DocxBookArtwork.Face("rIdFront",1,"ΕΞΩΦΥΛΛΟ",work.DisplayAuthor+" · "+work.DisplayTitle);
+        DocxBookArtwork.EndSection(front,false);body.Add(front);
+        for(int pageIndex=1;pageIndex<plan.Pages.Count-1;pageIndex++)
         {
-            body.Add(paragraph(BookDetail.SourcesHeading,"Heading1"));
-            foreach(var line in detail.SourcesText(mode).Replace("\r\n","\n").Split('\n'))body.Add(paragraph(line));
-            body.Add(new XElement(ns+"p",new XElement(ns+"r",new XElement(ns+"br",new XAttribute(ns+"type","page")))));
+            var page=plan.Pages[pageIndex].Child;
+            var paragraphs=new List<XElement>();
+            if(page.Tag is string kind&&kind=="title")
+            {
+                if(work.SeriesSeal!=null)paragraphs.Add(DocxBookArtwork.Seal("rIdSeal"));
+                paragraphs.Add(paragraph("ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ","Title"));
+                paragraphs.Add(paragraph(GreekTypography.UpperTitle(work.AuthorName),"Title"));
+                paragraphs.Add(paragraph(GreekTypography.UpperTitle(work.Title),"Title"));
+                paragraphs.Add(paragraph(GreekTypography.UpperTitle(mode),"Heading2"));
+                paragraphs.Add(paragraph($"Διαθέσιμες ενότητες: {Entries(detail,mode).Count}/{detail.Sections.Count}"));
+            }
+            else if(page.Tag is string toc&&toc=="toc")
+            {
+                paragraphs.Add(paragraph("ΠΕΡΙΕΧΟΜΕΝΑ","Heading1"));
+                foreach(var button in page.Children.OfType<Button>())
+                {
+                    if(button.Tag is not A5BookPrintService.TocTarget t)continue;
+                    var section=detail.Sections[t.SectionIndex];
+                    var link=new XElement(ns+"hyperlink",new XAttribute(ns+"anchor",$"sec_{t.SectionIndex+1:D5}"),
+                        new XElement(ns+"r",new XElement(ns+"t",ChapterLabel(section,t.SectionIndex))));
+                    paragraphs.Add(new XElement(ns+"p",
+                        new XElement(ns+"pPr",new XElement(ns+"tabs",
+                            new XElement(ns+"tab",new XAttribute(ns+"val","right"),new XAttribute(ns+"leader","dot"),new XAttribute(ns+"pos","6500")))),
+                        link,new XElement(ns+"r",new XElement(ns+"tab")),
+                        new XElement(ns+"fldSimple",new XAttribute(ns+"instr",$"PAGEREF sec_{t.SectionIndex+1:D5} \\h"),
+                            new XElement(ns+"r",new XElement(ns+"t",t.PageNumber.ToString(System.Globalization.CultureInfo.InvariantCulture))))));
+                }
+            }
+            else if(page.Tag is A5BookPrintService.LeafInfo leaf)
+            {
+                if(leaf.Continuation==0)
+                {
+                    var heading=paragraph(GreekTypography.UpperTitle(leaf.Label),leaf.IsTranslation?"Heading2":"Heading1");
+                    if(!leaf.IsTranslation&&leaf.SectionIndex is int index)
+                    {
+                        var id=(index+1).ToString(System.Globalization.CultureInfo.InvariantCulture);
+                        heading.Element(ns+"r")!.AddBeforeSelf(new XElement(ns+"bookmarkStart",new XAttribute(ns+"id",id),new XAttribute(ns+"name",$"sec_{index+1:D5}")));
+                        heading.Add(new XElement(ns+"bookmarkEnd",new XAttribute(ns+"id",id)));
+                    }
+                    paragraphs.Add(heading);
+                }
+                paragraphs.Add(bodyText(leaf.Body));
+            }
+            else if(page.Tag is string blank&&blank=="blank")paragraphs.Add(paragraph(""));
+            else throw new InvalidDataException("Unknown page in shared A5 plan.");
+            if(paragraphs.Count==0)throw new InvalidDataException("Empty DOCX page plan.");
+            if(pageIndex>1)DocxBookArtwork.BreakBefore(paragraphs[0]);
+            body.Add(paragraphs);
         }
-        body.Add(paragraph("ΟΠΙΣΘΟΦΥΛΛΟ","Heading1"));
-        if(detail.BackcoverParagraphs.Count>=2)
-          foreach(var para in detail.BackcoverParagraphs.Take(2))body.Add(paragraph(para));
-        else body.Add(paragraph("Δεν έχει καταχωριστεί τεκμηριωμένη σύνοψη δύο παραγράφων."));
-        // ISO A5 (148 × 210 mm): Word measures in twips. Margins are 19/14 mm mirrored
-        // for binding, with a comfortable 17 mm top / 18 mm bottom.
-        body.Add(new XElement(ns+"sectPr",
-            new XElement(ns+"headerReference",new XAttribute(ns+"type","default"),
-              new XAttribute(XNamespace.Get("http://schemas.openxmlformats.org/officeDocument/2006/relationships")+"id","rIdHeader")),
-            new XElement(ns+"footerReference",new XAttribute(ns+"type","default"),
-              new XAttribute(XNamespace.Get("http://schemas.openxmlformats.org/officeDocument/2006/relationships")+"id","rIdFooter")),
-            new XElement(ns+"pgSz",new XAttribute(ns+"w","8391"),new XAttribute(ns+"h","11906")),
-            new XElement(ns+"pgMar",new XAttribute(ns+"top","1304"),new XAttribute(ns+"bottom","1191"),
-              new XAttribute(ns+"left","1077"),new XAttribute(ns+"right","794"),
-              new XAttribute(ns+"header","454"),new XAttribute(ns+"footer","454"),new XAttribute(ns+"gutter","0"))));
+        DocxBookArtwork.EndSection(body.Elements(ns+"p").Last(),true);
+        body.Add(DocxBookArtwork.Face("rIdBack",2,"ΟΠΙΣΘΟΦΥΛΛΟ",BackcoverDescription(detail)));
+        body.Add(DocxBookArtwork.Section(false));
         var document=new XDocument(new XDeclaration("1.0","UTF-8","yes"),new XElement(ns+"document",new XAttribute(XNamespace.Xmlns+"w",W),body));
         Entry(zip,"word/document.xml",document.ToString(SaveOptions.DisableFormatting));
     }

@@ -31,3 +31,15 @@ assert 'OEBPS/cover.png' in export and 'OEBPS/backcover.png' in export
 assert 'properties=\'cover-image\'' in export and 'RenderTargetBitmap' in art
 assert (root.parent/'docs/HELLENIKA-BOOK-EDITORIAL-CONTRACT-EL.md').exists()
 print('PASS: recovered editorial contract, actual seal, shared cover rendering, centered page furniture and export consistency (static)')
+
+# P0: all fixed-page formats are tied to the same physical A5 plan.
+pdf=(root/'Services/DirectPdfExport.cs').read_text(encoding='utf-8')
+word=(root/'Services/DocxBookArtwork.cs').read_text(encoding='utf-8')
+assert 'TocTarget' in printcode and 'LeafInfo' in printcode
+assert '/Subtype /Link' in pdf and '/Dest [' in pdf and '/ToUnicode' in pdf
+assert 'A5BookPrintService.Build(work,detail,mode)' in export
+assert 'word/media/cover.png' in export and 'word/media/backcover.png' in export
+assert 'pageBreakBefore' in word and '5328000' in word and '7560000' in word
+assert 'ExportPdf_OnClick(exportMode)' in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
+assert "class='backcover-text'" not in export
+print('PASS: shared A5 page plan, direct PDF destinations, editable illustrated OOXML and single synopsis (static)')

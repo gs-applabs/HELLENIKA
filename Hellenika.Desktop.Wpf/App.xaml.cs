@@ -48,6 +48,17 @@ public partial class App : Application
     }
     protected override void OnStartup(StartupEventArgs e)
     {
+        if(e.Args.Length==2&&e.Args[0]=="--audit-edition-visuals")
+        {
+            try { EditorialAudit.Run(Path.GetFullPath(e.Args[1]));Shutdown(0); }
+            catch(Exception ex)
+            {
+                Directory.CreateDirectory(e.Args[1]);
+                File.WriteAllText(Path.Combine(e.Args[1],"audit-error.txt"),ex.ToString());
+                Shutdown(8);
+            }
+            return;
+        }
         // A non-interactive integrity gate for Windows release builds.
         // Run: Hellenika.Desktop.Wpf.exe --verify-corpus
         if (e.Args.Any(x=>x.Equals("--verify-corpus",StringComparison.OrdinalIgnoreCase) || x.Equals("--verify-overlay",StringComparison.OrdinalIgnoreCase) || x.Equals("--verify-production",StringComparison.OrdinalIgnoreCase)))
