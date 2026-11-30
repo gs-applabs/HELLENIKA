@@ -67,7 +67,7 @@ def main():
                     "indexed_covered": len(delta), "covered": len(covered), "missing": len(gaps),
                     "missing_refs": [x["ref"] for x in gaps]}
             if gaps:
-                info["source_file"] = wid + ".json"
+                info["source_files"] = []
             works.append((info, gaps))
             total += len(source)
             covered_total += len(covered)
@@ -83,7 +83,30 @@ def main():
     works.sort(key=lambda pair: (pair[0]["missing"] == 0, pair[0]["missing"], pair[0]["work_id"]))
     for info, gaps in works:
         if gaps:
-            write_json(args.output / info["source_file"], {**common, **info, "entries": gaps})
+            # Small deterministic shards allow API readers to retrieve exact source
+            # without a >1 MiB file or repeated offline archive transfers.
+            chunks = []
+            chunk = []
+            size = 0
+            for entry in gaps:
+                entry_bytes = len(json.dumps(entry, ensure_ascii=False).encode("utf-8"))
+                if chunk and (len(chunk) >= 30 or size + entry_bytes > 160000):
+                    chunks.append(chunk)
+                    chunk, size = [], 0
+                chunk.append(entry)
+                size += entry_bytes
+            if chunk:
+                chunks.append(chunk)
+            for i, entries in enumerate(chunks, 1):
+                name = f'{info["work_id"]}-{i:03d}.json'
+                payload = {**common, "work_id": info["work_id"],
+                           "edition_file": info["edition_file"],
+                           "title": info["title"], "part": i, "entries": entries}
+                write_json(args.output / name, payload)
+                info["source_files"].append({"path": name,
+                    "count": len(entries), "first_ref": entries[0]["ref"],
+                    "last_ref": entries[-1]["ref"],
+                    "sha256": hashlib.sha256((args.output / name).read_bytes()).hexdigest()})
     report = {**common, "status": "VERIFIED_CANONICAL_GAPS", "total": total,
               "covered": covered_total, "missing": missing_total,
               "works_with_gaps": sum(bool(gaps) for _, gaps in works),
