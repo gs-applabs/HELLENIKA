@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Read-only, per-work production corpus audit. No change to source or translations."""
+import argparse, csv, hashlib, json, re, zipfile
+from collections import Counter
+from pathlib import Path
+from apply_translation_deltas import ROOT, BASE_NAME, stage
+
+def draft(row):
+    return "DRAFT" in str(row.get("status", "")).upper() or row.get("requires_philological_review") is True
+def pct(n, t):
+    return round(100*n/t, 4) if t else None
+def phase(n, t):
+    return "NO_SOURCE" if not t else "COMPLETE_COVERAGE" if n==t else "PARTIAL" if n else "NOT_STARTED"
+def write_json(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output",type=Path,required=True)
+    args=parser.parse_args()
+    idxpath=ROOT/"data/translation-deltas/index.json"
+    idx=json.loads(idxpath.read_bytes())
+    corpus=ROOT/BASE_NAME
+    proof=stage(corpus,None,idx,verify_only=True)
+    delta={}
+    for item in idx["deltas"]:
+        delta.setdefault(item["work_id"],set()).update(item["refs"])
+    rows=[]
+    with zipfile.ZipFile(corpus) as z:
+        names=set(z.namelist())
+        catalog=json.loads(z.read("catalog.json"))
+        covers=json.loads(z.read("cover-designs.json"))
+        seal=covers.get("seal",{}).get("file","delphic-epsilon-series.jpg")
+        def art(file):
+            if not file: return ""
+            for candidate in ("art/"+str(Path(file).with_suffix(".webp")), "art/"+file):
+                if candidate in names and 0<z.getinfo(candidate).file_size<=16*1024*1024: return candidate
+            return ""
+        summaries={}
+        def version(n):
+            m=re.search(r"v(\d+)\.(\d+)",n)
+            return (int(m[1]),int(m[2]),n) if m else (0,0,n)
+        for n in sorted((n for n in names if n.startswith("editorial/backcovers-v") and n.endswith(".json")),key=version):
+            for wid,v in json.loads(z.read(n)).get("entries",{}).items():
+                paras=v.get("paragraphs",[])
+                if isinstance(paras,list) and len(paras)==2 and all(isinstance(p,str) and p.strip() for p in paras):
+                    summaries[wid]=(n,paras)
+        for w in catalog["works"]:
+            wid=w["id"]; aid=w["author"]; title=w.get("title",""); genre=w.get("genre","")
+            ed=json.loads(z.read("editions/"+w["bundle"]+".json"))
+            sections=ed["sections"]
+            source=[s for s in sections if str(s.get("grc","")).strip()]
+            greek=ed.get("directGreek",{}).get("sections",{})
+            en={str(s.get("ref","")):s for s in ed.get("views",{}).get("en",[])}
+            added=delta.get(wid,set())
+            elc=enc=eld=end=0
+            for s in source:
+                ref=str(s["ref"]); blocks=greek.get(ref,[])
+                if ref in added:
+                    elc+=1; eld+=1
+                elif isinstance(blocks,list) and any(str(b.get("text","")).strip() for b in blocks):
+                    elc+=1; eld+=int(any(draft(b) for b in blocks))
+                e=en.get(ref,s)
+                if str(e.get("en","")).strip():
+                    enc+=1; end+=int(draft(e))
+            total=len(source)
+            expected=w["translationCoverage"]
+            if (total,elc,enc)!=(expected["el"]["total"],expected["el"]["translated"]+len(added),expected["en"]["translated"]) or total!=expected["en"]["total"]:
+                raise ValueError("Coverage differs from runtime catalogue: "+wid)
+            portrait=covers.get("portraits",{}).get(aid,{}).get("file")
+            kind="SPECIFIC" if wid in covers.get("specific",{}) else "THEMATIC" if wid in covers.get("themes",{}) else "GENRE" if genre in covers.get("genres",{}) else "SERIES_FALLBACK"
+            theme=covers.get("specific",{}).get(wid,covers.get("themes",{}).get(wid,covers.get("genres",{}).get(genre,"lyceum")))
+            scene=covers.get("scenes",{}).get(theme,{}).get("file") or "lyceum.jpg"
+            back=summaries.get(wid)
+            row={"work_id":wid,"author_id":aid,"author":catalog["authors"].get(aid,{}).get("name",aid),"title":title,"genre":genre,"bundle":w["bundle"],"original_records":len(sections),"source_sections":total,"el_covered":elc,"el_missing":total-elc,"el_percent":pct(elc,total),"el_phase":phase(elc,total),"el_draft_marked":eld,"en_covered":enc,"en_missing":total-enc,"en_percent":pct(enc,total),"en_phase":phase(enc,total),"en_draft_marked":end,"el_delta_count":len(added),"seal_asset":art(seal),"portrait_kind":"AUTHOR_PORTRAIT" if portrait else "SERIES_SEAL","portrait_asset":art(portrait or seal),"illustration_kind":kind,"illustration_asset":art(scene),"front_assets_present":bool(art(seal) and art(portrait or seal) and art(scene)),"backcover_paragraphs":2 if back else 0,"backcover_source":back[0] if back else "","backcover_phase":"TWO_NONEMPTY_PARAGRAPHS_UNREVIEWED" if back else "MISSING","per_work_render_and_export_certification":"NOT_CERTIFIED_INDIVIDUALLY"}
+            rows.append(row)
+        asset_files=[n for n in names if n.startswith("art/") and not n.endswith("/")]
+    assert len(rows)==len({r["work_id"] for r in rows})==4067
+    assert sum(r["el_covered"] for r in rows)==idx["effective_counts"]["el"]
+    assert sum(r["en_covered"] for r in rows)==idx["effective_counts"]["en"]
+    rows.sort(key=lambda r:(r["author"].casefold(),r["title"].casefold(),r["work_id"]))
+    args.output.mkdir(parents=True,exist_ok=False)
+    with (args.output/"works.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
+    def aggregate(rs):
+        out={"works":len(rs),"original_records":sum(r["original_records"] for r in rs),"source_sections":sum(r["source_sections"] for r in rs)}
+        for l in ("el","en"):
+            out[l]={"covered":sum(r[l+"_covered"] for r in rs),"missing":sum(r[l+"_missing"] for r in rs),"draft_marked":sum(r[l+"_draft_marked"] for r in rs),"phases":dict(Counter(r[l+"_phase"] for r in rs))}
+            out[l]["percent"]=pct(out[l]["covered"],out["source_sections"])
+        out.update({"bilingual_complete":sum(r["el_phase"]==r["en_phase"]=="COMPLETE_COVERAGE" for r in rs),"front_assets_present":sum(r["front_assets_present"] for r in rs),"portraits":dict(Counter(r["portrait_kind"] for r in rs)),"illustrations":dict(Counter(r["illustration_kind"] for r in rs)),"missing_seal_assets":sum(not r["seal_asset"] for r in rs),"missing_portrait_assets":sum(not r["portrait_asset"] for r in rs),"missing_scene_assets":sum(not r["illustration_asset"] for r in rs),"two_paragraphs":sum(r["backcover_paragraphs"]==2 for r in rs),"missing_two_paragraphs":sum(r["backcover_paragraphs"]!=2 for r in rs),"individually_render_certified":0})
+        return out
+    ar=[r for r in rows if r["author_id"]=="hgw"]
+    assert sum(r["el_covered"] for r in ar)==idx["effective_counts"]["aristotle_el"]
+    assert sum(r["en_covered"] for r in ar)==idx["effective_counts"]["aristotle_en"]
+    summary={"pass":proof["pass"],"status":"VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION","base_corpus_sha256":idx["base_corpus_sha256"],"index_sha256":hashlib.sha256(idxpath.read_bytes()).hexdigest(),"library":aggregate(rows),"aristotle":aggregate(ar),"distinct_asset_files":len(asset_files),"scope":"Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation."}
+    write_json(args.output/"summary.json",summary)
+    write_json(args.output/"aristotle.json",ar)
+    print(json.dumps(summary,ensure_ascii=False))
+if __name__=="__main__": main()
