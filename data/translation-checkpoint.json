@@ -87,7 +87,9 @@
     "on_plants_el_coverage": "PASS_INDEX_UNION_481_DELTA_REFS_PLUS_3_RECORDED_BASE_REFS_484_OF_484; BINARY_RETEST_PENDING",
     "p127_production": "PASS_REAL_CANONICAL_WINDOWS_BUILD_INSTALL_RUNTIME_UNINSTALL_RUN_46348923161",
     "aristotle_gap_inventory": "PASS_CANONICAL_784_GAPS_3_WORKS_RUN_46350419442",
-    "p128_p129_delta": "PASS_CANONICAL_GAP_RECORDS_AND_GITHUB_TEXT_ROUNDTRIP_3_EDITORIAL_REFS_WINDOWS_PENDING"
+    "p128_p129_delta": "PASS_CANONICAL_GAP_RECORDS_AND_GITHUB_TEXT_ROUNDTRIP_3_EDITORIAL_REFS_WINDOWS_PENDING",
+    "p130_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_AND_15_UPSTREAM_ANCHOR_MATCHES_WINDOWS_PENDING",
+    "aristotle_gap_shards": "PASS_CANONICAL_P129_INVENTORY_RUN_46350736491"
   },
   "active_batch": {
     "number": 4,
@@ -171,28 +173,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 129,
+    "latest_pass": 130,
     "base_binary_pass": 110,
-    "committed_sections_el": 682,
-    "committed_words_el": 117999,
+    "committed_sections_el": 712,
+    "committed_words_el": 123461,
     "effective_counts": {
-      "el": 41683,
+      "el": 41713,
       "en": 51340,
-      "aristotle_el": 4973,
+      "aristotle_el": 5003,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
-      "number": 5,
+      "number": 6,
       "target": 500,
-      "completed": 496,
-      "remaining_target": 4
+      "completed": 26,
+      "remaining_target": 474
     },
     "next_work": "hgw-az",
-    "next_ref": "1",
+    "next_ref": "35",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P127 real Windows production verified. P128–P129 close three editorial records: Protrepticus ref 5 lacuna; Prior Analytics refs 1,96 bibliographic headings. Remaining 781 Aristotle Greek gaps are all hgw-az. Exact canonical P127 inventory at data/aristotle-gap-inventory/P127/index.json. No missing ancient words invented. Four refs remain in batch 5. GitHub only.",
+    "note": "P128–P130 add 33 covered records, including one lacuna and three headings (29 substantive testimonia and fragments). P129 canonical inventory successfully exported to readable shards, first shard fully translated P130. Batch 5 completed and batch 6 started. Only 751 hgw-az gaps remain; continue ref 35 from P129 shard 002. P127 Windows production certified, P130 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -202,6 +204,15 @@
         "completed_at_pass": 123,
         "completion_ref": "216",
         "work_id": "hgw-bj"
+      },
+      {
+        "number": 5,
+        "target": 500,
+        "completed": 500,
+        "remaining_target": 0,
+        "completed_at_pass": 130,
+        "completion_ref": "4",
+        "work_id": "hgw-az"
       }
     ],
     "completed_works": {
@@ -257,16 +268,16 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 129,
-      "integrated_sections_el": 682,
+      "latest_pass": 130,
+      "integrated_sections_el": 712,
       "expected_counts": {
-        "el": 41683,
+        "el": 41713,
         "en": 51340,
-        "aristotle_el": 4973,
+        "aristotle_el": 5003,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P129_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P130_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
