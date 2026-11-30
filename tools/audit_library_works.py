@@ -114,6 +114,14 @@ def main():
     write_json(args.output/"aristotle.json",ar)
     if fragment_source is not None: write_json(args.output/"hgw-bt-source.json",fragment_source)
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
+    # Compact, connector-readable editorial queue: only translated works.
+    queue=[r for r in translated if not r["backcover_paragraphs"]]
+    queue.sort(key=lambda r:(not (r["el_phase"]=="COMPLETE_COVERAGE" and r["en_phase"]=="COMPLETE_COVERAGE"),r["portrait_kind"]!="AUTHOR_PORTRAIT",r["author"].casefold(),r["title"].casefold(),r["work_id"]))
+    for offset in range(0,len(queue),50):
+        batch=queue[offset:offset+50]
+        keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
+        write_json(args.output/f"editorial-queue-{offset//50+1:03}.json",[{k:r[k] for k in keys} for r in batch])
+    summary["editorial_queue"]={"remaining":len(queue),"shard_size":50,"shards":(len(queue)+49)//50}
     summary["translated_works"]=aggregate(translated)
     write_json(args.output/"summary.json",summary)
     print(json.dumps(summary,ensure_ascii=False))
