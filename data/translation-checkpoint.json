@@ -126,7 +126,9 @@
     "p147_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
     "p146_reader_ci_diagnosis": "7 failures / 44 tests, NullReferenceException in WPF PackagePart.CleanUpRequestedStreamsList during concurrent STA XAML resource loads; likely shared resource race. Test-only serialization committed c6170d632b876acda5eb58c93d06b058fe000645, validation pending. No assertions removed. P147 Windows CI completed successfully after serialization change; installer also succeeded.",
     "p147_production": "46386830648_SUCCESS; 46386830697_SUCCESS",
-    "p148_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
+    "p148_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING",
+    "p148_production": "46389979698_SUCCESS; 46389979821_SUCCESS",
+    "p149_delta": "PASS_CANONICAL_GAP_SHARD_30_REFS_GITHUB_TEXT_ROUNDTRIP_HASH_LABEL_LENGTH_NO_OVERLAP_WINDOWS_PENDING"
   },
   "active_batch": {
     "number": 4,
@@ -210,28 +212,28 @@
   },
   "pending_translation_deltas": {
     "index": "data/translation-deltas/index.json",
-    "latest_pass": 148,
+    "latest_pass": 149,
     "base_binary_pass": 110,
-    "committed_sections_el": 1252,
-    "committed_words_el": 198836,
+    "committed_sections_el": 1282,
+    "committed_words_el": 201066,
     "effective_counts": {
-      "el": 42253,
+      "el": 42283,
       "en": 51340,
-      "aristotle_el": 5543,
+      "aristotle_el": 5573,
       "aristotle_en": 3291,
       "aristotle_total": 5754
     },
     "active_batch": {
       "number": 7,
       "target": 500,
-      "completed": 66,
-      "remaining_target": 434
+      "completed": 96,
+      "remaining_target": 404
     },
     "next_work": "hgw-az",
-    "next_ref": "586",
+    "next_ref": "616",
     "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
     "materializer": "tools/apply_translation_deltas.py",
-    "note": "P148 adds 30 Greek fragment records, 3146 words, refs 556–585, including five predominantly editorial records 556, 561, 568, 571, 580. Canonical P129 nineteenth shard fully covered. Only 211 hgw-az Greek gaps remain; continue ref 586 from shard 020. Regional constitutions, Thessalian institutions, mythology, ancient measures and currency, agricultural and linguistic testimonia translated; philological review pending. P147 Windows CI and installer succeeded after test serialization fix; P148 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
+    "note": "P149 adds 30 Greek fragment records, 2230 words, refs 586–615, including three predominantly editorial records 589, 592, 594. Canonical P129 twentieth shard fully covered. Only 181 hgw-az Greek gaps remain; continue ref 616 from shard 021. Regional constitutions, Corinth, Crete, Cythera, Cythnos, Cyme, Cyprus, Cyrene and Spartan institutions translated; philological review pending. P148 CI status recorded; P149 Windows build pending. All translations GitHub only; no new local/Library ZIPs.",
     "completed_batches": [
       {
         "number": 4,
@@ -314,20 +316,20 @@
     },
     "runtime_integration": {
       "mode": "EMBEDDED_GIT_DELTAS",
-      "latest_pass": 148,
-      "integrated_sections_el": 1252,
+      "latest_pass": 149,
+      "integrated_sections_el": 1282,
       "expected_counts": {
-        "el": 42253,
+        "el": 42283,
         "en": 51340,
-        "aristotle_el": 5543,
+        "aristotle_el": 5573,
         "aristotle_en": 3291,
         "aristotle_total": 5754
       },
-      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P148_WINDOWS_TEST_PENDING",
+      "status": "INDEXED_FOR_AUTOMATIC_BUILD_P149_WINDOWS_TEST_PENDING",
       "base_binary_unchanged": true,
       "reader": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
       "build": "Build-Windows.ps1",
-      "last_certified_pass": 147
+      "last_certified_pass": 148
     }
   },
   "translation_storage_policy": {
