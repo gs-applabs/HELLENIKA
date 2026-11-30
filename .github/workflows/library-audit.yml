@@ -1,0 +1,41 @@
+name: Full library work-by-work audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit_library_works.py'
+      - '.github/workflows/library-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: full-library-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Reconstruct immutable production corpus
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+      - name: Verify and inventory every work
+        run: |
+          pass=$(python3 -c 'import json; print(json.load(open("data/translation-deltas/index.json"))["deltas"][-1]["pass"])')
+          echo "REPORT_PATH=data/library-audit/P$pass" >> "$GITHUB_ENV"
+          python3 tools/audit_library_works.py --output "$RUNNER_TEMP/library-audit"
+      - name: Publish audit only, refuse stale data
+        run: |
+          mkdir -p "$REPORT_PATH"
+          cp "$RUNNER_TEMP/library-audit/"* "$REPORT_PATH/"
+          git add -- "$REPORT_PATH"
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish per-work library inventory for ${REPORT_PATH##*/}"
+          git fetch origin main
+          git diff --quiet HEAD origin/main -- data/translation-deltas/index.json data/consolidated-manifest.json data/offline-parts.json data/translation-checkpoint.json tools/audit_library_works.py || { echo 'Snapshot changed; refusing stale report'; exit 1; }
+          git rebase origin/main
+          git push origin HEAD:main
