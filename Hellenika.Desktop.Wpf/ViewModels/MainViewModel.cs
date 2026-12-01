@@ -195,6 +195,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
             }
             Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
             _detail=null;_sectionIndex=0;ReadError="";
+            _editionIndex=0;
             if(value!=null)
             {
                 try
@@ -208,6 +209,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
             }
             Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
             Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
+            Changed(nameof(ThucydidesEditionVisibility));
+            UpdateEdition();
             Changed(nameof(TableOfContents));
             Changed(nameof(TocSelectedIndex));
             Changed(nameof(ContentsHeading));
@@ -228,6 +231,32 @@ public sealed class MainViewModel : INotifyPropertyChanged
     }
     public string ContentsHeading => _detail == null ? "ΠΕΡΙΕΧΟΜΕΝΑ" : $"ΠΕΡΙΕΧΟΜΕΝΑ · {_detail.Sections.Count} ενότητες";
     public BookDetail? CurrentBook =>_detail;
+    private int _editionIndex;
+    private (WorkRecord Work, BookDetail Detail)? _edition;
+    public Visibility ThucydidesEditionVisibility=>SelectedWork?.Id=="dny-aa" && _detail!=null
+        ?Visibility.Visible:Visibility.Collapsed;
+    public int EditionIndex
+    {
+        get=>_editionIndex;
+        set
+        {
+            if(value is <0 or >2 || value==_editionIndex)return;
+            _editionIndex=value;
+            UpdateEdition();
+        }
+    }
+    private void UpdateEdition()
+    {
+        _edition=SelectedWork is { Id:"dny-aa" } work && _detail is { } detail && _editionIndex>0
+            ?ThucydidesEditions.Create(work,detail,_editionIndex+1):null;
+        Changed(nameof(EditionIndex));
+        Changed(nameof(EditionWork));
+        Changed(nameof(EditionBackcover));
+    }
+    public WorkRecord? EditionWork=>_edition?.Work??SelectedWork;
+    public BookDetail? EditionDetail=>_edition?.Detail??_detail;
+    public Hellenika.Desktop.Wpf.Views.BackcoverPrintData? EditionBackcover=>
+        EditionWork is { } work && EditionDetail is { } detail ? new(work,detail):null;
     public ReadingSection? CurrentSection=>Current;
     public IReadOnlyList<ReadingHighlight> CurrentHighlights=>SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
     public string TextForLanguage(string language)=>language switch{"grc"=>Current?.Ancient??"","el"=>Current?.Modern??"","en"=>Current?.English??"",_=>""};

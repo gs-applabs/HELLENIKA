@@ -11,6 +11,7 @@ public partial class BookBackcoverView : UserControl
 /// <summary>The exact on-screen back-cover composition is reused for A5 printing.</summary>
 public sealed class BackcoverPrintData(WorkRecord work, BookDetail detail)
 {
+    public System.Windows.Media.Imaging.BitmapImage? BackArtwork=>work.BackArtwork;
     public string SelectedTitleUpper=>GreekTypography.UpperTitle(work.Title);
     public string SelectedAuthorUpper=>GreekTypography.UpperTitle(work.AuthorName);
     public string BackcoverOne=>detail.BackcoverParagraphs.FirstOrDefault()??"";

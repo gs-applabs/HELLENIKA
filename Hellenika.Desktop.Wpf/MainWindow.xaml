@@ -320,15 +320,20 @@
          <Expander x:Name="SourcesPanel" Header="Πηγές και άδειες" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0" IsExpanded="True">
           <TextBox Text="{Binding SourcesText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0" Background="Transparent" FontSize="12" Padding="4,6" AutomationProperties.Name="Πηγές και άδειες"/>
          </Expander>
+         <ComboBox Visibility="{Binding ThucydidesEditionVisibility}" SelectedIndex="{Binding EditionIndex}" Margin="0,8,0,0" AutomationProperties.Name="Βιβλίο για εξώφυλλα, προεπισκόπηση και εξαγωγή">
+          <ComboBoxItem Content="Όλες οι Ιστορίαι"/>
+          <ComboBoxItem Content="Ιστορίαι · Βιβλίο Β΄"/>
+          <ComboBoxItem Content="Ιστορίαι · Βιβλίο Γ΄"/>
+         </ComboBox>
          <Expander x:Name="BackcoverPanel" Header="Οπισθόφυλλο · Εκδοτική τεκμηρίωση" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0">
           <StackPanel Margin="4,8">
-           <views:BookBackcoverView Width="196" Height="277" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+           <views:BookBackcoverView DataContext="{Binding EditionBackcover}" Width="196" Height="277" HorizontalAlignment="Center" Margin="0,0,0,8"/>
            <TextBlock Text="{Binding EditorNote}" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" FontSize="12" Margin="0,8,0,0"/>
           </StackPanel>
          </Expander>
          <Expander x:Name="CoverPanel" Header="Πλήρες εξώφυλλο A5" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0">
           <StackPanel HorizontalAlignment="Center" Margin="5,9,5,12">
-           <views:BookCoverView DataContext="{Binding SelectedWork}" Width="210" Height="297"/>
+           <views:BookCoverView DataContext="{Binding EditionWork}" Width="210" Height="297"/>
            <TextBlock Text="Η εικόνα εμφανίζεται ολόκληρη, χωρίς περικοπή. Η εκτύπωση χρησιμοποιεί το ίδιο εξώφυλλο." FontSize="11" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" MaxWidth="260" TextAlignment="Center" Margin="0,7,0,0"/>
           </StackPanel>
          </Expander>

@@ -494,8 +494,8 @@ public partial class MainWindow : Window
         string format=parts[0], exportMode=parts[1];
         if(format=="pdf") { ExportPdf_OnClick(exportMode);return; }
         if(format=="print") { PrintPdf_OnClick(exportMode);return; }
-        var book=_viewModel.CurrentBook;
-        var work=_viewModel.SelectedWork;
+        var book=_viewModel.EditionDetail;
+        var work=_viewModel.EditionWork;
         if(book==null||work==null)return;
         string filter=format switch
         {
@@ -515,7 +515,7 @@ public partial class MainWindow : Window
         if(dialog.ShowDialog(this)!=true)return;
         try
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
             ReadingExportService.Save(work,book,exportMode,dialog.FileName);
             MessageBox.Show(this,"Το βιβλίο εξήχθη επιτυχώς:\n"+dialog.FileName,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
         }
@@ -524,10 +524,10 @@ public partial class MainWindow : Window
     }
     private async void PreviewA5_OnClick(object sender,RoutedEventArgs e)
     {
-        if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentBook is not { } detail)return;
+        if(_viewModel.EditionWork is not { } work || _viewModel.EditionDetail is not { } detail)return;
         try
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
             var viewer=new DocumentViewer();
             // Each TOC entry points to its computed physical page in this viewer.
             // The A5 layout supports up to two languages; triple mode remains a screen-only view.
@@ -573,14 +573,14 @@ public partial class MainWindow : Window
     }
     private async void ExportPdf_OnClick(string exportMode)
     {
-        if(_viewModel.SelectedWork is not { } work||_viewModel.CurrentBook is not { } book)return;
+        if(_viewModel.EditionWork is not { } work||_viewModel.EditionDetail is not { } book)return;
         var dialog=new SaveFileDialog { Title="Εξαγωγή βιβλίου PDF Α5",Filter="PDF (*.pdf)|*.pdf",
             FileName="Hellenika-"+string.Concat(work.Id.Where(c=>char.IsLetterOrDigit(c)||c=='-')),
             DefaultExt=".pdf",AddExtension=true,OverwritePrompt=true };
         if(dialog.ShowDialog(this)!=true)return;
         try
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
             var document=await BuildBook(work,book,exportMode,null);
             if(document==null)return;
             using var cancel=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);
@@ -607,11 +607,11 @@ public partial class MainWindow : Window
     }
     private async void PrintPdf_OnClick(string exportMode)
     {
-        var book=_viewModel.CurrentBook;var work=_viewModel.SelectedWork;
+        var book=_viewModel.EditionDetail;var work=_viewModel.EditionWork;
         if(book==null||work==null)return;
         try
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
             // Paginate BEFORE showing the printer dialog. Never fit A5 contents
             // to an unknown printer page size (the former source of clipped margins).
             var document=await BuildBook(work,book,exportMode,null);

@@ -21,6 +21,8 @@ public sealed class WorkRecord
     public string DisplayTitle => GreekTypography.UpperTitle(Title);
     public string DisplayAuthor => GreekTypography.UpperTitle(AuthorName);
     public string CoverageText => $"EL {(GreekTotal>0?$"{GreekTranslated}/{GreekTotal}":"—")} · EN {(EnglishTotal>0?$"{EnglishTranslated}/{EnglishTotal}":"—")}";
+    public BitmapImage? FrontArtwork { get; init; }
+    public BitmapImage? BackArtwork { get; init; }
     public BitmapImage? CoverImage { get; set; }
     public BitmapImage? SeriesSeal { get; set; }
     public BitmapImage? AuthorPortrait { get; set; }

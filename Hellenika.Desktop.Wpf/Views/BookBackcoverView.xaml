@@ -1,7 +1,12 @@
 <UserControl x:Class="Hellenika.Desktop.Wpf.Views.BookBackcoverView"
  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
  Focusable="False" SnapsToDevicePixels="True">
+ <Grid>
  <Viewbox Stretch="Uniform">
+  <Viewbox.Style><Style TargetType="Viewbox">
+   <Setter Property="Visibility" Value="Collapsed"/>
+   <Style.Triggers><DataTrigger Binding="{Binding BackArtwork}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+  </Style></Viewbox.Style>
   <Border Width="420" Height="595.9459459459" Background="#263A40" BorderBrush="#C6AD81" BorderThickness="3">
    <Grid Margin="22">
     <Grid.RowDefinitions><RowDefinition Height="85"/><RowDefinition Height="70"/><RowDefinition Height="*"/><RowDefinition Height="75"/></Grid.RowDefinitions>
@@ -31,4 +36,6 @@
    </Grid>
   </Border>
  </Viewbox>
+ <Image Source="{Binding BackArtwork}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Οπισθόφυλλο"/>
+ </Grid>
 </UserControl>

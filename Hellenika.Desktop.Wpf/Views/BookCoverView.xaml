@@ -4,7 +4,12 @@
  Focusable="False" SnapsToDevicePixels="True">
  <!-- The same A5-ratio cover visual is used on the shelf and on the first printed page.
       No UniformToFill, clipped artwork, or separate thumbnail-only cropping. -->
+ <Grid>
  <Viewbox Stretch="Uniform" StretchDirection="Both" ClipToBounds="False">
+  <Viewbox.Style><Style TargetType="Viewbox">
+   <Setter Property="Visibility" Value="Collapsed"/>
+   <Style.Triggers><DataTrigger Binding="{Binding FrontArtwork}" Value="{x:Null}"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+  </Style></Viewbox.Style>
   <Border Width="420" Height="595.9459459459" Background="#263A40" BorderBrush="#C6AD81" BorderThickness="3" SnapsToDevicePixels="True">
    <Grid Margin="13">
     <Grid.RowDefinitions>
@@ -42,4 +47,6 @@
    </Grid>
   </Border>
  </Viewbox>
+ <Image Source="{Binding FrontArtwork}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Εξώφυλλο"/>
+ </Grid>
 </UserControl>
