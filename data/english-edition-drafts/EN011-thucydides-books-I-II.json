@@ -1,0 +1,843 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P168.json",
+      "git_blob": "2b01ec41422b0e58db5e57f831f0b179146d502f"
+    },
+    {
+      "path": "data/translation-deltas/P169.json",
+      "git_blob": "09935487440c2c33c2a28d7ef537de6ffa0e2611"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN010-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.93.3–1.93.4",
+      "note": "Sentence spans source sections; retain continuous reading without inserting punctuation at boundary."
+    },
+    {
+      "ref": "1.96.2",
+      "note": "Hellenotamiae retained as institutional title; consider explanatory glossary in final edition."
+    },
+    {
+      "ref": "1.97.2",
+      "note": "Preserve author's explicit historiographical digression."
+    },
+    {
+      "ref": "1.104.1–1.110.5",
+      "note": "Egyptian campaign; verify geographical and personal names against ancient Greek."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.91.2",
+      "label": "Ενότητα 1.91.2",
+      "source_grc_sha256": "062db7f421c7cd395f9e66d708071e600ac28ad9b1fc0b0f65f012d72976140c",
+      "modern_greek_source_pass": 168,
+      "english": "When Themistocles learned of this, he told them not to be misled by reports but to send trustworthy and honourable men of their own who would see matters with their own eyes and faithfully report what they discovered.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.3",
+      "label": "Ενότητα 1.91.3",
+      "source_grc_sha256": "4a2691fa33d1e28fa37618b7e6d8c8b0829957708881534d821773b61111ba05",
+      "modern_greek_source_pass": 168,
+      "english": "They accordingly sent men. Themistocles secretly instructed the Athenians to detain them as discreetly as possible and not let them depart until he and the other Athenian envoys had returned to Athens. The other envoys, Abronichus, son of Lysicles, and Aristides, son of Lysimachus, had already joined him with the news that the wall had reached a satisfactory height. He feared that the Lacedaemonians, once they knew the truth with certainty, might no longer permit them to leave.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.4",
+      "label": "Ενότητα 1.91.4",
+      "source_grc_sha256": "74de6cd5d4b4b3e4fca936c1c53e287dd21e2bdaa1bc847d992a929c11fb6344",
+      "modern_greek_source_pass": 168,
+      "english": "The Athenians therefore detained the envoys as they had been requested. Themistocles then appeared before the Lacedaemonians and told them openly that his city was now sufficiently fortified to protect its inhabitants. If in future the Lacedaemonians or their allies wished to send an embassy to Athens, they should know that they were addressing people capable of judging what benefited both their own city and the allies as a whole.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.5",
+      "label": "Ενότητα 1.91.5",
+      "source_grc_sha256": "36e3c10ca382f24849116dd3eb9c890c68a0d15aa512018d46facab66b2005bb",
+      "modern_greek_source_pass": 168,
+      "english": "When they judged it better to abandon their city and embark upon their ships, he said, they had taken that bold decision on their own. And in the matters they had decided together with the Lacedaemonians, they had displayed judgement inferior to none.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.6",
+      "label": "Ενότητα 1.91.6",
+      "source_grc_sha256": "8ab3825c0bce8b2326b256898e975ece85157cc71867a48abf457286b1c7b8ea",
+      "modern_greek_source_pass": 168,
+      "english": "They had therefore judged on this occasion also that it was better for their city to have a wall and that this would benefit both their own citizens and all their allies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.7",
+      "label": "Ενότητα 1.91.7",
+      "source_grc_sha256": "ccc099a66d0fafe7728843dce657ffb8d24e5f78c2a051c7b73af9f5e88c6cd2",
+      "modern_greek_source_pass": 168,
+      "english": "For without equivalent means of defence they could not deliberate upon the common interest on the same terms or as equals. Either, therefore, all the allies must remain without walls, he said, or they must acknowledge that what had been done was right.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.92.1",
+      "label": "Ενότητα 1.92.1",
+      "source_grc_sha256": "f24fc792404d31ba89965d8036711a3b9e6bbeac9ff23348ab409e94b2294548",
+      "modern_greek_source_pass": 168,
+      "english": "When they heard this, the Lacedaemonians displayed no open anger towards the Athenians. They had represented their embassy as advice for the common good rather than an attempt to prevent the fortification. Besides, at that time they still regarded the Athenians with particular goodwill for the readiness they had shown against the Persians. They concealed, however, their displeasure at having failed to attain their objective. The envoys of both parties returned home without any accusation being made.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.1",
+      "label": "Ενότητα 1.93.1",
+      "source_grc_sha256": "14a5b5e739475d5b56663aa88bc68334821bcdc592a5974027017c5423615826",
+      "modern_greek_source_pass": 168,
+      "english": "Thus the Athenians fortified their city in a short time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.2",
+      "label": "Ενότητα 1.93.2",
+      "source_grc_sha256": "5fe2f4946dc6955217488e041cb1247a281e3a3d0c78fa6a9eb08b12e8a4f2c9",
+      "modern_greek_source_pass": 168,
+      "english": "Even today it is apparent that the construction was carried out hastily. In the foundations there are stones of every kind, which in places were not worked to fit one another but were laid as they were brought. They incorporated also many gravestones and dressed stones. The enclosure was extended in every direction beyond the former limits of the city, and thus in their haste they used whatever material they found.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.3",
+      "label": "Ενότητα 1.93.3",
+      "source_grc_sha256": "56659a2d0059c9ab8ef8a5d0455afce52defbc897978a5ed75e206956f4460cd",
+      "modern_greek_source_pass": 168,
+      "english": "Themistocles persuaded them to complete the fortifications of Piraeus also, a work begun earlier when he himself had served as archon of Athens for a year. He considered the locality suitable because it had three natural harbours, and believed that the Athenians, who had now become a seafaring people, would possess a great advantage",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.4",
+      "label": "Ενότητα 1.93.4",
+      "source_grc_sha256": "a2b1443e0b99dd4bae9ee23f3634046d998e07c954e650e9b1dbab6758e2e461",
+      "modern_greek_source_pass": 168,
+      "english": "in acquiring power. He was the first to venture to say that they must persist in their naval policy, and immediately began to lay the foundations of their empire.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.5",
+      "label": "Ενότητα 1.93.5",
+      "source_grc_sha256": "f7ff02f9840ad6c76dc4cd92e5de55e456fe1e4ba48ea00b75c869786a43517d",
+      "modern_greek_source_pass": 168,
+      "english": "At his suggestion they built the wall to the thickness still visible around Piraeus. Two wagons coming in opposite directions carried the stones. Within there was neither rubble nor clay, but large stones cut at right angles and fitted together. On the outer face they fastened them with iron and lead. The wall reached about half the height he had intended.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.6",
+      "label": "Ενότητα 1.93.6",
+      "source_grc_sha256": "16a54aabef81a53357294e6d993b24f3f1daa6699c37bd8b87bec713e61fcb38",
+      "modern_greek_source_pass": 168,
+      "english": "He wished by its size and thickness to discourage every hostile design. He reckoned that a few men, those least suited for other service, would suffice to guard it, so that the remainder could embark on the ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.7",
+      "label": "Ενότητα 1.93.7",
+      "source_grc_sha256": "d6b4e7dfebbe78426a59cb57db93dea1b57f5a70a8f6bd89806b656ff366e374",
+      "modern_greek_source_pass": 168,
+      "english": "He attached the greatest importance to the fleet, because, as I think, he had observed that it was easier for the king's army to attack by sea than by land. He regarded Piraeus as more useful than Athens itself, which lay farther inland, and often advised the Athenians, if ever they were hard pressed on land, to go down there and confront any opponent with their ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.93.8",
+      "label": "Ενότητα 1.93.8",
+      "source_grc_sha256": "093d2698cdfa619751f2c7b158d1d01be2993555b17683ac2c2d34c580204f29",
+      "modern_greek_source_pass": 168,
+      "english": "Thus the Athenians fortified themselves and proceeded with their other preparations immediately after the withdrawal of the Persians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.94.1",
+      "label": "Ενότητα 1.94.1",
+      "source_grc_sha256": "94e3240f8b7a80ece24e1660d146bfbb94894e44e1b8c33a981586070dd00dc2",
+      "modern_greek_source_pass": 168,
+      "english": "Pausanias, son of Cleombrotus, was sent from Sparta as commander of the Greeks with twenty Peloponnesian ships. The Athenians sailed with him with thirty ships, as did many of the remaining allies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.94.2",
+      "label": "Ενότητα 1.94.2",
+      "source_grc_sha256": "ee4320f5083082e41a220a190c7fb96d423d88241c5e0aa74ad440bea43b8c8a",
+      "modern_greek_source_pass": 168,
+      "english": "They campaigned in Cyprus and subdued the greater part of it. They then went to Byzantium, which the Persians held, and captured it after a siege, while Pausanias was still in command.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.1",
+      "label": "Ενότητα 1.95.1",
+      "source_grc_sha256": "78ef2b86e958eac05544330af3ccda23d0ef90de1721f9c34cb2d2b5ad6f1026",
+      "modern_greek_source_pass": 168,
+      "english": "As he was already behaving arrogantly, the other Greeks became indignant, particularly the Ionians and those who had only just been freed from the king's rule. They approached the Athenians and, appealing to their kinship, asked them to assume their leadership and not allow Pausanias to use violence.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.2",
+      "label": "Ενότητα 1.95.2",
+      "source_grc_sha256": "68957854ef15799834ad0565333975dac705b133d361a9d09754d4a60b150a6e",
+      "modern_greek_source_pass": 168,
+      "english": "The Athenians accepted what they told them and resolved not to remain passive spectators, but to settle the remaining matters as they judged best.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.3",
+      "label": "Ενότητα 1.95.3",
+      "source_grc_sha256": "fd315c2555e831849017ff1cf7d6a969425456ce89d6021af762bba991489435",
+      "modern_greek_source_pass": 168,
+      "english": "Meanwhile the Lacedaemonians recalled Pausanias to investigate the complaints made against him. The Greeks who arrived at Sparta accused him of many injustices. His conduct resembled the imitation of a tyrant rather than the exercise of military command.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.4",
+      "label": "Ενότητα 1.95.4",
+      "source_grc_sha256": "3dba254f8ee49b4160334c45f78abcdd51fb8cb65aa4672315a8e49142de5695",
+      "modern_greek_source_pass": 168,
+      "english": "At the very time when he was being recalled, the allies, through hostility towards him, went over to the Athenians, except for the troops from the Peloponnese.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.5",
+      "label": "Ενότητα 1.95.5",
+      "source_grc_sha256": "26cba1b245488dec499b91b6f6ae8c669e0daba5bf36dbd01300a4a662fcc2a7",
+      "modern_greek_source_pass": 168,
+      "english": "On arriving at Sparta he was found guilty of certain wrongs against individuals but acquitted of the more serious charges. One of the gravest was that he had been in communication with the Persians, and this appeared to rest upon the clearest evidence.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.6",
+      "label": "Ενότητα 1.95.6",
+      "source_grc_sha256": "f69c90be5207c480cfbede90ba8a93c0bd5a71a799a485528968bdd357f0b7c1",
+      "modern_greek_source_pass": 168,
+      "english": "They therefore did not send him out again as commander. They sent Dorcis and some others with him, with a small force. The allies, however, were no longer willing to concede the leadership to them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.95.7",
+      "label": "Ενότητα 1.95.7",
+      "source_grc_sha256": "a5b74db98d99bea72f331167291503cca493b60cea94b676e2333c92dcb6f078",
+      "modern_greek_source_pass": 168,
+      "english": "When they realised this, they withdrew. The Lacedaemonians thereafter sent no other commanders, fearing that those who assumed command outside Sparta might become corrupted, as they had seen happen with Pausanias. They also wished to be rid of the war against the Persians and regarded the Athenians as capable of leading it and, for the time being, friendly towards themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.96.1",
+      "label": "Ενότητα 1.96.1",
+      "source_grc_sha256": "080c88663bdad91808d4b42e69d4d3904202e965be96f637150b20a7e55002bb",
+      "modern_greek_source_pass": 168,
+      "english": "Thus the Athenians assumed the leadership with the consent of the allies, who hated Pausanias. They determined which cities were to contribute money for the war against the Persians and which were to provide ships. The declared purpose was to avenge what they had suffered by ravaging the king's territory.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.96.2",
+      "label": "Ενότητα 1.96.2",
+      "source_grc_sha256": "fd57a488b423af9fd29306352abc0f77b2feebccbb5f3e5b1776a5979332c29d",
+      "modern_greek_source_pass": 168,
+      "english": "It was then that the office of the Hellenotamiae was first established at Athens; these officials collected the tribute, as the monetary contribution was called. The initial tribute was fixed at four hundred and sixty talents. The common treasury was at Delos, and the assemblies were held in the sanctuary.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.97.1",
+      "label": "Ενότητα 1.97.1",
+      "source_grc_sha256": "b39acb6d56d68b4edea2c68e262c9718751a815f24350ab6b8f597f7d5d40275",
+      "modern_greek_source_pass": 168,
+      "english": "At first the Athenians led autonomous allies who made decisions in common assemblies. In the interval between the Persian Wars and the present war they undertook the following military and political actions, against the Persians, against allies of their own who attempted to revolt, and against such Peloponnesians as on each occasion found themselves opposed to them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.97.2",
+      "label": "Ενότητα 1.97.2",
+      "source_grc_sha256": "698f07b9b736e71900d203e3385a73ca87982a9aaf9ca17d4dba368c815d6d65",
+      "modern_greek_source_pass": 168,
+      "english": "I have recorded these events and digressed here from the main narrative because all those who wrote before me left this interval unaccounted for. They wrote either about Greek affairs before the Persian Wars or about those wars themselves. Hellanicus, who dealt with these events in his history of Attica, mentioned them briefly and without chronological precision. At the same time, this account shows how the empire of the Athenians was formed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.98.1",
+      "label": "Ενότητα 1.98.1",
+      "source_grc_sha256": "1f604a7fa15ab332ae8c2cafb966f8d3fd5b182be1ff70041b1ad37452d9cb0a",
+      "modern_greek_source_pass": 168,
+      "english": "First, under the general Cimon, son of Miltiades, they besieged and captured Eion on the Strymon, which the Persians held, and enslaved its inhabitants.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.98.2",
+      "label": "Ενότητα 1.98.2",
+      "source_grc_sha256": "4cad47b76a9e7302856f7a271a721f0e2a3ce6618a3bfcd413030a0a05ef3b16",
+      "modern_greek_source_pass": 168,
+      "english": "Next they enslaved the Dolopians who inhabited Scyros, an island in the Aegean, and settled colonists of their own there.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.98.3",
+      "label": "Ενότητα 1.98.3",
+      "source_grc_sha256": "54f73f7fc801f3d12997667ff9caa502d7509913dbf40480ade4f80c38f9ac08",
+      "modern_greek_source_pass": 168,
+      "english": "They also fought against the Carystians, without the participation of the other Euboeans, and after some time concluded an agreement with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.98.4",
+      "label": "Ενότητα 1.98.4",
+      "source_grc_sha256": "0f06fce710b85e088a1817cb87714aea315ef84f33c3de4e884eeb029489bbd5",
+      "modern_greek_source_pass": 168,
+      "english": "Then they fought against the Naxians, who had revolted, and compelled them by siege to surrender. This was the first allied city to be enslaved contrary to the established order. Others followed whenever the same circumstances arose in each case.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.99.1",
+      "label": "Ενότητα 1.99.1",
+      "source_grc_sha256": "356460ed12c5ad67d22f8788fae3aa6c0a19957634f2270be566f251b38fac45",
+      "modern_greek_source_pass": 168,
+      "english": "There were various causes of the revolts, but the chief ones were failure to pay the tribute due, failure to deliver the ships owed and, in certain cases, refusal to participate in an expedition. The Athenians insisted scrupulously upon the fulfilment of these obligations and became oppressive in imposing them upon people who were neither accustomed nor willing to undergo such hardships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.99.2",
+      "label": "Ενότητα 1.99.2",
+      "source_grc_sha256": "0eb8a733b2651c7c0f63d33af8663401a44241b9fbc957a5a9ddcd5f698963cd",
+      "modern_greek_source_pass": 168,
+      "english": "In other respects too the leadership of the Athenians was no longer equally welcome. They did not participate in the common expeditions on equal terms, and they could easily subdue those who revolted.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.99.3",
+      "label": "Ενότητα 1.99.3",
+      "source_grc_sha256": "d09697865c239bb10b443dfb87c5e55e2d4a025428e1c1678f8b03bef2845ab0",
+      "modern_greek_source_pass": 168,
+      "english": "For this the allies themselves were responsible. Because they were reluctant to campaign and unwilling to leave their own country, most undertook to contribute money instead of ships, meeting the corresponding expense. The Athenian fleet grew through their contributions, while they themselves, whenever they revolted, found themselves unprepared and inexperienced in warfare.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.100.1",
+      "label": "Ενότητα 1.100.1",
+      "source_grc_sha256": "099769f051be301852ceb0c3595a2cbf7ee090c3aa5dc8d9f812ef811865dcd9",
+      "modern_greek_source_pass": 168,
+      "english": "Afterwards a land battle and a naval battle took place on the river Eurymedon in Pamphylia between the Athenians and their allies and the Persians. The Athenians, under the general Cimon, son of Miltiades, won both on the same day. In all they captured or destroyed approximately two hundred Phoenician triremes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.100.2",
+      "label": "Ενότητα 1.100.2",
+      "source_grc_sha256": "a0f44f2b5c2441ac289efc42397fbb4796a5b5712c8563e8918ed1c6b9c201b6",
+      "modern_greek_source_pass": 168,
+      "english": "Later the Thasians revolted from the Athenians following a dispute concerning the trading stations and the mine they exploited on the opposite Thracian coast. The Athenians sailed to Thasos, prevailed in a naval battle and landed on the island.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.100.3",
+      "label": "Ενότητα 1.100.3",
+      "source_grc_sha256": "8eb472a093e716bcf9cd897b2907b713728f6f502a0d752a27cc6387070dbefa",
+      "modern_greek_source_pass": 168,
+      "english": "About the same time they sent ten thousand colonists, Athenians and allies, to the Strymon to settle the place then called Nine Ways and now Amphipolis. They occupied Nine Ways, which the Edonians held, but when they advanced into the interior of Thrace they were destroyed at Drabescus in Edonian territory by the united Thracians, who regarded the founding of the colony there as a hostile act.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.101.1",
+      "label": "Ενότητα 1.101.1",
+      "source_grc_sha256": "3884f4ab6625e9f916be5b0daec2a13f26abc409c1a9d6b47cb9b2ba4054f5ea",
+      "modern_greek_source_pass": 168,
+      "english": "The Thasians, having been defeated in battle and finding themselves besieged, called upon the Lacedaemonians for assistance and asked them to come to their aid by invading Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.101.2",
+      "label": "Ενότητα 1.101.2",
+      "source_grc_sha256": "7de4a8fb4b04661444fd3d7f488b3138293ed9284d887577ec64f86f3051171d",
+      "modern_greek_source_pass": 168,
+      "english": "The Lacedaemonians promised this without the knowledge of the Athenians and intended to carry it out. They were prevented, however, by the earthquake, after which the Helots and, among the Perioeci, the Thuriatae and Aethaeans revolted and took refuge at Ithome. Most of the rebellious Helots were descendants of the ancient Messenians who had been enslaved, and hence all the rebels were called Messenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.101.3",
+      "label": "Ενότητα 1.101.3",
+      "source_grc_sha256": "9235161f17a34a523158a3871b759aebdf6f1142539b9533a58890fc4fdd10ae",
+      "modern_greek_source_pass": 168,
+      "english": "The Lacedaemonians accordingly found themselves at war with those at Ithome. In the third year of the siege the Thasians capitulated to the Athenians. They demolished their wall, surrendered their ships, agreed what sum of money they would pay immediately and what they would contribute thereafter, and relinquished their possessions on the opposite mainland and their mine.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.102.1",
+      "label": "Ενότητα 1.102.1",
+      "source_grc_sha256": "16b1994df53b8b5ff2768994249e559c025408a3472a739691e9560a5e59802c",
+      "modern_greek_source_pass": 168,
+      "english": "As their war against the besieged at Ithome dragged on, the Lacedaemonians called upon the Athenians and other allies for assistance. The Athenians came with a considerable force under Cimon.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.102.2",
+      "label": "Ενότητα 1.102.2",
+      "source_grc_sha256": "b629653cae148d1b1e9244f050a1d2cd3cec1c6ae5c960d685c2552050b0a58b",
+      "modern_greek_source_pass": 168,
+      "english": "They summoned them chiefly because they were considered skilled in attacking fortifications. The siege had already lasted a long time, and the Lacedaemonians appeared to be deficient precisely in this respect. Otherwise they would have captured the stronghold by assault.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.102.3",
+      "label": "Ενότητα 1.102.3",
+      "source_grc_sha256": "e479637fd0a216d62cca84d64a5984dbeecf3cbdd3ad01c97e78449e91d3299e",
+      "modern_greek_source_pass": 168,
+      "english": "From this expedition arose the first open quarrel between the Lacedaemonians and the Athenians. When the stronghold was not taken by assault, the Lacedaemonians became afraid of the boldness of the Athenians and their inclination towards innovation, and at the same time regarded them as a people of different stock. They feared that, if they remained, they might be persuaded by the besieged to turn against them. They therefore dismissed them alone of all their allies, without revealing their suspicion, saying that they no longer needed them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.102.4",
+      "label": "Ενότητα 1.102.4",
+      "source_grc_sha256": "c0c4228f3281f8837f2bd5fee7528241e9908c95d6403339dedb219755296fa9",
+      "modern_greek_source_pass": 168,
+      "english": "The Athenians understood that they were being dismissed through suspicion and not for the reason alleged. They regarded it as a grave insult and judged that they did not deserve such treatment from the Lacedaemonians. Immediately upon returning, they abandoned the alliance they had concluded with them against the Persians and allied themselves with the Argives, enemies of Sparta. At the same time the Athenians and the Argives concluded an alliance with the Thessalians under the same oaths.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.103.1",
+      "label": "Ενότητα 1.103.1",
+      "source_grc_sha256": "4967018dec5eb61153ce282628411c2c40d158f267719364ce3aefe83ad02a9a",
+      "modern_greek_source_pass": 168,
+      "english": "In the tenth year those at Ithome could no longer hold out and agreed with the Lacedaemonians to leave the Peloponnese under a guarantee of safe departure and never set foot there again. If anyone were caught returning, he would become the slave of the person who caught him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.103.2",
+      "label": "Ενότητα 1.103.2",
+      "source_grc_sha256": "66453fe0f7652313c5ccbf0742858cb8b5edc1eef0bbc97c47b0f04e248b70fb",
+      "modern_greek_source_pass": 168,
+      "english": "The Lacedaemonians had, moreover, long possessed an oracle from Delphi declaring that they must release the suppliant of Zeus of Ithome.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.103.3",
+      "label": "Ενότητα 1.103.3",
+      "source_grc_sha256": "5c1a2e588ad478be2c61b80951e2c27221a943cb8c8d28d8fce93a1b0dbf2f4d",
+      "modern_greek_source_pass": 168,
+      "english": "They accordingly departed with their children and wives. The Athenians, out of hostility towards the Lacedaemonians, received them and settled them at Naupactus, which they had recently taken from the Ozolian Locrians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.103.4",
+      "label": "Ενότητα 1.103.4",
+      "source_grc_sha256": "7e8be608854389e9de0dff6b4fd3351542a6503a1007d4afb35b10fee43ef4db",
+      "modern_greek_source_pass": 168,
+      "english": "The Megarians too abandoned the Lacedaemonians and joined the alliance of the Athenians, because the Corinthians were pressing them with war over the boundaries of their territory. The Athenians took control of Megara and Pegae, built for the Megarians the Long Walls from the city to Nisaea and guarded them themselves. It was chiefly from this that the bitter hostility of the Corinthians towards the Athenians began.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.104.1",
+      "label": "Ενότητα 1.104.1",
+      "source_grc_sha256": "b4bed73055a9ae38fde3a64592a87d4113eb81d9e35ea6fb7c759dfb482e4351",
+      "modern_greek_source_pass": 168,
+      "english": "Inaros, son of Psammetichus, a Libyan and king of the Libyans who lived near Egypt, making his base at Marea, a city inland beyond Pharos, incited the greater part of Egypt to revolt from King Artaxerxes. He himself assumed power and called upon the Athenians for assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.104.2",
+      "label": "Ενότητα 1.104.2",
+      "source_grc_sha256": "de3e3d64797125e8ea45ff2c3b74aa50b460e5d9fdc31e77ba1293fe6da5e573",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians, who were then campaigning in Cyprus with two hundred ships of their own and of their allies, left Cyprus and went to Egypt. They sailed up the Nile from the sea and, having gained control of the river and two of the three districts of Memphis, fought against the third, which is called the White Wall. Persians and Medes had taken refuge there, as had those Egyptians who had taken no part in the revolt.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.1",
+      "label": "Ενότητα 1.105.1",
+      "source_grc_sha256": "092aa47ec94d487b050adcc00470759d80c4956042253b84b8d26a85a8a2429d",
+      "modern_greek_source_pass": 169,
+      "english": "When the Athenians landed from their ships at Halieis, they fought a battle against the Corinthians and Epidaurians. The Corinthians were victorious. Later the Athenians fought a naval battle at Cecryphaleia against Peloponnesian ships and won.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.2",
+      "label": "Ενότητα 1.105.2",
+      "source_grc_sha256": "11aed866893f1e25fa373c91586cf69077acb3a7958121e133708e4f4187ae2f",
+      "modern_greek_source_pass": 169,
+      "english": "When war subsequently broke out between the Athenians and the Aeginetans, a great naval battle took place near Aegina, in which the allies of both sides participated. The Athenians won, captured seventy Aeginetan ships and landed on the island, where they began the siege under the general Leocrates, son of Stroebus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.3",
+      "label": "Ενότητα 1.105.3",
+      "source_grc_sha256": "f31275515b6cec12ae8258ea236d6ed95518a12e7728978ec2364c8ba3100b0a",
+      "modern_greek_source_pass": 169,
+      "english": "The Peloponnesians, wishing to assist the Aeginetans, first sent across to Aegina a reinforcement of three hundred Corinthian and Epidaurian hoplites. The Corinthians and their allies occupied the heights of Geraneia and descended into the Megarid. They reckoned that the Athenians could not assist the Megarians, since a large part of their army was away in Aegina and Egypt. If, on the other hand, they came to help, they would be compelled to raise the siege of Aegina.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.4",
+      "label": "Ενότητα 1.105.4",
+      "source_grc_sha256": "dd2c9fc9b06d7a83da4442cef74c6a10b2d1821742f1ea27f36ea8cf73175c84",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians did not move their army from Aegina. Of those who had remained in Athens, the oldest and youngest came to Megara under the general Myronides.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.5",
+      "label": "Ενότητα 1.105.5",
+      "source_grc_sha256": "853d7b4a487ccfeb807db8ce3bad3278123367f3026e534b427d3be1ddada38e",
+      "modern_greek_source_pass": 169,
+      "english": "They fought an indecisive battle with the Corinthians and the two armies separated. Each side believed that it had not emerged defeated from the engagement.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.105.6",
+      "label": "Ενότητα 1.105.6",
+      "source_grc_sha256": "0269af73c66633cd90ad03fdcebd24b35cf39559643e6d6537a2e6e14b1cccf3",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians, who had in fact gained some advantage, erected a trophy when the Corinthians departed. The Corinthians, because their elders at home reproached them for cowardice, made preparations and returned about twelve days later to erect a trophy themselves, as though they had won. The Athenians hurried out from Megara, killed those erecting the trophy and defeated the remainder in battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.106.1",
+      "label": "Ενότητα 1.106.1",
+      "source_grc_sha256": "63c2a01232ae8ddd3f6ec66744a9781de519d793ae350c1f0e5022bd9787e805",
+      "modern_greek_source_pass": 169,
+      "english": "The defeated men were retreating. A large body of them, being hard pressed and losing its way, entered the estate of a private individual, which was enclosed by a large ditch and had no exit.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.106.2",
+      "label": "Ενότητα 1.106.2",
+      "source_grc_sha256": "ba763f7417c9f859a51d0134c0f90b56edf6dc9f99e32618cb9ca5d3ff7e78c2",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians perceived this, blocked their way in front with the hoplites and stationed their lightly armed troops around them. They killed with stones all who had entered the estate. It was a great calamity for the Corinthians. The greater part of their army returned home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.1",
+      "label": "Ενότητα 1.107.1",
+      "source_grc_sha256": "ead77343dcaaf27a33fc582c7de8d03ba647ef8fb16684f5aeec3447abbb59e0",
+      "modern_greek_source_pass": 169,
+      "english": "About the same time the Athenians began to build their Long Walls towards the sea, one towards Phalerum and the other towards Piraeus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.2",
+      "label": "Ενότητα 1.107.2",
+      "source_grc_sha256": "8679585c4d21f8b713549f9843ada2fdf813e99f98d5617b6ea0504bab8047a1",
+      "modern_greek_source_pass": 169,
+      "english": "When the Phocians campaigned against Doris, the mother country of the Lacedaemonians, comprising Boeum, Cytinium and Erineus, and captured one of these small cities, the Lacedaemonians hurried to assist the Dorians with fifteen hundred hoplites of their own and ten thousand allies. Their commander was Nicomedes, son of Cleombrotus, in place of King Pleistoanax, son of Pausanias, who was still young. Having compelled the Phocians by agreement to return the city, they began their journey home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.3",
+      "label": "Ενότητα 1.107.3",
+      "source_grc_sha256": "464b60b307776f2ce15d639814d6d3655885c862023218d57f29ba7f8aac9697",
+      "modern_greek_source_pass": 169,
+      "english": "If they attempted to cross by sea through the Crisaean Gulf, the Athenians intended to sail round with their ships and prevent them. Nor did it seem safe to them to pass through Geraneia, since the Athenians held Megara and Pegae. Geraneia was difficult to traverse and was continually guarded by the Athenians, and the Lacedaemonians now learned that they intended to obstruct them there also.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.4",
+      "label": "Ενότητα 1.107.4",
+      "source_grc_sha256": "edac39aad5863f1ed02e7cc81d7d01237f85875fe0b2bf693a35d47fec760f6d",
+      "modern_greek_source_pass": 169,
+      "english": "They therefore decided to remain in Boeotia and consider by which route they could pass with the greatest safety. Certain Athenians contributed to this decision by secretly inviting them to intervene, hoping to overthrow the democracy and stop the construction of the Long Walls.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.5",
+      "label": "Ενότητα 1.107.5",
+      "source_grc_sha256": "838ca4136cf5ed7c9de85f47e87ca9034112451f0115cd1f0235bd2307b9a861",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians marched against them with all their available forces, together with a thousand Argives and contingents from the remaining allies according to the capacity of each. Altogether they numbered fourteen thousand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.6",
+      "label": "Ενότητα 1.107.6",
+      "source_grc_sha256": "4a4baacb07d298911fcee1d87b95da7b8a8f0101067ff34ec7dcac1e1fc25c80",
+      "modern_greek_source_pass": 169,
+      "english": "They campaigned against them because they believed the enemy had no way out and partly because they suspected a plan to overthrow the democracy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.107.7",
+      "label": "Ενότητα 1.107.7",
+      "source_grc_sha256": "86279745f69ff5debef1c7b5c98c3458093d50c0955000038484d94cb9665a33",
+      "modern_greek_source_pass": 169,
+      "english": "Thessalian cavalry also came to assist the Athenians in accordance with their alliance, but during the battle went over to the Lacedaemonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.108.1",
+      "label": "Ενότητα 1.108.1",
+      "source_grc_sha256": "4b97d8fc6c67d86b6f6afed4ae483b0ff70b3cbd9a260cc1167ce5a0f940e8aa",
+      "modern_greek_source_pass": 169,
+      "english": "In the battle which took place at Tanagra in Boeotia, the Lacedaemonians and their allies were victorious. The losses on both sides were heavy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.108.2",
+      "label": "Ενότητα 1.108.2",
+      "source_grc_sha256": "e72f61cb0a78c683c0896bbf249abc55aac4c6a1786078df84556cf12d970b8b",
+      "modern_greek_source_pass": 169,
+      "english": "The Lacedaemonians crossed into the Megarid, cut down its trees and returned home through Geraneia and the Isthmus. Sixty-two days after the battle the Athenians campaigned against the Boeotians under the general Myronides.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.108.3",
+      "label": "Ενότητα 1.108.3",
+      "source_grc_sha256": "8f567beb1242c34565ad59f3bf42d95cdbf9c79f967f1c87e6b0ba29cd5237ba",
+      "modern_greek_source_pass": 169,
+      "english": "They defeated the Boeotians at Oenophyta, gained control of Boeotia and Phocis, demolished the wall of Tanagra and took as hostages the hundred wealthiest men of the Opuntian Locrians. They also completed their own Long Walls.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.108.4",
+      "label": "Ενότητα 1.108.4",
+      "source_grc_sha256": "58c0eac4389e66b6af63b2918c966d7b34e583642558a01069a39f6803f4d626",
+      "modern_greek_source_pass": 169,
+      "english": "Then the Aeginetans too capitulated to the Athenians. They demolished their walls, surrendered their ships and agreed henceforth to pay tribute.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.108.5",
+      "label": "Ενότητα 1.108.5",
+      "source_grc_sha256": "28ce64ac2c79975c4b9c3520e1f609f71e9ccb1940dceba0815a230a24a9ef4c",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians, under the general Tolmides, son of Tolmaeus, sailed around the Peloponnese. They burned the naval station of the Lacedaemonians, captured Chalcis, a Corinthian city, and, having landed in the country of the Sicyonians, defeated them in battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.109.1",
+      "label": "Ενότητα 1.109.1",
+      "source_grc_sha256": "143c7e7e469571487c92bfab8eeb3d1021e97cb7e2e24f72e0ea5419ecf5afaf",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians and their allies were still in Egypt, where the war took many different turns.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.109.2",
+      "label": "Ενότητα 1.109.2",
+      "source_grc_sha256": "32874799e76de5793b069d33cc85ea424baa1f252c90554434cd34d95b143f61",
+      "modern_greek_source_pass": 169,
+      "english": "At first the Athenians held the ascendancy in Egypt. The Persian king sent Megabazus, a Persian, to Sparta with money to persuade the Peloponnesians to invade Attica and thereby compel the Athenians to leave Egypt.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.109.3",
+      "label": "Ενότητα 1.109.3",
+      "source_grc_sha256": "835b249f0be6b1e9945084f3857b89824620cc9c296af2e3949f6c95c0f81a8c",
+      "modern_greek_source_pass": 169,
+      "english": "As the plan made no progress and the money was being spent in vain, Megabazus returned to Asia with the money that remained. The king then sent Megabyzus, a Persian, son of Zopyrus, with a great army.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.109.4",
+      "label": "Ενότητα 1.109.4",
+      "source_grc_sha256": "840e0d79e16de56a1d338564f3ed342c27d8ea4282e9f9cd8eea481fbfd4bd6b",
+      "modern_greek_source_pass": 169,
+      "english": "He arrived by land, defeated the Egyptians and their allies in battle, drove the Greeks out of Memphis and finally shut them up on the island of Prosopitis. He besieged them there for a year and a half, until he drained the canal by diverting the water elsewhere. The ships were left on dry ground and the greater part of the island became joined to the mainland. He then crossed to the other side and captured the island with his infantry.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.110.1",
+      "label": "Ενότητα 1.110.1",
+      "source_grc_sha256": "6eaa50a1aa4edd12980e7fab728a4e30f38e8b623384a0483bcbfaad68ecaaaf",
+      "modern_greek_source_pass": 169,
+      "english": "Thus the expedition of the Greeks collapsed after six years of war. Of the many, few survived, reaching Cyrene by passing through Libya. Most perished.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.110.2",
+      "label": "Ενότητα 1.110.2",
+      "source_grc_sha256": "923e1854c53a64e099090d7b49c00022850f9ce4a345113b01486ac67b668cc8",
+      "modern_greek_source_pass": 169,
+      "english": "Egypt returned to the king's rule, except for the territory of Amyrtaeus, king in the marshes. They could not subdue him because the marshes were immense and their inhabitants were the most warlike of the Egyptians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.110.3",
+      "label": "Ενότητα 1.110.3",
+      "source_grc_sha256": "671ddf2d12ae71aa2b4b55b32d65abc97d99d162baa90b7e7036e56de5c5e990",
+      "modern_greek_source_pass": 169,
+      "english": "Inaros, the king of the Libyans who had set the whole Egyptian affair in motion, was captured through betrayal and crucified.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.110.4",
+      "label": "Ενότητα 1.110.4",
+      "source_grc_sha256": "e68c03fc3f834653cfd1d0c1485c1e9b06d33abd06dbeb281dc1e475cfc14efb",
+      "modern_greek_source_pass": 169,
+      "english": "Fifty triremes from Athens and the remaining allies were sailing to Egypt to relieve the previous force. They reached the Mendesian mouth of the Nile without knowing anything of what had occurred. Infantry attacked them from the land and a Phoenician fleet from the sea. Most of the ships were destroyed, and only a few escaped and returned.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.110.5",
+      "label": "Ενότητα 1.110.5",
+      "source_grc_sha256": "f04b4fb6bb1f0327480d26ac3cb01adb0fd3127898ca86ace441e0580c512adf",
+      "modern_greek_source_pass": 169,
+      "english": "Thus ended the great expedition of the Athenians and their allies to Egypt.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.111.1",
+      "label": "Ενότητα 1.111.1",
+      "source_grc_sha256": "383cf92653d9e524c22c24212a2a4a5b0341d8f33fe7bc5a8304d8f4c66c5a84",
+      "modern_greek_source_pass": 169,
+      "english": "Orestes, son of Echecratides, king of the Thessalians, who had been exiled from Thessaly, persuaded the Athenians to restore him. The Athenians took with them their allies the Boeotians and Phocians and campaigned against Pharsalus in Thessaly. They controlled the countryside only to the extent that they could cover without going far from their camp, since the Thessalian cavalry prevented them from advancing. They neither captured the city nor achieved any other of their objectives. They therefore returned without accomplishing anything, taking Orestes with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.111.2",
+      "label": "Ενότητα 1.111.2",
+      "source_grc_sha256": "56b98f74a40f58e732289ec8aa07c7a35d804ba3b89f3be01d804ef15a81a756",
+      "modern_greek_source_pass": 169,
+      "english": "Shortly afterwards a thousand Athenians embarked on their ships at Pegae, which they themselves held, and sailed along the coast to Sicyon under the general Pericles, son of Xanthippus. They landed and defeated in battle the Sicyonians who confronted them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.111.3",
+      "label": "Ενότητα 1.111.3",
+      "source_grc_sha256": "a1f9263282b67713440fe9fc90c055ff1d37b8a9bdd5bb6e82e2b6ada235ac38",
+      "modern_greek_source_pass": 169,
+      "english": "Immediately afterwards they took the Achaeans with them, crossed over into Acarnania and campaigned against the Oeniadae. They besieged the city but did not take it, and returned home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.112.1",
+      "label": "Ενότητα 1.112.1",
+      "source_grc_sha256": "bb67c0af1cba254de85454dadfedd2d538bed9130cbbe461162808c094e3caea",
+      "modern_greek_source_pass": 169,
+      "english": "After three years a five-year truce was concluded between the Peloponnesians and the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.112.2",
+      "label": "Ενότητα 1.112.2",
+      "source_grc_sha256": "3814905969236cb42e8b127f88a569415084b0e795c8ea39548a2571e52e544d",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians ceased fighting against other Greeks and campaigned in Cyprus with two hundred ships of their own and their allies under Cimon.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.112.3",
+      "label": "Ενότητα 1.112.3",
+      "source_grc_sha256": "9d4d6f8472b425c301374402f3e6a2798f09aea9067fb833765e808a172df02f",
+      "modern_greek_source_pass": 169,
+      "english": "Sixty of these ships sailed to Egypt at the invitation of Amyrtaeus, king of the marshland district. The remainder besieged Citium.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.112.4",
+      "label": "Ενότητα 1.112.4",
+      "source_grc_sha256": "ac59efa389399d97f55c864bdbb3cfd71524f1dfa492febfa8c6c3be669eb7c7",
+      "modern_greek_source_pass": 169,
+      "english": "When Cimon died and provisions became scarce, they withdrew from Citium. Sailing past Salamis in Cyprus, they fought simultaneously at sea and on land against Phoenicians, Cypriots and Cilicians. They won both battles and returned home together with the ships that had returned from Egypt.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.112.5",
+      "label": "Ενότητα 1.112.5",
+      "source_grc_sha256": "402abc7a472674772c325e78f2d548f3723d8de8f5ddc3c7abe1f12279c86f5d",
+      "modern_greek_source_pass": 169,
+      "english": "The Lacedaemonians then campaigned in what is called the Sacred War. They took possession of the sanctuary at Delphi and handed it over to the Delphians. Later, after the Lacedaemonians had departed, the Athenians campaigned, seized the sanctuary and handed it over to the Phocians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.113.1",
+      "label": "Ενότητα 1.113.1",
+      "source_grc_sha256": "99642d339dfe605a4b0e7a1c9af0d87a8190a5f8b5dbda94870e800b6baa7a82",
+      "modern_greek_source_pass": 169,
+      "english": "Some time afterwards, as the Boeotian exiles held Orchomenus, Chaeronea and certain other positions in Boeotia, the Athenians campaigned against these hostile places with a thousand hoplites of their own and forces from their allies in proportion to each one's contribution, under Tolmides, son of Tolmaeus. They captured Chaeronea, enslaved its inhabitants and departed, leaving a garrison.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.113.2",
+      "label": "Ενότητα 1.113.2",
+      "source_grc_sha256": "824f94ad9393ddd1607c10d01f0d14a990758861ae2a2c589df60189788704b7",
+      "modern_greek_source_pass": 169,
+      "english": "As they passed through Coronea, the Boeotian exiles from Orchomenus attacked them, together with Locrians, Euboean exiles and those who shared their aims. They won the battle and killed some of the Athenians and captured others alive.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.113.3",
+      "label": "Ενότητα 1.113.3",
+      "source_grc_sha256": "eb619b8ed30e940127e94f327ef986b12b7727acf83c345d7266b4e53530f515",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians abandoned the whole of Boeotia after concluding a treaty on condition that they recover their men.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.113.4",
+      "label": "Ενότητα 1.113.4",
+      "source_grc_sha256": "b7206ea797f2ef6c9706fd2abf2635c9395de17e16442d60df7a55de7ab6c5b5",
+      "modern_greek_source_pass": 169,
+      "english": "The Boeotian exiles returned and regained their autonomy together with all the other Boeotians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.114.1",
+      "label": "Ενότητα 1.114.1",
+      "source_grc_sha256": "31ee44a431a1048a6a3940a8502ed7fdd1e839575e9a6329ec45311331ef05c1",
+      "modern_greek_source_pass": 169,
+      "english": "Shortly afterwards Euboea revolted from the Athenians. Pericles had already crossed over there with an Athenian army when he learned that Megara too had revolted, that the Peloponnesians were preparing to invade Attica and that the Megarians had killed the Athenian garrison except for those who had escaped to Nisaea. The Megarians had revolted with the assistance of Corinthians, Sicyonians and Epidaurians. Pericles quickly brought the army back from Euboea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.114.2",
+      "label": "Ενότητα 1.114.2",
+      "source_grc_sha256": "a7dbd0dadcabbb4076d353f6711f13897f866dbd5f604bf58d6f39fadccafb31",
+      "modern_greek_source_pass": 169,
+      "english": "Then the Peloponnesians, led by Pleistoanax, son of Pausanias, king of the Lacedaemonians, invaded Attica, reached Eleusis and the Thriasian plain and ravaged them. They advanced no farther and returned home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.114.3",
+      "label": "Ενότητα 1.114.3",
+      "source_grc_sha256": "aec3e1b9dc04523b6d190b5eea23f2e0b2f8ccd0ab5a5a0edfb6bbc59ac820e4",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians crossed again to Euboea under the general Pericles and subdued the whole island. They regulated affairs in the rest of the island by agreements, but expelled the inhabitants of Histiaea and retained their land themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.115.1",
+      "label": "Ενότητα 1.115.1",
+      "source_grc_sha256": "30ce2365dac1fe7e2ab4646321a2f944d4accb31b5fd3a07bae277745aa890a8",
+      "modern_greek_source_pass": 169,
+      "english": "Shortly after returning from Euboea, the Athenians concluded a thirty-year peace with the Lacedaemonians and their allies. They restored Nisaea, Pegae, Troezen and Achaea, the places, that is, which they held from the Peloponnesians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.115.2",
+      "label": "Ενότητα 1.115.2",
+      "source_grc_sha256": "0334fb6ce31b3382da11e737d21aa54a1b43042cfc9646e2c0e7a5b74547e6a2",
+      "modern_greek_source_pass": 169,
+      "english": "In the sixth year of the treaty war broke out between the Samians and Milesians over Priene. The Milesians, who were at a disadvantage in the war, went to the Athenians and made vehement complaints against the Samians. They were supported by certain private individuals from Samos itself who wished to change the constitution.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.115.3",
+      "label": "Ενότητα 1.115.3",
+      "source_grc_sha256": "a42886b7f5dce7434be7839361154bf09ee10fad5c2dea9768cf597e8916cd8a",
+      "modern_greek_source_pass": 169,
+      "english": "The Athenians accordingly sailed to Samos with forty ships and established a democracy. They took as hostages fifty children and as many men from among the Samians, conveyed them to Lemnos and departed after leaving a garrison.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.115.4",
+      "label": "Ενότητα 1.115.4",
+      "source_grc_sha256": "5c97c9093f943916c570663f1f351df8d868af0123745dfc1b7c53e5c5d09142",
+      "modern_greek_source_pass": 169,
+      "english": "Some Samians did not remain on the island but fled to the opposite mainland. They came to an understanding with the most powerful men in the city and allied themselves with Pissuthnes, son of Hystaspes, who then held Sardis. They assembled about seven hundred mercenaries and crossed to Samos by night.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.115.5",
+      "label": "Ενότητα 1.115.5",
+      "source_grc_sha256": "b40332a76e00126fb15667f30a0007070781743788e7d6e6b28120e23e1d3aa4",
+      "modern_greek_source_pass": 169,
+      "english": "First they moved against the popular party and overcame the greater part of it. Then they secretly removed their own hostages from Lemnos, revolted and handed over to Pissuthnes the Athenian garrison and the Athenian officials on the island. They immediately prepared to campaign against Miletus. The Byzantines revolted together with them.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
