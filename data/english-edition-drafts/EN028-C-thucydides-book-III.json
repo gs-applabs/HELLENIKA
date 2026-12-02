@@ -1,0 +1,511 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN028-C",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct English translation from pinned Perseus Greek XML, aligned to P192. Source hashes inherited, not independently recomputed; second reading and runtime integration pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P192.json",
+      "git_blob": "aabe79236fe580512e4126dcc09f2f99a9d7682a"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN028-B-thucydides-book-III.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 50,
+    "cumulative_draft_sections": 470,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.111.2",
+      "note": "The source marks a corrupt phrase with obeli; English is a provisional contextual reconstruction, to be checked at second review."
+    },
+    {
+      "ref": "3.112.7",
+      "note": "Preserve the ethnic characterization and perspective of the fleeing Ambraciots rather than endorse it."
+    },
+    {
+      "ref": "3.113.3–4",
+      "note": "Dialogue spans two source sections; punctuation and quotation marks must be handled together in reader."
+    },
+    {
+      "ref": "3.113.6",
+      "note": "Retain author's explicit refusal to record a casualty total; no reconstruction of unreported figure."
+    },
+    {
+      "ref": "3.116.1–2",
+      "note": "Retain ancient account and inclusive chronological wording; do not silently substitute modern chronology."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.105.1",
+      "label": "Ενότητα 3.105.1",
+      "source_grc_sha256": "b7e5cc8304bab1ab489a5639cc0f3cc29a456d48707050f8de66b5a5239dbdf1",
+      "modern_greek_source_pass": 192,
+      "english": "In the same winter the Ambraciots, in accordance with their promise by which they had detained Eurylochus' army, marched against Amphilochian Argos with three thousand hoplites. Invading the territory of Argos, they occupied Olpae, a strong fortification on a hill near the sea, which the Acarnanians had once fortified and used as a common court of justice. It is about twenty-five stades from the city of Argos, which lies on the coast.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.105.2",
+      "label": "Ενότητα 3.105.2",
+      "source_grc_sha256": "1316f641944e888602f9135e062161b1a1b28f3dd066639f70d6503aef0efba2",
+      "modern_greek_source_pass": 192,
+      "english": "Some of the Acarnanians hastened to the defence of Argos, while others encamped at the place in Amphilochia called Crenae, watching lest the Peloponnesians under Eurylochus pass unnoticed through to the Ambraciots.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.105.3",
+      "label": "Ενότητα 3.105.3",
+      "source_grc_sha256": "cfe9fb79fb2d4c568a31677b4bccd9fbe0da0502553c5b95326b1732d348b0de",
+      "modern_greek_source_pass": 192,
+      "english": "They also sent for Demosthenes, who had commanded the Athenians in Aetolia, asking him to become their leader, and for the twenty Athenian ships which happened to be cruising around the Peloponnese under Aristotle son of Timocrates and Hierophon son of Antimnestus.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.105.4",
+      "label": "Ενότητα 3.105.4",
+      "source_grc_sha256": "71fccc0bb359a9dd5424cb1048da4a4dff783fd1e918aba0046b0c67523df2fd",
+      "modern_greek_source_pass": 192,
+      "english": "The Ambraciots at Olpae also dispatched a messenger to their city, urging their fellow citizens to come to their aid in full force. They feared that Eurylochus' men might be unable to pass the Acarnanians, and that they might either have to fight alone or be unable to withdraw in safety if they wished to do so.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.106.1",
+      "label": "Ενότητα 3.106.1",
+      "source_grc_sha256": "626f4949b12e0407c614d67df35e77dffacd59d2a652dd19843ce5512de361c1",
+      "modern_greek_source_pass": 192,
+      "english": "When the Peloponnesians under Eurylochus learned that the Ambraciots had reached Olpae, they set out from Proschium and hurried to assist them. Crossing the Achelous, they proceeded through Acarnania, which was deserted owing to the expedition to relieve Argos, with the city of the Stratians and its garrison on their right and the rest of Acarnania on their left.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.106.2",
+      "label": "Ενότητα 3.106.2",
+      "source_grc_sha256": "dc845ce70b6316cab97721b2b1995c1102e114d5badab6b61234b9555b35e827",
+      "modern_greek_source_pass": 192,
+      "english": "After passing through the territory of the Stratians, they went through Phytia, then along the outskirts of Medeon and through Limnaea. They entered the country of the Agraeans, which was no longer Acarnanian territory and was friendly to them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.106.3",
+      "label": "Ενότητα 3.106.3",
+      "source_grc_sha256": "9b5cd07fb22a67d288cfe31d2f6bc4db86499a01a9ff00f59544a3605818b756",
+      "modern_greek_source_pass": 192,
+      "english": "Taking to Mount Thyamus, which belongs to the Agraeans, they marched across it and descended into the territory of Argos after nightfall. Passing between the city of Argos and the Acarnanian guard at Crenae, they escaped notice and joined the Ambraciots at Olpae.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.107.1",
+      "label": "Ενότητα 3.107.1",
+      "source_grc_sha256": "9436e8a527f9732a1019d01af53d970ea7356baa36e3505d5468fd595efa7a2a",
+      "modern_greek_source_pass": 192,
+      "english": "When the two forces had united, they took up their position at daybreak at the place called Metropolis and encamped. Not long afterwards the Athenians arrived in the Ambracian Gulf with their twenty ships to assist the people of Argos, and Demosthenes came with two hundred Messenian hoplites and sixty Athenian archers.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.107.2",
+      "label": "Ενότητα 3.107.2",
+      "source_grc_sha256": "4e5cff48b2b7e09cfbbcc0fa888f87fb9d1685c40253cba206d32beeee0befc5",
+      "modern_greek_source_pass": 192,
+      "english": "The ships took up a station off the hill of Olpae, while the Acarnanians and a few Amphilochians (most of the latter were forcibly held in subjection by the Ambraciots), who had already assembled at Argos, prepared to fight their opponents. They chose Demosthenes to lead the entire allied force together with their own generals.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.107.3",
+      "label": "Ενότητα 3.107.3",
+      "source_grc_sha256": "f693c132ec39364f5223ca3bdf2da651d4eb8a77695345ff79674b37ec2a3805",
+      "modern_greek_source_pass": 192,
+      "english": "He brought his army near Olpae and encamped, a large ravine separating the two forces. For five days they remained inactive, and on the sixth both sides formed up for battle. Since the Peloponnesian army was larger and extended beyond his line, Demosthenes, fearing encirclement, placed about four hundred hoplites and light-armed men in ambush in a hollow, wooded road, so that when the armies met these men might rise up behind the enemy's overlapping wing.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.107.4",
+      "label": "Ενότητα 3.107.4",
+      "source_grc_sha256": "c21005e707b99093136e6a5e8abf8e05e88d92f5e4b0d3d10e1e6f4e9ee3b1d2",
+      "modern_greek_source_pass": 192,
+      "english": "When both sides were ready, they came to grips. Demosthenes held the right wing with the Messenians and a few Athenians; the rest of the line was occupied by the Acarnanians in their respective formations and the Amphilochian javelin throwers who were present. The Peloponnesians and Ambraciots were drawn up intermingled, except for the Mantineans, who stood together more towards the left, though not at the extreme wing. Eurylochus and his men held the extreme left, opposite the Messenians and Demosthenes.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.108.1",
+      "label": "Ενότητα 3.108.1",
+      "source_grc_sha256": "aed152344dd73795e5a64a03c13905c795edc755d4bb21993dacae7e6da5de05",
+      "modern_greek_source_pass": 192,
+      "english": "When they had come to grips and the Peloponnesian wing extended beyond and was beginning to envelop the enemy's right, the Acarnanians in ambush came upon them from behind and routed them. They did not stand to resist, and in their terror they put the greater part of the army to flight as well; for when the others saw the destruction of the strongest contingent, that under Eurylochus, they became much more frightened. The Messenians stationed there with Demosthenes carried through the greater part of the action.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.108.2",
+      "label": "Ενότητα 3.108.2",
+      "source_grc_sha256": "8bbbd3487659b44c447f5bf4d5b58e79e1ab30f7eb30d6475bd8a20b8bbd44aa",
+      "modern_greek_source_pass": 192,
+      "english": "The Ambraciots and those on the right wing, however, were victorious in their own part of the battle and pursued their opponents towards Argos; for they are among the most warlike inhabitants of those regions.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.108.3",
+      "label": "Ενότητα 3.108.3",
+      "source_grc_sha256": "d4ef20c6312518efdd62b614e80f69e0fcce5d2cad45a980458a46754e019921",
+      "modern_greek_source_pass": 192,
+      "english": "When they turned back and saw that most of their army had been defeated and that the other Acarnanians were pressing them, they made their escape to Olpae with difficulty. Many of them died, rushing in disorder and without any formation, except for the Mantineans, who withdrew in better order than any other part of the army. The battle ended late in the day.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.109.1",
+      "label": "Ενότητα 3.109.1",
+      "source_grc_sha256": "a6f63160089abe4b3f349484b5468c40294ba5b819ff3a47c9ac23c53debd272",
+      "modern_greek_source_pass": 192,
+      "english": "On the following day Menedaeus, Eurylochus and Macarius having died, had taken over the command himself. At a loss after so great a defeat, not knowing how he could either remain and endure a siege, cut off by land and by the Athenian ships at sea, or withdraw and escape, he approached Demosthenes and the Acarnanian generals to discuss a truce and withdrawal, and at the same time the recovery of the dead.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.109.2",
+      "label": "Ενότητα 3.109.2",
+      "source_grc_sha256": "b48d25901d89787c753d8109769415360cff86bf19facd40af71f923d2b36e5b",
+      "modern_greek_source_pass": 192,
+      "english": "They handed over the dead, erected a trophy themselves and recovered their own dead, numbering about three hundred. They did not publicly agree to allow the entire army to withdraw, but Demosthenes and his fellow Acarnanian generals secretly agreed that the Mantineans, Menedaeus, the other Peloponnesian commanders and the most distinguished men among them could depart quickly. Demosthenes wished to strip the Ambraciots and the body of foreign mercenaries of their support, and especially to discredit the Lacedaemonians and Peloponnesians among the Greeks of the region by showing that they had betrayed their allies in order to put their own interests first.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.109.3",
+      "label": "Ενότητα 3.109.3",
+      "source_grc_sha256": "838e479b929e7c565035d917c24200effe423b168689729509b9a828e9e1deb0",
+      "modern_greek_source_pass": 192,
+      "english": "The Peloponnesians recovered their dead and buried them as quickly as circumstances allowed, while those who had been granted permission to withdraw secretly planned their departure.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.110.1",
+      "label": "Ενότητα 3.110.1",
+      "source_grc_sha256": "bbaa34892b27eea1a253edeb11f159dbd70177eec11795f54c3eab38620fdfb7",
+      "modern_greek_source_pass": 192,
+      "english": "Meanwhile Demosthenes and the Acarnanians received word that the Ambraciots from the city were coming to their assistance in full force through Amphilochian territory in accordance with the original message from Olpae, intending to join their comrades there and knowing nothing of what had occurred.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.110.2",
+      "label": "Ενότητα 3.110.2",
+      "source_grc_sha256": "484059063b2991b3e50a9468c9940a9598ab7c6da13f75f9778feb524c23cad6",
+      "modern_greek_source_pass": 192,
+      "english": "He immediately sent part of his army to prepare ambushes along the roads and occupy the strong positions beforehand, while at the same time preparing to advance against them with the rest of his army.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.111.1",
+      "label": "Ενότητα 3.111.1",
+      "source_grc_sha256": "277f191f201bd9ffff3276e2a1df1d2c3222d81b76e3e1251f2473f00507442c",
+      "modern_greek_source_pass": 192,
+      "english": "Meanwhile the Mantineans and those with whom the truce had been made went out on the pretext of gathering vegetables and brushwood, slipping away in small groups while collecting what they had ostensibly gone out to obtain. Once they had proceeded some distance from Olpae, they withdrew more rapidly.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.111.2",
+      "label": "Ενότητα 3.111.2",
+      "source_grc_sha256": "04a132675cc8e05042b69cc1568483789fb787da3b6ee69b056e56293676942a",
+      "modern_greek_source_pass": 192,
+      "english": "The Ambraciots and the others who had come out together in this manner, when they realised that the former were departing, set off themselves and ran, wishing to catch up with them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.111.3",
+      "label": "Ενότητα 3.111.3",
+      "source_grc_sha256": "1f3bc27bd63661a437dc8cc347494a8710c952fc681e462315beec2b44e82908",
+      "modern_greek_source_pass": 192,
+      "english": "At first the Acarnanians thought that all alike were departing without a truce and pursued the Peloponnesians as well. One of them even threw a javelin at some of their generals who tried to restrain them and said that a truce had been concluded, believing that they were being betrayed. Afterwards, however, they let the Mantineans and Peloponnesians go and killed the Ambraciots.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.111.4",
+      "label": "Ενότητα 3.111.4",
+      "source_grc_sha256": "6676af63d176095f8f86024b9a6810c85d1a17b23a8f374cf6fbe10c19a979d0",
+      "modern_greek_source_pass": 192,
+      "english": "There was much contention and uncertainty as to whether a man was an Ambraciot or a Peloponnesian. They killed about two hundred of them; the rest escaped into neighbouring Agrais, where Salynthius, king of the Agraeans, who was friendly to them, received them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.1",
+      "label": "Ενότητα 3.112.1",
+      "source_grc_sha256": "f91c10c83c59311c1aa3245dfa73df6534d3f5e7c302bb8ab3bc966fd7e74557",
+      "modern_greek_source_pass": 192,
+      "english": "The Ambraciots from the city arrived at Idomene. Idomene consists of two high hills. After nightfall the troops sent on ahead by Demosthenes from his camp occupied the higher one beforehand without being noticed and spent the night there; the Ambraciots happened to have gone up the lower one first.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.2",
+      "label": "Ενότητα 3.112.2",
+      "source_grc_sha256": "1f90f3a728bfa0f5e70f0c11f8e3fcbde5ef6b6c0fb54b0c4226f90a06209b16",
+      "modern_greek_source_pass": 192,
+      "english": "After supper Demosthenes and the rest of the army set out immediately after evening fell, he himself leading half of the force along the route of entry, and the other half proceeding through the Amphilochian mountains.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.3",
+      "label": "Ενότητα 3.112.3",
+      "source_grc_sha256": "f1f57c80f217122f1de4d67179d0ad5940ac4608c3b7d014605f577ba3368027",
+      "modern_greek_source_pass": 192,
+      "english": "At dawn he fell upon the Ambraciots while they were still in their beds and had no prior knowledge of what had happened, but supposed much rather that the approaching men were their own comrades.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.4",
+      "label": "Ενότητα 3.112.4",
+      "source_grc_sha256": "ef97e9da9ec910a65ee2b0865c210d15c4cdcd7ae59f48c68218b184aaa64a93",
+      "modern_greek_source_pass": 192,
+      "english": "For Demosthenes had deliberately stationed the Messenians in front and ordered them to address the sentries in the Doric dialect, so as to gain their confidence, while the darkness still prevented them from being clearly seen.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.5",
+      "label": "Ενότητα 3.112.5",
+      "source_grc_sha256": "e1d93c288afaa27afbf638aa4ec8f1e82e4c3be84bbc62e564454c7afca30349",
+      "modern_greek_source_pass": 192,
+      "english": "When the attack fell upon their army, they were routed. Most were killed there, while the survivors took to flight through the mountains.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.6",
+      "label": "Ενότητα 3.112.6",
+      "source_grc_sha256": "ca5995a8bf4c04199d3fe2d36c9e279ca5119d6909374c944f97d0f63bdcbe83",
+      "modern_greek_source_pass": 192,
+      "english": "The roads had already been occupied, and the Amphilochians, who knew their own country, were lightly armed in contrast to the hoplites; the Ambraciots were unfamiliar with the terrain and did not know which way to turn. Falling into ravines and the ambushes laid beforehand, they were killed.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.7",
+      "label": "Ενότητα 3.112.7",
+      "source_grc_sha256": "9df353d0dd67233698c8fc7f780cce4e7431a72e44104aa728607cf6ff1aa8d3",
+      "modern_greek_source_pass": 192,
+      "english": "Resorting to every possible means of escape, some made for the sea, which was not far away. When they saw the Athenian ships sailing along the coast, as chance brought them there during the action, they swam towards them, thinking in their immediate terror that it would be better, if they must perish, to perish at the hands of those aboard the ships than at the hands of the Amphilochians, whom they regarded as barbarians and their bitterest enemies.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.112.8",
+      "label": "Ενότητα 3.112.8",
+      "source_grc_sha256": "9920f54a2d2f688925b53cac94dc425b175be69d62d6b34ce3fdb654c9d1f622",
+      "modern_greek_source_pass": 192,
+      "english": "After suffering in this manner, only a few of the many Ambraciots escaped to their city. The Acarnanians stripped the dead of their arms, erected trophies and withdrew to Argos.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.1",
+      "label": "Ενότητα 3.113.1",
+      "source_grc_sha256": "1d4580d1c29e0f5814bf16989a47d68abd09c8e9384ec96f81999b53eb35a402",
+      "modern_greek_source_pass": 192,
+      "english": "On the following day a herald came to them from the Ambraciots who had escaped from Olpae to the Agraeans, to request the recovery of those killed after the first battle, when they had gone out without a truce together with the Mantineans and those who had been granted one.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.2",
+      "label": "Ενότητα 3.113.2",
+      "source_grc_sha256": "70563ba8bb036f9b53ecd285cc8ed8832c26ce45e6233a926193e255e2932da0",
+      "modern_greek_source_pass": 192,
+      "english": "Seeing the arms of the Ambraciots from the city, the herald was astonished at their quantity. He knew nothing of the disaster and thought the arms belonged to the men who had been with him.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.3",
+      "label": "Ενότητα 3.113.3",
+      "source_grc_sha256": "9a820c460d8af9d3cb27e70d8b088d7141d37aeabf2f02ba0d134ece833445ed",
+      "modern_greek_source_pass": 192,
+      "english": "Someone asked him why he was astonished and how many of his men had died, supposing in turn that the herald came from those at Idomene. He replied that there were about two hundred. The questioner interrupted: ‘But the arms you see here are not the arms of that number,",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.4",
+      "label": "Ενότητα 3.113.4",
+      "source_grc_sha256": "b03b6857eb6e635af916fce6146c5c5da4e95e66bb0378a570284767981058d5",
+      "modern_greek_source_pass": 192,
+      "english": "but of more than a thousand.’ The herald answered, ‘Then they do not belong to those who fought with us.’ The other replied, ‘They do, if you fought at Idomene yesterday.’ ‘But we fought no one yesterday; we fought the day before, during the withdrawal.’ ‘Yet yesterday we certainly fought these men, who had come from the city of the Ambraciots to give assistance.’",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.5",
+      "label": "Ενότητα 3.113.5",
+      "source_grc_sha256": "763c1fff6075ea5307ae19e96c496b08ec77a1fea1cf1d03786fddd48fc52c85",
+      "modern_greek_source_pass": 192,
+      "english": "When the herald heard this and realised that the relieving force from the city had been destroyed, he uttered a groan and, overwhelmed by the magnitude of the present calamities, went away immediately without accomplishing his mission and no longer asked for the dead.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.113.6",
+      "label": "Ενότητα 3.113.6",
+      "source_grc_sha256": "e76abbf7ad4944cada1d402b1f65720f73fb696b4105abf9399f94378a09564c",
+      "modern_greek_source_pass": 192,
+      "english": "For this was the greatest calamity that befell a single Greek city in an equal number of days during this war. I have not recorded the number of the dead, because the number said to have perished is incredible in relation to the size of the city. I know, however, that if the Acarnanians and Amphilochians had followed the advice of the Athenians and Demosthenes and resolved to take Ambracia, they would have captured it at the first assault. But they feared that, if the Athenians possessed it, they would prove more troublesome neighbours.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.114.1",
+      "label": "Ενότητα 3.114.1",
+      "source_grc_sha256": "377da2a9af0ea69f7ccad01deb2f815975a7b963fd0bcec4f09fb12d9a179221",
+      "modern_greek_source_pass": 192,
+      "english": "Afterwards they allotted a third of the spoils to the Athenians and distributed the remainder among their cities. The Athenian share was captured at sea, but the three hundred suits of armour now dedicated in the sanctuaries of Attica were specially awarded to Demosthenes, who sailed home with them. After the disaster in Aetolia, this achievement also made his return less hazardous.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.114.2",
+      "label": "Ενότητα 3.114.2",
+      "source_grc_sha256": "3290e9c48791ee55bd48e205460adf1f0d6b93dfab035306ba0e81a99c9a25d9",
+      "modern_greek_source_pass": 192,
+      "english": "The Athenians aboard the twenty ships also departed for Naupactus. After the Athenians and Demosthenes had gone, the Acarnanians and Amphilochians concluded a truce allowing the Ambraciots and Peloponnesians who had fled to Salynthius and the Agraeans to depart from Oeniadae, to which they had moved from Salynthius' territory.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.114.3",
+      "label": "Ενότητα 3.114.3",
+      "source_grc_sha256": "857943e0865c5e54af151fde38b7fb62def9a34eeb9ceceb8e819852b5065d97",
+      "modern_greek_source_pass": 192,
+      "english": "For the future the Acarnanians and Amphilochians concluded a treaty and alliance with the Ambraciots for a hundred years, on condition that the Ambraciots should not campaign with the Acarnanians against the Peloponnesians, nor the Acarnanians with the Ambraciots against the Athenians, but that they should assist in defending each other's territory; that the Ambraciots should restore whatever places or hostages belonging to the Amphilochians they held; and that they should not go to the assistance of Anactorium, which was hostile to the Acarnanians.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.114.4",
+      "label": "Ενότητα 3.114.4",
+      "source_grc_sha256": "9ccbdfd67ed531a0138dea8dc3394f85ea3d0c823dda125d2c729e65c9503090",
+      "modern_greek_source_pass": 192,
+      "english": "Having agreed upon these terms, they ended the war. After this the Corinthians sent a garrison of their own to Ambracia, about three hundred hoplites under Xenocleidas son of Euthycles. These arrived after making their way with difficulty through the mainland. Such was the course of events at Ambracia.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.1",
+      "label": "Ενότητα 3.115.1",
+      "source_grc_sha256": "28343d3901f44a93a40bfd31de39d973bd22d780cb00fbcd0c7889f65a0c93d9",
+      "modern_greek_source_pass": 192,
+      "english": "In the same winter the Athenians in Sicily made a landing from their ships in the territory of Himera, in conjunction with the Sicels who had invaded its outlying districts from the interior, and sailed against the Islands of Aeolus.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.2",
+      "label": "Ενότητα 3.115.2",
+      "source_grc_sha256": "57dbfca64a47a8dc0d7ec873f19b7c2319547ea039b0644466fbf3066c199ed8",
+      "modern_greek_source_pass": 192,
+      "english": "On returning to Rhegium, they found that Pythodorus son of Isolochus, an Athenian general, had arrived to succeed Laches in command of the ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.3",
+      "label": "Ενότητα 3.115.3",
+      "source_grc_sha256": "a93d8fec2ab9ab512048092f38fbcdeba48d9bf61e959ff39e80bc32b839c9db",
+      "modern_greek_source_pass": 192,
+      "english": "For the allies in Sicily had sailed to Athens and persuaded the Athenians to assist them with more ships. The Syracusans controlled their territory on land, and, being held off at sea by only a few ships, were preparing and assembling a fleet, determined not to let matters remain as they were.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.4",
+      "label": "Ενότητα 3.115.4",
+      "source_grc_sha256": "cf72a1d25d1f058260bdd58c676f61909356f9e69ad31a302e77b6556592d6de",
+      "modern_greek_source_pass": 192,
+      "english": "The Athenians were manning forty ships with the intention of sending them to their allies, thinking both that the war there would thus be ended more quickly and that they would obtain practice for their navy.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.5",
+      "label": "Ενότητα 3.115.5",
+      "source_grc_sha256": "ce349aa49cec2fcbc59860bcc8218265db08d65b99f97f4e2b6e3238d3cc7ef6",
+      "modern_greek_source_pass": 192,
+      "english": "They accordingly sent one of the generals, Pythodorus, with a few ships, intending to send Sophocles son of Sostratides and Eurymedon son of Thucles with the larger number of ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.115.6",
+      "label": "Ενότητα 3.115.6",
+      "source_grc_sha256": "9d46569f43af2abcdb22736636f5c159ead9eb8c454cea235c913fd86b304511",
+      "modern_greek_source_pass": 192,
+      "english": "Pythodorus, now in command of the ships formerly under Laches, sailed at the end of the winter against the Locrian fortress that Laches had previously captured. Defeated in battle by the Locrians, he withdrew.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.116.1",
+      "label": "Ενότητα 3.116.1",
+      "source_grc_sha256": "e265a7032f0155b3f5eecf4a21c920bf3d6b366b9b0dc0c1f9333c747d2bd260",
+      "modern_greek_source_pass": 192,
+      "english": "About the beginning of that very spring a stream of fire flowed from Mount Etna, as it had on an earlier occasion, and destroyed some of the land of the Catanaeans, who live below Etna, the greatest mountain in Sicily.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.116.2",
+      "label": "Ενότητα 3.116.2",
+      "source_grc_sha256": "ddeaaa94a65dcff959f641ccda916bb1ea207afa88c8882e3b6be6c4247d2558",
+      "modern_greek_source_pass": 192,
+      "english": "This eruption is said to have occurred in the fiftieth year after the previous flow, and the flow is said to have occurred three times in all since Sicily has been inhabited by Greeks.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.116.3",
+      "label": "Ενότητα 3.116.3",
+      "source_grc_sha256": "847576da97d0703c548e80263dda13302519b605fb9eb86ac631d6b5268955a0",
+      "modern_greek_source_pass": 192,
+      "english": "These were the events of that winter, and the sixth year of this war which Thucydides recorded came to an end.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
