@@ -1,0 +1,987 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P184.json",
+      "git_blob": "1c4405d7f63a41df3c6bf4eae3821ce9de5725dc"
+    },
+    {
+      "path": "data/translation-deltas/P185.json",
+      "git_blob": "8c868f1285f8f39cf412792abefa08eab8fd4d0e"
+    },
+    {
+      "path": "data/translation-deltas/P186.json",
+      "git_blob": "4b8255e25f8fb25de98f8ee04e1afe9dcd27c3a4"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN009-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "2.87.1–2.89.11",
+      "note": "Complete opposing naval speeches; verify rhetorical and nautical terminology against GRC."
+    },
+    {
+      "ref": "2.96.1, 2.102.4",
+      "note": "Square-bracketed supplements preserved; review geographical names and textual apparatus."
+    },
+    {
+      "ref": "2.103.2",
+      "note": "Book II reaches its final section; new English draft coverage 463/463, not yet directly reviewed against ancient Greek."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "2.81.4",
+      "label": "Ενότητα 2.81.4",
+      "source_grc_sha256": "aeadbda9b2f70b4578e67238fa0b65e8549e23b37abad931e1e1a3a01e276cbb",
+      "modern_greek_source_pass": 184,
+      "english": "The Greeks advanced in good order and with precautions until they encamped in a suitable place. The Chaonians, however, confident in their strength and considered the most warlike of the peoples of that mainland, did not stop to encamp. They pressed impetuously forward with the other non-Greeks, believing that they would take the city at the first assault and that the achievement would be theirs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.5",
+      "label": "Ενότητα 2.81.5",
+      "source_grc_sha256": "8c2fe3840a628cc569cfeee008a4cde0a0a5b950619e41509a7134b4d0b6334b",
+      "modern_greek_source_pass": 184,
+      "english": "The Stratians perceived them while they were still approaching and judged that, if they defeated them while they were separated, the Greeks would no longer advance against them with the same determination. They therefore laid ambushes around the city and, when their opponents drew near, struck them by coming out from the city to meet them and rushing upon them from the ambushes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.6",
+      "label": "Ενότητα 2.81.6",
+      "source_grc_sha256": "e315769db7d2fba1aba27bfd1f0d07e46243f8319a14845999ba552a34deca51",
+      "modern_greek_source_pass": 184,
+      "english": "Panic seized them, and many Chaonians were killed. When the other non-Greeks saw them retreating, they no longer held their positions and took to flight.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.7",
+      "label": "Ενότητα 2.81.7",
+      "source_grc_sha256": "01027c1f59208c02f40bfe28e4662399a5aa4fe9e0eec5a3a29c0925f35e8163",
+      "modern_greek_source_pass": 184,
+      "english": "Neither of the two Greek bodies perceived the battle. The Chaonians and their companions had advanced far ahead, and the Greeks supposed they were hurrying to secure a site for their camp.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.8",
+      "label": "Ενότητα 2.81.8",
+      "source_grc_sha256": "f4402d7d5d211bb48d2b3c9800114987d6b9b8c937882e7cf3352e1e1e5998eb",
+      "modern_greek_source_pass": 184,
+      "english": "When the non-Greeks fell in with them in their flight, they received them into their ranks, united their divisions and remained there for the rest of the day. The Stratians did not engage them at close quarters, because the other Acarnanians had not yet arrived to assist them, but harassed them from a distance with slings and placed them in difficulties. They could not even move without their arms. The Acarnanians are considered the most skilful in the use of the sling.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.82.1",
+      "label": "Ενότητα 2.82.1",
+      "source_grc_sha256": "fe78cea95e8268941c283e45d2d2c858271660d9d55bd24bfd46e09df6b25490",
+      "modern_greek_source_pass": 184,
+      "english": "When night fell, Cnemus withdrew quickly with his army to the river Anapus, eighty stadia from Stratus. On the following day he recovered his dead under a truce. As the Oeniadae came to meet them out of friendship, he withdrew to their city before the Stratians' reinforcements arrived. From there all returned to their own countries. The Stratians erected a trophy for their battle with the non-Greeks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.83.1",
+      "label": "Ενότητα 2.83.1",
+      "source_grc_sha256": "9e1e82d5fb4a4cceeadc7e528b97e7fa2c00263a9a1d1eabe81648e22cd6edc7",
+      "modern_greek_source_pass": 184,
+      "english": "The fleet from Corinth and the other allies of the Crisaean Gulf was to join Cnemus in order to prevent the Acarnanians of the coastal districts from going inland to give assistance. It did not arrive, however. About the same time as the battle at Stratus, it was compelled to engage Phormio and the twenty Athenian ships guarding Naupactus in a naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.83.2",
+      "label": "Ενότητα 2.83.2",
+      "source_grc_sha256": "230ab911f96fbe4c868793acaf5b36509e39aef6483561123f50ef35fd3ddea3",
+      "modern_greek_source_pass": 184,
+      "english": "Phormio watched their passage along the coast, waiting for them to emerge from the gulf, because he wished to engage them in open water.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.83.3",
+      "label": "Ενότητα 2.83.3",
+      "source_grc_sha256": "8edb762bc2f23ec16bebd7d49639a8cce3e6128c87382667ca1704a3a0a48062",
+      "modern_greek_source_pass": 184,
+      "english": "The Corinthians and their allies were sailing to Acarnania equipped more for a land expedition than for a naval battle. They did not believe that the Athenians would dare to oppose their forty-seven ships with twenty. Yet as they sailed close to the coast, they saw the Athenians moving parallel to them on the opposite side. When they began crossing from Patrae in Achaea to the opposite mainland in the direction of Acarnania, they saw them approaching from Chalcis and the river Evenus. Their departure by night had not escaped notice. Thus they were compelled to fight at sea in the middle of the strait.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.83.4",
+      "label": "Ενότητα 2.83.4",
+      "source_grc_sha256": "ab7961267c0dcf10bd5a81d0d6d176dfb4e5ce7b626b27c273dcde92171517ea",
+      "modern_greek_source_pass": 184,
+      "english": "Each city that had equipped ships had its own commanders. The Corinthians were commanded by Machaon, Isocrates and Agatharchidas.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.83.5",
+      "label": "Ενότητα 2.83.5",
+      "source_grc_sha256": "c0fb5926d22c44aaa48a066d0bb83f742ea2edcb7b425acb67fe7131226d5d31",
+      "modern_greek_source_pass": 184,
+      "english": "The Peloponnesians arranged their ships in as large a circle as possible, with their bows outwards and sterns inwards, so that no passage was left between them. Within the circle they placed the small vessels accompanying them and their five most manoeuvrable ships, so that these could come out and quickly reach any point at which their opponents attempted an attack.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.84.1",
+      "label": "Ενότητα 2.84.1",
+      "source_grc_sha256": "ab52170650481b124321524496ec7a8e6833af24fdd7a7849b268dd2ccc75bc2",
+      "modern_greek_source_pass": 184,
+      "english": "The Athenians, sailing in single file, circled around them and crowded them into an ever narrower space. They continually passed close by, giving the impression that they would ram them at any moment. Phormio, however, had instructed them not to attack until he himself gave the signal.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.84.2",
+      "label": "Ενότητα 2.84.2",
+      "source_grc_sha256": "88438398a2f5462f123f754d207e9ce757134a1be2752a89bcbf13fae820c3af",
+      "modern_greek_source_pass": 184,
+      "english": "He expected that their formation would not hold like an infantry formation on land. The ships would collide with one another, and the small vessels would cause confusion. If the wind that usually blew out of the gulf at dawn should rise, they would not remain in order for a moment. It was this wind that he awaited while sailing round them. He reckoned that, with his manoeuvrable ships, he could choose the moment of attack and that this would be the most favourable moment.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.84.3",
+      "label": "Ενότητα 2.84.3",
+      "source_grc_sha256": "063f0d101e1eee458da6445a1a8af34759b9d4af5302fe00e9ae6f4e4d9bd107",
+      "modern_greek_source_pass": 184,
+      "english": "When the wind blew out of the gulf, the Peloponnesian ships were already crowded together and were thrown into confusion by the wind and the small vessels colliding with them. One ship struck another, and the crews pushed them apart with poles. Amid the shouting, efforts to avoid collisions and mutual abuse, they could hear neither orders nor the calls of the rowing masters. In their inexperience they could not lift their oars clear of the water in the swell, and consequently the ships did not respond to the handling of the helmsmen. Phormio then gave the signal. The Athenians attacked, first sank one of the commanders' ships and then destroyed such others as they could approach. In the confusion none of their opponents turned to resist. They fled towards Patrae and Dyme in Achaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.84.4",
+      "label": "Ενότητα 2.84.4",
+      "source_grc_sha256": "bad7bf41aee6429bb8afc0ae9e067af1d052296999a8ce9e152eebff7f1d0325",
+      "modern_greek_source_pass": 184,
+      "english": "The Athenians pursued them, captured twelve ships and picked up most of their crews. They then sailed for Molycreium, erected a trophy at Rhium, dedicated a ship to Poseidon and returned to Naupactus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.84.5",
+      "label": "Ενότητα 2.84.5",
+      "source_grc_sha256": "4c3dfdbc583a402bafadd5f963b755addd8f881970feae9043b8a0f542e68720",
+      "modern_greek_source_pass": 184,
+      "english": "The Peloponnesians immediately sailed with their remaining ships from Dyme and Patrae to Cyllene, the port of the Eleans. After the battle at Stratus, Cnemus and the ships that were to join the Peloponnesian fleet also arrived at Cyllene from Leucas.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.1",
+      "label": "Ενότητα 2.85.1",
+      "source_grc_sha256": "7cdc3bd638a3c7b238c11a7a4576333d94092f14d8981019591366b23a7133d4",
+      "modern_greek_source_pass": 184,
+      "english": "The Lacedaemonians sent Timocrates, Brasidas and Lycophron to Cnemus as advisers for the fleet. They instructed them to prepare better for a fresh naval engagement and not allow a few ships to exclude them from the sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.2",
+      "label": "Ενότητα 2.85.2",
+      "source_grc_sha256": "55265507bba521b5b2022d1d8bdbc909f11f81e5e3b329b725770ff31b91ec61",
+      "modern_greek_source_pass": 184,
+      "english": "The outcome seemed wholly unexpected to them, especially since this was their first trial in a naval battle. They did not believe their fleet to be so inferior and attributed the defeat to some want of courage, without weighing the long experience of the Athenians against their own limited practice. They therefore sent the advisers in anger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.3",
+      "label": "Ενότητα 2.85.3",
+      "source_grc_sha256": "5556d63acd3b74baa4275571aef58f1cbfd5587ee5b8223ac25bfdabb0f2d038",
+      "modern_greek_source_pass": 184,
+      "english": "On arriving, the advisers together with Cnemus sent instructions to the cities to provide additional ships and prepared those they already had for a naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.4",
+      "label": "Ενότητα 2.85.4",
+      "source_grc_sha256": "a84d3efaaa82da1581b99652244ff1eb2860850d86199e9cf0cbc16457c9a0a5",
+      "modern_greek_source_pass": 184,
+      "english": "Phormio also sent men to Athens to report the preparations of his opponents and give an account of his naval victory. He requested that they send him as many ships as possible as quickly as they could, since he expected another naval battle every day.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.5",
+      "label": "Ενότητα 2.85.5",
+      "source_grc_sha256": "b07d9ff57be3049f9199c8bdf26c909705828ac56fe2c1be793572c946adb88f",
+      "modern_greek_source_pass": 184,
+      "english": "The Athenians sent him twenty ships, but additionally instructed their commander to go first to Crete. Nicias, a Cretan from Gortyn and their proxenos, persuaded them to sail against Cydonia, saying that he would bring this hostile city over to their side. He urged them to do so as a favour to the Polichnitae, who bordered the Cydonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.85.6",
+      "label": "Ενότητα 2.85.6",
+      "source_grc_sha256": "65cb020569c6716013d8dc5b659c58f1156538ca20a8db75ceb2470984ca8797",
+      "modern_greek_source_pass": 184,
+      "english": "The commander took the ships and went to Crete, where, together with the Polichnitae, he ravaged the territory of the Cydonians. Winds and inability to put to sea detained him there for a considerable time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.1",
+      "label": "Ενότητα 2.86.1",
+      "source_grc_sha256": "53d7913d7ade081155b68e0c7382c21bb155118c6231595ebec0ffce031be146",
+      "modern_greek_source_pass": 184,
+      "english": "Meanwhile, while the Athenians were detained in Crete, the Peloponnesians at Cyllene prepared for a naval battle and sailed to Panormus in Achaea, where the Peloponnesian land army had come to assist them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.2",
+      "label": "Ενότητα 2.86.2",
+      "source_grc_sha256": "f3538243049f17e6ae1c061d96fdb28d4ad4d62ca60aef099c91c3f82ceccc49",
+      "modern_greek_source_pass": 184,
+      "english": "Phormio sailed to the Rhium of Molycreium and anchored off it with the twenty ships that had taken part in the previous naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.3",
+      "label": "Ενότητα 2.86.3",
+      "source_grc_sha256": "87935d03b710283a57df2f17a3a05727d3f5276c236f7efebec51007be696ed5",
+      "modern_greek_source_pass": 184,
+      "english": "This Rhium was friendly to the Athenians. Opposite it lies the other Rhium, in the Peloponnese. They are separated by approximately seven stadia of sea. This is the mouth of the Crisaean Gulf.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.4",
+      "label": "Ενότητα 2.86.4",
+      "source_grc_sha256": "ec6aef129dc5b92697b7eef00c62efba82e7fb11e06a76ef131eae625e63f269",
+      "modern_greek_source_pass": 184,
+      "english": "When the Peloponnesians saw the Athenians, they too anchored, with seventy-seven ships, at the Rhium of Achaea near Panormus, where their infantry was stationed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.5",
+      "label": "Ενότητα 2.86.5",
+      "source_grc_sha256": "e5e95c29e5cb25d5dc63549979d453bffee984efe03068430102832a634246d0",
+      "modern_greek_source_pass": 184,
+      "english": "For six or seven days they remained anchored opposite one another, practising and making preparations for the naval battle. The Peloponnesians had resolved not to venture beyond the two Rhia into open water, fearing they might suffer what they had on the first occasion. The Athenians had resolved not to enter the narrows, since they considered that the confined space favoured their opponents.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.86.6",
+      "label": "Ενότητα 2.86.6",
+      "source_grc_sha256": "61fb2c12e837018ad3bc6a6bae8c7d30a2e59ec1b83de9832437c9fedf36b778",
+      "modern_greek_source_pass": 184,
+      "english": "Cnemus, Brasidas and the other Peloponnesian generals wished the naval battle to take place quickly, before reinforcements arrived from Athens. They first assembled their men and, seeing that most were afraid and hesitant after their previous defeat, encouraged them in the following words.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.1",
+      "label": "Ενότητα 2.87.1",
+      "source_grc_sha256": "22f756f595530c885db541259092930594cd4b3eac640a6d117e5d007a5cf42f",
+      "modern_greek_source_pass": 184,
+      "english": "Peloponnesians, if any of you fears the impending naval battle because of the one that has taken place, the previous engagement gives him no sound reason for fear.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.2",
+      "label": "Ενότητα 2.87.2",
+      "source_grc_sha256": "d49fa3dff34f46794a4e0ea48b66bb840ad1fb17c1ee952e9d6a38dcb34fff9d",
+      "modern_greek_source_pass": 184,
+      "english": "As you know, our preparations were inadequate and we were sailing more for an expedition than for a naval battle. Fortune also brought us several reverses, and perhaps our inexperience harmed us somewhat, since we were fighting at sea for the first time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.3",
+      "label": "Ενότητα 2.87.3",
+      "source_grc_sha256": "709543e6849d6256facc5d1a9d1aaff8a2f0c66efdece86ffd6e682ea97ebf78",
+      "modern_greek_source_pass": 184,
+      "english": "The defeat, then, was not due to cowardice on our part. It is not right to allow the outcome of the disaster to destroy our courage, since we were not defeated by the manifest superiority of the enemy and can advance reasons that explain our defeat. Fortune may bring failures upon men, but they themselves can always remain truly courageous in spirit. So long as courage exists, inexperience is no valid excuse for cowardice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.4",
+      "label": "Ενότητα 2.87.4",
+      "source_grc_sha256": "118c11c8cefa1ecbd185c74b0a5c8cc8768cf182efab29cb95589ce11b4b3252",
+      "modern_greek_source_pass": 184,
+      "english": "Your inexperience does not render you inferior to the extent that your boldness renders you superior. By the skill you fear so much, they will remember amid danger how to apply what they have learned, provided they have courage. Without courage no skill can withstand danger. Fear drives from the mind what one knows, and skill without resolution is of no avail.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.5",
+      "label": "Ενότητα 2.87.5",
+      "source_grc_sha256": "060c190a9a65451d722449339b4572a5bf0f04d36165ad080de117dd1ac3f0b9",
+      "modern_greek_source_pass": 184,
+      "english": "Oppose their greater experience with your greater boldness. And if the defeat alarms you, remember that on that occasion you were unprepared.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.6",
+      "label": "Ενότητα 2.87.6",
+      "source_grc_sha256": "8968c53d6327edbcfef69dcf50d4d2d951aa6c01047a399a48db7c10974dace4",
+      "modern_greek_source_pass": 184,
+      "english": "You have a further advantage. You possess more ships and will fight near a friendly shore where hoplites are stationed. Victory generally belongs to those who are more numerous and better prepared.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.7",
+      "label": "Ενότητα 2.87.7",
+      "source_grc_sha256": "58c42e8a2ac6d063318cc76b2ef2c2546d17d6fa214784b229044fb3953acbb9",
+      "modern_greek_source_pass": 184,
+      "english": "From no point of view, therefore, do we see a sound reason for failure. And the mistakes we made before will now serve us as a lesson.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.8",
+      "label": "Ενότητα 2.87.8",
+      "source_grc_sha256": "9ce20a04f708241446f5d29d0c3d0ea2e3978b00ef42c64b7b6a67d407bdbff8",
+      "modern_greek_source_pass": 184,
+      "english": "Take courage, then, helmsmen and sailors, and obey the orders concerning each of you, remaining at the station assigned to you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.87.9",
+      "label": "Ενότητα 2.87.9",
+      "source_grc_sha256": "222615b853f970e7b19d93b84cea9ffadc677d80f6eba6257f82183545f60bb2",
+      "modern_greek_source_pass": 184,
+      "english": "We shall prepare the undertaking at least as well as your previous commanders and give no one an excuse for cowardice. If anyone nevertheless chooses to act in that way, he will be punished as he deserves, and the courageous will be honoured with the rewards their bravery merits.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.88.1",
+      "label": "Ενότητα 2.88.1",
+      "source_grc_sha256": "f5f48914ccbe9c80fac3a6ec9614712876c45d9720fab7556294538928516b26",
+      "modern_greek_source_pass": 184,
+      "english": "Thus their commanders encouraged the Peloponnesians. Phormio, himself concerned by the agitation of his men, had perceived that they were gathering in groups and were afraid of the number of enemy ships. He therefore wished to assemble them, give them courage and advise them concerning the occasion.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.88.2",
+      "label": "Ενότητα 2.88.2",
+      "source_grc_sha256": "fc1c618effb82c429fe9ec9d70eb0959fb15494de84d372d0c38959eba89d46c",
+      "modern_greek_source_pass": 184,
+      "english": "He had long been preparing them by telling them constantly that no enemy fleet was so large that they would not confront it if it attacked them. His men had long been persuaded that, as Athenians, they must not retreat, however many Peloponnesian ships faced them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.88.3",
+      "label": "Ενότητα 2.88.3",
+      "source_grc_sha256": "1ccecd96a1f17fa83df07a9fd3ac273d1e5ee16bbf59d393f7fe692aab1bf980",
+      "modern_greek_source_pass": 184,
+      "english": "But now he saw that they were losing heart at the sight of the opposing fleet and wished to remind them why they should have courage. He therefore assembled the Athenians and addressed them as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.1",
+      "label": "Ενότητα 2.89.1",
+      "source_grc_sha256": "6d1ab014ed848ca74ad3408e7b7ae9f54baf690d276fe01ae1dff01b98cbafd3",
+      "modern_greek_source_pass": 184,
+      "english": "Soldiers, I see you are afraid of the number of your opponents, and for this reason I have assembled you. I judge that you ought not to be alarmed by something that does not constitute a real danger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.2",
+      "label": "Ενότητα 2.89.2",
+      "source_grc_sha256": "a2580ac8e7d84fefd7c21ec095f4adb48bc95602b6f80e7f1cbedeaf1130caad",
+      "modern_greek_source_pass": 184,
+      "english": "First of all, because they have already been defeated and do not themselves consider that they equal us in naval skill, they have prepared this multitude of ships instead of confronting us with equal forces. Secondly, the confidence with which they chiefly come against us, namely that it befits them to be courageous, springs from their experience in infantry warfare, in which they generally succeed. They suppose that the same will happen with their fleet.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.3",
+      "label": "Ενότητα 2.89.3",
+      "source_grc_sha256": "7c1e90a7688b4e8fbef67cc51d11faa7dbe863c0b9a1f27826401d6a7a548869",
+      "modern_greek_source_pass": 184,
+      "english": "If, however, they justifiably possess the advantage on land, we shall now justifiably possess it at sea. In courage they do not surpass us at all. Each side takes greater courage in the field in which it has greater experience.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.4",
+      "label": "Ενότητα 2.89.4",
+      "source_grc_sha256": "61863fafd400f6d4825a74729090bedc6be44f58d004114a877a36665ac33722",
+      "modern_greek_source_pass": 184,
+      "english": "The Lacedaemonians who command them lead most of them into danger against their will, for the sake of their own reputation. Otherwise, after so great a defeat, they would never attempt another naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.5",
+      "label": "Ενότητα 2.89.5",
+      "source_grc_sha256": "61cdddf1e5d6f91c8e7b4d262f7473abafb541596ff712835b71289425f44528",
+      "modern_greek_source_pass": 184,
+      "english": "Do not, therefore, fear their boldness. They fear you far more, and with sounder reasons, because you have already defeated them and because they believe that you would not confront them with so great a disparity in numbers unless you expected to achieve something considerable despite your numerical inferiority.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.6",
+      "label": "Ενότητα 2.89.6",
+      "source_grc_sha256": "3046c02e06cf8cd73b2aa3e1031bbc80ee0d6901d3d51564f0d7a1743cc31fdd",
+      "modern_greek_source_pass": 184,
+      "english": "Those who are superior in numbers, as they are, attack relying upon their strength rather than their judgement. But those who are greatly inferior and nevertheless dare to resist without being compelled by anyone must have some serious reason for confidence in their decision. This is what our opponents reflect upon, and they fear us more on account of the unexpected nature of our conduct than on account of the strength that might be expected from our preparations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.7",
+      "label": "Ενότητα 2.89.7",
+      "source_grc_sha256": "24b0dd9fbd6d108f31e99262204dd078d0bbf6256c44ee435d3d0a8b713964cb",
+      "modern_greek_source_pass": 184,
+      "english": "Many armies have already been defeated by smaller forces through inexperience, and some through want of boldness. We now possess neither of these disadvantages.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.8",
+      "label": "Ενότητα 2.89.8",
+      "source_grc_sha256": "78063d2032c1043232242c57e215acce127dbad6e2973a83c8fe5c0045e14152",
+      "modern_greek_source_pass": 184,
+      "english": "So far as it depends upon me, I shall neither enter the gulf nor fight a naval battle within it. I see that confined waters do not favour a few ships with experienced crews and greater manoeuvrability when opposed to many ships with inexperienced crews. Without seeing an opponent from afar, one cannot approach him properly to ram him or withdraw at the right moment if hard pressed. There is room neither for breaking through the enemy line nor for turning back upon it, manoeuvres that the more agile ships can execute. A naval battle would necessarily become like a battle on land, in which the greater number of ships prevails.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.9",
+      "label": "Ενότητα 2.89.9",
+      "source_grc_sha256": "96917cfae08c75c7bfa7f9495f81acae87dbdda15536c54703d502ba5c483107",
+      "modern_greek_source_pass": 184,
+      "english": "I shall attend to these matters as far as I can. You remain in good order near the ships and respond promptly to orders, particularly since the attack may soon take place. In the engagement pay the greatest attention to order and silence. This is advantageous in most military operations and especially in a naval battle. Confront them in a manner worthy of your previous achievements.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.10",
+      "label": "Ενότητα 2.89.10",
+      "source_grc_sha256": "a58c12bb4dbc2135b3ae678238f9f768ff4e55ee6e91b17e1e311dde25b44f80",
+      "modern_greek_source_pass": 184,
+      "english": "The stakes are great. Either you will extinguish the hopes of the Peloponnesians for naval power or you will bring nearer to the Athenians what they fear concerning their position at sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.89.11",
+      "label": "Ενότητα 2.89.11",
+      "source_grc_sha256": "7c6ce27b094e7ec351f0c08a7013815ed9e86bb11fe99855958667c50ea52e24",
+      "modern_greek_source_pass": 184,
+      "english": "I remind you again that you have already defeated opponents superior in numbers. After a defeat, men scarcely confront the same dangers with the same spirit.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.1",
+      "label": "Ενότητα 2.90.1",
+      "source_grc_sha256": "5fcfca473e6a499cab833cdc074657ab92b9c9519220a9346ab123a632be823a",
+      "modern_greek_source_pass": 185,
+      "english": "With these words Phormio too encouraged his men. The Peloponnesians, since the Athenians would not sail against them within the gulf and the narrows, wished to draw them there against their will. They accordingly sailed at dawn and, having arranged their ships four abreast, proceeded along their own coast into the gulf, with the right wing leading, just as they had lain at anchor.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.2",
+      "label": "Ενότητα 2.90.2",
+      "source_grc_sha256": "4486997011fa93dcaa0fc372fe0d56e9ac1881eb0bfc23fabaee048c3664c7b0",
+      "modern_greek_source_pass": 185,
+      "english": "On this wing they stationed their twenty most manoeuvrable ships, so that, if Phormio believed they were sailing against Naupactus and moved parallel to them to assist it, the Athenians could not escape their attack by passing outside that wing, but would be surrounded by these ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.3",
+      "label": "Ενότητα 2.90.3",
+      "source_grc_sha256": "4250be22d3cbee74055213b33fcdfd660016db6c77056ac06b190dff9dd2bf5a",
+      "modern_greek_source_pass": 185,
+      "english": "Phormio, as his opponents expected, feared for Naupactus because it was unguarded. When he saw them put to sea, he hurriedly embarked his men and sailed along the coast against his wishes. At the same time the Messenian infantry hurried along beside them to assist.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.4",
+      "label": "Ενότητα 2.90.4",
+      "source_grc_sha256": "dafab4922e79d1fb95d255846337880b379f16a3fe213502f6cb34dcdb38dc44",
+      "modern_greek_source_pass": 185,
+      "english": "The Peloponnesians, seeing the Athenians sailing in single file and already within the gulf close to the shore, which was what they most desired, suddenly turned their ships at a common signal and rushed directly against the Athenians, each at its utmost speed. They hoped to cut off all the Athenian ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.5",
+      "label": "Ενότητα 2.90.5",
+      "source_grc_sha256": "0c34d8b70def0651cb231c6d567200016a50a2d1d6a6cc57eba08886da169c8f",
+      "modern_greek_source_pass": 185,
+      "english": "Eleven of the Athenian ships, however, those in the lead, escaped the wing and the manoeuvre of the Peloponnesians into the open sea. The others, as they attempted to escape, were overtaken by the Peloponnesians, driven towards the shore and disabled. They also killed those Athenians among their crews who did not succeed in swimming ashore.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.90.6",
+      "label": "Ενότητα 2.90.6",
+      "source_grc_sha256": "18f370eee0691c836cf2e6bfc4c4e725fcc20c79757b2f4254ada3d99d2cff3e",
+      "modern_greek_source_pass": 185,
+      "english": "Some of the ships they fastened with ropes and towed away empty. One indeed they had already captured together with its crew. Others were recovered by the Messenians. They hurried to assist, entered the sea with their arms, climbed aboard the ships and fought from their decks until they wrested them from the enemy who were already towing them away.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.91.1",
+      "label": "Ενότητα 2.91.1",
+      "source_grc_sha256": "069572b0820fb61f65878c0855fdac4b985353f554f759787e8176ec4dc88e44",
+      "modern_greek_source_pass": 185,
+      "english": "At this point, then, the Peloponnesians were prevailing and disabling the Athenian ships. The twenty ships of their right wing pursued the eleven Athenian ships that had escaped their manoeuvre into the open sea. All but one of these managed to take refuge at Naupactus and, halting opposite the sanctuary of Apollo with their bows facing the enemy, prepared to defend themselves should their opponents sail against them towards the shore.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.91.2",
+      "label": "Ενότητα 2.91.2",
+      "source_grc_sha256": "eff2e6b6b141b8af7c137f95ca8200c30c1f838febd40d516bc7a94f8bac7894",
+      "modern_greek_source_pass": 185,
+      "english": "The Peloponnesians, arriving later, sang the paean as they sailed, as though they had already won. The single Athenian ship that had not reached Naupactus was pursued by a Leucadian ship far ahead of the others.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.91.3",
+      "label": "Ενότητα 2.91.3",
+      "source_grc_sha256": "64e71ae07b51f060649c29262d505eabe6a41baba79b290bbe58c531956216df",
+      "modern_greek_source_pass": 185,
+      "english": "A merchant vessel happened to be lying at anchor in the open water. The Athenian warship managed to sail round it, rammed the pursuing Leucadian ship amidships and sank it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.91.4",
+      "label": "Ενότητα 2.91.4",
+      "source_grc_sha256": "2335fcff175430a48ed0780038eccbbe4f736d215ff05879e8e77899bedb16c4",
+      "modern_greek_source_pass": 185,
+      "english": "This unexpected and incredible event alarmed the Peloponnesians. At the same time, believing themselves victorious, they had pursued their opponents without order. Some ships checked their advance by lowering their oars to wait for the main body of their fleet, thus giving an advantage to the Athenians, who could counterattack from so near; others ran aground in shallow water because they did not know the locality.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.1",
+      "label": "Ενότητα 2.92.1",
+      "source_grc_sha256": "e530ce781d44ba589ee0d6176574ed8dfb31d05bf842eb69bfec85ecab43e27e",
+      "modern_greek_source_pass": 185,
+      "english": "When the Athenians saw these things happening, they took courage and, at a command, raised the battle cry and charged against them. Their opponents, because of the errors they had already committed and the prevailing confusion, held out for a short time and then fled towards Panormus, from which they had sailed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.2",
+      "label": "Ενότητα 2.92.2",
+      "source_grc_sha256": "3a35ae450f3be14015fb28c7e02d6b8a0d8c00e870ec27a3f308e4abd1c4f00d",
+      "modern_greek_source_pass": 185,
+      "english": "The Athenians pursued them, captured six ships, those nearest to them, and recovered their own ships which the enemy had initially disabled near the shore and fastened with ropes to tow away. Of the enemy's men they killed some and captured others alive.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.3",
+      "label": "Ενότητα 2.92.3",
+      "source_grc_sha256": "8a6327659508f9d8a60cc528dc9ea5550fd5cf24751440dcb57b6f10a23fe577",
+      "modern_greek_source_pass": 185,
+      "english": "Timocrates the Lacedaemonian, who was aboard the Leucadian ship that sank near the merchant vessel, killed himself when his ship was being destroyed, and his body was carried into the harbour of Naupactus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.4",
+      "label": "Ενότητα 2.92.4",
+      "source_grc_sha256": "4c3e67d488e911f728e0c17b8bb41ba36d6e925139e263e8a7ae2effed9d09c5",
+      "modern_greek_source_pass": 185,
+      "english": "The Athenians, having returned, erected a trophy at the point from which they had sailed for their victorious counterattack. They collected the dead and wreckage near their own shore and handed over under a truce the dead and wreckage belonging to their opponents.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.5",
+      "label": "Ενότητα 2.92.5",
+      "source_grc_sha256": "0296fde682408ed356ddcd8737f2f710ad5613ba186e36e934999883f914fda6",
+      "modern_greek_source_pass": 185,
+      "english": "The Peloponnesians erected a trophy too, maintaining that they had won when they first routed the Athenians and disabled their ships near the shore. The ship they had captured they dedicated at the Rhium of Achaea, beside their trophy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.6",
+      "label": "Ενότητα 2.92.6",
+      "source_grc_sha256": "26f03eb196e2ef03b1dfd0cc04088df7de230cd711abecec8b2e56d22e48b167",
+      "modern_greek_source_pass": 185,
+      "english": "After these events, fearing reinforcements from Athens, all except the Leucadians sailed into the Crisaean Gulf during the night and went to Corinth.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.92.7",
+      "label": "Ενότητα 2.92.7",
+      "source_grc_sha256": "6345cddab8ce98c545e4cb95ef9d1702d45c4bcdb0a28d9d634caa91fcd63c73",
+      "modern_greek_source_pass": 185,
+      "english": "The twenty Athenian ships that ought to have joined Phormio before the naval battle arrived at Naupactus from Crete shortly after the departure of the enemy ships. And the summer ended.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.93.1",
+      "label": "Ενότητα 2.93.1",
+      "source_grc_sha256": "89eda2410d20e6969d55c5d4542dea78c756c8cfa37fd1cdea2852c9a6146869",
+      "modern_greek_source_pass": 185,
+      "english": "Before the fleet that had withdrawn towards Corinth and the Crisaean Gulf was disbanded, Cnemus, Brasidas and the other Peloponnesian commanders, at the beginning of winter and at the suggestion of the Megarians, wished to attempt an attack on Piraeus, the harbour of Athens. The harbour was, as was natural owing to the great naval superiority of the Athenians, unguarded and open.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.93.2",
+      "label": "Ενότητα 2.93.2",
+      "source_grc_sha256": "61c9bc4d7d64ff7659cc65df8ab664cd0b3e1ea4ab618991fdc358dca217caea",
+      "modern_greek_source_pass": 185,
+      "english": "They therefore decided that each sailor should take his oar, seat cushion and leather oar strap and march on foot from Corinth towards the sea facing Athens. On reaching Megara quickly, they would launch the forty ships that happened to be in the naval station at Nisaea and sail immediately against Piraeus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.93.3",
+      "label": "Ενότητα 2.93.3",
+      "source_grc_sha256": "b5cdfd05ebcb311df456fcf0629795434805c1aa2c7c5b5832aadc28a9ec54fa",
+      "modern_greek_source_pass": 185,
+      "english": "For there was no fleet there to protect the harbour, nor any expectation that the enemy could ever attack so suddenly by sea. They believed that the enemy would not dare to attack openly even if entirely at liberty to do so, and that, if they planned it, they themselves would learn of it beforehand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.93.4",
+      "label": "Ενότητα 2.93.4",
+      "source_grc_sha256": "8e632a141a1bd8af17042cbd4e2c0fb4c936081842f24eb9a44a0e845f00178c",
+      "modern_greek_source_pass": 185,
+      "english": "As soon as they made their decision, they set out. They reached Nisaea at night, launched the ships and sailed, no longer against Piraeus as they had planned, because they feared the danger—it is also said that a wind hindered them—but towards the promontory of Salamis facing Megara. There was a fort there and a guard of three ships to prevent any ship from entering or leaving the harbour of Megara. They attacked the fort, towed away the three triremes without their crews and, taking the inhabitants by surprise, ravaged the rest of Salamis.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.94.1",
+      "label": "Ενότητα 2.94.1",
+      "source_grc_sha256": "d4ff49cc7b3a931f9c9d5ff0cb4720ab3a29ef55cfed4f914d3812a7e1f6af3a",
+      "modern_greek_source_pass": 185,
+      "english": "Beacon fires were raised towards Athens announcing the presence of the enemy, and there arose a panic no less than any other during the war. Those in the city thought that the enemy had already entered Piraeus, while those in Piraeus believed that Salamis had been taken and that their opponents would enter their harbour at any moment. This could easily have happened had the enemy not hesitated, and no wind would have prevented them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.94.2",
+      "label": "Ενότητα 2.94.2",
+      "source_grc_sha256": "2271730c462edb30a135a7bf137f14e7d71ae79cda0cfd6ba1609ca45889e066",
+      "modern_greek_source_pass": 185,
+      "english": "At first daylight the Athenians all hurried to the assistance of Piraeus, launched their ships and, embarking hastily and in great confusion, sailed in them towards Salamis, while with their infantry they established guards in Piraeus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.94.3",
+      "label": "Ενότητα 2.94.3",
+      "source_grc_sha256": "f2da7679bb146e101511a752e9660aec037f06e761604607055bad6427c3f4c4",
+      "modern_greek_source_pass": 185,
+      "english": "When the Peloponnesians learned that assistance was coming, having ravaged the greater part of Salamis and taken prisoners, booty and the three ships from the fort at Budorum, they sailed quickly towards Nisaea. They were also somewhat anxious about the condition of their ships, which had been launched after a long interval and were by no means watertight. On reaching Megara they returned on foot towards Corinth.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.94.4",
+      "label": "Ενότητα 2.94.4",
+      "source_grc_sha256": "184ac4a1e4eeb6f11bd5bb045bb03022bc9da71449c1a09718fb888aa0f1a50a",
+      "modern_greek_source_pass": 185,
+      "english": "The Athenians, since they no longer overtook their opponents at Salamis, sailed away themselves. From that time they took greater care for the protection of Piraeus, closing the entrances of the harbours and adopting the other precautions for its security.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.95.1",
+      "label": "Ενότητα 2.95.1",
+      "source_grc_sha256": "9666e1d6b64edbd80e96dc0435190083b668b298edc7099e9ac8255fb4bad7cf",
+      "modern_greek_source_pass": 185,
+      "english": "About the same time, at the beginning of that winter, Sitalces, son of Teres, the Odrysian king of the Thracians, campaigned against Perdiccas, son of Alexander, king of Macedonia, and against the Chalcidians of Thrace. He wished to demand the fulfilment of one promise made to him and to fulfil another which he himself had made.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.95.2",
+      "label": "Ενότητα 2.95.2",
+      "source_grc_sha256": "6098e278633781e6a9ca77bc9813de3e946b8f72e870d6a1508d2eb7824254eb",
+      "modern_greek_source_pass": 185,
+      "english": "For Perdiccas, when he was in difficulties at the beginning of the war, had made promises to him on condition that Sitalces should reconcile him with the Athenians and not restore as king Philip, who was the brother and enemy of Perdiccas. He was not, however, fulfilling his promises. Sitalces himself, moreover, when he concluded an alliance with the Athenians, had agreed to bring the war with the Chalcidians of Thrace to an end.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.95.3",
+      "label": "Ενότητα 2.95.3",
+      "source_grc_sha256": "1f0fbd7500ae43cfb0e34f366d52df172c05f7059fca57309fc9e3549387aec7",
+      "modern_greek_source_pass": 185,
+      "english": "For both these reasons, then, he undertook the expedition. He brought with him Amyntas, son of Philip, intending to establish him upon the Macedonian throne, as well as the Athenian envoys who happened to be there concerning these affairs, and the general Hagnon. For the Athenians too were obliged to come against the Chalcidians with ships and as large an army as possible.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.96.1",
+      "label": "Ενότητα 2.96.1",
+      "source_grc_sha256": "53bf040676f79623a196cbb098b7e3b47b2f076763abde6e4a14a161890ee8ec",
+      "modern_greek_source_pass": 186,
+      "english": "Setting out from the country of the Odrysians, Sitalces first mobilised the Thracians under his rule on the inner side of Haemus and Rhodope as far as the sea [at the Euxine Pontus and the Hellespont]. Next he mobilised the Getae beyond Haemus and the other populations inhabiting the inner side of the Ister, nearer the coast of the Euxine Pontus. The Getae and the peoples of that region border the Scythians, have the same arms and are all mounted archers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.96.2",
+      "label": "Ενότητα 2.96.2",
+      "source_grc_sha256": "539adcdd3fc59361ca4219c55241370560303da7cb01c02722f7b29c687f3df4",
+      "modern_greek_source_pass": 186,
+      "english": "He also summoned many of the independent mountain Thracians who carried swords and were called Dii. Most inhabited Rhodope. Some he persuaded by offering wages, and others followed him voluntarily.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.96.3",
+      "label": "Ενότητα 2.96.3",
+      "source_grc_sha256": "8332433601f27d19c5e7744038e6102fa8125b38447351f1be8fd2baf0e0e6a9",
+      "modern_greek_source_pass": 186,
+      "english": "He mobilised also the Agrianes, Laeaeans and other Paeonian peoples over whom he ruled. These were situated at the limits of his territory. Towards the independent Paeonians his frontier extended as far as the Laeaean Paeonians and the Strymon, which rises in Mount Scombrus and passes through the country of the Agrianes and Laeaeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.96.4",
+      "label": "Ενότητα 2.96.4",
+      "source_grc_sha256": "20fc74d21d29b8cf7edbaf9145f486d764c7f9527fc51a445d1102e8953d3ab8",
+      "modern_greek_source_pass": 186,
+      "english": "Towards the Triballi, who were likewise independent, the frontier was marked by the Treres and Tilataeans. These peoples inhabit the region north of Scombrus and extend westwards as far as the river Oscius. This rises in the same mountain as the Nestus and the Hebrus. The mountain is uninhabited and large and adjoins Rhodope.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.1",
+      "label": "Ενότητα 2.97.1",
+      "source_grc_sha256": "7e73c7acfc8bcc1939f71c558c6d9e72aa496a0a3dbf4928913a29b960bf75b1",
+      "modern_greek_source_pass": 186,
+      "english": "Along the coast the territory of the Odrysians extended from the city of Abdera to the Ister on the Euxine Pontus. The voyage along this coast in a merchant vessel, with a steady following wind, takes at least four days and as many nights. By land, a man travelling with light equipment reaches the Ister from Abdera on the eleventh day by the shortest route.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.2",
+      "label": "Ενότητα 2.97.2",
+      "source_grc_sha256": "242ce19f58a3718c46e0fe8853eed674d3defc921f82e2e59f2b2989b40e1843",
+      "modern_greek_source_pass": 186,
+      "english": "Such was its extent along the sea. Inland, from Byzantium to the Laeaeans and the Strymon, where the territory extended farthest from the coast, a lightly equipped traveller required thirteen days.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.3",
+      "label": "Ενότητα 2.97.3",
+      "source_grc_sha256": "cec88bce5f3feb8f5a99c4a5fc57b4c4473cc43c74f4a709abe28c11a236a7c9",
+      "modern_greek_source_pass": 186,
+      "english": "The tribute from all the non-Greek territories and Greek cities reached, under Seuthes, who reigned after Sitalces and increased it more than anyone else, a value of about four hundred talents of silver. It was paid in gold and silver. Gifts in gold and silver were worth at least as much, without reckoning textiles, articles of smooth material and other kinds of equipment. These were presented to the king, the powerful men around him and the nobles of the Odrysians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.4",
+      "label": "Ενότητα 2.97.4",
+      "source_grc_sha256": "37224295a5387edeb4db57687a9b47d79f216996c3fcc39ce4f5ba18c7ecf40a",
+      "modern_greek_source_pass": 186,
+      "english": "Contrary to the practice of the Persian monarchy, they had established the custom of receiving more than giving. It was more shameful not to give when asked for something than to ask and not receive. The custom existed among the other Thracians also, but the Odrysians practised it on a greater scale in proportion to their power. Without gifts one could accomplish nothing. Thus their kingdom acquired great strength.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.5",
+      "label": "Ενότητα 2.97.5",
+      "source_grc_sha256": "4cd9fac84d6679cc574c9f77f703bd6ec480026c026523d07bdc1b8ac0d79f0c",
+      "modern_greek_source_pass": 186,
+      "english": "Of the dominions in Europe between the Ionian Gulf and the Euxine Pontus, theirs was the greatest in revenues and general prosperity. In fighting strength and the size of its army it came second, far behind that of the Scythians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.97.6",
+      "label": "Ενότητα 2.97.6",
+      "source_grc_sha256": "524226076abbc1b2f4da6d6a442a0b227d3004173d5e080d87e32b6ed6741cb1",
+      "modern_greek_source_pass": 186,
+      "english": "No people of Europe can equal the strength of the Scythians. Nor is there in Asia a nation that can withstand the Scythians single-handed if they are all of one mind. Yet in prudence and judgement concerning the daily necessities of life they do not stand on an equal footing with other peoples.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.98.1",
+      "label": "Ενότητα 2.98.1",
+      "source_grc_sha256": "20e2ba7de1bc909be6e8edad69cf90b8d44b2472ea84544940036c94157e5d94",
+      "modern_greek_source_pass": 186,
+      "english": "Sitalces, king of so extensive a country, was preparing his army. As soon as it was ready, he set out for Macedonia. He passed first through his own territory and then through uninhabited Cercine, the mountain separating the Sinti from the Paeonians. He followed the road he himself had previously opened through the forest when he campaigned against the Paeonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.98.2",
+      "label": "Ενότητα 2.98.2",
+      "source_grc_sha256": "88256c42ad9863a8040a396be64d115f8122ecc536c6354baa10d7f292fd1d1d",
+      "modern_greek_source_pass": 186,
+      "english": "In crossing the mountain from the territory of the Odrysians, they had the Paeonians on their right and the Sinti and Maedi on their left. Having crossed it, they reached Doberus in Paeonia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.98.3",
+      "label": "Ενότητα 2.98.3",
+      "source_grc_sha256": "051f9172e19a718f46564ffb5b3bd66a34286f7c9fe4bc8c93d08cbd157d6691",
+      "modern_greek_source_pass": 186,
+      "english": "During the march his army lost no men except a few through illness, and meanwhile it increased in numbers. Many independent Thracians followed him uninvited in order to plunder, so that the entire force is said to have reached at least a hundred and fifty thousand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.98.4",
+      "label": "Ενότητα 2.98.4",
+      "source_grc_sha256": "e02b42943b4f567288b89541ac4acf2892dd364b00498e735168fc342d8085a4",
+      "modern_greek_source_pass": 186,
+      "english": "The greater part was infantry, and about one-third cavalry. The Odrysians themselves furnished the greatest number of horsemen, and next after them the Getae. Of the infantry the most warlike were the independent swordsmen who had descended from Rhodope. A mixed multitude followed, formidable chiefly on account of its numbers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.1",
+      "label": "Ενότητα 2.99.1",
+      "source_grc_sha256": "42201fd2287db010a0672189b798df085833a14cc64b47200f5056201fae5abe",
+      "modern_greek_source_pass": 186,
+      "english": "They accordingly assembled at Doberus and prepared to invade Lower Macedonia, where Perdiccas reigned, from the heights.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.2",
+      "label": "Ενότητα 2.99.2",
+      "source_grc_sha256": "9ac4e443df4750179d2c067c7e2a7492b1b8ce6f4c961520bc1401de39722b35",
+      "modern_greek_source_pass": 186,
+      "english": "The Lyncestians, Elimiotes and other peoples of the mountain districts also belong to the Macedonians. They are allies and subjects of the Macedonians of the lower country, but have kings of their own.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.3",
+      "label": "Ενότητα 2.99.3",
+      "source_grc_sha256": "3c936a642e62160b7327c7c5745fa9a01aa29d22bc6a20affd216ac49483d141",
+      "modern_greek_source_pass": 186,
+      "english": "The present coastal Macedonia was first conquered and ruled by Alexander, father of Perdiccas, and his ancestors, the Temenids who came from Argos. By war they drove the Pierians from Pieria, who later settled at Phagres and other places at the foot of Pangaeum beyond the Strymon. Even today the coastal district below Pangaeum is called the Pierian Gulf. From the region called Bottia they expelled the Bottiaeans, who now inhabit the territory beside the Chalcidians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.4",
+      "label": "Ενότητα 2.99.4",
+      "source_grc_sha256": "bcce8ebd9fdd9968064a9148e54e6129da26fe7116159f2ee8af63fcbac02623",
+      "modern_greek_source_pass": 186,
+      "english": "From Paeonia they acquired a narrow strip along the Axius, which descends from the highlands to Pella and the sea. Beyond the Axius as far as the Strymon they inhabit the region called Mygdonia, having expelled the Edonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.5",
+      "label": "Ενότητα 2.99.5",
+      "source_grc_sha256": "0adf41212dba564163f16656e0ea3fb89fa37919dd41fb801bf4cb92528b2c09",
+      "modern_greek_source_pass": 186,
+      "english": "They also drove the Eordians from what is now Eordaea, most of whom perished and a few of whom have settled around Physca, and the Almopes from Almopia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.99.6",
+      "label": "Ενότητα 2.99.6",
+      "source_grc_sha256": "9bcb64f0b0a10914d03faf30737741e753f9adb626a4a988269f34a98c678343",
+      "modern_greek_source_pass": 186,
+      "english": "These Macedonians subdued other peoples also and still possess the following territories: Anthemus, Crestonia, Bisaltia and a large part of the country of the Macedonians themselves. The whole is called Macedonia. Their king when Sitalces invaded was Perdiccas, son of Alexander.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.100.1",
+      "label": "Ενότητα 2.100.1",
+      "source_grc_sha256": "50c1c6dae93af386ab1af1353e7e176d7b0ec7728b706df6b57900d7d20c232c",
+      "modern_greek_source_pass": 186,
+      "english": "As so great an army approached, these Macedonians could not repel it and shut themselves up in the fortified places and walled cities existing in the country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.100.2",
+      "label": "Ενότητα 2.100.2",
+      "source_grc_sha256": "12bb1e9c2ff837ef73459eae538c99d79d54cc46bd2e3dda056abf16095e5b00",
+      "modern_greek_source_pass": 186,
+      "english": "There were not many at that time. Later, when Archelaus, son of Perdiccas, became king, he built the fortifications that exist today, laid out straight roads and arranged the remaining affairs of the kingdom. He equipped Macedonia for war with cavalry, arms and other resources better than all eight kings preceding him had done together.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.100.3",
+      "label": "Ενότητα 2.100.3",
+      "source_grc_sha256": "e4de721d7285e058da88f8f987d034102e1771514e5b7f326b4bcc5f8cb2f0e3",
+      "modern_greek_source_pass": 186,
+      "english": "The Thracian army, setting out from Doberus, first invaded the region formerly ruled by Philip. It took Eidomene by assault, while Gortynia, Atalante and certain other places came over by agreement out of friendship for Amyntas, son of Philip, who was present. They also besieged Europus, but could not capture it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.100.4",
+      "label": "Ενότητα 2.100.4",
+      "source_grc_sha256": "434ea89ee0238582e719df5aa1d3538a8f4c0bbc6b44e5e03491886c8d1e1357",
+      "modern_greek_source_pass": 186,
+      "english": "The army then advanced into the rest of Macedonia, to the left of Pella and Cyrrhus. It did not penetrate farther inland into Bottiaea and Pieria, but ravaged Mygdonia, Crestonia and Anthemus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.100.5",
+      "label": "Ενότητα 2.100.5",
+      "source_grc_sha256": "e3958bd544ce70ec810f30894efbcefee474454092b237ea6f87bef1ddd55db1",
+      "modern_greek_source_pass": 186,
+      "english": "The Macedonians did not even contemplate defending themselves with infantry. They summoned cavalry, however, from their allies in the mountain districts and, few against many, attacked the Thracian army wherever they judged expedient. Wherever they charged, no one could withstand such capable and armoured cavalrymen. But the vastly greater numbers surrounded them and placed them in danger. In the end they remained inactive, judging that they had insufficient strength to expose themselves to greater danger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.1",
+      "label": "Ενότητα 2.101.1",
+      "source_grc_sha256": "f3ead81d1d9d89a1be43ca2cebe88cbac40d62726deb25b77948b787badf9b8a",
+      "modern_greek_source_pass": 186,
+      "english": "Sitalces negotiated with Perdiccas concerning the matters for which he had undertaken the expedition. The Athenians had not arrived with their ships, because they did not believe he would come, but sent him gifts and envoys. He then sent part of his army against the Chalcidians and Bottiaeans, compelled them to shut themselves within their walls and ravaged their land.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.2",
+      "label": "Ενότητα 2.101.2",
+      "source_grc_sha256": "3ca37681da7397e4a42a4f568a1f905c115b7fc7d611b571e1c99cfad818df53",
+      "modern_greek_source_pass": 186,
+      "english": "While he remained in these districts, the Thessalians to the south, the Magnesians, the other subjects of the Thessalians and the Greeks as far as Thermopylae feared that the army might turn against them also and prepared to confront it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.3",
+      "label": "Ενότητα 2.101.3",
+      "source_grc_sha256": "a04ddd879835127ff181a6f76855f808f3ae42520868ad010d9c92cba0880aed",
+      "modern_greek_source_pass": 186,
+      "english": "The Thracians of the plains beyond the Strymon to the north were also alarmed: the Panaeans, Odomantians, Droans and Dersaeans. All are independent.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.4",
+      "label": "Ενότητα 2.101.4",
+      "source_grc_sha256": "5ecdc481e000a4df09e8cd4b0cc5d36e4860d5ea909202bad5dc3ef5bd9b52b5",
+      "modern_greek_source_pass": 186,
+      "english": "Apprehension arose also among the Greeks who were enemies of the Athenians, lest the Thracians move against them too, if the Athenians led them there in accordance with their alliance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.5",
+      "label": "Ενότητα 2.101.5",
+      "source_grc_sha256": "bf2c5bd0cc4282f74515ceecd1f4093a7ef9782ea9239ff49289850fb870d6b2",
+      "modern_greek_source_pass": 186,
+      "english": "Sitalces simultaneously occupied Chalcidice, Bottice and Macedonia and ravaged them. Since, however, he achieved none of the objectives of his invasion, while his army lacked provisions and suffered from the bad weather, Seuthes, son of Sparadocus, his nephew and the most powerful man after himself, persuaded him to depart quickly. Perdiccas had secretly won Seuthes over by promising him his sister in marriage together with money.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.101.6",
+      "label": "Ενότητα 2.101.6",
+      "source_grc_sha256": "638129fd9e627880b8a1f435de1d51f390ea17c41297de215cd16eaf5d8c0162",
+      "modern_greek_source_pass": 186,
+      "english": "Sitalces was persuaded and, after remaining thirty days in all, eight of them in the country of the Chalcidians, returned quickly to his own territory with his army. Afterwards Perdiccas gave Seuthes his sister Stratonice, as he had promised. Such was the course of the expedition of Sitalces.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.1",
+      "label": "Ενότητα 2.102.1",
+      "source_grc_sha256": "d0dfea490e0c43c776864ed2b41ce7f9b1b411fe1ea78a9da3db730143cec384",
+      "modern_greek_source_pass": 186,
+      "english": "In the same winter, after the Peloponnesian fleet was disbanded, the Athenians at Naupactus undertook an expedition under Phormio. They sailed along the coast to Astacus, landed and advanced into the interior of Acarnania with four hundred Athenian hoplites from the ships and four hundred Messenians. From Stratus, Coronta and other places they expelled those whom they considered unreliable. They restored Cynes, son of Theolytus, to Coronta and returned to their ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.2",
+      "label": "Ενότητα 2.102.2",
+      "source_grc_sha256": "49abbaef51b88b18a4b2514ff636f04f37ca1dfc6bc8263fb4877f50d09204d3",
+      "modern_greek_source_pass": 186,
+      "english": "The Oeniadae were the only Acarnanians who had always been hostile to them, but it did not appear possible to campaign against them in winter. The Achelous rises in Pindus and passes through Dolopia, the country of the Agraeans and Amphilochians, and the plain of Acarnania. Farther upstream it passes beside Stratus and empties into the sea near Oeniadae. As its waters form pools around the city, they make an expedition impossible in winter.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.3",
+      "label": "Ενότητα 2.102.3",
+      "source_grc_sha256": "5b8c02c78395cc3fb2da028a1b7182d5b6ca40bf47d9694d98cdb39513b53d4c",
+      "modern_greek_source_pass": 186,
+      "english": "Most of the islands of the Echinades lie directly opposite Oeniadae, close to the mouths of the Achelous. The great river continually deposits sediment there. Some islands have already become joined to the mainland, and it is probable that within a comparatively short time all will be joined.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.4",
+      "label": "Ενότητα 2.102.4",
+      "source_grc_sha256": "7d73b4752d19ee0b936bbaebe718f0fca8926d5543fdf8b4e38d98ead93caee0",
+      "modern_greek_source_pass": 186,
+      "english": "The current is strong, with abundant and turbid water, and the islands are closely grouped together. They retain the deposits between them [so that these are not dispersed], because they lie obliquely to one another rather than in a row, and the water has no direct outlet to the open sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.5",
+      "label": "Ενότητα 2.102.5",
+      "source_grc_sha256": "5e8e804fdda0f11f05233f44e9d402b830133103d902129bf2d31ade48f1f652",
+      "modern_greek_source_pass": 186,
+      "english": "The islands are uninhabited and small. It is said that Apollo gave an oracle to Alcmaeon, son of Amphiaraus, when he was wandering after the murder of his mother, instructing him to inhabit this land. He told him that he would not be freed from his terrors until he found and inhabited a place which, when he killed his mother, the sun had not yet illuminated and which was not yet dry land, because the rest of the earth was polluted for him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.102.6",
+      "label": "Ενότητα 2.102.6",
+      "source_grc_sha256": "5c6e06defb67dcd44627c7a64b478842ebf86f1b2bcca28a0e964b25ae4c85d0",
+      "modern_greek_source_pass": 186,
+      "english": "Alcmaeon, it is said, was perplexed until with difficulty he understood what the deposits of the Achelous meant for him. He reckoned that during the long time he had wandered after killing his mother sufficient new land would have formed for him to live upon. He therefore settled near Oeniadae, became ruler there and left to the country the name of his son Acarnan. This is the tradition we have received concerning Alcmaeon.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.103.1",
+      "label": "Ενότητα 2.103.1",
+      "source_grc_sha256": "b6bf9538620229379fd5598f331c2930ef029254d155476a4e3eb65fd00e3c95",
+      "modern_greek_source_pass": 186,
+      "english": "The Athenians and Phormio sailed from Acarnania and reached Naupactus. At the beginning of spring they sailed into Athens, bringing the ships they had captured and those prisoners taken in the naval battles who were of free status. These were subsequently released in exchange, man for man.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.103.2",
+      "label": "Ενότητα 2.103.2",
+      "source_grc_sha256": "433021601bc81fbd2cf2a3cf10d80b6bd08a006a3c96e51cb3f664fecee5d8c4",
+      "modern_greek_source_pass": 186,
+      "english": "Thus ended that winter, and with it the third year of this war, which Thucydides recorded.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
