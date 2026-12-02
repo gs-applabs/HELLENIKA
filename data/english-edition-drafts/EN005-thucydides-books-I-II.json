@@ -1,0 +1,839 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P163.json",
+      "git_blob": "6046d81bee0cdcba606d9941186ff89b3e118826"
+    },
+    {
+      "path": "data/translation-deltas/P179.json",
+      "git_blob": "cef693c58a6f44abe65a10ca7e41f4e66649f62f"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN004-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.51.4",
+      "note": "Preserved the source's critical obeli; confirm the reading and apparatus before publication."
+    },
+    {
+      "ref": "2.19.1, 2.21.1, 2.22.3",
+      "note": "Square brackets preserved from the Greek translation; distinguish editorial supplements and textual uncertainty in final review."
+    },
+    {
+      "ref": "2.29.3",
+      "note": "Mythological allusion retained without explanatory expansion; review against GRC."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.44.3",
+      "label": "Ενότητα 1.44.3",
+      "source_grc_sha256": "115dc5aa3073625252b8363f1df313b9f8c7ece9aa1f8ac136edc44106580fc5",
+      "modern_greek_source_pass": 163,
+      "english": "At the same time, the island seemed to them to occupy a favourable position on the sea route to Italy and Sicily.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.45.1",
+      "label": "Ενότητα 1.45.1",
+      "source_grc_sha256": "897a46c528b2cc1bf9955f14511accaaa132acbcac02f5484ddef53a7b5fbad9",
+      "modern_greek_source_pass": 163,
+      "english": "With these considerations in mind, the Athenians accepted the Corcyraeans as allies and, shortly after the departure of the Corinthians, sent ten ships to assist them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.45.2",
+      "label": "Ενότητα 1.45.2",
+      "source_grc_sha256": "c3182280ad43e488e5313b6b20350f33d21b649be4bf176d9e0f933eed1b1a9a",
+      "modern_greek_source_pass": 163,
+      "english": "Their commanders were Lacedaemonius, son of Cimon, Diotimus, son of Strombichus, and Proteas, son of Epicles.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.45.3",
+      "label": "Ενότητα 1.45.3",
+      "source_grc_sha256": "9949927e0f1e821d384bd5fdd2a331bbb7bf77fd36e191118aff63409d8cc68c",
+      "modern_greek_source_pass": 163,
+      "english": "They instructed them not to engage the Corinthians at sea unless the latter sailed against Corcyra or some other Corcyraean territory and prepared to land. In that case they were to prevent them as far as they could. These instructions were given to avoid violating the treaty.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.46.1",
+      "label": "Ενότητα 1.46.1",
+      "source_grc_sha256": "2f12530fd91e39662a02d35600adfcfccdbd165267ae7fb6ba8324772365d02e",
+      "modern_greek_source_pass": 163,
+      "english": "The ships reached Corcyra. When the Corinthians had completed their preparations, they sailed against it with a hundred and fifty ships. Ten belonged to the Eleans, twelve to the Megarians, ten to the Leucadians, twenty-seven to the Ambraciots, one to the Anactorians and ninety to the Corinthians themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.46.2",
+      "label": "Ενότητα 1.46.2",
+      "source_grc_sha256": "62e4e076c4a5c626e2f79e276af9c666ea793d5a534cbf5c5ba22ebc7ce898b0",
+      "modern_greek_source_pass": 163,
+      "english": "Each city had its own commanders. The Corinthians were commanded by Xenocleides, son of Euthycles, and four others.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.46.3",
+      "label": "Ενότητα 1.46.3",
+      "source_grc_sha256": "92ee60dddcc3e481b497c4c95095d5138c0708078c9e33c5e51198c13b855c83",
+      "modern_greek_source_pass": 163,
+      "english": "They sailed from Leucas, approached the mainland coast opposite Corcyra and anchored at Chimerium in Thesprotia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.46.4",
+      "label": "Ενότητα 1.46.4",
+      "source_grc_sha256": "0a6648b6fe33c1e5f2e5cc21dc83174dee4f580f46498cbb9dc04ae3a4cc01fb",
+      "modern_greek_source_pass": 163,
+      "english": "There is a harbour there. Above the harbour, inland, lies the city of Ephyra, in the Elaeatis district of Thesprotia. Beside the city Lake Acherusia has an outlet to the sea. The Acheron, which flows through Thesprotia and gives the lake its name, empties into it. The river Thyamis also flows there, separating Thesprotia from Cestrine. Between the two rivers projects the promontory of Chimerium.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.46.5",
+      "label": "Ενότητα 1.46.5",
+      "source_grc_sha256": "bc00a5888b40d5aef0138042262f8c87504e350d659e34655ebba1d3dbcd6d1f",
+      "modern_greek_source_pass": 163,
+      "english": "At this point on the mainland coast, then, the Corinthians anchored and established their camp.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.47.1",
+      "label": "Ενότητα 1.47.1",
+      "source_grc_sha256": "f1ab421a506da54db9b71e856c65d9e8b8013e83091b54c818f2874cb04f4637",
+      "modern_greek_source_pass": 163,
+      "english": "When the Corcyraeans learned that the Corinthians were approaching, they manned a hundred and ten ships under the command of Miciades, Aesimides and Eurybatus, and encamped on one of the islands called Sybota. The ten Athenian ships were with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.47.2",
+      "label": "Ενότητα 1.47.2",
+      "source_grc_sha256": "d49560f9fb82628d1988348cc5a812094197592ae05d70e054d29f8f7c4ef704",
+      "modern_greek_source_pass": 163,
+      "english": "At the promontory of Leucimme they had their land forces and a thousand Zacynthian hoplites who had come to assist them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.47.3",
+      "label": "Ενότητα 1.47.3",
+      "source_grc_sha256": "11daccba1a14248de88bd0b6012d6f18086a2fd7139cada88f39f2175d10d19e",
+      "modern_greek_source_pass": 163,
+      "english": "The Corinthians too had been joined on the mainland coast by many of the non-Greek peoples, for the inhabitants of that coast had long been their friends.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.48.1",
+      "label": "Ενότητα 1.48.1",
+      "source_grc_sha256": "4a733a7204861b9c4b2302b266a9648c682e24e74db949c00ce6647e1a36da36",
+      "modern_greek_source_pass": 163,
+      "english": "When the Corinthians were ready, they took provisions for three days and sailed from Chimerium by night to engage the enemy at sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.48.2",
+      "label": "Ενότητα 1.48.2",
+      "source_grc_sha256": "dc66c9362f61394c92862b26452ef5c74ffab51c5fb90cb37a90e36afd1d41fa",
+      "modern_greek_source_pass": 163,
+      "english": "As they sailed at dawn, they saw the Corcyraean ships in the open sea making towards them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.48.3",
+      "label": "Ενότητα 1.48.3",
+      "source_grc_sha256": "3e992e1202d07da40e0495cd7bb7e092679fed1f5d738fc21ec0042f67bbd7c7",
+      "modern_greek_source_pass": 163,
+      "english": "As soon as they sighted one another, they formed opposing battle lines. The Athenian ships took their station on the right wing of the Corcyraeans. The Corcyraeans themselves occupied the remainder of the line, dividing their ships into three squadrons, each under one of the three commanders.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.48.4",
+      "label": "Ενότητα 1.48.4",
+      "source_grc_sha256": "06bf9ceca71406a35a3df708b6d4b54d1d61cf9e20a960f97e96b2cf08ee6e1e",
+      "modern_greek_source_pass": 163,
+      "english": "Such was the Corcyraean formation. On the Corinthian side, the ships of the Megarians and Ambraciots occupied the right wing, and the remaining allies the centre, each in its own division. The Corinthians themselves, with their most manoeuvrable ships, took the left wing opposite the Athenians and the Corcyraean right.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.1",
+      "label": "Ενότητα 1.49.1",
+      "source_grc_sha256": "e9995520d5577070da8b54db7c813912729c197e6bfeb269fce8c8e796e099f5",
+      "modern_greek_source_pass": 163,
+      "english": "When the signals had been raised on both sides, the fleets engaged. Both carried numerous hoplites, archers and javelin-throwers on their decks, since they still prepared for naval battle in the old, less skilful manner.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.2",
+      "label": "Ενότητα 1.49.2",
+      "source_grc_sha256": "b03da1e326a32fb35fac68097323a393d0a8be5c554d23a67022ed719780d9ee",
+      "modern_greek_source_pass": 163,
+      "english": "The naval battle was fiercely contested, but with little corresponding skill. It resembled a battle on land more closely.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.3",
+      "label": "Ενότητα 1.49.3",
+      "source_grc_sha256": "067566d58b53938a86bd483db3d5eb3d202c70a7bceaded6036dd375964127cf",
+      "modern_greek_source_pass": 163,
+      "english": "When the ships collided, they could scarcely disengage, owing to their great number and congestion. The combatants rested their hopes of victory chiefly upon the hoplites on deck, who took up their positions and fought while the ships remained stationary. Neither side attempted to break through the enemy line by manoeuvring. They fought more with impetuosity and strength than with knowledge of naval warfare.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.4",
+      "label": "Ενότητα 1.49.4",
+      "source_grc_sha256": "bd84ac89372d231d94018b1053c516d5e8263338d3fe9bf2d817a3e0470448f5",
+      "modern_greek_source_pass": 163,
+      "english": "Everywhere there was great clamour and confusion. Wherever the Corcyraeans were hard pressed, the Athenian ships drew near and alarmed their opponents, but did not initiate fighting, because their commanders feared disobeying the instructions of the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.5",
+      "label": "Ενότητα 1.49.5",
+      "source_grc_sha256": "bfcd306e0cf9a98be6427425fd54a9f0663e40e056fec023b8ba393479783b9c",
+      "modern_greek_source_pass": 163,
+      "english": "The Corinthian right wing was in the greatest difficulty. The Corcyraeans routed it with twenty ships, pursued its scattered vessels to the opposite mainland and sailed as far as the camp. They landed, burned the deserted tents and seized the possessions they found.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.6",
+      "label": "Ενότητα 1.49.6",
+      "source_grc_sha256": "3444a77ed52fd6a8ea8ae9fe519c77630c72e15580826868a3ec272e19a89353",
+      "modern_greek_source_pass": 163,
+      "english": "At this point the Corinthians and their allies were defeated and the Corcyraeans prevailed. On the left wing, however, where the Corinthians themselves were stationed, they had a considerable advantage. The Corcyraeans had fewer ships from the outset and were moreover deprived of the twenty that had gone in pursuit.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.49.7",
+      "label": "Ενότητα 1.49.7",
+      "source_grc_sha256": "8a9da424a0b18a8813abb0c608ae9faa4d751f1b11c95d65caa57f8b612408b0",
+      "modern_greek_source_pass": 163,
+      "english": "Seeing the Corcyraeans hard pressed, the Athenians began to assist them more openly, although at first they refrained from ramming any vessel. But when the Corcyraean flight became general and the Corinthians continued to press them, everyone was engaged, and there was no longer any distinction between Athenians and Corcyraeans. Matters reached the point at which the Corinthians and Athenians were compelled to attack one another.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.50.1",
+      "label": "Ενότητα 1.50.1",
+      "source_grc_sha256": "51ffcd73fc12f1fd15f2e9514247872a2bb1a385db388a20118c52ad2e0b1b00",
+      "modern_greek_source_pass": 163,
+      "english": "After routing their opponents, the Corinthians did not attach ropes to the wrecks of the ships they had sunk in order to tow them away. Instead they passed among them and hastened to kill the men rather than capture them alive. Unknowingly they killed even some of their own allies, for they had not realised that their right wing had been defeated.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.50.2",
+      "label": "Ενότητα 1.50.2",
+      "source_grc_sha256": "401f1b8be211961308069e7be6b64bb95559f34aa9f1135cd5be3e1f5db251c7",
+      "modern_greek_source_pass": 163,
+      "english": "The ships on both sides were numerous and covered a wide expanse of sea. Once they became intermingled, it was difficult to distinguish the victors from the vanquished. In terms of the number of ships, this was the greatest naval battle hitherto fought between Greeks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.50.3",
+      "label": "Ενότητα 1.50.3",
+      "source_grc_sha256": "c0e6a290bbf3a64764e0c23e1ec8f235c97b7b78ee0d4cdc397dda379b486e23",
+      "modern_greek_source_pass": 163,
+      "english": "After pursuing the Corcyraeans as far as the shore, the Corinthians turned to the wrecks and their own dead. They succeeded in collecting most of the wreckage and most of their dead and carrying them to Sybota, where the land forces of the non-Greek peoples had come to assist them. Sybota is a deserted harbour in Thesprotia. They then assembled again and sailed against the Corcyraeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.50.4",
+      "label": "Ενότητα 1.50.4",
+      "source_grc_sha256": "b1f507a382124ddf7741d0e15286804b8d93f645bf6b04b62a1bea6304d83dc6",
+      "modern_greek_source_pass": 163,
+      "english": "The Corcyraeans too sailed to meet them with the vessels that remained seaworthy and with the Athenian ships, fearing that their opponents might attempt a landing in their territory.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.50.5",
+      "label": "Ενότητα 1.50.5",
+      "source_grc_sha256": "7bd1d4cd3384a6f5d46ccfafc1a5376c110157253cff3eb55365d79e91ab1fd9",
+      "modern_greek_source_pass": 163,
+      "english": "It was already late, and the Corinthians had sung the paean for battle. Suddenly, however, they began backing water when they saw twenty Athenian ships approaching. The Athenians had dispatched these as reinforcements after the first ten, fearing that the Corcyraeans might be defeated, as indeed they were, and that their own ten ships would not suffice to defend them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.51.1",
+      "label": "Ενότητα 1.51.1",
+      "source_grc_sha256": "f13ce5f5cb75d4c92ca4118278e09aa211050567b53c593fd895bb0719479564",
+      "modern_greek_source_pass": 163,
+      "english": "On seeing them, the Corinthians withdrew, suspecting that more ships had come from Athens than those they could see.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.51.2",
+      "label": "Ενότητα 1.51.2",
+      "source_grc_sha256": "111bc77b678b1b51f99919f92ab450b529f6b627f0450011d59263d117b2806c",
+      "modern_greek_source_pass": 163,
+      "english": "The Corcyraeans could not see the approaching ships, because they were coming from a direction not readily visible from their position. They wondered why the Corinthians were backing water until some of them caught sight of the ships and reported their approach. They too then withdrew, for darkness was falling, and the Corinthians turned their ships away, bringing the engagement to an end.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.51.3",
+      "label": "Ενότητα 1.51.3",
+      "source_grc_sha256": "9121bfa12163bb5346e29656a3f9ec9ae2c7b12747c3e3c2679f81790dcbf45f",
+      "modern_greek_source_pass": 163,
+      "english": "Thus the two fleets separated and the naval battle ended as night fell.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.51.4",
+      "label": "Ενότητα 1.51.4",
+      "source_grc_sha256": "c9a0e3039cc51aec5f0a8f3fa1f39efe79e7ba2dc66bd7584691ac0e3bb2cbd5",
+      "modern_greek_source_pass": 163,
+      "english": "The Corcyraeans were encamped at Leucimme. Shortly after coming into sight, the twenty Athenian ships, commanded by Glaucon, son of Leagrus, and †Andocides, son of Leogoras†, passed among the dead and the wreckage and sailed into the camp.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.51.5",
+      "label": "Ενότητα 1.51.5",
+      "source_grc_sha256": "81f7880b46d534ebd6048cbd24ffa0286b9a0d62a88bece01b8b6a051ff19a80",
+      "modern_greek_source_pass": 163,
+      "english": "Since it was night, the Corcyraeans were at first afraid that these were enemy ships. They then recognised them, and the ships came to anchor.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.52.1",
+      "label": "Ενότητα 1.52.1",
+      "source_grc_sha256": "e06912c0b5e924fc7cf09bb60fa3bfaa0b18ee8c658f7f40d6accb20ff1e8f7e",
+      "modern_greek_source_pass": 163,
+      "english": "On the following day the thirty Athenian ships and as many Corcyraean vessels as were still seaworthy sailed out. They made towards the harbour of Sybota, where the Corinthians lay at anchor, to see whether they would accept a naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.52.2",
+      "label": "Ενότητα 1.52.2",
+      "source_grc_sha256": "f4ab382e450f8308d14853aee73a67ad817d21146ab144cdfff23cbb55d33c22",
+      "modern_greek_source_pass": 163,
+      "english": "The Corinthians launched their ships from the shore, formed a line in the open sea and remained in position. They had no intention of voluntarily initiating another naval battle, seeing that undamaged ships had arrived from Athens. They themselves faced many difficulties, for they had to guard the prisoners they were holding aboard their ships and had no means of repairing their vessels in a deserted place.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.52.3",
+      "label": "Ενότητα 1.52.3",
+      "source_grc_sha256": "f6309d66e9112caa55c8e835509608b360f174393b483069e3546ddb116f7d6e",
+      "modern_greek_source_pass": 163,
+      "english": "Their principal concern was how they might sail home. They feared that the Athenians, considering the treaty dissolved because they had come to blows, might not permit them to depart.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.53.1",
+      "label": "Ενότητα 1.53.1",
+      "source_grc_sha256": "75da7e60f173796c6bee08756a9e17a4d543e916de907d9ddda9339368fd5b5a",
+      "modern_greek_source_pass": 163,
+      "english": "They therefore decided to put some men aboard a small vessel and send them to the Athenians without a herald's staff, in order to test their intentions. The envoys spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.53.2",
+      "label": "Ενότητα 1.53.2",
+      "source_grc_sha256": "f1f293fff258691beb2c38166e14c600d4f887eb3f9dd74f71073006abe844a5",
+      "modern_greek_source_pass": 163,
+      "english": "Athenians, you wrong us by beginning a war and violating the treaty. You take up arms against us and prevent us from punishing our own enemies. If you have resolved to prevent us from sailing to Corcyra or wherever else we wish, and are dissolving the treaty, seize us here first and treat us as enemies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.53.3",
+      "label": "Ενότητα 1.53.3",
+      "source_grc_sha256": "763a99ca44a4ca92dc5984e64278cd9f6b499c762911b9d2c60bec393ec78178",
+      "modern_greek_source_pass": 163,
+      "english": "Thus they spoke. Those in the Corcyraean camp who heard their words immediately cried out that they should be seized and killed. The Athenians, however, answered as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.53.4",
+      "label": "Ενότητα 1.53.4",
+      "source_grc_sha256": "ff93e4ce2009250837af95ac03491957b1e76a2637e6975125ee3105d9110cd3",
+      "modern_greek_source_pass": 163,
+      "english": "Peloponnesians, we neither begin a war nor violate the treaty. We have come to assist these Corcyraeans because they are our allies. If you wish to sail elsewhere, we do not hinder you. But if you sail against Corcyra or any territory belonging to them, we shall prevent you as far as we can.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.54.1",
+      "label": "Ενότητα 1.54.1",
+      "source_grc_sha256": "cdf90ec983509c620273d0a1bc18403285f7e9976c0ba561cee353808e43606a",
+      "modern_greek_source_pass": 163,
+      "english": "After this answer from the Athenians, the Corinthians prepared to return home and erected a trophy at Sybota on the mainland coast. The Corcyraeans collected the wreckage and the dead that had been carried towards them by the current and by the wind, which had risen during the night and scattered them everywhere. They too erected a trophy, at the island of Sybota, considering themselves victorious.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.54.2",
+      "label": "Ενότητα 1.54.2",
+      "source_grc_sha256": "2d78bfbae5b1fe87404e2135b773599321e6871874ed28da465d54bb538838cf",
+      "modern_greek_source_pass": 163,
+      "english": "Each side claimed victory on different grounds. The Corinthians had prevailed in the naval battle until nightfall, so that they had been able to carry away most of the wreckage and most of the dead. They held at least a thousand prisoners and had sunk about seventy ships. On these grounds they erected their trophy. The Corcyraeans had destroyed about thirty ships and, when the Athenians arrived, had collected the wreckage and the dead on their side. They also cited the fact that on the previous day the Corinthians had backed water upon seeing the Athenian ships, and that after the Athenians arrived they had not sailed out from Sybota to confront them. On these grounds they too erected a trophy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.55.1",
+      "label": "Ενότητα 1.55.1",
+      "source_grc_sha256": "99318a810631005884091341151fcbad78852ef0d7ede5abec70abcc1337aeaf",
+      "modern_greek_source_pass": 163,
+      "english": "Thus both sides claimed victory. While sailing home, the Corinthians treacherously seized Anactorium at the mouth of the Ambracian Gulf, which they had held jointly with the Corcyraeans. They settled Corinthian colonists there and continued on their way. Of the prisoners from Corcyra they sold the eight hundred who were slaves. They kept another two hundred and fifty in chains under guard, but treated them with particular consideration, in the hope that on returning home these prisoners would bring Corcyra over to the Corinthian side. Most of them indeed belonged to the most influential citizens of the island.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.55.2",
+      "label": "Ενότητα 1.55.2",
+      "source_grc_sha256": "e89e2899abfb22d254dbcd2e7e9ecfc39eda25f8797fa6437eeab5f71d9d9f02",
+      "modern_greek_source_pass": 163,
+      "english": "Thus Corcyra emerged victorious from the war with the Corinthians, and the Athenian ships departed from the island. This was the first grievance advanced by the Corinthians against the Athenians as a cause of war: that they had fought against them at sea on the side of the Corcyraeans while the treaty was still in force.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.56.1",
+      "label": "Ενότητα 1.56.1",
+      "source_grc_sha256": "33a59add3bc3a71673d8244aa9f7a225f86f2c04588205b72faa2731abbe7357",
+      "modern_greek_source_pass": 163,
+      "english": "Immediately afterwards the following disputes also arose between the Athenians and the Peloponnesians, bringing them nearer to war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.56.2",
+      "label": "Ενότητα 1.56.2",
+      "source_grc_sha256": "cc0d08ae7d08940302e9f5c05a182c1b7b493afe44dad3450bee6cb83ee96852",
+      "modern_greek_source_pass": 163,
+      "english": "The Corinthians were devising means of taking revenge upon the Athenians. The Athenians, suspecting their hostile intentions, demanded that the Potidaeans, who inhabited the isthmus of Pallene, demolish their wall facing Pallene and give hostages. The Potidaeans were Corinthian colonists but tributary allies of Athens. The Athenians also demanded that they dismiss the epidemiurgi, the magistrates sent to them annually by the Corinthians, and cease receiving them in future. They feared that, incited by Perdiccas and the Corinthians, the Potidaeans might revolt and draw the other allies on the coast towards Thrace into revolt with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.57.1",
+      "label": "Ενότητα 1.57.1",
+      "source_grc_sha256": "390f33ee975eb2ee90154f862e865829e58b69100582908dc746175f24c80309",
+      "modern_greek_source_pass": 163,
+      "english": "The Athenians began taking these precautions regarding the Potidaeans immediately after the naval battle at Corcyra.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.57.2",
+      "label": "Ενότητα 1.57.2",
+      "source_grc_sha256": "330e19f196caa6e6c81239dbf712376db3dfc906ef4d6802759f8ed41a57b980",
+      "modern_greek_source_pass": 163,
+      "english": "The Corinthians were now openly hostile. Perdiccas, son of Alexander and king of the Macedonians, who had previously been their friend and ally, had also become their enemy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.57.3",
+      "label": "Ενότητα 1.57.3",
+      "source_grc_sha256": "9e513de091cf5ac7778c830f96c8fab263bd949bcdb2d6d9dcd999e0b290b2f5",
+      "modern_greek_source_pass": 163,
+      "english": "This hostility arose because the Athenians had formed an alliance with Philip, the brother of Perdiccas, and with Derdas, who were jointly opposing Perdiccas.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.57.4",
+      "label": "Ενότητα 1.57.4",
+      "source_grc_sha256": "1172148ca761181eb7e5372162738249fed7cd22a02f6a777479672557fac0f8",
+      "modern_greek_source_pass": 163,
+      "english": "Alarmed, Perdiccas sent men to Sparta to bring about a war between the Athenians and the Peloponnesians. At the same time he sought to win over the Corinthians in order to bring about the revolt of Potidaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.17.5",
+      "label": "Ενότητα 2.17.5",
+      "source_grc_sha256": "3a989a0109963711bb30bc98b44a90cd1d36643d50a07f7490adc6bd5b4efd24",
+      "modern_greek_source_pass": 179,
+      "english": "Thus they were still engaged in their preparations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.18.1",
+      "label": "Ενότητα 2.18.1",
+      "source_grc_sha256": "6fe11c76a978ae9e2f68345e1ac649979802486fb33df57f90d62e86bf64c0f9",
+      "modern_greek_source_pass": 179,
+      "english": "As the Peloponnesian army advanced, it first reached Oenoe in Attica, from which it intended to make its invasion. Having encamped, the Peloponnesians prepared to assault the wall with siege engines and by other means.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.18.2",
+      "label": "Ενότητα 2.18.2",
+      "source_grc_sha256": "4b1ca968b05d21fac2714a66375b8f2c840005af810918808767630f7cde8248",
+      "modern_greek_source_pass": 179,
+      "english": "Oenoe, being situated on the frontier between Attica and Boeotia, had been fortified, and the Athenians used it as a fortress whenever war broke out. The Peloponnesians therefore prepared their assaults and in general spent a long time before the fortress.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.18.3",
+      "label": "Ενότητα 2.18.3",
+      "source_grc_sha256": "e3f1fbb29f28ba5102b953299062e8dc7d015806c1349b51e09bd35190c872c9",
+      "modern_greek_source_pass": 179,
+      "english": "On this account Archidamus incurred severe criticism, for it was thought that even in the preparations for war he had shown a lack of determination and a disposition favourable to the Athenians, because he had not eagerly advised going to war. Once the army had assembled, his stay at the Isthmus and his slowness during the rest of the march had made him suspect, but most of all his delay at Oenoe.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.18.4",
+      "label": "Ενότητα 2.18.4",
+      "source_grc_sha256": "0699ae0a17390e998b117e0e73c847d4b8af7512a74e57ab4a3f377173eec8d6",
+      "modern_greek_source_pass": 179,
+      "english": "For in the meantime the Athenians were bringing their possessions into the city, and the Peloponnesians believed that, but for his procrastination, they would have advanced rapidly and found everything still in the countryside.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.18.5",
+      "label": "Ενότητα 2.18.5",
+      "source_grc_sha256": "6638f8cf8fe0d336df6c20e1614115f3d8a061ee3f9f22148d333bd3f2cacd18",
+      "modern_greek_source_pass": 179,
+      "english": "Such was the anger of the army towards Archidamus during their stay there. He, however, delayed in the expectation, as is reported, that the Athenians would make some concession while their land remained untouched and would hesitate to allow it to be devastated.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.19.1",
+      "label": "Ενότητα 2.19.1",
+      "source_grc_sha256": "d3c09319f088089d457d6544bf070873688ab873f46fd0d38480928ae3f2cd95",
+      "modern_greek_source_pass": 179,
+      "english": "When, however, despite their assaults on Oenoe and their attempts by every means, they failed to capture it, and the Athenians sent no herald, they departed from there and invaded Attica about eighty days after the events at Plataea [the entry of the Thebans], in the height of summer, when the grain was ripe. Their commander was Archidamus, son of Zeuxidamus, king of the Lacedaemonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.19.2",
+      "label": "Ενότητα 2.19.2",
+      "source_grc_sha256": "0263f0f9232dd3049d5c21e1b77dbd25f2788cda6d6771c48e2e5c674dca8e9b",
+      "modern_greek_source_pass": 179,
+      "english": "Having encamped, they first ravaged Eleusis and the Thriasian plain and routed a detachment of the Athenian cavalry near the place called Rheiti. They then advanced through Cropia with Mount Aegaleos on their right until they reached Acharnae, the largest of the so-called demes of Attica. They halted there, established their camp and remained for a long time devastating the land.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.20.1",
+      "label": "Ενότητα 2.20.1",
+      "source_grc_sha256": "8ddb1caa04273a05a43e4f550698fcfde7941dd88efec9e962c06f9c5384de69",
+      "modern_greek_source_pass": 179,
+      "english": "It is said that Archidamus, having drawn up his army at Acharnae as though about to give battle, remained there and did not descend into the plain during that invasion for the following reason.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.20.2",
+      "label": "Ενότητα 2.20.2",
+      "source_grc_sha256": "4e496a1aac5da86f8d4a1a5f8232ffeae4f6074af816d6723b5282de46e18815",
+      "modern_greek_source_pass": 179,
+      "english": "He hoped that the Athenians, who were at the height of their strength, with many young men and better prepared for war than ever before, might come out to confront him and would not endure seeing their land laid waste.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.20.3",
+      "label": "Ενότητα 2.20.3",
+      "source_grc_sha256": "db39b1a7926978dffc198c3e074be37ba1f41afcb3d00b022fc0a59cc3fdce8f",
+      "modern_greek_source_pass": 179,
+      "english": "Since they had not confronted him at Eleusis and in the Thriasian plain, he remained at Acharnae to see whether they would come out against him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.20.4",
+      "label": "Ενότητα 2.20.4",
+      "source_grc_sha256": "1bcc0cae456a7601beca7e674ebcce8751af431b721311f612254cc9a03ce454",
+      "modern_greek_source_pass": 179,
+      "english": "On the one hand, the locality appeared suitable for encampment; on the other, he believed that the Acharnians, who formed a substantial part of the city and could field three thousand hoplites, would not endure the devastation of their property but would urge all the Athenians to give battle. If, on the other hand, the Athenians did not come out against him during that invasion, he could in future ravage the plain and advance towards the city itself with greater security. For the Acharnians, having lost their own possessions, would not be equally willing to risk their lives for the property of others, and the Athenians would become divided.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.20.5",
+      "label": "Ενότητα 2.20.5",
+      "source_grc_sha256": "b5cb381682cb46fcc5d789129676101d1827de112464fa36683a86285a86472a",
+      "modern_greek_source_pass": 179,
+      "english": "With these considerations in mind Archidamus remained at Acharnae.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.21.1",
+      "label": "Ενότητα 2.21.1",
+      "source_grc_sha256": "dfa61f11bf178c50a4437eddf2d3ca076deec97688c1e84482f71586a6b9b73b",
+      "modern_greek_source_pass": 179,
+      "english": "While the army was in the vicinity of Eleusis and the Thriasian plain, the Athenians entertained some hope that it would advance no nearer. They recalled also Pleistoanax, son of Pausanias, king of the Lacedaemonians, who fourteen years before the present war had invaded Eleusis and the Thriasian plain with a Peloponnesian army and had withdrawn without advancing farther. On this account he had actually been exiled from Sparta, since he was believed to have been bribed [to withdraw].",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.21.2",
+      "label": "Ενότητα 2.21.2",
+      "source_grc_sha256": "f8078a1704d7cf2eb79a079b0bd0b9054014b6a07bed35c4c6c9930dc3b2b508",
+      "modern_greek_source_pass": 179,
+      "english": "But when they saw the army around Acharnae, sixty stadia from the city, they no longer considered the situation tolerable. Naturally it seemed terrible to them that their land should be devastated before their eyes, something the younger men had never witnessed and the older men had seen only during the Persian Wars. The Athenians generally, and especially the young, thought they ought to go out and confront the enemy rather than watch idly.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.21.3",
+      "label": "Ενότητα 2.21.3",
+      "source_grc_sha256": "56a4f44991d514ee812d9259ed24a98e329feb731aef22fa66fe56a8f76ee175",
+      "modern_greek_source_pass": 179,
+      "english": "They gathered in groups and disputed heatedly, some demanding that they go out to battle and others opposing them. The reciters of oracles uttered prophecies of every kind, to which each person listened according to his disposition. The Acharnians, considering themselves a substantial part of the Athenian population, urged an expedition more strongly than anyone else, since it was their own land that was being devastated. The city was in turmoil in every respect, and the citizens were angry with Pericles. They remembered nothing of the advice he had previously given them, but blamed him because, although their general, he did not lead them against the enemy, and held him responsible for everything they suffered.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.22.1",
+      "label": "Ενότητα 2.22.1",
+      "source_grc_sha256": "4b804923894c0cf79ac33c175d3a210799bbe9513ec639dbb88429bba4c7bb05",
+      "modern_greek_source_pass": 179,
+      "english": "Pericles saw that they were enraged by the present situation and were not exercising their best judgement. Confident, however, that his decision not to go out against the enemy was right, he convened neither the popular assembly nor any other meeting, lest, when gathered together, they should be carried away by anger and make an ill-considered decision. He guarded the city and maintained tranquillity as far as he could.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.22.2",
+      "label": "Ενότητα 2.22.2",
+      "source_grc_sha256": "e32d773a91c2ba58714a056741bfc1b2a126c8d6697e3a34d098bb2e0564f5b7",
+      "modern_greek_source_pass": 179,
+      "english": "He nevertheless continually dispatched cavalry to prevent the advance parties of the enemy army from damaging the fields near the city. At Phrygia a brief cavalry engagement took place between a unit of the Athenian cavalry, together with Thessalians, and the Boeotian cavalry. The Athenians and Thessalians were not at a disadvantage until hoplites came to assist the Boeotians, whereupon the Athenians and Thessalians were routed and a few of them were killed. They nevertheless recovered their dead on the same day without a truce.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.22.3",
+      "label": "Ενότητα 2.22.3",
+      "source_grc_sha256": "c2d28db696fe28d07c0b9b6cf1bf26cda9614b0b429b0e34a4fe7282a5b2215f",
+      "modern_greek_source_pass": 179,
+      "english": "The Peloponnesians erected a trophy on the following day. This assistance from the Thessalians to the Athenians was rendered in accordance with their old alliance. Men came from Larissa, Pharsalus, [Parasia], Crannon, Pyrasus, Gyrton and Pherae. The commanders from Larissa were Polymedes and Aristonous, each belonging to a different political faction, and from Pharsalus, Menon. The others too had their own commanders according to their respective cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.23.1",
+      "label": "Ενότητα 2.23.1",
+      "source_grc_sha256": "20cf7c540330f01d5d7fb5ae446e8a10a119e9e49a48bfce93f2298bb634f643",
+      "modern_greek_source_pass": 179,
+      "english": "When the Athenians did not come out to confront them in battle, the Peloponnesians departed from Acharnae and devastated some other demes between Mount Parnes and Brilessus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.23.2",
+      "label": "Ενότητα 2.23.2",
+      "source_grc_sha256": "520431082afa9659ffc6515fb322cc76c37d5e63cc44c59745398a61623f9217",
+      "modern_greek_source_pass": 179,
+      "english": "While the Peloponnesians were still in Attica, the Athenians sent the hundred ships they had been preparing around the Peloponnese, with a thousand hoplites and four hundred archers. Their generals were Carcinus, son of Xenotimus, Proteas, son of Epicles, and Socrates, son of Antigenes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.23.3",
+      "label": "Ενότητα 2.23.3",
+      "source_grc_sha256": "dce684acdac65681cd7ca220d9d490a7e8606424916c3d36f3d72f23a1ca73b0",
+      "modern_greek_source_pass": 179,
+      "english": "These men set out with this force and sailed around the Peloponnese. The Peloponnesians remained in Attica as long as their supplies lasted and withdrew through Boeotia, not by the route by which they had invaded. Passing through Oropus, they devastated the land called Graice, occupied by the Oropians, subjects of the Athenians. When they reached the Peloponnese, they disbanded and each returned to his own city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.24.1",
+      "label": "Ενότητα 2.24.1",
+      "source_grc_sha256": "98a0afe7efe1622eacc98fbf637e010efb1bbdade5949d7f9987b740ab971d1f",
+      "modern_greek_source_pass": 179,
+      "english": "After their departure the Athenians established guards on land and at sea, as they were to do throughout the war. They also decided to set aside a thousand talents from the funds on the Acropolis, to keep them separate and not spend them, but to conduct the war with the remainder. They prescribed death as the penalty for anyone who proposed or put to the vote the use of this money for any other purpose, unless the enemy attacked the city with a naval force and it was necessary to defend themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.24.2",
+      "label": "Ενότητα 2.24.2",
+      "source_grc_sha256": "8e21fd6e3de6e3f96e0144f1a3e272244c9ce85516790ccc4203169dfa2b62aa",
+      "modern_greek_source_pass": 179,
+      "english": "Together with the money, they set aside every year a hundred of their best triremes and separately appointed their trierarchs, so that none of them should be employed for any other purpose but only in conjunction with the money to meet the same danger, should the need arise.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.25.1",
+      "label": "Ενότητα 2.25.1",
+      "source_grc_sha256": "0d60a41cbe3be7f23fa113adbbe4cfaecb216d5c33516e501c111d79c47aede5",
+      "modern_greek_source_pass": 179,
+      "english": "The Athenians sailing around the Peloponnese with their hundred ships, together with the Corcyraeans who had come to assist them with fifty ships and certain other allies in those regions, inflicted damage at various points along the coast. They landed at Methone in Laconia and assaulted its wall, which was weak, while there were no men to defend it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.25.2",
+      "label": "Ενότητα 2.25.2",
+      "source_grc_sha256": "8d0b0e3f48095930f98c9c969e445da5413ae24f18c0e79b5aa283c8a5e9c87d",
+      "modern_greek_source_pass": 179,
+      "english": "Brasidas, son of Tellis, a Spartan in command of a garrison, happened to be in the region. As soon as he perceived what was happening, he hurried to the assistance of the inhabitants with a hundred hoplites. Running through the Athenian camp, while the Athenians were scattered in the countryside and occupied with the wall, he entered Methone. Losing a few of his men in entering, he saved the city, and for this daring deed was the first man to receive commendation at Sparta during the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.25.3",
+      "label": "Ενότητα 2.25.3",
+      "source_grc_sha256": "abc6d8f0961921d1d6fd5eaff51cd4126e5ba515b9e8d86d7c732713f15863cb",
+      "modern_greek_source_pass": 179,
+      "english": "The Athenians departed and continued sailing along the coast. Reaching Pheia in Elis, they ravaged the country for two days and defeated in battle three hundred picked men from Hollow Elis and the Eleans of the surrounding district who had hurried to their assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.25.4",
+      "label": "Ενότητα 2.25.4",
+      "source_grc_sha256": "3a3ad9c1f2d3ce8c35c0f309e0cc35d9d6fa98567b6a9fe666c2856f43ff1ade",
+      "modern_greek_source_pass": 179,
+      "english": "When a strong wind arose and they were distressed by the storm in a place without a harbour, most of them embarked on their ships and sailed round the promontory called Ichthys towards the harbour of Pheia. Meanwhile the Messenians and certain others who had been unable to embark proceeded by land and captured Pheia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.25.5",
+      "label": "Ενότητα 2.25.5",
+      "source_grc_sha256": "bb1edc84b6d9ff818f9ca12a6185bc86e852b2f60ae08f9b8dd61e82f0b8a5b3",
+      "modern_greek_source_pass": 179,
+      "english": "The ships then completed the voyage round the promontory, took them aboard and sailed away, abandoning Pheia, while the main body of the Elean army had already arrived to assist it. The Athenians sailed farther on and ravaged other districts.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.26.1",
+      "label": "Ενότητα 2.26.1",
+      "source_grc_sha256": "8d4cf827fbf421465dc73c4a0e38cabbae3fca6453b9c57eb9dc73c60b7a74e7",
+      "modern_greek_source_pass": 179,
+      "english": "About the same time the Athenians sent thirty ships to the coast of Locris, both to operate there and to protect Euboea. Their general was Cleopompus, son of Cleinias.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.26.2",
+      "label": "Ενότητα 2.26.2",
+      "source_grc_sha256": "adc006daf4e55b39707c0263af47a2bdaa4706174eccaf14f51aaff51421d46a",
+      "modern_greek_source_pass": 179,
+      "english": "He made landings, plundered certain coastal places, captured Thronium and took hostages from its inhabitants. At Alope he defeated in battle the Locrians who had hurried to its assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.27.1",
+      "label": "Ενότητα 2.27.1",
+      "source_grc_sha256": "73af67bc4e5299a8a57717d2a925e34b17ce977b452d7fb2b7ce47efb1f5d5b3",
+      "modern_greek_source_pass": 179,
+      "english": "During the same summer the Athenians expelled the Aeginetans from Aegina, together with their children and wives, accusing them of being among those chiefly responsible for the war against them. They also considered it more secure to occupy Aegina, situated so close to the Peloponnese, by sending settlers of their own. Shortly afterwards they did indeed send the new inhabitants there.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.27.2",
+      "label": "Ενότητα 2.27.2",
+      "source_grc_sha256": "181964246108bc21ffe22dafbb534e8f2e9c4a77193113b950a2a5b81dc03db7",
+      "modern_greek_source_pass": 179,
+      "english": "The Lacedaemonians granted the expelled Aeginetans Thyrea as a place to live and cultivate the land, both from hostility towards the Athenians and because the Aeginetans had benefited them at the time of the earthquake and the revolt of the Helots. The Thyreatid territory lies on the frontier between Argolis and Laconia and extends to the sea. Some of the Aeginetans settled there, while others dispersed throughout the rest of Greece.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.28.1",
+      "label": "Ενότητα 2.28.1",
+      "source_grc_sha256": "9f57ab4fd12ca564e386d3376e4f5de91edbee4d77cf7259fe11633c61ba4bdb",
+      "modern_greek_source_pass": 179,
+      "english": "During the same summer, at the new moon, when alone such an event appears to be possible, an eclipse of the sun occurred after midday. The sun appeared crescent-shaped, some stars became visible, and afterwards the whole disk of the sun reappeared.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.1",
+      "label": "Ενότητα 2.29.1",
+      "source_grc_sha256": "371c20eb30971f246647ffbf0cb269140e718fdf564ad994ce43b3c737315171",
+      "modern_greek_source_pass": 179,
+      "english": "In the same summer the Athenians made Nymphodorus of Abdera, son of Pythes, their proxenos and invited him to Athens, although they had previously regarded him as an enemy. Sitalces had married his sister, and Nymphodorus possessed great influence with him. The Athenians wished Sitalces, son of Teres and king of the Thracians, to become their ally.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.2",
+      "label": "Ενότητα 2.29.2",
+      "source_grc_sha256": "36e6e7b0be178db625e87bd38fe19a46cfb19e97c245a209777b45c73c15134a",
+      "modern_greek_source_pass": 179,
+      "english": "This Teres, father of Sitalces, was the first to establish a great kingdom for the Odrysians, extending it over a large part of the rest of Thrace. For a large portion of the Thracians also remains independent.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.3",
+      "label": "Ενότητα 2.29.3",
+      "source_grc_sha256": "b13f4ff8f498b6816bf45be0c33987699bbaf81df8a1f8f88d12a77be208bdfe",
+      "modern_greek_source_pass": 179,
+      "english": "This Teres was in no way related to Tereus, who had married Procne, daughter of Pandion of Athens, nor did they come from the same region of Thrace. Tereus lived at Daulis, in the region now called Phocis and at that time inhabited by Thracians. In that country the women committed the deed concerning Itys. And many poets, when mentioning the nightingale, call the bird the Daulian. It is also reasonable to suppose that Pandion arranged his daughter's marriage at such a distance with a view to mutual advantage, rather than in a place many days' journey away, among the Odrysians. Teres, who did not even bear the same name, was the first to become king with authority over the Odrysians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.4",
+      "label": "Ενότητα 2.29.4",
+      "source_grc_sha256": "e0043beceb06a8ca44954da0bbf0776275b1123da2d2160bf5721020e81c6232",
+      "modern_greek_source_pass": 179,
+      "english": "His son Sitalces, then, the Athenians made their ally, wishing him to help them subjugate the territories on the coast towards Thrace and Perdiccas.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.5",
+      "label": "Ενότητα 2.29.5",
+      "source_grc_sha256": "0979be1e91077d0001edb5b0df340894715aa96ea61b08e8e1af0f08f8f535bd",
+      "modern_greek_source_pass": 179,
+      "english": "When Nymphodorus came to Athens, he concluded the alliance with Sitalces, obtained Athenian citizenship for Sadocus, the son of Sitalces, and promised to bring the war in Thrace to an end. He said that he would persuade Sitalces to send the Athenians a Thracian army of cavalry and peltasts.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.6",
+      "label": "Ενότητα 2.29.6",
+      "source_grc_sha256": "a8642ce1579d632e129323fa7419b50d25a574b92a29e534f5a78bf9b7439527",
+      "modern_greek_source_pass": 179,
+      "english": "He also reconciled Perdiccas with the Athenians and persuaded them to restore Therme to him. Perdiccas immediately campaigned against the Chalcidians together with the Athenians and Phormio.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.29.7",
+      "label": "Ενότητα 2.29.7",
+      "source_grc_sha256": "c851cc39b52c7a38adeb0ca80f589c99f9251e8e7c315e43408a48eb9474f542",
+      "modern_greek_source_pass": 179,
+      "english": "Thus both Sitalces, son of Teres, king of the Thracians, and Perdiccas, son of Alexander, king of the Macedonians, became allies of the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.30.1",
+      "label": "Ενότητα 2.30.1",
+      "source_grc_sha256": "1944cd8c2360253913f0775a53f5082336f84aa8b940677755f92305df877dfb",
+      "modern_greek_source_pass": 179,
+      "english": "The Athenians with the hundred ships, still sailing around the Peloponnese, captured Sollium, a Corinthian settlement, and gave the territory and town exclusively to the Palaereans of Acarnania to possess. They also took Astacus by force, expelled its tyrant Euarchus and admitted Astacus into their alliance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.30.2",
+      "label": "Ενότητα 2.30.2",
+      "source_grc_sha256": "137baff1ab88ba04d8bd5a1ab0022a65ada634fa245f7fab2a29e3097229d94b",
+      "modern_greek_source_pass": 179,
+      "english": "They then sailed to the island of Cephallenia and won it over without a battle. Cephallenia lies opposite Acarnania and Leucas and has four cities, those of the Paleans, Cranians, Samaeans and Pronnaeans. Shortly afterwards the ships returned to Athens.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.31.1",
+      "label": "Ενότητα 2.31.1",
+      "source_grc_sha256": "7c518ef03048257cf08ad25d902319e752e3f3f88ef08c7e97afcaa5d523836b",
+      "modern_greek_source_pass": 179,
+      "english": "Towards autumn in the same summer, the Athenians, both citizens and resident foreigners, invaded the Megarid with a general mobilisation under Pericles, son of Xanthippus. The Athenians of the hundred ships which had sailed around the Peloponnese happened at that time to be already at Aegina on their way home. When they learned that the army of the city was in Megara with all its forces, they sailed to join it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.31.2",
+      "label": "Ενότητα 2.31.2",
+      "source_grc_sha256": "84090437efd4f2b30734863c7521582deaf852c228e45f1126dc8b081c50e99d",
+      "modern_greek_source_pass": 179,
+      "english": "This was the largest army the Athenians had assembled in one place, since the city was still at the height of its strength and had not been struck by the plague. The Athenians themselves numbered at least ten thousand hoplites, excluding the three thousand at Potidaea. The resident foreigners who invaded with them numbered at least three thousand hoplites, apart from the remaining considerable multitude of lightly armed men. Having ravaged most of the country, they withdrew.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.31.3",
+      "label": "Ενότητα 2.31.3",
+      "source_grc_sha256": "1c611212a6d7ca07e237942d30b4a39f50715588f6a8e8e86d93ea2f959e9d97",
+      "modern_greek_source_pass": 179,
+      "english": "Later too, during the war, the Athenians made further invasions of the Megarid every year, sometimes with cavalry and sometimes with all their forces, until they captured Nisaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.32.1",
+      "label": "Ενότητα 2.32.1",
+      "source_grc_sha256": "ddc9d67f50f477ac3e3f608908cf8e0173e2a56aa9e3c8bad3e36029bdf225e5",
+      "modern_greek_source_pass": 179,
+      "english": "Towards the end of the same summer, the Athenians also fortified Atalante, the previously uninhabited island near the Opuntian Locrians, as a stronghold to prevent raiders sailing from Opus and the rest of Locris from inflicting damage upon Euboea. These events took place in that summer after the Peloponnesians had withdrawn from Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.33.1",
+      "label": "Ενότητα 2.33.1",
+      "source_grc_sha256": "08b39a4e72d03b1283fbbbb1b9428b6921f0c1bef6af4351581c5c686f34c07b",
+      "modern_greek_source_pass": 179,
+      "english": "In the following winter the Acarnanian Euarchus, wishing to return to Astacus, persuaded the Corinthians to sail with forty ships and fifteen hundred hoplites and restore him to his city. He himself also recruited some mercenaries. The commanders of the force were Euphamidas, son of Aristonymus, Timoxenus, son of Timocrates, and Eumachus, son of Chrysis.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.33.2",
+      "label": "Ενότητα 2.33.2",
+      "source_grc_sha256": "d27cc12fbad25bc1400470419a0137d97fa9c1028a8f894e749f5d4c80007c72",
+      "modern_greek_source_pass": 179,
+      "english": "They sailed there and restored him. They also wished to win over certain coastal places in the rest of Acarnania and made the attempt. When they did not succeed, they sailed home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.33.3",
+      "label": "Ενότητα 2.33.3",
+      "source_grc_sha256": "cca692e6fca9e25d8c620767ef35c3bf896c15d733f6816236d30762ba5f1dfb",
+      "modern_greek_source_pass": 179,
+      "english": "While sailing along the coast they approached Cephallenia and landed in the territory of the Cranians. The Cranians deceived them by means of an agreement, attacked them unexpectedly and killed some of their men. The Corinthians were obliged to depart hurriedly and returned home.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
