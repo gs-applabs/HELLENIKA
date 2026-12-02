@@ -1,4 +1,4 @@
-<p align="center"><img src="gs-applabs-banner.svg" width="100%" alt="HELLENIKA"/></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-light.svg"/><img src="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-light.svg" alt="HELLENIKA" width="100%"/></picture></p>
 
 # Product showcase / Παρουσίαση προϊόντος
 
