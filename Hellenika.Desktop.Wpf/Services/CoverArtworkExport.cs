@@ -9,8 +9,29 @@ namespace Hellenika.Desktop.Wpf.Services;
 
 public static class CoverArtworkExport
 {
-    public static byte[] Front(WorkRecord work)=>Render(new BookCoverView{DataContext=work});
-    public static byte[] Back(WorkRecord work,BookDetail detail)=>Render(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)});
+    // Keep only the most recent composition for each face on this WPF thread.
+    // Key by displayed content so navigating or editing a book invalidates the image.
+    [ThreadStatic] private static (object Key,byte[] Bytes)? lastFront;
+    [ThreadStatic] private static (object Key,byte[] Bytes)? lastBack;
+
+    public static byte[] Front(WorkRecord work)
+    {
+        var key=new { work.FrontArtwork,work.DisplayTitle,work.DisplayAuthor,
+            work.SeriesSeal,work.AuthorPortrait,work.CoverImage,work.IllustrationCaption };
+        if(lastFront is not { } entry||!entry.Key.Equals(key))
+            lastFront=(key,Render(new BookCoverView{DataContext=work}));
+        return (byte[])lastFront.Value.Bytes.Clone();
+    }
+
+    public static byte[] Back(WorkRecord work,BookDetail detail)
+    {
+        var data=new BackcoverPrintData(work,detail);
+        var key=new { data.BackArtwork,data.SelectedTitleUpper,data.SelectedAuthorUpper,
+            data.BackcoverOne,data.BackcoverTwo,data.BackcoverText,data.HasBackcover };
+        if(lastBack is not { } entry||!entry.Key.Equals(key))
+            lastBack=(key,Render(new BookBackcoverView{DataContext=data}));
+        return (byte[])lastBack.Value.Bytes.Clone();
+    }
     internal static RenderTargetBitmap RenderBitmap(FrameworkElement element,double dpi=192)
     {
         var size=new Size(A5BookPrintService.Width,A5BookPrintService.Height);
