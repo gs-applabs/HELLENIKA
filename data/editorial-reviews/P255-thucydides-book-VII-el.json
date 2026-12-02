@@ -1,0 +1,1020 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 255,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "APPLIED_TO_CANONICAL_INDEX_TRAVERSAL_COMPLETE_SOURCE_QA_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-7",
+  "source_edition": "Jones/Perseus as displayed by Mouseia; not independently matched to corpus fingerprint",
+  "first_ref": "7.62.1",
+  "last_ref": "7.87.6",
+  "next_review_ref": "8.1.1",
+  "inspected_sections": 110,
+  "changed_sections": 23,
+  "targeted_source_comparison_sections": 23,
+  "modern_greek_read_only_sections": 82,
+  "limited_sections": 5,
+  "cumulative_book_VII_traversal_sections": 350,
+  "canonical_book_VII_target": 363,
+  "indexed_book_VII_target": 350,
+  "base_deltas": [
+    {
+      "pass": 213,
+      "original": "7058e16097735a0d1ad280c72b0737b82e22f78f",
+      "applied": "46c490e5facae490b037520edd29955f00be76fc"
+    },
+    {
+      "pass": 214,
+      "original": "c225e9eb1612b2769b68ede5e45f7e0289857525",
+      "applied": "ac7d537debd737c59aeef4a374259a7643b47503"
+    }
+  ],
+  "reviewed_refs": [
+    {
+      "ref": "7.62.1",
+      "source_grc_sha256": "e0dfe019ef6a46f9c9290c1dc6491a03320c47c03e0cfec017b2aa7540d3a355",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.62.2",
+      "source_grc_sha256": "d1e09456f90c7ada48184b601d3796e7741b3240c9f009785e3b0de2cb570eb1",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.62.3",
+      "source_grc_sha256": "ff3247171a53264c50108f6bada8b9c78135837e7f17c1c0011c6d0447e70f85",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.62.4",
+      "source_grc_sha256": "c0934585d8fd8fd16be50b2c50969a0ebc657505dc1b2d7cc55fab94660358c1",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.63.1",
+      "source_grc_sha256": "9abcbacd1b70f55f8c6648610d302ff190b55854fa6c658a1f5cba42f7ddefb5",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.63.2",
+      "source_grc_sha256": "85f50873262dcd2fa1214b2f988a64e09e0f2fb15e77763fef6780fa08c17c6c",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.63.3",
+      "source_grc_sha256": "f13d72d0042a4732bad829e9dd67532750d9c03b6d35287daef6afd658a9b2f4",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.63.4",
+      "source_grc_sha256": "10ebe3447eda99564871b5e2adae3c7cd273acea0051a8d165f54e1c8e0e9fc4",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.64.1",
+      "source_grc_sha256": "26f575ade8fb919637731cfb2b88174f04e62544f177e680ba3c24063fa54669",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.64.2",
+      "source_grc_sha256": "5ac53f2421cc5630b29d0fd7c203670ca6363fc019870eb8bbd56917f6977a1a",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.65.1",
+      "source_grc_sha256": "b6f57ed444dc6fef01913e5098039f670c332a55b169b0f6c8c8161f6519fef0",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.65.2",
+      "source_grc_sha256": "1964b9ac2acd3f9a722e6067add03fb83f78828ebe024d89da10d9ebdb4f524d",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.65.3",
+      "source_grc_sha256": "d5d09a76d391941fac6c56564d2342de93659399b04eb05309b1b8d2b9100998",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.66.1",
+      "source_grc_sha256": "575f732b00fa6b6e829f1ee1dbc14f8ec6e25b8f3c4a1a72b9b119d258b57b8d",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.66.2",
+      "source_grc_sha256": "bb26170b7bb70bf979338a8a05e926f37107ca4881134bd7e62e95dbf7370f19",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.66.3",
+      "source_grc_sha256": "ca4dc8885a59896a9b9ead8b89da260a0caa1324614333951c290d2130e93fec",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.67.1",
+      "source_grc_sha256": "696fd301618a97f6fdbbde0c5158dd97f060e8ce20dc074e5dde729416778b96",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.67.2",
+      "source_grc_sha256": "b21b52742c44fa273f18323ca944e029f34f76bf048bb08fe093810344bddb92",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.67.3",
+      "source_grc_sha256": "22db282b107af1f7821731adf5e0dd924f72348aebc45b4b83fef255515b40af",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.67.4",
+      "source_grc_sha256": "84f9d05ca6dd975487f0e89a63b0ccc7707864d1ce0eba48387f9d60f0ee5291",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.68.1",
+      "source_grc_sha256": "4e999906c9a2b198f7708147bf41ba23ab12a8c9e2032d6bbdd1dab67aaca08c",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.68.2",
+      "source_grc_sha256": "0441df840e83a0f076299229e4c7ff06e8516f1401d4b13adba4366d455472c3",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.68.3",
+      "source_grc_sha256": "f088d7472746c55d9b743e61fcf22e43a46b037288e7008a8bcfc565cc5772de",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.69.1",
+      "source_grc_sha256": "10b1ad9a2195e5c7223c7278235671ed7cc5ce397e62afc9698491366a406f7c",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.69.2",
+      "source_grc_sha256": "6b68df5a73f4a37ed517ed2ab7e03303de731bf3706ea5e64c032031c736469a",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.69.3",
+      "source_grc_sha256": "837969babd45c72143870f0dfad03e461e973c5b7ce9236574d557ab88dc301e",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.69.4",
+      "source_grc_sha256": "387f1f91d573ccbb544760f985bb00233261aee68c0da406381b05b848988e11",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.1",
+      "source_grc_sha256": "f2bca7338bee5edde30cfa610399f3c9e2c3522873dc5abcadf3e83b758e824d",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.2",
+      "source_grc_sha256": "c0cc558c7dba1c5741c5e184c23962b59a6929d622a81166a356b8e740eef48e",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.3",
+      "source_grc_sha256": "a95c0ee32c9e6dcb88af05852e77559715fa455af09890074459e2af2ac45d28",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.4",
+      "source_grc_sha256": "bb7c2caa7f514131feff5ff4f5a3e7a08c17a67d4b4fa42d71216ba141c297e4",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.5",
+      "source_grc_sha256": "d60c31552005cb49fdceed524563c6335d05323d13b92f7435ade9fde36b98ee",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.6",
+      "source_grc_sha256": "0fc911ddb2af12b2b474134a59987b7b20fc152cdfbcae8a42e45c1e314b4473",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.7",
+      "source_grc_sha256": "f8b017d76f144516fc09ef1cbefca3aee3b1ad9e6a7f462b4436abf94df64412",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.70.8",
+      "source_grc_sha256": "5e12266cf14757f0758fffcb4d509ac68aefe57e01a200991929af59142562ff",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.71.1",
+      "source_grc_sha256": "d0e2d3a054fee96efcf1b4dc126e3d43eecea8bc8f21164c8bc10fcda7d92210",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.71.2",
+      "source_grc_sha256": "3957c72ab9e6e68069ef8ae077ba758d27c6c3f5e8f6678a04662373774be19f",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.71.3",
+      "source_grc_sha256": "10d748c2241293d859422372b57eb526fbccb677cc7c5dd2a6204d7c1d007151",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.71.4",
+      "source_grc_sha256": "02a2cbd756e66ba53b5090418fa27752dae5784251117873c7957d60df0129b1",
+      "base_pass": 213,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.71.5",
+      "source_grc_sha256": "49a98c2ba5c9838f54db634b6ac5e66d709210d8733a99d0f71399d8c283d617",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.71.6",
+      "source_grc_sha256": "60e25e76ae24672b03bfbf945b8a67851f61d74574476bc4f7ccabe9f2e6a909",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.71.7",
+      "source_grc_sha256": "9231bfa529271811cc2467cfe4b7347133d3cbf55ac3850cfc16c04d198e38a9",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.72.1",
+      "source_grc_sha256": "8fa30a3f2472ddf33ce3f79d7670c90e1570c548175a0e02816e9f739979fcd1",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.72.2",
+      "source_grc_sha256": "2b8810cc19f11d0243269fab3bd29cd701c200b91c44136b4b2b3130b90ac547",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.72.3",
+      "source_grc_sha256": "88b11488696ee214c90014a180042b1d3947d40152011a70f5ac681eab138815",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.72.4",
+      "source_grc_sha256": "39a8e37721c915295d971a4ef9dcae85d8846ff8ef89e179aeeec69afd7902d2",
+      "base_pass": 213,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.73.1",
+      "source_grc_sha256": "abf4f92f4c36e2f05a5611d0734f1500217d6b3b77dbd5eed2a644e8f57f0ea4",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.73.2",
+      "source_grc_sha256": "36f8e77f8dca14593b5ba7aa007f000f7a3b56f8ffcd6449e8244fc3102163bb",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.73.3",
+      "source_grc_sha256": "7e893569f7ad07c3047b65692227860ca59d7bd5724a8c7864c05c2bc0fc6f31",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.73.4",
+      "source_grc_sha256": "99feaeb513a06f960f9687dc20cd9da9b7caa410a6f6a48d9827e8fb06162696",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.74.1",
+      "source_grc_sha256": "e8f17d8943a3947c1809f2e3e4147d7c6432dfd4a00bbce9319084b54e7467fc",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.74.2",
+      "source_grc_sha256": "b20e4e35a3b1a74eef494c3835688669306f6313b515569d9e417411eaaceedb",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.75.1",
+      "source_grc_sha256": "cf9c432534c3ac0951b89ad0d21f10e46d455f10781355849441e6a3eeb019bb",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.75.2",
+      "source_grc_sha256": "681aa7723cc83e06499da02663fb333aefc7226b71a90594da427f512e919bbe",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.75.3",
+      "source_grc_sha256": "3df1d424e610659b0f524a35a615e46c7699daf88b774db5c5b628c54ffdc069",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.75.4",
+      "source_grc_sha256": "dbec241b864dbb51fcb4213f6ad0cece7cb840b93fd457df285924c6df7c2106",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.75.5",
+      "source_grc_sha256": "30ff12b94dcea2ffe060a696185d7a67a151f3830e2480ce51e30b589ec49b53",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.75.6",
+      "source_grc_sha256": "e58c6c1dc3a5d221b678fbca587223e2fb0f330d5a77281da670b918e5bb48e2",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.75.7",
+      "source_grc_sha256": "0480dd9ae1ffe54633f9e90daca8567ba98e288e64112574f7902795407df6e3",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.76.1",
+      "source_grc_sha256": "7132f326e7f509c6b749ae1704f88ee22be51cfc54cf0915a6c0c53e099a4235",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.77.1",
+      "source_grc_sha256": "4d298667c5dc0c870f75a48de62da8aa569aa0361a47d53b179c37f91c7e0e49",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.77.2",
+      "source_grc_sha256": "9d357ed800614ee11430e9e7fc0cd9403525e7cc69b040749aea181eea710ff0",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.77.3",
+      "source_grc_sha256": "96537d38c55bbfd291ca375fef6fee8706ae623a2948808b3aa924491b6d69e7",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.77.4",
+      "source_grc_sha256": "64e61cae28895951845e7c216ce4c6e35ac4ebb49dfbbd6e1e8540e90b6513a4",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.77.5",
+      "source_grc_sha256": "aa82897aaa9772b4db01bfc14a56be0bd2d64a4c91aa1f1057fd6fa336d5686a",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.77.6",
+      "source_grc_sha256": "e3b6ddb19445107df23b010550e8d10fa974e4da8157a0532b09576a03ec5b19",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.77.7",
+      "source_grc_sha256": "8cc9013a4e7d74f37bb3b8079a54867bfd3b9a62e95276d69d5ace233a835e00",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.78.1",
+      "source_grc_sha256": "0e36333e4041ae8eafcf7217451aa69af153d92f5fda1ff70b4b99fac85b79e2",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.78.2",
+      "source_grc_sha256": "932ef939d73390413597b996a0e12c4722c056a2bf4b374f1ea17264fed0f996",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.78.3",
+      "source_grc_sha256": "b8d200c25fd756fb476ad4de0f1b5ba37fac58ede097cb354364eaff5402b043",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.78.4",
+      "source_grc_sha256": "49a2a437130b9d19168883eead6ab8fab80a4001902827cf54c5ab4ba8f8ed9a",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.78.5",
+      "source_grc_sha256": "17f96090e4f97d0ad95cda01cc48335bc87129f826c52db447a07fe90b3ab606",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.78.6",
+      "source_grc_sha256": "6b06d9676c093805bc1a6a0801040bdca930856c058e83b80d4bb31f6998e427",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.79.1",
+      "source_grc_sha256": "20a648218fd7b5a34b2006c248ade43a5ccbaca7d77adbd2386e3c13fdaa7ac0",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.79.2",
+      "source_grc_sha256": "180128e8b3c29987b752430ba101ff563af2e274aa3527683e9d42680ce11ce5",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.79.3",
+      "source_grc_sha256": "4849c923dd2065cae2e01e82a4817bd283c990e26436ca9e2a11e5bfcd311acf",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.79.4",
+      "source_grc_sha256": "120bba43b186375d8b648f4223974ef5cc5649b5682c6c23d5b3398205963dbc",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.79.5",
+      "source_grc_sha256": "1903dce4be5e9b2b81bea31da8f46af34c262c70d41fa2f5594d1aa6641b87dc",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.79.6",
+      "source_grc_sha256": "dc9fde16d9fe1d24be53a62724583dcccc9b9b62fe6703c1c0129bbb01790596",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.1",
+      "source_grc_sha256": "f5248cfb587cd6bc07f98b239a979b1dfb619319c9748d20e3436f82794ac4b6",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.2",
+      "source_grc_sha256": "98829ec1ebc53e409e33cbd659d909678108044f3a85301f26758bd3c4415a7d",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.3",
+      "source_grc_sha256": "a81f97a22cee7573eb04fde586f33cbb6f4c578a0c66f14769ffaf329d020b14",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.4",
+      "source_grc_sha256": "e3c410e28fc3de29d0d7dc24138389dac50c6ad2ec657b2259ecb4ce349085b6",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.5",
+      "source_grc_sha256": "e72859bccde5d289a3f7064450ec1f6aa48873fe19213cdf7d0177aacffdcd70",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.80.6",
+      "source_grc_sha256": "bf0ddde688d6b238f1ae765d4a84a19a348a2328b50ca9ba64303949e904d9b4",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.81.1",
+      "source_grc_sha256": "33639ffc9621a86e5461bd1788fb28b060fefc65f41c51d31adb2d4aa4d45652",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.81.2",
+      "source_grc_sha256": "7866a6a48a4aa0f85ee78c3030df89e354804b9b6b023745ba211e4c296e57a5",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.81.3",
+      "source_grc_sha256": "9ffe1f6344c35541c40cbb63add4611cea3c24e2a1340e9bbc3133ffab775824",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.81.4",
+      "source_grc_sha256": "c9f7cd319d4014f0c78f03d098b77ca0338213dd30480d88c02ebb283f57d1ae",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.81.5",
+      "source_grc_sha256": "6277dc3823ed5553679403d4eb5e2a0bb80b252c9471ccfd47fea8ce6fb5f2c8",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.82.1",
+      "source_grc_sha256": "f98483c5f8c0152a4993584db93dddae147e0eec9176a5c4bed7969ba27b8a7f",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.82.2",
+      "source_grc_sha256": "f8461795bc9e1061a34858089c2e4e472698e2e7f17d05b3c290969974fabff1",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.82.3",
+      "source_grc_sha256": "a753cc4a1367b3a214d56c4ec0d18e80cf424126d86cdbc37803b44794ded787",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.83.1",
+      "source_grc_sha256": "73d28b53d680558e720c1975ad1965cff9a7c466f49b7a392b89bae8eecdd940",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.83.2",
+      "source_grc_sha256": "34ba80a5657befc93904d8eda8fce6e0136ecae688e1107cde16d5f8b9b1c50e",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.83.3",
+      "source_grc_sha256": "7fa4942c54e6b12a483cd3351f537e7cfbccc607a6488abc222d3bb3284eca31",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.83.4",
+      "source_grc_sha256": "8356dd7f0b813c8337002190948e1d944add72e6d518eff2fcb92f37e60aa0e7",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.83.5",
+      "source_grc_sha256": "91fd75117ce556708b58c75e7ce2f41f89f0834bea27db675522780cd48b4640",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.85.3",
+      "source_grc_sha256": "a8bceae94a3155050c87955999e70d87547bd170c0aa512a2ceb8dfc9e496bb7",
+      "base_pass": 214,
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.86.1",
+      "source_grc_sha256": "a96b1f2bd1e289ce66900c85a09a3240920a4b1ec03e2c729a454d35a65a5c7c",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.86.2",
+      "source_grc_sha256": "73ab6bd7def1da4b260f97db17551b70a5bcb8899d63be9cad5f69438ec87eb3",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.86.3",
+      "source_grc_sha256": "73b1882013577f4dc21f3ce17094313fac331a03a52b0864fa175a30412e10b2",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.86.4",
+      "source_grc_sha256": "7fd992511b7df1f08ca27490f1d63f4c582aaa7b655561ad7d8dc9d438daea37",
+      "base_pass": 214,
+      "scope": "MODERN_GREEK_READ_ONLY"
+    },
+    {
+      "ref": "7.86.5",
+      "source_grc_sha256": "0556876b4a1430eb2e365bade8bdf291f0a70720bc6f5ffb35051465e134b774",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.87.1",
+      "source_grc_sha256": "2285e52b96873ef9f5691071483a5d71f46d3fc3e14bb7d185b1df274cd6064f",
+      "base_pass": 214,
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.87.2",
+      "source_grc_sha256": "5c7519c1e6935f03f16bd1bf0009187282022486547b48d32beff4cee0945498",
+      "base_pass": 214,
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.87.3",
+      "source_grc_sha256": "bd9b6a39e7bb015856f560f2a97b71c410ef03d5af656ce71180cc5870266c2c",
+      "base_pass": 214,
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.87.4",
+      "source_grc_sha256": "379ceb0f0c9027f3000079ad869215d0e08fd28cb4eda363330fbfc101075d0a",
+      "base_pass": 214,
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.87.5",
+      "source_grc_sha256": "b567dcdc49ad735d7b9f4aab7cd7ac26bf0c0a2cb8ffe44e4890561232b475cd",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    },
+    {
+      "ref": "7.87.6",
+      "source_grc_sha256": "0ab789398ed07ee1b271c41debfe7d75f2140de71d24c5e88ca358d699d612ab",
+      "base_pass": 214,
+      "scope": "TARGETED_SOURCE_COMPARISON"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "7.63.2",
+      "source_grc_sha256": "85f50873262dcd2fa1214b2f988a64e09e0f2fb15e77763fef6780fa08c17c6c",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "Και αυτά τα συνιστώ στους οπλίτες όχι λιγότερο από τους ναύτες",
+          "revised": "Και αυτά τα συνιστώ στους οπλίτες όχι λιγότερο απ’ ό,τι στους ναύτες",
+          "note": "Σαφέστερη σύνταξη του συγκριτικού οὐχ ἧσσον τῶν ναυτῶν."
+        }
+      ]
+    },
+    {
+      "ref": "7.63.3",
+      "source_grc_sha256": "f13d72d0042a4732bad829e9dd67532750d9c03b6d35287daef6afd658a9b2f4",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "να μην έχουν καταπλαγεί υπερβολικά από τις συμφορές",
+          "revised": "να μην έχουν χάσει υπερβολικά το θάρρος τους εξαιτίας των συμφορών",
+          "note": "ἐκπεπλῆχθαι: συντριβή του ηθικού."
+        }
+      ]
+    },
+    {
+      "ref": "7.63.4",
+      "source_grc_sha256": "10ebe3447eda99564871b5e2adae3c7cd273acea0051a8d165f54e1c8e0e9fc4",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "καθώς μόνο εσείς είστε ελεύθερα συμμέτοχοι στην ηγεμονία μας",
+          "revised": "καθώς μόνο εσείς συμμετέχετε ως ελεύθεροι στην ηγεμονία μας",
+          "note": "κοινωνοὶ ... ἐλευθέρως: ελεύθερη συμμετοχή στα οφέλη της ηγεμονίας."
+        }
+      ]
+    },
+    {
+      "ref": "7.64.2",
+      "source_grc_sha256": "5ac53f2421cc5630b29d0fd7c203670ca6363fc019870eb8bbd56917f6977a1a",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "για χάρη και των δύο",
+          "revised": "για χάρη τόσο των εδώ όσο και των εκεί Αθηναίων",
+          "note": "ὑπὲρ ἀμφοτέρων: οι δύο ομάδες του προηγούμενου χωρίου."
+        }
+      ]
+    },
+    {
+      "ref": "7.66.1",
+      "source_grc_sha256": "575f732b00fa6b6e829f1ee1dbc14f8ec6e25b8f3c4a1a72b9b119d258b57b8d",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "ότι ο αγώνας θα γίνει για λαμπρά μελλοντικά αγαθά",
+          "revised": "ότι ο αγώνας αποβλέπει σε εξίσου λαμπρά μελλοντικά επιτεύγματα",
+          "note": "ὑπὲρ καλῶν τῶν μελλόντων: αντιστοιχία προηγούμενων και μελλοντικών επιτευγμάτων."
+        }
+      ]
+    },
+    {
+      "ref": "7.66.3",
+      "source_grc_sha256": "ca4dc8885a59896a9b9ead8b89da260a0caa1324614333951c290d2130e93fec",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "ό,τι απομένει από την αυτοπεποίθησή τους γίνεται ασθενέστερο από όσο θα ήταν αν δεν είχαν αποκτήσει αρχικά αυτή την πεποίθηση",
+          "revised": "η αυτοπεποίθηση που τους απομένει είναι μικρότερη από εκείνη που θα είχαν αν εξαρχής δεν πίστευαν ότι υπερέχουν",
+          "note": "τὸ ὑπόλοιπον τῆς δόξης: η αυτοπεποίθηση που απομένει μετά τη διάψευση."
+        }
+      ]
+    },
+    {
+      "ref": "7.67.1",
+      "source_grc_sha256": "696fd301618a97f6fdbbde0c5158dd97f060e8ce20dc074e5dde729416778b96",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "Και στις επιχειρήσεις, κατά το μεγαλύτερο μέρος, η μεγαλύτερη ελπίδα προσφέρει και τη μεγαλύτερη προθυμία.",
+          "revised": "Και συνήθως, όταν αναλαμβάνει κανείς ένα εγχείρημα, οι μεγαλύτερες ελπίδες γεννούν και τη μεγαλύτερη προθυμία.",
+          "note": "τὰ δὲ πολλά: κατά κανόνα."
+        }
+      ]
+    },
+    {
+      "ref": "7.69.2",
+      "source_grc_sha256": "6b68df5a73f4a37ed517ed2ab7e03303de731bf3706ea5e64c032031c736469a",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "την πατροπαράδοτη αξία τους",
+          "revised": "τις αρετές των προγόνων τους",
+          "note": "τὰς πατρικὰς ἀρετάς: προγονικές αρετές, όχι αόριστη αξία."
+        },
+        {
+          "original": "την απεριόριστη ελευθερία όλων εκεί ως προς τον τρόπο της ζωής τους",
+          "revised": "την ελευθερία που είχαν όλοι εκεί να ζουν όπως ήθελαν, χωρίς να τους υπαγορεύεται ο τρόπος ζωής τους",
+          "note": "ἀνέπιτακτος ... ἐξουσία: απουσία επιβολής στον τρόπο ζωής."
+        },
+        {
+          "original": "μήπως φανούν ότι επαναλαμβάνουν παλαιότυπα πράγματα",
+          "revised": "μήπως φανούν σε κάποιον ότι επαναλαμβάνουν κοινότοπες παλιές παραινέσεις",
+          "note": "ἀρχαιολογεῖν: αναφορά σε παλαιά, καθιερωμένα επιχειρήματα."
+        }
+      ]
+    },
+    {
+      "ref": "7.71.1",
+      "source_grc_sha256": "d0e2d3a054fee96efcf1b4dc126e3d43eecea8bc8f21164c8bc10fcda7d92210",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "βρισκόταν σε μεγάλη αγωνία και ένταση",
+          "revised": "βρισκόταν σε μεγάλη αγωνία και ψυχική ένταση",
+          "note": "ξύστασις τῆς γνώμης: ένταση της ψυχικής κατάστασης."
+        }
+      ]
+    },
+    {
+      "ref": "7.71.2",
+      "source_grc_sha256": "3957c72ab9e6e68069ef8ae077ba758d27c6c3f5e8f6678a04662373774be19f",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "ο φόβος για το μέλλον δεν έμοιαζε με κανέναν άλλο",
+          "revised": "ο φόβος για το μέλλον ήταν ασύγκριτος",
+          "note": "οὐδενὶ ἐοικώς: απαράμιλλος φόβος."
+        }
+      ]
+    },
+    {
+      "ref": "7.71.3",
+      "source_grc_sha256": "10d748c2241293d859422372b57eb526fbccb677cc7c5dd2a6204d7c1d007151",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "ακολουθούσαν έντρομοι ακόμη και με τις κινήσεις του σώματός τους τις εναλλαγές των εντυπώσεών τους",
+          "revised": "μέσα στον τρόμο τους συνόδευαν ακόμη και με τις κινήσεις του σώματός τους κάθε μεταβολή της εντύπωσης που σχημάτιζαν",
+          "note": "τοῖς σώμασιν ... ξυναπονεύοντες: σωματική συμμετοχή των θεατών στην αγωνία."
+        }
+      ]
+    },
+    {
+      "ref": "7.71.4",
+      "source_grc_sha256": "02a2cbd756e66ba53b5090418fa27752dae5784251117873c7957d60df0129b1",
+      "base_pass": 213,
+      "changes": [
+        {
+          "original": "θρήνους, κραυγές, ότι νικούσαν, ότι ηττούνταν και όλα τα άλλα που ένα μεγάλο στράτευμα σε μεγάλο κίνδυνο αναγκάζεται να εκφωνεί με ποικίλους τρόπους",
+          "revised": "θρήνους, κραυγές, «νικούν!», «νικιούνται!» και κάθε λογής αναφωνήσεις που ξεσπούν από ένα μεγάλο στράτευμα μπροστά σε μεγάλο κίνδυνο",
+          "note": "νικῶντες κρατούμενοι: ζωντανή απόδοση των αντιφατικών αναφωνήσεων."
+        }
+      ]
+    },
+    {
+      "ref": "7.75.2",
+      "source_grc_sha256": "681aa7723cc83e06499da02663fb333aefc7226b71a90594da427f512e919bbe",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "και, αντί για τη μεγάλη ελπίδα, βρίσκονταν σε κίνδυνο τόσο οι ίδιοι όσο και η πόλη τους",
+          "revised": "και στη θέση των μεγάλων ελπίδων βρισκόταν πια ο κίνδυνος τόσο για τους ίδιους όσο και για την πόλη τους",
+          "note": "ἀντὶ μεγάλης ἐλπίδος: αντίθεση προσδοκίας και κινδύνου."
+        }
+      ]
+    },
+    {
+      "ref": "7.75.6",
+      "source_grc_sha256": "e58c6c1dc3a5d221b678fbca587223e2fb0f330d5a77281da670b918e5bb48e2",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "η υπόλοιπη ταλαιπωρία και η ίση κατανομή των δεινών",
+          "revised": "οι υπόλοιπες κακουχίες και το γεγονός ότι όλοι υπέφεραν εξίσου",
+          "note": "αἰκία / ἰσομοιρία τῶν κακῶν: κοινή κακουχία."
+        }
+      ]
+    },
+    {
+      "ref": "7.75.7",
+      "source_grc_sha256": "0480dd9ae1ffe54633f9e90daca8567ba98e288e64112574f7902795407df6e3",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "ξεκινούσαν τώρα με λόγια αντίθετου οιωνού",
+          "revised": "ξεκινούσαν τώρα με δυσοίωνες αναφωνήσεις",
+          "note": "τοῖς ἐναντίοις ἐπιφημίσμασιν: αντίθεση προς ευχές και παιάνες."
+        }
+      ]
+    },
+    {
+      "ref": "7.77.2",
+      "source_grc_sha256": "9d357ed800614ee11430e9e7fc0cd9403525e7cc69b040749aea181eea710ff0",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "έχω τηρήσει πολλά από τα καθιερωμένα έθιμα απέναντι στους θεούς",
+          "revised": "έχω ζήσει τηρώντας πολλά από όσα ορίζει η ευσέβεια απέναντι στους θεούς",
+          "note": "νόμιμα δεδιῄτημαι: διαρκής τρόπος ζωής."
+        }
+      ]
+    },
+    {
+      "ref": "7.77.3",
+      "source_grc_sha256": "96537d38c55bbfd291ca375fef6fee8706ae623a2948808b3aa924491b6d69e7",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "ενώ οι συμφορές με φοβίζουν περισσότερο από όσο θα δικαιολογούσε η ζωή μου",
+          "revised": "ενώ οι συμφορές που με φοβίζουν δεν ανταποκρίνονται σε όσα θεωρώ ότι αξίζω",
+          "note": "οὐ κατ’ ἀξίαν: η συμφορά δεν αντιστοιχεί στην αξία του ομιλητή."
+        }
+      ]
+    },
+    {
+      "ref": "7.77.7",
+      "source_grc_sha256": "8cc9013a4e7d74f37bb3b8079a54867bfd3b9a62e95276d69d5ace233a835e00",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "οι υπόλοιποι θα ξαναδείτε όσα επιθυμείτε",
+          "revised": "όσοι είστε σύμμαχοι θα ξαναδείτε όσα λαχταράτε",
+          "note": "οἱ ἄλλοι ... οἱ Ἀθηναῖοι: διάκριση συμμάχων και Αθηναίων."
+        }
+      ]
+    },
+    {
+      "ref": "7.79.3",
+      "source_grc_sha256": "4849c923dd2065cae2e01e82a4817bd283c990e26436ca9e2a11e5bfcd311acf",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "όταν το έτος πλησιάζει ήδη προς το φθινόπωρο",
+          "revised": "όταν η εποχή του έτους πλησιάζει πια στο φθινόπωρο",
+          "note": "τοῦ ἔτους πρὸς μετόπωρον: εποχική μετάβαση."
+        }
+      ]
+    },
+    {
+      "ref": "7.86.3",
+      "source_grc_sha256": "73b1882013577f4dc21f3ce17094313fac331a03a52b0864fa175a30412e10b2",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "ο χειρότερος εχθρός των Λακεδαιμονίων",
+          "revised": "ο πιο άσπονδος εχθρός των Λακεδαιμονίων",
+          "note": "πολεμιώτατον: βαθμός έχθρας και όχι ηθική αξιολόγηση."
+        },
+        {
+          "original": "ο πιο φιλικός προς αυτούς",
+          "revised": "ο πιο προσφιλής σε αυτούς",
+          "note": "ἐπιτηδειότατον: σχέση εύνοιας προς τον Νικία."
+        }
+      ]
+    },
+    {
+      "ref": "7.86.5",
+      "source_grc_sha256": "0556876b4a1430eb2e365bade8bdf291f0a70720bc6f5ffb35051465e134b774",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "για τέτοια αιτία ή για κάποια πολύ κοντινή σε αυτές",
+          "revised": "για τέτοια αιτία ή για κάποια πολύ παρόμοια",
+          "note": "τοιαύτῃ ἢ ὅτι ἐγγύτατα: επιφύλαξη του αφηγητή."
+        },
+        {
+          "original": "εξαιτίας της σταθερής προσήλωσής του σε όσα θεωρούνταν αρετή",
+          "revised": "επειδή ολόκληρη η ζωή του ήταν αφιερωμένη στην άσκηση όσων αναγνωρίζονταν ως αρετή",
+          "note": "πᾶσαν ... ἐπιτήδευσιν: συνολική ηθική στάση του Νικία."
+        }
+      ]
+    },
+    {
+      "ref": "7.87.5",
+      "source_grc_sha256": "b567dcdc49ad735d7b9f4aab7cd7ac26bf0c0a2cb8ffe44e4890561232b475cd",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "από τα ελληνικά γεγονότα που γνωρίζουμε από προφορικές παραδόσεις",
+          "revised": "από τα ελληνικά γεγονότα που γνωρίζουμε από προφορική μαρτυρία",
+          "note": "ἀκοῇ: προφορική πληροφόρηση, όχι αναγκαστικά παράδοση."
+        }
+      ]
+    },
+    {
+      "ref": "7.87.6",
+      "source_grc_sha256": "0ab789398ed07ee1b271c41debfe7d75f2140de71d24c5e88ca358d699d612ab",
+      "base_pass": 214,
+      "changes": [
+        {
+          "original": "έχοντας υποστεί τεράστια δεινά σε κάθε άποψη",
+          "revised": "έχοντας υποστεί τεράστια δεινά από κάθε άποψη",
+          "note": "Γλωσσική εξομάλυνση της έκφρασης καθ’ όλα."
+        }
+      ]
+    }
+  ],
+  "excluded_partial_refs": [
+    "7.29.2",
+    "7.29.3",
+    "7.29.5",
+    "7.30.1",
+    "7.30.2",
+    "7.84.1",
+    "7.84.2",
+    "7.84.3",
+    "7.84.4",
+    "7.84.5",
+    "7.85.1",
+    "7.85.2",
+    "7.85.4"
+  ],
+  "remaining_limited_refs": [
+    "7.85.3",
+    "7.87.1",
+    "7.87.2",
+    "7.87.3",
+    "7.87.4"
+  ],
+  "notes": [
+    "Greek-only workstream. English files untouched.",
+    "All 110 existing modern Greek passages read; targeted original-text comparison for the changed references, not a complete source collation. Some passages read only or retained with limited scope. Source fingerprints inherited, not independently recomputed.",
+    "Prior cumulative review records are historical claims, not independently verified by this pass.",
+    "All 350 indexed passages now traversed; 13 abridged passages remain outside the index. Final critical and production certification pending. Next Book VIII."
+  ]
+}
