@@ -1,0 +1,403 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN026-A",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "New English translation directly from pinned Perseus Greek XML, aligned to Modern Greek P189/P190. Source hashes inherited from the delta metadata, not independently recomputed. Second editorial reading and runtime integration pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P189.json",
+      "git_blob": "f665151314010a2c0d2c879b2e5f80716040645d"
+    },
+    {
+      "path": "data/translation-deltas/P190.json",
+      "git_blob": "43134f8f89cd4cef23f8509aa390162a2394029e"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 38,
+    "cumulative_draft_sections": 236,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.51.3",
+      "note": "Review topographic interpretation of the channel and projecting towers."
+    },
+    {
+      "ref": "3.52.5",
+      "note": "Proxenus retained as a technical term for a citizen representing another city's interests."
+    },
+    {
+      "ref": "3.55.3",
+      "note": "Citizenship renders πολιτείας μετέλαβεν; retain political status rather than generic fellowship."
+    },
+    {
+      "ref": "3.56.7",
+      "note": "Review the difficult closing syntax and relationship between durable gratitude and immediate advantage."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.48.1",
+      "label": "Ενότητα 3.48.1",
+      "source_grc_sha256": "21b5d4c1d5902ee0623669e4dfce8decbb13657d1be5a07b9aef9752b0e19fff",
+      "modern_greek_source_pass": 189,
+      "english": "You, then, recognising that this proposal is the better one, and attaching no greater weight either to pity or to leniency, by which I too forbid you to be influenced, should heed me on the strength of the very arguments I have put before you: judge at your leisure those Mytilenaeans whom Paches sent away as wrongdoers, and allow the rest to remain in their city.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.48.2",
+      "label": "Ενότητα 3.48.2",
+      "source_grc_sha256": "bcebdfb40e46ba2ffd25b369b38da01074a2799cfce270d7dce8bcfb76c3049c",
+      "modern_greek_source_pass": 189,
+      "english": "For this policy will be advantageous in the future and is already formidable to our enemies. A man who deliberates well in dealing with his adversaries is stronger than one who attacks them foolishly with deeds of might.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.49.1",
+      "label": "Ενότητα 3.49.1",
+      "source_grc_sha256": "ea2b5eed7068d3a28dac8cd121d71d604b4b591c42832317debe3f1e9de538a8",
+      "modern_greek_source_pass": 190,
+      "english": "Such were the words of Diodotus. Although these opinions, the most opposed to one another, had been expressed, the Athenians still found the decision hotly contested, and the vote by show of hands was nearly equal; but the opinion of Diodotus prevailed.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.49.2",
+      "label": "Ενότητα 3.49.2",
+      "source_grc_sha256": "84ba1b8c31f4f4ac36da4bfc7edffab798bc110653098c41b503e26a0c126e57",
+      "modern_greek_source_pass": 190,
+      "english": "They immediately dispatched another trireme in haste, lest the earlier one arrive first and they find the city destroyed. It had a lead of about a day and a night.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.49.3",
+      "label": "Ενότητα 3.49.3",
+      "source_grc_sha256": "c516a96e50b98b8f82542fdd3e0c2028d47b2323ed842e7e7a385b0a7651cd23",
+      "modern_greek_source_pass": 190,
+      "english": "The Mytilenaean envoys provided the ship with wine and barley meal and promised great rewards if the crew arrived in time. The voyage was pressed with such urgency that the men ate barley meal kneaded with wine and oil while rowing, and some took their sleep in turns while the others rowed.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.49.4",
+      "label": "Ενότητα 3.49.4",
+      "source_grc_sha256": "47894639f8c4d1317cfeaf63bd8d4b5375580badae451e8f002b2aa3858f63b5",
+      "modern_greek_source_pass": 190,
+      "english": "As chance would have it, no contrary wind arose; the first ship was sailing without haste on an unnatural errand, while the second was being hurried in this fashion. The former arrived only far enough ahead for Paches to have read the decree and be about to carry out the decision, when the latter put in after it and prevented the destruction. So close did Mytilene come to disaster.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.50.1",
+      "label": "Ενότητα 3.50.1",
+      "source_grc_sha256": "31b0590f328ca9ac607d458825bdfeb87f21a2a0942f4d1e5a1316216eaf3815",
+      "modern_greek_source_pass": 190,
+      "english": "As for the other men whom Paches had sent away as chiefly responsible for the revolt, the Athenians put them to death on Cleon's proposal (they numbered a little over a thousand), demolished the walls of Mytilene and took possession of its ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.50.2",
+      "label": "Ενότητα 3.50.2",
+      "source_grc_sha256": "2ddc72c5389cf1128c0b04b33fa24bea48c7785658674445701637e50be04f2f",
+      "modern_greek_source_pass": 190,
+      "english": "Later they imposed no tribute on the Lesbians, but divided the land, except that of the Methymnaeans, into three thousand allotments. They reserved three hundred as sacred to the gods and sent out their own citizens who had drawn the remaining allotments as cleruchs. The Lesbians themselves worked the land, having agreed to pay these men two minas of silver annually for each allotment.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.50.3",
+      "label": "Ενότητα 3.50.3",
+      "source_grc_sha256": "74bc000d22ca9093da5f17e12432ba04f207e937f5a5db3e665cdad036714668",
+      "modern_greek_source_pass": 190,
+      "english": "The Athenians also took possession of the small towns on the mainland over which the Mytilenaeans had held sway, and these were thereafter subject to Athens. Such was the course of events in Lesbos.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.51.1",
+      "label": "Ενότητα 3.51.1",
+      "source_grc_sha256": "ac32a0fbaf1d11e1b9a3a25c3e7d7044f1f041f2a7f8eae2a40878cbdea6039f",
+      "modern_greek_source_pass": 190,
+      "english": "In the same summer, after the capture of Lesbos, the Athenians, under the command of Nicias son of Niceratus, marched against Minoa, the island lying off Megara. The Megarians had built a tower there and used it as a fortress.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.51.2",
+      "label": "Ενότητα 3.51.2",
+      "source_grc_sha256": "cfa4b48930af786a1d727f81a6bcbbd57799f75201384458f2994e780a415676",
+      "modern_greek_source_pass": 190,
+      "english": "Nicias wanted the Athenians to maintain their watch from this point, at a shorter distance, rather than from Budorum and Salamis, both to prevent the Peloponnesians from putting out triremes undetected, as had happened before, or sending out raiders, and at the same time to prevent anything from being brought in by sea to the Megarians.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.51.3",
+      "label": "Ενότητα 3.51.3",
+      "source_grc_sha256": "b2b4fd2170e8a3ae8a00c85229dd66919a636e63703383f09fccd53c1c004572",
+      "modern_greek_source_pass": 190,
+      "english": "First, therefore, he took by means of engines operating from the sea two projecting towers belonging to Nisaea and cleared the passage into the channel beside the island. He then built a wall cutting off the approach from the mainland, where a bridge across the shallows enabled reinforcements to reach the island, which lay not far from the shore.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.51.4",
+      "label": "Ενότητα 3.51.4",
+      "source_grc_sha256": "e122befd832a542751397d8ec10d2533cb23a824dcfd53ed999fdd70744fa237",
+      "modern_greek_source_pass": 190,
+      "english": "When they had accomplished this in a few days, he also left a fortification and a garrison on the island itself and withdrew with his army.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.52.1",
+      "label": "Ενότητα 3.52.1",
+      "source_grc_sha256": "6b493cf9da3fc61790d0e93e74466e69fb8e9004f3e86862e25fbff727cb8380",
+      "modern_greek_source_pass": 190,
+      "english": "At about the same time that summer, the Plataeans, who had no food left and could no longer endure the siege, came to terms with the Peloponnesians in the following manner.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.52.2",
+      "label": "Ενότητα 3.52.2",
+      "source_grc_sha256": "4725514774d118afc722ab4e8797d270ef6d49461ef31a4afe938e5911555d3f",
+      "modern_greek_source_pass": 190,
+      "english": "The besiegers were attacking their wall, and they were unable to defend themselves. The Lacedaemonian commander, perceiving their weakness, did not wish to take the city by force. He had received instructions from Sparta that, if a treaty should ever be concluded with the Athenians and both sides agreed to restore places held by conquest, Plataea should not have to be restored, its inhabitants having come over voluntarily. He therefore sent them a herald to ask whether they were willing to surrender the city of their own accord to the Lacedaemonians and accept them as judges, on the understanding that the guilty would be punished but no one contrary to justice.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.52.3",
+      "label": "Ενότητα 3.52.3",
+      "source_grc_sha256": "3828a7b9baea996386a50b43713cc2a4e24330d0b8e17a812a23e66006a75118",
+      "modern_greek_source_pass": 190,
+      "english": "Such was the herald's message. The Plataeans, being by now at their weakest, surrendered the city. The Peloponnesians supplied them with food for several days, until the five judges arrived from Lacedaemon.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.52.4",
+      "label": "Ενότητα 3.52.4",
+      "source_grc_sha256": "d7497130fa3047ee1c42b68886a47d75dd63373ce37d4a59736b3ac413a93c7f",
+      "modern_greek_source_pass": 190,
+      "english": "When they arrived, no accusation was put forward. Instead, summoning the Plataeans, they asked them this one question: whether they had rendered any service to the Lacedaemonians and their allies in the present war.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.52.5",
+      "label": "Ενότητα 3.52.5",
+      "source_grc_sha256": "189e56af9aabc622f3362ddf98d944e75f82cddd824e46e79aea4d1ff8ac90c6",
+      "modern_greek_source_pass": 190,
+      "english": "The Plataeans asked permission to speak at greater length and appointed as their spokesmen Astymachus son of Asopolaus and Lacon son of Aeimnestus, who was the proxenus of the Lacedaemonians. Coming forward, they spoke as follows.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.53.1",
+      "label": "Ενότητα 3.53.1",
+      "source_grc_sha256": "d59e96773a5bc2a79105a671bf04d8ead11c815f922eebc37252321f92b3a4a9",
+      "modern_greek_source_pass": 190,
+      "english": "Lacedaemonians, we surrendered our city in reliance upon you, not expecting to undergo a trial of this kind but one more in accordance with established practice. Nor would we have consented to appear before any judges other than yourselves, as indeed we now do, believing that we would receive the fairest treatment.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.53.2",
+      "label": "Ενότητα 3.53.2",
+      "source_grc_sha256": "6fc23aa957d778f6b936de32c1613c4db10628126c74e834d315484671449c0f",
+      "modern_greek_source_pass": 190,
+      "english": "Now we fear that we have been mistaken in both respects. We have good reason to suspect that the trial concerns the gravest of issues and that you may not prove impartial. We infer this from the fact that no prior accusation has been made against us to which we might reply (we ourselves had to request leave to speak), and from the brevity of the question: a truthful answer tells against us, while a false one is open to refutation.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.53.3",
+      "label": "Ενότητα 3.53.3",
+      "source_grc_sha256": "7870675fb9689ab829ecbbf1941d4c3753bc17c2e1754e548be008b2098c0c01",
+      "modern_greek_source_pass": 190,
+      "english": "Finding ourselves at a loss on every side, we are compelled to speak and think it safer to run the risk after saying something. For in circumstances such as ours, even an argument left unspoken might give rise to self-reproach, on the ground that, had it been uttered, it might have saved us.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.53.4",
+      "label": "Ενότητα 3.53.4",
+      "source_grc_sha256": "ce075ff4b205dcd31c6a547584b20eb3f488eacbcbd5e11c5f1da5d06fd8f266",
+      "modern_greek_source_pass": 190,
+      "english": "In addition to our other difficulties, persuasion too is hard for us. If we were strangers to one another, we might benefit by adducing evidence of matters unknown to you. As it is, we shall speak to men who know everything; and we fear not that you have already judged our merits inferior to your own and will make that a charge against us, but that, to oblige others, we are being brought before a decision already made.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.1",
+      "label": "Ενότητα 3.54.1",
+      "source_grc_sha256": "d7272b5e1e318b2488ac1877aa45b26d4fdfd9253a3beaf00d6e0554bc321b14",
+      "modern_greek_source_pass": 190,
+      "english": "Nevertheless, we shall set out such just claims as we have, both regarding our differences with the Thebans and in relation to you and the other Greeks; we shall recall the services we have rendered and try to persuade you.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.2",
+      "label": "Ενότητα 3.54.2",
+      "source_grc_sha256": "5fd2750006eabc2b9bf10c247bfc256e755c42801483bc88c16d9ce6cc5cc1da",
+      "modern_greek_source_pass": 190,
+      "english": "In answer to the brief question whether we have done any service to the Lacedaemonians and their allies in this war, we say that, if you question us as enemies, you have suffered no wrong in receiving no benefit from us; but if you regard yourselves as our friends, the greater wrong lies with those who have marched against us.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.3",
+      "label": "Ενότητα 3.54.3",
+      "source_grc_sha256": "7c712bbb76350a301eb6242d08ac0b2c32c2f9d2fc254a357ce130873f71abb4",
+      "modern_greek_source_pass": 190,
+      "english": "In time of peace and in the struggle against the Persian we proved ourselves good men: we were not the first to break the peace now, and then, alone among the Boeotians, we joined in attacking him for the freedom of Greece.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.4",
+      "label": "Ενότητα 3.54.4",
+      "source_grc_sha256": "b0ca700f3b8ae6467dfc4d1d7d7a06f8fc7e1aea4e7834e4d669453e75bdfd1b",
+      "modern_greek_source_pass": 190,
+      "english": "Although inhabitants of the mainland, we fought at sea off Artemisium, and in the battle fought on our own soil we stood beside you and Pausanias. Whatever other danger befell the Greeks at that time, we took part in all of it beyond our strength.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.5",
+      "label": "Ενότητα 3.54.5",
+      "source_grc_sha256": "15aefd205f0fc9a923b58af1533fc70bd5195bddd846228a54f275d1da832176",
+      "modern_greek_source_pass": 190,
+      "english": "And to you in particular, Lacedaemonians, when Sparta was beset by the greatest fear after the earthquake and the revolt of the Helots to Ithome, we sent a third of our own number to your assistance. It is not reasonable to forget these things.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.1",
+      "label": "Ενότητα 3.55.1",
+      "source_grc_sha256": "0f8d39c6d6110a6c9f5752090907f9ebf7e89a00afc67ea4e39cc793742f661e",
+      "modern_greek_source_pass": 190,
+      "english": "Such was the character we sought to display in the greatest events of the past; only later did we become enemies. And you were responsible. When the Thebans sought to overpower us and we asked you for an alliance, you rejected us and told us to turn to the Athenians, who were near, whereas you lived far away.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.2",
+      "label": "Ενότητα 3.55.2",
+      "source_grc_sha256": "4f1be41c954b4c0144a04d0207227f508656340df287b9ea6b433587df385dba",
+      "modern_greek_source_pass": 190,
+      "english": "Yet in the war you have neither suffered nor stood to suffer anything particularly serious at our hands.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.3",
+      "label": "Ενότητα 3.55.3",
+      "source_grc_sha256": "9c4d923414a11d5b767c15538fcb3b9eada541063c7a3252e6253a84139c0909",
+      "modern_greek_source_pass": 190,
+      "english": "If we were unwilling to revolt from Athens at your bidding, we did no wrong. The Athenians had come to our aid against the Thebans when you shrank from doing so, and it was no longer honourable to betray them, especially since we had benefited from them, had ourselves sought them as allies in our need, and had obtained a share in their citizenship. It was natural that we should willingly follow their orders.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.4",
+      "label": "Ενότητα 3.55.4",
+      "source_grc_sha256": "cf06fd2e1541fd2ad1ac9474a309d8d7d344c224696a85d375e58fca955f2837",
+      "modern_greek_source_pass": 190,
+      "english": "If anything was done amiss in the policies which either of you directed your allies to follow, the responsibility rests not with the followers but with those who led them into wrongful courses.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.1",
+      "label": "Ενότητα 3.56.1",
+      "source_grc_sha256": "a1db01d8676ab6a80a1930d8edacc0982c3decad31838f748c8f179b880e847b",
+      "modern_greek_source_pass": 190,
+      "english": "The Thebans have wronged us in many other ways; their latest offence, through which we are now suffering as we do, is known to you yourselves.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.2",
+      "label": "Ενότητα 3.56.2",
+      "source_grc_sha256": "70f1d2e892cc6218706998d44b09932aecf3a3f4f7d4851a8603596990dc7ebf",
+      "modern_greek_source_pass": 190,
+      "english": "When they attempted to seize our city during a truce and, what is more, during a sacred period of the month, we rightly punished them in accordance with the law established among all peoples, that it is permissible in the sight of the gods to repel an attacking enemy. We should not reasonably be made to suffer now on their account.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.3",
+      "label": "Ενότητα 3.56.3",
+      "source_grc_sha256": "24f4e6105d2136a5db62f61b42d08a25f045ef85e277c1c756cad0982777f132",
+      "modern_greek_source_pass": 190,
+      "english": "For if you take your own immediate advantage and their hostility as the measure of justice, you will show yourselves not true judges of what is right but rather servants of expediency.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.4",
+      "label": "Ενότητα 3.56.4",
+      "source_grc_sha256": "d4ddd7118727cf9881dd09967ff602dcd8ace7542b88e3f394bdf2cb311da4c3",
+      "modern_greek_source_pass": 190,
+      "english": "Yet if they seem useful to you now, we and the other Greeks were far more useful then, when you were in greater danger. Now it is you who advance as a terror to others, whereas at that critical time, when the barbarian was bringing slavery upon all, these men were on his side.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.5",
+      "label": "Ενότητα 3.56.5",
+      "source_grc_sha256": "399bf0014f04d2bb71e4db1cf68f86316456cbdd460831dc82370db16bfa78a7",
+      "modern_greek_source_pass": 190,
+      "english": "It is just to set our zeal at that time against our present error, if indeed any error has been committed. You will find the greater set against the lesser, and displayed at a time when it was rare for any Greek to oppose the might of Xerxes with courage, and when greater praise was given not to those who pursued their own advantage in safety against the invasion, but to those who were willing to hazard themselves for the better cause.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.6",
+      "label": "Ενότητα 3.56.6",
+      "source_grc_sha256": "399cd6be99e11c9da67e6e69d08afb2d2408d05fd02495c8c3a0636f1639bb84",
+      "modern_greek_source_pass": 190,
+      "english": "We were among those men and were honoured in the foremost rank; now we fear that we may be destroyed on the very same grounds, because we chose the Athenians out of justice rather than yourselves for gain.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.7",
+      "label": "Ενότητα 3.56.7",
+      "source_grc_sha256": "72d489b1b7a05c9d1240509d15b354e1c32720f0ec55f557b6af18bddfdfa4a0",
+      "modern_greek_source_pass": 190,
+      "english": "Yet you ought to be seen to hold the same judgement consistently about the same matters, and to regard expediency as consisting in nothing other than the fact that, whenever good allies possess a lasting assurance of gratitude for their merit, your own immediate advantage too may thereby be secured.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
