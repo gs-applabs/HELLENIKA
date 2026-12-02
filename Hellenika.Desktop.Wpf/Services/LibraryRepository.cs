@@ -106,7 +106,6 @@ public sealed class LibraryRepository : IDisposable
             foreach(var entry in doc.RootElement.GetProperty("entries").EnumerateObject())
             {
                 if(!works.TryGetValue(entry.Name,out var work))continue; // isolated CI fixture
-                if(work.GreekTranslated+work.EnglishTranslated<=0)throw new InvalidDataException("Editorial supplement for untranslated work: "+entry.Name);
                 if(GetString(entry.Value,"author_id")!=work.AuthorId||GetString(entry.Value,"bundle")!=work.Bundle)
                     throw new InvalidDataException("Editorial edition identity mismatch: "+entry.Name);
                 var paragraphs=entry.Value.GetProperty("paragraphs").EnumerateArray().Select(p=>p.GetString()??"").ToArray();

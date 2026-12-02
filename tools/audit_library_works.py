@@ -51,7 +51,6 @@ def main():
             for wid,v in json.loads(path.read_text(encoding="utf-8")).get("entries",{}).items():
                 w=catalogue[wid]
                 assert v["bundle"]==w["bundle"] and v["author_id"]==w["author"],wid
-                assert w["translationCoverage"]["el"]["translated"]+w["translationCoverage"]["en"]["translated"]+len(delta.get(wid,set()))>0,wid
                 paras=v["paragraphs"]
                 assert len(paras)==2 and all(isinstance(p,str) and p.strip() for p in paras),wid
                 summaries.setdefault(wid,(str(path.relative_to(ROOT)),paras))
@@ -119,9 +118,9 @@ def main():
     if fragment_source is not None: write_json(args.output/"hgw-bt-source.json",fragment_source)
     for wid,src in editorial_sources.items(): write_json(args.output/f"{wid}-source.json",src)
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
-    # Compact, connector-readable editorial queue: only translated works.
-    queue=[r for r in translated if not r["backcover_paragraphs"]]
-    queue.sort(key=lambda r:(not (r["el_phase"]=="COMPLETE_COVERAGE" and r["en_phase"]=="COMPLETE_COVERAGE"),r["portrait_kind"]!="AUTHOR_PORTRAIT",r["author"].casefold(),r["title"].casefold(),r["work_id"]))
+    # Translation coverage affects priority, but every catalogue work can receive a synopsis.
+    queue=[r for r in rows if not r["backcover_paragraphs"]]
+    queue.sort(key=lambda r:(not (r["el_phase"]=="COMPLETE_COVERAGE" and r["en_phase"]=="COMPLETE_COVERAGE"),not (r["el_covered"] or r["en_covered"]),not r["source_sections"],r["portrait_kind"]!="AUTHOR_PORTRAIT",r["author"].casefold(),r["title"].casefold(),r["work_id"]))
     for offset in range(0,len(queue),50):
         batch=queue[offset:offset+50]
         keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
