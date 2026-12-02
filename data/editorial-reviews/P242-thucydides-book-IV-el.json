@@ -1,0 +1,54 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 242,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "INDEXED_BOOK_IV_REVIEW_COMPLETE_ABRIDGED_EXCEPTIONS_REMAIN",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-4",
+  "additional_source_url": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=130&text_id=73",
+  "source_lines": "193,357–368,731–734",
+  "revisited_sections": 9,
+  "rechecked_indexed_sections": 3,
+  "cumulative_book_IV_traversal_sections": 525,
+  "cumulative_book_IV_detailed_sections": 525,
+  "canonical_target_inferred_from_audit": 531,
+  "entries": [
+    {
+      "ref": "4.25.2",
+      "source_grc_sha256": "727ae3241006ab665d4c4b3d5436afb5ce56e007174572fbcbe04044469be701",
+      "original": "Οι Συρακούσιοι και οι σύμμαχοί τους ηττήθηκαν από τους Αθηναίους και έχασαν ένα πλοίο. Οι δύο πλευρές απέπλευσαν βιαστικά, όπως μπορούσε ο καθένας, προς τις αντίστοιχες βάσεις τους, στη Μεσσήνη και στο Ρήγιο. Η νύχτα έβαλε τέλος στην αναμέτρηση.",
+      "revised": "Ηττημένοι από τους Αθηναίους, απέπλευσαν βιαστικά, ο καθένας όπως μπορούσε, προς τις αντίστοιχες βάσεις τους, στη Μεσσήνη και στο Ρήγιο, έχοντας χάσει ένα πλοίο. Στο μεταξύ νύχτωσε και η αναμέτρηση διακόπηκε.",
+      "note": "The grammatical subject is inherited from 4.25.1 (Syracusans and allies); the text does not explicitly introduce both sides as subject. Retain the geographical ambiguity without resolving it by inserting a new subject."
+    }
+  ],
+  "checked_refs": [
+    {
+      "ref": "4.100.2",
+      "source_grc_sha256": "79143c9b4853c3f56547d5b29f61d17a16aa9c4a9c88ca810118ab4134a968d9",
+      "decision": "Existing translation compared with published Ancient Greek (Mouseia lines 731–734). Retained without modification; source hash inherited, not independently recomputed."
+    },
+    {
+      "ref": "4.100.3",
+      "source_grc_sha256": "592d4c905bbc650e76d9e838a7e5cd69432aec1b41ccaca1c07d2a74834a26e4",
+      "decision": "Existing translation compared with published Ancient Greek (Mouseia lines 731–734). Retained without modification; source hash inherited, not independently recomputed."
+    },
+    {
+      "ref": "4.100.4",
+      "source_grc_sha256": "c3d79fba60993e3dada68d38e008b83810772df54ff394be0185adc7d1951d8e",
+      "decision": "Existing translation compared with published Ancient Greek (Mouseia lines 731–734). Retained without modification; source hash inherited, not independently recomputed."
+    }
+  ],
+  "excluded_partial_refs": [
+    "4.46.5",
+    "4.47.1",
+    "4.47.3",
+    "4.48.1",
+    "4.48.2",
+    "4.48.3"
+  ],
+  "abridged_supplement": "data/translation-drafts/P242-thucydides-book-IV-abridged-supplement.json",
+  "notes": [
+    "Three existing indexed sections checked and retained; six revised annotated summaries are not full translations and remain excluded from the canonical index.",
+    "No English files changed. No independent pinned corpus hash recomputation or production certification performed."
+  ]
+}
