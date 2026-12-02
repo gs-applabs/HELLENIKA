@@ -27,7 +27,7 @@
       <WithCulture>false</WithCulture>
     </EmbeddedResource>
     <!-- Editable Git-native backcover supplements, embedded for offline reading and exports. -->
-    <EmbeddedResource Include="..\docs\art\thucydides-book-ii*-cover.webp">
+    <EmbeddedResource Include="..\docs\art\thucydides-book-*-cover.webp">
       <LogicalName>Hellenika.Editions.%(Filename)%(Extension)</LogicalName>
       <WithCulture>false</WithCulture>
     </EmbeddedResource>

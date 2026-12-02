@@ -13,8 +13,15 @@ internal static class ThucydidesEditions
         using var stream=Open("thucydides.json");
         return JsonSerializer.Deserialize<Dictionary<int,string[]>>(stream) ?? throw new InvalidDataException("Missing Thucydides synopses.");
     });
-    private static readonly Lazy<(BitmapImage Front,BitmapImage Back)> BookTwo=new(()=>ReadArt("ii"));
-    private static readonly Lazy<(BitmapImage Front,BitmapImage Back)> BookThree=new(()=>ReadArt("iii"));
+    private static readonly (string Key, string Number)[] Volumes=
+    [
+        ("i","Α"), ("ii","Β"), ("iii","Γ"), ("iv","Δ"),
+        ("v","Ε"), ("vi","ΣΤ"), ("vii","Ζ"), ("viii","Η")
+    ];
+    internal static int VolumeCount=>Volumes.Length;
+    private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] Artwork=Volumes
+        .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt(volume.Key))).ToArray();
+    internal static string VolumeName(int volume)=>"Βιβλίο "+Volumes[volume-1].Number+"΄";
     private static Stream Open(string name)=>typeof(ThucydidesEditions).Assembly.GetManifestResourceStream(Prefix+name)
         ??throw new InvalidDataException("Missing embedded edition resource: "+name);
     private static (BitmapImage,BitmapImage) ReadArt(string roman)=>
@@ -28,10 +35,12 @@ internal static class ThucydidesEditions
     }
     internal static (WorkRecord Work,BookDetail Detail) Create(WorkRecord work,BookDetail detail,int volume)
     {
-        var sections=detail.Sections.Where(section=>section.Ref.StartsWith(volume+".",StringComparison.Ordinal)).ToArray();
-        var art=volume==2?BookTwo.Value:BookThree.Value;
+        if (volume<1 || volume>VolumeCount) throw new ArgumentOutOfRangeException(nameof(volume));
+        string prefix=volume.ToString(System.Globalization.CultureInfo.InvariantCulture)+".";
+        var sections=detail.Sections.Where(section=>section.Ref.StartsWith(prefix,StringComparison.Ordinal)).ToArray();
+        var art=Artwork[volume-1].Value;
         return (new WorkRecord {
-            Id=work.Id+"-"+volume,Title=work.Title+(volume==2?" · Βιβλίο Β΄":" · Βιβλίο Γ΄"),
+            Id=work.Id+"-"+volume,Title=work.Title+" · "+VolumeName(volume),
             AuthorId=work.AuthorId,AuthorName=work.AuthorName,Genre=work.Genre,Bundle=work.Bundle,
             SeriesSeal=work.SeriesSeal,FrontArtwork=art.Front,BackArtwork=art.Back
         },new BookDetail {
