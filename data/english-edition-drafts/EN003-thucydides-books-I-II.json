@@ -1,0 +1,791 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P159.json",
+      "git_blob": "3bab0d19a0f4ff2f0d11a584c47d767217c6ded7"
+    },
+    {
+      "path": "data/translation-deltas/P160.json",
+      "git_blob": "e366179238e404264e0c2203ac90c4db7b6ca3df"
+    },
+    {
+      "path": "data/translation-deltas/P175.json",
+      "git_blob": "89a4d91ae54f4f4baa41aa8de29bbe669b6fdfcb"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN002-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.32.1–1.35.4",
+      "note": "Continuous speech; opening and closing quotation marks should be generated at speech boundaries, not at every section."
+    },
+    {
+      "ref": "2.11.1–2.11.9",
+      "note": "Continuous speech of Archidamus; review punctuation against ancient text and edition conventions."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.24.1",
+      "label": "Ενότητα 1.24.1",
+      "source_grc_sha256": "b1b08bf516326562a3684abd4c656e1701ff816c8583d662a8fb4d123657646f",
+      "modern_greek_source_pass": 159,
+      "english": "Epidamnus is a city on the right as one sails into the Ionian Gulf. Near it live the Taulantians, a non-Greek people of Illyria.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.2",
+      "label": "Ενότητα 1.24.2",
+      "source_grc_sha256": "6e686d6a4c437ab8275dbb926c281b22c5615374cbe4787a68881e92ce7d47c4",
+      "modern_greek_source_pass": 159,
+      "english": "It was colonised by the Corcyraeans, but its founder was Phalius, son of Eratocleides, a Corinthian of the lineage of the Heraclids. In accordance with ancient custom, he had been invited from Corinth, the mother-city of Corcyra. Some Corinthians and other Dorians also took part in the colonisation.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.3",
+      "label": "Ενότητα 1.24.3",
+      "source_grc_sha256": "7858045bef9f12d29b166bcec4dada4100b9e99155f2e61d99393a5398f1ffd4",
+      "modern_greek_source_pass": 159,
+      "english": "In time Epidamnus became very powerful and acquired a numerous population.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.4",
+      "label": "Ενότητα 1.24.4",
+      "source_grc_sha256": "0a96725e9839d45b473e8e8ea00d12721d83be021131d97c89bd5237704c6d70",
+      "modern_greek_source_pass": 159,
+      "english": "After many years of civil discord, the Epidamnians, it is said, suffered heavy losses in a war with the neighbouring non-Greek peoples and lost most of their power.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.5",
+      "label": "Ενότητα 1.24.5",
+      "source_grc_sha256": "541ed281025e1129903616417c533747b77c96dc32ce4224839fe2dafd71e6f6",
+      "modern_greek_source_pass": 159,
+      "english": "Finally, shortly before the present war, the popular party expelled the powerful citizens. The exiles returned with the neighbouring peoples and raided those remaining in the city by land and sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.6",
+      "label": "Ενότητα 1.24.6",
+      "source_grc_sha256": "513ba8606669aed6f8a43cf55e888ae045a4609f283f9babc39a521199177db1",
+      "modern_greek_source_pass": 159,
+      "english": "Hard pressed, the Epidamnians who remained in the city sent envoys to Corcyra, their mother-city. They begged the Corcyraeans not to abandon them to destruction, but to reconcile them with the exiles and put an end to the war with the neighbouring peoples.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.24.7",
+      "label": "Ενότητα 1.24.7",
+      "source_grc_sha256": "dfe8c56ed8f6ffb6d94661620e3eebdd0b6a6d693b11b78e8356a1dd4c94ff3a",
+      "modern_greek_source_pass": 159,
+      "english": "They made these requests as suppliants seated in the sanctuary of Hera. The Corcyraeans, however, rejected their supplication and sent them away empty-handed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.25.1",
+      "label": "Ενότητα 1.25.1",
+      "source_grc_sha256": "e4c3df552be25e9d3becd11be9476d9ade0fb3ed8958a12bc05ee2d84204276b",
+      "modern_greek_source_pass": 159,
+      "english": "When the Epidamnians realised that no assistance would come from Corcyra, they were at a loss how to deal with their situation. They therefore sent men to Delphi and asked the god whether they should hand over their city to the Corinthians as its founders and endeavour to obtain assistance from them. The oracle instructed them to surrender it and recognise the Corinthians as their leaders.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.25.2",
+      "label": "Ενότητα 1.25.2",
+      "source_grc_sha256": "16ed453a10e6e323578eed8e7a224d1ab0cbf9a3b0a287bf98f727b58dab7d6b",
+      "modern_greek_source_pass": 159,
+      "english": "The Epidamnians went to Corinth and, in accordance with the oracle, handed over the colony to the Corinthians. They pointed out that their founder had come from Corinth, disclosed the oracle and begged them to defend them and not allow them to perish.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.25.3",
+      "label": "Ενότητα 1.25.3",
+      "source_grc_sha256": "1f9a5815729aae61488e304846d2bb72c587ac234bda65cdf7b1e32721fbac75",
+      "modern_greek_source_pass": 159,
+      "english": "The Corinthians undertook to help, partly from a sense of justice, because they considered the colony to belong as much to them as to the Corcyraeans, and partly from hostility towards the Corcyraeans, who neglected their obligations to them although they were their colonists.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.25.4",
+      "label": "Ενότητα 1.25.4",
+      "source_grc_sha256": "31f62e50b002415cff65dda938c825589f488fd75b945ae8a46891c6cd324db7",
+      "modern_greek_source_pass": 159,
+      "english": "At common festivals the Corcyraeans neither accorded the Corinthians the customary honours nor gave a Corinthian precedence in beginning the sacrifice, as the other colonies did. They looked down upon them, for at that time they were equal in wealth to the richest Greeks and surpassed them in military preparedness. At times they even boasted of their great superiority in naval power, deriving prestige from the seafaring reputation of the Phaeacians, the earlier inhabitants of Corcyra. For this reason they devoted still greater attention to their fleet and possessed considerable naval strength. When they entered the war, they had a hundred and twenty triremes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.26.1",
+      "label": "Ενότητα 1.26.1",
+      "source_grc_sha256": "06cd9a8fe4c786f46d4f28151b6d04ee542c89bcdecf074bc567d6d53274b1aa",
+      "modern_greek_source_pass": 159,
+      "english": "With all these grievances, the Corinthians readily sent assistance to Epidamnus. They invited anyone who wished to go there as a colonist, and sent a garrison from Ambracia, Leucas and Corinth itself.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.26.2",
+      "label": "Ενότητα 1.26.2",
+      "source_grc_sha256": "7e4308b2b8569d1d0cf4af13cc6d4682833414f7c64f0985e7655134d14c4f02",
+      "modern_greek_source_pass": 159,
+      "english": "They travelled overland to Apollonia, a Corinthian colony, because they feared the Corcyraeans would obstruct their passage if they went by sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.26.3",
+      "label": "Ενότητα 1.26.3",
+      "source_grc_sha256": "7977829208c9425a09c2b69e435fe9a01fc002fcaf76e330c6c01a464a5b7557",
+      "modern_greek_source_pass": 159,
+      "english": "When the Corcyraeans learned that the colonists and garrison had reached Epidamnus and that the colony had been handed over to the Corinthians, they were angered. They immediately sailed with twenty-five ships, followed later by another fleet, and imperiously demanded that the Epidamnians receive their exiles back and dismiss the garrison and colonists sent by Corinth. The Epidamnian exiles had gone to Corcyra, where they pointed to the graves of their ancestors and appealed to their kinship with the Corcyraeans, begging them to restore them to the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.26.4",
+      "label": "Ενότητα 1.26.4",
+      "source_grc_sha256": "f9979809b494155c155d6258cf3d3b13c0cd86fe382a9e46eab7ac93aeaed590",
+      "modern_greek_source_pass": 159,
+      "english": "The Epidamnians accepted none of their demands. The Corcyraeans then sailed against them with forty ships. They took the exiles with them in order to restore them to the city and secured the assistance of the Illyrians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.26.5",
+      "label": "Ενότητα 1.26.5",
+      "source_grc_sha256": "7ee30e208b8494d973557da732717de4ac90b2e8f36c6d27a6861a292719b5d6",
+      "modern_greek_source_pass": 159,
+      "english": "They encamped before the city and proclaimed that any Epidamnian who wished to leave, as well as any foreigner, might do so without harm; those who remained would be treated as enemies. When the inhabitants refused to comply, the Corcyraeans began to besiege the city, which stands on an isthmus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.27.1",
+      "label": "Ενότητα 1.27.1",
+      "source_grc_sha256": "219ffd7cd07f0260d0e115ed2bc76fe6043090f1013563430e7a55ac6083238a",
+      "modern_greek_source_pass": 159,
+      "english": "When messengers arrived from Epidamnus with news of the siege, the Corinthians began to prepare an expedition. At the same time they proclaimed that anyone who wished might go to Epidamnus as a colonist with equal rights. Anyone who wished to participate in the colony but did not wish to depart immediately could remain behind upon payment of fifty Corinthian drachmas. Many sailed, and many paid the money.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.27.2",
+      "label": "Ενότητα 1.27.2",
+      "source_grc_sha256": "f8c45f1fd7a3b7c49a68d9ed4e63d2f651b03dadca417c8f8696eeff53476a5b",
+      "modern_greek_source_pass": 159,
+      "english": "They also asked the Megarians to escort them with ships in case the Corcyraeans attempted to prevent their passage. The Megarians prepared eight ships to accompany them, and the people of Pale in Cephallenia four. They requested help from the Epidaurians, who provided five ships. The Hermionians supplied one, the Troezenians two, the Leucadians ten and the Ambraciots eight. They asked the Thebans and Phliasians for money, and the Eleans for ships without crews as well as money. The Corinthians themselves were preparing thirty ships and three thousand hoplites.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.28.1",
+      "label": "Ενότητα 1.28.1",
+      "source_grc_sha256": "394716f76398c865282b86980d4ac76230cdd526e30d6927de8e8eec3ed32231",
+      "modern_greek_source_pass": 159,
+      "english": "As soon as they learned of these preparations, the Corcyraeans went to Corinth, accompanied by envoys from Sparta and Sicyon whom they had brought with them. They demanded that the Corinthians withdraw their garrison and colonists from Epidamnus, maintaining that they had no claim to the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.28.2",
+      "label": "Ενότητα 1.28.2",
+      "source_grc_sha256": "899b3d20fa51ad207129e208105d4b538939251ad0ffe0e0b4b93df761d7efb3",
+      "modern_greek_source_pass": 159,
+      "english": "If, however, the Corinthians asserted a claim, the Corcyraeans were willing to submit the dispute to Peloponnesian cities mutually agreed upon. Whichever side received a favourable judgement would retain the colony. They were also willing to refer the decision to the oracle at Delphi.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.28.3",
+      "label": "Ενότητα 1.28.3",
+      "source_grc_sha256": "698e744162d430b86c4420aaf9ae7352bcb2b641f28f134c2b2f9e6cad280a37",
+      "modern_greek_source_pass": 159,
+      "english": "They urged the Corinthians not to begin a war. If the Corinthians persisted in using force, however, they said they would be compelled, against their wishes, to seek friends other than those they then had, so as to obtain more effective assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.28.4",
+      "label": "Ενότητα 1.28.4",
+      "source_grc_sha256": "a684db42fa0cb283a0f65999b450be30c1c0d9c78f27d8b1cbc085674a0fbede",
+      "modern_greek_source_pass": 159,
+      "english": "The Corinthians replied that they would consider the proposal if the Corcyraeans withdrew their ships and non-Greek allies from Epidamnus. Until then, it was not right that their own people should be under siege while they themselves submitted to arbitration.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.28.5",
+      "label": "Ενότητα 1.28.5",
+      "source_grc_sha256": "453c3a2c83f571ac46ca627f2f2049c8767d0b1d6c085ccd37ff48dfaf030912",
+      "modern_greek_source_pass": 159,
+      "english": "The Corcyraeans countered that they would withdraw their ships and allies if the Corinthians likewise withdrew their own people from Epidamnus. They were also willing for both sides to remain where they were and conclude a truce until the dispute was decided.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.29.1",
+      "label": "Ενότητα 1.29.1",
+      "source_grc_sha256": "65a3e5dfa3760d3e9c3f7cbf7ee63bebfc339bd95c45ba18d02d268f98b900a3",
+      "modern_greek_source_pass": 160,
+      "english": "The Corinthians accepted none of these proposals. When they had manned their ships and their allies had arrived, they first sent a herald to declare war on the Corcyraeans, then sailed for Epidamnus with seventy-five ships and two thousand hoplites to fight against them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.29.2",
+      "label": "Ενότητα 1.29.2",
+      "source_grc_sha256": "7dd4b09fdd925d090ccffbb26fd8d1ccb90c508772dac2d4c10600bf085673df",
+      "modern_greek_source_pass": 160,
+      "english": "The fleet was commanded by Aristeus, son of Pellichus, Callicrates, son of Callias, and Timanor, son of Timanthes. The land forces were commanded by Archetimus, son of Eurytimus, and Isarchidas, son of Isarchus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.29.3",
+      "label": "Ενότητα 1.29.3",
+      "source_grc_sha256": "1c8c95790dbfb4c3581148036d95a7737217649fcf4e3301952b6e6b08678326",
+      "modern_greek_source_pass": 160,
+      "english": "When the Corinthians reached Actium in the territory of Anactorium, where the sanctuary of Apollo stands at the mouth of the Ambracian Gulf, the Corcyraeans sent a herald towards them in a small vessel to warn them not to sail against them. Meanwhile they manned their own ships, strengthening the old ones with bindings to make them seaworthy and repairing the others.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.29.4",
+      "label": "Ενότητα 1.29.4",
+      "source_grc_sha256": "c106f4985cf7e96c8593bc20f8ff85fc57f8755476457c94d859d2dcc3472b2b",
+      "modern_greek_source_pass": 160,
+      "english": "When the herald reported that the Corinthians had shown no inclination towards peace, and the eighty Corcyraean ships had been manned (another forty were besieging Epidamnus), the Corcyraeans too sailed out to meet them, formed their line and fought a naval battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.29.5",
+      "label": "Ενότητα 1.29.5",
+      "source_grc_sha256": "86874f73538a483a61031706800489080353c6644e7b2d6de241bf4597cf475c",
+      "modern_greek_source_pass": 160,
+      "english": "The Corcyraeans won a decisive victory and destroyed fifteen Corinthian ships. On the same day those besieging Epidamnus compelled the city to surrender on terms: the newcomers were to be sold into slavery and the Corinthians kept in chains until a further decision was made.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.30.1",
+      "label": "Ενότητα 1.30.1",
+      "source_grc_sha256": "966d7b92a6e4bb9195f9d3f2e79f686851b77f79ce2acba2ffc3844a0d33177e",
+      "modern_greek_source_pass": 160,
+      "english": "After the naval battle the Corcyraeans erected a trophy on the promontory of Leucimme in Corcyra. They killed the other prisoners but kept the Corinthians in chains.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.30.2",
+      "label": "Ενότητα 1.30.2",
+      "source_grc_sha256": "bcd8455ddb788e8be5869d35770d5a84ba8ebbec6f791349d4581019d2f52400",
+      "modern_greek_source_pass": 160,
+      "english": "Later, after the Corinthians and their allies had returned home following their naval defeat, the Corcyraeans gained mastery over the entire surrounding sea. They sailed to Leucas, a colony of Corinth, and ravaged its countryside. They also burned Cyllene, the port of the Eleans, because the latter had supplied the Corinthians with ships and money.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.30.3",
+      "label": "Ενότητα 1.30.3",
+      "source_grc_sha256": "375d3ea4ca53b1ae1123839d30d2d03770fa04ac6ccec3244ea159803756e749",
+      "modern_greek_source_pass": 160,
+      "english": "For most of the period following the battle, the Corcyraeans controlled the sea and inflicted damage on the allies of Corinth through naval raids. When the following summer came, the Corinthians, seeing their allies suffer, sent ships and troops and encamped at Actium and around Chimerium in Thesprotia to protect Leucas and their other friendly cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.30.4",
+      "label": "Ενότητα 1.30.4",
+      "source_grc_sha256": "664aab0c2a3aea1ad371e72a40d4823ad0b754af7ba58193e33946beb09efb80",
+      "modern_greek_source_pass": 160,
+      "english": "The Corcyraeans encamped opposite them at Leucimme with ships and land forces. Neither side moved its fleet against the other. They remained facing one another throughout that summer, and when winter came both returned home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.31.1",
+      "label": "Ενότητα 1.31.1",
+      "source_grc_sha256": "421fb3d3d73d777c6a1845f55399d089598b545c3670b26e42930bf357c3cb56",
+      "modern_greek_source_pass": 160,
+      "english": "Throughout the year following the naval battle and the next, the Corinthians, angered by the course of the war with Corcyra, built ships and prepared as powerful a fleet as they could. They recruited rowers from the Peloponnese itself and from the rest of Greece, attracting them by wages.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.31.2",
+      "label": "Ενότητα 1.31.2",
+      "source_grc_sha256": "101fec2cdaee1cbabba05ad012c919c984a4c30a855852062e57056b6686fb36",
+      "modern_greek_source_pass": 160,
+      "english": "When the Corcyraeans heard of these preparations, they became apprehensive. They had no treaty with any Greek people and were enrolled in neither the Athenian nor the Lacedaemonian alliance. They therefore decided to approach the Athenians, form an alliance with them and endeavour to obtain assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.31.3",
+      "label": "Ενότητα 1.31.3",
+      "source_grc_sha256": "08d67481e0ed8dce27d0c1a9657056d352a226d983ae351f220c9610ba922400",
+      "modern_greek_source_pass": 160,
+      "english": "When the Corinthians learned of this, they too came to Athens as envoys, in order to prevent the Athenian fleet from joining the Corcyraean fleet, which would make it difficult for them to conduct the war as they wished.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.31.4",
+      "label": "Ενότητα 1.31.4",
+      "source_grc_sha256": "cfb3763b75d06138f040d40b09fb88b4ff67d9d92ac4c1573c6c16f19b099995",
+      "modern_greek_source_pass": 160,
+      "english": "When the popular assembly was convened, the two sides presented opposing arguments. The Corcyraeans spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.32.1",
+      "label": "Ενότητα 1.32.1",
+      "source_grc_sha256": "ad1800681f7fdd51c218499242c83832f873b75bfb889f0a6be43db1e21b75a7",
+      "modern_greek_source_pass": 160,
+      "english": "Athenians, those who come to ask others for assistance, as we now do, without having previously rendered them some considerable service or concluded an alliance with them, must first show that their request is advantageous to those to whom they address it, or at least that it will do them no harm. Next they must show that their gratitude will be enduring. If they establish neither of these things, they have no cause for resentment should they fail.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.32.2",
+      "label": "Ενότητα 1.32.2",
+      "source_grc_sha256": "c70a1fc2f376ffb448b67d50ac29caf2e3ce4f5bf240919812a6cb21405e5022",
+      "modern_greek_source_pass": 160,
+      "english": "The Corcyraeans have sent us to request your alliance, confident that they can give you firm assurances on these matters as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.32.3",
+      "label": "Ενότητα 1.32.3",
+      "source_grc_sha256": "696fa52d0b95107fae4e7b9592256c34e11beef2c7dca099e2f5b3bf11e2c5b1",
+      "modern_greek_source_pass": 160,
+      "english": "The very policy we have pursued, however, makes our present request to you appear inconsistent and has proved disadvantageous to us in our present circumstances.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.32.4",
+      "label": "Ενότητα 1.32.4",
+      "source_grc_sha256": "89029b68facacf069838ca64dd6ce47b5fb019126671a7e81650e1b98c59b7d8",
+      "modern_greek_source_pass": 160,
+      "english": "Of our own free choice we have hitherto become allies of no one, and now we come to ask precisely this of others. Consequently we have found ourselves alone in our present war with Corinth. What once appeared to us prudent, namely not to share the dangers of an alliance with others according to decisions not our own, now appears to be imprudence and weakness.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.32.5",
+      "label": "Ενότητα 1.32.5",
+      "source_grc_sha256": "f6a6c6f93e75d32c660272ff65a75d089a437a955f40270e5002a2496a39d7a5",
+      "modern_greek_source_pass": 160,
+      "english": "In the naval battle that took place we repelled the Corinthians unaided. Now, however, they have mobilised a greater force against us from the Peloponnese and the rest of Greece, and we see that with our own resources we cannot prevail. Since the danger to us if we fall under their rule is great, we are compelled to seek your assistance and that of anyone else. Pardon us for now venturing to act contrary to our former policy of abstention, which we pursued through an error of judgement rather than ill intent.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.33.1",
+      "label": "Ενότητα 1.33.1",
+      "source_grc_sha256": "de5398de00add372b595a916ac707342903ea5b98f867634d9dfe5cfc12abda1",
+      "modern_greek_source_pass": 160,
+      "english": "If you accept us, our need will offer you an advantageous opportunity in many respects. First, you will be helping people who are being wronged, not those who are wronging others. Then, if you receive us when our greatest interests are at stake, you will secure our gratitude by an act that will never be forgotten. And our fleet is the largest after your own.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.33.2",
+      "label": "Ενότητα 1.33.2",
+      "source_grc_sha256": "eb1c5805a1b836dd6a25e51664505219e6f6c6bbe9f0333471068489588e7b01",
+      "modern_greek_source_pass": 160,
+      "english": "Consider what opportunity could be rarer, or what development could strike a greater blow against your enemies. A power that you would have paid dearly in money and obligations to acquire comes of its own accord and offers itself without risk or expense. Moreover, it brings you a good reputation among the multitude, gratitude from those you defend and strength for yourselves. All these advantages have seldom fallen to anyone together; few who seek an alliance offer those whose help they solicit at least as much security and honour as they themselves are to receive.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.33.3",
+      "label": "Ενότητα 1.33.3",
+      "source_grc_sha256": "43c1c1029fda4aec98d7cd83fb27633041a8b2c73f91db98cdd5eecf8a6e1c9c",
+      "modern_greek_source_pass": 160,
+      "english": "If any of you thinks the war in which we might be useful to you will not take place, he is mistaken in his judgement. He fails to recognise that the Lacedaemonians will fight you out of fear of your power, and that the Corinthians, who have influence with them and are your enemies, are now trying to subjugate us before turning against you. They wish to prevent our common hostility towards them from uniting us and to forestall us in at least one of two objectives, either to injure us or to strengthen their own position.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.33.4",
+      "label": "Ενότητα 1.33.4",
+      "source_grc_sha256": "7b13f228257ae09da1210f804d2e8d4dbfe26e78e38b9cf03edcac50a4081ed6",
+      "modern_greek_source_pass": 160,
+      "english": "It is therefore our task to forestall them, by our offering an alliance and your accepting it, so that we may devise our measures against them first, before we are obliged to respond to their designs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.34.1",
+      "label": "Ενότητα 1.34.1",
+      "source_grc_sha256": "3e3234c0237096046dc82a2ca4c6931042852b2cea8b35e4ce5dea4f49479aca",
+      "modern_greek_source_pass": 160,
+      "english": "If they say that it is not just for you to receive their colonists into your alliance, let them learn that every colony honours its mother-city when well treated by it and becomes estranged when wronged. Colonists are sent out not to be slaves, but to be the equals of those who remain behind.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.34.2",
+      "label": "Ενότητα 1.34.2",
+      "source_grc_sha256": "d32e8c920afe8915a67a75e6661015e35ecbce6eb05e7dd194e4c1acf17ab0ad",
+      "modern_greek_source_pass": 160,
+      "english": "That they were wronging us is evident. We challenged them to submit the dispute over Epidamnus to judgement, and they preferred to pursue their claims by war rather than accept arbitration on equal terms.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.34.3",
+      "label": "Ενότητα 1.34.3",
+      "source_grc_sha256": "734320f919675f42ae535f6fcb98f36843fd91c1b4b89f7726ad55b9aac3c367",
+      "modern_greek_source_pass": 160,
+      "english": "Let their conduct towards us, their kinsmen, be a warning to you. Do not let them mislead you by deception or hasten to oblige them when they openly ask for favours. The man who has the fewest reasons to regret favours bestowed upon his opponents remains the most secure.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.35.1",
+      "label": "Ενότητα 1.35.1",
+      "source_grc_sha256": "054a1d63dd1c0959bc65a9d8df0661a85df0f0e767306d3e0271948c55af2ebf",
+      "modern_greek_source_pass": 160,
+      "english": "Nor will you violate the treaty with the Lacedaemonians by accepting us, since we are allies of neither side.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.35.2",
+      "label": "Ενότητα 1.35.2",
+      "source_grc_sha256": "278267bf783773f5a55731d2bef0d012a9b408a443f8378bf4a17a48c1b20694",
+      "modern_greek_source_pass": 160,
+      "english": "The treaty provides that any Greek city not belonging to an alliance may join whichever side it prefers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.35.3",
+      "label": "Ενότητα 1.35.3",
+      "source_grc_sha256": "dd40936b83a5533e2c17f00984bdb59a1ac2fcaaa36427f645002c11ffdc1c62",
+      "modern_greek_source_pass": 160,
+      "english": "It is outrageous that the Corinthians should be permitted to man their ships with people from cities party to the treaty, as well as from the rest of Greece, and indeed to a considerable extent from your own subjects, while we should be excluded both from the alliance we propose and from all other assistance. And then, if you grant our request, they will charge you with wrongdoing.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.35.4",
+      "label": "Ενότητα 1.35.4",
+      "source_grc_sha256": "a04f9f4fa256350a12b28a2b2ef91c1a5fdac5144115a17db2143f05bff95d11",
+      "modern_greek_source_pass": 160,
+      "english": "We shall have far more serious grievances if we fail to persuade you. You will have rejected us, who are in danger and are not your enemies, while not only failing to restrain those who are your enemies and are attacking us, but also allowing them to strengthen themselves with men drawn from your dominions. This is not just. Either prevent them from recruiting mercenaries among your subjects or send us too whatever assistance you deem appropriate. Best of all, however, is to receive us openly as allies and help us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.5",
+      "label": "Ενότητα 2.4.5",
+      "source_grc_sha256": "8e6115cd1fbf0951d54121849106a1c28f5ec78ce0204ec03884d51747b1b8f5",
+      "modern_greek_source_pass": 175,
+      "english": "The largest body of them, which had remained more closely together, entered a large building forming part of the wall, whose doors happened to be open. They supposed the doors of the building to be gates of the city and believed that opposite them there was a passage leading outside.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.6",
+      "label": "Ενότητα 2.4.6",
+      "source_grc_sha256": "2288f3f2cadd6cb61961c3bbadc79aef3c07abdcdaec6d105c301997ebd2fed9",
+      "modern_greek_source_pass": 175,
+      "english": "Seeing them trapped, the Plataeans discussed whether to burn them alive by setting fire to the building or to deal with them in some other way.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.7",
+      "label": "Ενότητα 2.4.7",
+      "source_grc_sha256": "f30caebd57656c70c6cc6190a9d4e463bbf10655b798001467e9d6b379e886a1",
+      "modern_greek_source_pass": 175,
+      "english": "Finally these men, together with the other surviving Thebans who were wandering about the city, agreed to surrender with their arms and place themselves at the disposal of the Plataeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.8",
+      "label": "Ενότητα 2.4.8",
+      "source_grc_sha256": "61ceb66d71568bed151dd1df363a6d290619aff170554cbd4b1a7984910440b2",
+      "modern_greek_source_pass": 175,
+      "english": "Such was the course of events for the Thebans who were inside Plataea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.1",
+      "label": "Ενότητα 2.5.1",
+      "source_grc_sha256": "d01af86ffd9f3deba3e03cb4fc58d4a8157c0f9e1c194954eee9737da78734fa",
+      "modern_greek_source_pass": 175,
+      "english": "The remaining Thebans, who were to arrive with their entire army during the night in case things went badly for those who had entered the city, hurried to their assistance as soon as they learned on the way what had happened.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.2",
+      "label": "Ενότητα 2.5.2",
+      "source_grc_sha256": "15b4bb1d1358df45a0d8983924bb4522e14ca85f661811d0d14178f13b71ba9c",
+      "modern_greek_source_pass": 175,
+      "english": "Plataea is seventy stadia from Thebes, and the rain that had fallen during the night delayed their arrival. The river Asopus had swollen and they could not easily cross it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.3",
+      "label": "Ενότητα 2.5.3",
+      "source_grc_sha256": "89219e9a0e52d9b4bc283182a6e64f238ebdbd68ce6bc50d7d047963e002c866",
+      "modern_greek_source_pass": 175,
+      "english": "They marched through the rain and, having crossed the river with difficulty, arrived too late, when some of their men had already been killed and others were still being held alive.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.4",
+      "label": "Ενότητα 2.5.4",
+      "source_grc_sha256": "20f305c1d5d08cd7737e1c4180d9f9e3355d13b12e0b247b59665cf8987aa16e",
+      "modern_greek_source_pass": 175,
+      "english": "When the Thebans learned what had happened, they planned to turn against the Plataeans outside the city. People and property were still in the countryside, as was natural after an unexpected calamity in peacetime. They wished, if they could capture any people, to have prisoners to exchange for those inside the city, if any had been taken alive. These, then, were their intentions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.5",
+      "label": "Ενότητα 2.5.5",
+      "source_grc_sha256": "60cccc3bf562a970d1e1d9f2934fe9699c0a659ee2ff73a391166d3730bfcdf1",
+      "modern_greek_source_pass": 175,
+      "english": "While the Thebans were still deliberating, the Plataeans suspected that something of the kind would happen and, fearing for those outside the city, sent a herald to the Thebans. They said that the Thebans had acted contrary to divine law in attempting to seize their city while the treaty was still in force, and demanded that they harm neither people nor property outside it. Otherwise, they said, they too would kill the men they were holding alive. If the Thebans withdrew from their territory, however, they would return the men.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.6",
+      "label": "Ενότητα 2.5.6",
+      "source_grc_sha256": "aa8d90353f406948dfe0839c1e9a501ba611b6f0925eccb744810dd66344b31b",
+      "modern_greek_source_pass": 175,
+      "english": "This is the account given by the Thebans, who maintain that the Plataeans also swore an oath. The Plataeans, however, do not admit that they promised to hand over the men immediately, but only after negotiations, should an agreement be reached. They also deny having sworn an oath.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.5.7",
+      "label": "Ενότητα 2.5.7",
+      "source_grc_sha256": "590450da1bd8c8e3ef12d82b9d06054796deb22aa6cf67a697311f525745a982",
+      "modern_greek_source_pass": 175,
+      "english": "The Thebans nevertheless withdrew from the territory without doing any harm. The Plataeans quickly brought people and possessions from the countryside into the city and immediately put the prisoners to death. There were a hundred and eighty prisoners, among them Eurymachus, with whom the traitors had made their arrangements.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.6.1",
+      "label": "Ενότητα 2.6.1",
+      "source_grc_sha256": "c3bc4e5c9ff88db56abc67f2290fcdd3dc39783838b6bd1eb1769990190c8f0e",
+      "modern_greek_source_pass": 175,
+      "english": "Having done this, they sent a messenger to Athens, handed over the dead to the Thebans under a truce, and arranged the affairs of the city as they judged the circumstances required.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.6.2",
+      "label": "Ενότητα 2.6.2",
+      "source_grc_sha256": "e0f23ff941e3ca968367a292206c46f5ca4a3ae9fb132503831a2a1b75625fd7",
+      "modern_greek_source_pass": 175,
+      "english": "The Athenians learned at once what had happened at Plataea. They immediately arrested the Boeotians who were in Attica and sent a herald to Plataea instructing the inhabitants to take no further action against the Thebans they were holding until the Athenians too had decided what should be done with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.6.3",
+      "label": "Ενότητα 2.6.3",
+      "source_grc_sha256": "e929ae6c155e5eecb8b65c370a55cfbb73a929648e3a5ae87d0f33da30d2df91",
+      "modern_greek_source_pass": 175,
+      "english": "They had not learned that the prisoners were dead. The first messenger had departed just as the Thebans were entering, and the second immediately after their defeat and capture. Of what had happened subsequently they knew nothing. The Athenians therefore sent their instructions in ignorance of the events. When the herald arrived, he found that the men had been put to death.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.6.4",
+      "label": "Ενότητα 2.6.4",
+      "source_grc_sha256": "6c44f6c160128de7cf5654afb1a2dcd3c5f44d829cafd978c8b388cd51999447",
+      "modern_greek_source_pass": 175,
+      "english": "After these events the Athenians marched to Plataea, brought provisions, left a garrison and removed the men less fit for its defence, together with the women and children.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.7.1",
+      "label": "Ενότητα 2.7.1",
+      "source_grc_sha256": "d90cc9ed2a5141149e78aecc989f8fb37bdc8182e0510a791fc2364704e6808a",
+      "modern_greek_source_pass": 175,
+      "english": "After the events at Plataea and the manifest breach of the treaty, the Athenians prepared for war, as did the Lacedaemonians and their allies. Both sides intended to send embassies to the Persian king and elsewhere among the non-Greek peoples from whom they hoped to obtain assistance, and sought to win over cities outside their own sphere of power.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.7.2",
+      "label": "Ενότητα 2.7.2",
+      "source_grc_sha256": "fb7f160bc74ef1d852687aaf0dcdb88074bb8a0b75c2050d2ca50e0ecd932fcf",
+      "modern_greek_source_pass": 175,
+      "english": "The cities of Italy and Sicily that had chosen the Lacedaemonian side were instructed to build ships in proportion to the size of each city, in addition to those already there, so that the total number would reach five hundred. They were also to prepare a specified sum of money, otherwise remain inactive and admit the Athenians when they came with a single ship, until their preparations were complete.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.7.3",
+      "label": "Ενότητα 2.7.3",
+      "source_grc_sha256": "aefd04e74c3a58253e95c414f433ffcb27c47330a7aec441173b74e2c131e9f6",
+      "modern_greek_source_pass": 175,
+      "english": "The Athenians reviewed the condition of their existing alliance and sent embassies chiefly to the regions around the Peloponnese: Corcyra, Cephallenia, the Acarnanians and Zacynthus. They saw that if they firmly secured their friendship, they could wage war against the Peloponnese from every side.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.8.1",
+      "label": "Ενότητα 2.8.1",
+      "source_grc_sha256": "737d8444fd4972d6fbf7e0b3ab9e6e114892dfcdaecd801df9f65ff518d87647",
+      "modern_greek_source_pass": 175,
+      "english": "Neither side was making modest plans; both were full of enthusiasm for the war, which was not unnatural. For everyone undertakes an enterprise with greater eagerness at its beginning. At that time, moreover, there were many young men both in the Peloponnese and in Athens who, through inexperience, eagerly entered upon the war, while the rest of Greece awaited events in anxious suspense as its most powerful cities came into conflict.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.8.2",
+      "label": "Ενότητα 2.8.2",
+      "source_grc_sha256": "bfd5f3551fff4c9e8df3c1cd0b20586db348e4d1690b5cef98da4a60314af3ea",
+      "modern_greek_source_pass": 175,
+      "english": "Many oracles were in circulation, and reciters of oracles uttered numerous prophecies both among those about to fight and in the other cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.8.3",
+      "label": "Ενότητα 2.8.3",
+      "source_grc_sha256": "b00e6abd930e97c3b02eb27484bc24b9e7606b4261c2f3a312c03170ae8f3925",
+      "modern_greek_source_pass": 175,
+      "english": "Shortly before these events an earthquake also occurred on Delos, which had never previously been shaken within the memory of the Greeks. People said and believed that this was a sign of what was about to happen. Whenever anything else of a similar nature occurred, they sought it out and examined it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.8.4",
+      "label": "Ενότητα 2.8.4",
+      "source_grc_sha256": "9cff186302860f10a612c13d0c51b3646487e8e38373f9bba582537f647e94b5",
+      "modern_greek_source_pass": 175,
+      "english": "Popular goodwill inclined much more strongly towards the Lacedaemonians, especially because they had proclaimed that they would liberate Greece. Individuals and cities alike showed eagerness to assist them, so far as they could, in word and deed. Each person thought that the undertaking would meet an obstacle wherever he himself failed to contribute.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.8.5",
+      "label": "Ενότητα 2.8.5",
+      "source_grc_sha256": "3ea5ee54ea9e474783fe5292390d64220b15a32640a4b785bf936358b0ed7f0e",
+      "modern_greek_source_pass": 175,
+      "english": "Such was the resentment that most people felt towards the Athenians, some because they wished to escape their rule and others because they feared falling under it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.1",
+      "label": "Ενότητα 2.9.1",
+      "source_grc_sha256": "6ca8edfc8b6ad8ff93e0bf56ca4675c50ad4b7e0cfd208b06f09be0eaa98ff7d",
+      "modern_greek_source_pass": 175,
+      "english": "With these preparations and in this spirit they had mobilised, and the two sides entered the war with the following cities as their allies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.2",
+      "label": "Ενότητα 2.9.2",
+      "source_grc_sha256": "1e8fb5ca63f130ba92460fcbe067bb085b2b5fffdadaefc2cad613be33129afe",
+      "modern_greek_source_pass": 175,
+      "english": "The allies of the Lacedaemonians were the following: all the Peloponnesians within the Isthmus except the Argives and the Achaeans, who maintained friendly relations with both sides. Of the Achaeans only the Pellenians fought alongside them at first, though all the others subsequently joined. Outside the Peloponnese were the Megarians, Boeotians, Locrians, Phocians, Ambraciots, Leucadians and Anactorians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.3",
+      "label": "Ενότητα 2.9.3",
+      "source_grc_sha256": "0c5e895e8e1d948749c2080ab31128096ea7d4a38c32667a71430ead6450534b",
+      "modern_greek_source_pass": 175,
+      "english": "Of these, the Corinthians, Megarians, Sicyonians, Pellenians, Eleans, Ambraciots and Leucadians provided naval forces. The Boeotians, Phocians and Locrians provided cavalry, while the other cities supplied infantry. Such was the alliance of the Lacedaemonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.4",
+      "label": "Ενότητα 2.9.4",
+      "source_grc_sha256": "d47fca2cf6e8417dd13712396e5063e71a834327b831596d6c08c4d5acf9bda3",
+      "modern_greek_source_pass": 175,
+      "english": "The allies of the Athenians were the Chians, Lesbians, Plataeans, Messenians of Naupactus, most of the Acarnanians, the Corcyraeans and Zacynthians, together with other subject cities in the following regions: coastal Caria, the Dorians neighbouring the Carians, Ionia, the Hellespont, the coast towards Thrace, the islands lying east of the Peloponnese and Crete, and all the Cyclades except Melos and Thera.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.5",
+      "label": "Ενότητα 2.9.5",
+      "source_grc_sha256": "f1fce00c0a7b6e194453c989557b7b4835301472339facdb3a3442e2f8543550",
+      "modern_greek_source_pass": 175,
+      "english": "Of these, the Chians, Lesbians and Corcyraeans provided naval forces, while the others supplied infantry and money.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.9.6",
+      "label": "Ενότητα 2.9.6",
+      "source_grc_sha256": "89950ef7d3336e8c2bd2d37df5fb5a0d413f68306118a35e4ae7e406e2548682",
+      "modern_greek_source_pass": 175,
+      "english": "Such were the alliances and preparations of the two sides for the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.10.1",
+      "label": "Ενότητα 2.10.1",
+      "source_grc_sha256": "51790dc734b7567839808ed4f3359c1246ac307ef34abb0fe8c6619929bc05de",
+      "modern_greek_source_pass": 175,
+      "english": "Immediately after the events at Plataea, the Lacedaemonians sent instructions to all the cities of the Peloponnese and to their allies outside it to prepare troops and the necessary supplies for a campaign away from home, since they intended to invade Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.10.2",
+      "label": "Ενότητα 2.10.2",
+      "source_grc_sha256": "d22e536d305cc8d70e581507131b69f1452778d89354c97ca1350716ecb360d8",
+      "modern_greek_source_pass": 175,
+      "english": "When each city had completed its preparations, two-thirds of its forces arrived at the Isthmus at the appointed time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.10.3",
+      "label": "Ενότητα 2.10.3",
+      "source_grc_sha256": "8b5f4159a08a5c879e0033155b701d9477d60a8910fcf7fa59d0a46efe2dce55",
+      "modern_greek_source_pass": 175,
+      "english": "When the entire army had assembled, Archidamus, king of the Lacedaemonians and commander of the expedition, summoned the generals of all the cities and the men of highest rank and distinction, and addressed them as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.1",
+      "label": "Ενότητα 2.11.1",
+      "source_grc_sha256": "8d45ffff0c0c66d9e020ba54b7b7cbfa1284bd0583813a88cc8a4556700fef6f",
+      "modern_greek_source_pass": 175,
+      "english": "Peloponnesians and allies, our fathers conducted many campaigns both in the Peloponnese itself and beyond it, and the older among us are not inexperienced in war. Never before, however, have we taken the field with greater preparations than those of today. We are marching against a very powerful city, and we ourselves are campaigning with our largest and finest force.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.2",
+      "label": "Ενότητα 2.11.2",
+      "source_grc_sha256": "2428f9b70e5e487ab85134160b897326c048532dfe26b2191f5838e13792b2e1",
+      "modern_greek_source_pass": 175,
+      "english": "It is therefore right that we should show ourselves neither inferior to our fathers nor unworthy of our own reputation. For the whole of Greece is absorbed by this expedition and watches it attentively, wishing, out of hostility towards the Athenians, that we may achieve what we intend.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.3",
+      "label": "Ενότητα 2.11.3",
+      "source_grc_sha256": "3ce7107e7f61fa0617c308df7e4f27fcbd3c39c7c890ac1e90d860c0ff227c02",
+      "modern_greek_source_pass": 175,
+      "english": "Even if someone considers that we are marching with a numerous force and have ample assurance that our opponents will not meet us in battle, we must not on that account advance with fewer precautions. On the contrary, the commanders of the contingents of each city and the soldiers, each in his own station, must always expect to encounter danger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.4",
+      "label": "Ενότητα 2.11.4",
+      "source_grc_sha256": "ecee7eefef33d3bc160378677a94bfae3d7e353a410a0b4d75076ff0ea9ee8ce",
+      "modern_greek_source_pass": 175,
+      "english": "For the course of wars is unpredictable; great events arise from small causes, and attacks are often launched in anger. Many times the smaller force, because it was apprehensive, has repelled the larger more effectively, the latter having underestimated its opponent and remained unprepared.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.5",
+      "label": "Ενότητα 2.11.5",
+      "source_grc_sha256": "a50d2b2069d4770b657d8ce73eb358e92b92ba4a35b271b6efa1ee559540213c",
+      "modern_greek_source_pass": 175,
+      "english": "We must always advance into enemy territory with courage while in practice taking the precautions we would take if we were afraid. Thus we shall be most courageous when attacking our opponents and most secure when they attack us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.6",
+      "label": "Ενότητα 2.11.6",
+      "source_grc_sha256": "c2ba1e806235f9ebb5edac0db9e0e57b276ccf82c62ec074ae2ecc8d04835617",
+      "modern_greek_source_pass": 175,
+      "english": "For we are not marching against a city so weak that it cannot defend itself, but against one excellently prepared in every respect. We must therefore certainly expect them to meet us in battle; even if they have not moved now while we are still away, they will do so when they see us in their country, plundering it and destroying their property.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.7",
+      "label": "Ενότητα 2.11.7",
+      "source_grc_sha256": "689a8778cfcfd6f5791d1fee6c9bbde07294e1556d36da7bf76df835e03d17b9",
+      "modern_greek_source_pass": 175,
+      "english": "For everyone becomes angry when he sees with his own eyes an unusual injury being inflicted upon him at that moment. And the less people exercise their judgement, the more readily they are impelled to action by anger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.8",
+      "label": "Ενότητα 2.11.8",
+      "source_grc_sha256": "fa021b15fcc8d6eea57511bd1d0ed85f93a352b49b6958f079b2bebd4260748c",
+      "modern_greek_source_pass": 175,
+      "english": "The Athenians are likely to react in this way more than others, since they claim the right to rule others and are accustomed to invading and ravaging their neighbours' territory rather than seeing their own ravaged.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.11.9",
+      "label": "Ενότητα 2.11.9",
+      "source_grc_sha256": "7e0f4c38748cca267cdccb51a39002d12d637dcd4d581691560f4391e2d218bf",
+      "modern_greek_source_pass": 175,
+      "english": "As you march, then, against so great a city, with the outcome largely determining both the reputation of our ancestors and our own, follow your leaders, giving above all your attention to discipline and vigilance and carrying out orders promptly. For nothing is more admirable or more secure than to see so many men observing a single discipline.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.12.1",
+      "label": "Ενότητα 2.12.1",
+      "source_grc_sha256": "85f16df3afc89a1bc1ebfce6e4fcc33a23ea70e80b2f459ff7fe344494a46624",
+      "modern_greek_source_pass": 175,
+      "english": "Having said this and dismissed the assembly, Archidamus first sent the Spartan Melesippus, son of Diacritus, to Athens, in the hope that the Athenians might show a greater inclination to yield when they saw that the expedition had already set out.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
