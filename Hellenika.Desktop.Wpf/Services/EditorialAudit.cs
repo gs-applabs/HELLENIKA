@@ -177,17 +177,19 @@ internal static class EditorialAudit
             JsonSerializer.Serialize(thucydidesFaces,new JsonSerializerOptions{WriteIndented=true}));
 
         var samples=new List<SampleResult>();
-        var (thucydidesBookOne,bookOneDetail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,1);
-        if(bookOneDetail.Sections.Any(section=>string.IsNullOrWhiteSpace(section.ModernForEdition)))
-            throw new InvalidDataException("Thucydides Book I has missing Modern Greek sections.");
+        foreach(var (volume,number) in new[]{(1,"i"),(2,"ii")})
+        {
+            var (work,detail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,volume);
+            if(detail.Sections.Any(section=>string.IsNullOrWhiteSpace(section.ModernForEdition)))
+                throw new InvalidDataException($"Thucydides volume {volume} has missing Modern Greek sections.");
 
-        var bookOneAncient=Sample(output,"thucydides-book-i-grc",thucydidesBookOne,bookOneDetail,Modes[0]);
-        var bookOneModern=Sample(output,"thucydides-book-i-el",thucydidesBookOne,bookOneDetail,Modes[1]);
-        if(bookOneAncient.tocTargets.Length!=bookOneDetail.Sections.Count||
-           bookOneModern.tocTargets.Length!=bookOneDetail.Sections.Count)
-            throw new InvalidDataException("Thucydides Book I export omitted sections.");
-        samples.Add(bookOneAncient);
-        samples.Add(bookOneModern);
+            var ancient=Sample(output,$"thucydides-book-{number}-grc",work,detail,Modes[0]);
+            var modern=Sample(output,$"thucydides-book-{number}-el",work,detail,Modes[1]);
+            if(ancient.tocTargets.Length!=detail.Sections.Count||modern.tocTargets.Length!=detail.Sections.Count)
+                throw new InvalidDataException($"Thucydides volume {volume} export omitted sections.");
+            samples.Add(ancient);
+            samples.Add(modern);
+        }
         foreach(var id in new[]{"hgw-by","hgw-bp"})
         {
             var work=repository.Works.First(w=>w.Id==id);work.CoverImage=repository.CoverFor(work);
