@@ -177,6 +177,8 @@ internal static class EditorialAudit
             JsonSerializer.Serialize(thucydidesFaces,new JsonSerializerOptions{WriteIndented=true}));
 
         var samples=new List<SampleResult>();
+        var (thucydidesBookOne,bookOneDetail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,1);
+        samples.Add(Sample(output,"thucydides-book-i-grc",thucydidesBookOne,bookOneDetail,Modes[0]));
         foreach(var id in new[]{"hgw-by","hgw-bp"})
         {
             var work=repository.Works.First(w=>w.Id==id);work.CoverImage=repository.CoverFor(work);
