@@ -2,7 +2,7 @@
 
 # Product showcase / Παρουσίαση προϊόντος
 
-**Private development presentation / Ιδιωτική παρουσίαση ανάπτυξης**
+**Public BETA development preview / Δημόσια παρουσίαση ανάπτυξης BETA**
 
 [Back to product / Επιστροφή](../README.md) · [Original capture index / Αρχική συλλογή](product-snapshots/README.md)
 
@@ -61,7 +61,7 @@ Actual interface with synthetic CI test texts and covers. These images do not de
 
 ## Publication preparation / Προετοιμασία δημοσίευσης
 
-- Keep this presentation and its graphics inside this private repository until the owner explicitly decides to publish.
+- This public showcase documents the application interface with synthetic test content; the complete library and final release are not represented.
 - Before public release, replace test-corpus images with verified offline-library screenshots, preserve translation status, and review book exports.
 - Before release: refresh the captures from the intended release build; verify captions, license, third-party notices and product name; select a representative preview; update the public portfolio only after permission.
-- No automatic publication, external image hosting, or public preview links. / Χωρίς αυτόματη δημοσίευση ή εξωτερική φιλοξενία ιδιωτικών εικόνων.
+- Do not copy restricted library material or third-party artwork into public presentation assets. / Δεν δημοσιεύεται υλικό βιβλιοθήκης ή εικόνες τρίτων χωρίς κατάλληλα δικαιώματα.
