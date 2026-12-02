@@ -1,0 +1,883 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P167.json",
+      "git_blob": "0e90362e4c86a1f71d18cf3cdf13854b3fba6026"
+    },
+    {
+      "path": "data/translation-deltas/P183.json",
+      "git_blob": "013b157a3bf895dde430a600f5b896e0983ae347"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN008-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.80.1–1.85.2",
+      "note": "Complete speech of Archidamus; review prudence, moderation, discipline and honour terminology against GRC."
+    },
+    {
+      "ref": "1.86.1–1.86.5",
+      "note": "Complete speech of Sthenelaidas; preserve concise contrast with preceding speech."
+    },
+    {
+      "ref": "2.75.3, 2.77.6",
+      "note": "Bracketed source readings preserved; final textual verification required."
+    },
+    {
+      "ref": "2.75–2.78",
+      "note": "Historical siege terminology requires direct ancient-source review."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.78.4",
+      "label": "Ενότητα 1.78.4",
+      "source_grc_sha256": "91849e81a8a1e07cf5994069ecf8c5448310fb992c825d7ee791e34e501a0535",
+      "modern_greek_source_pass": 167,
+      "english": "We have not yet made any such mistake, nor do we see that you have made it. We therefore urge you, while both sides are still free to decide prudently, not to dissolve the treaty or violate your oaths, but to settle our differences by arbitration, as the treaty provides. Otherwise we shall call to witness the gods who guarantee our oaths and endeavour to repel you, if you begin the war, in whatever manner your own actions prescribe.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.79.1",
+      "label": "Ενότητα 1.79.1",
+      "source_grc_sha256": "31ed2bb9e289a5f0ab155b099552746fb8883be68d8f4f14b566902218b9e72f",
+      "modern_greek_source_pass": 167,
+      "english": "Thus spoke the Athenians. The Lacedaemonians, after hearing the accusations of the allies against the Athenians and what the Athenians themselves had said, asked everyone to withdraw and deliberated privately upon the situation.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.79.2",
+      "label": "Ενότητα 1.79.2",
+      "source_grc_sha256": "47cd736dd7e6184cd403966e440b5b2a6edb4dbc42b8d6a19148a636f58c770b",
+      "modern_greek_source_pass": 167,
+      "english": "Most agreed that the Athenians were already wronging their allies and that war should begin promptly. Their king Archidamus, who had the reputation of being prudent and moderate, then came forward and spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.80.1",
+      "label": "Ενότητα 1.80.1",
+      "source_grc_sha256": "772357ae5f7e2bfcf18b5606ed40919ab2b50234497eda2c166068a1355ae29d",
+      "modern_greek_source_pass": 167,
+      "english": "Lacedaemonians, I have experience of many wars, and I see among you a considerable number of men of my own age. Thus none of us would desire war through inexperience, as the multitude might, or because he considers it something good and safe.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.80.2",
+      "label": "Ενότητα 1.80.2",
+      "source_grc_sha256": "4abf1594a80f1e1131dd1a7ee68e0fd6f067018282c3ba95c7f43fe63cc63a86",
+      "modern_greek_source_pass": 167,
+      "english": "If anyone examines prudently the war you are now discussing, he will find that it will be anything but a small one.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.80.3",
+      "label": "Ενότητα 1.80.3",
+      "source_grc_sha256": "0b45cfc3111b75ac01dba3ae9e13a75fd10a37cb74aae1c57de6129232859d4a",
+      "modern_greek_source_pass": 167,
+      "english": "Against the Peloponnesians and neighbouring cities our forces are approximately equal, and we can reach wherever necessary quickly. Here, however, we confront men whose country is far from ours, who have very great experience at sea and are excellently supplied in every other respect. They possess private and public wealth, ships, horses and arms, a population unequalled in any other Greek territory, and many allies who pay them tribute. How can we so easily begin a war against them, and upon what can we rely in hurrying into it unprepared?",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.80.4",
+      "label": "Ενότητα 1.80.4",
+      "source_grc_sha256": "f09f7294691adda1336ddb7d7e7e35364d1e3b6a00682085280d924663a871a3",
+      "modern_greek_source_pass": 167,
+      "english": "Upon our ships perhaps? In this respect we are inferior. And if we begin training and preparing to confront them, it will take time. Upon our money perhaps? In this we are still more deficient. We possess no common treasury, nor do we readily contribute from our private fortunes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.1",
+      "label": "Ενότητα 1.81.1",
+      "source_grc_sha256": "555b5c592a7e495018a65e80e174a5c304e58d2256e83895a1165e3506c01874",
+      "modern_greek_source_pass": 167,
+      "english": "Someone perhaps takes courage from our superiority in arms and numbers of men, enabling us to invade repeatedly and ravage their land.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.2",
+      "label": "Ενότητα 1.81.2",
+      "source_grc_sha256": "043971f5b8d8e345ed3fa028b767b3c983dd09df3db3013705d1f7bc072c883c",
+      "modern_greek_source_pass": 167,
+      "english": "But they rule much other territory as well and will bring in by sea whatever they need.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.3",
+      "label": "Ενότητα 1.81.3",
+      "source_grc_sha256": "4acdccdad5982b16e038a9ed46e67661f03030a52b88015876bf1ab6bc41859c",
+      "modern_greek_source_pass": 167,
+      "english": "If again we attempt to incite their allies to revolt, we shall have to assist them with ships, since most inhabit islands.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.4",
+      "label": "Ενότητα 1.81.4",
+      "source_grc_sha256": "d394a25be464c42b8cd08f71ec780c0164c00168bfd126ff86157c23129df76d",
+      "modern_greek_source_pass": 167,
+      "english": "What kind of war, then, shall we wage? Unless we prevail with our fleet or deprive them of the revenues by which they maintain theirs, we shall sustain the greater injury.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.5",
+      "label": "Ενότητα 1.81.5",
+      "source_grc_sha256": "5ee60982d45c62dea2fb944c40135d46fbe8c06155cbd7938fe41fdbd9379b2b",
+      "modern_greek_source_pass": 167,
+      "english": "And then it will no longer be honourable to make peace, especially if it appears that we first instigated the dispute.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.81.6",
+      "label": "Ενότητα 1.81.6",
+      "source_grc_sha256": "6442dbab7991c755ad33ed879ace666485b7c973e78dd0ce0652504de77532c9",
+      "modern_greek_source_pass": 167,
+      "english": "Let us not, therefore, be carried away by the hope that the war will soon be over if we ravage their land. I fear rather that we may leave it as an inheritance even to our children. Such is the spirit of the Athenians that they will neither allow their land to determine their conduct nor be terrified by war as inexperienced men would be.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.1",
+      "label": "Ενότητα 1.82.1",
+      "source_grc_sha256": "5db41bb10de8578839120ad8841718f14be6f96d9f0c200d11a3e1ae4bd9eed3",
+      "modern_greek_source_pass": 167,
+      "english": "I am not, of course, telling you to remain indifferent while they injure our allies or to refrain from exposing their designs. I am telling you not yet to take up arms. Send envoys to protest, without plainly indicating either that we shall fight or that we shall tolerate their actions. Meanwhile let us prepare ourselves also, winning over allies, Greek and non-Greek, from whom we may obtain reinforcements in ships or money. No one can blame men threatened by the designs of the Athenians, as we are, if for their preservation they seek the assistance even of non-Greek peoples. At the same time let us secure resources of our own.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.2",
+      "label": "Ενότητα 1.82.2",
+      "source_grc_sha256": "7ca68b9b29d8f7041cd8200c6fdbbf10df13932062d340ab24d3a56bb620ab73",
+      "modern_greek_source_pass": 167,
+      "english": "If they pay any attention to the proposals of our envoys, so much the better. If not, after two or three years we shall be better prepared to move against them, should we judge it right.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.3",
+      "label": "Ενότητα 1.82.3",
+      "source_grc_sha256": "28a6a65fe43a170cbc621b148b6b2b6e460d64032e0d66a45d9a5ca78dac7f20",
+      "modern_greek_source_pass": 167,
+      "english": "Perhaps they will then yield more readily, seeing our preparations and perceiving that our words presage what our preparations likewise indicate. Their land will still be intact, and they will be deciding about possessions they still have, before losing them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.4",
+      "label": "Ενότητα 1.82.4",
+      "source_grc_sha256": "3c6d704a62102301b0f669825b8da4287d072bc1f2f81a5a39d63bf147b5f057",
+      "modern_greek_source_pass": 167,
+      "english": "Regard their land as a hostage in your possession, all the more valuable the better it is cultivated. You must preserve it intact for as long as possible. If you drive them to desperation, it will be harder to compel them to yield.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.5",
+      "label": "Ενότητα 1.82.5",
+      "source_grc_sha256": "fc34461aa87e13cc9c55b29e70dd82df2813982d9d4e39240b5bb287649bf0a4",
+      "modern_greek_source_pass": 167,
+      "english": "If, unprepared, we hasten to ravage it on account of the grievances of our allies, beware lest we find ourselves in a more dishonourable and inextricable predicament for the Peloponnese.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.82.6",
+      "label": "Ενότητα 1.82.6",
+      "source_grc_sha256": "1bfeb888bf3b46f6781de48aa2511bc59d019eb26eb9f35cc80c0a97bc0e27f5",
+      "modern_greek_source_pass": 167,
+      "english": "The grievances of cities and individuals can be settled. But if we all begin a war over the particular differences of a few, without knowing how it will develop, we shall scarcely be able to end it with honour.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.83.1",
+      "label": "Ενότητα 1.83.1",
+      "source_grc_sha256": "0c9ae21ba03aef4e37bb444a9b59eada98d8f55d851dd123c2d7932cb38b45d9",
+      "modern_greek_source_pass": 167,
+      "english": "Let no one consider it cowardice that we, numerous as we are, do not hasten to attack a single city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.83.2",
+      "label": "Ενότητα 1.83.2",
+      "source_grc_sha256": "effe0c63bc707d8d4b2254205e1d47aa143362bb15bc429a03de27b948fe078d",
+      "modern_greek_source_pass": 167,
+      "english": "They too have equally numerous allies who pay them money. War depends less upon arms themselves than upon the expenditure that renders arms effective, especially when land forces fight naval forces.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.83.3",
+      "label": "Ενότητα 1.83.3",
+      "source_grc_sha256": "3e203df86b90698cec821c5044d37df5d979461587d3b92b7e85f6881e6c39c5",
+      "modern_greek_source_pass": 167,
+      "english": "Let us therefore secure our resources first and not be carried away by the words of our allies. Since we shall bear the greater part of the responsibility for the outcome, whatever it may be, let us examine it calmly beforehand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.84.1",
+      "label": "Ενότητα 1.84.1",
+      "source_grc_sha256": "8404d6a6a3b7e93c45903b7ffa499d15555c4d1adbc04f330d2bd89cb908832d",
+      "modern_greek_source_pass": 167,
+      "english": "Do not be ashamed of slowness and deliberation, which are their chief reproaches against us. If you hurry, you will take longer to finish, because you will have begun unprepared. And thanks to this disposition we have always inhabited a free and renowned city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.84.2",
+      "label": "Ενότητα 1.84.2",
+      "source_grc_sha256": "aa349ee615cd8bfaa246bf4494ed649484d1faae41cd78faa63279f5273d849b",
+      "modern_greek_source_pass": 167,
+      "english": "This disposition may well be moderation arising from judgement. Thanks to it, we alone do not lose our self-control in prosperity and are less overwhelmed than others when calamity overtakes us. When we are flattered to induce us to face dangers contrary to our judgement, we are not carried away by the pleasure of praise. And when someone attempts to incite us by reproaching us, our annoyance does not make us more willing to be persuaded.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.84.3",
+      "label": "Ενότητα 1.84.3",
+      "source_grc_sha256": "3ebbbecdb45b50dfa6f1846c9967445c5ec521bee16e035c27acfbddff89794d",
+      "modern_greek_source_pass": 167,
+      "english": "Discipline makes us capable in war and prudent in our decisions. Capable in war, because a sense of shame has a great share in moderation and courage arises from fear of dishonour. Prudent in our decisions, because our education does not make us so arrogant that we despise the laws, and by its severity teaches us sufficient self-restraint to obey them. We do not sharpen our intelligence upon useless matters so as to criticise skilfully in words the preparations of our enemies and then fail to meet them in action. We consider that others think much as we do, and that the vicissitudes of fortune cannot be analysed in words.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.84.4",
+      "label": "Ενότητα 1.84.4",
+      "source_grc_sha256": "83127eb620438d817a32f65d791893cee8b241f61807c58e7299a92cd83522e2",
+      "modern_greek_source_pass": 167,
+      "english": "We always prepare in practice as though facing opponents who make prudent decisions. We must rest our hopes upon our own dependable foresight and not expect mistakes on their part. We must not believe that one man differs greatly from another. The best is he who is trained under the most demanding conditions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.85.1",
+      "label": "Ενότητα 1.85.1",
+      "source_grc_sha256": "f4e865c42d8716a87b7ee490c215e6eb3630b50fb0dccb07901451358f9217ba",
+      "modern_greek_source_pass": 167,
+      "english": "Let us not, then, abandon the customs handed down by our fathers which have always benefited us. Let us not hasten to decide in a small part of a day concerning so many lives, so much money, so many cities and our reputation. Let us decide at our leisure. Our strength gives us this opportunity more than others.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.85.2",
+      "label": "Ενότητα 1.85.2",
+      "source_grc_sha256": "dc4fa42c9053a7053ca340e130de471664e83d121c1c574862aa91f66a9f9381",
+      "modern_greek_source_pass": 167,
+      "english": "Send envoys to the Athenians concerning Potidaea and the matters which the allies denounce as injustices against them, especially since the Athenians themselves are willing to accept arbitration. The law does not permit us to attack as guilty a man who agrees to submit to judgement before judgement is given. At the same time prepare yourselves for war. Thus you will make the best decision for yourselves and the most formidable one for your opponents.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.85.3",
+      "label": "Ενότητα 1.85.3",
+      "source_grc_sha256": "7ee2a91999579a3a7e0fc99ee356adf36d186cb0309a94d1966b4bae54535c23",
+      "modern_greek_source_pass": 167,
+      "english": "Thus spoke Archidamus. Last to come forward was Sthenelaidas, who was then one of the ephors, and he addressed the Lacedaemonians as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.86.1",
+      "label": "Ενότητα 1.86.1",
+      "source_grc_sha256": "183620fdb8e85e2339c14c9fb25305b1590406fbdddd3276d7176f7acc820442",
+      "modern_greek_source_pass": 167,
+      "english": "I do not understand the lengthy speeches of the Athenians. They spoke much in praise of themselves, but nowhere denied that they are wronging our allies and the Peloponnese. If they were courageous then against the Persians and now behave badly towards us, they deserve double punishment, because from good men they have become bad.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.86.2",
+      "label": "Ενότητα 1.86.2",
+      "source_grc_sha256": "e35a570d6cb588872ea349361f45420540212bbd6fbf5628e90417048a25b819",
+      "modern_greek_source_pass": 167,
+      "english": "We are the same now as then. If we are prudent, we shall not remain spectators while our allies are wronged, nor delay our assistance. For our allies are already suffering.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.86.3",
+      "label": "Ενότητα 1.86.3",
+      "source_grc_sha256": "222ee9ad9b4309b5311a7b808e7d35c796f89bfb35f2129b04db975f1c3205a0",
+      "modern_greek_source_pass": 167,
+      "english": "Others possess much money, ships and horses. We have good allies, whom we must not surrender to the Athenians. Nor should we settle the matter through lawsuits and speeches, since our allies are not being injured merely in words. We must assist them quickly and with all our strength.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.86.4",
+      "label": "Ενότητα 1.86.4",
+      "source_grc_sha256": "a5f7e629551d75f3a9ce85227d231a103607e76ce67ece24421a69cd1cc832a2",
+      "modern_greek_source_pass": 167,
+      "english": "Let no one teach us that it is appropriate to spend time deliberating when we are being wronged. It is above all those who intend to commit injustice who ought to think about it for a long time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.86.5",
+      "label": "Ενότητα 1.86.5",
+      "source_grc_sha256": "8e0765a6eee988eaa7612fa0141e0da40b4d18939cccca8e4d9c91878e868b21",
+      "modern_greek_source_pass": 167,
+      "english": "Vote for war, then, Lacedaemonians, as befits Sparta. Do not allow the Athenians to become stronger, and let us not betray our allies. With the help of the gods let us advance against those who commit injustice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.1",
+      "label": "Ενότητα 1.87.1",
+      "source_grc_sha256": "da841e4eb9081eee713f6c7970cb8d01ed9544daf5a0b0790c2543fa7c53fcf2",
+      "modern_greek_source_pass": 167,
+      "english": "Having said this, he himself, as ephor, put the matter to a vote in the assembly of the Lacedaemonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.2",
+      "label": "Ενότητα 1.87.2",
+      "source_grc_sha256": "564c07ac3aee6a86131e51d2a1054dd7ff6c2253aefbcb51e139684a00769fa6",
+      "modern_greek_source_pass": 167,
+      "english": "They decide by acclamation rather than by ballots. Sthenelaidas said that he could not distinguish which shout was louder. He wished, however, to have them declare their opinion openly, so as to impel them more decisively towards war. 'Whichever of you, Lacedaemonians, believes that the treaty has been dissolved and that the Athenians are committing injustice, let him rise and go there,' he said, indicating a place. 'Whoever believes the opposite, let him go to the other side.' They accordingly rose and separated.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.3",
+      "label": "Ενότητα 1.87.3",
+      "source_grc_sha256": "9495ce33789d1503dcaab877500d8f6988af1ae68e3e499ad5cf88ffe2182024",
+      "modern_greek_source_pass": 167,
+      "english": "Those who judged that the treaty had been dissolved were far more numerous.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.4",
+      "label": "Ενότητα 1.87.4",
+      "source_grc_sha256": "4af3dfb400ddb25ead734889119bcb57dabb7a317c0ff601340ba9cb7938c8a0",
+      "modern_greek_source_pass": 167,
+      "english": "They summoned the allies again and told them that they themselves considered the Athenians to be committing injustice. They wished, however, to summon all the allies and put the matter to a vote there, so that, if they decided jointly in favour of war, they might wage it together.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.5",
+      "label": "Ενότητα 1.87.5",
+      "source_grc_sha256": "066a8272917dae953e86933302d2836ea1b8d05fa9c9eb79317c6d4a6dd69465",
+      "modern_greek_source_pass": 167,
+      "english": "Having achieved these things, the allies returned home. The Athenian envoys too departed later, after completing the business for which they had come.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.87.6",
+      "label": "Ενότητα 1.87.6",
+      "source_grc_sha256": "19ae7ed4b9d729853a58608beea85d9d9862ccaffed628575d78dd17a9e3e96d",
+      "modern_greek_source_pass": 167,
+      "english": "This decision of the assembly that the treaty had been dissolved was taken in the fourteenth year of the Thirty Years' Peace which had been concluded after the events in Euboea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.88.1",
+      "label": "Ενότητα 1.88.1",
+      "source_grc_sha256": "bb558be0d06fa87e43d0818dd5b9ad3986d2ee641f31628ab0deff92dd3ce451",
+      "modern_greek_source_pass": 167,
+      "english": "The Lacedaemonians voted that the treaty had been dissolved and that they must go to war. They were influenced less by the arguments of the allies than by fear that the Athenians might become still more powerful, since they saw that the greater part of Greece was already under their rule.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.89.1",
+      "label": "Ενότητα 1.89.1",
+      "source_grc_sha256": "28832fbf0168fd7ec9c582edd572cb1d3fcb7eb3b77635aaa454f0f4cc0eaeff",
+      "modern_greek_source_pass": 167,
+      "english": "The Athenians acquired their power in the following manner.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.89.2",
+      "label": "Ενότητα 1.89.2",
+      "source_grc_sha256": "017800333fb64db8b1b2d5b07c5b66197ca460bb8f09c9c08880f603bf92d8d9",
+      "modern_greek_source_pass": 167,
+      "english": "When the Persians, defeated by the Greeks at sea and on land, withdrew from Europe, and those who had taken refuge with their ships at Mycale were destroyed, Leotychidas, king of the Lacedaemonians, who commanded the Greeks at Mycale, returned home with the Peloponnesian allies. The Athenians, however, and the allies from Ionia and the Hellespont, who had already revolted from the Persian king, remained and besieged Sestus, which the Persians held. They spent the winter there and captured the city when the Persians abandoned it. They then sailed away from the Hellespont, each to his own city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.89.3",
+      "label": "Ενότητα 1.89.3",
+      "source_grc_sha256": "81f1fffbfdc34e8d9d0e355f5801d388e83ce92db74cd6c3058ff13bd9123c76",
+      "modern_greek_source_pass": 167,
+      "english": "As soon as the Persians departed from their territory, the Athenians immediately began bringing back their children, their wives and whatever possessions had been saved from the places to which they had removed them for safety. They prepared to rebuild the city and the walls. Only a few portions of the enclosure remained standing, and most houses had fallen. Very few remained, those in which the prominent Persians themselves had lodged.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.90.1",
+      "label": "Ενότητα 1.90.1",
+      "source_grc_sha256": "2cb1788096294283d1662fa72b1c47fb34131e5741935bbdba2198df0d89df5b",
+      "modern_greek_source_pass": 167,
+      "english": "When the Lacedaemonians learned what was being prepared, they sent an embassy. They themselves would have preferred to see the Athenians and everyone else without walls, but above all they were pressed by their allies, who feared the unprecedented magnitude of Athenian naval power and the boldness the Athenians had displayed in the war against the Persians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.90.2",
+      "label": "Ενότητα 1.90.2",
+      "source_grc_sha256": "d77a55442b2d56a129324b7661471931c36d055161f33fdc63b5c5c421b95687",
+      "modern_greek_source_pass": 167,
+      "english": "They asked the Athenians not to build walls and, moreover, to assist them in demolishing the fortifications of all cities outside the Peloponnese that still had walls. They did not disclose their real purpose or their suspicions to the Athenians. They advanced the argument that, should the Persian return, he would have no fortified place as a base, as on this occasion he had had Thebes. They said also that the Peloponnese afforded everyone an adequate refuge and base of operations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.90.3",
+      "label": "Ενότητα 1.90.3",
+      "source_grc_sha256": "71246e56263ade38ec342c2625efd841ab730e58947d95822259acb98c85b78e",
+      "modern_greek_source_pass": 167,
+      "english": "On the advice of Themistocles the Athenians replied to the Lacedaemonians that they would send envoys to Sparta concerning the matters they had raised, and immediately allowed them to depart. Themistocles asked to be sent to Sparta as quickly as possible. The other envoys who would be elected to accompany him were not to be sent immediately, but detained until the wall reached the minimum height from which an attack could be repelled. Everyone in the city, men, women and children, was to participate in the construction. They were to demolish every private or public building that could supply material for the work.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.90.4",
+      "label": "Ενότητα 1.90.4",
+      "source_grc_sha256": "2e22ecd475324d9c943a00a961cf627ab31517b02e36b483cc55d177c1da0483",
+      "modern_greek_source_pass": 167,
+      "english": "Having given them these instructions and told them that he himself would attend to the remaining matters at Sparta, he departed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.90.5",
+      "label": "Ενότητα 1.90.5",
+      "source_grc_sha256": "8a7b08846f82deb626a75cfe593ec2632cce0907891a9fe8d6457c92e458e73c",
+      "modern_greek_source_pass": 167,
+      "english": "On arriving at Sparta he did not present himself to the authorities, but postponed the meeting on various pretexts. Whenever one of the magistrates asked why he did not appear before the authorities, he said he was awaiting the other envoys. Some obligation, he said, had delayed them. But he expected them soon and wondered that they had not yet arrived.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.91.1",
+      "label": "Ενότητα 1.91.1",
+      "source_grc_sha256": "59175f5952df07e823abb5b7580e8fcd8e3375a954fe6b932d6a8afd729d45ec",
+      "modern_greek_source_pass": 167,
+      "english": "The Lacedaemonians, hearing him, believed him because they regarded him as a friend. But when others arrived and reported plainly that the Athenians were building the wall and that it was already rising, they could no longer disregard the reports.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.69.2",
+      "label": "Ενότητα 2.69.2",
+      "source_grc_sha256": "f7182c77154b8738def9e859fc81cd7639a0d573bb0ac8f29e1b67a199c8b8a6",
+      "modern_greek_source_pass": 183,
+      "english": "Melesander, having advanced into the interior of Lycia with an army consisting of the Athenians from the ships and of allies, was defeated in battle and killed together with part of his army.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.70.1",
+      "label": "Ενότητα 2.70.1",
+      "source_grc_sha256": "4d2e751a359d49e582086ad382dda3aa593da10152f17d86ff889f1c27b92be0",
+      "modern_greek_source_pass": 183,
+      "english": "In the same winter the Potidaeans could no longer endure the siege, since neither the Peloponnesian invasions of Attica caused the Athenians to withdraw from their city nor did they have any provisions remaining. Necessity for food had driven them to many extreme acts, and some had even resorted to eating human flesh. They now began negotiations for capitulation with the Athenian generals conducting the siege, Xenophon, son of Euripides, Hestiodorus, son of Aristocleides, and Phanomachus, son of Callimachus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.70.2",
+      "label": "Ενότητα 2.70.2",
+      "source_grc_sha256": "b1332d2bfca1b57ccbf685d10da8aac0fff897d9c980805a4e938e10c8cb58a2",
+      "modern_greek_source_pass": 183,
+      "english": "The generals agreed to negotiate, seeing the suffering of the army in a place with a severe winter and knowing that the city had already spent two thousand talents on the siege.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.70.3",
+      "label": "Ενότητα 2.70.3",
+      "source_grc_sha256": "9ef6d0a322f7d48f1803480ec21701ce00de9cc891819122b2e945d088271e7f",
+      "modern_greek_source_pass": 183,
+      "english": "They accordingly agreed to the following terms: the inhabitants themselves, their children, wives and auxiliaries should depart, each man with one garment, each woman with two, and with a specified sum of money for their travelling expenses.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.70.4",
+      "label": "Ενότητα 2.70.4",
+      "source_grc_sha256": "8c45814b8742a700c021c81869aefec369ed9f8fd2b43b36ab3af62e2ea8e021",
+      "modern_greek_source_pass": 183,
+      "english": "They departed under treaty guarantees to Chalcidice and wherever else each could go. The Athenians, however, blamed their generals for having agreed to terms without their consent, since they believed they could have taken the city on whatever terms they wished. Later they sent settlers of their own to Potidaea and colonised it. These events took place in that winter, and the second year of the war recorded by Thucydides ended.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.71.1",
+      "label": "Ενότητα 2.71.1",
+      "source_grc_sha256": "2c99901a72e9e23492e04348a58bd29da6de1198d5ac8ade4bb838ae591b7c5b",
+      "modern_greek_source_pass": 183,
+      "english": "In the following summer the Peloponnesians and their allies did not invade Attica, but campaigned against Plataea. Their commander was Archidamus, son of Zeuxidamus, king of the Lacedaemonians. Having encamped with his army, he was preparing to ravage the country. The Plataeans immediately sent envoys to him, who spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.71.2",
+      "label": "Ενότητα 2.71.2",
+      "source_grc_sha256": "7e009b44a8abb28be853630c3fa591e2c422d7f5934712cffcc5c58709dd260f",
+      "modern_greek_source_pass": 183,
+      "english": "Archidamus and Lacedaemonians, in campaigning against the territory of the Plataeans you act neither justly nor in a manner worthy of yourselves and your ancestors. For Pausanias the Lacedaemonian, son of Cleombrotus, after liberating Greece from the Medes together with the Greeks who were willing to share the danger of the battle fought in our country, offered sacrifices to Zeus the Liberator in the marketplace of Plataea and assembled all the allies. He then granted the Plataeans the right to inhabit their own territory and city in independence, and decreed that no one should ever campaign against them unjustly or to enslave them; otherwise the allies who were present should defend them to the best of their ability.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.71.3",
+      "label": "Ενότητα 2.71.3",
+      "source_grc_sha256": "4351ba3254cce5c97eb53cee15860e03f14d58e946cc4df76626204b38b4d48d",
+      "modern_greek_source_pass": 183,
+      "english": "These rights your ancestors granted us in return for the courage and readiness we displayed in those dangers. But you are doing the opposite, for you have come together with the Thebans, our bitterest enemies, to enslave us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.71.4",
+      "label": "Ενότητα 2.71.4",
+      "source_grc_sha256": "b63de99d7bbe0861fb25b23bd29988c5c55d0333f190dcdc3bf7e645341e3459",
+      "modern_greek_source_pass": 183,
+      "english": "Calling to witness the gods who then guaranteed the oaths, your own ancestral gods and our local gods, we ask you to do no harm to the territory of Plataea, not to violate the oaths, and to allow us to live independently, as Pausanias judged just.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.72.1",
+      "label": "Ενότητα 2.72.1",
+      "source_grc_sha256": "babbd0f614545d156b0f99a3e534cfaa4e7cade80d1a3f4f0aecf300b9473a54",
+      "modern_greek_source_pass": 183,
+      "english": "When the Plataeans had said this, Archidamus spoke: 'What you say is just, Plataeans, if you also act in accordance with your words. In accordance with the grant of Pausanias, be independent yourselves and contribute to the liberation of the others who shared those dangers, swore common oaths with you and are now under the rule of the Athenians. For their liberation and that of the others such great preparations have been made and this war undertaken. The best course is for you too to participate in their liberation and thus observe the oaths. But if you are unwilling, do what we proposed to you before: remain at peace, enjoying your own possessions, and belong to neither party. Receive both as friends, but neither for purposes of war. This will suffice us.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.72.2",
+      "label": "Ενότητα 2.72.2",
+      "source_grc_sha256": "3adb063a6321e082a238e13baaa28eca2d5f6e7cfaec85e07a2e4140e2c0af8e",
+      "modern_greek_source_pass": 183,
+      "english": "Thus spoke Archidamus. The Plataean envoys, having heard him, entered the city and made known to the people what had been said. They then replied to Archidamus that it was impossible for them to do what he proposed without the consent of the Athenians, since their children and wives were with them. They also feared for the security of their entire city, lest, after the departure of the Peloponnesians, the Athenians should come and not permit them to observe the agreement, or lest the Thebans, invoking the oath that both sides should be admitted, should again attempt to seize their city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.72.3",
+      "label": "Ενότητα 2.72.3",
+      "source_grc_sha256": "29c2c2dbdc4514f935c7e10b30692353e619475c9d863374d7a4a7b3e0a329d3",
+      "modern_greek_source_pass": 183,
+      "english": "To reassure them on these points he said: 'Hand over your city and your houses to us Lacedaemonians, show us the boundaries of your land, and record the number of your trees and everything else that can be counted. Settle yourselves wherever you wish for the duration of the war. When it ends, we shall return what we receive. Until then we shall hold it in trust, cultivate the land and pay you a contribution sufficient for your maintenance.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.73.1",
+      "label": "Ενότητα 2.73.1",
+      "source_grc_sha256": "9583eee39a1dc88a834b1ed4d5c95e6819a04f5038fe0d2ed321eeb22794eb8c",
+      "modern_greek_source_pass": 183,
+      "english": "Having heard him, they entered the city again and, after consulting the people, said that they wished first to communicate his proposals to the Athenians and, if they persuaded them, to carry them out. Until then they requested that he agree to a truce with them and not devastate the country. He agreed to a truce for as many days as they might reasonably require for their journey, and refrained from ravaging the land.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.73.2",
+      "label": "Ενότητα 2.73.2",
+      "source_grc_sha256": "24e5ae234b9df9ea39779c715d485fc47bb4fa24e247ff0166d8cf9b6d5e88f0",
+      "modern_greek_source_pass": 183,
+      "english": "The Plataean envoys went to the Athenians and, after deliberating with them, returned to announce the following to the inhabitants of the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.73.3",
+      "label": "Ενότητα 2.73.3",
+      "source_grc_sha256": "38833e21996c49c9acdd2433b7ec8ef66201699a003692dd48b19d2e73f23c75",
+      "modern_greek_source_pass": 183,
+      "english": "Plataeans, the Athenians say that neither in the past, since we became allies, have they ever abandoned you when you were wronged, nor will they leave you without assistance now, but will help you to the best of their ability. They also formally appeal to you, invoking the oaths sworn by your ancestors, to make no change in the alliance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.74.1",
+      "label": "Ενότητα 2.74.1",
+      "source_grc_sha256": "860d6c0c5833b2c297441d0dfa5d85c54ae91c874949817c7574de20e81af33a",
+      "modern_greek_source_pass": 183,
+      "english": "When the envoys announced this, the Plataeans resolved not to betray the Athenians, but to endure, if necessary, the sight of their territory being devastated and to bear whatever other calamity might befall them. They resolved also that no one should henceforth leave the city, but that they should reply from the wall that they could not do what the Lacedaemonians proposed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.74.2",
+      "label": "Ενότητα 2.74.2",
+      "source_grc_sha256": "1ef5227aad0390270c6bdaa60e34fadccc5b88c184d23fa06da70427a120f59b",
+      "modern_greek_source_pass": 183,
+      "english": "When they gave this answer, King Archidamus first called the gods and local heroes to witness, saying: 'Gods and heroes who protect the territory of the Plataeans, be witnesses that we did not originally come unjustly into this land, but because these people were the first to abandon the common sworn agreement, in the land where our fathers, after praying to you, defeated the Medes. In this land you afforded the Greeks favourable conditions in which to fight. Nor shall we now commit injustice by anything we may do, for we offered them many reasonable alternatives without being heard. Deem it just that those who first committed injustice should be punished for it, and that those who exact retribution according to justice should succeed.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.1",
+      "label": "Ενότητα 2.75.1",
+      "source_grc_sha256": "3e256ab8224675711cd2c98deb5f4ca3e26f5ab2597d1281d4e8f92d0ffd844c",
+      "modern_greek_source_pass": 183,
+      "english": "Having thus invoked the gods, he set his army to work. First they enclosed the Plataeans with stakes from the trees they cut down, so that no one could leave. Then they began to raise a mound against the city, hoping that with so large an army at work they would capture it very quickly.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.2",
+      "label": "Ενότητα 2.75.2",
+      "source_grc_sha256": "96ad155c8ff021daeac74ff1cc094a083ce0a8699986e0f5ceb8c12818c29fd4",
+      "modern_greek_source_pass": 183,
+      "english": "They cut timber from Cithaeron and constructed supports on either side, laying them interwoven like wickerwork in place of walls, so that the mound should not spread too far. Into it they threw branches, stones, earth and whatever else, if added, would contribute to the completion of the work.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.3",
+      "label": "Ενότητα 2.75.3",
+      "source_grc_sha256": "699b38dccd85b90e16d40385bd55b45eeac8266bc43a102b3ecc1acf36f8c856",
+      "modern_greek_source_pass": 183,
+      "english": "They raised the mound continuously for [seventy] days and nights, working in successive shifts so that some carried materials while others slept and ate. The Lacedaemonian officers commanding the allied contingents of each city supervised the work and compelled them to carry it out.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.4",
+      "label": "Ενότητα 2.75.4",
+      "source_grc_sha256": "e588b5694b55dce1ff8b8b471996a8fea549062291f529aeded018b9805c5c6d",
+      "modern_greek_source_pass": 183,
+      "english": "The Plataeans, seeing the mound rising, constructed a wooden framework for a wall and placed it upon their own wall at the point where the mound was being raised. Inside it they built with bricks removed by demolishing the neighbouring houses.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.5",
+      "label": "Ενότητα 2.75.5",
+      "source_grc_sha256": "3ea792a2c487ee1785fb862268dd9c2f762ee5e37c830bd4fc44e9613d35850b",
+      "modern_greek_source_pass": 183,
+      "english": "The timbers served as bonds so that the structure should not become weaker as its height increased. It also had protective coverings of hides and dressed skins, so that the workers and timber should be protected from incendiary arrows and remain safe.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.75.6",
+      "label": "Ενότητα 2.75.6",
+      "source_grc_sha256": "6eb368d6f8e4ef297aaae226578ed45469ce11a3c6355a1e18b0442106441359",
+      "modern_greek_source_pass": 183,
+      "english": "The wall rose to a great height, but the mound opposite it grew equally rapidly. The Plataeans then devised the following expedient: they opened a section of the wall at the point where the mound touched it and carried its earth inside.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.76.1",
+      "label": "Ενότητα 2.76.1",
+      "source_grc_sha256": "45fd49428cbf6bdaac3e09354375bf230a361e416a0f7f3142634ed37a6d6b72",
+      "modern_greek_source_pass": 183,
+      "english": "When the Peloponnesians perceived this, they wrapped clay in woven reeds and threw these bundles into the opening, so that the material should not scatter like earth and thus be removable by the Plataeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.76.2",
+      "label": "Ενότητα 2.76.2",
+      "source_grc_sha256": "4b41fce53197a67501167d2c2caf52380500b020f85abf76195a4d1b48285e90",
+      "modern_greek_source_pass": 183,
+      "english": "The Plataeans, thwarted in this way, abandoned that effort. They dug, however, an underground passage from the city and, by calculation, emerged beneath the mound. From there they again drew the earth towards the city. For a long time they escaped the notice of those outside, with the result that the latter, although adding material, made less progress, because the earth was being drawn away from beneath them and the mound continually subsided where the ground was being emptied.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.76.3",
+      "label": "Ενότητα 2.76.3",
+      "source_grc_sha256": "3ba60842a4c6aca63eb66e96019e25703e2851c63a83ec98a88c10b64fe88fd0",
+      "modern_greek_source_pass": 183,
+      "english": "Fearing, however, that even thus, being few against many, they could not hold out, they devised the following additional expedient: they ceased work upon the tall structure opposite the mound and, beginning on both sides of it from the low original wall, built inwards into the city a crescent-shaped wall. Thus, if the tall wall were taken, this one could resist, and the enemy would be compelled to raise a new mound against it, with twice the labour and greater exposure to attacks from two sides as they advanced inwards.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.76.4",
+      "label": "Ενότητα 2.76.4",
+      "source_grc_sha256": "9ba04efa6d49228a52432e3d0366e32f622fd8a335be8586a39ec3618fef431e",
+      "modern_greek_source_pass": 183,
+      "english": "Alongside the construction of the mound the Peloponnesians also brought siege engines against the city. One, employed from the mound against the tall structure, shook it violently and alarmed the Plataeans. Others were employed at various points of the wall. The Plataeans broke them by pulling them upwards with nooses. They also fastened great beams with a chain at either end, and with the long iron chains raised them crosswise from two inclined poles projecting above the wall. Whenever an engine was about to strike a point, they allowed the beam to fall, slackening the chains and no longer holding them. The beam, falling with force, broke the projecting head of the battering ram.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.1",
+      "label": "Ενότητα 2.77.1",
+      "source_grc_sha256": "bbbfaa4eaddb7e3109a9bdf8a41e9207b5fc5132b4b733ffdf5d7a477fc7fafb",
+      "modern_greek_source_pass": 183,
+      "english": "After this the Peloponnesians, since the engines were of no avail and a new wall was being constructed opposite the mound, judged that they could not capture the city by the means they were employing in the face of the difficulties confronting them. They therefore began preparing to blockade it with a surrounding wall.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.2",
+      "label": "Ενότητα 2.77.2",
+      "source_grc_sha256": "9bcefd6d77c5e8237c259c2180b258e3b1aa2b3024d149d1afc5014eb6f0c6ad",
+      "modern_greek_source_pass": 183,
+      "english": "Before doing so, however, they decided to try whether they could burn the city, which was not large, by fire with the assistance of the wind. For they were devising every possible means of bringing it under their power without expense and siege.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.3",
+      "label": "Ενότητα 2.77.3",
+      "source_grc_sha256": "640cb02442610e7ebb4f1631148fba863f957462fe3f790f27bc79645928f055",
+      "modern_greek_source_pass": 183,
+      "english": "They brought bundles of wood and threw them down from the mound, first filling the space between the wall and the mound. When this was quickly filled owing to the great number of workers, they threw wood into the rest of the city as well, over as wide an area as they could cover from the elevated position. Then they threw in fire together with sulphur and pitch and set the wood alight.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.4",
+      "label": "Ενότητα 2.77.4",
+      "source_grc_sha256": "9f99d10630a274ce238f900199aeb8881e33793d28b01303e4db443010e6113a",
+      "modern_greek_source_pass": 183,
+      "english": "So great a flame arose as no one until that time had seen produced by human hands. For it had previously happened in mountains that branches of trees, rubbing against one another in the wind, had caught fire of themselves and raised a flame.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.5",
+      "label": "Ενότητα 2.77.5",
+      "source_grc_sha256": "229b57cb32abf549b899b99704dafb51c4cc97e57874ac1fccf88195c6962070",
+      "modern_greek_source_pass": 183,
+      "english": "The fire grew to great proportions and almost destroyed the Plataeans, who had escaped the other dangers. For a large part of the city could not be approached, and had a wind favourable to the spread of the fire blown, as their opponents hoped, they would not have survived.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.77.6",
+      "label": "Ενότητα 2.77.6",
+      "source_grc_sha256": "75064ca60547bb9c557d788092fbc7cc5c254980f9ea9bb15f3d56584fc040cb",
+      "modern_greek_source_pass": 183,
+      "english": "It is said, however, that the following also happened at that time: a heavy rain fell [from heaven] with thunder, extinguished the flame, and thus the danger ceased.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.78.1",
+      "label": "Ενότητα 2.78.1",
+      "source_grc_sha256": "32b05e05d5c621ac5a065bf5f242efa2767d1e39fc6727a092fe1a0a0b59bacc",
+      "modern_greek_source_pass": 183,
+      "english": "When the Peloponnesians failed in this attempt also, they retained part of their army and allowed the greater part to depart. They began to surround the city with a wall, assigning a section of the work to each allied city. There was a ditch on both the inner and outer sides, from the earth of which they made the bricks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.78.2",
+      "label": "Ενότητα 2.78.2",
+      "source_grc_sha256": "b2467c33a0e173894840103bb9a84ce4dc05df5a439b359db1b938efe2477f28",
+      "modern_greek_source_pass": 183,
+      "english": "When everything had been completed, about the time of the rising of Arcturus, they left guards on half the wall—the other half was guarded by the Boeotians—and withdrew with their army, each returning to his own city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.78.3",
+      "label": "Ενότητα 2.78.3",
+      "source_grc_sha256": "31e9c20de2e78f7da1bfd8030ccb8097a2d64444f843393aed8614d330b844a4",
+      "modern_greek_source_pass": 183,
+      "english": "The Plataeans had already sent to Athens their children, women, older men and those unfit for defence. Within the besieged city there remained four hundred Plataeans, eighty Athenians and a hundred and ten women to prepare bread.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.78.4",
+      "label": "Ενότητα 2.78.4",
+      "source_grc_sha256": "60e2964647cde1128dbeefbe8649fd4a33839097bd4386764cc20a08e8fcf18d",
+      "modern_greek_source_pass": 183,
+      "english": "Such was their total number when the siege began, and there was no one else within the walls, neither slave nor free. Thus the siege of Plataea was organised.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.1",
+      "label": "Ενότητα 2.79.1",
+      "source_grc_sha256": "d606bfd3bc6481d220f2680e5f3f0d9170a568f59e631f178f97fa130fafb7fe",
+      "modern_greek_source_pass": 183,
+      "english": "In the same summer, simultaneously with the expedition against Plataea, the Athenians campaigned with two thousand of their own hoplites and two hundred cavalrymen against the Chalcidians of Thrace and the Bottiaeans, when the grain was ripe. Their general was Xenophon, son of Euripides, together with two other generals.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.2",
+      "label": "Ενότητα 2.79.2",
+      "source_grc_sha256": "9a1f0f7a6997a9f6bf321f6d3303655c9f5b72b45d7a019c82e5b6761003d28c",
+      "modern_greek_source_pass": 183,
+      "english": "On arriving near Spartolus in Bottice, they destroyed the grain. It appeared indeed that the city would come over to them through the efforts of certain inhabitants. Those, however, who did not share this desire sent word to Olynthus, from which hoplites and other troops came to guard the city. When this force went out from Spartolus to fight, the Athenians drew up for battle near the city itself.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.3",
+      "label": "Ενότητα 2.79.3",
+      "source_grc_sha256": "94307bb2605f0b1f6ef9887d5b2f05767e665a4c253ba184cf740e2265ee7c33",
+      "modern_greek_source_pass": 183,
+      "english": "The Chalcidian hoplites and some of the reinforcements with them were defeated by the Athenians and retreated into Spartolus. The Chalcidian cavalry and lightly armed troops, on the other hand, defeated the Athenian cavalry and lightly armed troops.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.4",
+      "label": "Ενότητα 2.79.4",
+      "source_grc_sha256": "c109f98c2cd814fb06e445e63dc28cdcfa8b31d69069f9e4c6f2a8d66a12610b",
+      "modern_greek_source_pass": 183,
+      "english": "They also had with them a few peltasts from the territory called Crusis. As soon as the battle ended, additional peltasts arrived from Olynthus to assist them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.5",
+      "label": "Ενότητα 2.79.5",
+      "source_grc_sha256": "4b41c798b25c8b35cb0a635e6f267debaf851f2d68b564ec865a593d099959f7",
+      "modern_greek_source_pass": 183,
+      "english": "The lightly armed men of Spartolus, on seeing them, took courage both from the reinforcements and from the fact that they had not previously been defeated. They attacked the Athenians again, together with the Chalcidian cavalry and those who had come to assist them. The Athenians fell back towards the two units they had left near their baggage train.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.6",
+      "label": "Ενότητα 2.79.6",
+      "source_grc_sha256": "b845b5c843a95d292ea64b09693320dcc6ae49a7bc818c5af99006b2e73c3fa0",
+      "modern_greek_source_pass": 183,
+      "english": "Whenever the Athenians advanced against them, they withdrew, while whenever the Athenians retreated, they pressed them and hurled javelins at them. The Chalcidian cavalry charged wherever they judged suitable and, causing particularly great alarm, routed the Athenians and pursued them for a considerable distance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.79.7",
+      "label": "Ενότητα 2.79.7",
+      "source_grc_sha256": "6509a3f36ef0849b5aeb89b19ecbf882e75fc38510785966acbd3788e97814ec",
+      "modern_greek_source_pass": 183,
+      "english": "The Athenians took refuge in Potidaea and subsequently, having recovered their dead under a truce, returned to Athens with the survivors of their army. Of the Athenian force four hundred and thirty men and all the generals were killed. The Chalcidians and Bottiaeans erected a trophy and, having collected their own dead, returned each to his own city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.1",
+      "label": "Ενότητα 2.80.1",
+      "source_grc_sha256": "35dcbc6206d2ef0d4003e9dd8c342269eba121cf8ec011007b292621e126a352",
+      "modern_greek_source_pass": 183,
+      "english": "In the same summer, shortly afterwards, the Ambraciots and Chaonians, wishing to subjugate the whole of Acarnania and detach it from Athens, persuaded the Lacedaemonians to assemble a naval force from their allies and send a thousand hoplites against Acarnania. They maintained that if the Lacedaemonians came with them simultaneously with naval and land forces, the Acarnanians of the coastal districts would be unable to assist the rest, and thus, having easily occupied Acarnania, they would gain control of Zacynthus and Cephallenia also. The Athenians would no longer be able to sail around the Peloponnese with the same ease. There was even hope of taking Naupactus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.2",
+      "label": "Ενότητα 2.80.2",
+      "source_grc_sha256": "7a574d3e2ac724177b3981c8012b2771feb3b656dac827f575303d6162b1eb66",
+      "modern_greek_source_pass": 183,
+      "english": "The Lacedaemonians were persuaded and immediately sent Cnemus, who was still admiral, and the hoplites with a few ships. They also sent instructions to the allied naval forces to prepare and sail to Leucas as soon as possible.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.3",
+      "label": "Ενότητα 2.80.3",
+      "source_grc_sha256": "731e000878271cd29f5cc0f44e7c34d640cc486a392846a7b3827e5ee008e051",
+      "modern_greek_source_pass": 183,
+      "english": "The Corinthians were especially eager to assist the Ambraciots, who were their colonists. The naval force from Corinth, Sicyon and the surrounding districts was still preparing, while that from Leucas, Anactorium and Ambracia had arrived earlier and was waiting at Leucas.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.4",
+      "label": "Ενότητα 2.80.4",
+      "source_grc_sha256": "7e9d809e48647750e643290f1add1b220847eb6bdc36fb3ad8722c46da941140",
+      "modern_greek_source_pass": 183,
+      "english": "Cnemus and his thousand hoplites, having crossed without being detected by Phormio, who commanded the twenty Athenian ships guarding the region of Naupactus, immediately began preparing the land expedition.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.5",
+      "label": "Ενότητα 2.80.5",
+      "source_grc_sha256": "e40e0873282a71db126914a46a222edca4048ff27af27f8d3616818d7a59c03f",
+      "modern_greek_source_pass": 183,
+      "english": "Of the Greeks there were with him the Ambraciots, Leucadians, Anactorians and the thousand Peloponnesians whom he himself had brought. Of the non-Greek peoples there participated a thousand Chaonians, who had no king and whose leaders were Photius and Nicanor, members of the ruling lineage who held office for a year. The Thesprotians, who likewise had no king, campaigned together with the Chaonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.6",
+      "label": "Ενότητα 2.80.6",
+      "source_grc_sha256": "1d0badbfea1a23603e0eaabfeb93d5b63d8ad28a99e120484be7f607bb0a2267",
+      "modern_greek_source_pass": 183,
+      "english": "The Molossians and Atintanians were led by Sabylinthus, guardian of King Tharyps, who was still a child, and the Paravaeans by their king Oroedus. A thousand Orestians, whose king was Antiochus, campaigned with the Paravaeans, Antiochus having entrusted their command to Oroedus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.7",
+      "label": "Ενότητα 2.80.7",
+      "source_grc_sha256": "a86f0c2c8951c2980f7ad53bdfcb45c68c290612e650f59dce183373a135847f",
+      "modern_greek_source_pass": 183,
+      "english": "Perdiccas also sent, secretly from the Athenians, a thousand Macedonians, who arrived later.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.80.8",
+      "label": "Ενότητα 2.80.8",
+      "source_grc_sha256": "38a17a7d6db16c2c41ae10d4df9c7defb61e73808ffc5e56699ea8be4d1ce535",
+      "modern_greek_source_pass": 183,
+      "english": "With this army Cnemus advanced without waiting for the fleet from Corinth. Passing through the territory of Amphilochian Argos, they destroyed Limnaea, an unwalled village. They then reached Stratus, the largest city of Acarnania, believing that if they first took it, the other cities would readily come over to them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.1",
+      "label": "Ενότητα 2.81.1",
+      "source_grc_sha256": "78e5daa50377010d94de14ebd828d2ad5a3d6c34a4936fa9af09d15e5a9a27e5",
+      "modern_greek_source_pass": 183,
+      "english": "When the Acarnanians learned that a great army had invaded their country by land and that the enemy would simultaneously come with ships by sea, they did not hasten to assist one another, but each guarded his own possessions. They sent word to Phormio, requesting his assistance. He, however, declared that, as the Corinthian fleet was about to sail, it was impossible for him to leave Naupactus unguarded.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.2",
+      "label": "Ενότητα 2.81.2",
+      "source_grc_sha256": "f49e7a0aa5234ae5048a6fb313df483e2f537c5b50936f6e8be25d550afbc51e",
+      "modern_greek_source_pass": 183,
+      "english": "The Peloponnesians and their allies divided into three bodies and advanced towards the city of the Stratians, intending to encamp near it and, if they did not persuade its inhabitants by words, attempt to capture the wall by force.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.81.3",
+      "label": "Ενότητα 2.81.3",
+      "source_grc_sha256": "fb7f2f00329a81e6a563acb10778c9abfd537ea745fb03d003b60ed6beaa4599",
+      "modern_greek_source_pass": 183,
+      "english": "In the centre advanced the Chaonians and the remaining non-Greek peoples; on their right the Leucadians, Anactorians and those with them; and on the left Cnemus, the Peloponnesians and the Ambraciots. The bodies were so far apart that at times they could not even see one another.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
