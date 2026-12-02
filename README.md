@@ -8,6 +8,10 @@
 <p align="center"><a href="../../releases">Releases / Εκδόσεις</a> · <a href="../../issues">Issues</a> · <a href="../../actions">Builds / CI</a></p>
 
 
+<p align="center"><a href="docs/PRODUCT-EL.md">Ελληνικά</a> · <a href="docs/PRODUCT-EN.md">English</a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/features-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="docs/features-light.svg"/><img src="docs/features-light.svg" alt="Ancient Greek texts, Parallel reading, Book export" width="100%"/></picture>
+
 ## Product showcase / Παρουσίαση προϊόντος
 
 <p align="center"><a href="docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/product-snapshots/Dark-library.png"/><source media="(prefers-color-scheme: light)" srcset="docs/product-snapshots/Parchment-library.png"/><img src="docs/product-snapshots/Parchment-library.png" width="100%" alt="HELLENIKA — original theme-matched UI preview"/></picture></a><br/><sub>Original Light/Dark captures · full gallery includes both / Πραγματικές λήψεις και των δύο θεμάτων.</sub></p>
