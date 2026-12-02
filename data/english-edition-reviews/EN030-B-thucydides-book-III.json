@@ -1,0 +1,399 @@
+{
+  "format": "HELLENIKA English direct philological review v1",
+  "pass": "EN030-B",
+  "work_id": "dny-aa",
+  "language": "en",
+  "status": "PARTIAL_DIRECT_GRC_REVIEW_NOT_PUBLISHED",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "previous_review": {
+    "path": "data/english-edition-reviews/EN030-A-thucydides-book-III.json",
+    "blob": "4eee7857d5af86d88bd464a6d55fd06ce0abc086"
+  },
+  "base_draft_commit": "21564affffde1dd3562f0587e52d947963d7ae7a",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "draft_sections": 470,
+    "direct_reviewed": 32,
+    "revised": 16,
+    "retained": 16,
+    "cumulative_direct_reviewed": 253,
+    "cumulative_revised": 104,
+    "cumulative_retained": 149,
+    "remaining": 217,
+    "unresolved_textual_decisions": 2
+  },
+  "editorial_policy": {
+    "language": "British English",
+    "scope": "Second direct Greek reading of 3.54.1–3.61.2; preserve attribution of contested historical claims, ritual terminology and the judicial argument. Inherited source hashes not independently recomputed."
+  },
+  "open_issues": [
+    "3.44.2 contains a corrupt Greek reading; provisional reconstruction retained pending textual adjudication.",
+    "Independent corpus hash verification and runtime integration remain pending.",
+    "Remaining sections require direct English editorial review.",
+    "3.58.5: verify final Greek phrase and genitive in alternate critical edition."
+  ],
+  "entries": [
+    {
+      "ref": "3.54.1",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "d7272b5e1e318b2488ac1877aa45b26d4fdfd9253a3beaf00d6e0554bc321b14",
+      "english": "Nevertheless, we shall set out such just claims as we have, both regarding our differences with the Thebans and in relation to you and the other Greeks; we shall recall the services we have rendered and try to persuade you.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.2",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "5fd2750006eabc2b9bf10c247bfc256e755c42801483bc88c16d9ce6cc5cc1da",
+      "english": "In answer to the brief question whether we have done any service to the Lacedaemonians and their allies in this war, we say that, if you question us as enemies, you have suffered no wrong in receiving no benefit from us; but if you regard yourselves as our friends, the greater wrong lies with those who have marched against us.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain contrast between obligations towards enemies and friends.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.3",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "7c712bbb76350a301eb6242d08ac0b2c32c2f9d2fc254a357ce130873f71abb4",
+      "english": "In time of peace and in the struggle against the Persian we proved our worth: we were not the first to break the peace in the present conflict, and then, alone among the Boeotians, we joined in attacking him for the freedom of Greece.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "ἀγαθοὶ γεγενήμεθα expresses demonstrated merit; distinguish present breach of peace from Persian War.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.4",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "b0ca700f3b8ae6467dfc4d1d7d7a06f8fc7e1aea4e7834e4d669453e75bdfd1b",
+      "english": "Although inhabitants of the mainland, we fought at sea off Artemisium, and in the battle fought on our own soil we stood beside you and Pausanias. In whatever other dangers befell the Greeks at that time, we took part beyond the measure of our strength.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve παρὰ δύναμιν, the extent of the sacrifice relative to resources.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.54.5",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "15aefd205f0fc9a923b58af1533fc70bd5195bddd846228a54f275d1da832176",
+      "english": "And for you in particular, Lacedaemonians, when Sparta was beset by the greatest fear after the earthquake, as the Helots had revolted and withdrawn to Ithome, we sent a third of our own number to your assistance. It is not reasonable to forget these things.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Clarify the relation between the Helot revolt and refuge at Ithome.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.1",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "0f8d39c6d6110a6c9f5752090907f9ebf7e89a00afc67ea4e39cc793742f661e",
+      "english": "Such were the men we strove to be in the greatest events of the past; only later did we become enemies. And you were responsible. When the Thebans sought to overpower us and we asked you for an alliance, you rejected us and told us to turn to the Athenians, who were near, whereas you lived far away.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain the speakers' claim about their own conduct rather than an abstract character description.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.2",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "4f1be41c954b4c0144a04d0207227f508656340df287b9ea6b433587df385dba",
+      "english": "Yet in the war you have neither suffered nor stood to suffer anything particularly serious at our hands.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.3",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "9c4d923414a11d5b767c15538fcb3b9eada541063c7a3252e6253a84139c0909",
+      "english": "If we were unwilling to revolt from Athens at your bidding, we did no wrong. The Athenians had come to our aid against the Thebans when you shrank from doing so, and it was no longer honourable to betray them, especially since we had benefited from them, had ourselves sought them as allies in our need, and had obtained a share in their citizenship. It was natural that we should eagerly obey their orders.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "προθύμως marks active willingness; retain πολιτεία as citizenship.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.55.4",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "cf06fd2e1541fd2ad1ac9474a309d8d7d344c224696a85d375e58fca955f2837",
+      "english": "If anything was done amiss in the policies which either of you directed your allies to follow, the responsibility rests not with the followers but with those who led them into wrongful courses.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve distinction between leaders' responsibility and followers' conduct.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.1",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "a1db01d8676ab6a80a1930d8edacc0982c3decad31838f748c8f179b880e847b",
+      "english": "The Thebans have wronged us in many other ways; their latest offence, through which we are now suffering as we do, is known to you yourselves.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.2",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "70f1d2e892cc6218706998d44b09932aecf3a3f4f7d4851a8603596990dc7ebf",
+      "english": "When they attempted to seize our city during a truce and, what is more, during a sacred period of the month, we rightly punished them in accordance with the law established among all peoples, that it is permissible in the sight of the gods to repel an attacking enemy. We should not reasonably be made to suffer now on their account.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.3",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "24f4e6105d2136a5db62f61b42d08a25f045ef85e277c1c756cad0982777f132",
+      "english": "For if you take your own immediate advantage and their hostility as the measure of justice, you will show yourselves not true judges of what is right but rather servants of expediency.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve judicial opposition of right and expediency.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.4",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "d4ddd7118727cf9881dd09967ff602dcd8ace7542b88e3f394bdf2cb311da4c3",
+      "english": "Yet if they seem useful to you now, we and the other Greeks were far more useful then, when you were in greater danger. Now it is you who advance as a terror to others, whereas at that critical time, when the barbarian was bringing enslavement upon all, these men were on his side.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve the ethnic terminology in the attributed speech and political sense of δουλεία.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.5",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "399bf0014f04d2bb71e4db1cf68f86316456cbdd460831dc82370db16bfa78a7",
+      "english": "It is just to set our zeal at that time against our present error, if indeed any error has been committed. You will find our former services greater than our present fault, and rendered at a time when it was rare for any Greek to oppose the might of Xerxes with courage, and when greater praise was given not to those who pursued their own advantage in safety against the invasion, but to those who were willing to hazard themselves for the better cause.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Supply the implicit objects of μείζω and ἐλάσσω to clarify the comparative.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.6",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "399cd6be99e11c9da67e6e69d08afb2d2408d05fd02495c8c3a0636f1639bb84",
+      "english": "We were among those men and were honoured in the foremost rank; now we fear that we may be destroyed on the very same grounds, because we chose the Athenians out of justice rather than yourselves for gain.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.56.7",
+      "draft_path": "data/english-edition-drafts/EN026-A-thucydides-book-III.json",
+      "draft_blob": "b91f293856309596d7816a12cc952e9f8a6e63f9",
+      "source_grc_sha256": "72d489b1b7a05c9d1240509d15b354e1c32720f0ec55f557b6af18bddfdfa4a0",
+      "english": "Yet you ought to be seen to judge the same matters consistently, and to regard your interest as consisting precisely in this: that deserving allies should always have a firm assurance of gratitude for their merit, so that whatever is immediately advantageous to you may also be secured.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Clarify the link between enduring gratitude and immediate advantage; difficult closing syntax remains an interpretive decision.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.57.1",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "188ee687027c9057d3f732f5ea5e19f12307899fd10145149f74f1973936a866",
+      "english": "Consider also that at present you are regarded by most Greeks as a model of valour. If you give an unreasonable verdict concerning us (for this trial of yours will not go unnoticed, and you enjoy a good reputation while our own is not blameworthy), take care lest they disapprove of men better than ourselves pronouncing an unworthy judgement upon good men, and of spoils taken from us, the benefactors of Greece, being dedicated at the common sanctuaries.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "ἀνδραγαθία is valour or excellence; preserve comparative ἀμείνους and the appeal to reputation.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.57.2",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "b25a243b3cde7d04be698c9d351acd47d92a7be9386acbe4facf74bbd98f1d83",
+      "english": "It will seem a terrible thing that Lacedaemonians should sack Plataea, that your fathers should have inscribed the city's name on the tripod at Delphi in recognition of its valour, and that you should erase it, with all its households, from the whole Greek world for the sake of the Thebans.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain dedication on the Delphic tripod and total erasure of the city.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.57.3",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "597b2abbbae50e3b9bf1c15a13f4fef3aa24bbac9ae9d3f98e1f325108dad8f9",
+      "english": "For we have reached this pitch of misfortune: had the Persians prevailed, we would have perished, and now before you, once our dearest friends, we are being worsted by the Thebans. We have undergone two struggles of the gravest kind: then, unless we surrendered the city, to perish of hunger; now, to stand trial for our lives.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.57.4",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "827d8576be3165321306c65fb587a85353b26cc9ab2238afd3b80c5589db8dd8",
+      "english": "We Plataeans, who showed zeal for the Greeks beyond our strength, have been cast off by all and are left deserted and without redress. None of our former allies helps us, and we fear that you, Lacedaemonians, our only hope, may prove unreliable.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.58.1",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "a0de8ec095cf6ffb9160e1da1097acce2de99730879018ea88cdac6ca856d04d",
+      "english": "Yet we appeal to you, for the sake of the gods who once presided over our alliance and of the valour we displayed for Greece, to relent and reconsider anything the Thebans have persuaded you to do. Demand as a favour in return from them that you need not kill those whom it would ill become you to kill; receive a worthy instead of a shameful favour, and do not give pleasure to others only to receive disgrace yourselves.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "ἀνταπαιτῆσαι expresses claiming a reciprocal favour; preserve the exchange metaphor.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.58.2",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "36a240b522f1d8a8a40a139821de89e25dc356543ec0b115ac49690badc0ad6b",
+      "english": "For it is a small matter to destroy our bodies, but a laborious task to efface the infamy of doing so. It is not enemies whom you would be justly punishing, but men well disposed towards you who went to war under compulsion.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve contrast between ease of killing and difficulty of erasing infamy.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.58.3",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "7075a9101709525e4cea604a611426ab17137d2d721c57ea4ed32244f9af967c",
+      "english": "By granting us safety of person, you would judge in accordance with divine law, bearing in mind that you took us when we surrendered willingly and held out our hands (Greek custom forbids the killing of such men), and that we have throughout been your benefactors.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.58.4",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "00e27ce6a956a39e9d5d8412458c51e454a632e416d913ded1c11717c28cd5c7",
+      "english": "Look, then, upon the tombs of your fathers, who died at the hands of the Persians and were buried in our territory. Every year we honoured them at public expense with garments and the other customary rites, bringing first fruits of all the seasonal produce of our land, as men well disposed from a friendly country and as allies to those who had once fought at our side. You would do the opposite of this if your judgement were unjust.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "νόμιμα encompasses customary rites, not necessarily offerings alone.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.58.5",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "764515fa2a1cf0b05c6855c5f40b589f06994559d6fb4c4087bb80b77921f71e",
+      "english": "Consider this: Pausanias buried them believing that he was laying them in friendly soil among friendly men. But if you kill us and make Plataean territory Theban, what will you be doing but leaving your fathers and kinsmen in hostile land among their killers, deprived of the honours they now enjoy? Moreover, you will enslave the land in which the Greeks were liberated, leave desolate the sanctuaries of the gods to whom they prayed before overcoming the Persians, and abolish the ancestral sacrifices of those who established and founded the sanctuaries.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "The final genitive refers to the founders; explicit sanctuary referent clarifies the ritual loss; textual form merits further checking.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.59.1",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "07cf1f97d297c63105307063c2a1859efcc50ffd954900fc79eeb35c2e4006e0",
+      "english": "Such conduct, Lacedaemonians, is unworthy of your reputation: to offend against the common customs of the Greeks and against your ancestors, or to destroy us, your benefactors, on account of another's enmity when you yourselves have suffered no wrong from us. Rather, spare us and soften your judgement, moved by prudent compassion, reflecting not only on the horror of what we shall suffer but also on the sort of men who will suffer it and on how unpredictable is the misfortune that may befall even one who does not deserve it.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "οἴκτῳ σώφρονι λαβόντας indicates being moved by prudent pity rather than the awkward literal taking hold.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.59.2",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "bbd5cbda732e2c7d46737481043392aecd4d01247e8af220c173f1fb4fe3a077",
+      "english": "And we, as becomes us and as necessity urges us, implore you, calling upon the gods whose altars we share and who are common to the Greeks, to grant these things. Reminding you of the oaths your fathers swore not to forget, we become suppliants at your ancestral tombs and call upon the dead, that we may not fall under the power of the Thebans or, though your closest friends, be handed over to our bitterest enemies. We recall that day on which we performed the most glorious deeds with them, whereas on this day we risk suffering the most terrible fate.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Restore μὴ ἀμνημονεῖν, omitted from draft.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.59.3",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "d82efc5c736959ef4eda087d7654915bf12d72d2a4920d3a7bada3acda0a5c5c",
+      "english": "We now do what is both inevitable and hardest for men in our circumstances: bring our speech to an end, since with its conclusion the danger to our lives draws near. As we conclude, we say that we did not surrender our city to the Thebans (for before doing so we would have chosen to perish by the most shameful death, starvation), but came over to you in reliance upon you. If we cannot persuade you, justice requires that you restore us to our former position and let us choose for ourselves the risk that confronts us.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "αἰσχίστῳ conveys disgrace or shame, rather than only misery.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.59.4",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "c4a04706009187184f91a1197d31740bb7214835dbde3ae79778d78072ae964a",
+      "english": "At the same time we solemnly charge you, Lacedaemonians, not to let us Plataeans, who have shown the greatest zeal for the Greeks and are now suppliants, be delivered from your hands and the protection of your pledged faith to the Thebans, our bitterest enemies. Become our saviours, and do not destroy us while liberating the other Greeks.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.60.1",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "94728010bbe71ff5ef595958d3383f948466067e16a786698e6d4c39345475ad",
+      "english": "Such were the words of the Plataeans. The Thebans, fearing that the Lacedaemonians might yield somewhat in response to their speech, came forward and said that they too wished to speak, since the Plataeans had, contrary to the Thebans' wishes, been granted a speech longer than an answer to the question required. When they were invited to do so, they spoke as follows.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Interpret reflexive αὑτῶν as referring to the Thebans whose stated objection motivates the speech; retain interpretive note.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.61.1",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "514d88b0a5e302dfb40bfd55770ea4d5f867b9e72a677eae68dffb8fd8852412",
+      "english": "We would not have asked to speak if these men had themselves answered the question briefly, instead of turning against us with accusations and making a lengthy defence of their own conduct beyond the matters at issue, although no charge had been brought against them, and praising themselves for things which no one had censured. As it is, we must reply to some of their assertions and refute others, so that neither our alleged wickedness nor their reputation may benefit them, but you may judge after hearing the truth about both sides.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.61.2",
+      "draft_path": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+      "draft_blob": "3c6ddc873df3212d0a2285806ccbcdec9e2c2094",
+      "source_grc_sha256": "548ccf8d89b55f803c2904ea06f9335a806ad92871e5abce879cc9d8cebe5fd5",
+      "english": "Our quarrel with them arose in the first place because, after we had founded Plataea later than the rest of Boeotia, along with other places which we occupied after expelling a mixed population, these men refused to accept our leadership in accordance with the original arrangement. Breaking with the other Boeotians and violating ancestral usage, they went over to the Athenians when pressure was brought upon them, and with their assistance inflicted many injuries upon us, for which they in turn suffered.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Keep the Theban claim of ancestral leadership attributed to its speakers.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    }
+  ]
+}
