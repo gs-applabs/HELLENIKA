@@ -1,0 +1,912 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 258,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "APPLIED_TO_CANONICAL_INDEX_FULL_REVIEW_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-8",
+  "source_lines": "261–390",
+  "first_ref": "8.40.1",
+  "last_ref": "8.59.1",
+  "next_review_ref": "8.60.1",
+  "inspected_sections": 73,
+  "detailed_review_sections": 71,
+  "limited_sections": 2,
+  "changed_sections": 42,
+  "cumulative_book_VIII_traversal_sections": 204,
+  "canonical_book_VIII_target": 398,
+  "indexed_book_VIII_target": 397,
+  "base_delta": {
+    "pass": 217,
+    "git_blob": "f1d1313b82f958b0cf56cc1b20fe7aafa4169806"
+  },
+  "applied_delta_blob": "a17a9e08f710da1d85bb67ce92f00fb885c05161",
+  "reviewed_refs": [
+    {
+      "ref": "8.40.1",
+      "source_grc_sha256": "99d7085ed104f888abf003a99efe13367eadfeda9663ec96d3a4d9646a84066b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.40.2",
+      "source_grc_sha256": "070ec9c76164db3e9d4e138efffa0809cb45c4269b94db012442fe6ed14a83ef",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.40.3",
+      "source_grc_sha256": "e18035edc40d07107dd7ffb3c854c5026a8dfc41bd439784fb751768b5850831",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.41.1",
+      "source_grc_sha256": "b962266abd2cb1bf2b7831e55a5d618eaea3773341da4ff76a368f31e875046e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.41.2",
+      "source_grc_sha256": "6d937c674446849dd281c4adda3aeee073741ba156cc75c75673bf5013197b80",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.41.3",
+      "source_grc_sha256": "e078d43339c55fcf6c8d33cc68a693180c5c18341bcbfd5e1bc51f76bf1036ca",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.41.4",
+      "source_grc_sha256": "75b8dae180dec0c745d8f6ed19d85c72ed9cc43ccffc104eb7092684ea66d576",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.42.1",
+      "source_grc_sha256": "ba0723645bb1935ef14e4476271ce844bd69f07eb513272985a7a176572636e7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.42.2",
+      "source_grc_sha256": "d484d059f72fade78d93d24a9cef14ef8e2cf127f6fd49eef53f17d1ec674e2b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.42.3",
+      "source_grc_sha256": "fbc805a69c38dd5d75473e35dc85859f8999eddb28bb5209acdba3edc97cccf9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.42.4",
+      "source_grc_sha256": "f7944aa5b4236083cadd854e8b095c1456af7ff48e3634ea070782c0414a83ce",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.43.1",
+      "source_grc_sha256": "7664b734b9b64e210178157134e99705f9641435bb14e48f62b34f775e0eccaa",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.43.2",
+      "source_grc_sha256": "a0e0c39fecf1cd1e8f228376f3a481f2cbf96be9ac7cffe4918dac837ea07d02",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.43.3",
+      "source_grc_sha256": "9e31f40866901506e68c2a4c7fb8703baf995b07e661e9f255894442c6fc036e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.43.4",
+      "source_grc_sha256": "6f1ab7919ea9b7beb4a96cbd4dad50ea4b09fe2c8530d044311bfb591fc489f3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.44.1",
+      "source_grc_sha256": "14d2e5ac9c1d92835c40cca78590d0e24efaa9825b4189525bfe211628cf9d90",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.44.2",
+      "source_grc_sha256": "9719ba2c140978aeab6e6f7338021a6b15ed4e795d3046b02e1df71b085fdb5e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.44.3",
+      "source_grc_sha256": "f2722cf2298886f14c067819c7052bd6281253cc788ebf2f672db1e80c33d32c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.44.4",
+      "source_grc_sha256": "7d624a46d97e4b6c4f074fd478063e8b04fce4b2c2280f715f403779aace0c07",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.1",
+      "source_grc_sha256": "84d7f4fabe6cacd3f16263d6c571831c1423cc7c4c325789bc42b973beace85d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.2",
+      "source_grc_sha256": "10400a87e4c7c39a864a1f8d92abc0b6033d232918300823a86b78ff10799f0f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.3",
+      "source_grc_sha256": "ef7ef12d2c85ffe0c65fba88ae0004c511c9f18e5959c9d3bfd267b55b360512",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.4",
+      "source_grc_sha256": "6a0708d20df86cc0a153183d3d6138d41b3e1e359149af238e7293c8135b0b55",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.5",
+      "source_grc_sha256": "19d218f24d41616cc890fe9d1868aa74353e68846583991791a4fba5b0d692f4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.45.6",
+      "source_grc_sha256": "7040918a19e03c352e391aa347f420a071808762c3642012b64c13e69bba66ad",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.46.1",
+      "source_grc_sha256": "f09e9e0021850349d0b6d0fc6dc31423a7aafd42c93d6980acfdbf9a0b1f7971",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.46.2",
+      "source_grc_sha256": "1de154de0154f98bdec13dcc7c07b4f923413fccaebfb0edf026a6c6184ea303",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.46.3",
+      "source_grc_sha256": "d1aeab66a5673bfc247b1ea368fb18552c36ceb0a0db596f144d532ab0dea853",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.46.4",
+      "source_grc_sha256": "b1a706f87ec16d28d9b40984da07c72bfcb22d86114bebe8beb5f070677a4ec9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.46.5",
+      "source_grc_sha256": "31babcfc88aeb5da8fb535711d637e6691c14c682ed3a419dfe850f342b75439",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.47.1",
+      "source_grc_sha256": "2e5b033b549a137a95815b6000d181cfc9f3896c0b528fb0cf2910c76dd90500",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.47.2",
+      "source_grc_sha256": "50533b5a9b8b0acd2d84e4de4c8497dff8f1577614879c1e5030bb2da825e03b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.1",
+      "source_grc_sha256": "a1903348e30b5e1df9225a917c5cef0cc8200411c002e1547687a053e6ff4d7d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.2",
+      "source_grc_sha256": "3f955cb557de44d7b16371e5ea49bf7c4c877def7269f0a8586dafc4f9c5756a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.3",
+      "source_grc_sha256": "1f45ce83aee2c824e7f85f02c73849235ce4681c489a837020f7415b106227a7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.4",
+      "source_grc_sha256": "0c648a6201b484d8c24ca077c1d10976b9c2ff762e6370a77eac4eb850dc8192",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.5",
+      "source_grc_sha256": "8fa98769ff5cd769468c9fef315a8f3bfcb314b65e1e462a7048c8c7f603507b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.6",
+      "source_grc_sha256": "eddf7f03a33afb5a54eec943109a5a18833ec62d58d83fb96bd75b2a1957f9de",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.48.7",
+      "source_grc_sha256": "7725f1e353df710f469dc02aa76f35cef5a9d9c31e65e8e35fc07b523c82f60b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.49.1",
+      "source_grc_sha256": "62b06814073124ded1b29236ab531cc0c506908c9fa9277552cddfd5eb293b92",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.50.1",
+      "source_grc_sha256": "c9043403a5bf77582c6e15ceb25ce933bbecd39c7e4b8263f085b1e97b889875",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.50.2",
+      "source_grc_sha256": "9773ffd060bab04046a4966bcdc5ebde456be668d4f7105d4c791c86b7ab4acd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.50.3",
+      "source_grc_sha256": "b1d2be7efeab21d66d85ef1ef32d21d067d5a4ff26593fdba5ecfe5e3ce29c40",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.50.4",
+      "source_grc_sha256": "a34bbf81e55d956a009209c992e4e871a4c307a724c8f0a8827fb3cd005309f5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.50.5",
+      "source_grc_sha256": "b770ce0803c4c37cab385b69a310d3fd8b0ada117a1cd33b65e4f4b1e60665a6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.51.1",
+      "source_grc_sha256": "ae86180b25ba38447d81a70297aa25d45fa99597725a25fbe881942669b87356",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.51.2",
+      "source_grc_sha256": "04e2983d40fa75ad853e361f4474da26b20ad4980009a508f4df88c3eca1270d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.51.3",
+      "source_grc_sha256": "f92e80c0d57740e53271bf51c9d1990019301fee74e9bcd5b11309513e2d5a67",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.52.1",
+      "source_grc_sha256": "afe89089f430fb8935f861fa0421d9e712e227e8a86c6546f04d18c8b32b8250",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.53.1",
+      "source_grc_sha256": "7fc47af23680d789848a5f1c0cfbf59fa9b518c9828eeea2805c767cf80fca36",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.53.2",
+      "source_grc_sha256": "cf79250b578cdbdad7b1cd069ebaaedee09d5c77805f370586ccebfe28c26806",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.53.3",
+      "source_grc_sha256": "49462f525dbc8d62a76d689a211a5a5d9ff56d7a4adfa9c711a905acbb092451",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.54.1",
+      "source_grc_sha256": "120b0d8765ca0ae779a243091d557c03e080eb3c9bf414f95d23da6887ae6a96",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.54.2",
+      "source_grc_sha256": "15efbe671bae495f20619352c74966cccdfc360baf4a95fd4280a5a6c3c62642",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.54.3",
+      "source_grc_sha256": "2c94df5b4feceedd232b313c0ecf002c03218aaa9a24f7b076f0e965b6855527",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.54.4",
+      "source_grc_sha256": "c6adee4560e932a1ab154eb44f07eee7157f436aee340f5de34754d745fc1ca6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.55.1",
+      "source_grc_sha256": "574b3f2dae1d6c343945e9238d0f1d4888f6cbc45edfb89062229eb5889cff7f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.55.2",
+      "source_grc_sha256": "d6916ca1f68f4cb21f733ba2386eb440fc4dab18e0e536dfc7ecd1483beace0d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.55.3",
+      "source_grc_sha256": "53ab2be72791f2b11274ead1fa40228c694cf0c2c041aea33634ba499416adfd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.56.1",
+      "source_grc_sha256": "e48c54dcce1a31a7f58cdbdac379c5053ba7956f7972ba1640c4a248b92502d4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.56.2",
+      "source_grc_sha256": "8ebe2002a215fe3aaceaf50717b0f1a843864ea3e3e7e09fbd4c9abeb273d5c4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.56.3",
+      "source_grc_sha256": "aa12c50ac325c4681b2048f4a9cda54ab39c8c8f02047d7692451009744bf8c6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.56.4",
+      "source_grc_sha256": "7736cc45fba58662ac1782c8041c52ab48786e74c1a2c7e73b5db30a617f6bda",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.57.1",
+      "source_grc_sha256": "9dfa54336d67c2db57c8f1de141b7f788bd848b6afd667563e22f311f60b3fa5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.57.2",
+      "source_grc_sha256": "466ad0d2a5a6572f2f55febf5c9609dddb5bd5f83f5853f0d12ee937a8fb55fa",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.1",
+      "source_grc_sha256": "0f90644de64e62de5f495b13f3745bfa1fc9f0af0bc4cda9df41f9ef09522840",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.2",
+      "source_grc_sha256": "190eb3254def795b6a143834e6dacba4d8f5643aee1f7465f9cf64bd2ed79e87",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.3",
+      "source_grc_sha256": "5a8fa9eba5d295da51327517aa2a2bae2d6cc47e18cf396dc05338b1ac9e2297",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.4",
+      "source_grc_sha256": "95e6e53162f5eeeeed0770c559c73eb5897a09886609f976515c3ecfda0ebc09",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.5",
+      "source_grc_sha256": "953262b6f2eebd36fc348d01c36f00fd8e7e3f9ea9109816c7a139730fbef70b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.6",
+      "source_grc_sha256": "2258ce93c3e2a71daa133b9ae9b250693e66b702c9fd75db5934dcd91996b837",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.58.7",
+      "source_grc_sha256": "b5e2aa07643a862bdc4a1d49c66c3496bf9b2abc4b41492b1c3a2a0308189f61",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.59.1",
+      "source_grc_sha256": "ba2a4158e601338774e67a108041348ba890702c2cd71a55369e390c06e6ca71",
+      "scope": "EDITORIAL_COMPARISON"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "8.40.1",
+      "source_grc_sha256": "99d7085ed104f888abf003a99efe13367eadfeda9663ec96d3a4d9646a84066b",
+      "changes": [
+        {
+          "original": "να βοηθήσει με όλα τα πλοία του εκείνους που πολιορκούνταν και να μην αφήσει",
+          "revised": "να τους βοηθήσει με όλα τα πλοία του όσο βρίσκονταν υπό πολιορκία και να μη βλέπει αδιάφορος",
+          "note": "σφίσι πολιορκουμένοις / μὴ περιιδεῖν: άμεσο αίτημα και μομφή για αδράνεια."
+        }
+      ]
+    },
+    {
+      "ref": "8.40.2",
+      "source_grc_sha256": "070ec9c76164db3e9d4e138efffa0809cb45c4269b94db012442fe6ed14a83ef",
+      "changes": [
+        {
+          "original": "πολλοί από αυτούς αυτομόλησαν",
+          "revised": "οι περισσότεροι από αυτούς αυτομόλησαν",
+          "note": "οἱ πολλοί: η πλειονότητα, όχι αόριστο πλήθος."
+        }
+      ]
+    },
+    {
+      "ref": "8.40.3",
+      "source_grc_sha256": "e18035edc40d07107dd7ffb3c854c5026a8dfc41bd439784fb751768b5850831",
+      "changes": [
+        {
+          "original": "να εμποδιστούν οι Αθηναίοι",
+          "revised": "να εμποδιστεί η ολοκλήρωση των έργων των Αθηναίων",
+          "note": "κωλῦσαι σε συνάρτηση με τειχιζομένου και ἀτελοῦς."
+        }
+      ]
+    },
+    {
+      "ref": "8.41.1",
+      "source_grc_sha256": "b962266abd2cb1bf2b7831e55a5d618eaea3773341da4ff76a368f31e875046e",
+      "changes": [
+        {
+          "original": "στην ασφαλή μεταφορά των Λακεδαιμονίων που είχαν έρθει για να τον επιτηρήσουν",
+          "revised": "στην ασφαλή μεταφορά των Λακεδαιμονίων που είχαν έρθει για να ελέγξουν τη διαγωγή του",
+          "note": "κατάσκοποι αὐτοῦ: επιτήρηση του ίδιου."
+        }
+      ]
+    },
+    {
+      "ref": "8.41.2",
+      "source_grc_sha256": "6d937c674446849dd281c4adda3aeee073741ba156cc75c75673bf5013197b80",
+      "changes": [
+        {
+          "original": "αλλά άφηνε ελεύθερους τους ελεύθερους ανθρώπους",
+          "revised": "χωρίς όμως να αιχμαλωτίζει τους ελεύθερους κατοίκους, τους οποίους άφηνε να φύγουν",
+          "note": "πλὴν τῶν ἐλευθέρων· τούτους δὲ ἀφίει: διαφορά ελεύθερης νομικής κατάστασης και απελευθέρωσης."
+        }
+      ]
+    },
+    {
+      "ref": "8.41.4",
+      "source_grc_sha256": "75b8dae180dec0c745d8f6ed19d85c72ed9cc43ccffc104eb7092684ea66d576",
+      "changes": [
+        {
+          "original": "είχε ήδη αντιληφθεί ότι βρίσκονταν και στην Καύνο",
+          "revised": "γιατί είχε ήδη πληροφορηθεί ότι βρίσκονταν στην Καύνο",
+          "note": "ἤδη γὰρ: αιτιολόγηση, όχι πρόσθετη θέση των ίδιων πλοίων."
+        }
+      ]
+    },
+    {
+      "ref": "8.42.1",
+      "source_grc_sha256": "ba0723645bb1935ef14e4476271ce844bd69f07eb513272985a7a176572636e7",
+      "changes": [
+        {
+          "original": "μήπως μπορούσε να συναντήσει κάπου τα πλοία στο ανοιχτό πέλαγος",
+          "revised": "μήπως μπορούσε να προλάβει και να ανακόψει τα πλοία κάπου στο ανοιχτό πέλαγος",
+          "note": "περιλάβοι: αναχαίτιση και όχι απλή συνάντηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.42.3",
+      "source_grc_sha256": "fbc805a69c38dd5d75473e35dc85859f8999eddb28bb5209acdba3edc97cccf9",
+      "changes": [
+        {
+          "original": "και αποκλείονταν από όλες τις πλευρές",
+          "revised": "και οι Αθηναίοι βρέθηκαν αποκλεισμένοι από όλες τις πλευρές",
+          "note": "ἀπεκλῄοντο: σαφές υποκείμενο οι Αθηναίοι."
+        }
+      ]
+    },
+    {
+      "ref": "8.43.2",
+      "source_grc_sha256": "a0e0c39fecf1cd1e8f228376f3a481f2cbf96be9ac7cffe4918dac837ea07d02",
+      "changes": [
+        {
+          "original": "οι έντεκα άνδρες των Λακεδαιμονίων",
+          "revised": "οι έντεκα εντεταλμένοι σύμβουλοι των Λακεδαιμονίων",
+          "note": "Σύνδεση με την αποστολή των συμβούλων στο 8.39.2."
+        }
+      ]
+    },
+    {
+      "ref": "8.43.3",
+      "source_grc_sha256": "9e31f40866901506e68c2a4c7fb8703baf995b07e661e9f255894442c6fc036e",
+      "changes": [
+        {
+          "original": "Ήταν φοβερό, έλεγε, αν ο βασιλιάς θα αξίωνε",
+          "revised": "Ήταν απαράδεκτο, έλεγε, να αξιώνει ο βασιλιάς",
+          "note": "δεινὸν εἶναι εἰ ... ἀξιώσει: αξιολογική κρίση του Λίχα."
+        }
+      ]
+    },
+    {
+      "ref": "8.43.4",
+      "source_grc_sha256": "6f1ab7919ea9b7beb4a96cbd4dad50ea4b09fe2c8530d044311bfb591fc489f3",
+      "changes": [
+        {
+          "original": "δεν θα χρησιμοποιούσαν αυτές και δεν χρειάζονταν καθόλου τη χρηματοδότηση με αυτούς τους όρους",
+          "revised": "δεν θα αποδέχονταν αυτές τις συνθήκες ούτε θα δέχονταν καθόλου συντήρηση με τέτοιους όρους",
+          "note": "χρήσεσθαι / τροφῆς: δεσμευτική συνθήκη και συντήρηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.44.1",
+      "source_grc_sha256": "14d2e5ac9c1d92835c40cca78590d0e24efaa9825b4189525bfe211628cf9d90",
+      "changes": [
+        {
+          "original": "τους ισχυρότερους άνδρες της",
+          "revised": "τους πολιτικά ισχυρότερους άνδρες της",
+          "note": "δυνατωτάτων: πολιτική επιρροή."
+        }
+      ]
+    },
+    {
+      "ref": "8.44.2",
+      "source_grc_sha256": "9719ba2c140978aeab6e6f7338021a6b15ed4e795d3046b02e1df71b085fdb5e",
+      "changes": [
+        {
+          "original": "Τρομοκράτησαν τους περισσότερους κατοίκους, που δεν γνώριζαν όσα σχεδιάζονταν και έφευγαν",
+          "revised": "Τρομοκράτησαν το πλήθος των κατοίκων, που αγνοούσαν τις συνεννοήσεις και έσπευδαν να φύγουν",
+          "note": "οἱ πολλοί αντιδιαστέλλονται προς τους δυνατωτάτους· τὰ πρασσόμενα οι συνεννοήσεις."
+        }
+      ]
+    },
+    {
+      "ref": "8.44.4",
+      "source_grc_sha256": "7d624a46d97e4b6c4f074fd478063e8b04fce4b2c2280f715f403779aace0c07",
+      "changes": [
+        {
+          "original": "χρήματα, μέχρι τριάντα δύο τάλαντα",
+          "revised": "χρήματα, περίπου τριάντα δύο τάλαντα",
+          "note": "ἐς δύο καὶ τριάκοντα: κατά προσέγγιση αριθμός."
+        }
+      ]
+    },
+    {
+      "ref": "8.45.1",
+      "source_grc_sha256": "84d7f4fabe6cacd3f16263d6c571831c1423cc7c4c325789bc42b973beace85d",
+      "changes": [
+        {
+          "original": "εχθρός του Άγι",
+          "revised": "εχθρός του Άγιδος",
+          "note": "Ἄγιδι: καθιερωμένη γενική του ονόματος Άγις."
+        }
+      ]
+    },
+    {
+      "ref": "8.45.2",
+      "source_grc_sha256": "10400a87e4c7c39a864a1f8d92abc0b6033d232918300823a86b78ff10799f0f",
+      "changes": [
+        {
+          "original": "χωρίς να έχουν αφήσει ως εγγύηση τον μισθό που εξακολουθεί να τους οφείλεται",
+          "revised": "χωρίς να αφήσουν πίσω, ως εγγύηση της παραμονής τους, μέρος του μισθού που τους οφείλεται",
+          "note": "ἐς ὁμηρείαν: παρακράτηση οφειλόμενου μισθού ως εγγύηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.45.3",
+      "source_grc_sha256": "ef7ef12d2c85ffe0c65fba88ae0004c511c9f18e5959c9d3bfd267b55b360512",
+      "changes": [
+        {
+          "original": "να πείσει τους τριηράρχους και τους στρατηγούς των πόλεων δίνοντάς τους χρήματα",
+          "revised": "να εξαγοράσει τη συγκατάθεση των τριηράρχων και των στρατηγών των πόλεων δίνοντάς τους χρήματα",
+          "note": "δόντα χρήματα ... πεῖσαι: χρηματισμός για συναίνεση."
+        }
+      ]
+    },
+    {
+      "ref": "8.45.4",
+      "source_grc_sha256": "6a0708d20df86cc0a153183d3d6138d41b3e1e359149af238e7293c8135b0b55",
+      "changes": [
+        {
+          "original": "Τις πόλεις που ζητούσαν χρήματα τις απομάκρυνε ο ίδιος",
+          "revised": "Ο ίδιος απέρριπτε τα αιτήματα των πόλεων που ζητούσαν χρήματα",
+          "note": "ἀπήλασεν: απόρριψη των αιτημάτων των αντιπροσώπων."
+        }
+      ]
+    },
+    {
+      "ref": "8.45.6",
+      "source_grc_sha256": "7040918a19e03c352e391aa347f420a071808762c3642012b64c13e69bba66ad",
+      "changes": [
+        {
+          "original": "αν κάποτε έφτανε χρηματοδότηση από τον βασιλιά",
+          "revised": "αν κάποτε έφταναν από τον βασιλιά τα χρήματα για τη συντήρηση",
+          "note": "τροφὴ καταβῇ: συγκεκριμένη χρηματοδότηση συντήρησης."
+        }
+      ]
+    },
+    {
+      "ref": "8.46.1",
+      "source_grc_sha256": "f09e9e0021850349d0b6d0fc6dc31423a7aafd42c93d6980acfdbf9a0b1f7971",
+      "changes": [
+        {
+          "original": "μισθό σε περισσότερους Έλληνες, να παραδώσει στους ίδιους",
+          "revised": "μισθό σε περισσότερους Έλληνες, να παραδώσει στην ίδια ελληνική παράταξη",
+          "note": "τοῖς αὐτοῖς: η ίδια πλευρά να μην αποκτήσει και τα δύο είδη κυριαρχίας."
+        }
+      ]
+    },
+    {
+      "ref": "8.46.2",
+      "source_grc_sha256": "1de154de0154f98bdec13dcc7c07b4f923413fccaebfb0edf026a6c6184ea303",
+      "changes": [
+        {
+          "original": "να αφήσει τους ίδιους τους Έλληνες να εξαντληθούν μεταξύ τους",
+          "revised": "να εξαντλήσει τους ίδιους τους Έλληνες στρέφοντάς τους τον έναν εναντίον του άλλου",
+          "note": "κατατρῖψαι: ενεργητική πολιτική φθοράς."
+        }
+      ]
+    },
+    {
+      "ref": "8.46.3",
+      "source_grc_sha256": "d1aeab66a5673bfc247b1ea368fb18552c36ceb0a0db596f144d532ab0dea853",
+      "changes": [
+        {
+          "original": "είχαν τον πιο συμφέροντα για εκείνον δηλωμένο σκοπό και τρόπο διεξαγωγής του πολέμου",
+          "revised": "διεξήγαν τον πόλεμο με τον πιο συμφέροντα για εκείνον σκοπό, τόσο στα λόγια όσο και στην πράξη",
+          "note": "τὸν λόγον ... καὶ τὸ ἔργον: διατήρηση αντίθεσης λόγου και έργου."
+        }
+      ]
+    },
+    {
+      "ref": "8.46.5",
+      "source_grc_sha256": "31babcfc88aeb5da8fb535711d637e6691c14c682ed3a419dfe850f342b75439",
+      "changes": [
+        {
+          "original": "τους στέρησε την ακμή του στόλου τους, η οποία είχε γίνει πραγματικά πολύ μεγάλη",
+          "revised": "τους στέρησε την ευκαιρία να αξιοποιήσουν τον στόλο τους στην περίοδο της μέγιστης ισχύος του",
+          "note": "ἀκμή: κορύφωση της ναυτικής ισχύος."
+        }
+      ]
+    },
+    {
+      "ref": "8.47.2",
+      "source_grc_sha256": "50533b5a9b8b0acd2d84e4de4c8497dff8f1577614879c1e5030bb2da825e03b",
+      "changes": [
+        {
+          "original": "και όχι με την εξουσία των κακών ή με τη δημοκρατία",
+          "revised": "και όχι υπό την κυριαρχία των φαύλων ούτε υπό τη δημοκρατία",
+          "note": "πονηρίᾳ: αξιολογική φρασεολογία που αποδίδεται στον Αλκιβιάδη, όχι στον αφηγητή."
+        }
+      ]
+    },
+    {
+      "ref": "8.48.3",
+      "source_grc_sha256": "1f45ce83aee2c824e7f85f02c73849235ce4681c489a837020f7415b106227a7",
+      "changes": [
+        {
+          "original": "εξαιτίας της ευνοϊκής ελπίδας",
+          "revised": "επειδή έβλεπε ως εφικτή την ελπίδα",
+          "note": "τὸ εὔπορον τῆς ἐλπίδος: προσδοκία πραγματοποιήσιμη."
+        }
+      ]
+    },
+    {
+      "ref": "8.48.4",
+      "source_grc_sha256": "0c648a6201b484d8c24ca077c1d10976b9c2ff762e6370a77eac4eb850dc8192",
+      "changes": [
+        {
+          "original": "οι Πελοποννήσιοι βρίσκονταν ήδη εξίσου στη θάλασσα",
+          "revised": "οι Πελοποννήσιοι διέθεταν ήδη αντίστοιχη ναυτική ισχύ",
+          "note": "ὁμοίως ἐν τῇ θαλάσσῃ: στρατηγική ισοδυναμία."
+        }
+      ]
+    },
+    {
+      "ref": "8.48.5",
+      "source_grc_sha256": "8fa98769ff5cd769468c9fef315a8f3bfcb314b65e1e462a7048c8c7f603507b",
+      "changes": [
+        {
+          "original": "θα υποσχέθηκαν ολιγαρχία",
+          "revised": "θα υπόσχονταν ολιγαρχία",
+          "note": "Συντακτική διόρθωση πλάγιου λόγου."
+        }
+      ]
+    },
+    {
+      "ref": "8.48.6",
+      "source_grc_sha256": "eddf7f03a33afb5a54eec943109a5a18833ec62d58d83fb96bd75b2a1957f9de",
+      "changes": [
+        {
+          "original": "οι αποκαλούμενοι καλοί και αγαθοί",
+          "revised": "οι λεγόμενοι «καλοί κἀγαθοί», δηλαδή οι αριστοκρατικοί",
+          "note": "τοὺς καλοὺς κἀγαθοὺς ὀνομαζομένους: πολιτικός κοινωνικός όρος με αποστασιοποίηση."
+        },
+        {
+          "original": "αυτοί εξασφάλιζαν και εισηγούνταν στον λαό τις κακές ενέργειες",
+          "revised": "αυτοί επινοούσαν και εισηγούνταν στον λαό τις επιζήμιες ενέργειες",
+          "note": "ποριστὰς καὶ ἐσηγητάς: πρωτεργάτες και εισηγητές."
+        }
+      ]
+    },
+    {
+      "ref": "8.50.3",
+      "source_grc_sha256": "b1d2be7efeab21d66d85ef1ef32d21d067d5a4ff26593fdba5ecfe5e3ce29c40",
+      "changes": [
+        {
+          "original": "να επικοινωνεί μαζί του τόσο για αυτά όσο και για τα υπόλοιπα ζητήματα",
+          "revised": "να συνεννοείται εμπιστευτικά μαζί του τόσο για αυτά όσο και για τα υπόλοιπα ζητήματα",
+          "note": "κοινοῦσθαι: εμπιστευτική συνεννόηση· διατηρείται το ὡς ἐλέγετο."
+        }
+      ]
+    },
+    {
+      "ref": "8.51.1",
+      "source_grc_sha256": "ae86180b25ba38447d81a70297aa25d45fa99597725a25fbe881942669b87356",
+      "changes": [
+        {
+          "original": "ότι ο Αστύοχος τον αδικούσε",
+          "revised": "ότι ο Αστύοχος παραβίαζε την εμπιστοσύνη του",
+          "note": "ἀδικοῦντα: συγκεκριμένη αθέτηση εμπιστοσύνης."
+        }
+      ]
+    },
+    {
+      "ref": "8.52.1",
+      "source_grc_sha256": "afe89089f430fb8935f861fa0421d9e712e227e8a86c6546f04d18c8b32b8250",
+      "changes": [
+        {
+          "original": "η διαφωνία με τους Πελοποννησίους στην Κνίδο σχετικά με τις συνθήκες του Θηριμένη. Αυτή είχε ήδη συμβεί τότε που εκείνοι βρίσκονταν στη Ρόδο.",
+          "revised": "η διαφωνία με τους Πελοποννησίους στην Κνίδο σχετικά με τις συνθήκες του Θηριμένη. Η διαφωνία είχε ήδη συμβεί, αφού εκείνη την εποχή οι Πελοποννήσιοι βρίσκονταν πλέον στη Ρόδο.",
+          "note": "ἤδη ... ἐν τῇ Ῥόδῳ ὄντων: η διαφωνία προηγήθηκε της παρουσίας στη Ρόδο."
+        }
+      ]
+    },
+    {
+      "ref": "8.53.2",
+      "source_grc_sha256": "cf79250b578cdbdad7b1cd069ebaaedee09d5c77805f370586ccebfe28c26806",
+      "changes": [
+        {
+          "original": "στο δικό τους πλευρό",
+          "revised": "στη δική τους πλευρά",
+          "note": "Γραμματική συμφωνία."
+        }
+      ]
+    },
+    {
+      "ref": "8.54.4",
+      "source_grc_sha256": "c6adee4560e932a1ab154eb44f07eee7157f436aee340f5de34754d745fc1ca6",
+      "changes": [
+        {
+          "original": "για την αλληλοϋποστήριξη σε δικαστικές υποθέσεις και αξιώματα",
+          "revised": "για την αλληλοϋποστήριξη σε δικαστικές υποθέσεις και στην κατάληψη αξιωμάτων",
+          "note": "ἐπὶ δίκαις καὶ ἀρχαῖς: λειτουργία των πολιτικών εταιρειών."
+        }
+      ]
+    },
+    {
+      "ref": "8.55.1",
+      "source_grc_sha256": "574b3f2dae1d6c343945e9238d0f1d4888f6cbc45edfb89062229eb5889cff7f",
+      "changes": [
+        {
+          "original": "Από εκεί διεξήγαν τον πόλεμο περισσότερο παρά από την Κω",
+          "revised": "Χρησιμοποιούσαν πλέον ως ορμητήριο του πολέμου περισσότερο τη Χάλκη παρά την Κω",
+          "note": "μᾶλλον 〈ἢ〉: διατηρείται η σύγκριση της εκδοτικής συμπλήρωσης."
+        }
+      ]
+    },
+    {
+      "ref": "8.55.2",
+      "source_grc_sha256": "d6916ca1f68f4cb21f733ba2386eb440fc4dab18e0e536dfc7ecd1483beace0d",
+      "changes": [
+        {
+          "original": "θα χάνονταν οι υποθέσεις στη Χίο",
+          "revised": "η θέση τους στη Χίο θα κατέρρεε",
+          "note": "ἀπολεῖται τὰ ... πράγματα: πολιτικοστρατιωτική θέση."
+        }
+      ]
+    },
+    {
+      "ref": "8.56.4",
+      "source_grc_sha256": "7736cc45fba58662ac1782c8041c52ab48786e74c1a2c7e73b5db30a617f6bda",
+      "changes": [
+        {
+          "original": "οι Αθηναίοι για πολύ αποδέχονταν όσα ζητούσε",
+          "revised": "οι Αθηναίοι επί αρκετό διάστημα υποχωρούσαν σε ό,τι τους ζητούσε",
+          "note": "ἐπὶ πολὺ ... ξυγχωρούντων: αλλεπάλληλες παραχωρήσεις."
+        }
+      ]
+    },
+    {
+      "ref": "8.57.1",
+      "source_grc_sha256": "9dfa54336d67c2db57c8f1de141b7f788bd848b6afd667563e22f311f60b3fa5",
+      "changes": [
+        {
+          "original": "όποιες μπορούσε",
+          "revised": "με όρους που θα μπορούσε να εξασφαλίσει",
+          "note": "ἃς ἂν δύνηται: εφικτή νέα συνθήκη."
+        }
+      ]
+    },
+    {
+      "ref": "8.58.1",
+      "source_grc_sha256": "0f90644de64e62de5f495b13f3745bfa1fc9f0af0bc4cda9df41f9ef09522840",
+      "changes": [
+        {
+          "original": "τους γιους του Φαρνάκη, για τις υποθέσεις του βασιλιά και των Λακεδαιμονίων και των συμμάχων τους",
+          "revised": "τους γιους του Φαρνάκη, σχετικά με τα συμφέροντα του βασιλιά, των Λακεδαιμονίων και των συμμάχων τους",
+          "note": "περὶ τῶν ... πραγμάτων: αντικείμενο της συνθήκης."
+        }
+      ]
+    },
+    {
+      "ref": "8.58.4",
+      "source_grc_sha256": "95e6e53162f5eeeeed0770c559c73eb5897a09886609f976515c3ecfda0ebc09",
+      "changes": [
+        {
+          "original": "να την βλάψει",
+          "revised": "να τη βλάψει",
+          "note": "Ορθογραφία τελικού ν."
+        }
+      ]
+    },
+    {
+      "ref": "8.58.6",
+      "source_grc_sha256": "2258ce93c3e2a71daa133b9ae9b250693e66b702c9fd75db5934dcd91996b837",
+      "changes": [
+        {
+          "original": "να του επιστρέψουν όσα χρήματα θα έχουν λάβει",
+          "revised": "να του επιστρέψουν το σύνολο των χρημάτων που θα έχουν λάβει",
+          "note": "ὁπόσα: πλήρης αποπληρωμή της χρηματοδότησης."
+        }
+      ]
+    },
+    {
+      "ref": "8.58.7",
+      "source_grc_sha256": "b5e2aa07643a862bdc4a1d49c66c3496bf9b2abc4b41492b1c3a2a0308189f61",
+      "changes": [
+        {
+          "original": "Αν θέλουν να συνάψουν ειρήνη με τους Αθηναίους, να τη συνάψουν με τους ίδιους όρους",
+          "revised": "Αν θελήσουν να τερματίσουν τον πόλεμο με τους Αθηναίους, να τον τερματίσουν από κοινού, επί ίσοις όροις",
+          "note": "ἐν ὁμοίῳ καταλύεσθαι: κοινή και ισότιμη δέσμευση για τερματισμό, όχι απλώς ταυτόσημοι όροι χωριστών συμφωνιών."
+        }
+      ]
+    },
+    {
+      "ref": "8.59.1",
+      "source_grc_sha256": "ba2a4158e601338774e67a108041348ba890702c2cd71a55369e390c06e6ca71",
+      "changes": [
+        {
+          "original": "όπως είχε συμφωνηθεί",
+          "revised": "όπως είχε δηλωθεί",
+          "note": "ὥσπερ εἴρητο: είχε ειπωθεί, όχι αναγκαστικά συμφωνηθεί."
+        }
+      ]
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.44.3",
+      "decision": "Preserve bracketed reference to Samos."
+    },
+    {
+      "ref": "8.45.3",
+      "decision": "Source brackets ὥστε; translation retains causal purpose without duplicating conjunction."
+    },
+    {
+      "ref": "8.46.3",
+      "decision": "Final double-negative construction retained provisionally pending critical edition comparison; partial targeted revision elsewhere in section."
+    },
+    {
+      "ref": "8.47.1",
+      "decision": "Source brackets τῷ; no semantic expansion."
+    },
+    {
+      "ref": "8.48.4",
+      "decision": "Source brackets τῷ; no semantic expansion."
+    },
+    {
+      "ref": "8.50.3",
+      "decision": "Source brackets περὶ; hearsay marker retained."
+    },
+    {
+      "ref": "8.54.2",
+      "decision": "Source brackets ἂν; optative modality preserved."
+    },
+    {
+      "ref": "8.55.1",
+      "decision": "Conjectural ἢ represented by comparative construction."
+    },
+    {
+      "ref": "8.56.4",
+      "decision": "Explicit lacuna retained. No conjectural completion; only surviving text reviewed."
+    },
+    {
+      "ref": "8.58.6",
+      "decision": "Repayment obligation after war retained, not treated as grant."
+    },
+    {
+      "ref": "8.58.7",
+      "decision": "Joint termination of hostilities clarified; treaty language retains parity."
+    }
+  ],
+  "notes": [
+    "Greek-only changes; English files untouched.",
+    "Public ancient Greek compared at chapter 40–59. Existing source fingerprints inherited, not independently recomputed; review flag retained until final critical review.",
+    "P257 Windows and source snapshot CI success verified for exact commit.",
+    "Counts inherited for P256–P257; no independent recertification of earlier passes."
+  ]
+}
