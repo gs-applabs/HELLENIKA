@@ -1,0 +1,493 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN028-A",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct English translation from pinned Perseus Greek XML, aligned to P191/P192. Source hashes inherited, not independently recomputed; second reading and runtime integration pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P191.json",
+      "git_blob": "20cf29364607429a46f57be1ffc3bb00dbbd6f32"
+    },
+    {
+      "path": "data/translation-deltas/P192.json",
+      "git_blob": "aabe79236fe580512e4126dcc09f2f99a9d7682a"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN027-B-thucydides-book-III.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 48,
+    "cumulative_draft_sections": 385,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.84.1–3",
+      "note": "Retain the source edition's square brackets around the entire disputed chapter; syntax especially difficult in 3.84.1–2."
+    },
+    {
+      "ref": "3.86.2",
+      "note": "Relative clause concerns other Dorian cities, not Camarina."
+    },
+    {
+      "ref": "3.89.5",
+      "note": "Preserve narrator's own causal hypothesis rather than substituting modern geophysics."
+    },
+    {
+      "ref": "3.94.5",
+      "note": "Retain qualification 'it is said' in ethnographic report."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.84.1",
+      "label": "Ενότητα 3.84.1",
+      "source_grc_sha256": "f09468188ff9ce971f0648193b74d0c80fa4d333407f45bba5d1917d01e3e15b",
+      "modern_greek_source_pass": 191,
+      "english": "[In Corcyra, then, most of these things were first ventured upon: all that men taking revenge might do when they had been ruled with more insolence than moderation by those who gave them cause for retaliation; all that men wishing to escape their accustomed poverty, and especially those passionately desiring their neighbours' possessions, might resolve upon contrary to justice; and all that men attacking not from greed but chiefly as equals might carry out with cruelty and without relenting, borne away by the unrestrained savagery of their anger.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.84.2",
+      "label": "Ενότητα 3.84.2",
+      "source_grc_sha256": "d98f266c42c6dc00c37a7e969fbb350cc514b6408bffb99e337f485f6720d2e4",
+      "modern_greek_source_pass": 191,
+      "english": "When the life of the city had been thrown into confusion at this crisis, human nature, which is accustomed to wrong even in defiance of the laws, gained mastery over the laws and gladly showed itself incapable of controlling anger, stronger than justice and hostile to superiority. For men would not have preferred revenge to what is sacred, or gain to abstaining from wrongdoing, had envy not possessed a power to do harm.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.84.3",
+      "label": "Ενότητα 3.84.3",
+      "source_grc_sha256": "2d5fe9c88be7e5edc227d44f3b6aea47367bd96d0e342037d00e3ddd3af25071",
+      "modern_greek_source_pass": 191,
+      "english": "In taking vengeance upon others, men presume to abolish beforehand the common laws governing such matters, upon which everyone rests the hope that, should they fall into misfortune, they too may be saved. They leave none of these protections in place for the time when someone, himself in danger, may need them.]",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.85.1",
+      "label": "Ενότητα 3.85.1",
+      "source_grc_sha256": "7e7590e28b943d7e110a2e40becaff8c81085e45ec801e6fefb8dc59928518fe",
+      "modern_greek_source_pass": 191,
+      "english": "Such were the passions with which the Corcyraeans in the city first treated one another; Eurymedon and the Athenians sailed away with their ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.85.2",
+      "label": "Ενότητα 3.85.2",
+      "source_grc_sha256": "4f79e93d0d5e18253d0139ff5cf35e567ad2942fd035f40823f371abb2c439ba",
+      "modern_greek_source_pass": 191,
+      "english": "Later the Corcyraean exiles, of whom about five hundred had escaped, seized fortifications on the mainland and gained control of their own territory across the water. Using it as a base, they plundered the inhabitants of the island and inflicted much damage, and a severe famine arose in the city.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.85.3",
+      "label": "Ενότητα 3.85.3",
+      "source_grc_sha256": "253a1f4ca944eeccbf8cf4b385c9d9fc60d73e1c10a02c959de4188719e2a8a4",
+      "modern_greek_source_pass": 191,
+      "english": "They also sent envoys to Lacedaemon and Corinth concerning their return. When nothing was accomplished for them, they eventually procured vessels and auxiliaries and crossed to the island, about six hundred men in all.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.85.4",
+      "label": "Ενότητα 3.85.4",
+      "source_grc_sha256": "7b3127839aa629a790be7831b7573c5f3e79600a8971380aaf3cd6fb87a986d3",
+      "modern_greek_source_pass": 191,
+      "english": "They burned their vessels so that there could be no hope of anything other than mastering the country, went up Mount Istone and built a fortification there, from which they inflicted damage upon the inhabitants of the city and controlled the countryside.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.86.1",
+      "label": "Ενότητα 3.86.1",
+      "source_grc_sha256": "ce7e430bb48e92f4c02e633a5077c4a225ee9823f49b1e7b8c04251954d61f4a",
+      "modern_greek_source_pass": 191,
+      "english": "Towards the end of the same summer the Athenians sent twenty ships to Sicily, with Laches son of Melanopus and Charoeades son of Euphilētus as their generals.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.86.2",
+      "label": "Ενότητα 3.86.2",
+      "source_grc_sha256": "36c3766fec8ab43c8200e9cf51596cd26f27d6c5474c7a4d68aa37d17131ecd6",
+      "modern_greek_source_pass": 191,
+      "english": "The Syracusans and Leontines had become engaged in war with one another. The allies of Syracuse were the other Dorian cities, except Camarina, which had also ranged themselves with the Lacedaemonian alliance at the beginning of the war, though they had not actually participated in it. The Leontines were allied with the Chalcidian cities and Camarina. In Italy the Locrians supported Syracuse, while the Rhegians supported the Leontines on account of their kinship.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.86.3",
+      "label": "Ενότητα 3.86.3",
+      "source_grc_sha256": "977dc6b6893f5cee1febb58f20933885abfbf2fe2eb5588fbcea4f5271197de8",
+      "modern_greek_source_pass": 191,
+      "english": "The allies of the Leontines accordingly sent envoys to Athens and, invoking their ancient alliance and their Ionian descent, persuaded the Athenians to send them ships; for the Syracusans were excluding them from both land and sea.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.86.4",
+      "label": "Ενότητα 3.86.4",
+      "source_grc_sha256": "55300610f1f9fec6332f22de0651d0214b49ccbb59725a48f3aad13bfc093263",
+      "modern_greek_source_pass": 191,
+      "english": "The Athenians sent the ships ostensibly on account of their kinship, but wishing to prevent grain from being carried from Sicily to the Peloponnese and at the same time to make a preliminary trial of whether they could bring Sicilian affairs under their control.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.86.5",
+      "label": "Ενότητα 3.86.5",
+      "source_grc_sha256": "d5324731d11c4e4c6470598dc6a97c68fab2c3c9451ed3f7d2d292bd4ba99957",
+      "modern_greek_source_pass": 191,
+      "english": "Establishing themselves at Rhegium in Italy, they conducted the war with their allies. The summer came to an end.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.87.1",
+      "label": "Ενότητα 3.87.1",
+      "source_grc_sha256": "4c62b6e83f278ddd426f4d511cd04022085f87d41760866b8eef0c2f7d9da86c",
+      "modern_greek_source_pass": 191,
+      "english": "In the following winter the disease fell upon the Athenians a second time. It had never entirely disappeared, but there had nevertheless been a period of respite.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.87.2",
+      "label": "Ενότητα 3.87.2",
+      "source_grc_sha256": "26695a49a1067de8fa4d7257d37a6021c4a0058ff22605d101d39c4b4282b2fe",
+      "modern_greek_source_pass": 191,
+      "english": "On the second occasion it lasted not less than a year, and on the first it had lasted two years, so that nothing oppressed the Athenians more or did greater damage to their strength.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.87.3",
+      "label": "Ενότητα 3.87.3",
+      "source_grc_sha256": "2e10e0ff990cb9bde8149a166c5cdf44708ad1ac769c6bb0d25bbc368dec5822",
+      "modern_greek_source_pass": 191,
+      "english": "For no fewer than four thousand four hundred hoplites on the military rolls died, and three hundred cavalrymen, while the number of the rest of the population could not be ascertained.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.87.4",
+      "label": "Ενότητα 3.87.4",
+      "source_grc_sha256": "aaf9974918ee16a1b8162275604d96a0225ddd8f3807d61dbc3151656884b296",
+      "modern_greek_source_pass": 191,
+      "english": "It was also at this time that the numerous earthquakes occurred, at Athens, in Euboea and in Boeotia, particularly at Orchomenus in Boeotia.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.88.1",
+      "label": "Ενότητα 3.88.1",
+      "source_grc_sha256": "d869bd95f4258d15de31c62322f17a9e1802187a75850082f36bc7ad9fd36ee3",
+      "modern_greek_source_pass": 191,
+      "english": "In the same winter the Athenians in Sicily and the Rhegians undertook an expedition with thirty ships against the islands called the Islands of Aeolus. In summer it was impossible to campaign against them owing to the lack of water.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.88.2",
+      "label": "Ενότητα 3.88.2",
+      "source_grc_sha256": "60c23fe43932ba0ef276270d341fbde48245e0725d8cc4f36b71cc49082498a1",
+      "modern_greek_source_pass": 191,
+      "english": "The Liparaeans, who are colonists from Cnidus, occupy them. They live on one of the islands, which is not large and is called Lipara, and from it they cultivate the others, Didyme, Strongyle and Hiera.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.88.3",
+      "label": "Ενότητα 3.88.3",
+      "source_grc_sha256": "dad605ace7f48bc492a0e8f46663799ab9d34b74e176a5a2857f3925550a0cdc",
+      "modern_greek_source_pass": 191,
+      "english": "The inhabitants of the region believe that Hephaestus works at his forge on Hiera, because it is seen giving off much fire at night and smoke by day. These islands lie opposite the territory of the Sicels and Messenians, and were allies of Syracuse.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.88.4",
+      "label": "Ενότητα 3.88.4",
+      "source_grc_sha256": "ad24f1dc944eb6f57759cbb8e96d6a745350da81e1db4d6c286367c8b6bf3ed8",
+      "modern_greek_source_pass": 191,
+      "english": "The Athenians ravaged their land, but when the inhabitants did not come over to them, they sailed back to Rhegium. The winter ended, and with it the fifth year of this war which Thucydides recorded.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.89.1",
+      "label": "Ενότητα 3.89.1",
+      "source_grc_sha256": "fab7561f469dca8a7c7681c2d248426e0eb829ae1acb1e75505d464793cecb4b",
+      "modern_greek_source_pass": 191,
+      "english": "At the beginning of the following summer the Peloponnesians and their allies, under the leadership of Agis son of Archidamus, king of the Lacedaemonians, went as far as the Isthmus intending to invade Attica. But numerous earthquakes occurred, and they turned back again; no invasion took place.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.89.2",
+      "label": "Ενότητα 3.89.2",
+      "source_grc_sha256": "d70d6144651222417a1b99705df6e7ad2ef4682a5cff5a39eb13f24bc711f874",
+      "modern_greek_source_pass": 191,
+      "english": "At about this time, while the earthquakes continued, at Orobiae in Euboea the sea withdrew from the land as it then existed, rose in a wave and advanced upon part of the city. It submerged some of it and receded from the rest; what was formerly land is now sea. It killed those people who could not reach the higher ground in time.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.89.3",
+      "label": "Ενότητα 3.89.3",
+      "source_grc_sha256": "2008474d639d5ee7b36af80d884e64da7b506cb15961b9395a420d93d75f494c",
+      "modern_greek_source_pass": 191,
+      "english": "A similar inundation occurred around Atalante, the island off the Opuntian Locrians. It swept away part of the Athenian fortification and broke up one of two ships that had been hauled ashore.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.89.4",
+      "label": "Ενότητα 3.89.4",
+      "source_grc_sha256": "dca3b66092319802c1821556387f5822859fe0cfd840eadb29f3d7374e9d1d42",
+      "modern_greek_source_pass": 191,
+      "english": "At Peparethus too there was a retreat of the sea, but it did not inundate the land. An earthquake threw down part of the wall, the prytaneum and a few other houses.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.89.5",
+      "label": "Ενότητα 3.89.5",
+      "source_grc_sha256": "89f20c68057e8d7ca3228d9fee311ed85cd404543c6a17f4a7df6f2184a683c8",
+      "modern_greek_source_pass": 191,
+      "english": "I myself believe that the cause of such a phenomenon is that, at the point where the earthquake is strongest, it drives the sea back, and the sea, being suddenly drawn in again, produces a more violent inundation. Without an earthquake, I do not think that such a thing would happen.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.90.1",
+      "label": "Ενότητα 3.90.1",
+      "source_grc_sha256": "aa92466916337197e77e356ab9959b9925c71d8f564e0a9951046605f0971186",
+      "modern_greek_source_pass": 191,
+      "english": "In the same summer others were also at war in Sicily as circumstances arose, both the Sicilian Greeks campaigning against one another and the Athenians with their own allies. I shall record the most noteworthy deeds accomplished either by the allies together with the Athenians or by their opponents against them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.90.2",
+      "label": "Ενότητα 3.90.2",
+      "source_grc_sha256": "1172761cb8550de3883ac7786806c4416ef8f8ff21181dae5ae69daf74a0e43c",
+      "modern_greek_source_pass": 191,
+      "english": "Charoeades, the Athenian general, having already been killed in the war by the Syracusans, Laches had sole command of the ships and undertook an expedition with the allies against Mylae, which belonged to the Messenians. Two tribes of the Messenians happened to be garrisoning Mylae and had also laid an ambush for the men from the ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.90.3",
+      "label": "Ενότητα 3.90.3",
+      "source_grc_sha256": "ceb108792910470189aeb1c87c6219bd4eae7ab16926e7c21991e11241b80338",
+      "modern_greek_source_pass": 191,
+      "english": "The Athenians and their allies routed the men in ambush and killed many of them. Attacking the stronghold, they compelled the defenders by agreement to surrender the acropolis and to join them in an expedition against Messene.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.90.4",
+      "label": "Ενότητα 3.90.4",
+      "source_grc_sha256": "b1410dea621127be6c56205410b677f8ef4b49b4f8bc7803dfb1e2c3766a3ace",
+      "modern_greek_source_pass": 191,
+      "english": "After this, when the Athenians and their allies advanced upon them, the Messenians themselves came to terms, giving hostages and providing the other guarantees of good faith.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.1",
+      "label": "Ενότητα 3.91.1",
+      "source_grc_sha256": "a3d780857e21a5220b18f88e474149f2c57502659173bb13b5708644b1d76129",
+      "modern_greek_source_pass": 191,
+      "english": "In the same summer the Athenians sent thirty ships around the Peloponnese under Demosthenes son of Alcisthenes and Procles son of Theodorus, and sixty ships and two thousand hoplites against Melos under Nicias son of Niceratus.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.2",
+      "label": "Ενότητα 3.91.2",
+      "source_grc_sha256": "a69bd1d9d1bda38d8393380de5c91e407c6cde5746f8abda18236778fd92cee9",
+      "modern_greek_source_pass": 191,
+      "english": "For they wished to bring over the Melians, who, although islanders, were unwilling to submit to them or join their alliance.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.3",
+      "label": "Ενότητα 3.91.3",
+      "source_grc_sha256": "6f380673038bef7326eaf1b4516d629c6dec5da298e62bc271389a4f94d4e9e8",
+      "modern_greek_source_pass": 191,
+      "english": "When the Melians would not submit even though their land was being ravaged, the Athenians weighed anchor from Melos and sailed to Oropus in the territory of Graea. Arriving there towards nightfall, the hoplites immediately marched inland from the ships to Tanagra in Boeotia.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.4",
+      "label": "Ενότητα 3.91.4",
+      "source_grc_sha256": "caf191c31a8d8a87fbfb1fdbfbcb5df652129253cd13f47c93c628ad1581f7b7",
+      "modern_greek_source_pass": 191,
+      "english": "At a signal, the Athenians from the city marched out in full force by land to meet them at the same place, under Hipponicus son of Callias and Eurymedon son of Thucles.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.5",
+      "label": "Ενότητα 3.91.5",
+      "source_grc_sha256": "d3c861a91ceb0c95ed53ce0f980511484d88f05101c985ea14420c48ccc23071",
+      "modern_greek_source_pass": 191,
+      "english": "They encamped in the territory of Tanagra that day, ravaged it and spent the night there. On the following day they defeated in battle the Tanagraeans who came out against them and some Thebans who had come to their aid. Having captured arms and erected a trophy, they withdrew, one force to Athens and the other to the ships.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.91.6",
+      "label": "Ενότητα 3.91.6",
+      "source_grc_sha256": "5ea9dfb3f17c1a6c8e3ee2926d9bf9ab7787a3a00645452843b18a9b8e7c26cc",
+      "modern_greek_source_pass": 191,
+      "english": "Nicias then sailed along the coast with his sixty ships, ravaged the maritime districts of Locris and returned home.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.1",
+      "label": "Ενότητα 3.92.1",
+      "source_grc_sha256": "30308eb884a4d44e1bacafc341a96e5795592780c740371788e1e9d21bfb9cef",
+      "modern_greek_source_pass": 192,
+      "english": "About this time the Lacedaemonians proceeded to establish the colony of Heraclea in Trachis, for the following reasons.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.2",
+      "label": "Ενότητα 3.92.2",
+      "source_grc_sha256": "9194ccb9f2b5061f93ecbde22873c172812158bdc0f9fb22d3c96751f07410be",
+      "modern_greek_source_pass": 192,
+      "english": "The Malians as a whole comprise three divisions: the Paralians, the Irians and the Trachinians. Of these, the Trachinians had been severely weakened by war with their neighbours, the Oetaeans. At first they intended to attach themselves to the Athenians, but fearing that the latter would not prove faithful to them, they sent to Lacedaemon, choosing Tisamenus as their envoy.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.3",
+      "label": "Ενότητα 3.92.3",
+      "source_grc_sha256": "7bb24c02a9d081e41773a54362442f3a4bd6def66116b56c671454f91bff4038",
+      "modern_greek_source_pass": 192,
+      "english": "The Dorians, the mother community of the Lacedaemonians, joined them in sending an embassy with the same requests, since they too were suffering at the hands of the Oetaeans.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.4",
+      "label": "Ενότητα 3.92.4",
+      "source_grc_sha256": "641cfa4296c9e093369bdbf66a41fdedceda501fcedd3493c31f2bcb9f539a35",
+      "modern_greek_source_pass": 192,
+      "english": "On hearing them the Lacedaemonians decided to send out the colony, wishing to help both the Trachinians and the Dorians, and at the same time thinking that the establishment of the city would serve them well in the war against Athens. For a fleet could be prepared against Euboea, making the crossing a short one, and the city would be usefully situated for the passage towards Thrace. Altogether they were eager to found a settlement at the site.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.5",
+      "label": "Ενότητα 3.92.5",
+      "source_grc_sha256": "da8dd8c5b567759225beb32e0bd26f4ac001efce1fa7081db75f84fc96373d75",
+      "modern_greek_source_pass": 192,
+      "english": "First, therefore, they consulted the god at Delphi, and when he directed them to proceed, they sent out settlers from among themselves and the perioeci. They invited any of the other Greeks who wished to accompany them, except Ionians, Achaeans and certain other peoples. Three Lacedaemonians led the expedition as founders: Leon, Alcidas and Damagon.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.92.6",
+      "label": "Ενότητα 3.92.6",
+      "source_grc_sha256": "b5139935349e0e74a8cfd4cad79fd2f1fd1f97c0c2ca568378a710b09474198f",
+      "modern_greek_source_pass": 192,
+      "english": "On their arrival they built the walls of the city from the ground up. It is now called Heraclea and lies about forty stades from Thermopylae and twenty from the sea. They also made preparations for dockyards and fortified the position at Thermopylae, at the narrow pass itself, so that it could readily be guarded.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.93.1",
+      "label": "Ενότητα 3.93.1",
+      "source_grc_sha256": "8a4ab2ed6cd857d23d9e6f8145b785b2c23133ae0b352a1b7f698aa4cdf3f213",
+      "modern_greek_source_pass": 192,
+      "english": "When this city was being settled, the Athenians were initially alarmed, thinking that it was being established chiefly against Euboea, since the crossing to Cape Cenaeum in Euboea is short. The outcome, however, was contrary to their expectation, for no serious danger arose from it.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.93.2",
+      "label": "Ενότητα 3.93.2",
+      "source_grc_sha256": "247a620e9a078786545834b2ba339c8f33a8ea10f32c518daf429bda15a76d12",
+      "modern_greek_source_pass": 192,
+      "english": "The reason was that the Thessalians, who were powerful in the districts there and upon whose land the colony was being founded, feared that they would have powerful neighbours. They harassed the newly established settlers and fought against them continually until they wore them down, although the settlers had initially become very numerous (everyone went confidently when Lacedaemonians were founding a colony, believing the city to be secure). Not least responsible, however, were the Lacedaemonian governors themselves who came out to the city: they ruined its affairs and reduced its population by intimidating most of the settlers through harsh and in some respects improper administration, so that their neighbours now gained the upper hand more easily.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.94.1",
+      "label": "Ενότητα 3.94.1",
+      "source_grc_sha256": "ba73e3b0ed785b508019a2335bce4cd2b3c0ccda4bab1ef39f9bd86b344b835f",
+      "modern_greek_source_pass": 192,
+      "english": "In the same summer, at about the time when the Athenians were occupied at Melos, the Athenians aboard the thirty ships cruising around the Peloponnese first ambushed and killed some guards at Ellomenus in Leucadia. Later they came against Leucas with a larger expedition, joined by all the Acarnanians in full force except the Oeniadae, by Zacynthians and Cephallenians, and by fifteen ships of the Corcyraeans.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.94.2",
+      "label": "Ενότητα 3.94.2",
+      "source_grc_sha256": "8f092c1b91954c8b4bdfb706cf61b84f4c5b1d81f116f1164acf539ab0be0da6",
+      "modern_greek_source_pass": 192,
+      "english": "The Leucadians, overwhelmed by superior numbers, remained inactive while their territory outside the isthmus and that within it, where Leucas and the sanctuary of Apollo stand, were ravaged. The Acarnanians urged Demosthenes, the Athenian general, to build a wall around the city, believing that they could easily take it by siege and rid themselves of a city that had always been hostile to them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.94.3",
+      "label": "Ενότητα 3.94.3",
+      "source_grc_sha256": "fe8b486c2af51c6372cdca086158014ca8fa2a650560560cb4910acf031bd655",
+      "modern_greek_source_pass": 192,
+      "english": "At this time, however, Demosthenes was persuaded by the Messenians that, with so large an army assembled, it would be a fine undertaking for him to attack the Aetolians, who were enemies of Naupactus, and that, if he defeated them, he would easily bring the rest of the mainland population in that region over to Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.94.4",
+      "label": "Ενότητα 3.94.4",
+      "source_grc_sha256": "04b8f7620ca227d26c67ed861e46b39e77b265f0bcc514d250359f226b7138da",
+      "modern_greek_source_pass": 192,
+      "english": "For although the Aetolian people were numerous and warlike, they lived in unwalled villages, widely separated from one another, and used light equipment. The Messenians maintained that they could be subdued without difficulty before they could come to one another's aid.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.94.5",
+      "label": "Ενότητα 3.94.5",
+      "source_grc_sha256": "42af8c4b6ea290861a3d66a3a027f2e2bda88debd64cbd53bbb02b37f6b76fba",
+      "modern_greek_source_pass": 192,
+      "english": "They advised him to attack first the Apodotians, then the Ophioneans and after them the Eurytanians, who form the largest division of the Aetolians, speak a language exceedingly difficult to understand and, it is said, eat their food raw. For once these had been subdued, the others would readily come over.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
