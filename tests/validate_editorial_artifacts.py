@@ -108,8 +108,17 @@ def validate(folder,sample):
     # PNG encoders may vary metadata or compression without changing the rendered cover.
     for side,docx_face,epub_face,html_face in zip(
             ("front","back"),docx_faces,epub_faces,images,strict=True):
-        assert cover_pixels(docx_face)==cover_pixels(epub_face)==cover_pixels(html_face),(
-            "Cover pixels differ",sample["name"],side)
+        reference=cover_pixels(docx_face)
+        for format_name,cover in (("epub",epub_face),("html",html_face)):
+            candidate=cover_pixels(cover)
+            if reference==candidate:
+                continue
+            prefix=folder/f'{sample["name"]}-{side}-comparison'
+            prefix.with_suffix(".docx.png").write_bytes(docx_face)
+            prefix.with_suffix(f".{format_name}.png").write_bytes(cover)
+            first_difference=next((i for i,(x,y) in enumerate(zip(reference[-1],candidate[-1])) if x!=y),None)
+            raise AssertionError(("Cover pixels differ",sample["name"],side,format_name,
+                                  reference[:-1],candidate[:-1],"first differing byte",first_difference))
     return {"sample":sample["name"],"pages":pages,"active_pdf_links":len(linked),
             "unicode_text":True,"pdf_rendered":True,"docx_cover_package":True,
             "docx_shared_page_plan":True,"epub_navigation":True,"same_cover_png":True}
