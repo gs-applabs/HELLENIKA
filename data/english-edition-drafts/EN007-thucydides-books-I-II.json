@@ -1,0 +1,575 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P165.json",
+      "git_blob": "e8e8d1a2fff89055256886069cf34dfe8672550c"
+    },
+    {
+      "path": "data/translation-deltas/P181.json",
+      "git_blob": "a0019a31d6fd8bef8e5390003c70ce64f5174e8a"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN006-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "2.47.3–2.54.5",
+      "note": "Complete plague narrative. Historical symptom descriptions are not a modern diagnosis. Verify medical terminology against the ancient Greek."
+    },
+    {
+      "ref": "2.54.2–2.54.3",
+      "note": "Retained the transliterations loimos and limos to preserve the Greek wordplay between pestilence and famine."
+    },
+    {
+      "ref": "1.68.1–1.68.4",
+      "note": "Opening of Corinthian speech; continues in the next source pass."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.64.1",
+      "label": "Ενότητα 1.64.1",
+      "source_grc_sha256": "cb7b03fc9d78edeff82eca22429df8303db69b739ec3b498e27082d1782d5041",
+      "modern_greek_source_pass": 165,
+      "english": "The Athenians immediately built a wall of circumvallation opposite the city wall facing the isthmus and kept it under guard. The side towards Pallene remained without a corresponding blockade. They did not believe that they had enough men both to maintain a guard on the isthmus and to cross into Pallene to build a wall. They feared that the Potidaeans and their allies might attack them once they had divided into two bodies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.64.2",
+      "label": "Ενότητα 1.64.2",
+      "source_grc_sha256": "830116e29f40bb171a906951f6cacc3265117c4dc08c407c4fd03f2862f972c1",
+      "modern_greek_source_pass": 165,
+      "english": "When the Athenians at Athens learned that the side of Potidaea towards Pallene remained without a wall of circumvallation, they subsequently sent sixteen hundred of their own hoplites under the general Phormio, son of Asopius. He reached Pallene and, making Aphytis his base, advanced gradually towards Potidaea with his army, ravaging the countryside as he went. As no one came out to confront him, he built a wall of circumvallation opposite the side of the city facing Pallene.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.64.3",
+      "label": "Ενότητα 1.64.3",
+      "source_grc_sha256": "4e857252855a7bc324f8806115dc255acf3c1960bdb0f7f6d9ec07ed1539fa80",
+      "modern_greek_source_pass": 165,
+      "english": "Thus Potidaea was closely besieged on both sides, while ships blockaded it from the sea as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.65.1",
+      "label": "Ενότητα 1.65.1",
+      "source_grc_sha256": "79353d4fc083d69f6edbdf28d09a0d98fc0b3be72a727e6d6de3c9f3e05d30f3",
+      "modern_greek_source_pass": 165,
+      "english": "When the blockade was complete, Aristeus saw no hope of deliverance unless assistance came from the Peloponnese or some unexpected event occurred. He therefore advised that five hundred men should remain and that the others should await a favourable wind and depart by ship, so that their reserves of grain might last longer. He himself wished to remain with the five hundred. As he could not persuade them, however, he wished to make arrangements for what was to follow and to attend as effectively as possible to operations outside the city. He accordingly sailed away without being detected by the Athenian guards.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.65.2",
+      "label": "Ενότητα 1.65.2",
+      "source_grc_sha256": "b6c322bd9049bffdbc6e202c880d459153ade1e0ba71d4c83b483e1383e77d12",
+      "modern_greek_source_pass": 165,
+      "english": "He remained with the Chalcidians and fought on their side. He also laid an ambush near the city of the Sermylians and killed many of them, while making representations to the Peloponnese to obtain some assistance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.65.3",
+      "label": "Ενότητα 1.65.3",
+      "source_grc_sha256": "b2c4905bf12942cd4c0fb4dee29e8eeb2fe95c7b0a5e04a34fe398ee001b90bd",
+      "modern_greek_source_pass": 165,
+      "english": "After the blockade of Potidaea had been completed, Phormio and his sixteen hundred men ravaged Chalcidice and Bottice and captured several small cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.66.1",
+      "label": "Ενότητα 1.66.1",
+      "source_grc_sha256": "f8ec992f570677d1a868fbdd45c4a6722f5cb862f702d3897b16707c104e984c",
+      "modern_greek_source_pass": 165,
+      "english": "These were the grievances which the Athenians and Peloponnesians already had against one another. The Corinthians accused the Athenians of besieging Potidaea, a colony of their own, together with the Corinthians and other Peloponnesians inside it. The Athenians accused the Peloponnesians of inciting a tributary allied city to revolt and of having come to fight openly against them on the side of the Potidaeans. The general war, however, had not yet broken out. The truce was still in force, for the Corinthians had acted on their own initiative.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.67.1",
+      "label": "Ενότητα 1.67.1",
+      "source_grc_sha256": "3fbe6f488c76217a7f9f64d5896dd1fd28352e553e11fb6e1786974e5184676b",
+      "modern_greek_source_pass": 165,
+      "english": "While Potidaea was under siege, the Corinthians did not remain inactive. They had men inside the city and feared for its fate. They immediately summoned their allies to Sparta and, when they arrived there, bitterly accused the Athenians of having violated the treaty and of wronging the Peloponnese.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.67.2",
+      "label": "Ενότητα 1.67.2",
+      "source_grc_sha256": "f07e979c6768a377f8c72468729ddc80fdc12ed71b97e24ab19800ab360dd3e5",
+      "modern_greek_source_pass": 165,
+      "english": "The Aeginetans, through fear of the Athenians, sent no official embassy. Secretly, however, they were among those most actively urging war alongside the Corinthians, saying that they did not enjoy the autonomy guaranteed to them by the treaty.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.67.3",
+      "label": "Ενότητα 1.67.3",
+      "source_grc_sha256": "79d8652f9e3ca4efe5d6c2ec0a1e8fc4d70bc9b7add4849b4dd5029c85bf326c",
+      "modern_greek_source_pass": 165,
+      "english": "The Lacedaemonians invited both their allies and anyone else who claimed to have been wronged in any respect by the Athenians. They convened their customary assembly and called upon them to speak.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.67.4",
+      "label": "Ενότητα 1.67.4",
+      "source_grc_sha256": "534b5c7a88d70c1fc7542851d6de5e906d8dc0b4be1f23ed75a8e8145f7459f9",
+      "modern_greek_source_pass": 165,
+      "english": "Various speakers came forward, each stating his own grievances. The Megarians mentioned several disputes, but chiefly that, in violation of the treaty, they were excluded from the harbours of the Athenian empire and from the market of Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.67.5",
+      "label": "Ενότητα 1.67.5",
+      "source_grc_sha256": "f6f6eaa5a6fdc09a46dadc74cb4528a934604db1b2d7b2a1f0bf0b394977576b",
+      "modern_greek_source_pass": 165,
+      "english": "The Corinthians appeared last. They first allowed the others to rouse the indignation of the Lacedaemonians, and then spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.68.1",
+      "label": "Ενότητα 1.68.1",
+      "source_grc_sha256": "a7db49ac6a0ca8d2b45e2f7bf4bf3887c905ddb17a7457d5074d49bfc5de8d37",
+      "modern_greek_source_pass": 165,
+      "english": "Lacedaemonians, the trust prevailing in your political life and in your dealings with one another makes you more distrustful of others whenever we tell you something. This gives you prudence, but leaves you less informed about what happens outside your own country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.68.2",
+      "label": "Ενότητα 1.68.2",
+      "source_grc_sha256": "a68d939244aa61bbfe869c631b3372abb1a31450b46dc9098d10c75dafe29d8a",
+      "modern_greek_source_pass": 165,
+      "english": "We have often warned you of what we were about to suffer at the hands of the Athenians. On each occasion, instead of examining what we explained to you, you were more inclined to suspect that we spoke from motives arising out of our own particular disputes. Consequently you summoned your allies here when we were already involved in the conflict, although you could have summoned them before we suffered injury. Among them we have every reason to speak, since we have the gravest grievances: the Athenians insult us and you neglect us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.68.3",
+      "label": "Ενότητα 1.68.3",
+      "source_grc_sha256": "d21b116316d3823ead9c454361784ec75562a7aa1cc6b27d7958b27be956020a",
+      "modern_greek_source_pass": 165,
+      "english": "If somewhere they were secretly wronging Greece, we might perhaps need to explain what was happening to you, since you would not know. But now what need is there for lengthy speeches? You see some already subjugated and others threatened by the designs of the Athenians, especially our own allies. You also see that they have long been preparing for the eventuality of war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.68.4",
+      "label": "Ενότητα 1.68.4",
+      "source_grc_sha256": "31e40ef81d15afbb0811a84209f791df49f3576c5bacf54a6a4dbf8c11138b6b",
+      "modern_greek_source_pass": 165,
+      "english": "Otherwise they would not have forestalled us by winning over Corcyra against our wishes, nor would they be besieging Potidaea. Potidaea is exceptionally well situated for operations on the coast towards Thrace, while Corcyra could have furnished the Peloponnesians with a very large fleet.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.47.1",
+      "label": "Ενότητα 2.47.1",
+      "source_grc_sha256": "879515534e5291b06e5f7c0e2620713f729a4548078cb2bfdbc0a0e2d3f62f0b",
+      "modern_greek_source_pass": 181,
+      "english": "Such was the burial in that winter. With the end of the winter the first year of this war came to a close.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.47.2",
+      "label": "Ενότητα 2.47.2",
+      "source_grc_sha256": "8d8ba15abe5f5cd19b819f81633d6558f3cdd15c5e83abdbfbf49cd63410cda8",
+      "modern_greek_source_pass": 181,
+      "english": "As soon as summer began, the Peloponnesians and their allies invaded Attica with two-thirds of their forces, as they had done on the first occasion. Their commander was Archidamus, son of Zeuxidamus, king of the Lacedaemonians. They encamped and began to ravage the country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.47.3",
+      "label": "Ενότητα 2.47.3",
+      "source_grc_sha256": "ceab8cc1953215c1e6b822aa519abb170af98ff419cf2eacb90b83bb253199bc",
+      "modern_greek_source_pass": 181,
+      "english": "Not many days had elapsed since their entry into Attica when the disease first began to appear among the Athenians. It was said to have afflicted many regions previously, including Lemnos and other places. Yet nowhere could anyone remember so great an epidemic or such a destruction of human life.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.47.4",
+      "label": "Ενότητα 2.47.4",
+      "source_grc_sha256": "39f12d45c8971603ba209246a2825073f2c8e1fa3f5eb01f07de8033b8c9a9d5",
+      "modern_greek_source_pass": 181,
+      "english": "For at first the physicians themselves could offer no effective treatment, since they did not know the disease; indeed, the more frequently they came into contact with the sick, the more heavily they themselves died. Nor could any other human art provide assistance. All their supplications at sanctuaries, their consultations of oracles and their other recourses of this kind proved useless. In the end they abandoned them, overcome by the calamity.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.48.1",
+      "label": "Ενότητα 2.48.1",
+      "source_grc_sha256": "8789968f17c818984dfa808941fb1dd06e58d3a821ad275850a4775ea62a8cd0",
+      "modern_greek_source_pass": 181,
+      "english": "The disease began, it is said, in Ethiopia beyond Egypt. It then descended into Egypt and Libya and spread over the greater part of the territory of the Persian king.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.48.2",
+      "label": "Ενότητα 2.48.2",
+      "source_grc_sha256": "3f800ead13811168b6b3f2836a546c16fff3c626d92e75db5cd5b58708a116ea",
+      "modern_greek_source_pass": 181,
+      "english": "It fell suddenly upon the city of the Athenians and struck first the inhabitants of Piraeus, so that they even said the Peloponnesians had put poison into their wells, since there were as yet no fountains there. Later it reached the upper city as well, and then the deaths multiplied.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.48.3",
+      "label": "Ενότητα 2.48.3",
+      "source_grc_sha256": "6bd2a80fa138947d6bf4d1f977c5690011654b5d083516b1de74a74549044967",
+      "modern_greek_source_pass": 181,
+      "english": "Let each person, physician or layman, state according to his knowledge where the disease was likely to have originated and what causes he considers capable of producing so great a change. I shall describe the manner in which it manifested itself and record those characteristics which, should it ever recur, would best enable someone to recognise it by knowing what to look for. For I myself suffered from it and saw others suffering with my own eyes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.1",
+      "label": "Ενότητα 2.49.1",
+      "source_grc_sha256": "2f4c3516e5ae9818be00a11835a2979c8f34c71f18bff2fdaf55a6adc5ceba1d",
+      "modern_greek_source_pass": 181,
+      "english": "That year, by common agreement, was of all years the freest from other illnesses. But if anyone was already suffering from some ailment, all such conditions culminated in this disease.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.2",
+      "label": "Ενότητα 2.49.2",
+      "source_grc_sha256": "41e664cdec56cdec3d1ca4becc841d2a07ac8450dcc464a6ac2a3c06c0a70ae8",
+      "modern_greek_source_pass": 181,
+      "english": "The others, while healthy and without any apparent cause, were suddenly seized first by intense heat in the head and by redness and inflammation of the eyes. Internally, the throat and tongue immediately became blood-red, and their breath was abnormal and foul-smelling.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.3",
+      "label": "Ενότητα 2.49.3",
+      "source_grc_sha256": "c42c65a09264c1cf0428e90015c5014533cf27883b8e55ccadcc5173f55c63c0",
+      "modern_greek_source_pass": 181,
+      "english": "Then sneezing and hoarseness appeared, and shortly afterwards the pain descended into the chest, accompanied by a violent cough. When it reached the stomach, it caused great disturbance, followed by every kind of discharge of bile that physicians have named, these too accompanied by great distress.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.4",
+      "label": "Ενότητα 2.49.4",
+      "source_grc_sha256": "cf677d800aa9a30025b3377f1efc29e6a1e268c068a556024d372e52e0527974",
+      "modern_greek_source_pass": 181,
+      "english": "In most cases ineffectual hiccups also occurred, producing violent spasms. In some these subsided shortly afterwards, while in others they continued for much longer.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.5",
+      "label": "Ενότητα 2.49.5",
+      "source_grc_sha256": "a5759c542bc1632df7c2a411ae4cb6b874bd6c3685ed6b22f2369b86a37cb4eb",
+      "modern_greek_source_pass": 181,
+      "english": "Externally the body, to the touch, was neither excessively hot nor pale, but reddish, livid and covered with small blisters and sores. Internally, however, it burned so fiercely that the sick could not endure even the lightest clothing or sheets upon them, or anything else, but wished only to be naked. Nothing would have pleased them more than to plunge into cold water. Indeed, many of those who had no one to care for them threw themselves into wells, tormented by unceasing thirst. And it made no difference whether they drank more or less.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.6",
+      "label": "Ενότητα 2.49.6",
+      "source_grc_sha256": "25fc8ac03deb883c5208ef378d832b06ec2ddc5da5e7afdda8352f91a8a82cf2",
+      "modern_greek_source_pass": 181,
+      "english": "Restlessness and sleeplessness tormented them continually. While the disease was at its height, the body did not waste away but endured the suffering beyond all expectation. Thus most died on the seventh or ninth day from the internal burning, while still retaining some strength. If they passed through this stage, however, the disease descended into the abdomen, where severe ulcerations developed together with uncontrollable diarrhoea. Many died later from the exhaustion it produced.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.7",
+      "label": "Ενότητα 2.49.7",
+      "source_grc_sha256": "916ee90df08b73957450f2525e285c83e641e33dabcacf883666a07d89bcddff",
+      "modern_greek_source_pass": 181,
+      "english": "For the disease, which first established itself in the head, passed downwards through the entire body. And if anyone survived its severest manifestations, the illness left its marks upon his extremities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.49.8",
+      "label": "Ενότητα 2.49.8",
+      "source_grc_sha256": "d5dceca8c408338460534e1bf8c32e83ff8b9c1e643c828e1d7582723501a937",
+      "modern_greek_source_pass": 181,
+      "english": "It affected the genitals and the extremities of the hands and feet, and many survived with the loss of these parts of their bodies, while some even lost their eyes. Others, immediately upon recovering, were seized by complete loss of memory, and recognised neither themselves nor their own people.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.50.1",
+      "label": "Ενότητα 2.50.1",
+      "source_grc_sha256": "2a6b609a57ac9a3cc390f4ee67267620d97b1e1c02dde8f5505afb58578f9d1a",
+      "modern_greek_source_pass": 181,
+      "english": "The character of the disease surpassed all description. Apart from attacking each person more cruelly than human nature could endure, it showed particularly by the following characteristic that it differed from ordinary illnesses. Birds and four-footed animals that feed on human flesh, although many of the dead remained unburied, either did not approach them or died after tasting their flesh.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.50.2",
+      "label": "Ενότητα 2.50.2",
+      "source_grc_sha256": "65676c6f6da6b5bcad7be229176ab10b543926b77fe5ef66c20109239e6ab3a2",
+      "modern_greek_source_pass": 181,
+      "english": "The evidence was that these birds had plainly disappeared. None were seen either near the bodies or anywhere else. Dogs afforded a better opportunity of observing the effects of the disease, because they lived among human beings.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.1",
+      "label": "Ενότητα 2.51.1",
+      "source_grc_sha256": "94c635c483ad03ce6b3a4bdd919b26041f3be50035b4cd34ac223f4e7e2c4fa4",
+      "modern_greek_source_pass": 181,
+      "english": "Such, then, was the general character of the disease, leaving aside many other unusual manifestations, since different symptoms appeared in individual patients. None of the other ordinary illnesses afflicted them concurrently at that time, and whatever ailment did occur culminated in this one.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.2",
+      "label": "Ενότητα 2.51.2",
+      "source_grc_sha256": "3a8435e5c01d86f0cb67e056d1fb6ebe7a2d260bee67a41d20ad06a633f9b4aa",
+      "modern_greek_source_pass": 181,
+      "english": "Some died for lack of care, others even when they were tended with the greatest diligence. Not a single remedy was discovered of which one could say that its administration was invariably beneficial. For what helped one patient harmed another.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.3",
+      "label": "Ενότητα 2.51.3",
+      "source_grc_sha256": "ab3c5817174a68c507cc338331d4571ad2b905fde183d971e8c25a6153faa6e1",
+      "modern_greek_source_pass": 181,
+      "english": "No constitution proved capable in itself of resisting the disease, whether strong or weak. The illness swept away every kind of constitution, even those whose diet and manner of life were managed with every possible care.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.4",
+      "label": "Ενότητα 2.51.4",
+      "source_grc_sha256": "211adc238675f37c2389d27a7dc0c57aced163dcdddc961b380e965cba0a291f",
+      "modern_greek_source_pass": 181,
+      "english": "The most terrible aspects of the entire calamity were, on the one hand, the despondency that overcame anyone as soon as he realised he had fallen ill, for immediately losing all hope he abandoned himself much more completely and offered no resistance; and, on the other, the fact that, contracting the disease from one another while tending the sick, people died like sheep. This caused the greatest losses.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.5",
+      "label": "Ενότητα 2.51.5",
+      "source_grc_sha256": "eba3916ca64d8fcae0f6edcc282bcf09bd7e05c801f6e0cbef1fb94fc0615e41",
+      "modern_greek_source_pass": 181,
+      "english": "If through fear they were unwilling to approach one another, they died abandoned, and many households were left desolate because there was no one to care for the sick. If they approached them, they died, and most of all those who felt that they ought to act courageously. Ashamed to abandon their friends, they disregarded themselves and went to them. For in the end even relatives grew exhausted by lamenting those who were dying, overcome by the magnitude of the calamity.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.51.6",
+      "label": "Ενότητα 2.51.6",
+      "source_grc_sha256": "8a5f6bdb18b1b937b5e308102e2b9e2817027e6ec5adb62c017fdd0559034047",
+      "modern_greek_source_pass": 181,
+      "english": "Those who had survived, however, felt the greatest compassion for the dying and the afflicted, because they knew the disease from experience and now felt secure. For the disease did not attack the same person a second time so as to kill him. Others considered them fortunate, and they themselves, in their momentary joy, cherished the vain hope for the future that they would never again die of any other disease.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.52.1",
+      "label": "Ενότητα 2.52.1",
+      "source_grc_sha256": "a52c359370d0e464da32bec3c733198a03b6023a220529908e1ba701e8f0d23d",
+      "modern_greek_source_pass": 181,
+      "english": "In addition to their existing distress, the movement of the inhabitants from the countryside into the city aggravated their suffering still further, and the burden fell equally upon the newcomers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.52.2",
+      "label": "Ενότητα 2.52.2",
+      "source_grc_sha256": "c900e6bf7ec9002e62c6100655f8a8994f512257787c909dcbc52d608a1f7236",
+      "modern_greek_source_pass": 181,
+      "english": "As there were no houses available and people lived in stifling huts in the summer heat, death reaped them without any order. The dead lay upon one another, while people at the point of death rolled about in the streets and around all the fountains in their longing for water.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.52.3",
+      "label": "Ενότητα 2.52.3",
+      "source_grc_sha256": "a6bf7eaa203ace4b1315a7e23978adcbaafd52b483e69ee2b65f30ac281f167c",
+      "modern_greek_source_pass": 181,
+      "english": "The sanctuaries in which they had settled were full of the dead, since people died within them. As the calamity overwhelmed them, people, not knowing what would become of them, ceased to concern themselves either with sacred places or with the duties of piety.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.52.4",
+      "label": "Ενότητα 2.52.4",
+      "source_grc_sha256": "0f3c1e71aac2d416c6600b4057fb964ee86e4536bad4681e88963923e7a5ca90",
+      "modern_greek_source_pass": 181,
+      "english": "All the customs formerly observed in connection with burials were overturned, and each person buried his dead as best he could. Many, lacking the necessary means because they had already lost many members of their own households, resorted to methods of burial that respected no propriety. Some, anticipating those who had prepared funeral pyres for their own dead, placed their own dead upon them and lit the fire. Others threw the body they were carrying upon one already burning and departed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.53.1",
+      "label": "Ενότητα 2.53.1",
+      "source_grc_sha256": "ff7c85676abca7c8d3414ee5230f9fc0a013ee026569abbdef3c51ac880961e1",
+      "modern_greek_source_pass": 181,
+      "english": "The disease also marked the beginning of greater lawlessness in the city in other aspects of life. People more readily ventured to do openly for their pleasure what they had formerly concealed, seeing how abruptly fortune changed both for those who had prospered and suddenly died and for those who had previously possessed nothing and immediately acquired their property.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.53.2",
+      "label": "Ενότητα 2.53.2",
+      "source_grc_sha256": "8a289ad5282386626fe446aae90a373e00e29aad72c4933d5cc040bbcef63ffc",
+      "modern_greek_source_pass": 181,
+      "english": "They therefore deemed it right to enjoy their possessions quickly and pursue pleasure, believing both their lives and their money to be transitory.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.53.3",
+      "label": "Ενότητα 2.53.3",
+      "source_grc_sha256": "8e9013a94961f8c5a2951d8c3c967ad6efa9667e35eb6325c1c5bd27bcfe19ab",
+      "modern_greek_source_pass": 181,
+      "english": "No one was willing to undergo hardship for the sake of what was considered noble, because he did not know whether he would live long enough to achieve it. Whatever afforded immediate pleasure, however, and whatever in any respect contributed to attaining it, came to be regarded as both admirable and advantageous.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.53.4",
+      "label": "Ενότητα 2.53.4",
+      "source_grc_sha256": "feeed6e4c63753f55769a450428aa3e98513b53363212c12e77dd82ea1677dfa",
+      "modern_greek_source_pass": 181,
+      "english": "Neither fear of the gods nor any human law restrained them. As regards the gods, they judged that reverence or irreverence made no difference, since they saw that all alike perished. As regards their offences, no one expected to live until his case was tried and the penalty paid. They considered that a far greater sentence had already been pronounced against them and hung over their heads, and that it was reasonable, before it fell upon them, to have some enjoyment of life.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.54.1",
+      "label": "Ενότητα 2.54.1",
+      "source_grc_sha256": "652d5f039044481630fe06f5894ba83a662ac4b46fe9d80243c8c0daf1216d9f",
+      "modern_greek_source_pass": 181,
+      "english": "Having fallen into such a calamity, the Athenians were hard pressed on every side, with people dying within the city and their territory being ravaged outside.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.54.2",
+      "label": "Ενότητα 2.54.2",
+      "source_grc_sha256": "fa7688d2022c26617f44cf8a388460748481731f4040bece5a1068770156996c",
+      "modern_greek_source_pass": 181,
+      "english": "Amid the calamity, as was natural, they also remembered the following verse, which the older people said had been sung from ancient times: 'A Dorian war shall come, and with it a pestilence.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.54.3",
+      "label": "Ενότητα 2.54.3",
+      "source_grc_sha256": "6d86609b094ba850670d29276b2a1f0455f3ff906c9715ed78adfb04477e32b0",
+      "modern_greek_source_pass": 181,
+      "english": "A dispute therefore arose among the people as to whether their predecessors had used in the verse not the word loimos, meaning pestilence, but the word limos, meaning famine. Naturally the view then prevailed that pestilence had been the word used, for people shaped their recollections according to what they were suffering. If, however, I think, another Dorian war should ever break out after this one and famine should happen to occur, in all probability they will sing the verse in that form.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.54.4",
+      "label": "Ενότητα 2.54.4",
+      "source_grc_sha256": "ea3b62d58142c876135bf649d86882b86b3012eb3afc74d133d2f8586d688aa3",
+      "modern_greek_source_pass": 181,
+      "english": "Those who knew the oracle given to the Lacedaemonians remembered it also. When they had asked the god whether they ought to go to war, he had replied that if they fought with all their strength they would prevail, and had declared that he himself would assist them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.54.5",
+      "label": "Ενότητα 2.54.5",
+      "source_grc_sha256": "8f009086152ac30b3e794479420bcbf344d413e48a905b04123fa0592dbdf4b1",
+      "modern_greek_source_pass": 181,
+      "english": "They accordingly considered that what was happening agreed with the oracle. For the disease began immediately after the invasion of the Peloponnesians, and in the Peloponnese it did not spread to any extent worth mentioning. It afflicted Athens most of all places and afterwards the most densely populated of the other regions. Such were the events relating to the disease.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.55.1",
+      "label": "Ενότητα 2.55.1",
+      "source_grc_sha256": "4db0e6521127eb476d1e03124086c4994e04c701f9a16e4b8c1eae071b09c3d2",
+      "modern_greek_source_pass": 181,
+      "english": "After ravaging the plain, the Peloponnesians advanced into the district called Paralus, as far as Laurium, where the silver mines of the Athenians are situated. They first ravaged the side facing the Peloponnese and then that facing Euboea and Andros.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.55.2",
+      "label": "Ενότητα 2.55.2",
+      "source_grc_sha256": "4e0bc837da0821c75c5a89f2593d499c46a12f437f9be2e3539d160a577efbba",
+      "modern_greek_source_pass": 181,
+      "english": "Pericles, who was general on this occasion also, adhered to the same decision as during the previous invasion, that the Athenians should not go out to confront the enemy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.1",
+      "label": "Ενότητα 2.56.1",
+      "source_grc_sha256": "d22ca07a54b7606a43d5470b4339db243024f7afd0f3d1063e33718cd4875b19",
+      "modern_greek_source_pass": 181,
+      "english": "While the enemy were still in the plain, before reaching the coastal district, Pericles prepared an expedition against the Peloponnese with a hundred ships, and when the preparations were complete he sailed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.2",
+      "label": "Ενότητα 2.56.2",
+      "source_grc_sha256": "ee8d8e44723989e132ae7bd783aa9dd22d413fd54a8c8f1ed76cc97e853ad94e",
+      "modern_greek_source_pass": 181,
+      "english": "He transported four thousand Athenian hoplites and three hundred cavalrymen aboard the ships, the latter in horse transports which had then for the first time been converted from old vessels. The Chians and Lesbians also took part in the expedition with fifty ships.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.3",
+      "label": "Ενότητα 2.56.3",
+      "source_grc_sha256": "905f53a04c799535ead562c27dbce08e99727c97779802b022ad57b78cb389a3",
+      "modern_greek_source_pass": 181,
+      "english": "When this Athenian force sailed, the Peloponnesians were still in the coastal district of Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.4",
+      "label": "Ενότητα 2.56.4",
+      "source_grc_sha256": "cf8a7954cb826b743a08a2f9e07f63eff60f5711bc9bd005a8a68ac372077d56",
+      "modern_greek_source_pass": 181,
+      "english": "Reaching Epidaurus in the Peloponnese, they ravaged most of its territory and, when they attacked the city, came to believe that they would capture it. They did not, however, succeed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.5",
+      "label": "Ενότητα 2.56.5",
+      "source_grc_sha256": "1f7f6b3c97a8a331c534ac08a5949fb766f879d02198c50f4dabf8ba5fb31981",
+      "modern_greek_source_pass": 181,
+      "english": "They sailed away from Epidaurus and ravaged the territories of Troezen, the Halieis and Hermione. All these are coastal districts of the Peloponnese.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.56.6",
+      "label": "Ενότητα 2.56.6",
+      "source_grc_sha256": "d1c42d65556c3842bfd237930477e5b8ce2ba26a47655d75ae7610b1b6ece470",
+      "modern_greek_source_pass": 181,
+      "english": "Departing from there, they reached Prasiae, a small coastal town in Laconia. They ravaged its territory, captured the town itself and destroyed it. Having done this, they returned home. They no longer found the Peloponnesians in Attica, for they had already withdrawn.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.57.1",
+      "label": "Ενότητα 2.57.1",
+      "source_grc_sha256": "455a4b561572c8f2ce95005ee552983c737d0903dd83d09c0bdec6d9c9561291",
+      "modern_greek_source_pass": 181,
+      "english": "While the Peloponnesians were in the territory of the Athenians and the Athenians were campaigning with their ships, the disease was destroying the Athenians both in the expeditionary force and in the city. It was even said that the Peloponnesians, through fear of the disease, withdrew more quickly from the country, since they learned from deserters of its presence in the city and at the same time witnessed the burials of the dead.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.57.2",
+      "label": "Ενότητα 2.57.2",
+      "source_grc_sha256": "bbeedebee70cf39417d083591c70f787288e74eb5af9c0480799f8550da26a6e",
+      "modern_greek_source_pass": 181,
+      "english": "On this invasion, however, they remained longer than on any other occasion and ravaged the whole country. For they stayed in Attica for about forty days.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.58.1",
+      "label": "Ενότητα 2.58.1",
+      "source_grc_sha256": "7abee40f6dc8dcd2c7f3c5e88cf3fc6b15a07413eb6190771ebb19f335e76707",
+      "modern_greek_source_pass": 181,
+      "english": "In the same summer Hagnon, son of Nicias, and Cleopompus, son of Cleinias, who were fellow generals of Pericles, took the force he had employed and immediately campaigned against the Chalcidians on the coast towards Thrace and against Potidaea, which was still under siege. On their arrival they brought siege engines against Potidaea and attempted by every means to capture it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.58.2",
+      "label": "Ενότητα 2.58.2",
+      "source_grc_sha256": "dd1f972a64200a3d9566a39018d2a8fa8af6f0800238f867163a14b532432eea",
+      "modern_greek_source_pass": 181,
+      "english": "The city, however, did not fall, nor did the other operations yield results commensurate with their preparations. For when the disease appeared there it afflicted the Athenians terribly, destroying the army. Thus even the Athenian soldiers already stationed there, who had until then been healthy, fell ill through contact with the army of Hagnon. Phormio and his sixteen hundred men, however, were no longer in the region of the Chalcidians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.58.3",
+      "label": "Ενότητα 2.58.3",
+      "source_grc_sha256": "a99e97acfda4e65a9234f89df7f7f012998d33ba65651c56431d6714e38f1b9c",
+      "modern_greek_source_pass": 181,
+      "english": "Hagnon accordingly returned to Athens with his ships, having lost to the disease one thousand and fifty of his four thousand hoplites within about forty days. The soldiers who had been stationed there previously remained in their positions and continued to besiege Potidaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.59.1",
+      "label": "Ενότητα 2.59.1",
+      "source_grc_sha256": "785633db8e96e51d388e3ded17e8723409bfa4c5a90f71ad9f99813b799868ab",
+      "modern_greek_source_pass": 181,
+      "english": "After the second invasion of the Peloponnesians, the Athenians, their territory having been ravaged for the second time and the disease and war weighing upon them simultaneously, began to change their minds.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.59.2",
+      "label": "Ενότητα 2.59.2",
+      "source_grc_sha256": "c27263e3816898d7b40d21fb493cbe6c8025c3b2dd90697a30add7cd613331cb",
+      "modern_greek_source_pass": 181,
+      "english": "They accused Pericles of having persuaded them to go to war and of having brought them into these calamities. They were now prepared to come to terms with the Lacedaemonians and even sent some envoys to them, but achieved nothing. Being entirely at a loss, they persistently turned against Pericles.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
