@@ -14,19 +14,19 @@ Actual interface with synthetic CI test texts and covers. These images do not de
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/Parchment-library.png"><img src="product-snapshots/Parchment-library.png" alt="Parchment / Περγαμηνή" width="100%"/></a><br/><sub>Parchment / Περγαμηνή</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/Dark-library.png"><img src="product-snapshots/Dark-library.png" alt="Dark / Σκούρο" width="100%"/></a><br/><sub>Dark / Σκούρο</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Parchment-library.webp"><img src="product-snapshots/Parchment-library.webp" alt="Parchment / Περγαμηνή" width="100%"/></a><br/><sub>Parchment / Περγαμηνή</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Dark-library.webp"><img src="product-snapshots/Dark-library.webp" alt="Dark / Σκούρο" width="100%"/></a><br/><sub>Dark / Σκούρο</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/Light-library.png"><img src="product-snapshots/Light-library.png" alt="Light / Φωτεινό" width="100%"/></a><br/><sub>Light / Φωτεινό</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/Midnight-library.png"><img src="product-snapshots/Midnight-library.png" alt="Midnight / Μεσάνυχτα" width="100%"/></a><br/><sub>Midnight / Μεσάνυχτα</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Light-library.webp"><img src="product-snapshots/Light-library.webp" alt="Light / Φωτεινό" width="100%"/></a><br/><sub>Light / Φωτεινό</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Midnight-library.webp"><img src="product-snapshots/Midnight-library.webp" alt="Midnight / Μεσάνυχτα" width="100%"/></a><br/><sub>Midnight / Μεσάνυχτα</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/Dawn-library.png"><img src="product-snapshots/Dawn-library.png" alt="Dawn / Αυγή" width="100%"/></a><br/><sub>Dawn / Αυγή</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/Forest-library.png"><img src="product-snapshots/Forest-library.png" alt="Forest / Δάσος" width="100%"/></a><br/><sub>Forest / Δάσος</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Dawn-library.webp"><img src="product-snapshots/Dawn-library.webp" alt="Dawn / Αυγή" width="100%"/></a><br/><sub>Dawn / Αυγή</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Forest-library.webp"><img src="product-snapshots/Forest-library.webp" alt="Forest / Δάσος" width="100%"/></a><br/><sub>Forest / Δάσος</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/Contrast-library.png"><img src="product-snapshots/Contrast-library.png" alt="Contrast / Αντίθεση" width="100%"/></a><br/><sub>Contrast / Αντίθεση</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/Contrast-library.webp"><img src="product-snapshots/Contrast-library.webp" alt="Contrast / Αντίθεση" width="100%"/></a><br/><sub>Contrast / Αντίθεση</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
@@ -35,8 +35,8 @@ Actual interface with synthetic CI test texts and covers. These images do not de
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/authors.png"><img src="product-snapshots/authors.png" alt="Authors / Συγγραφείς" width="100%"/></a><br/><sub>Authors / Συγγραφείς</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/library-list.png"><img src="product-snapshots/library-list.png" alt="List / Κατάλογος" width="100%"/></a><br/><sub>List / Κατάλογος</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/authors.webp"><img src="product-snapshots/authors.webp" alt="Authors / Συγγραφείς" width="100%"/></a><br/><sub>Authors / Συγγραφείς</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/library-list.webp"><img src="product-snapshots/library-list.webp" alt="List / Κατάλογος" width="100%"/></a><br/><sub>List / Κατάλογος</sub></td>
 </tr>
 </table>
 
@@ -44,16 +44,16 @@ Actual interface with synthetic CI test texts and covers. These images do not de
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/reader-ancient.png"><img src="product-snapshots/reader-ancient.png" alt="Ancient Greek / Αρχαία ελληνικά" width="100%"/></a><br/><sub>Ancient Greek / Αρχαία ελληνικά</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/reader-modern.png"><img src="product-snapshots/reader-modern.png" alt="Modern Greek / Νέα ελληνικά" width="100%"/></a><br/><sub>Modern Greek / Νέα ελληνικά</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-ancient.webp"><img src="product-snapshots/reader-ancient.webp" alt="Ancient Greek / Αρχαία ελληνικά" width="100%"/></a><br/><sub>Ancient Greek / Αρχαία ελληνικά</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-modern.webp"><img src="product-snapshots/reader-modern.webp" alt="Modern Greek / Νέα ελληνικά" width="100%"/></a><br/><sub>Modern Greek / Νέα ελληνικά</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/reader-english.png"><img src="product-snapshots/reader-english.png" alt="English / Αγγλικά" width="100%"/></a><br/><sub>English / Αγγλικά</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/reader-parallel-modern.png"><img src="product-snapshots/reader-parallel-modern.png" alt="Parallel Greek / Παράλληλα ελληνικά" width="100%"/></a><br/><sub>Parallel Greek / Παράλληλα ελληνικά</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-english.webp"><img src="product-snapshots/reader-english.webp" alt="English / Αγγλικά" width="100%"/></a><br/><sub>English / Αγγλικά</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-parallel-modern.webp"><img src="product-snapshots/reader-parallel-modern.webp" alt="Parallel Greek / Παράλληλα ελληνικά" width="100%"/></a><br/><sub>Parallel Greek / Παράλληλα ελληνικά</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="product-snapshots/reader-parallel-english.png"><img src="product-snapshots/reader-parallel-english.png" alt="Greek–English / Ελληνικά–αγγλικά" width="100%"/></a><br/><sub>Greek–English / Ελληνικά–αγγλικά</sub></td>
-<td width="50%" valign="top"><a href="product-snapshots/reader-triple.png"><img src="product-snapshots/reader-triple.png" alt="Three-language view / Τρίγλωσση ανάγνωση" width="100%"/></a><br/><sub>Three-language view / Τρίγλωσση ανάγνωση</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-parallel-english.webp"><img src="product-snapshots/reader-parallel-english.webp" alt="Greek–English / Ελληνικά–αγγλικά" width="100%"/></a><br/><sub>Greek–English / Ελληνικά–αγγλικά</sub></td>
+<td width="50%" valign="top"><a href="product-snapshots/reader-triple.webp"><img src="product-snapshots/reader-triple.webp" alt="Three-language view / Τρίγλωσση ανάγνωση" width="100%"/></a><br/><sub>Three-language view / Τρίγλωσση ανάγνωση</sub></td>
 </tr>
 </table>
 

@@ -14,7 +14,7 @@
 
 ## Product showcase / Παρουσίαση προϊόντος
 
-<p align="center"><a href="docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/product-snapshots/Dark-library.png"/><source media="(prefers-color-scheme: light)" srcset="docs/product-snapshots/Parchment-library.png"/><img src="docs/product-snapshots/Parchment-library.png" width="100%" alt="HELLENIKA — original theme-matched UI preview"/></picture></a><br/><sub>Original Light/Dark captures · full gallery includes both / Πραγματικές λήψεις και των δύο θεμάτων.</sub></p>
+<p align="center"><a href="docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/product-snapshots/Dark-library.webp"/><source media="(prefers-color-scheme: light)" srcset="docs/product-snapshots/Parchment-library.webp"/><img src="docs/product-snapshots/Parchment-library.webp" width="100%" alt="HELLENIKA — original theme-matched UI preview"/></picture></a><br/><sub>Original Light/Dark captures · full gallery includes both / Πραγματικές λήψεις και των δύο θεμάτων.</sub></p>
 
 **[Explore the visual gallery / Εξερεύνηση της συλλογής (15)](docs/SHOWCASE.md)** · [Original snapshots / Αρχικά στιγμιότυπα](docs/product-snapshots/README.md)
 
