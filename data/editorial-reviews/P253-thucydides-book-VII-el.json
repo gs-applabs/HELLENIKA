@@ -1,0 +1,765 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 253,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "APPLIED_TO_CANONICAL_INDEX_FULL_REVIEW_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-7",
+  "source_lines": "169–314",
+  "first_ref": "7.23.1",
+  "last_ref": "7.42.6",
+  "next_review_ref": "7.43.1",
+  "inspected_sections": 83,
+  "changed_sections": 25,
+  "detailed_review_sections": 80,
+  "cumulative_book_VII_traversal_sections": 163,
+  "cumulative_book_VII_detailed_sections": 160,
+  "canonical_book_VII_target": 363,
+  "indexed_book_VII_target": 350,
+  "base_delta": {
+    "pass": 211,
+    "git_blob": "4be4309091890dc8bee40ae39f941a9a94b1712f"
+  },
+  "applied_delta_blob": "8b64e6c382a3139500f9e955345ff0bfd6876cfa",
+  "reviewed_refs": [
+    {
+      "ref": "7.23.1",
+      "source_grc_sha256": "3bd68deedaaedd652feb385b14700eaf89a536605ba3c42b4766a8fa3188e331",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.23.2",
+      "source_grc_sha256": "c3370d27befda4bce19bd140c62fdff6f39e28ddbfc3d4ab1aacf1c4f31bc569",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.23.3",
+      "source_grc_sha256": "f75f9b25adb091cf4864a84f52e12e3f14ebf1585a5134e0f577a0d96cefdf26",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.23.4",
+      "source_grc_sha256": "6bdce1a7e1f8855aec5688bdd4f5c8b02fca66264ad096d14d031d03a243b919",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.24.1",
+      "source_grc_sha256": "7ca97276db14479ede3f11642dd55587dc1e6fe0f03449454655449950726d15",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.24.2",
+      "source_grc_sha256": "57c2cca1075e049b96d72c18a2cb6b85d90537c0d1d342f3fd6e3bd459271cd9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.24.3",
+      "source_grc_sha256": "0d7ec59b44f39f0e6eeee5e2d72492c284632a7e54a92ef193a62ee39d67e10e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.1",
+      "source_grc_sha256": "bb5baff5dad80fdf14481e40c48ca31025b099c06235708370fefa1fb78d6af1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.2",
+      "source_grc_sha256": "e6b5905b0a137ac6192a360d01a1f901a1168d880366ad95a295269a7b4a703b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.3",
+      "source_grc_sha256": "7f870cba89dbf227a0f5a77afb893175791909e68c4c17744a744ef501233fe7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.4",
+      "source_grc_sha256": "459e7ac49fc5724458e5b91cb6b9bb1c63d4f062e1f6636786528ef6c69a858a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.5",
+      "source_grc_sha256": "6c5582ef17a844ad776769bed4c01051d6f1dc75ce59051483a07bc6a759e17d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.6",
+      "source_grc_sha256": "4fd4792b4baa74204f80e9efa9246dd9928e76523cc56bc645446dedb0aa808a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.7",
+      "source_grc_sha256": "9d85e882d7ff9b3dd9d46252d4f651a1ab51f4d8dbf307f86600696ad9f566a5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.8",
+      "source_grc_sha256": "b5eb2247d42a4c2bd39639ec35bcff87dbf45f4082cb130f7e9859813e45088e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.25.9",
+      "source_grc_sha256": "9b72e7f2202cacae9f98a8f5108ea2a8ec997b9506c25c08d28e461a78e2ccca",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.26.1",
+      "source_grc_sha256": "fdda8ef8824cffa9b23a2f50afa033cfbdc52653b6d3f559681947ff14ff4e0a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.26.2",
+      "source_grc_sha256": "80d8e32147e768a5450f57fdf872e80daca75d658c4c836f2801358ae55d4695",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.26.3",
+      "source_grc_sha256": "64747442ea8be0962993ec14b7eb2f4fa10323419f88fa108765c41e97f3c2b3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.27.1",
+      "source_grc_sha256": "ee7cb571c9305ae7b9083d4318dadda1fbfd8f89bd681aec6369240c70903ee6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.27.2",
+      "source_grc_sha256": "510fb0ed607214728303a753ea229a57eb74d6f949b07b0082158d18d41e5fff",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.27.3",
+      "source_grc_sha256": "76bca091b313327354f730335d4e07e7c22d27ea601fed50f3d05022d4bbefe6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.27.4",
+      "source_grc_sha256": "29c83c20a05491847e03162475123fd37fc76f6b12a028e2603f90ac2f8e2a95",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.27.5",
+      "source_grc_sha256": "d05d63652a2c64b3334f50a24137b0ec9ceb059de3cd06330853d605ade20573",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.28.1",
+      "source_grc_sha256": "a53507e1406fddadaeffc30af3457ed1a5891a8fee954aa913ba164f73aaede0",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.28.2",
+      "source_grc_sha256": "712dddcdb6dd59d79f213d4c0e4261e909aa7c9aaeb13cd2c3286b2f11e842dd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.28.3",
+      "source_grc_sha256": "a41febe2401194e38212d6ddc055a23fd9e81ed9982b6aa0c65ced11b2776c62",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.28.4",
+      "source_grc_sha256": "bffe71744cf82cba9381f5bd8a85da1b672154bd6e16c667c58840d9c7df0cf0",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.29.1",
+      "source_grc_sha256": "f8766cbf3e0cfb2314c7e9c8cdb7aff31395d3e4989ecbe8419e2036ab02f2dc",
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.29.4",
+      "source_grc_sha256": "16158ad91484907a22f59d50f4654378e0a56f96f6f2157fa670d85f7e7fec8a",
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.30.3",
+      "source_grc_sha256": "1e6f823c16004c727a6f0101847945ddf22abba3df89684172c430c8b014ccc4",
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "7.31.1",
+      "source_grc_sha256": "e7aec96801e48090db772d2771bf7b48d999e7bdf45b76bb6c87c1233d67f5a2",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.31.2",
+      "source_grc_sha256": "3dc1d92bbcf2a4b3b31568546778838900d68e01b5d119f209082123a8805af2",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.31.3",
+      "source_grc_sha256": "0fe1a81386b17af70528c00cf47f9834d656a51890135c3a30cd6b9d347369ba",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.31.4",
+      "source_grc_sha256": "ba917b4e34dc3f60f2a8074e5db6fc1ce733c515f638b049cf58dd84f95913df",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.31.5",
+      "source_grc_sha256": "80f6472e5535b599a64ed98ac7b85b0cd353dd48205eaf0372fae4a391a1f776",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.32.1",
+      "source_grc_sha256": "80e09df708eff702c3af6a3210703ac292a63c5149fb0b9af688f55a497cd62b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.32.2",
+      "source_grc_sha256": "065e13524ec9d6a2af7f32aef616908844b58492271d27543da3982929c84d7b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.1",
+      "source_grc_sha256": "bda652f983c86f9b8de7257ed227ad9c0ad8c52f5e4d02ae01c452861da66107",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.2",
+      "source_grc_sha256": "f42fa35e3a9c62991c3b2f0d0dfcbc18db4336d6b4596d034a86a3c54ecb5ad1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.3",
+      "source_grc_sha256": "64c10050f593efcfe6a767afe359094267f7bf835533dea9b5076a050d885117",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.4",
+      "source_grc_sha256": "0e5c3fe7e0eadbe1f11615d2caa54b0c9b7e3b3f2527c180017a59aa0a3d04a0",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.5",
+      "source_grc_sha256": "88c2e0836bcf7b71b2369049afe9c3b524e92115449c2c47d0595dc2e01224f6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.33.6",
+      "source_grc_sha256": "598c2562abc79a4f37cb3b3f9f010a93e40ed92abb208b55a2118db9db4f5611",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.1",
+      "source_grc_sha256": "f08276c7333e9f47e61828f3a0c68261f2bfc0db04ed1cc9cda84f333ee56bf3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.2",
+      "source_grc_sha256": "176877d35d4de97c2c2c464062fe119f17add9eea0c6fe182273bdbbde23bbd4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.3",
+      "source_grc_sha256": "75483f5c0c405d32be4e9b4f8b4643a77e036a5038497cbf7340b27a85d83029",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.4",
+      "source_grc_sha256": "64498d15aa8389746ba6e281667e5488655fb5a62f173cac920d2c6ff22ae684",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.5",
+      "source_grc_sha256": "43742587e248b279f4e97eaacad261aba3ff34f477c3fb688a8a9b03b5ea3f8d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.6",
+      "source_grc_sha256": "3f90213228f02ad3f87a3c5d87afa102197a7a48bd7aa6df0060cebecfe8fbe4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.7",
+      "source_grc_sha256": "e13aef1c195c45179a2455e379d2fa688e999a147c62f96cb40b9e538ea2d6e1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.34.8",
+      "source_grc_sha256": "e322474027e274c5b421aa310445aa85e192ac8bb0eaca189369120b82395e59",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.35.1",
+      "source_grc_sha256": "70ff942e21b999463865e1ce3fecb6beb100948354a6cb1392501c5153988d69",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.35.2",
+      "source_grc_sha256": "2922de5b7e7c01179e3ea19b16ed8610a360f06f94a99a537709d2bebec586c8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.1",
+      "source_grc_sha256": "08a9e0b243ca77b8834912c3bdaf6e2159f2f86b198f22a9e5dd007d1fc97fbb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.2",
+      "source_grc_sha256": "a77c34417b7b3f0a135ce66c86c3fedd8addc8683d00a27d625790b9d16b6ca5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.3",
+      "source_grc_sha256": "e85542a77857bafbf6bdd015e7dd0d84f324b7d476f56e74d3b3ce202a0a2e7f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.4",
+      "source_grc_sha256": "7416b2fdff387b6d911d35083f8ce4afa99dd1e85be4f3bdf9f73ecce6f7a2eb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.5",
+      "source_grc_sha256": "e28be5360787eb4f3c5905bd63804ba2d6a915336cc74b0b30aec2704b9f8beb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.36.6",
+      "source_grc_sha256": "c1c58645fbbc1ed335e8125f9d5aaffe77728005a40dac2726253a34110e985a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.37.1",
+      "source_grc_sha256": "3872383d1bed8449e349cf497aeffa8774328c151ac979c859c37892bdeca0e9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.37.2",
+      "source_grc_sha256": "9cf8aaaf3ce6e245ebb80af8a097a51c62f4cdc66ae62f6d5bc5ba9325a287e8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.37.3",
+      "source_grc_sha256": "ade4a0ced021dd2a574d7b0f088010bacf1ce54610782e97f11e58c9af00694c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.38.1",
+      "source_grc_sha256": "bcabbd2960685b679cf9a324c5e4b397e51d363e8915cf302000b34238ac7844",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.38.2",
+      "source_grc_sha256": "c6ccc337770b9dd26c821d4276c5a72b87ca8b8dbeaeb1adb3defd21e2d64909",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.38.3",
+      "source_grc_sha256": "a28fcf9d977ba3c11518d5f85cb32fbbef779989ae01782c3b539f2471e5a252",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.39.1",
+      "source_grc_sha256": "d1f1e2d15eb3806178c16ac3dea7837de74ac7a2aac9366ca5c1df32b285893e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.39.2",
+      "source_grc_sha256": "5ca9c4334011fea52738a5799c2e8fe9209a503fc34a371e28ca849bd7850c4d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.40.1",
+      "source_grc_sha256": "965dfc7110765a28d770e033ae2b7518898565698c20450899cfa110f98d51d3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.40.2",
+      "source_grc_sha256": "7ac4913e542a38af118fd42cfb0ec00d4866753706950cc96fd7772b6a943afb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.40.3",
+      "source_grc_sha256": "6b36dba620d2ffb73456ff2503c72c9ae1f88447ed3272a156472a2e3c58dc85",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.40.4",
+      "source_grc_sha256": "7c8826f62353cc2b6aa3dcaa8551e7f92ad12b56c0c09fce23a9bca5775103ef",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.40.5",
+      "source_grc_sha256": "4fc7bcb1d22f5167b2aa29b4a4c7cb04a1767d855cb98c96bca691edece96a0c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.41.1",
+      "source_grc_sha256": "0b1e6c6f9e3f4718669b1fe1e5c707d2a05d4743b0b9762b441adc9cb9763601",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.41.2",
+      "source_grc_sha256": "825f08462e0c891a937b9f0530c5b34c61fc7be1e27ebc1bdcdcaf85e163d2e0",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.41.3",
+      "source_grc_sha256": "ffaff5c65e01ff0d54d498cfdfa7dcba4f8eb2e41194d33234fc0a1d8e9064d1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.41.4",
+      "source_grc_sha256": "6052c2f422c9460083c99928f0fd69a25f8d51081d915ae71cb5f027bf7353b1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.1",
+      "source_grc_sha256": "8d84cfca519ceed771ed5c1bc67f2615b7ebf98e9991ce8b0fb335b94ef8427f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.2",
+      "source_grc_sha256": "7210251e565f03be78c4e01c25f8e09f108c03a9bb92c707feb312e1de6033a4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.3",
+      "source_grc_sha256": "9c98470cd290fb16f153ee2cf050e7b6212b2956b3158118b7305be5f41e3611",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.4",
+      "source_grc_sha256": "67e958af259a4d010e3cf23df976af0da1108892f2ea9b1223eeab4c37a79770",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.5",
+      "source_grc_sha256": "953bd96cfdc2b9ce6166965f6d630089ac6726c6f0ffa021660807936a8a44cf",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "7.42.6",
+      "source_grc_sha256": "d2f49215d405e27450acebcf6d09e333a50a3b68d04b996d0b72e2c66738ea98",
+      "scope": "EDITORIAL_COMPARISON"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "7.24.2",
+      "source_grc_sha256": "57c2cca1075e049b96d72c18a2cb6b85d90537c0d1d342f3fd6e3bd459271cd9",
+      "changes": [
+        {
+          "original": "πολλά εμπορεύματα των εμπόρων και σιτηρά, καθώς και πολλά αντικείμενα των τριηράρχων",
+          "revised": "πολλά αγαθά που ανήκαν στους εμπόρους, σιτηρά, καθώς και πολλά περιουσιακά στοιχεία των τριηράρχων",
+          "note": "χρήματα: περιουσία και αγαθά· ο σῖτος αναφέρεται χωριστά."
+        }
+      ]
+    },
+    {
+      "ref": "7.24.3",
+      "source_grc_sha256": "0d7ec59b44f39f0e6eeee5e2d72492c284632a7e54a92ef193a62ee39d67e10e",
+      "changes": [
+        {
+          "original": "υπήρξε από τα πρώτα και τα σημαντικότερα πλήγματα",
+          "revised": "υπήρξε ένα από τα πρώτα και βαρύτερα πλήγματα",
+          "note": "μέγιστόν τε καὶ ἐν τοῖς πρῶτον: έμφαση στη βαρύτητα και στην πρώιμη θέση του πλήγματος."
+        }
+      ]
+    },
+    {
+      "ref": "7.25.1",
+      "source_grc_sha256": "bb5baff5dad80fdf14481e40c48ca31025b099c06235708370fefa1fb78d6af1",
+      "changes": [
+        {
+          "original": "ότι οι υποθέσεις τους έδιναν ελπίδες",
+          "revised": "ότι η εξέλιξη των υποθέσεών τους ήταν ελπιδοφόρα",
+          "note": "ἐν ἐλπίσιν: ευνοϊκές προσδοκίες."
+        },
+        {
+          "original": "πλοία γεμάτα εφόδια για τους Αθηναίους",
+          "revised": "πλοία φορτωμένα με αγαθά για τους Αθηναίους",
+          "note": "χρημάτων: ευρύτερη έννοια αγαθών και περιουσίας."
+        }
+      ]
+    },
+    {
+      "ref": "7.25.8",
+      "source_grc_sha256": "b5eb2247d42a4c2bd39639ec35bcff87dbf45f4082cb130f7e9859813e45088e",
+      "changes": [
+        {
+          "original": "και χρησιμοποιούσαν συγκρούσεις από απόσταση και κάθε είδους δοκιμές",
+          "revised": "και κατέφευγαν σε αψιμαχίες και κάθε λογής απόπειρες",
+          "note": "ἀκροβολισμοῖς / πείραις: αψιμαχίες και απόπειρες."
+        }
+      ]
+    },
+    {
+      "ref": "7.26.2",
+      "source_grc_sha256": "80d8e32147e768a5450f57fdf872e80daca75d658c4c836f2801358ae55d4695",
+      "changes": [
+        {
+          "original": "όπου βρίσκεται το ιερό του Απόλλωνα",
+          "revised": "όπου βρισκόταν το ιερό του Απόλλωνα την εποχή του συγγραφέα",
+          "note": "ἐστι: χρονική οπτική του αφηγητή."
+        }
+      ]
+    },
+    {
+      "ref": "7.27.3",
+      "source_grc_sha256": "76bca091b313327354f730335d4e07e7c22d27ea601fed50f3d05022d4bbefe6",
+      "changes": [
+        {
+          "original": "κατόπιν κατείχε τη χώρα με φρουρές από τις πόλεις που έφταναν διαδοχικά",
+          "revised": "κατόπιν χρησίμευε ως μόνιμη βάση κατοχής της χώρας, με φρουρές που έρχονταν εκ περιτροπής από τις πόλεις",
+          "note": "ἐπῳκεῖτο / κατὰ διαδοχὴν χρόνου: διαρκής εγκατάσταση και εναλλαγή φρουρών."
+        }
+      ]
+    },
+    {
+      "ref": "7.27.4",
+      "source_grc_sha256": "29c83c20a05491847e03162475123fd37fc76f6b12a028e2603f90ac2f8e2a95",
+      "changes": [
+        {
+          "original": "ο οποίος δεν αντιμετώπιζε τον πόλεμο σαν πάρεργο",
+          "revised": "ο οποίος αφοσιωνόταν στη διεξαγωγή του πολέμου και δεν τον αντιμετώπιζε ως δευτερεύουσα ασχολία",
+          "note": "οὐκ ἐκ παρέργου: όχι ως δευτερεύουσα ασχολία."
+        }
+      ]
+    },
+    {
+      "ref": "7.28.1",
+      "source_grc_sha256": "a53507e1406fddadaeffc30af3457ed1a5891a8fee954aa913ba164f73aaede0",
+      "changes": [
+        {
+          "original": "Η πόλη είχε ανάγκη να εισάγει εξίσου όλα τα αγαθά",
+          "revised": "Η πόλη είχε πλέον ανάγκη να εισάγει κάθε είδους αγαθά",
+          "note": "τῶν πάντων ... ἐπακτῶν: γενικευμένη εξάρτηση από εισαγόμενα αγαθά."
+        }
+      ]
+    },
+    {
+      "ref": "7.28.3",
+      "source_grc_sha256": "a41febe2401194e38212d6ddc055a23fd9e81ed9982b6aa0c65ced11b2776c62",
+      "changes": [
+        {
+          "original": "είχαν φτάσει σε τέτοια ανταγωνιστική επιμονή",
+          "revised": "είχαν φτάσει σε τέτοια επίμονη προσήλωση στην επικράτηση",
+          "note": "φιλονικία: επιμονή στην επιδίωξη της νίκης."
+        }
+      ]
+    },
+    {
+      "ref": "7.28.4",
+      "source_grc_sha256": "bffe71744cf82cba9381f5bd8a85da1b672154bd6e16c667c58840d9c7df0cf0",
+      "changes": [
+        {
+          "original": "εισφορά ενός εικοστού στα εμπορεύματα που μεταφέρονταν διά θαλάσσης",
+          "revised": "τέλος ενός εικοστού (5%) επί του θαλάσσιου εμπορίου",
+          "note": "εἰκοστή: φορολογικός όρος· η αριθμητική επεξήγηση δηλώνεται παρενθετικά."
+        }
+      ]
+    },
+    {
+      "ref": "7.31.3",
+      "source_grc_sha256": "0fe1a81386b17af70528c00cf47f9834d656a51890135c3a30cd6b9d347369ba",
+      "changes": [
+        {
+          "original": "Του ανήγγειλε τα υπόλοιπα",
+          "revised": "Τον ενημέρωσε για τις λοιπές εξελίξεις",
+          "note": "τά τε ἄλλα: οι υπόλοιπες ειδήσεις."
+        }
+      ]
+    },
+    {
+      "ref": "7.31.4",
+      "source_grc_sha256": "ba917b4e34dc3f60f2a8074e5db6fc1ce733c515f638b049cf58dd84f95913df",
+      "changes": [
+        {
+          "original": "ούτε σταματούσαν τον πόλεμο ούτε απέφευγαν πλέον τη ναυμαχία, αλλά επρόκειτο να ναυμαχήσουν",
+          "revised": "δεν έπαυαν τις εχθροπραξίες και ετοιμάζονταν να ναυμαχήσουν",
+          "note": "οὔτε καταλύουσι ... ναυμαχεῖν τε μέλλουσιν: δύο σκέλη, όχι τρία."
+        }
+      ]
+    },
+    {
+      "ref": "7.31.5",
+      "source_grc_sha256": "80f6472e5535b599a64ed98ac7b85b0cd353dd48205eaf0372fae4a391a1f776",
+      "changes": [
+        {
+          "original": "κατάρτιζε καταλόγους οπλιτών",
+          "revised": "στρατολογούσε οπλίτες",
+          "note": "καταλεγόμενος: κατάταξη μέσω καταλόγων."
+        }
+      ]
+    },
+    {
+      "ref": "7.33.4",
+      "source_grc_sha256": "0e5c3fe7e0eadbe1f11615d2caa54b0c9b7e3b3f2527c180017a59aa0a3d04a0",
+      "changes": [
+        {
+          "original": "τον τοπικό ηγεμόνα",
+          "revised": "τον τοπικό δυνάστη",
+          "note": "δυνάστης: διατήρηση του όρου της προσωπικής εξουσίας χωρίς αναχρονιστική αξιολόγηση."
+        }
+      ]
+    },
+    {
+      "ref": "7.33.5",
+      "source_grc_sha256": "88c2e0836bcf7b71b2369049afe9c3b524e92115449c2c47d0595dc2e01224f6",
+      "changes": [
+        {
+          "original": "και, αφού τα παρέλαβαν",
+          "revised": "και, αφού παρέλαβαν αυτές τις ενισχύσεις",
+          "note": "ταῦτα: αναφορά στο σύνολο της βοήθειας, ανθρώπους και πλοία."
+        }
+      ]
+    },
+    {
+      "ref": "7.33.6",
+      "source_grc_sha256": "598c2562abc79a4f37cb3b3f9f010a93e40ed92abb208b55a2118db9db4f5611",
+      "changes": [
+        {
+          "original": "εφόσον βρίσκονταν σε τέτοια κατάσταση",
+          "revised": "δεδομένης της νέας πολιτικής κατάστασης στην πόλη τους",
+          "note": "ἐν τούτῳ τύχης: συμφραζόμενη αναφορά στην προηγούμενη πολιτική μεταβολή."
+        }
+      ]
+    },
+    {
+      "ref": "7.34.6",
+      "source_grc_sha256": "3f90213228f02ad3f87a3c5d87afa102197a7a48bd7aa6df0060cebecfe8fbe4",
+      "changes": [
+        {
+          "original": "Ναυμάχησαν λοιπόν με ισοδύναμες επιτυχίες",
+          "revised": "Η ναυμαχία είχε λοιπόν αμφίρροπη έκβαση",
+          "note": "ἀντίπαλα: ισορροπία αποτελέσματος."
+        }
+      ]
+    },
+    {
+      "ref": "7.34.7",
+      "source_grc_sha256": "e13aef1c195c45179a2455e379d2fa688e999a147c62f96cb40b9e538ea2d6e1",
+      "changes": [
+        {
+          "original": "οι Κορίνθιοι νόμιζαν ότι επικρατούσαν εφόσον δεν είχαν ηττηθεί κατά πολύ, και οι Αθηναίοι νόμιζαν ότι είχαν ηττηθεί επειδή δεν είχαν νικήσει κατά πολύ",
+          "revised": "οι Κορίνθιοι θεωρούσαν νίκη το ότι δεν είχαν ηττηθεί κατά κράτος, ενώ οι Αθηναίοι θεωρούσαν ήττα το ότι δεν είχαν νικήσει κατά κράτος",
+          "note": "Διατηρείται η συμμετρική αντίθεση των διαφορετικών κριτηρίων νίκης."
+        }
+      ]
+    },
+    {
+      "ref": "7.37.1",
+      "source_grc_sha256": "3872383d1bed8449e349cf497aeffa8774328c151ac979c859c37892bdeca0e9",
+      "changes": [
+        {
+          "original": "Έχοντας επινοήσει αυτά σύμφωνα με τη δική τους πείρα και δύναμη",
+          "revised": "Έχοντας καταστρώσει αυτά τα σχέδια ανάλογα με τις γνώσεις και τις δυνατότητές τους",
+          "note": "ἐπιστήμη / δύναμις: γνώσεις και διαθέσιμες δυνατότητες."
+        }
+      ]
+    },
+    {
+      "ref": "7.38.1",
+      "source_grc_sha256": "bcabbd2960685b679cf9a324c5e4b397e51d363e8915cf302000b34238ac7844",
+      "changes": [
+        {
+          "original": "κάποιο αξιόλογο πλεονέκτημα",
+          "revised": "κάποιο αποτέλεσμα άξιο λόγου",
+          "note": "ἄξιόν τι λόγου: αξιοσημείωτο αποτέλεσμα."
+        }
+      ]
+    },
+    {
+      "ref": "7.39.2",
+      "source_grc_sha256": "5ca9c4334011fea52738a5799c2e8fe9209a503fc34a371e28ca849bd7850c4d",
+      "changes": [
+        {
+          "original": "την αγορά των τροφίμων",
+          "revised": "την αγορά των πωλούμενων ειδών διατροφής",
+          "note": "ἀγορά: οργανωμένος τόπος πώλησης των αγαθών."
+        }
+      ]
+    },
+    {
+      "ref": "7.40.4",
+      "source_grc_sha256": "7c8826f62353cc2b6aa3dcaa8551e7f92ad12b56c0c09fce23a9bca5775103ef",
+      "changes": [
+        {
+          "original": "να καταβληθούν από μόνοι τους εξαιτίας της κόπωσης",
+          "revised": "να βρεθούν εξαντλημένοι εξαιτίας της δικής τους καθυστέρησης",
+          "note": "ὑπὸ σφῶν αὐτῶν διαμέλλοντας: αιτιώδης σχέση καθυστέρησης και κόπωσης."
+        }
+      ]
+    },
+    {
+      "ref": "7.41.4",
+      "source_grc_sha256": "6052c2f422c9460083c99928f0fd69a25f8d51081d915ae71cb5f027bf7353b1",
+      "changes": [
+        {
+          "original": "άλλους άνδρες συνέλαβαν ζωντανούς και άλλους σκότωσαν",
+          "revised": "τους περισσότερους άνδρες συνέλαβαν ζωντανούς και τους υπόλοιπους σκότωσαν",
+          "note": "τοὺς μὲν πολλούς / τοὺς δέ: αποκατάσταση του ποσοτικού προσδιορισμού χωρίς προσθήκη αριθμών."
+        }
+      ]
+    },
+    {
+      "ref": "7.42.2",
+      "source_grc_sha256": "7210251e565f03be78c4e01c25f8e09f108c03a9bb92c707feb312e1de6033a4",
+      "changes": [
+        {
+          "original": "μήπως δεν θα υπήρχε τέλος στην προσπάθειά τους να απαλλαγούν από τον κίνδυνο",
+          "revised": "στη σκέψη ότι ίσως δεν θα τελείωνε ποτέ ο κίνδυνος που αντιμετώπιζαν",
+          "note": "πέρας μηδὲν ... τοῦ ἀπαλλαγῆναι: φόβος ατέρμονης απειλής."
+        },
+        {
+          "original": "Στον προηγούμενο αθηναϊκό στρατό, αντίθετα, είχε γεννηθεί κάποιο θάρρος ύστερα από τις συμφορές.",
+          "revised": "Στο αρχικό αθηναϊκό στράτευμα, αντίθετα, είχε αναπτερωθεί κάπως το ηθικό μέσα στις συμφορές του.",
+          "note": "ὡς ἐκ κακῶν ῥώμη τις: μερική ανάκαμψη του ηθικού."
+        }
+      ]
+    },
+    {
+      "ref": "7.42.5",
+      "source_grc_sha256": "953bd96cfdc2b9ce6166965f6d630089ac6726c6f0ffa021660807936a8a44cf",
+      "changes": [
+        {
+          "original": "βιαζόταν να επιχειρήσει τη δοκιμή",
+          "revised": "επιδίωκε να προχωρήσει στην απόπειρα χωρίς χρονοτριβή",
+          "note": "ἠπείγετο ... τῇ πείρᾳ: επείγουσα δοκιμή."
+        },
+        {
+          "original": "και δεν θα εξαντλούσε άσκοπα τους Αθηναίους που συμμετείχαν στην εκστρατεία και ολόκληρη την πόλη",
+          "revised": "και δεν θα άφηνε να καταπονούνται μάταια ούτε οι Αθηναίοι της εκστρατείας ούτε ολόκληρη η πόλη",
+          "note": "οὐ τρίψεσθαι ἄλλως: αποφυγή μάταιης φθοράς."
+        }
+      ]
+    }
+  ],
+  "excluded_partial_refs_in_range": [
+    "7.29.2",
+    "7.29.3",
+    "7.29.5",
+    "7.30.1",
+    "7.30.2"
+  ],
+  "remaining_limited_refs": [
+    "7.29.1",
+    "7.29.4",
+    "7.30.3"
+  ],
+  "critical_notes": [
+    {
+      "ref": "7.25.6",
+      "decision": "The source's historical ship-capacity expression requires specialist verification of the implied unit; retain existing wording provisionally."
+    },
+    {
+      "ref": "7.28.2",
+      "decision": "Source marks a textual difficulty with daggers; do not silently certify the conjectural reading."
+    },
+    {
+      "ref": "7.28.4",
+      "decision": "The twentieth is 5%; translate as maritime trade duty, preserving distinction from tribute."
+    }
+  ],
+  "notes": [
+    "Greek-only workstream. English files untouched.",
+    "P211 existing text examined and compared against the displayed Ancient Greek at Mouseia, lines 169–314; inherited canonical fingerprints not independently recalculated.",
+    "Three existing passages on Mycalessus retained with limited editorial review, five abridged passages in this range excluded. No new operational descriptions. Review ledger totals are not independent certification of prior work.",
+    "Book VII 163/363 indexed traversal; 160/363 detailed as recorded here. Production corpus verification pending."
+  ]
+}
