@@ -1,0 +1,54 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN026-C",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct translation of the single omitted section from the pinned Perseus Greek XML, aligned to P189. Hash inherited, not independently recomputed; second reading pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P189.json",
+      "git_blob": "f665151314010a2c0d2c879b2e5f80716040645d"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN026-B-thucydides-book-III.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 1,
+    "cumulative_draft_sections": 262,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.47.5",
+      "note": "Gap found by checking all draft section IDs against the pinned Greek XML. Preserve Diodotus' distinction between justice and expediency."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.47.5",
+      "label": "Ενότητα 3.47.5",
+      "source_grc_sha256": "b8b698e2ffc6d73104b3ffaceb32029f2ea22b93060a32a1c1d4455ba330004e",
+      "modern_greek_source_pass": 189,
+      "english": "And I consider it far more advantageous for maintaining our empire that we should willingly suffer injustice than that we should justly destroy those whom we ought not to destroy. Cleon's claim that justice and expediency in punishment are one and the same is found in this instance to be incapable of fulfilment: the two cannot be realised together.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
