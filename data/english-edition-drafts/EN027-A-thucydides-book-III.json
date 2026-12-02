@@ -1,0 +1,398 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN027-A",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "New English translation directly from pinned Perseus Greek XML, aligned to Modern Greek P190/P191 metadata. Source hashes inherited, not independently recomputed. Second editorial reading and runtime integration pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P190.json",
+      "git_blob": "43134f8f89cd4cef23f8509aa390162a2394029e"
+    },
+    {
+      "path": "data/translation-deltas/P191.json",
+      "git_blob": "20cf29364607429a46f57be1ffc3bb00dbbd6f32"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN026-C-thucydides-book-III-gap-repair.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 37,
+    "cumulative_draft_sections": 299,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.64.1–5",
+      "note": "Maintain the Theban speakers' polemical contrast between Medism and adherence to Athens."
+    },
+    {
+      "ref": "3.65.3",
+      "note": "Review the difficult contrast between political judgement and the persons of citizens."
+    },
+    {
+      "ref": "3.67.3",
+      "note": "Recheck syntax of ἡλικία and relative antecedents."
+    },
+    {
+      "ref": "3.68.1",
+      "note": "Distinguish Spartan judges' stated justification from narrator's explanation at 3.68.4."
+    },
+    {
+      "ref": "3.70.1",
+      "note": "Preserve nominal guarantee of 800 talents and proxenoi; no modern currency equivalents."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.64.1",
+      "label": "Ενότητα 3.64.1",
+      "source_grc_sha256": "a1b66650d9ccdf591ed5a592252ec8ac7044714d274689c133dfa9a36747a3d3",
+      "modern_greek_source_pass": 190,
+      "english": "You have also made it clear that, even on that occasion, you alone refrained from taking the Persian side not for the sake of the Greeks but because the Athenians did so too, since you wished to act in concert with the latter and in opposition to the former.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.64.2",
+      "label": "Ενότητα 3.64.2",
+      "source_grc_sha256": "c0b4d0913f1262de8bab0694cb18ac9c0c424f1b3e2148b0d336256fe7494ad1",
+      "modern_greek_source_pass": 190,
+      "english": "And now you claim the benefit of the very deeds in which you distinguished yourselves for the sake of others. That is unreasonable. Since you chose the Athenians, share their struggle, and do not invoke the sworn alliance of that time as though it ought to save you now.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.64.3",
+      "label": "Ενότητα 3.64.3",
+      "source_grc_sha256": "d34c8d14e6aa622df72584206182696c4d3077a595498111e54714a912cec373",
+      "modern_greek_source_pass": 190,
+      "english": "For you abandoned and violated that alliance, helping to enslave the Aeginetans and some of the other parties to it rather than preventing their enslavement. You did so willingly, under the same laws as you retain to this day, and without anyone compelling you as we were compelled. Nor did you accept our last invitation, before the wall was built around you, to remain neutral and assist neither side.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.64.4",
+      "label": "Ενότητα 3.64.4",
+      "source_grc_sha256": "2b0c8999452e57db37a5df006b6bb73e13a8617845cff8c6ebb80d8389189925",
+      "modern_greek_source_pass": 190,
+      "english": "Who, then, could more deservedly be hated by all the Greeks than you, who made their misfortune the occasion for displaying your supposed excellence? The worthy conduct which you once exhibited, as you claim, you have now shown to be foreign to you; what your nature has always desired has been exposed for what it really is, for you joined the Athenians as they pursued an unjust course.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.64.5",
+      "label": "Ενότητα 3.64.5",
+      "source_grc_sha256": "367b70f4e8b126d56b8bf375b1e0c912ed7fe04888255090ff7d03f2003de1dc",
+      "modern_greek_source_pass": 190,
+      "english": "Such, then, is our account of our involuntary adherence to Persia and your voluntary adherence to Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.65.1",
+      "label": "Ενότητα 3.65.1",
+      "source_grc_sha256": "29fc268496ceaf60f9bacc721756c63edefac9de9675b13577fd0163da7cf3c9",
+      "modern_greek_source_pass": 190,
+      "english": "As for the most recent wrongs which you claim to have suffered, alleging that we unlawfully came against your city during a truce and a sacred period of the month, we do not consider ourselves more at fault than you in this matter either.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.65.2",
+      "label": "Ενότητα 3.65.2",
+      "source_grc_sha256": "402fde659720d45225ded19ea23ca62f4a3c6cfd024cc22fdd14ce8899562547",
+      "modern_greek_source_pass": 190,
+      "english": "If we had come of our own accord, fought against the city and ravaged the land as enemies, we would be in the wrong. But if men of your own community, foremost in wealth and birth, wishing to put an end to your foreign alliance and restore you to the common ancestral institutions of all the Boeotians, invited us of their own free will, what wrong have we committed? It is those who lead, rather than those who follow, who violate the law.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.65.3",
+      "label": "Ενότητα 3.65.3",
+      "source_grc_sha256": "3c1f4dfdd840e6d85ab8b5f158dbe4ab0b5ac467274ae73da4729b21fcbbb7b1",
+      "modern_greek_source_pass": 190,
+      "english": "But in our judgement neither they nor we were guilty. Being citizens like yourselves and risking more than you, they opened their own walls and admitted us to their own city as friends, not enemies. They wished to prevent the worse among you from gaining further ascendancy and to secure for the better men what they deserved, correcting your political judgement without alienating the persons of your citizens, but bringing the city into closer association with its kindred, making you enemies of no one and equally at peace with all.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.66.1",
+      "label": "Ενότητα 3.66.1",
+      "source_grc_sha256": "769714d2bf9a473eb6fa3e73e47c256685cb5b0af02cd43af3101d91d00015cf",
+      "modern_greek_source_pass": 190,
+      "english": "Here is proof that we were not acting as enemies: we wronged no one, and proclaimed that anyone willing to live under the ancestral institutions of all the Boeotians should come over to us.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.66.2",
+      "label": "Ενότητα 3.66.2",
+      "source_grc_sha256": "226043bce65eb7439cad4fa308b2e0d78d189beae869a55aab96d4fb34e1f65c",
+      "modern_greek_source_pass": 190,
+      "english": "You gladly came over, reached an agreement with us and at first remained quiet. Later, perceiving how few we were, even if you thought we had acted somewhat unfairly by entering without the consent of your people, you did not respond in kind by refraining from violent action and persuading us by words to withdraw. Instead, you attacked us in violation of the agreement. We do not grieve in the same way for those whom you killed in the fighting, for they suffered under a recognised custom of war; but how can it not have been a terrible deed to kill unlawfully those whom you captured alive as they held out their hands and whom you afterwards promised us not to kill?",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.66.3",
+      "label": "Ενότητα 3.66.3",
+      "source_grc_sha256": "06f60a44aab80ada7c41c18a224f2d1dbdccbd2f0c8546358e9adccd0879361f",
+      "modern_greek_source_pass": 190,
+      "english": "Although in a short time you committed three wrongs—the breach of your agreement, the subsequent killing of the men, and the false promise made to us not to kill them if we did no harm to your property in the countryside—you nevertheless assert that we broke the law and claim that you should pay no penalty in return. Not so, if these judges decide rightly: you will be punished for all of them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.1",
+      "label": "Ενότητα 3.67.1",
+      "source_grc_sha256": "b5adc20ee90ea051921d79ee46d0994f4136621db86245b75c1f3bd229bc296f",
+      "modern_greek_source_pass": 190,
+      "english": "Lacedaemonians, we have gone through these matters in detail for your sake and our own, so that you may know that your condemnation of these men is just, and we may obtain redress with still greater sanction of divine law.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.2",
+      "label": "Ενότητα 3.67.2",
+      "source_grc_sha256": "0923e6c9fdc8678f9b2845e025eede45624fea6563e725be6fb9f6da804c1fa7",
+      "modern_greek_source_pass": 190,
+      "english": "Do not relent on hearing of ancient merits, if indeed there were any. Such merits ought to assist those who suffer injustice, but to bring a double penalty upon those who act disgracefully, because their wrongdoing is inconsistent with their character. Nor should these men benefit from lamentation and pity when they invoke your fathers' tombs and their own abandonment.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.3",
+      "label": "Ενότητα 3.67.3",
+      "source_grc_sha256": "accdeb840b76ff13bda96d0b53ea4295a46d2756cc221f9b34976f89856a5913",
+      "modern_greek_source_pass": 190,
+      "english": "For we in turn point to the far more terrible fate of the men of our generation whom these people destroyed. Some of their fathers died at Coronea while bringing Boeotia over to your side; the old men left behind and the households now bereft make a far more just appeal to you to punish these men.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.4",
+      "label": "Ενότητα 3.67.4",
+      "source_grc_sha256": "e28fe5ce66cb00858b8f408a7ef63d067d66b7aabe7a1eb8dee4f8109514f39a",
+      "modern_greek_source_pass": 190,
+      "english": "It is those who suffer an undeserved fate who are more worthy of human pity; those who suffer justly, like these men, are on the contrary objects of rejoicing.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.5",
+      "label": "Ενότητα 3.67.5",
+      "source_grc_sha256": "5957a19058add078de96329dbb1577fdd2327b8da809c2e9bda8ef39f3a3585b",
+      "modern_greek_source_pass": 190,
+      "english": "They are now abandoned through their own fault, since they willingly rejected the better allies. They violated the law without first suffering wrong at our hands, judging by hatred rather than justice; and even now the punishment they receive is not an equivalent retaliation. For they will suffer in accordance with law, having surrendered themselves for trial under an agreement, not having held out their hands in battle as they claim.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.6",
+      "label": "Ενότητα 3.67.6",
+      "source_grc_sha256": "432ea39d65e713d2058743601b11d276f7035b0043c4cc8a56db257be1126954",
+      "modern_greek_source_pass": 190,
+      "english": "Defend, therefore, Lacedaemonians, the law of the Greeks which these men have violated, and repay us, who have suffered unlawful treatment, with a just return for our zeal. Do not let their speeches displace us in your favour; rather, set the Greeks an example by making deeds, not words, the subject of trials. When deeds are good, a brief statement suffices; when they are wrong, speeches adorned with fine phrases become a screen for them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.67.7",
+      "label": "Ενότητα 3.67.7",
+      "source_grc_sha256": "4dbd7e1bdfec090aa254a35867c4bee475a3e2466b46c4b64b0fd3de8cc37a87",
+      "modern_greek_source_pass": 190,
+      "english": "If you who hold the leadership, as you do now, decide cases for all by considering the essential facts, men will be less inclined to seek fair words for unjust deeds.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.68.1",
+      "label": "Ενότητα 3.68.1",
+      "source_grc_sha256": "8c8165efd806559f8416ebdff536fc8b7bac8ae527b617c71ae32fff865f1197",
+      "modern_greek_source_pass": 190,
+      "english": "Such were the words of the Thebans. The Lacedaemonian judges considered their question a proper one: whether the Plataeans had rendered them any service during the war. They claimed that previously they had called upon the Plataeans to remain neutral under the ancient treaty of Pausanias concluded after the Persian War, and that later, before the siege wall was built, the Plataeans had rejected their proposal to remain neutral on those terms. They therefore regarded themselves as having suffered injury at the hands of men who had broken the treaty despite their own just intentions. Bringing each prisoner forward separately, they again asked the same question, whether he had done any service to the Lacedaemonians and their allies in the war. Whenever a man answered in the negative, they led him away and put him to death, making no exception.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.68.2",
+      "label": "Ενότητα 3.68.2",
+      "source_grc_sha256": "62df7f2398677b6d5214ac691aa970d1bb91e55a5969add81d4f13617a6b48e4",
+      "modern_greek_source_pass": 190,
+      "english": "They put to death no fewer than two hundred Plataeans and twenty-five Athenians who had shared the siege with them; the women were sold into slavery.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.68.3",
+      "label": "Ενότητα 3.68.3",
+      "source_grc_sha256": "20399c8cea59d233673cf7fca1ba7ded841b1ab6cfb93a644c22fe011fb60d21",
+      "modern_greek_source_pass": 190,
+      "english": "For about a year the Thebans allowed Megarians who had been driven into exile by civil strife, and such surviving Plataeans as supported their cause, to inhabit the city. Later they demolished it entirely to its foundations and built beside the sanctuary of Hera a lodging house two hundred feet square, with rooms arranged around it on both the ground and upper floors. They used the roofs and doors of the Plataean houses, and from the other furnishings found within the walls, including bronze and iron, they made couches which they dedicated to Hera. They also built her a stone temple a hundred feet long. They confiscated the land as public property and leased it out for ten years, and Thebans occupied it.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.68.4",
+      "label": "Ενότητα 3.68.4",
+      "source_grc_sha256": "bbf99f2cfb7896599b2f76d2c6270bb883634eaf7915320e1adf4bddada89f5d",
+      "modern_greek_source_pass": 190,
+      "english": "Almost the whole course adopted by the Lacedaemonians against the Plataeans was dictated by consideration for the Thebans, whom they thought useful in the war which had only recently begun.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.68.5",
+      "label": "Ενότητα 3.68.5",
+      "source_grc_sha256": "72933ec35b5214574425e33ba66c1902eb325c16720e1b251b4697af44627bf9",
+      "modern_greek_source_pass": 190,
+      "english": "Such was the end of affairs at Plataea, in the ninety-third year after the Plataeans had become allies of Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.69.1",
+      "label": "Ενότητα 3.69.1",
+      "source_grc_sha256": "45f7e0a04f6dac1737638fdb034f76379a4e560c30f56a8aa75ba5c49c2869c9",
+      "modern_greek_source_pass": 190,
+      "english": "The forty Peloponnesian ships which had come to assist the Lesbians, after being pursued across the open sea by the Athenians and encountering a storm off Crete, were driven in scattered groups from that island towards the Peloponnese. At Cyllene they found thirteen triremes of the Leucadians and Ambraciots, and Brasidas son of Tellis, who had arrived to advise Alcidas.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.69.2",
+      "label": "Ενότητα 3.69.2",
+      "source_grc_sha256": "fba0f2237cafb5aea0d94223ab9a32675c60de99d3d2366d89aa4cfe7afbbaef",
+      "modern_greek_source_pass": 190,
+      "english": "Having failed to relieve Lesbos, the Lacedaemonians wished to enlarge their fleet and sail to Corcyra, which was in the midst of civil strife. Since the Athenians had only twelve ships in the region of Naupactus, they hoped to arrive before a larger naval force came from Athens to assist them. Brasidas and Alcidas made preparations accordingly.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.1",
+      "label": "Ενότητα 3.70.1",
+      "source_grc_sha256": "64756269a4770c32505bf6eb35d30bbdc8e3851002362ec06c5e12da27d75c70",
+      "modern_greek_source_pass": 191,
+      "english": "For the Corcyraeans were engaged in civil strife after the prisoners taken in the naval battles off Epidamnus returned home, having been released by the Corinthians. Ostensibly they had been released on a guarantee of eight hundred talents given by their proxenoi, but in reality they had been persuaded to bring Corcyra over to the Corinthian side. They approached the citizens individually in an effort to detach the city from Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.2",
+      "label": "Ενότητα 3.70.2",
+      "source_grc_sha256": "a0989abf918dc78592658a4535033e059888e7d29984ee8fece1e43b8c85489f",
+      "modern_greek_source_pass": 191,
+      "english": "When an Athenian and a Corinthian ship arrived carrying envoys, and negotiations had taken place, the Corcyraeans voted to remain allies of the Athenians under the existing agreement, but to be friends of the Peloponnesians as before.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.3",
+      "label": "Ενότητα 3.70.3",
+      "source_grc_sha256": "d6436fc7f4f5d892b0b539891f4f8a022d006d0a25245cded40d7509a7298d41",
+      "modern_greek_source_pass": 191,
+      "english": "There was a man named Peithias, who voluntarily served as proxenus of the Athenians and was the leader of the popular party. These men brought him to trial, alleging that he was enslaving Corcyra to Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.4",
+      "label": "Ενότητα 3.70.4",
+      "source_grc_sha256": "79768d49f669cc470bb44ad95b9e1ee3b1a8ac2f41070dcc6c822f2a4e7992b2",
+      "modern_greek_source_pass": 191,
+      "english": "After securing his acquittal, he in turn prosecuted the five richest of them, alleging that they had cut vine stakes from the sacred precincts of Zeus and Alcinous. The prescribed fine was one stater for each stake.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.5",
+      "label": "Ενότητα 3.70.5",
+      "source_grc_sha256": "c0de0325b5c56f2956a90f70c7df278cc2754b3e917be2c9d23c99de3518c1e3",
+      "modern_greek_source_pass": 191,
+      "english": "When they were convicted, the magnitude of the fine led them to sit as suppliants in the sanctuaries, asking permission to pay by instalments. Peithias, who also happened to be a member of the council, persuaded the authorities to enforce the law.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.70.6",
+      "label": "Ενότητα 3.70.6",
+      "source_grc_sha256": "f037e36299915e6507740182d074c6f2c9b19e3d27fcfe3fd6951e598ef2fdb7",
+      "modern_greek_source_pass": 191,
+      "english": "Finding themselves barred by the law from obtaining relief, and learning at the same time that Peithias intended, while still a member of the council, to persuade the people to recognise the same friends and enemies as Athens, they conspired together. They suddenly entered the council chamber carrying daggers and killed Peithias and some sixty other councillors and private citizens. A few men who shared Peithias' views took refuge aboard the Athenian trireme, which was still present.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.71.1",
+      "label": "Ενότητα 3.71.1",
+      "source_grc_sha256": "368c032ee5ec3c49ebe44f455a33161c2ea736c96bc6ebb222a51b7da8897fa9",
+      "modern_greek_source_pass": 191,
+      "english": "After doing this, they summoned the Corcyraeans and declared that these measures were for the best and offered the surest means of avoiding subjection to Athens. In future, they said, neither side should be admitted except on peaceful terms with a single ship, and a larger force should be regarded as hostile. Having said this, they compelled the assembly to ratify their proposal.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.71.2",
+      "label": "Ενότητα 3.71.2",
+      "source_grc_sha256": "901be7f9d71716ce2a320c6211d41cb3bc6bec24bcd6fe8c41451ba1c6244638",
+      "modern_greek_source_pass": 191,
+      "english": "They also immediately sent envoys to Athens to explain that what had been done was expedient and to persuade the refugees there to take no action prejudicial to them, so that no reversal of their policy might occur.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.72.1",
+      "label": "Ενότητα 3.72.1",
+      "source_grc_sha256": "1cd320450d4a28505185d4f5c05b947ce39e9e4b587b48bb9d3dac38001847e2",
+      "modern_greek_source_pass": 191,
+      "english": "When the envoys arrived, the Athenians arrested them as revolutionaries, together with those whom they had persuaded, and detained them on Aegina.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.72.2",
+      "label": "Ενότητα 3.72.2",
+      "source_grc_sha256": "326bab965ffa476f032e2a88f4309220b4610bc4c0b6a59b2b689200598230ba",
+      "modern_greek_source_pass": 191,
+      "english": "Meanwhile, at Corcyra, after a Corinthian trireme and Lacedaemonian envoys had arrived, the men in control of affairs attacked the popular party and defeated it in battle.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.72.3",
+      "label": "Ενότητα 3.72.3",
+      "source_grc_sha256": "3f8c3faff7d00576f104f2b416dfa78eff6399f26e40bbca2fe583dfaf157da3",
+      "modern_greek_source_pass": 191,
+      "english": "When night came, the people took refuge on the acropolis and the heights of the city, where they assembled and established themselves; they also held the Hyllaic harbour. Their opponents occupied the marketplace, where most of them lived, and the adjoining harbour facing the mainland.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.73.1",
+      "label": "Ενότητα 3.73.1",
+      "source_grc_sha256": "ad93719c3b0737925b828ed3fd21aaedef0f84e9c7b1f1d72f7741bbcb5dbc66",
+      "modern_greek_source_pass": 191,
+      "english": "On the following day there was a little skirmishing, and both parties sent messengers around the countryside, appealing to the slaves and promising them freedom. The greater part of the slaves joined the popular party as allies, while the other side received eight hundred auxiliaries from the mainland.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
