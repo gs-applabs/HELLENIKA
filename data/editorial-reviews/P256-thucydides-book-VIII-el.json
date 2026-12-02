@@ -1,0 +1,660 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 256,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "APPLIED_TO_CANONICAL_INDEX_FULL_REVIEW_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-8",
+  "source_lines": "23–149",
+  "first_ref": "8.1.1",
+  "last_ref": "8.23.6",
+  "next_review_ref": "8.24.1",
+  "inspected_sections": 70,
+  "detailed_review_sections": 69,
+  "limited_sections": 1,
+  "changed_sections": 23,
+  "cumulative_book_VIII_traversal_sections": 70,
+  "canonical_book_VIII_target": 398,
+  "indexed_book_VIII_target": 397,
+  "base_delta": {
+    "pass": 215,
+    "git_blob": "5f125fe32b3f41934d3ddbb1056d4fca1765b701"
+  },
+  "applied_delta_blob": "ea5318e2996e898db17c554224d197b073766de7",
+  "reviewed_refs": [
+    {
+      "ref": "8.1.1",
+      "source_grc_sha256": "5b3e33db6566edd2bc05673fa0179d1403fd34ecec00cd3e90d48133f238c01c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.1.2",
+      "source_grc_sha256": "22532420e0fbe60ceb5934582fd388093c8836d5226dcc2f0d5b4a1e30e518bd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.1.3",
+      "source_grc_sha256": "e90ab3a96e5cdf6da47a55b76a4a20a5e22a68f02c4cb256d21da9cf017741dd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.1.4",
+      "source_grc_sha256": "bebfa071564d4dd5b9e0832229ccdcf5c54dc3ec96a42986af40cb7f6e87afd3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.2.1",
+      "source_grc_sha256": "6996fa25add1316003c40df4e7fff656b2839de5585c2a0768cf89de56473d2a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.2.2",
+      "source_grc_sha256": "81a8acee81f88f6e6eb2cf91e34d356fa52f89dff9502bd780382f1fac98bf34",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.2.3",
+      "source_grc_sha256": "6e5596178a037d1a65535407df3c59553a32202366cf1f2f902d8adea329626a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.2.4",
+      "source_grc_sha256": "89d7b5a9855eb0571b271a0520642fc54a162aad6b8d7a641a4871207d341565",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.3.1",
+      "source_grc_sha256": "9d1f6a5b0bee389f79944c0ec08a7b2997e562e19fa7509871c58592430bf910",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.3.2",
+      "source_grc_sha256": "60edaf492c88a044f63cc2b2603d547112fa45116f767dcbde206e66514b3560",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.4.1",
+      "source_grc_sha256": "403d5e626534e170a6f4df675235f35585236e70bbc390e37074dfe856c75a06",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.5.1",
+      "source_grc_sha256": "22c6ef07bbb76ec87593456c62e36ca5755fb81cf0f2c2a25d821454c30dc2a8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.5.2",
+      "source_grc_sha256": "ab47026f20305dd013fac48b688b54b7246fd6221e4bfd38b200c5acb1a59455",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.5.3",
+      "source_grc_sha256": "70f249c1fb8c37131fdea2b149c55e5fa7f56a8f70cf09f06a0d312d11b4a260",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.5.4",
+      "source_grc_sha256": "39da33c38e1fd5bc9206468e12f8f70d5f17873169bec5ca41c294f08655e20a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.5.5",
+      "source_grc_sha256": "cc16695691e556ce0f8375e904aa2118846b01e40d0f41cf5d4e1c88ed861840",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.6.1",
+      "source_grc_sha256": "7a20783de34ca10ef2cdca17b17da4406b29eb6bef6e3fcd64aec1a6bf8e7e8b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.6.2",
+      "source_grc_sha256": "e0aa6230d067ec0536540f4870be317ce906fc98218538a34b40642d77db87f8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.6.3",
+      "source_grc_sha256": "cd9563c6acc278de8802cf7e4075f96ee7b8a71ed7103fb3de4e816b00ceb8c8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.6.4",
+      "source_grc_sha256": "b28eb3a268a9d048ceb400c4fe9b15fd03c4e1a1f4f9edb3b60cf482701bcc3b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.6.5",
+      "source_grc_sha256": "1e226ff50e0c47cc15dd603ee98e1695c2052757bc7a1efd8a67729e6d350d7a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.7.1",
+      "source_grc_sha256": "167443a20784070f914edaf133f2112d7d4054b39ca69dc968c953d227ec2ab1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.8.1",
+      "source_grc_sha256": "4e8f81e729092ca43b606a0d79712c75135c87b61af524c96ce9e549c315a87a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.8.2",
+      "source_grc_sha256": "02a395eb2482cfb4503f4dd89742ea52c850069d8dc444ce7df5a751135224c7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.8.3",
+      "source_grc_sha256": "a088b16ae189bc76b15d2d9012f4d7f852fb2b58c674fbdd54342af17ffa05fa",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.8.4",
+      "source_grc_sha256": "46005b6ecd64608f430455daa987b8696c6db6d1ef7736094f2150bbb2e0dadb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.9.1",
+      "source_grc_sha256": "3d1f8c07d1011f90f57a1b968f96d090b09d9a3d0c0e90bedf5201916ac0db9a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.9.2",
+      "source_grc_sha256": "88d078bc2283c04c85200ab750a9315da82154b94cde8d906b84ac05867ac382",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.9.3",
+      "source_grc_sha256": "eea604a8ee4a5f64348ef32c4fea6ac860bab78d9dfab68de1adef457ab09a16",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.10.1",
+      "source_grc_sha256": "0683564a35202196f85172fc2226f1ee693e857b0b827c9531a7e10870c93297",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.10.2",
+      "source_grc_sha256": "8f144629966b546038642c1d407e2146545bb46c8bccb2721268f799d0922f61",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.10.3",
+      "source_grc_sha256": "bfd5369562a4f9135d7e8f4e558565b59200f77bf2d568dd7280c817751bea26",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.10.4",
+      "source_grc_sha256": "64084ac23e99b64639e7b18a9069740b1e8ab50d5b5ce7d2af151fccb09cd6a6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.11.1",
+      "source_grc_sha256": "e3942833f4967d39d8373f0622129eb2af5f6c6ee4b2f9b60a46de01f286dcb6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.11.2",
+      "source_grc_sha256": "146fd1f6daee18be2bf39f57754c265bb96d449c17bda3984627710ad13d70de",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.11.3",
+      "source_grc_sha256": "0189408100df92ee4f32bb11120746ea6978f7ac48f3a71886659cdba652e4bd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.12.1",
+      "source_grc_sha256": "eb373caf1aa1834d5c09ab806a2f794f976ffa6b9e96b67fadff0bae355a0ef6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.12.2",
+      "source_grc_sha256": "8378584a5ab7a7126e99981a09a274d75ad3295ce2fc280030cbbb468732820f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.12.3",
+      "source_grc_sha256": "d6af3925cf53b62eee67017cd7a6916209dfb4dbcaf022490e88a192f7800248",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.13.1",
+      "source_grc_sha256": "3db9bbe4a6b6ea75e9bc2d487564f42a56388dd1b10e9ba3d2d24ba84058cf69",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.14.1",
+      "source_grc_sha256": "3f3009047836181cfd262b01770a8d48b193f2b973c0a526b22490a94ee201f9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.14.2",
+      "source_grc_sha256": "30c1463eb19579983dc8a7d31acd3e5a66372cbe886a0479e19680bb69da2c96",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.14.3",
+      "source_grc_sha256": "08e81650852c0b212a49cc52464c0f9f495f41c074a6b140c988c7c0bc2f6049",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.15.1",
+      "source_grc_sha256": "7318a66b464f9268bc0d0ee12f89de983655fdca67c7e9785983605f9b293c0a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.15.2",
+      "source_grc_sha256": "3ff71a62b4fd2e36ff8d2d7e7bd38704b73033d66fed907ef73d2e523af0e05b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.16.1",
+      "source_grc_sha256": "16a15ff021cf2d6d6398364d0e0286ae100d88eb59379751d042e9fca9182dc3",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.16.2",
+      "source_grc_sha256": "5e477b8a7c13f56a4dd78c12301a4b723020e7701eda1e2af7e1081082b6b422",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.16.3",
+      "source_grc_sha256": "0a308f07946ef886bbb2ec098fcc85a17a5f0aac1b7cd08804524a2ebce25b12",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.17.1",
+      "source_grc_sha256": "3f0bd56ccf9ff0ba6d1d67a9552dc15422af508168c687b22b2b65c0e901ea89",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.17.2",
+      "source_grc_sha256": "d9e5389297ee87d115320b44b8f15efa9929b0caf83756ad00de77461453bd0d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.17.3",
+      "source_grc_sha256": "a5f90c1b72fe41f46b9df3adf880e182e72456622c3acf575d95d7041a12c606",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.17.4",
+      "source_grc_sha256": "df7df63034acfeb6619921f71adf7a2fd2d2046c6f5a00bfe6033820e28c71bb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.18.1",
+      "source_grc_sha256": "cbd2dfa9ec71f71be10baa7e8efedb2762a8f6bf0171596aec94e34a9c962c6e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.18.2",
+      "source_grc_sha256": "c2c0b84004cca16bd754952f546acf7f950a06fcda81d4e5a2dbc8d090c91cce",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.18.3",
+      "source_grc_sha256": "e7f71ac0465abc2b4f061f94d1f91dfa4b0bc030c8aa3a86fe537496970e1935",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.19.1",
+      "source_grc_sha256": "ddbd2d0a7b11c89e3ee968c477ef540819f1a41451e5c872bca417f964229f0c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.19.2",
+      "source_grc_sha256": "c1f3107fe23f2d36d35937b5064cec2dc920c01c59a2427b406afa44b28ddfd7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.19.3",
+      "source_grc_sha256": "c47ea157acbaefb1b2718abc5073ab4ab2f3df417ba8683d00f3926ac8531b14",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.19.4",
+      "source_grc_sha256": "a5ebba77dbe0a2dd58f01290787da6c1ea930cc19bccf33f5984166c0fdfb8b9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.20.1",
+      "source_grc_sha256": "4f25e4d130d9b30e4fa7f919be4b3a0c557516e3935100711b55e59de165929e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.20.2",
+      "source_grc_sha256": "578b6b4a8b7f43a7c02d524cda2323820ebe86acb0407785a68911ff2c276163",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.21.1",
+      "source_grc_sha256": "ccd7ddaf90abfc3bb6fdab888e58b48fe5953914d3a49094e8aa7dcbe3b7ae48",
+      "scope": "LIMITED_RETAINED"
+    },
+    {
+      "ref": "8.22.1",
+      "source_grc_sha256": "610e17b06d54e7bce1e028ba4a80c6cafd35441bbbfc48f9ca44335361b6aa97",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.22.2",
+      "source_grc_sha256": "5d4e9cc21ec59ffc17871653c86862143a87daff000b3b02751f0ab762cbea4a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.1",
+      "source_grc_sha256": "c3d529e9c988ab7e90666b9c85aa205e7412e54a18b70c60ce9036e91d779ca1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.2",
+      "source_grc_sha256": "c75f39b71bf82da3ef8fd701d1c2af953abf0a935f0432a523f0dfce66d5cb5d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.3",
+      "source_grc_sha256": "3c48a15567187f67c486e5acba21e64fea34aae2d56f440ea9a58307a15a5ce6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.4",
+      "source_grc_sha256": "f61afa28802ce4fae4dc1230874fa27154fad375b0497ad43e74365888571b8b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.5",
+      "source_grc_sha256": "5c41ea044f78715bb4053313fc757343d35fdcf833d046c6dda3e56cc587e56e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.23.6",
+      "source_grc_sha256": "5696b69c400a7076fa67e2585469ae65c1cdb5a6d88a52100044d177a544483b",
+      "scope": "EDITORIAL_COMPARISON"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "8.1.1",
+      "source_grc_sha256": "5b3e33db6566edd2bc05673fa0179d1403fd34ecec00cd3e90d48133f238c01c",
+      "changes": [
+        {
+          "original": "ούτε εκείνους από τους στρατιώτες που είχαν διαφύγει από τον ίδιο τον τόπο της καταστροφής και έφερναν σαφείς πληροφορίες",
+          "revised": "ούτε τους ίδιους τους στρατιώτες που είχαν διαφύγει από τον τόπο της καταστροφής και έφερναν σαφείς πληροφορίες",
+          "note": "καὶ τοῖς πάνυ: έμφαση στην άμεση γνώση των μαρτύρων."
+        },
+        {
+          "original": "επικαλούμενοι θεϊκά σημάδια",
+          "revised": "δίνοντας μαντικές ερμηνείες",
+          "note": "θειάσαντες: μαντικές διαβεβαιώσεις."
+        }
+      ]
+    },
+    {
+      "ref": "8.1.2",
+      "source_grc_sha256": "22532420e0fbe60ceb5934582fd388093c8836d5226dcc2f0d5b4a1e30e518bd",
+      "changes": [
+        {
+          "original": "Τα πάντα από παντού τους προκαλούσαν θλίψη",
+          "revised": "Από κάθε πλευρά τούς βάραιναν οι συμφορές",
+          "note": "πάντα πανταχόθεν: καθολικότητα της θλίψης."
+        }
+      ]
+    },
+    {
+      "ref": "8.1.3",
+      "source_grc_sha256": "e90ab3a96e5cdf6da47a55b76a4a20a5e22a68f02c4cb256d21da9cf017741dd",
+      "changes": [
+        {
+          "original": "να εκλέξουν ένα σώμα πρεσβύτερων ανδρών, οι οποίοι θα προετοίμαζαν τις αποφάσεις για τα παρόντα ζητήματα ανάλογα με τις περιστάσεις",
+          "revised": "να εκλέξουν ένα διοικητικό σώμα πρεσβύτερων ανδρών, οι οποίοι θα εξέταζαν προκαταρκτικά τα τρέχοντα ζητήματα ανάλογα με τις ανάγκες της στιγμής",
+          "note": "ἀρχή / προβουλεύσουσιν: θεσμικό όργανο και προκαταρκτική διαβούλευση."
+        }
+      ]
+    },
+    {
+      "ref": "8.2.2",
+      "source_grc_sha256": "81a8acee81f88f6e6eb2cf91e34d356fa52f89dff9502bd780382f1fac98bf34",
+      "changes": [
+        {
+          "original": "ακόμη και πέρα από τις δυνάμεις τους, επειδή έκριναν τα πράγματα με πάθος",
+          "revised": "ακόμη και όταν αυτό ξεπερνούσε τις δυνατότητές τους, επειδή έκριναν την κατάσταση παρασυρμένοι από την οργή τους",
+          "note": "παρὰ δύναμιν / ὀργῶντες: αναντιστοιχία επιθυμίας και ισχύος."
+        }
+      ]
+    },
+    {
+      "ref": "8.2.4",
+      "source_grc_sha256": "89d7b5a9855eb0571b271a0520642fc54a162aad6b8d7a641a4871207d341565",
+      "changes": [
+        {
+          "original": "σκόπευαν να επιδοθούν στον πόλεμο χωρίς υπεκφυγές",
+          "revised": "σκόπευαν να αφοσιωθούν στον πόλεμο χωρίς πλέον να προβάλλουν δικαιολογίες",
+          "note": "ἀπροφασίστως: χωρίς προσχήματα ή δικαιολογίες."
+        }
+      ]
+    },
+    {
+      "ref": "8.3.2",
+      "source_grc_sha256": "60edaf492c88a044f63cc2b2603d547112fa45116f767dcbde206e66514b3560",
+      "changes": [
+        {
+          "original": "για τους Φωκείς και τους Λοκρούς δεκαπέντε",
+          "revised": "για τους Φωκείς και τους Λοκρούς συνολικά δεκαπέντε",
+          "note": "Η κατανομή είναι κοινή ανά ομάδα πόλεων· το ἑκατέροις αφορά μόνο τις δύο πρώτες."
+        },
+        {
+          "original": "για τους Αρκάδες, τους Πελληνείς και τους Σικυωνίους δέκα, και για τους Μεγαρείς, τους Τροιζηνίους, τους Επιδαυρίους και τους Ερμιονείς δέκα",
+          "revised": "για τους Αρκάδες, τους Πελληνείς και τους Σικυωνίους συνολικά δέκα, και για τους Μεγαρείς, τους Τροιζηνίους, τους Επιδαυρίους και τους Ερμιονείς συνολικά δέκα",
+          "note": "Διευκρίνιση της κατανομής: 25+25+15+15+10+10=100."
+        }
+      ]
+    },
+    {
+      "ref": "8.4.1",
+      "source_grc_sha256": "403d5e626534e170a6f4df675235f35585236e70bbc390e37074dfe856c75a06",
+      "changes": [
+        {
+          "original": "Κυρίως όμως εξέταζαν τις υποθέσεις των συμμάχων, για να μην αποστατήσουν από αυτούς",
+          "revised": "Κυρίως όμως παρακολουθούσαν προσεκτικά την κατάσταση των συμμάχων τους, ώστε να αποτρέψουν την αποστασία τους",
+          "note": "διασκοποῦντες: προσεκτική εξέταση και παρακολούθηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.5.3",
+      "source_grc_sha256": "70f249c1fb8c37131fdea2b149c55e5fa7f56a8f70cf09f06a0d312d11b4a260",
+      "changes": [
+        {
+          "original": "Και αυτά γίνονταν χωρίς τη συμμετοχή της πόλης των Λακεδαιμονίων",
+          "revised": "Και όλα αυτά γίνονταν ανεξάρτητα από τις αρχές της Σπάρτης",
+          "note": "ἄνευ τῆς ... πόλεως: αυτοτελής δράση του Άγιδος έναντι της πόλης."
+        }
+      ]
+    },
+    {
+      "ref": "8.5.5",
+      "source_grc_sha256": "cc16695691e556ce0f8375e904aa2118846b01e40d0f41cf5d4e1c88ed861840",
+      "changes": [
+        {
+          "original": "Πρόσφατα ο βασιλιάς τού είχε απαιτήσει τους φόρους της περιοχής που διοικούσε",
+          "revised": "Ο βασιλιάς τού είχε πρόσφατα ζητήσει να αποδώσει τους φόρους της επικράτειάς του",
+          "note": "πεπραγμένος τοὺς ... φόρους: απαίτηση απόδοσης φορολογικών εσόδων."
+        }
+      ]
+    },
+    {
+      "ref": "8.6.2",
+      "source_grc_sha256": "e0aa6230d067ec0536540f4870be317ce906fc98218538a34b40642d77db87f8",
+      "changes": [
+        {
+          "original": "αναπτύχθηκε μεγάλη άμιλλα στη Λακεδαίμονα",
+          "revised": "αναπτύχθηκε έντονος ανταγωνισμός μεταξύ των απεσταλμένων στη Λακεδαίμονα",
+          "note": "ἅμιλλα: ανταγωνισμός των δύο διπλωματικών αποστολών."
+        }
+      ]
+    },
+    {
+      "ref": "8.6.3",
+      "source_grc_sha256": "cd9563c6acc278de8802cf7e4075f96ee7b8a71ed7103fb3de4e816b00ceb8c8",
+      "changes": [
+        {
+          "original": "Από αυτόν τον δεσμό είχε πάρει και το λακωνικό όνομα η οικογένειά τους",
+          "revised": "Χάρη στον κληρονομικό αυτό δεσμό φιλοξενίας είχε περάσει και το λακωνικό όνομα Αλκιβιάδης στην οικογένειά του",
+          "note": "τὸ ὄνομα Λακωνικόν: το όνομα του Αλκιβιάδη, όπως διευκρινίζει η επόμενη πρόταση."
+        }
+      ]
+    },
+    {
+      "ref": "8.9.1",
+      "source_grc_sha256": "3d1f8c07d1011f90f57a1b968f96d090b09d9a3d0c0e90bedf5201916ac0db9a",
+      "changes": [
+        {
+          "original": "να αναλάβει ο ίδιος την εκστρατεία ως δική του",
+          "revised": "να αναλάβει ο ίδιος προσωπικά την ευθύνη της εκστρατείας",
+          "note": "ἴδιον ποιήσασθαι: προσωπική ανάληψη."
+        }
+      ]
+    },
+    {
+      "ref": "8.10.1",
+      "source_grc_sha256": "0683564a35202196f85172fc2226f1ee693e857b0b827c9531a7e10870c93297",
+      "changes": [
+        {
+          "original": "συμμετείχαν με θεωρία",
+          "revised": "έστειλαν επίσημη αντιπροσωπεία στη γιορτή",
+          "note": "ἐθεώρουν: επίσημη παρουσία σε θρησκευτική πανήγυρη."
+        }
+      ]
+    },
+    {
+      "ref": "8.11.3",
+      "source_grc_sha256": "0189408100df92ee4f32bb11120746ea6978f7ac48f3a71886659cdba652e4bd",
+      "changes": [
+        {
+          "original": "επειδή είχαν αποτύχει στην πρώτη τους επιχείρηση στον Ιωνικό πόλεμο",
+          "revised": "επειδή είχαν υποστεί αποτυχία μόλις άρχισαν να διεξάγουν τον Ιωνικό πόλεμο",
+          "note": "πρῶτον ἁπτόμενοι: αποτυχία στην έναρξη."
+        }
+      ]
+    },
+    {
+      "ref": "8.12.2",
+      "source_grc_sha256": "8378584a5ab7a7126e99981a09a274d75ad3295ce2fc280030cbbb468732820f",
+      "changes": [
+        {
+          "original": "ότι θα ήταν ωραίο μέσω εκείνου να αποστατήσει η Ιωνία",
+          "revised": "ότι θα ήταν τιμητικό γι’ αυτόν να αποστατήσει η Ιωνία με δική του συμβολή",
+          "note": "καλόν: τιμητικό επίτευγμα στο πολιτικό πλαίσιο."
+        }
+      ]
+    },
+    {
+      "ref": "8.14.2",
+      "source_grc_sha256": "30c1463eb19579983dc8a7d31acd3e5a66372cbe886a0479e19680bb69da2c96",
+      "changes": [
+        {
+          "original": "Οι περισσότεροι βρίσκονταν σε έκπληξη και κατάπληξη",
+          "revised": "Οι περισσότεροι Χίοι έμειναν έκπληκτοι και κατάπληκτοι",
+          "note": "οἱ πολλοί: οι πολλοί πολίτες σε αντίθεση με τους ολιγαρχικούς."
+        }
+      ]
+    },
+    {
+      "ref": "8.15.1",
+      "source_grc_sha256": "7318a66b464f9268bc0d0ee12f89de983655fdca67c7e9785983605f9b293c0a",
+      "changes": [
+        {
+          "original": "τα οποία σε όλη τη διάρκεια του πολέμου φρόντιζαν να μην αγγίξουν",
+          "revised": "τα οποία σε όλη τη διάρκεια του πολέμου επέμεναν να διατηρούν ανέπαφα",
+          "note": "ἐγλίχοντο μὴ ἅψασθαι: επίμονη διαφύλαξη του αποθεματικού."
+        }
+      ]
+    },
+    {
+      "ref": "8.15.2",
+      "source_grc_sha256": "3ff71a62b4fd2e36ff8d2d7e7bd38704b73033d66fed907ef73d2e523af0e05b",
+      "changes": [
+        {
+          "original": "και καμία προσπάθεια για βοήθεια εναντίον της Χίου δεν ήταν ασήμαντη",
+          "revised": "και δεν φείδονταν καμίας προσπάθειας για την αποστολή βοήθειας εναντίον της Χίου",
+          "note": "ὀλίγον ἐπράσσετο οὐδέν: μεγάλη έκταση της προσπάθειας."
+        }
+      ]
+    },
+    {
+      "ref": "8.17.2",
+      "source_grc_sha256": "d9e5389297ee87d115320b44b8f15efa9929b0caf83756ad00de77461453bd0d",
+      "changes": [
+        {
+          "original": "και να αποδώσει στους Χίους, στον εαυτό του, στον Χαλκιδέα και στον Ένδιο που τον είχε στείλει, όπως είχε υποσχεθεί, το κατόρθωμα",
+          "revised": "και να πιστωθούν οι Χίοι, ο ίδιος, ο Χαλκιδέας και ο Ένδιος που τον είχε στείλει, όπως είχε υποσχεθεί, το κατόρθωμα",
+          "note": "τὸ ἀγώνισμα προσθεῖναι: απόδοση της τιμής του επιτεύγματος."
+        }
+      ]
+    },
+    {
+      "ref": "8.18.1",
+      "source_grc_sha256": "cbd2dfa9ec71f71be10baa7e8efedb2762a8f6bf0171596aec94e34a9c962c6e",
+      "changes": [
+        {
+          "original": "Όση χώρα και όσες πόλεις κατέχει ο βασιλιάς και κατείχαν οι πρόγονοι του βασιλιά, ας ανήκουν στον βασιλιά",
+          "revised": "Κάθε χώρα και πόλη που κατέχει ο βασιλιάς, καθώς και εκείνες που κατείχαν οι πρόγονοί του, ας ανήκουν στον βασιλιά",
+          "note": "ἔχει / εἶχον: σαφής διάκριση παρούσας και προγονικής επικράτειας."
+        }
+      ]
+    },
+    {
+      "ref": "8.18.2",
+      "source_grc_sha256": "c2c0b84004cca16bd754952f546acf7f950a06fcda81d4e5a2dbc8d090c91cce",
+      "changes": [
+        {
+          "original": "Και να μην επιτρέπεται η σύναψη ειρήνης με τους Αθηναίους",
+          "revised": "Και να μην επιτρέπεται ο τερματισμός του πολέμου με τους Αθηναίους",
+          "note": "κατάλυσις τοῦ πολέμου: τερματισμός του πολέμου, όχι αποκλειστικά τυπική συνθήκη ειρήνης."
+        }
+      ]
+    },
+    {
+      "ref": "8.20.2",
+      "source_grc_sha256": "578b6b4a8b7f43a7c02d524cda2323820ebe86acb0407785a68911ff2c276163",
+      "changes": [
+        {
+          "original": "αφού κατεδάφισε ό,τι είχε απομείνει από το τείχος της Τέω",
+          "revised": "αφού κατεδάφισε ό,τι τυχόν είχε απομείνει από το τείχος της Τέω",
+          "note": "εἴ τι ὑπελείφθη: διατήρηση της επιφύλαξης."
+        }
+      ]
+    },
+    {
+      "ref": "8.23.5",
+      "source_grc_sha256": "5c41ea044f78715bb4053313fc757343d35fdcf833d046c6dda3e56cc587e56e",
+      "changes": [
+        {
+          "original": "Επέστρεψε επίσης στις πόλεις του το συμμαχικό πεζικό",
+          "revised": "Επέστρεψε επίσης στις αντίστοιχες πόλεις του το πεζικό των συμμάχων",
+          "note": "ἀπεκομίσθη ... κατὰ πόλεις: το πεζικό είναι το υποκείμενο, όχι ο Αστύοχος."
+        }
+      ]
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.8.3",
+      "decision": "The displayed Greek includes μή before the comparative construction; preserve current draft provisionally, pending comparison with another critical edition."
+    },
+    {
+      "ref": "8.15.2",
+      "decision": "Preserve the printed conjectural numeral in angle brackets."
+    },
+    {
+      "ref": "8.21.1",
+      "decision": "Existing text retained; no expansion of the violent historical account."
+    }
+  ],
+  "notes": [
+    "Greek-only translation changes; English files untouched.",
+    "P215 read against the displayed ancient Greek, lines 23–149. One passage retained with limited scope. Source fingerprints inherited, not independently recomputed. Historical review counts are not independently certified.",
+    "CI P254 failed EveryWorkflowActionIsPinnedToACommit (43 passed, 1 failed); presentation-webp workflow actions were not pinned. Reuse identical full SHAs already in product-snapshots workflow where available. No assertion that Windows tests have passed until rerun."
+  ]
+}
