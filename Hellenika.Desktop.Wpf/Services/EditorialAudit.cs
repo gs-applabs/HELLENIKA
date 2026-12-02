@@ -178,7 +178,16 @@ internal static class EditorialAudit
 
         var samples=new List<SampleResult>();
         var (thucydidesBookOne,bookOneDetail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,1);
-        samples.Add(Sample(output,"thucydides-book-i-grc",thucydidesBookOne,bookOneDetail,Modes[0]));
+        if(bookOneDetail.Sections.Any(section=>string.IsNullOrWhiteSpace(section.ModernForEdition)))
+            throw new InvalidDataException("Thucydides Book I has missing Modern Greek sections.");
+
+        var bookOneAncient=Sample(output,"thucydides-book-i-grc",thucydidesBookOne,bookOneDetail,Modes[0]);
+        var bookOneModern=Sample(output,"thucydides-book-i-el",thucydidesBookOne,bookOneDetail,Modes[1]);
+        if(bookOneAncient.tocTargets.Length!=bookOneDetail.Sections.Count||
+           bookOneModern.tocTargets.Length!=bookOneDetail.Sections.Count)
+            throw new InvalidDataException("Thucydides Book I export omitted sections.");
+        samples.Add(bookOneAncient);
+        samples.Add(bookOneModern);
         foreach(var id in new[]{"hgw-by","hgw-bp"})
         {
             var work=repository.Works.First(w=>w.Id==id);work.CoverImage=repository.CoverFor(work);
