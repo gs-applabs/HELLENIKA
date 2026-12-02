@@ -11,6 +11,10 @@ on:
       - 'Hellenika.Desktop.Wpf/Services/EditorialAudit.cs'
       - 'Hellenika.Desktop.Wpf/Views/Book*View.xaml'
       - 'Hellenika.Desktop.Wpf/App.xaml.cs'
+      - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
+      - 'Hellenika.Desktop.Wpf/Services/ThucydidesEditions.cs'
+      - 'Hellenika.Desktop.Wpf/Editorial/thucydides-editions.json'
+      - 'docs/art/thucydides-book-*-cover.webp'
       - 'tests/validate_editorial_artifacts.py'
       - '.github/workflows/book-editorial-audit.yml'
   workflow_dispatch:
@@ -51,6 +55,10 @@ jobs:
           Copy-Item Hellenika.Desktop.Wpf,tests,installer $stage -Recurse
           New-Item -ItemType Directory -Force "$stage/data" | Out-Null
           Copy-Item data/translation-deltas "$stage/data" -Recurse
+          New-Item -ItemType Directory -Force "$stage/docs/art" | Out-Null
+          Copy-Item "docs/art/thucydides-book-*-cover.webp" "$stage/docs/art"
+          $faces = Get-ChildItem "$stage/docs/art" -Filter "thucydides-book-*-cover.webp"
+          if ($faces.Count -ne 16) { throw 'Expected eight Thucydides cover pairs in the build stage' }
           Copy-Item LICENSE,THIRD_PARTY_NOTICES.md $stage
           Remove-Item "$stage/Hellenika.Desktop.Wpf/Data" -Recurse -Force
           python "$stage/tests/make_ci_fixture.py"
