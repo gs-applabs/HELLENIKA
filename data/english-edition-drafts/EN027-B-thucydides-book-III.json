@@ -1,0 +1,399 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "EN027-B",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_GRC_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct English translation from pinned Perseus Greek XML, aligned to P191. Source hashes inherited, not independently recomputed; second reading and runtime integration pending.",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P191.json",
+      "git_blob": "20cf29364607429a46f57be1ffc3bb00dbbd6f32"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN027-A-thucydides-book-III.json",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "new_draft_sections": 38,
+    "cumulative_draft_sections": 337,
+    "previous_direct_reviewed": 79
+  },
+  "editorial_notes": [
+    {
+      "ref": "3.74.1",
+      "note": "Gendered expectation belongs to the ancient narrator; retain context rather than endorsing it."
+    },
+    {
+      "ref": "3.74.2",
+      "note": "Retain both classes of buildings, scope of fire and conditional danger to the city."
+    },
+    {
+      "ref": "3.82.2–8",
+      "note": "Preserve distinctions between human nature, necessity, political equality, ambition, party loyalty, justice and expediency; second reading particularly important."
+    },
+    {
+      "ref": "3.83.2",
+      "note": "Difficult syntax of κρείσσους and λογισμῷ; compare the documented P233 editorial decision and alternate editions at second reading."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.74.1",
+      "label": "Ενότητα 3.74.1",
+      "source_grc_sha256": "3ce100de21a16091a1b1610659e146ac36c8581fedb93a79c61d69e3064e6e78",
+      "modern_greek_source_pass": 191,
+      "english": "After a day had intervened, fighting broke out again, and the popular party won, being superior both in the strength of its positions and in numbers. The women also helped them courageously, throwing roof tiles from the houses and enduring the uproar in a manner contrary to what was expected of their sex.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.74.2",
+      "label": "Ενότητα 3.74.2",
+      "source_grc_sha256": "777284b95d776463ad565e221c4849fb40e14e73b8f1cad2eb5cd8c9d2c7c2b5",
+      "modern_greek_source_pass": 191,
+      "english": "When the rout came late in the afternoon, the oligarchs feared that the people would seize the dockyard at the first assault and destroy them. They set fire to the houses around the marketplace and the blocks of tenements in order to prevent an approach, sparing neither their own property nor that of others. Much merchandise belonging to traders was burned, and the whole city was in danger of destruction had a wind arisen to drive the flames towards it.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.74.3",
+      "label": "Ενότητα 3.74.3",
+      "source_grc_sha256": "97e0fdac1e2b4744486467db7d40ea1b71ef83e51827b0ff78b4d1088d6f5c0a",
+      "modern_greek_source_pass": 191,
+      "english": "When the fighting ceased and both sides had quietened down, they remained on guard throughout the night. Since the popular party had prevailed, the Corinthian ship slipped away, and most of the auxiliaries escaped unnoticed to the mainland.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.75.1",
+      "label": "Ενότητα 3.75.1",
+      "source_grc_sha256": "6aabfa76156165a53b2528c7ccfe839a792bd2b5a33a059ac6875a1c33dcebd6",
+      "modern_greek_source_pass": 191,
+      "english": "On the following day Nicostratus son of Dieitrephes, an Athenian general, arrived from Naupactus to assist them with twelve ships and five hundred Messenian hoplites. He negotiated a settlement and persuaded the parties to agree that the ten men chiefly responsible should stand trial (they had already gone away), while the others should remain in their homes, having concluded a treaty with one another and with the Athenians, under which they would recognise the same enemies and friends as Athens.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.75.2",
+      "label": "Ενότητα 3.75.2",
+      "source_grc_sha256": "185020791cbdc46b33e4ee2cddf4a66c0447b1cf328552a1b2c6c8bfccaba073",
+      "modern_greek_source_pass": 191,
+      "english": "Having accomplished this, he was about to sail away, but the leaders of the popular party persuaded him to leave them five of his ships so that their opponents would be less inclined to make a move; they would man an equal number from their own citizens and send them with him.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.75.3",
+      "label": "Ενότητα 3.75.3",
+      "source_grc_sha256": "c736c906359fb15cae8656b9611632532c7fe7058290c6b0f84c1fc34fbed71d",
+      "modern_greek_source_pass": 191,
+      "english": "He agreed, and they enrolled their enemies for service aboard the ships. Fearing that they would be sent away to Athens, those men took refuge in the sanctuary of the Dioscuri.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.75.4",
+      "label": "Ενότητα 3.75.4",
+      "source_grc_sha256": "a311ba5956452a5b9df2e88dfe4a2e947d8be8b4d07db33952ad9aacbc9a3140",
+      "modern_greek_source_pass": 191,
+      "english": "Nicostratus tried to raise them from their sanctuary and reassure them. When he failed to persuade them, the people armed themselves on this pretext, alleging that their opponents' refusal to sail with them betrayed sinister intentions. They took their weapons from their houses and would have killed some of those they encountered had Nicostratus not prevented them.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.75.5",
+      "label": "Ενότητα 3.75.5",
+      "source_grc_sha256": "460422d6a499904bfadb101b22697e72488ff5c23d5b6bfbcf64f42502921348",
+      "modern_greek_source_pass": 191,
+      "english": "Seeing what was happening, the others took refuge as suppliants in the sanctuary of Hera, numbering no fewer than four hundred. The people, fearing that they might attempt some disturbance, persuaded them to leave the sanctuary and conveyed them to the island in front of it, sending them provisions there.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.76.1",
+      "label": "Ενότητα 3.76.1",
+      "source_grc_sha256": "3fea21b953531547f5569dacd6ade2ba5e7d7a4da69c52ef0a837242eadf2baa",
+      "modern_greek_source_pass": 191,
+      "english": "While the civil strife was in this state, on the fourth or fifth day after the men had been transferred to the island, fifty-three Peloponnesian ships arrived from Cyllene, where they had been lying at anchor after their voyage from Ionia. Alcidas commanded them, as before, and Brasidas sailed with him as adviser. Having anchored at Sybota, a harbour on the mainland, they sailed against Corcyra at daybreak.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.77.1",
+      "label": "Ενότητα 3.77.1",
+      "source_grc_sha256": "36f9e0fe379d67606604c09e66e5c13725c675ae3a6f7dfbb80bd320c771b501",
+      "modern_greek_source_pass": 191,
+      "english": "The Corcyraeans were in great confusion, frightened both by the situation in the city and by the approaching fleet. They proceeded to equip sixty ships and sent them out against the enemy as each was manned, although the Athenians urged them to let the Athenian ships put out first and then to follow with their entire fleet together.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.77.2",
+      "label": "Ενότητα 3.77.2",
+      "source_grc_sha256": "7830064c4f2b9da7352012f989d0af416aadad50fd5b241a2db65823cea3e5f6",
+      "modern_greek_source_pass": 191,
+      "english": "When their ships reached the enemy in scattered groups, two immediately deserted, while on others the men aboard fought among themselves. There was no order in anything they did.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.77.3",
+      "label": "Ενότητα 3.77.3",
+      "source_grc_sha256": "6889470b306144a9923f2ce6df93f3f9db16a02fb3d83ebef03403470cc3f65c",
+      "modern_greek_source_pass": 191,
+      "english": "Seeing the confusion, the Peloponnesians drew up twenty ships against the Corcyraeans and the remainder against the twelve Athenian ships, two of which were the Salaminia and the Paralus.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.78.1",
+      "label": "Ενότητα 3.78.1",
+      "source_grc_sha256": "62939cd72e8883f35835ecbdbfc5c6e49a2dca9bfc9557a11d234577b79b4ede",
+      "modern_greek_source_pass": 191,
+      "english": "The Corcyraeans suffered heavily in their own part of the battle, attacking ineffectively in small groups. The Athenians, fearing superior numbers and encirclement, did not attack the ships arrayed against them in a body or at their centre, but attacked at the wing and sank one ship. When the enemy then formed a circle, the Athenians sailed around it and tried to throw them into confusion.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.78.2",
+      "label": "Ενότητα 3.78.2",
+      "source_grc_sha256": "06856c40cd9954d4e49f29ab8e6fc9be7dbbf45c5cde8abfa98f0a28ca25c281",
+      "modern_greek_source_pass": 191,
+      "english": "The ships facing the Corcyraeans perceived this and, fearing a repetition of what had happened at Naupactus, came to the others' assistance. The ships joined together and advanced upon the Athenians as a single body.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.78.3",
+      "label": "Ενότητα 3.78.3",
+      "source_grc_sha256": "c794acbe1b94e9aa9c0b3e14c014b13bad52ec51b805dfc45f8f8c4c6e090272",
+      "modern_greek_source_pass": 191,
+      "english": "The Athenians now began to withdraw, rowing stern first, while wishing to give the Corcyraean ships as much opportunity as possible to escape ahead of them by withdrawing slowly and keeping the enemy arrayed against themselves.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.78.4",
+      "label": "Ενότητα 3.78.4",
+      "source_grc_sha256": "7b4bbb242419256251461ee45484db73a2fc93b9712238452048470369e4779b",
+      "modern_greek_source_pass": 191,
+      "english": "Such was the naval battle, which continued until sunset.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.79.1",
+      "label": "Ενότητα 3.79.1",
+      "source_grc_sha256": "8c5ae2d50fb4d5352ef74e29a5df3b71b476f7a3d3119902baaf63a199184775",
+      "modern_greek_source_pass": 191,
+      "english": "The Corcyraeans feared that the enemy, taking advantage of their victory, would sail against the city, rescue the men on the island or undertake some other revolutionary action. They therefore conveyed the men from the island back to the sanctuary of Hera and guarded the city.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.79.2",
+      "label": "Ενότητα 3.79.2",
+      "source_grc_sha256": "01d1de951add1bf44808444f4879bdc39d49cd1d88997cbe67a4900f91e4c499",
+      "modern_greek_source_pass": 191,
+      "english": "Although victorious in the naval battle, the Peloponnesians did not venture to sail against the city. With thirteen captured Corcyraean ships they sailed back to the mainland from which they had put out.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.79.3",
+      "label": "Ενότητα 3.79.3",
+      "source_grc_sha256": "14567a44da06c5031618ee0995e38fec8b37c7926aced094555f962524927e41",
+      "modern_greek_source_pass": 191,
+      "english": "On the following day they were no more inclined to attack the city, although its inhabitants were in great confusion and fear and Brasidas, it is said, urged Alcidas to do so, without possessing an equal voice in the decision. Instead they landed on the promontory of Leucimme and ravaged the countryside.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.80.1",
+      "label": "Ενότητα 3.80.1",
+      "source_grc_sha256": "183580a5cf8ad6c319fe84668f26e1562d2fc949fbdd510cc9fcc56622196373",
+      "modern_greek_source_pass": 191,
+      "english": "Meanwhile the Corcyraean people, greatly afraid that the ships would attack, entered into discussions with the suppliants and the others about how the city might be saved, and persuaded some of them to go aboard the ships. In spite of everything, they manned thirty ships in expectation of the attack.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.80.2",
+      "label": "Ενότητα 3.80.2",
+      "source_grc_sha256": "3f74d53e3929b6ae6f3b4c03f9f9f0336429478fcf85e9e2553e318a5ae7bcba",
+      "modern_greek_source_pass": 191,
+      "english": "The Peloponnesians ravaged the land until midday and then sailed away. Towards nightfall they received a signal by beacon that sixty Athenian ships were approaching from Leucas. The Athenians had dispatched these ships under the general Eurymedon son of Thucles on learning of the civil strife and of the intended voyage of Alcidas' fleet against Corcyra.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.81.1",
+      "label": "Ενότητα 3.81.1",
+      "source_grc_sha256": "0a2e6d60573b23f591e6d61b52adc91432759c13cce39fc20f5d7b4693aee629",
+      "modern_greek_source_pass": 191,
+      "english": "That very night the Peloponnesians hurried home along the coast. They carried their ships across the isthmus of Leucas so as not to be seen sailing round it, and made their escape.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.81.2",
+      "label": "Ενότητα 3.81.2",
+      "source_grc_sha256": "9bd46b90abe75de477edf1f0166515a3379c5267775e4a1716fab01a8639d0e6",
+      "modern_greek_source_pass": 191,
+      "english": "When the Corcyraeans learned that the Athenian ships were approaching and the enemy fleet had departed, they brought the Messenians, who had previously been outside, into the city. They ordered the ships they had manned to sail round into the Hyllaic harbour, and while these were making the passage they killed any of their enemies whom they caught. They also landed and put to death those whom they had persuaded to embark. Going to the sanctuary of Hera, they persuaded about fifty of the suppliants to submit to trial and condemned them all to death.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.81.3",
+      "label": "Ενότητα 3.81.3",
+      "source_grc_sha256": "121167b2fc6b892c09f93772df96e3109e0c34e0739da2c9abf1e85753721507",
+      "modern_greek_source_pass": 191,
+      "english": "Most of the suppliants, who had not been persuaded to submit, saw what was happening and killed one another there in the sanctuary. Some hanged themselves from the trees, while others ended their lives as each was able.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.81.4",
+      "label": "Ενότητα 3.81.4",
+      "source_grc_sha256": "cf8bf61f3eeeef3bdd3caa7582a8d926f854173787227c73ce30e3236c4a031e",
+      "modern_greek_source_pass": 191,
+      "english": "During the seven days for which Eurymedon remained after arriving with his sixty ships, the Corcyraeans killed those of their own citizens whom they regarded as enemies. They brought the charge of attempting to overthrow the democracy, but some also died on account of private enmities, and others at the hands of people who owed them money.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.81.5",
+      "label": "Ενότητα 3.81.5",
+      "source_grc_sha256": "9351b153a28fe89f3a0431c8811e4a783518959a3df2611500dcd88bcb2d749a",
+      "modern_greek_source_pass": 191,
+      "english": "Death took every conceivable form, and, as commonly happens in such circumstances, there was no horror that did not occur, and even worse followed. A father killed his son; men were dragged away from sanctuaries and killed beside them, and some were even walled up within the sanctuary of Dionysus and died there.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.1",
+      "label": "Ενότητα 3.82.1",
+      "source_grc_sha256": "fb838f66d5e03ccc1ac073f789d1b626220f4863ee50c6d89e3c7956f3f9cf90",
+      "modern_greek_source_pass": 191,
+      "english": "So savage was the course of the civil strife, and it appeared all the more so because it was among the first of its kind. Later, virtually the entire Greek world was convulsed, with divisions everywhere between the leaders of popular parties, who sought to bring in the Athenians, and the oligarchs, who sought to bring in the Lacedaemonians. In peacetime they would have had no pretext, nor would they have been ready to summon them. But once war had begun, the opportunity of obtaining an alliance, injuring their opponents and at the same time gaining an advantage for themselves made foreign intervention readily available to those who wished to bring about political upheaval.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.2",
+      "label": "Ενότητα 3.82.2",
+      "source_grc_sha256": "ab738fbb18b9bb09b04aa8a01c4e1f03cbd5f2db1b8489337d9b72bc72c1d0e6",
+      "modern_greek_source_pass": 191,
+      "english": "Many grievous sufferings fell upon the cities through civil strife, sufferings which occur and will always occur as long as human nature remains the same, though they vary in severity and in form according to the particular changes in circumstances. For in peace and prosperity cities and individuals alike entertain better judgements because they do not fall under involuntary necessities. War, however, by taking away the abundance of daily life, is a violent teacher and makes the tempers of most people conform to their present circumstances.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.3",
+      "label": "Ενότητα 3.82.3",
+      "source_grc_sha256": "2543eb2256ccd6ee09fa79c894a10d9a4273f8bd61769b4c498e977e87786f9c",
+      "modern_greek_source_pass": 191,
+      "english": "Thus civil strife spread through the cities, and those in which it broke out later, learning of what had occurred before, went to still greater extremes of ingenuity, both in the elaboration of their undertakings and in the outrageousness of their reprisals.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.4",
+      "label": "Ενότητα 3.82.4",
+      "source_grc_sha256": "7024778ec54ab67d316d745e01f9ca8e85d0aefca23bf7820792c643c4728546",
+      "modern_greek_source_pass": 191,
+      "english": "They exchanged the customary valuation of words in relation to deeds for one that served their own justification. Reckless daring was regarded as courage loyal to one's party, prudent hesitation as specious cowardice, moderation as a disguise for unmanliness, and the ability to understand every aspect of a question as incapacity to act in any. Impetuous violence was assigned a place among the virtues of a man, while plotting with due precautions was regarded as a reasonable pretext for evading danger.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.5",
+      "label": "Ενότητα 3.82.5",
+      "source_grc_sha256": "ed2f5272af52b72f85f3e9052c780739deaf56083aa6b330c84498f3b43d8493",
+      "modern_greek_source_pass": 191,
+      "english": "The man who displayed anger was always trusted, while anyone who contradicted him was suspect. A man who plotted successfully was clever, and one who detected a plot was cleverer still; but anyone who planned to make such measures unnecessary was a destroyer of the party association and a man terrified of his opponents. In short, praise went to whoever anticipated a man about to do some evil and to whoever prompted a man who had not intended to do it.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.6",
+      "label": "Ενότητα 3.82.6",
+      "source_grc_sha256": "d3653569882fb8fcd2536032d4c4ab009dc27ec7c174ac16b691fecff878d111",
+      "modern_greek_source_pass": 191,
+      "english": "Even kinship became a less intimate bond than party fellowship, because fellow partisans were readier to venture upon anything without seeking an excuse. For such associations were formed not to secure benefits within established laws but to gain advantages in defiance of them. Their pledges to one another were made firm less by divine law than by their participation in a common breach of the law.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.7",
+      "label": "Ενότητα 3.82.7",
+      "source_grc_sha256": "5859c7fc6a3b5b7254a1e09a152d9d172bde929aab3d3adaeddfd1fc73765a89",
+      "modern_greek_source_pass": 191,
+      "english": "They accepted fair words from their opponents, if the latter were in the stronger position, with precautions against their deeds and not in a spirit of generosity. To take revenge upon another was held more important than to avoid being injured in the first place. If oaths of reconciliation were sometimes sworn, they held good for the moment, having been given to meet the immediate difficulties of either side when neither had strength from elsewhere. But when an opportunity arose, the first to recover confidence, if he saw his opponent unprotected, took greater pleasure in exacting revenge through the other's trust than in doing so openly. He reckoned both the safety of this course and the additional prize of cleverness he gained by prevailing through deception. Most men are more readily called clever when they are rogues than simple-minded when they are honest; they are ashamed of the latter reputation and proud of the former.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.82.8",
+      "label": "Ενότητα 3.82.8",
+      "source_grc_sha256": "8a948597f1c18be3d8fa7a247c820bb376bda5d901bf4040dd050cedae84c723",
+      "modern_greek_source_pass": 191,
+      "english": "The cause of all these things was the pursuit of power through greed and ambition, and from these arose the zeal of men once they had entered into rivalry. For the leaders in the cities on either side used respectable names: political equality for the people and moderate aristocracy, respectively. While professing to serve the public interest, they made it the prize of their contest. Striving by every means to prevail over one another, they ventured upon the most terrible deeds and carried their reprisals still further, setting their limits not by justice and the city's advantage but by whatever gave either side satisfaction at the time. Whether securing mastery by an unjust vote of condemnation or by force, they were ready to gratify their immediate contentiousness. Thus neither side made piety its rule, but those who contrived by fair language to accomplish odious deeds enjoyed a better reputation. The citizens who stood between the parties were destroyed by both, either because they did not join the struggle or through envy of their survival.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.83.1",
+      "label": "Ενότητα 3.83.1",
+      "source_grc_sha256": "cf250412dc79b54338aa019e50cbf8fa91e007a02ab5fd837ab8eb1e1d9880ac",
+      "modern_greek_source_pass": 191,
+      "english": "Thus every form of depravity arose throughout the Greek world through civil strife. Simplicity of character, in which nobility has the greatest share, was laughed to scorn and disappeared; mutual opposition in a spirit of distrust prevailed widely.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.83.2",
+      "label": "Ενότητα 3.83.2",
+      "source_grc_sha256": "4ddfbb10881fc634f526c96351f8fe6c90967d400927e89bdd6797cb52b91eb3",
+      "modern_greek_source_pass": 191,
+      "english": "There was no means of reconciliation, neither a reliable pledge nor an oath that inspired fear. For all, when they were in the stronger position, calculated that no lasting security could be hoped for, and looked rather to their own protection from injury than to placing trust in others.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.83.3",
+      "label": "Ενότητα 3.83.3",
+      "source_grc_sha256": "547e5eb199d72ecdf17ab535b780e5c890fc3ed118e6e878f10477897c1d8d51",
+      "modern_greek_source_pass": 191,
+      "english": "Men of inferior judgement generally prevailed. Fearing both their own deficiency and the intelligence of their opponents, lest they prove inferior in argument and be forestalled by the other's resourcefulness of mind in plotting against them, they proceeded boldly to action.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.83.4",
+      "label": "Ενότητα 3.83.4",
+      "source_grc_sha256": "f632c5eb3d4bdb53a6209b2b863502113f9df15f1c4dcc15b3e80f9b9a223f33",
+      "modern_greek_source_pass": 191,
+      "english": "Those who contemptuously assumed that they would perceive danger beforehand and had no need to obtain by action what they could secure by intelligence were more readily destroyed because they were unprepared.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
