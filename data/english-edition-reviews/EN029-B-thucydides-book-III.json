@@ -1,0 +1,398 @@
+{
+  "format": "HELLENIKA English direct philological review v1",
+  "pass": "EN029-B",
+  "work_id": "dny-aa",
+  "language": "en",
+  "status": "PARTIAL_DIRECT_GRC_REVIEW_NOT_PUBLISHED",
+  "source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "path": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+    "git_blob": "306731d2135843812bdebb46d63ab9d79a3814b8",
+    "bibliography": "Thucydides, Historiae, ed. Henry Stuart Jones, Oxford University Press, 1910 (reprint 1942); Perseus Digital Library, Tufts University.",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+    "attribution": "https://www.perseus.tufts.edu/",
+    "source_license": "CC BY-SA 4.0 as declared in the TEI header"
+  },
+  "previous_review": {
+    "path": "data/english-edition-reviews/EN029-A-thucydides-book-III.json",
+    "blob": "542f6ca9ec0f466794a9645f9a24fb13dadedb8e"
+  },
+  "base_draft_commit": "21564affffde1dd3562f0587e52d947963d7ae7a",
+  "coverage": {
+    "book": 3,
+    "source_sections": 470,
+    "draft_sections": 470,
+    "direct_reviewed": 32,
+    "revised": 15,
+    "retained": 17,
+    "cumulative_direct_reviewed": 181,
+    "cumulative_revised": 67,
+    "cumulative_retained": 114,
+    "remaining": 289,
+    "unresolved_textual_decisions": 1
+  },
+  "editorial_policy": {
+    "language": "British English",
+    "scope": "Second direct Greek reading of 3.39.1–3.44.4; preserve the distinction between justice and expediency and the structure of the Mytilenean debate. No independent corpus hash verification."
+  },
+  "open_issues": [
+    "3.44.2 contains a corrupt Greek reading; provisional reconstruction retained pending textual adjudication.",
+    "Independent corpus hash verification and runtime integration remain pending.",
+    "Remaining sections require direct English editorial review."
+  ],
+  "entries": [
+    {
+      "ref": "3.39.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "feb540983e71d1c29691272011c118a604229bd6f9fc040d066ddf736ced6f5a",
+      "english": "In attempting to turn you away from these habits, I declare that the Mytilenaeans have wronged you more than any other single city.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Clarify the force of μίαν and the superlative.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.2",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "0a20166b99f9c60a0a88c5f949bee95181eb028f3a1a593c269bc4b5db5baa07",
+      "english": "For I make allowances for those who revolted because they could not endure your empire or were compelled by the enemy. But those who possessed an island protected by walls, feared our enemies only at sea, where their own fleet of triremes afforded them protection, lived autonomously and were accorded the highest honours by us—when they acted in this way, what did they do other than plot against us and rise up against us rather than revolt (for revolt belongs to those suffering some violence), and seek to destroy us by siding with our bitterest enemies? And this is more terrible than if they had acquired power independently and made war upon us on their own.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain Cleon's explicit distinction between ἐπανίστημι and ἀφίστημι; simplify the concluding contrast.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.3",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "694e641f957f6b497b5c4d79d1acb0035f81ba6ccce4dd179fe0523a67b509a6",
+      "english": "Neither the misfortunes of their neighbours who had already revolted and been subdued by us served them as an example, nor did their present prosperity make them hesitate to enter upon danger. Emboldened regarding the future, and entertaining hopes greater than their strength but less than their wishes, they undertook war, resolving to set might before justice. For trusting that they would prevail in strength, they attacked us without having been wronged.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "ἐν ᾧ refers back to strength, not simply a moment in time.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.4",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "59f0059eabc658d7ae53a6405b8dba8ef4f150c30e08cee7516f8bf94f0efc01",
+      "english": "When cities attain great and unexpected prosperity in a very short time, it usually turns them towards insolence. Generally, successes that come to men in proportion to reasonable expectations are more secure than unexpected ones, and men, one might say, repel adversity more easily than they preserve prosperity.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Clarify the causal subject and the opposition between κατὰ λόγον and παρὰ δόξαν.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.5",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "37831c6efcac43938806982a6b04e28f2e275dd28c3d000681936666aa7952f5",
+      "english": "The Mytilenaeans ought long ago to have received no exceptional honours from us beyond those given to others, and they would not have proceeded to this degree of insolence. It is human nature in general to despise those who court one's favour and admire those who do not yield.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.6",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "6b5e9d69aca08a845dad4cb02c57f3de042172ca42be6d1fa7edea45ab79e749",
+      "english": "Let them now be punished as their offence deserves; do not attach the blame to the oligarchs and acquit the common people. For they all alike attacked you, although they could have turned to us and now been back in their city. But they thought it safer to share the risk with the oligarchs and joined them in revolt.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "βεβαιότερον refers to relative security of taking the risk with the oligarchs.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.7",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "81ce2344fa2850632ccdca0a4314f66b1a5b38a4d9eb3f85c631dc27bbcd5f17",
+      "english": "Consider, among the allies, if you impose the same penalties on those compelled by the enemy to revolt and those who do so voluntarily, who do you suppose will not revolt on some slight pretext, when success means liberation and failure entails no irreparable suffering?",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.39.8",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "a02b19e49fb2d63a8e15ee2a243eb8697c9c783c11b94b142ddc655803138eb8",
+      "english": "We shall have risked both our money and our lives against each city; if successful, you will receive a ruined city and henceforth be deprived of the revenue from which we derive our strength, and if unsuccessful we shall have enemies in addition to those we already have. The time in which we ought to be resisting our present enemies will be spent fighting our own allies.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain shift between first and second person and the revenue argument.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "9b7a662e097df44408f48f6a664704b7e3015f133b2fd4ee962fa055c7d9d82b",
+      "english": "We must therefore hold out no hope that they can establish by argument or purchase with money that they will obtain forgiveness on the ground that they erred as human beings. For they did not injure us involuntarily; they knowingly plotted against us. What is involuntary deserves forgiveness.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Clarify the hope of securing forgiveness through persuasion or payment.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.2",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "f9f1cd629dd63721c73f36b95e2511343cc4c1b64ca7731c60bab25b2191ef6e",
+      "english": "I therefore insist now, as I did on the first occasion, that you should not reverse your previous decisions or make the mistake of indulging the three things most injurious to an empire: pity, delight in speeches, and leniency.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve Cleon's threefold list: pity, delight in speeches, leniency.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.3",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "271178e6a931863ece3816d60e6a9081c4b20211af0b6c2fe8b5f07bdbb41d5d",
+      "english": "For pity is justly shown in return to one's equals, and not to those who will show no pity in return and are necessarily our enemies for ever; speakers who give pleasure by their words will have a contest on other, lesser matters, not on one in which the city, after a little pleasure, will suffer a great loss, while they themselves will receive a benefit in return for speaking well. And leniency is shown rather to those who will remain friendly in future than to those who will be left unchanged and no less hostile.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Use pity consistently for ἔλεος and οἶκτος in this rhetorical sequence.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.4",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "31980ac3c6fa5d3268cab454ac456a9c8e1315a9a3fc5aa85aa84223985411a0",
+      "english": "I sum up in one statement: if you follow me, you will at once do what is just towards the Mytilenaeans and what is advantageous to yourselves. If you decide otherwise, you will earn no gratitude from them but will rather pronounce judgement against yourselves. For if they rightly revolted, you ought not to rule them. But if, even though it is not right, you nevertheless insist on doing so, you must also punish these men in your own interests, even contrary to equity—or renounce your empire and practise virtue without danger.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve the conditional concession about unjust imperial rule and the tension between equity and expediency.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.5",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "f625bb7d0e8519346c4bab8e8b4b7ec75157bcc9937427352f8d4d9f844a1e70",
+      "english": "Resolve to retaliate with the same punishment, and do not show yourselves, who have escaped the danger, less sensitive than those who plotted against you, remembering what they would probably have done had they prevailed over you, particularly since they were the first to commit injustice.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.6",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "a8850aa3b3faf578d49516c4216e9c1398985083fe4251a782a66b32d785330d",
+      "english": "For it is above all those who injure someone without justification who pursue the matter to his destruction, fearing the danger from the surviving enemy; for a man who suffers injury without cause, if he escapes, is more dangerous than an enemy who fights on equal terms.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "χαλεπώτερος denotes a more formidable or dangerous adversary in this context.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.7",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "2b48ddc027e5513ccdfad3e4db67f9f42e9b4d719c3eccb65f82b71f3b616241",
+      "english": "Do not, therefore, become traitors to yourselves. Put yourselves in thought as nearly as possible in the position of suffering the injury, and recall how you would once have valued above everything the subjugation of these men. Now repay them, without weakening at the immediate sight of their present situation or forgetting the danger that once hung over you.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.40.8",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "31b13b074e0fdd396b915e86824e9e95e5bab07c44def425d50fc149df8773a8",
+      "english": "Punish these men as they deserve and establish a clear example for the other allies, that whoever revolts will be punished with death. For if they understand this, you will be less likely to neglect your enemies and fight your own allies.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.41.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "f5cbb4146b77600aaaac22e915df2ee423e1dbf807d444b7f005eb2953f90d5b",
+      "english": "Thus spoke Cleon. After him Diodotus son of Eucrates, who in the previous assembly had been the chief opponent of putting the Mytilenaeans to death, came forward on this occasion too and spoke as follows.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "6005e8c5164ded2376db7088cd71b35bbc037d53b539ad8ffa830413b5677e85",
+      "english": "I neither blame those who have brought forward the decision concerning the Mytilenaeans for reconsideration, nor praise those who object to repeated deliberation on the most important matters. I consider two things most opposed to sound deliberation: haste and anger, of which the former usually accompanies folly and the latter lack of cultivation and narrowness of judgement.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "ἀπαιδευσία is broader than formal education alone.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.2",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "3bacdf046182b472a32a1a46b991bc213319f6f8289acec166bf4b59dcc34e3d",
+      "english": "Anyone who contends that speeches cannot teach us about affairs is either unintelligent or has some private interest. He is unintelligent if he thinks that it is possible by some other means to explain the future, which is not manifest; he has a private interest if, wishing to persuade you to adopt something shameful, he thinks he could not speak well in defence of a bad cause, but could by skilful slander intimidate both his opponents and his hearers.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Supply the idiomatic complement of persuade without changing the argument.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.3",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "c768838696426f1987cc254298f5836bd22d3d8870bf528e14d383a88462daae",
+      "english": "Most difficult to deal with are those who further accuse speakers of making a display for money. If they charged them with ignorance, a man who failed to persuade would leave appearing less intelligent rather than unjust; but when an accusation of injustice is brought, success makes him suspect, and failure makes him appear unjust as well as unintelligent.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.4",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "e4d433182afcfcf5cb1614f6f1e7d79abcef7bc3212d23b2460d4db3c772982b",
+      "english": "The city gains no benefit from such a situation; through fear it is deprived of advisers. It would prosper most if it had citizens of this kind unable to speak, for it would then be persuaded into making the fewest mistakes.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "The demonstrative refers to the citizens who intimidate speakers with accusations, not all citizens.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.5",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "2ad550a82a023987a8a5cea6e58c3b519b9a93664997b22e332404dea188e996",
+      "english": "A good citizen should not intimidate his opponents but show himself the better speaker on equal terms. A prudent city should not add to the honours of the man who gives the best advice on most occasions, but neither should it diminish those he already possesses; and it should not merely refrain from punishing the man whose opinion does not prevail, but even refrain from dishonouring him.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve distinction between honour, punishment and dishonour.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.42.6",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "9ddbf014702ac1de90fb91fdd2e6b457800ffdf7013e0461b38f730681564d6b",
+      "english": "In that way the successful speaker would be least likely to say anything against his judgement to win favour in pursuit of still greater honours, and the unsuccessful speaker would not aspire to win the multitude over by gratifying it in the same manner.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.43.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "936b08efdd7798d73ef7188f60ce4a0436396a9117b0fe3f607a94ee2b842bd6",
+      "english": "We do the opposite of this. Moreover, even if a man is suspected of speaking for profit while nevertheless giving the best advice, through resentment at his merely conjectured gains we deprive the city of its manifest benefit.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Contrast the uncertain supposition of private gain with the evident public benefit.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.43.2",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "1e8c4fed2924ee2d0e1fcdd6f9ffc693b147d69d3c8ed6876ceebeac64c76924",
+      "english": "Matters have reached such a point that good proposals put forward straightforwardly are no less suspect than bad ones. Thus both the man who wishes to persuade you to the most terrible measures must win the multitude by deception, and the man who speaks for the better course must tell lies to gain your confidence.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.43.3",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "ec0a369da4b739e8c1a297bded2892eacd4e278ca7b6a486621dc89f0ae6b3f0",
+      "english": "Ours is the only city which, because of these suspicions, it is impossible to benefit openly without deceiving it; for anyone who manifestly offers a benefit is in return suspected of getting some hidden advantage for himself.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Compared with the corresponding pinned Greek section; no substantive change required in this reading.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.43.4",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "ec80784acd6d6a814bbfd5850c7204be92b8bc51fc4af53b41a9153cf174fdaf",
+      "english": "In the greatest matters and in circumstances such as these, you ought to expect us to speak with greater foresight than you, whose view is short-sighted, particularly because we are held accountable for our advice, whereas your hearing of it carries no accountability.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "δι’ ὀλίγου σκοπούντων contrasts limited foresight with περαιτέρω προνοοῦντας.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.43.5",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "ac5f00688b665115d08c63d95b1eba3dd595e7f8763e827f672f947f8a08675d",
+      "english": "For if the man who persuaded and the man who followed his advice suffered equally, you would judge more prudently. But now, on occasions when you suffer reverses, in whatever anger comes upon you, you punish the single judgement of the man who persuaded you, and not your own many judgements, although they shared in the error.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain contrast between one adviser and many voters sharing responsibility.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.44.1",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "6b6fb2191d90e5ebfc0f0e76c66b3b04114555df6001c886f1437ba6b4fe24c5",
+      "english": "I have come forward neither to speak in defence of the Mytilenaeans nor to accuse them. For if we are prudent, our contest is not about their wrongdoing but about the soundness of our own deliberation.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Remove the added explicit reference to Cleon; distinguish forensic defence from deliberative judgement.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.44.2",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "b25a712851547d9361a01ee0a011da0df96ee88ac1c28d4b04289613c6eba8d6",
+      "english": "Even if I demonstrate that they are utterly in the wrong, I shall not for that reason advise putting them to death, unless it is advantageous; nor, even if they had some claim to forgiveness, †would I grant it† if it did not appear good for the city.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "The Greek source marks †εἶεν† corrupt; provisional reconstruction retained with obeli. Further textual judgement needed.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.44.3",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "56856ec900557c737ad0897c2f7d0e7fec184d36ea77d1c82a1d994f191fbd36",
+      "english": "I think that we are deliberating about the future rather than the present. And as for the very point that Cleon insists upon most, that imposing death as the penalty will be advantageous in future as a means of diminishing revolts, I too insist upon what is good for the future, but reach the opposite conclusion.",
+      "decision": "RETAINED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Preserve opposing policy predictions, not a modern theory of deterrence.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    },
+    {
+      "ref": "3.44.4",
+      "draft_path": "data/english-edition-drafts/EN025-B-thucydides-book-III.json",
+      "draft_blob": "b00c57b71cec175e1f80e27fcfb803265cbd3403",
+      "source_grc_sha256": "70dbe6e92e68188f56720db84262849d72fe986c5f5944280bf3ece306b7586c",
+      "english": "I ask you not to reject the usefulness of my argument because of the plausibility of his. His argument, appearing more just in the light of your present anger against the Mytilenaeans, might perhaps win you over; but we are not engaged in a lawsuit against them, in which justice is required, but deliberating about them, with a view to how they will be useful to us.",
+      "decision": "REVISED_AFTER_DIRECT_GRC_REVIEW",
+      "note": "Retain the distinction between judicial justice and deliberative utility; δικαιότερος is qualified by the audience's present anger.",
+      "requires_english_philological_review": false,
+      "publication_ready": false
+    }
+  ]
+}
