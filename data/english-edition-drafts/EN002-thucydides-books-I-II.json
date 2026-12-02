@@ -1,0 +1,527 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P158.json",
+      "git_blob": "3e915c4ec73ae7be2484214e568458d3a6b2d6f5"
+    },
+    {
+      "path": "data/translation-deltas/P174.json",
+      "git_blob": "877a1619ab2b938ec3c4b8812595ed337b429c00"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN001-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.9.4",
+      "note": "P172 source audit identifies an unresolved discrepancy in independent XML normalisation; inherited hash is not independently certified. Review against actual corpus before publication."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.7.1",
+      "label": "Ενότητα 1.7.1",
+      "source_grc_sha256": "cfbf4d2c00df9db7b78a3ea970c38b4ff94c5b619656450eddd935aeaadf7a5b",
+      "modern_greek_source_pass": 158,
+      "english": "The cities founded more recently, when navigation had become easier and they themselves possessed greater financial resources, were built with walls directly on the coast. They occupied isthmuses for commercial purposes and to strengthen their respective positions against their neighbours. The older cities, however, both on the islands and on the mainland, had been built farther from the sea because piracy had long prevailed. People plundered one another, including those who lived near the coast without engaging in seafaring. The old cities remain inland to this day.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.8.1",
+      "label": "Ενότητα 1.8.1",
+      "source_grc_sha256": "b4e4f1ede36167d4d932181bdb557cd1d8faddb186597888f6ddf93ef27cdb85",
+      "modern_greek_source_pass": 158,
+      "english": "The islanders, Carians and Phoenicians, engaged just as extensively in piracy, for they had settled most of the islands. Here is a piece of evidence: when the Athenians purified Delos during this war and removed all the graves on the island, more than half of the dead were found to be Carians. They were identified by the equipment buried with them and by the manner of burial that the Carians still practise.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.8.2",
+      "label": "Ενότητα 1.8.2",
+      "source_grc_sha256": "cdd2e8afbe8226bea8920cb36eb8e8d07c7576ebd8d5194f2f3e0044bd4fd2aa",
+      "modern_greek_source_pass": 158,
+      "english": "When Minos established his fleet, maritime communications became easier, for he expelled the pirates from the islands at the same time as he settled colonists on most of them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.8.3",
+      "label": "Ενότητα 1.8.3",
+      "source_grc_sha256": "dd6b5df97d6d72e7539fba61af8ec28ff9331539b830a839d5bf893e0ba498a2",
+      "modern_greek_source_pass": 158,
+      "english": "The inhabitants of the coastal districts then began to accumulate greater wealth and live more permanently in their own lands. Some, as they grew richer, even surrounded their settlements with walls. The pursuit of profit induced the weaker to accept subjection to the stronger and enabled the more powerful, with their surplus resources, to bring the smaller cities under their control.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.8.4",
+      "label": "Ενότητα 1.8.4",
+      "source_grc_sha256": "4f4a434971b7ff51d9485b8ee68406cc310e710077f3d97ea55159646104ea4b",
+      "modern_greek_source_pass": 158,
+      "english": "Later, when this way of life had become more firmly established, they mounted their expedition against Troy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.9.1",
+      "label": "Ενότητα 1.9.1",
+      "source_grc_sha256": "f09355129c1a046ac628eff86f931b6fa248663f18dd57d1f2d0d590d1d75887",
+      "modern_greek_source_pass": 158,
+      "english": "Agamemnon, in my judgement, assembled the expeditionary force chiefly because he surpassed his contemporaries in power, rather than because he could bring along the suitors of Helen, who were bound by their oaths to Tyndareus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.9.2",
+      "label": "Ενότητα 1.9.2",
+      "source_grc_sha256": "beb5ff30f326db230658f05d12687e95b502e66c85f7174dec4eb5a89788527d",
+      "modern_greek_source_pass": 158,
+      "english": "Those Peloponnesians who have received the clearest traditions from earlier generations say that Pelops first gained power when he came from Asia with great wealth among people who were poor. Thus, although a foreigner, he gave his name to the country. His descendants subsequently enjoyed even greater good fortune. When Eurystheus went on campaign, he entrusted Mycenae and his authority to Atreus, his mother's brother, on account of their kinship. Atreus had taken refuge there to escape his father because of the death of Chrysippus. Eurystheus was killed in Attica by the Heraclids. Since he did not return, Atreus assumed the kingship of Mycenae and of all the territories Eurystheus had ruled. The Mycenaeans themselves wished this, for they feared the Heraclids and regarded Atreus as powerful, while he had won the goodwill of the people. In this way the descendants of Pelops became more powerful than those of Perseus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.9.3",
+      "label": "Ενότητα 1.9.3",
+      "source_grc_sha256": "a5baf01e28f97770b0306043b42746a04a5f3b415c8c42a17d9daf622e80dc71",
+      "modern_greek_source_pass": 158,
+      "english": "Agamemnon, I believe, inherited this power and at the same time surpassed the others in naval strength. He therefore assembled the expedition by relying more on fear than on goodwill.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.9.4",
+      "label": "Ενότητα 1.9.4",
+      "source_grc_sha256": "53099229086c3705c108dc9cf2252cb81b584da966a1603c2e96349c4cfcf6c8",
+      "modern_greek_source_pass": 158,
+      "english": "He himself appears to have arrived with the greatest number of ships and to have provided ships for the Arcadians as well, as Homer shows, if his testimony is accepted as sufficient. In the account of the handing down of the sceptre, Homer also says that Agamemnon ruled over 'many islands and all Argos'. Since he lived on the mainland, he could not have ruled islands beyond those nearby, which cannot have been numerous, unless he possessed some naval power. From this expedition we must also judge the state of affairs that preceded it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.10.1",
+      "label": "Ενότητα 1.10.1",
+      "source_grc_sha256": "4b6169352fee40a46e06229a98a2bac2a2cd23ee718576e85ed6a90c69fa6cbd",
+      "modern_greek_source_pass": 158,
+      "english": "The fact that Mycenae was small, or that some other settlement of that period appears insignificant today, is an unreliable basis on which to question whether the expeditionary force was as large as the poets declare and tradition maintains.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.10.2",
+      "label": "Ενότητα 1.10.2",
+      "source_grc_sha256": "7c7ce1da1e612d02817087535a415761ba3e60003c63c964fa6696755c7ca5e7",
+      "modern_greek_source_pass": 158,
+      "english": "If the city of the Lacedaemonians were deserted and only its sanctuaries and the foundations of its buildings remained, posterity, after a long lapse of time, would, I think, find it difficult to believe that its power had matched its reputation. Yet the Lacedaemonians occupy two-fifths of the Peloponnese and lead both the whole peninsula and many allies beyond it. Because their city is not a single compact settlement, has no magnificent sanctuaries or buildings, and consists of separate villages in the old Greek fashion, it would appear less impressive. If Athens suffered the same fate, its visible remains would lead people to suppose that its power had been twice what it actually was.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.10.3",
+      "label": "Ενότητα 1.10.3",
+      "source_grc_sha256": "907ebf79dd13317dde400aea57176d86a20ec5fba4d46a7786aa57ee9a79155f",
+      "modern_greek_source_pass": 158,
+      "english": "It is reasonable, then, to accept the account of the expedition and to judge cities by their power rather than their appearance. That expedition was greater than any that had preceded it, but fell short of those of our own day, if here too we are to place some trust in Homer's poetry. As a poet he naturally embellished and magnified it; yet even so it appears smaller.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.10.4",
+      "label": "Ενότητα 1.10.4",
+      "source_grc_sha256": "cbafa2b203afc86749282d5cbb30b2fd9762e9217bdeb3bfe553adf884192c42",
+      "modern_greek_source_pass": 158,
+      "english": "Of the twelve hundred ships, Homer represents those of the Boeotians as carrying a hundred and twenty men each, and those of Philoctetes fifty. In my view, he thus indicates the largest and smallest vessels, for in the Catalogue of Ships he gives the size of no others. In Philoctetes' ships he also shows that all the men were both rowers and combatants, since he describes everyone at the oars as an archer. Apart from the kings and senior officers, it is unlikely that many aboard did not row, especially as they had to cross the open sea with their military equipment and their ships were not fully decked, but fitted out in the old manner, more like pirate vessels.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.10.5",
+      "label": "Ενότητα 1.10.5",
+      "source_grc_sha256": "d451398382a86079364b3bd332bd876ea8a9300fd27fa4784925f41f63c0cd2d",
+      "modern_greek_source_pass": 158,
+      "english": "If one calculates the average number of men between the largest and smallest ships, those who reached Troy do not seem numerous for a joint expedition drawn from the whole of Greece.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.11.1",
+      "label": "Ενότητα 1.11.1",
+      "source_grc_sha256": "f231626eda980f655ff824e1b5385277b46109b4ce28918d927250b049e3e7af",
+      "modern_greek_source_pass": 158,
+      "english": "The reason was a shortage of money rather than a shortage of men. Unable to secure sufficient provisions, they took a smaller army, as large as they thought could be maintained there while fighting. After landing they won a battle, as is evident from the fact that otherwise they could not have fortified their camp. Yet even then they appear not to have employed their whole force. For lack of provisions they turned to cultivating the Chersonese and to plundering. Their dispersal enabled the Trojans more easily to hold out for ten years, since they could contend with whichever Greeks remained there at any given time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.11.2",
+      "label": "Ενότητα 1.11.2",
+      "source_grc_sha256": "12bbea18801739d4ff67fe129b3651ced102bed9ac17027c40a0dde9b63038fd",
+      "modern_greek_source_pass": 158,
+      "english": "Had they arrived with abundant provisions and fought continuously together, without dispersing to plunder and cultivate the land, they would easily have taken Troy by victory in battle. Even when dispersed, after all, they could hold their ground with the portion of the army that remained on each occasion. Had they settled before the city to besiege it, they would have captured it in less time and with less effort.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.11.3",
+      "label": "Ενότητα 1.11.3",
+      "source_grc_sha256": "048679c8f9c22cd168fa3b616fd9f5538ba2dfd0d29a7ceffc0569eed92bf7ba",
+      "modern_greek_source_pass": 158,
+      "english": "The shortage of money thus explains the weakness of the undertakings before the Trojan War. Even the Trojan War itself, the most renowned of all that had occurred until then, proves on the evidence of events to fall below its reputation and the impression of it that the poets have established.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.12.1",
+      "label": "Ενότητα 1.12.1",
+      "source_grc_sha256": "8c2add0386f9e2555275239d0e059634fa6333a7ef6d8f8d3086cc6f4b366ea5",
+      "modern_greek_source_pass": 158,
+      "english": "Even after the Trojan War, the peoples of Greece continued to migrate and settle elsewhere, so that the country could not attain stability and develop.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.12.2",
+      "label": "Ενότητα 1.12.2",
+      "source_grc_sha256": "7b00c347dd9bb1d5728930ba4f93d140e4f54bfd7e2066f95366fe9e468fcde6",
+      "modern_greek_source_pass": 158,
+      "english": "The delayed return of the Greeks from Ilium caused many upheavals. Internal conflicts broke out in most cities, and those who were driven into exile founded other cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.12.3",
+      "label": "Ενότητα 1.12.3",
+      "source_grc_sha256": "99b99b4cdc88822bd5b3a8066e260617b2a98e6b13819d64dc518308f05b6b3b",
+      "modern_greek_source_pass": 158,
+      "english": "Sixty years after the capture of Ilium, the present Boeotians were driven out of Arne by the Thessalians and settled in what is now Boeotia, formerly called the Cadmean land. A portion of them was already in that country and had sent men from there on the expedition against Ilium. Eighty years after the capture of the city, the Dorians, together with the Heraclids, took possession of the Peloponnese.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.12.4",
+      "label": "Ενότητα 1.12.4",
+      "source_grc_sha256": "3b38b027ebfbe66f2f740aa99e7ec12c4c54904671194b5a709dc35c2b0b70b3",
+      "modern_greek_source_pass": 158,
+      "english": "Only after a long time did Greece attain lasting stability. Once the migrations ceased, it sent out colonists. The Athenians settled Ionia and most of the islands, while the Peloponnesians founded most of the colonies in Italy and Sicily and in certain places elsewhere in Greece. All these colonies were founded after the Trojan War.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.1",
+      "label": "Ενότητα 1.13.1",
+      "source_grc_sha256": "ed145821c873e043ae6948e0b0074e89533b55555c17a43a7d4f36d25a698f97",
+      "modern_greek_source_pass": 158,
+      "english": "As Greece grew stronger and accumulated greater wealth than before, tyrannies were established in most cities because revenues were increasing. Previously there had been hereditary monarchies with defined prerogatives. Greece also began to equip fleets, and the Greeks turned increasingly towards the sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.2",
+      "label": "Ενότητα 1.13.2",
+      "source_grc_sha256": "85aa8d76d6c32cf3073b67ab82b65bee5e319e56c4b248fd18cd37a1f1e8bfe5",
+      "modern_greek_source_pass": 158,
+      "english": "The Corinthians are said to have been the first to practise shipbuilding in a manner very close to that of the present day, and the first triremes in Greece are said to have been built at Corinth.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.3",
+      "label": "Ενότητα 1.13.3",
+      "source_grc_sha256": "77be7c395b347766dee313f70c7d471e5c610359692ccca9247bfdf7d960c9d7",
+      "modern_greek_source_pass": 158,
+      "english": "Ameinocles, a Corinthian shipwright, appears also to have built four ships for the Samians. Some three hundred years elapsed between his visit to Samos and the end of this war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.4",
+      "label": "Ενότητα 1.13.4",
+      "source_grc_sha256": "2472218ac5c8052bdadb417b3d77977fc8bbfc3a03ef08baba041df349570bd2",
+      "modern_greek_source_pass": 158,
+      "english": "The earliest naval battle known to us was fought between the Corinthians and the Corcyraeans. From that battle to the same point in time about two hundred and sixty years elapsed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.5",
+      "label": "Ενότητα 1.13.5",
+      "source_grc_sha256": "76de344327dd1f3901bc72b4509dfd08d5dd7ede0a5760d5711b1b8a4c806a3c",
+      "modern_greek_source_pass": 158,
+      "english": "The Corinthians, whose city stood on the Isthmus, had always possessed a commercial centre. In earlier times the Greeks, both within and outside the Peloponnese, communicated with one another more by land than by sea and passed through Corinthian territory. The Corinthians consequently acquired economic power, as is evident also from the old poets, who called the place wealthy. When the Greeks began to travel more by sea, the Corinthians acquired ships and suppressed piracy. Drawing revenues from commerce by land and by sea alike, their city became powerful.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.13.6",
+      "label": "Ενότητα 1.13.6",
+      "source_grc_sha256": "f7835db1b72c8b12b51475eb7ef458383a165edf5e1411ee28608d3f7ca0947d",
+      "modern_greek_source_pass": 158,
+      "english": "Much later the Ionians also acquired a fleet, in the reigns of Cyrus, the first king of the Persians, and of his son Cambyses. While fighting Cyrus they maintained control of the sea off their coasts for a time. Polycrates, tyrant of Samos in the reign of Cambyses, subjugated various islands through the strength of his fleet and, having captured Rheneia, dedicated it to Delian Apollo. The Phocaeans, too, while founding Massalia, defeated the Carthaginians in naval battles.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.14.1",
+      "label": "Ενότητα 1.14.1",
+      "source_grc_sha256": "0303a24045d67fed21bbaa2ad447557edd42f0a8ec0311e93089881c1ac4b0c4",
+      "modern_greek_source_pass": 158,
+      "english": "These were the most powerful fleets. Although they were formed many generations after the Trojan War, they appear to have possessed few triremes and still to have been equipped mainly with fifty-oared vessels and long warships, like the fleets of the Trojan expedition.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.14.2",
+      "label": "Ενότητα 1.14.2",
+      "source_grc_sha256": "3e8fb2f3145185d3817c5b4cecc2c784e19b6e0e71ba612edea86e2ce13de5fa",
+      "modern_greek_source_pass": 158,
+      "english": "Shortly before the Persian Wars and the death of Darius, who succeeded Cambyses on the Persian throne, the tyrants of Sicily and the Corcyraeans acquired numerous triremes. These were the last substantial fleets formed in the Greek world before the expedition of Xerxes.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.14.3",
+      "label": "Ενότητα 1.14.3",
+      "source_grc_sha256": "6ddd55a41a24352a04c263380b8a24a2bef726ac485bb008bbe75f07c7479ede",
+      "modern_greek_source_pass": 158,
+      "english": "The Aeginetans, the Athenians and the others who possessed fleets had few vessels, mostly fifty-oared ships. Only later did Themistocles persuade the Athenians, who were at war with the Aeginetans and at the same time expecting the Persian invasion, to build the ships with which they fought at sea. Even these were not yet decked along their entire length.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.15.1",
+      "label": "Ενότητα 1.15.1",
+      "source_grc_sha256": "fa036151bf940d6ffbc0f5bfea0f87369eb9a407fd62e327d64ae543f5fe925c",
+      "modern_greek_source_pass": 158,
+      "english": "Such were the Greek fleets, both early and later. Those, however, who devoted themselves to naval affairs acquired considerable power through their revenues and their rule over others. With their fleets they subjugated islands, particularly those whose own land was insufficient for their needs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.15.2",
+      "label": "Ενότητα 1.15.2",
+      "source_grc_sha256": "446ada02002fc7d6f5ce7a6444592c9a36ccd06b9eee8e4344f52f37ca235e6f",
+      "modern_greek_source_pass": 158,
+      "english": "No war took place on land from which anyone derived substantial power. The wars that did occur were between neighbours sharing a frontier. The Greeks did not campaign far from home to subjugate others, for they had neither formed alliances as subjects of the larger cities nor undertaken joint expeditions on equal terms. Neighbouring cities fought chiefly on their own account.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.15.3",
+      "label": "Ενότητα 1.15.3",
+      "source_grc_sha256": "04e3f8fb7a72266f506bcbd8f5e423f69cd42c19300a78d33d70d9b7bb4b149b",
+      "modern_greek_source_pass": 158,
+      "english": "It was above all in the old war between the Chalcidians and the Eretrians that the other Greeks divided and allied themselves with one side or the other.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.16.1",
+      "label": "Ενότητα 1.16.1",
+      "source_grc_sha256": "7444f0df708f76a2e0058bb871e9476e315ee4f7c148412a55dd29e5ebcb2601",
+      "modern_greek_source_pass": 158,
+      "english": "Different obstacles to development arose in different places. When the power of the Ionians had advanced considerably, Cyrus and the Persian monarchy, having overthrown the rule of Croesus, campaigned against the Ionians and the other peoples from the river Halys to the sea and enslaved the mainland cities. Later Darius, through his superiority with the Phoenician fleet, subdued the islands as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.17.1",
+      "label": "Ενότητα 1.17.1",
+      "source_grc_sha256": "b274878bd99418f8cce9cb0ca06d086bba557444f13adc58b21f7f5471dfef22",
+      "modern_greek_source_pass": 158,
+      "english": "The tyrants of the Greek cities attended only to their own interests, their personal security and the advancement of their households. They governed their cities with the greatest possible caution and accomplished nothing of consequence, except perhaps something affecting their immediate neighbours. The tyrants of Sicily acquired the greatest power. Thus Greece remained constrained on every side for a long time, achieving nothing significant through common action, while the cities individually displayed less boldness.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.18.1",
+      "label": "Ενότητα 1.18.1",
+      "source_grc_sha256": "16ea3349b4e3acc167279927a99416ac940893eed570a1c76ee1529aa3f134a1",
+      "modern_greek_source_pass": 158,
+      "english": "The Lacedaemonians overthrew the tyrants of Athens and, elsewhere in Greece, where tyrannies had existed from very early times, most of the last remaining tyrants, except those of Sicily. In Sparta, from the time of the settlement of the Dorians who now inhabit it, internal conflicts lasted longer than in any other city known to us. Nevertheless, it acquired good government at a very early date and remained always free from tyranny. By the end of this war the Lacedaemonians had lived under the same constitution for a little more than four hundred years. Through the power this stability afforded them, they also regulated the affairs of other cities. A few years after the overthrow of the tyrannies in Greece came the battle of Marathon between the Medes and the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.18.2",
+      "label": "Ενότητα 1.18.2",
+      "source_grc_sha256": "d52ce1e7fd7df96891e265493e0c9456305987dcbef797b9cffdf41c41090192",
+      "modern_greek_source_pass": 158,
+      "english": "In the tenth year after that battle, the Persian king came again with a great expeditionary force to enslave Greece. Faced with the great danger, the Lacedaemonians, being superior in strength, led the Greeks who fought together. When the Medes drew near, the Athenians resolved to abandon their city, gathered their belongings, embarked on their ships and became a naval power. Shortly after they had jointly repelled the Persian king, the Greeks who had revolted from him and those who had fought together divided between the Athenians and the Lacedaemonians. These two powers had emerged as the strongest, the Lacedaemonians on land and the Athenians at sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.18.3",
+      "label": "Ενότητα 1.18.3",
+      "source_grc_sha256": "e9890fd4cff548d7210d98d45fc03121ce5ba4eb027abb42bf78a99d4d550a30",
+      "modern_greek_source_pass": 158,
+      "english": "For a short time their military alliance endured. Then the Lacedaemonians and the Athenians quarrelled and fought one another alongside their allies. Whenever the other Greeks came into conflict with one another, they now joined one side or the other. Thus, from the Persian Wars to this war, sometimes making treaties and sometimes fighting one another or their own revolted allies, they became well prepared for war and gained greater experience by training amid real dangers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.19.1",
+      "label": "Ενότητα 1.19.1",
+      "source_grc_sha256": "97c347eb7ec2487eb57595f04c4091b6b03c93c469fb54494dec81693396d4fe",
+      "modern_greek_source_pass": 158,
+      "english": "The Lacedaemonians led their allies without exacting tribute, but ensured that they were governed by oligarchies in a manner conducive to Spartan interests. The Athenians, in time, took possession of the ships of their allied cities, except those of the Chians and Lesbians, and required them all to pay a monetary contribution. Their own military preparations for this war therefore surpassed in scale the power they had possessed at their former height, although at that time they had their alliance intact at their side.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.20.1",
+      "label": "Ενότητα 1.20.1",
+      "source_grc_sha256": "bfa989143c738726cd958e4ea917e99e1b30e9cab7efa1cf4fc54b877ef1ede4",
+      "modern_greek_source_pass": 158,
+      "english": "Such were my findings concerning early times, although it is difficult to place confidence in every successive piece of evidence. People accept from one another what they hear about the past without examining it, even when it concerns their own country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.20.2",
+      "label": "Ενότητα 1.20.2",
+      "source_grc_sha256": "c507e7df40eb26d39dd32e564e82e36a0b9146d73025aa9d2844b4a49e1a07e5",
+      "modern_greek_source_pass": 158,
+      "english": "Most Athenians believe that Hipparchus was tyrant when Harmodius and Aristogeiton killed him. They do not know that it was Hippias, the eldest of the sons of Peisistratus, who ruled, and that Hipparchus and Thessalus were his brothers. On that day, at the last moment, Harmodius and Aristogeiton suspected that someone privy to their plan had disclosed it to Hippias, and so they left him alone, believing him already warned. Wishing, however, to venture some deed before being arrested, they encountered Hipparchus near the place called the Leocoreion, where he was arranging the Panathenaic procession, and killed him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.20.3",
+      "label": "Ενότητα 1.20.3",
+      "source_grc_sha256": "a71644667a6e0e29fd43936bf2f6b45c31a14f0f5118df7d4698bc7aff661604",
+      "modern_greek_source_pass": 158,
+      "english": "The other Greeks, too, hold mistaken beliefs about many things that still exist today and have not faded from memory with time. They suppose, for example, that the kings of the Lacedaemonians each have two votes instead of one, and that the Lacedaemonians have a company from Pitane, although no such company ever existed. So little effort do most people devote to the search for truth, and so readily do they turn to whatever lies conveniently to hand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.21.1",
+      "label": "Ενότητα 1.21.1",
+      "source_grc_sha256": "6d0f225bad27d60733b4bd97249a464c53537987d6dd4ff6e7374b5c0f9ae943",
+      "modern_greek_source_pass": 158,
+      "english": "Nevertheless, on the evidence I have presented, anyone who accepts that events occurred approximately as I have described them will not go far wrong. These conclusions may reasonably be preferred to the celebrations of poets, who adorned the events by magnifying them, and to the narratives of prose chroniclers, who sought more to please their audiences than to tell the truth. Those accounts cannot be verified, and much of what they relate has acquired, with time, the character of myth beyond the bounds of credibility. My findings rest on the clearest indications and are sufficient, considering the antiquity of the events.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.21.2",
+      "label": "Ενότητα 1.21.2",
+      "source_grc_sha256": "42dc3f68fb70693d6cf90783b8585c70649ae74aeb50cb6d4daa540539d810a7",
+      "modern_greek_source_pass": 158,
+      "english": "While men are fighting, they always regard the war in which they are engaged as the greater one; when they cease fighting, they admire the wars of old more. But to anyone who examines the events themselves, this war will appear greater than those.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.22.1",
+      "label": "Ενότητα 1.22.1",
+      "source_grc_sha256": "93bab94f3b9a2a23d4287298876afd4c5920bb41748f3ede42d497654e613d71",
+      "modern_greek_source_pass": 158,
+      "english": "As for the speeches delivered by the various speakers, whether before they entered the war or after they were already engaged in it, it was difficult to recall the actual words accurately, both for me in the cases I heard myself and for those who reported speeches to me from elsewhere. I have therefore rendered what I judged the circumstances on each occasion required each speaker to say, adhering as closely as possible to the general sense of what was actually spoken.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.22.2",
+      "label": "Ενότητα 1.22.2",
+      "source_grc_sha256": "3bbb93f2d5eb1b02ba007f51a2d6aadc10a645647081ef49f1132ef959ec5786",
+      "modern_greek_source_pass": 158,
+      "english": "As for the events of the war, I considered it right to write about them on the basis of what I had witnessed myself and what I had learned from others, examining each event as carefully as I could rather than relying on whatever information happened to reach me or on my own impressions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.22.3",
+      "label": "Ενότητα 1.22.3",
+      "source_grc_sha256": "d7d18a35a5f911d67fa15fe6f4aadb43468faa4199df93a8ca624a4e09dd9738",
+      "modern_greek_source_pass": 158,
+      "english": "The task of establishing the facts was laborious, for those who had witnessed the same events did not give the same account of them. Their testimony varied according to their sympathies for one side or the other, or according to their individual recollections.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.22.4",
+      "label": "Ενότητα 1.22.4",
+      "source_grc_sha256": "2cabd54b326ff18035cd145dd75810b16547d40c04cbcc39c6049e3b3094cc71",
+      "modern_greek_source_pass": 158,
+      "english": "The absence of legendary material may make the narrative less agreeable to hear. It will be enough for me, however, if it is found useful by those who wish to see clearly what happened and what, because of human nature, will one day recur in the same or a similar form. It was written as a possession for all time rather than as a competition piece to be heard and admired for a moment.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.1",
+      "label": "Ενότητα 1.23.1",
+      "source_grc_sha256": "a14e0f39c288df785589b83332f6c0a4f26731b20052e18460578a310641bbf3",
+      "modern_greek_source_pass": 158,
+      "english": "Of the military undertakings that preceded this war, the Persian Wars were the greatest. Yet even they were decided quickly, in two battles at sea and two on land. This war, by contrast, lasted a long time, and Greece experienced during it calamities such as it had never known in an equal span of time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.2",
+      "label": "Ενότητα 1.23.2",
+      "source_grc_sha256": "07cab0d71aeb9c537bd9582de6b1c316c087ea791044bd8a9e22cd2905fd024d",
+      "modern_greek_source_pass": 158,
+      "english": "Never before were so many cities captured and left desolate, some by non-Greek peoples and others by Greeks fighting one another. Some even changed their populations when they were taken. Nor had there been so many displacements and killings, some in the war itself and others as a result of civil conflict.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.3",
+      "label": "Ενότητα 1.23.3",
+      "source_grc_sha256": "84610a5dbf6596a50499b8456fb9677c3b00b67e081b5a61660fb2ad7f6cedcf",
+      "modern_greek_source_pass": 158,
+      "english": "Even events formerly reported by word of mouth and more rarely confirmed by fact ceased to seem incredible. Earthquakes struck vast areas simultaneously and with unusual intensity; eclipses of the sun occurred more frequently than people remembered from earlier times; in certain places severe droughts caused famines; and the plague inflicted immense harm and wiped out part of the population. All these calamities came together with the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.4",
+      "label": "Ενότητα 1.23.4",
+      "source_grc_sha256": "a204a9397d7dc51294c03812838cc75a16bfb52905caa23c88e683eb9a690561",
+      "modern_greek_source_pass": 158,
+      "english": "The Athenians and the Peloponnesians began it after breaking the Thirty Years' Peace that they had concluded following the capture of Euboea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.5",
+      "label": "Ενότητα 1.23.5",
+      "source_grc_sha256": "4e9e09c6cf17d79709945339cb360b71a2995b4814e9e1085fe93a720db6a7e5",
+      "modern_greek_source_pass": 158,
+      "english": "To explain why they broke it, I have first recorded the grievances they put forward and their differences, so that no one should ever need to inquire how so great a war arose among the Greeks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.23.6",
+      "label": "Ενότητα 1.23.6",
+      "source_grc_sha256": "2225f6046092a46729e9e81b040d0ef6e2e9b4b4decc64858de5025018e66613",
+      "modern_greek_source_pass": 158,
+      "english": "The underlying cause, which remained more unacknowledged than any other, was, in my judgement, that the Athenians, by acquiring ever greater power and causing fear among the Lacedaemonians, compelled them to fight. The reasons openly advanced by both sides for dissolving the treaty and entering the war were as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.3.1",
+      "label": "Ενότητα 2.3.1",
+      "source_grc_sha256": "3eba016666b56aaf3f51b6440c46deafe79f04b7494ff633ef0bc7a3ef337470",
+      "modern_greek_source_pass": 174,
+      "english": "When the Plataeans realised that the Thebans were inside and had taken the city by surprise, they were alarmed. Since they could not see them in the darkness, they supposed that far more had entered and agreed to negotiate with them. They accepted their proposals and remained quiet, especially as the Thebans were harming no one.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.3.2",
+      "label": "Ενότητα 2.3.2",
+      "source_grc_sha256": "af8360c60112d72e764acd806b129f4d88863574dfc7c7a3b0ee5b78328d6d0f",
+      "modern_greek_source_pass": 174,
+      "english": "During the negotiations, however, they realised that the Thebans were few and reckoned that they could easily defeat them if they attacked. Most of the Plataeans did not wish to abandon their alliance with Athens.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.3.3",
+      "label": "Ενότητα 2.3.3",
+      "source_grc_sha256": "bf42536e5affc96e2ea6cccd84acf53589adde8e1b71dbdf5bc43fcb0764dd0e",
+      "modern_greek_source_pass": 174,
+      "english": "They therefore decided to attack. They gathered by passing from house to house through openings they made in the party walls, so as not to be seen in the streets. They also placed wagons without draught animals in the streets to serve as barricades and made whatever other preparations they considered useful in the circumstances.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.3.4",
+      "label": "Ενότητα 2.3.4",
+      "source_grc_sha256": "20e4ba5c3ef009ea9d72442c335f6d3a0b322c3b1ec3a806248542571021d24b",
+      "modern_greek_source_pass": 174,
+      "english": "When they had prepared as best they could, they waited until shortly before dawn and, while it was still dark, came out of their houses against the Thebans. They wished to avoid fighting in daylight, when the Thebans would have greater confidence and face them on equal terms. In the darkness they would be more frightened and at a disadvantage against the Plataeans, who knew the city. They attacked at once and soon came to grips with them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.1",
+      "label": "Ενότητα 2.4.1",
+      "source_grc_sha256": "9771dcfbea22fd9647596cb2d9e6ce596eb4182da9979f42111eb0c13e9a25ec",
+      "modern_greek_source_pass": 174,
+      "english": "As soon as the Thebans realised that they had been deceived, they formed a close formation and repelled the attacks from whichever quarter they came.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.2",
+      "label": "Ενότητα 2.4.2",
+      "source_grc_sha256": "0f128bc16532035396f5cf36036af11eb4a8ae23565d6f867b95c3eab78af27e",
+      "modern_greek_source_pass": 174,
+      "english": "They repelled them two or three times. Then the Plataeans attacked with considerable support, while women and enslaved people shouted from the houses and threw stones and roof tiles at them. Heavy rain also broke out during the night. The Thebans became frightened, turned and fled through the city. Most did not know which passages would lead them out amid the darkness and mud, for it was the end of the lunar month. Their pursuers knew how to cut off their escape, and consequently most of them were killed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.3",
+      "label": "Ενότητα 2.4.3",
+      "source_grc_sha256": "ca051e8b350c9080c77625a2b2e6e7a89950f8bfc5f784767f2dee9526389914",
+      "modern_greek_source_pass": 174,
+      "english": "A Plataean shut the gate through which they had entered and which was the only one open. He secured the bar by inserting the metal spike from the butt of a javelin in place of its pin. Thus this exit too was closed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.4.4",
+      "label": "Ενότητα 2.4.4",
+      "source_grc_sha256": "2333b4d788f085134dcb59b2ec47018b755338c52d6b776d3ca2be5e0892bdaa",
+      "modern_greek_source_pass": 174,
+      "english": "As they were pursued through the city, some climbed the wall and jumped down outside. Most of these were killed. A few reached an unguarded gate unnoticed, cut through its bar with an axe supplied by a woman, and escaped. The others were soon detected. Still others were killed at scattered points throughout the city.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
