@@ -65,7 +65,7 @@ def collect(index, source, base):
                 else:
                     require("Μερική απόδοση" not in row["modern_greek"],"Unflagged partial "+ref)
                     full.append(row)
-            require(len(full)==obj["full_draft_entries"],"Full count mismatch")
+            require(len(full)==obj.get("full_draft_entries",len(rows)),"Full count mismatch "+str(p))
             drafts.append((p,git_blob(raw),full))
     report = {
         "work_id":WORK,"edition_file":ED,"canonical_total":len(source),"indexed_before":len(covered),
