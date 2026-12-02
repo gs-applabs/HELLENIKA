@@ -1,0 +1,1031 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P170.json",
+      "git_blob": "631f4e4124507128ee5c72a6b3bb020b7a7d11e1"
+    },
+    {
+      "path": "data/translation-deltas/P171.json",
+      "git_blob": "97d0d237e1c38a37e8231e71072b9324b9c6ea78"
+    },
+    {
+      "path": "data/translation-deltas/P172.json",
+      "git_blob": "a2f6adb7443085905abb51bb8d17565a1f6f474d"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN011-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.118.2",
+      "note": "Conclusion of the Fifty Years excursus; maintain chronological and causal distinctions."
+    },
+    {
+      "ref": "1.126–1.138",
+      "note": "Review religious terminology, inscriptions and embedded letters against ancient text, including attribution of reported traditions."
+    },
+    {
+      "ref": "1.140.1–1.144.4",
+      "note": "Complete speech of Pericles; check political and naval terminology against ancient text."
+    },
+    {
+      "ref": "1.146.1",
+      "note": "Book I final section. Both new English draft books now have nominal complete coverage; direct Greek review and publication remain pending."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.116.1",
+      "label": "Ενότητα 1.116.1",
+      "source_grc_sha256": "245466a510e112869bab6a63902ea87b87accda5fc615b99acd1ec2f712472cf",
+      "modern_greek_source_pass": 170,
+      "english": "When the Athenians learned of this, they sailed against Samos with sixty ships. Sixteen of these took no part in the battle. Some had departed for Caria to observe the movements of the Phoenician ships, and others for Chios and Lesbos to request assistance. With the remaining forty-four ships and with Pericles as one of their ten generals, they fought a naval battle near the island of Tragiae against seventy Samian ships, twenty of which carried troops. All were coming from Miletus. The Athenians were victorious.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.116.2",
+      "label": "Ενότητα 1.116.2",
+      "source_grc_sha256": "b592bcdbf64df1ecd5631580c786b0d4877bfa286b3371ba2235f5cdc69f2bec",
+      "modern_greek_source_pass": 170,
+      "english": "Later forty ships from Athens and twenty-five from Chios and Lesbos reinforced them. They landed, prevailed on land and besieged the city with three walls of circumvallation, while simultaneously blockading it by sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.116.3",
+      "label": "Ενότητα 1.116.3",
+      "source_grc_sha256": "c90b0e49624e5a60ddf18b4aebddb092beee73d583266428edd33bcc85fbcad1",
+      "modern_greek_source_pass": 170,
+      "english": "Pericles took sixty of the blockading ships and departed hurriedly towards Caunus and Caria when it was reported to him that Phoenician ships were sailing against them. Stesagoras and others had also left Samos with five ships to meet the Phoenician fleet.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.117.1",
+      "label": "Ενότητα 1.117.1",
+      "source_grc_sha256": "e08988af06736351e8aadb5dd12bffcd41d3b020cf47e54ea7af631b77bc776d",
+      "modern_greek_source_pass": 170,
+      "english": "Meanwhile the Samians made a sudden sortie with their ships and fell upon the unfortified camp. They destroyed the ships on guard, defeated in a naval battle those which came out to confront them and for approximately fourteen days controlled the sea around Samos. During this interval they imported and exported whatever they wished.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.117.2",
+      "label": "Ενότητα 1.117.2",
+      "source_grc_sha256": "59a04268596e58de964a85c985af27cfeca6d2e380a39c44ce3ebee8bb336693",
+      "modern_greek_source_pass": 170,
+      "english": "When Pericles returned, they were again blockaded by the fleet. Later forty ships arrived from Athens with Thucydides, Hagnon and Phormio, and twenty with Tlepolemus and Anticles. Another thirty came from Chios and Lesbos.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.117.3",
+      "label": "Ενότητα 1.117.3",
+      "source_grc_sha256": "2786f1994869db90275b5ad62fb5c880826b1dbdb395ae1492c54834fa70b8d5",
+      "modern_greek_source_pass": 170,
+      "english": "The Samians fought a brief naval engagement but could not hold out and succumbed to the siege in the ninth month. They capitulated, demolished their wall, gave hostages, surrendered their ships and agreed to repay the expenses of the war in instalments. The Byzantines too agreed to become subjects again as before.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.118.1",
+      "label": "Ενότητα 1.118.1",
+      "source_grc_sha256": "7031aa0599058091011e6654a0989f79b4fa0f1aded66e979e8acabebc49f5c1",
+      "modern_greek_source_pass": 170,
+      "english": "A few years later occurred the events mentioned previously, those at Corcyra and Potidaea and the other matters that furnished occasions for this war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.118.2",
+      "label": "Ενότητα 1.118.2",
+      "source_grc_sha256": "eed30b170c941e96a5f0f439fec072c454d61d3a9c7c56c1983396a77290b02f",
+      "modern_greek_source_pass": 170,
+      "english": "All these actions of the Greeks, in their conflicts with one another and with the Persians, took place within approximately fifty years, from the withdrawal of Xerxes to the beginning of this war. During this interval the Athenians consolidated their empire and became very powerful. The Lacedaemonians perceived this but did little to prevent it and remained inactive most of the time. Even previously they had not entered upon war readily unless compelled, and in part they were detained by wars of their own. But when the power of the Athenians had manifestly increased and they began to encroach upon their alliance, the Lacedaemonians judged that they could no longer tolerate it. They resolved to undertake this war with all their determination and, if they could, crush Athenian power.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.118.3",
+      "label": "Ενότητα 1.118.3",
+      "source_grc_sha256": "6fc247bf410440d4c8414a400ed9ff6fe0d93917f461640c9c3adf2ca7f67d89",
+      "modern_greek_source_pass": 170,
+      "english": "The Lacedaemonians themselves had thus decided that the treaty had been violated and that the Athenians were committing injustice. They sent men to Delphi to ask the god whether it would be better for them to fight. He is said to have given them an oracle declaring that they would prevail if they fought with all their strength, and that he himself would assist them whether they invoked him or not.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.119.1",
+      "label": "Ενότητα 1.119.1",
+      "source_grc_sha256": "63cfdeaa022b2e6afcb1170b9a65b87d9d8bba8d1ac8cc8be304ced17495f689",
+      "modern_greek_source_pass": 170,
+      "english": "They again summoned the allies, wishing to put to a vote whether they should go to war. When the envoys arrived and the assembly was held, the others said what they wished. Most accused the Athenians and demanded war. The Corinthians, fearing that Potidaea might meanwhile be destroyed, had already appealed privately to each city to vote for war. In the assembly they spoke last, as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.120.1",
+      "label": "Ενότητα 1.120.1",
+      "source_grc_sha256": "2198863d0a92e8baa16e71790e57adef8f22e9194776c2bf1cc6cda1b197a230",
+      "modern_greek_source_pass": 170,
+      "english": "Allies, we can no longer blame the Lacedaemonians for not having themselves voted for war and for not having now summoned us to decide upon it. Leaders ought to devote particular care to common affairs, while in their own affairs they ought to maintain equality with others, just as on other occasions they enjoy the foremost honours.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.120.2",
+      "label": "Ενότητα 1.120.2",
+      "source_grc_sha256": "1c0ec539feb2f89fc6703789bd6c8f5abab7f91b6cef6bcfb505a856faa4e1e8",
+      "modern_greek_source_pass": 170,
+      "english": "Those among us who have already come into conflict with the Athenians need no advice to guard against them. Those, however, who inhabit the interior, far from the routes of commerce, must understand that if they do not defend the coastal inhabitants, they will have greater difficulty bringing down their produce and receiving in exchange what the sea supplies to the land. Let them not, therefore, judge what is now being said unwisely, supposing it does not concern them. If they abandon the coast, they must expect that the danger may one day reach them also. Today they are deciding equally for themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.120.3",
+      "label": "Ενότητα 1.120.3",
+      "source_grc_sha256": "6922e367fbfdb6a23fdecdefd61b40ad5d5fe177842f2aba183644c07677c85f",
+      "modern_greek_source_pass": 170,
+      "english": "For this reason they must not hesitate to leave peace and undertake war. Prudent men remain at peace when they are not wronged. Courageous men, when wronged, pass from peace to war, and, as soon as a suitable opportunity presents itself, from war back to agreement. They are neither carried away by good fortune in war nor willing to endure injustice in order to enjoy the tranquillity of peace.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.120.4",
+      "label": "Ενότητα 1.120.4",
+      "source_grc_sha256": "d7b2815ccc2eebe3cb0e5a10c75eeefa358cd446a3318c745e0e9f02b3338385",
+      "modern_greek_source_pass": 170,
+      "english": "He who hesitates for the sake of pleasure, if he remains inactive, will very quickly lose the very comfort that makes him hesitate. And he who, because he prospers in war, seeks ever more has not understood that he is being carried away by a recklessness upon which he cannot rely.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.120.5",
+      "label": "Ενότητα 1.120.5",
+      "source_grc_sha256": "8875aeb300d097a4d5b1b74a3d3c3c6d12723c0a5a28bee334818d7bc00fb7cf",
+      "modern_greek_source_pass": 170,
+      "english": "Many ill-considered undertakings have succeeded because their opponents happened to exercise still worse judgement. Many more, which appeared well conceived, ended in disgraceful failure. No one executes a plan with the same confidence with which he conceives it. In safety we make our calculations at leisure, but when the time for action comes, fear makes us fall short of our plans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.121.1",
+      "label": "Ενότητα 1.121.1",
+      "source_grc_sha256": "17a634bde822d086f591803d3ae1bfb451afa691f3ae80376e7ee511064e5087",
+      "modern_greek_source_pass": 170,
+      "english": "We now begin the war because we are being wronged and have sufficient grievances. After repelling the Athenians, we shall end it at the appropriate time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.121.2",
+      "label": "Ενότητα 1.121.2",
+      "source_grc_sha256": "70064e3ac6dfb95fb30bd2025fb97b15a162bed63653088c9ff4744e41929380",
+      "modern_greek_source_pass": 170,
+      "english": "For many reasons we may reasonably expect to prevail. First, we are superior in numbers and military experience, and secondly, we all carry out orders with equal readiness.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.121.3",
+      "label": "Ενότητα 1.121.3",
+      "source_grc_sha256": "3e96e5cca14fa3ce9d38b1169f20417ebb865e54027822407bd869448be65b63",
+      "modern_greek_source_pass": 170,
+      "english": "We shall also equip a fleet, in which their power lies, from the resources available to each of our cities and with money from Delphi and Olympia. If we borrow money, we can attract their foreign crews by offering higher wages. The power of the Athenians is hired rather than their own. Ours is less exposed to such a danger, for it rests more upon our men than upon our money.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.121.4",
+      "label": "Ενότητα 1.121.4",
+      "source_grc_sha256": "e76690098a5edc78e621178e1e2e885a16df63b1972bfdee542519a25c21fc8b",
+      "modern_greek_source_pass": 170,
+      "english": "In all probability a single naval victory will suffice to subdue them. If they hold out, we too shall devote more time to training at sea. When we attain the same degree of skill, we shall surely prevail in courage. What we possess by nature they cannot acquire through instruction; their superiority in skill, however, we can eliminate by practice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.121.5",
+      "label": "Ενότητα 1.121.5",
+      "source_grc_sha256": "7478f4be231c2388209dd48c9bb9a6f092e494271dd23f75a5650a0030bba1df",
+      "modern_greek_source_pass": 170,
+      "english": "Whatever money is required for these purposes we shall contribute. It would be terrible if their allies did not tire of paying for their own enslavement, while we refused to spend in order to punish our enemies and at the same time preserve ourselves, lest they eventually take our money and employ it to injure us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.122.1",
+      "label": "Ενότητα 1.122.1",
+      "source_grc_sha256": "81b232f2e7fde36807d9f42a1fc2f76965842996c821921eae443f0a4a9311be",
+      "modern_greek_source_pass": 170,
+      "english": "We have other means of conducting the war. We can bring about revolts among their allies, which more than anything else will deprive them of the revenues on which their power rests, and establish a fortified post in their country. There are other possibilities which no one can now foresee. War follows predetermined rules very little; it devises most of its means for itself in accordance with what arises. Whoever meets it calmly acts with greater steadiness, while whoever gives way to anger suffers greater injuries.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.122.2",
+      "label": "Ενότητα 1.122.2",
+      "source_grc_sha256": "e80ff5307002613dcfc1307eac9d455fe0e249f5f3672793fcd3a1ccebf5352d",
+      "modern_greek_source_pass": 170,
+      "english": "Consider this also. If each of us had disputes with his neighbours over the boundaries of his land, we could tolerate it. But now the Athenians are sufficiently powerful against us all together and still more powerful against each city separately. Unless we repel them united, nation by nation and city by city, by common resolution, they will subdue us without difficulty while we are divided. And, however harsh it may be to hear, defeat brings nothing other than undisguised enslavement.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.122.3",
+      "label": "Ενότητα 1.122.3",
+      "source_grc_sha256": "5473cc54dcb17b74f2036310b302658a1695e16aea0848d6429722c53235ee6d",
+      "modern_greek_source_pass": 170,
+      "english": "It is a disgrace for the Peloponnese that this should even be discussed as a possibility and that so many cities should suffer at the hands of one. Either we shall be thought to suffer justly or to tolerate it through cowardice and prove inferior to our fathers. They liberated Greece, whereas we secure freedom not even for ourselves and allow one city to become a tyrant, although we claim the right to overthrow monarchs within each city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.122.4",
+      "label": "Ενότητα 1.122.4",
+      "source_grc_sha256": "16eab600914917041a06c2b7e487deae4c2fb24623afa812a9456bc6e48c8f0c",
+      "modern_greek_source_pass": 170,
+      "english": "We do not know how these things can be free from three of the worst evils: lack of judgement, cowardice or negligence. For surely you have not avoided them only to arrive at contempt for your opponent, which has injured most people and which, because it causes many to err, has finally acquired its opposite name, folly.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.123.1",
+      "label": "Ενότητα 1.123.1",
+      "source_grc_sha256": "d63eee54f500e8eec6df6d9395a5c5b0e0ff80eaff1a5cb040436bb1aa8ba152",
+      "modern_greek_source_pass": 170,
+      "english": "Why continue reproaching the past beyond what the present requires? For the future we must labour in meeting present necessities, since it is your ancestral custom to acquire virtues through toil. Do not change your habit because you now possess a little more wealth and power. It is not right to lose in abundance what you gained in privation. Enter upon the war with courage for many reasons. The god has given an oracle and promised to assist in person, and all the rest of Greece will fight alongside you, some through fear and others for their advantage.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.123.2",
+      "label": "Ενότητα 1.123.2",
+      "source_grc_sha256": "f014a39d25dec3cd0c155de51fdc78ece26202a996bf725002e6b2fffd061dee",
+      "modern_greek_source_pass": 170,
+      "english": "You will not be the first to violate the treaty. Even the god, in urging you to fight, regards it as already violated. On the contrary, you will be assisting cities that have been wronged. Those who attack first dissolve treaties, not those who defend themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.124.1",
+      "label": "Ενότητα 1.124.1",
+      "source_grc_sha256": "6554780c9c623f5b426394ac7d051787a3a77b47b239eea79b989a479081dd6d",
+      "modern_greek_source_pass": 170,
+      "english": "Since, therefore, you have sound reasons for war in every respect, and we all urge you jointly, and since community of interests is the firmest bond for cities and individuals, do not delay in assisting the Potidaeans, Dorians besieged by Ionians, although formerly the reverse was the case. Act also for the freedom of the others. We can no longer wait when some are already suffering injury and others will soon suffer the same if it becomes apparent that we have assembled but dare not defend ourselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.124.2",
+      "label": "Ενότητα 1.124.2",
+      "source_grc_sha256": "daeaa4cc1a2f05da8fd42337f6a3118e7b4c03a744548bb9379640e4f4b8a5fb",
+      "modern_greek_source_pass": 170,
+      "english": "Consider, then, allies, that we have reached the point where there is no other choice and that this is the best advice. Vote for war without fearing the immediate danger, looking towards the more lasting peace that will result from it. For peace is more firmly established after war, whereas abstention from war for the sake of tranquillity is not equally free from danger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.124.3",
+      "label": "Ενότητα 1.124.3",
+      "source_grc_sha256": "93b3cde196d3c233f9022c0b5607f15e2c46813d00204ba5a456d997fc2e79e6",
+      "modern_greek_source_pass": 170,
+      "english": "Let us regard the city that has become a tyrant in Greece as a threat to all alike, since it already rules some and designs to rule others. Let us subdue it by a common attack, so that henceforth we too may live without danger and those Greeks who are now enslaved may be liberated. Thus spoke the Corinthians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.125.1",
+      "label": "Ενότητα 1.125.1",
+      "source_grc_sha256": "ea7d53ac43d4cca0ce6b4d63860c61b3bc8ad3011bbf561a08351250cbb988a0",
+      "modern_greek_source_pass": 170,
+      "english": "The Lacedaemonians, having heard everyone's opinion, called upon all the allies present to vote in turn, both the great and the small cities. The majority voted for war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.125.2",
+      "label": "Ενότητα 1.125.2",
+      "source_grc_sha256": "578ce72e28a0aabaf092ab75ccc293f36fcdbb47bf8a8b658c54267be09a3c27",
+      "modern_greek_source_pass": 170,
+      "english": "Although they had made their decision, they could not begin immediately, being unprepared. They resolved that each city should procure what was necessary without delay. While they were making the necessary preparations, not even a year elapsed before they invaded Attica and openly began the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.1",
+      "label": "Ενότητα 1.126.1",
+      "source_grc_sha256": "050e982782adf40c1f971ea67833a7ef35fd1b8f0185b1eb84bd5e489fc3a895",
+      "modern_greek_source_pass": 170,
+      "english": "Meanwhile they sent embassies to the Athenians and put forward accusations, so that they might have as strong a justification for war as possible if the Athenians did not listen to them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.2",
+      "label": "Ενότητα 1.126.2",
+      "source_grc_sha256": "a76ccc6e9548497fbadb09979af9d7b4d7c5b0eab423271eac1dd5b43e15b9eb",
+      "modern_greek_source_pass": 170,
+      "english": "First the Lacedaemonians sent envoys and demanded that the Athenians expel those upon whom the pollution of the goddess rested. The origin of the pollution was as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.3",
+      "label": "Ενότητα 1.126.3",
+      "source_grc_sha256": "0a4d624ecf8dd62471aa311b2475fe5a4c8fd12ed284808d430ac7103470f899",
+      "modern_greek_source_pass": 170,
+      "english": "Cylon was an Athenian, a victor at Olympia in earlier times, of noble birth and great influence. He had married the daughter of Theagenes of Megara, who at that time was tyrant of Megara.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.4",
+      "label": "Ενότητα 1.126.4",
+      "source_grc_sha256": "969df5ac6904c11d86738123a5bf2f357b5a56f8f12d4ffb5bd83482cdbeb1e1",
+      "modern_greek_source_pass": 170,
+      "english": "When Cylon consulted the oracle at Delphi, the god told him to seize the Acropolis of Athens at the greatest festival of Zeus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.5",
+      "label": "Ενότητα 1.126.5",
+      "source_grc_sha256": "55c55ed4874f1daeb95408b1a90d9e9374ab24d77da72d28ebcac68e4f83ed0c",
+      "modern_greek_source_pass": 170,
+      "english": "Cylon obtained a military force from Theagenes and persuaded his friends to follow him. When the Olympic Games came round in the Peloponnese, he seized the Acropolis with the intention of becoming tyrant. He thought that this was the greatest festival of Zeus and that it particularly concerned him, since he had won a victory at Olympia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.6",
+      "label": "Ενότητα 1.126.6",
+      "source_grc_sha256": "69bd2f663784b05b32b5732ea5892cb8adfc415c669e6dceb4762a94c2881916",
+      "modern_greek_source_pass": 170,
+      "english": "He did not consider, however, whether the oracle meant the greatest festival in Attica or somewhere else, and the oracle did not make this clear. The Athenians also celebrate the Diasia, the greatest festival of Zeus Meilichios outside the city, where the entire people make, according to local custom, many pure offerings instead of animals. Believing that he had understood correctly, he proceeded with his undertaking.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.7",
+      "label": "Ενότητα 1.126.7",
+      "source_grc_sha256": "5f258f8db18eb9e42d09123eb0ed16b0ad87ecb1a6f9b2699cde291b731e3321",
+      "modern_greek_source_pass": 170,
+      "english": "When the Athenians learned of this, they flocked together from the countryside against them and, having encamped around the Acropolis, besieged it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.8",
+      "label": "Ενότητα 1.126.8",
+      "source_grc_sha256": "0df69f1ac7b428a3cc8aa6f7119d62d66947061092cf081de17da02579e80543",
+      "modern_greek_source_pass": 170,
+      "english": "As time passed, most of the Athenians grew weary of the prolonged siege and departed. They entrusted the guard to the nine archons and gave them full authority to deal with the matter as they judged best. At that time, indeed, the nine archons administered most public affairs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.9",
+      "label": "Ενότητα 1.126.9",
+      "source_grc_sha256": "94519e550fbb6a23bae19fcc4a85b48c7dc10f6116d46809f26fe76bf1db905d",
+      "modern_greek_source_pass": 170,
+      "english": "Cylon and his companions were in a sorry condition under siege, for they lacked food and water.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.10",
+      "label": "Ενότητα 1.126.10",
+      "source_grc_sha256": "95d7ddf976f0b1acb87de7f39e003563e8263cf8422630201e03ca380569d07b",
+      "modern_greek_source_pass": 170,
+      "english": "Cylon and his brother therefore escaped. The remainder, being hard pressed and some already dying of hunger, sat as suppliants at the altar on the Acropolis.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.11",
+      "label": "Ενότητα 1.126.11",
+      "source_grc_sha256": "aeada179b7801197efb18452c54f184f1e6b731804f30b0424926b64225a6222",
+      "modern_greek_source_pass": 170,
+      "english": "Those to whom the Athenians had entrusted the guard, seeing that the suppliants were dying within the sanctuary, induced them to rise on the promise that they would do them no harm. They led them out and killed them. Some who sat down on the way at the altars of the August Goddesses were killed there also. From that time those responsible and their descendants were called polluted and guilty of sacrilege against the goddess.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.126.12",
+      "label": "Ενότητα 1.126.12",
+      "source_grc_sha256": "d712bb34449005ca3c0b7e0e9386ecb2ea2e1fb1d43cd45c9ae53d4cd4d1a138",
+      "modern_greek_source_pass": 170,
+      "english": "The Athenians expelled those upon whom the pollution rested. Later Cleomenes the Lacedaemonian expelled them also with the assistance of an Athenian faction. They banished the living, dug up the bones of the dead and removed them from the city. Subsequently, however, the exiles returned, and their family is still in the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.127.1",
+      "label": "Ενότητα 1.127.1",
+      "source_grc_sha256": "72a12126cb1ca40e15c048df20fc4eb264ac73d4df1d3c87ce0dc5ae3f34cd36",
+      "modern_greek_source_pass": 170,
+      "english": "This, then, was the pollution which the Lacedaemonians demanded should be removed, on the pretext that they wished above all to redress the offence against the gods. They knew, however, that Pericles, son of Xanthippus, was connected with it through his mother, and believed that, if he were exiled, they would more readily obtain what they wanted from the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.127.2",
+      "label": "Ενότητα 1.127.2",
+      "source_grc_sha256": "988764f64f33d0be15de7e39aa181440d13bee011e40d41aa5ff07ba7f3009f1",
+      "modern_greek_source_pass": 170,
+      "english": "They did not hope so much that he would actually be exiled as that they would bring him into disrepute in his city, suggesting that the pollution which rested upon him would constitute one of the causes of the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.127.3",
+      "label": "Ενότητα 1.127.3",
+      "source_grc_sha256": "478b8aab15427e8c7723214dde49b8ffed36ad52e1bee7044bb836d640349c5c",
+      "modern_greek_source_pass": 170,
+      "english": "Being the most powerful man of his time and directing the policy of the city, he opposed the Lacedaemonians in everything. He did not allow the Athenians to yield and urged them towards war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.1",
+      "label": "Ενότητα 1.128.1",
+      "source_grc_sha256": "87c77895b03c2f9a3afb4b58c2ac3b1e1a58384a9e9f8263388def810f1f1954",
+      "modern_greek_source_pass": 170,
+      "english": "The Athenians, for their part, demanded that the Lacedaemonians remove the pollution of Taenarum. On one occasion the Lacedaemonians had induced Helots who had taken refuge as suppliants in the sanctuary of Poseidon at Taenarum to rise, had led them out and killed them. For this reason they themselves believe that the great earthquake at Sparta occurred.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.2",
+      "label": "Ενότητα 1.128.2",
+      "source_grc_sha256": "1566f2237b7c93527a6ddfb41e617ec58beca3e3d0898bbfb42449672ddb32f2",
+      "modern_greek_source_pass": 170,
+      "english": "They also demanded that they remove the pollution of Athena of the Bronze House, which had arisen as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.3",
+      "label": "Ενότητα 1.128.3",
+      "source_grc_sha256": "54621c3e04f664db3c3b5cdd807914cf467fc174ff5eeed2cef4b3b076df05c9",
+      "modern_greek_source_pass": 170,
+      "english": "When the Spartans first recalled Pausanias the Lacedaemonian from his command in the Hellespont and tried him, he was acquitted of the charge of wrongdoing. They did not send him out again officially, but on his own initiative he took a trireme from Hermione and reached the Hellespont without the approval of the Lacedaemonians. He said that he was going to fight on the side of the Greeks. In reality he went to pursue his dealings with the king, as he had attempted on the first occasion, seeking power over the Greeks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.4",
+      "label": "Ενότητα 1.128.4",
+      "source_grc_sha256": "21a38ae4d78b83dd8bcf95fcfdada9ede0cad8d7a2e7dece6237979f5b2acfb7",
+      "modern_greek_source_pass": 170,
+      "english": "By the following action he first rendered a service to the king and laid the foundations of his entire scheme.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.5",
+      "label": "Ενότητα 1.128.5",
+      "source_grc_sha256": "b08eab86e9dad3f838b74c5ff5a7dbfbb3a9f405a85ea536dc4b9025189d8ca4",
+      "modern_greek_source_pass": 171,
+      "english": "When he had captured Byzantium on his earlier expedition after leaving Cyprus, the city had been held by the Persians, and certain relatives and other members of the king's household had been taken prisoner there. These prisoners he then sent back to the king without the knowledge of the other allies, spreading the report that they had escaped from him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.6",
+      "label": "Ενότητα 1.128.6",
+      "source_grc_sha256": "0940033771113018ff875a2f3bbe100a70b232727ed593396144599e2668307f",
+      "modern_greek_source_pass": 171,
+      "english": "He did this in conjunction with Gongylus of Eretria, to whom he had entrusted Byzantium and the prisoners. He also sent the king a letter through Gongylus. As was discovered later, the letter was as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.128.7",
+      "label": "Ενότητα 1.128.7",
+      "source_grc_sha256": "004748d1a75e9b9e212ff5fba7a682a7e4b5c8698ae6e74bbf5af23c626503f7",
+      "modern_greek_source_pass": 171,
+      "english": "Pausanias, leader of Sparta, wishing to do you a favour, sends back to you these men whom he captured by arms. I intend, if you too agree, to marry your daughter and place Sparta and the rest of Greece under your rule. I believe that I can achieve this if we plan it together. If any of these proposals pleases you, send a trustworthy man to the coast so that henceforth we may communicate through him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.129.1",
+      "label": "Ενότητα 1.129.1",
+      "source_grc_sha256": "5f85a185f169426275123f7fed90f13d73ef0c93a83df907399024eafff1c287",
+      "modern_greek_source_pass": 171,
+      "english": "Such was the letter. Xerxes was delighted, sent Artabazus, son of Pharnaces, to the coast and instructed him to assume the satrapy of Dascylium, replacing the former governor Megabates. He also entrusted him with a letter in reply for Pausanias at Byzantium, to deliver as soon as possible and show the royal seal. Whatever Pausanias asked of him concerning his affairs, he was to perform as effectively and faithfully as he could.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.129.2",
+      "label": "Ενότητα 1.129.2",
+      "source_grc_sha256": "e115a55c513fd84b92d8d3b258f0a8e644163405a187b9a12e2c47bf90a2bf7e",
+      "modern_greek_source_pass": 171,
+      "english": "When he arrived, Artabazus did what he had been instructed to do and delivered the letter.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.129.3",
+      "label": "Ενότητα 1.129.3",
+      "source_grc_sha256": "3b29cf41ff3c5c00029df66dfb217817f1bf2f4248b58f9894ae639e4b7c8f1b",
+      "modern_greek_source_pass": 171,
+      "english": "The reply was as follows. 'King Xerxes says to Pausanias: your benefaction concerning the men you saved for me from Byzantium beyond the sea shall remain recorded for ever in our house. Your proposals meet with my approval. Let neither night nor day delay you in accomplishing what you promise me. Let neither the expenditure of gold or silver nor the number of troops, if they should need to be sent anywhere, hinder you. With Artabazus, a worthy man whom I have sent to you, proceed confidently in my affairs and yours, as will be best for us both.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.130.1",
+      "label": "Ενότητα 1.130.1",
+      "source_grc_sha256": "65623db1856d70b0f86cc44f1f747287e27405eb5654d66e8b6f578e5f45fad8",
+      "modern_greek_source_pass": 171,
+      "english": "Pausanias already enjoyed great prestige among the Greeks for his leadership at Plataea. When he received the letter, his arrogance grew still greater, and he could no longer live in accordance with established customs. He went out from Byzantium dressed in Persian attire, and when travelling through Thrace he was accompanied by Median and Egyptian bodyguards. He laid his table in the Persian manner and was unable to conceal his intentions. In small actions he revealed beforehand what he intended later to undertake on a greater scale.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.130.2",
+      "label": "Ενότητα 1.130.2",
+      "source_grc_sha256": "28b12bcd1105a5d4db46bb97661dd7d2cf380b2c9e037609e8a6c67b538ef7c0",
+      "modern_greek_source_pass": 171,
+      "english": "He had become inaccessible and in his anger treated everyone with such harshness that no one could approach him. This was one of the principal reasons why the alliance went over to the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.131.1",
+      "label": "Ενότητα 1.131.1",
+      "source_grc_sha256": "0b6a30891cfd7de427635369d6f5325b3db922bbe87d926d640bcf9aca2cf788",
+      "modern_greek_source_pass": 171,
+      "english": "When the Lacedaemonians learned of these things, it was for these very reasons that they recalled him the first time. When he sailed out a second time with the ship from Hermione without their orders, he again appeared to be behaving in the same manner. The Athenians expelled him from Byzantium by force after a siege, but he did not return to Sparta. He established himself at Colonae in the Troad, and the Lacedaemonians received reports that he was in communication with the Persians and that he was remaining there for no good purpose. The ephors then waited no longer. They sent a herald with a scytale and ordered him to return with him; otherwise the Spartans would declare war upon him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.131.2",
+      "label": "Ενότητα 1.131.2",
+      "source_grc_sha256": "0d9dc62f97d20d13ef48722ea4c418bab3304a9ee5910c9185c265d7f08e8be4",
+      "modern_greek_source_pass": 171,
+      "english": "Wishing to arouse as little suspicion as possible, and believing that by money he would free himself from the accusation, he returned to Sparta a second time. The ephors at first imprisoned him, for they have the authority to do this even to the king. Later he contrived to get out and declared himself ready to stand trial if anyone came forward to prove the accusations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.132.1",
+      "label": "Ενότητα 1.132.1",
+      "source_grc_sha256": "891f59e6341cfedce152c2e4790ea2f14d039c3a7bcb182d6ed3b193397c28ea",
+      "modern_greek_source_pass": 171,
+      "english": "Neither his enemies nor the Spartan state possessed clear evidence upon which they could rely in punishing a man of royal descent who then held a position of honour. As a kinsman of King Pleistarchus, son of Leonidas, he was his guardian while the king was still a minor.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.132.2",
+      "label": "Ενότητα 1.132.2",
+      "source_grc_sha256": "dcc0ae4b7f64eb59cd73f27cdbae20340817814a74fc2b5413b3c06a2e7d64bf",
+      "modern_greek_source_pass": 171,
+      "english": "His contempt for the laws and imitation of Persian manners gave rise to many suspicions that he did not wish to remain on an equal footing with others. They examined the rest of his conduct also, to see whether he had departed from established customs. They remembered that he had once demanded that the following couplet be engraved in his name alone upon the tripod at Delphi, which the Greeks had dedicated from the spoils of the Persians: 'Having as leader of the Greeks destroyed the army of the Medes, Pausanias dedicated this monument to Phoebus.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.132.3",
+      "label": "Ενότητα 1.132.3",
+      "source_grc_sha256": "7a6ce69379d43e0205ae3c589e8ac66fd822580b5f497162260c7d3390659f6d",
+      "modern_greek_source_pass": 171,
+      "english": "The Lacedaemonians had immediately erased the couplet from the tripod and engraved the names of all the cities which together defeated the Persian and dedicated the offering. The action of Pausanias had been regarded as an offence even then. Now, with matters having reached this point, it seemed still more consistent with his present intentions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.132.4",
+      "label": "Ενότητα 1.132.4",
+      "source_grc_sha256": "9fde8d91ea6874e97e4f8818f74eceb2eea84217ed394215666f290cf43d1f84",
+      "modern_greek_source_pass": 171,
+      "english": "They were also receiving information that he was in communication with the Helots, and this was indeed the case. He promised them freedom and civic rights if they rose together with him and assisted him in carrying out his entire scheme.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.132.5",
+      "label": "Ενότητα 1.132.5",
+      "source_grc_sha256": "6df135a76a409b4ebcd8d868e54b91b7d62fe78686103b4d6f41f4893a0666cf",
+      "modern_greek_source_pass": 171,
+      "english": "Even so, they did not consider it right to take action against him on the strength of accusations made by a few Helots. They followed their custom of not hastily taking an irrevocable decision concerning a Spartan without indisputable evidence. Finally, it is said, the affair was disclosed to them by a man from Argilus, formerly the lover of Pausanias and one of his most trusted associates, who was to deliver to Artabazus the latest letters for the king. He reflected with fear that none of the previous messengers had returned. He made a copy of the seal so that the opening might not be discovered if his suspicion were mistaken or if Pausanias asked to alter something in the letter. He opened the letters and found in them, as he had feared, an order for his own death as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.133.1",
+      "label": "Ενότητα 1.133.1",
+      "source_grc_sha256": "aca224ad5c9d42069836048a7860d6156fb04eff88f3ce01902447409333c5b2",
+      "modern_greek_source_pass": 171,
+      "english": "When the man showed them the letters, the ephors were more convinced, but wished to hear Pausanias himself also. By arrangement the messenger went as a suppliant to Taenarum and set up a hut divided in two by a partition, behind which he concealed some of the ephors. When Pausanias came and asked why he had taken refuge as a suppliant, they heard everything clearly. The messenger protested about what had been written against him and related all the other matters one by one. He had never compromised Pausanias in his missions to the king, yet as his reward he was destined for the same fate as most of the envoys. Pausanias admitted these things, asked him not to be angry over the incident, assured him that he could safely rise from the sanctuary and begged him to depart as soon as possible so that their dealings should not be impeded.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.134.1",
+      "label": "Ενότητα 1.134.1",
+      "source_grc_sha256": "f9302a66f3179b65a3456dbc26ab1df5f133f160886d4dedcc43d59795b0f5bd",
+      "modern_greek_source_pass": 171,
+      "english": "Having heard his words clearly, the ephors then departed. Now certain, they prepared to arrest him within the city. It is said that, when they were about to seize him in the street, Pausanias understood from the expression of one approaching ephor why he was coming. Another, out of goodwill, gave him a discreet signal. Pausanias ran and managed to take refuge in the nearby sanctuary of Athena of the Bronze House. He entered a small building within the sanctuary so as not to suffer in the open air, and remained there.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.134.2",
+      "label": "Ενότητα 1.134.2",
+      "source_grc_sha256": "b485e6e82e23d4b760fd8af7aff1b4d724b7fd78b00bd13ce6f88cf23ffc8427",
+      "modern_greek_source_pass": 171,
+      "english": "At first they did not catch him. Then they removed the roof of the building, waited to make sure that he was inside, confined him and blocked the entrances with masonry. They remained around him until hunger overcame him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.134.3",
+      "label": "Ενότητα 1.134.3",
+      "source_grc_sha256": "41627c906dd9555a68d96a4f108cb8be0148e46cf7edc305a7352fc8d93946af",
+      "modern_greek_source_pass": 171,
+      "english": "When they realised that he was about to expire within, they brought him out of the sanctuary while he was still breathing. As soon as they brought him out, he died.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.134.4",
+      "label": "Ενότητα 1.134.4",
+      "source_grc_sha256": "ab38d2e1367973b872fbfab9f1203b17d85e52fdf957f188ba84b2c3eeeb3972",
+      "modern_greek_source_pass": 171,
+      "english": "They initially intended to cast him into the Ceadas, where they threw criminals, but then decided to bury him somewhere nearby. Later the god at Delphi gave the Lacedaemonians an oracle instructing them to transfer his grave to the place where he had died. It is still there today, in front of the sacred enclosure, as the inscriptions on the pillars indicate. Because their action constituted a pollution, the god ordered them to render to Athena of the Bronze House two bodies in place of one. They accordingly made two bronze statues and dedicated them in place of Pausanias.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.135.1",
+      "label": "Ενότητα 1.135.1",
+      "source_grc_sha256": "9b3d5fa8b80552f351f1c522951aefd20c3d00902ddca34a0cbb128432017682",
+      "modern_greek_source_pass": 171,
+      "english": "The Athenians, since the god too had judged the action to be a pollution, in their turn demanded that the Lacedaemonians remove it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.135.2",
+      "label": "Ενότητα 1.135.2",
+      "source_grc_sha256": "9a46a61b971dc41c13300da76fd250ec7a6e12c1311c9d5424bc2b7e7f37dad6",
+      "modern_greek_source_pass": 171,
+      "english": "The Lacedaemonians sent envoys to the Athenians and accused Themistocles also of participating in the dealings of Pausanias with the Persians, as they maintained they had discovered from the investigation into Pausanias. They demanded that he be punished in the same manner.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.135.3",
+      "label": "Ενότητα 1.135.3",
+      "source_grc_sha256": "df4f6d96292c36c094bc7a4239744b8a0485f3916c84ae9e7ede9a3873b6eb8c",
+      "modern_greek_source_pass": 171,
+      "english": "The Athenians were persuaded. Themistocles had already been ostracised and was living at Argos, but visited the rest of the Peloponnese also. Together with the Lacedaemonians who were eager to participate in the pursuit, the Athenians sent men instructed to bring him back wherever they found him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.136.1",
+      "label": "Ενότητα 1.136.1",
+      "source_grc_sha256": "902ac1fb156100acea48d52d3077aa058d4fd96736dd04f1447ab913b15408d2",
+      "modern_greek_source_pass": 171,
+      "english": "Themistocles learned of this in time and fled from the Peloponnese to Corcyra, of which he was a benefactor. The Corcyraeans, however, said they were afraid to keep him lest they incur the hostility of the Lacedaemonians and Athenians, and conveyed him to the opposite mainland.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.136.2",
+      "label": "Ενότητα 1.136.2",
+      "source_grc_sha256": "56f1df77f2243dd6dc20850d3ef3e62b61a72b059f95af6f41dd40cf05426b7e",
+      "modern_greek_source_pass": 171,
+      "english": "Those commissioned to apprehend him pursued him, following information about his progress. At a difficult moment he was compelled to seek lodging with Admetus, king of the Molossians, who was no friend of his.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.136.3",
+      "label": "Ενότητα 1.136.3",
+      "source_grc_sha256": "9d4fd53c0ed3999f104c541d8992d14f21bad4e580a916a88e20dbd531c3ac4f",
+      "modern_greek_source_pass": 171,
+      "english": "Admetus happened to be absent. Themistocles appealed as a suppliant to his wife, and she advised him to take their child in his arms and sit at the hearth.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.136.4",
+      "label": "Ενότητα 1.136.4",
+      "source_grc_sha256": "2b1588a68f2bfb7de15f7771d9a5d35e7a3b6114874162973c9e87d0bc7100cb",
+      "modern_greek_source_pass": 171,
+      "english": "When Admetus arrived shortly afterwards, Themistocles disclosed his identity. He asked him, if he had once opposed some request of his to the Athenians, not to take revenge upon him now that he was a fugitive. He was now much weaker than Admetus, and it was noble to take vengeance upon equals on equal terms. Moreover, he himself had then opposed Admetus in some request that did not concern his life. But if Admetus handed him over, he would deprive him of his life. He explained who was pursuing him and why.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.137.1",
+      "label": "Ενότητα 1.137.1",
+      "source_grc_sha256": "30b56de4013bb55a85b62202bf796634af9253962e7dda70c9c9f6563eb26a43",
+      "modern_greek_source_pass": 171,
+      "english": "Admetus heard him and raised him up together with his son, whom Themistocles held in his arms. This was the most powerful form of supplication. Shortly afterwards, when the Lacedaemonians and Athenians arrived and pressed their case with many arguments, he did not hand him over. Since Themistocles wished to go to the Persian king, he sent him by land to the other sea, to Pydna, which belonged to Alexander.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.137.2",
+      "label": "Ενότητα 1.137.2",
+      "source_grc_sha256": "dc32d19d1d7571639c953c4f040f6aa08200b4526f2e38acaa0aab265bd36c3e",
+      "modern_greek_source_pass": 171,
+      "english": "There he found a merchant ship sailing for Ionia and embarked. A storm brought it to the Athenian fleet besieging Naxos. No one aboard knew him. In fear he told the captain who he was and why he was fleeing. If he did not save him, Themistocles would say that he was carrying him for payment. For their safety no one must disembark until they could put to sea. If he listened to him, he would repay the favour as it deserved. The captain agreed, remained at anchor in the open sea beyond the Athenian fleet for a day and a night, and subsequently reached Ephesus.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.137.3",
+      "label": "Ενότητα 1.137.3",
+      "source_grc_sha256": "33b722ae17d839e803fdf5f22e862795051e2d343aaab2f0762e54d72458ea2c",
+      "modern_greek_source_pass": 171,
+      "english": "Themistocles rewarded him with money, for his friends later sent him money from Athens, and what he had set aside at Argos also reached him. He then travelled inland with one of the Persians from the coast and sent a letter to Artaxerxes, son of Xerxes, who had recently ascended the throne.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.137.4",
+      "label": "Ενότητα 1.137.4",
+      "source_grc_sha256": "12b5a70718eead9f0f2824766cb67c58b6adc030b0149f4ce371cfa2f3d364d2",
+      "modern_greek_source_pass": 171,
+      "english": "The letter was as follows. 'I, Themistocles, come to you. Of the Greeks I inflicted the greatest evils upon your house while I was compelled to repel your father who came against me. But I did him a still greater service when his return was a matter of safety for me and danger for him. A favour is therefore owed me.' He meant that he had sent Xerxes written warning at Salamis concerning his withdrawal and had falsely claimed that it was through his own intervention that the bridges had not then been destroyed. 'I now come, capable of rendering you great services and persecuted by the Greeks for my friendship towards you. I wish to wait a year and then explain to you myself why I have come.'",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.1",
+      "label": "Ενότητα 1.138.1",
+      "source_grc_sha256": "11b7950a96b1c5fe127534fa9842db33b3595e68de4d6ebb38226c0638068936",
+      "modern_greek_source_pass": 171,
+      "english": "The king, it is said, admired his intelligence and told him to do as he requested. During the period of waiting Themistocles learned as much as he could of the Persian language and the customs of the country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.2",
+      "label": "Ενότητα 1.138.2",
+      "source_grc_sha256": "6e4497a60c6f37e0e69b3b7bf89fe9dec62a9abb573815f54ac998fb5de61716",
+      "modern_greek_source_pass": 171,
+      "english": "When he presented himself after a year, he acquired an influence with the king such as no Greek had acquired before. He was aided by his existing reputation and by the hope he held out to the king that he would subjugate Greece for him, but chiefly by the prudence he displayed in practice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.3",
+      "label": "Ενότητα 1.138.3",
+      "source_grc_sha256": "1f0b7b62290ed68a7711182351660b5f6470ec27456edb12bf1658eb288cb677",
+      "modern_greek_source_pass": 171,
+      "english": "Themistocles displayed the power of his natural gifts as no one else did, and in this respect deserved particular admiration. Through his innate judgement, without having acquired it through previous learning or cultivated it by subsequent study, he judged urgent circumstances better than anyone with very little reflection and foresaw better than anyone what would happen in the more distant future. He could explain matters he had undertaken, but judged satisfactorily even matters he did not know from experience. He discerned better than others what would go well or badly while affairs were still uncertain. In short, thanks to his natural gifts and with very little preparation, he discovered the appropriate response on the spot better than anyone else.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.4",
+      "label": "Ενότητα 1.138.4",
+      "source_grc_sha256": "d1d08b83dc3ed61a1bb17b996110851f3c6a31541eae848f8f171eaadeb76590",
+      "modern_greek_source_pass": 171,
+      "english": "He fell ill and died. Some say that he voluntarily took poison because he judged it impossible to fulfil what he had promised the king.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.5",
+      "label": "Ενότητα 1.138.5",
+      "source_grc_sha256": "c9ee057972e2260ff27a7d4ebb8616b069f0a8d5abf06261205cf7ac53415d31",
+      "modern_greek_source_pass": 171,
+      "english": "His monument stands in the marketplace of Magnesia in Asia, for he ruled that district. The king had given him Magnesia for his bread, which yielded fifty talents a year, Lampsacus for his wine, since it was then considered the richest in wine, and Myus for his other provisions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.138.6",
+      "label": "Ενότητα 1.138.6",
+      "source_grc_sha256": "7dca3686806d7c6a8452ede60681a2e5c389a99960f7e413a5c178b86556aad2",
+      "modern_greek_source_pass": 171,
+      "english": "His relatives say that, at his own direction, they brought his bones home and buried them in Attica without the knowledge of the Athenians, because as an exile for treason he was not permitted burial there. Thus ended the affairs of Pausanias the Lacedaemonian and Themistocles the Athenian, the most illustrious Greeks of their time.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.139.1",
+      "label": "Ενότητα 1.139.1",
+      "source_grc_sha256": "09209a740eb39b03e233ebbc110a5f676efae8f1603651cb2f13b0f87257d10b",
+      "modern_greek_source_pass": 171,
+      "english": "These were the demands made by the Lacedaemonians in their first embassy concerning the removal of those upon whom the pollution rested, and corresponding demands were made upon them by the Athenians. In their subsequent embassies they demanded that the siege of Potidaea be raised and Aegina left autonomous. Above all they emphasised in the clearest terms that war would not occur if the Athenians repealed the decree concerning the Megarians, which forbade them to use the harbours of the Athenian empire and the market of Attica.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.139.2",
+      "label": "Ενότητα 1.139.2",
+      "source_grc_sha256": "2a00477755675d02d2126beaaba480a4870724244d25efae3010dbe44156704d",
+      "modern_greek_source_pass": 171,
+      "english": "The Athenians did not accept the other demands or repeal the decree. They accused the Megarians of cultivating sacred land and land whose boundaries were undefined, and of receiving runaway slaves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.139.3",
+      "label": "Ενότητα 1.139.3",
+      "source_grc_sha256": "6ed5d2068a1d2dff2b92591eb0d8ede7f5a3d1af9e02668ad87f31dab3443bdd",
+      "modern_greek_source_pass": 171,
+      "english": "Finally the last envoys arrived from Sparta, Rhamphias, Melesippus and Agesander. They did not repeat the previous demands. They said only the following: 'The Lacedaemonians wish peace to be maintained, and this can be done if you leave the Greeks autonomous.' The Athenians convened the popular assembly to discuss their views and resolved to consider all the matters together and give a single comprehensive reply.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.139.4",
+      "label": "Ενότητα 1.139.4",
+      "source_grc_sha256": "702716c7d3d3522bd97f09b9ae4601dd3ed8d77cec8910324b3b450c0c58cb25",
+      "modern_greek_source_pass": 171,
+      "english": "Many spoke and both views were expressed. Some said that they must fight, while others said that the decree must not stand in the way of peace and should be repealed. Pericles, son of Xanthippus, then came forward, at that time the foremost of the Athenians and the most capable in speech and action, and advised them as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.140.1",
+      "label": "Ενότητα 1.140.1",
+      "source_grc_sha256": "2aeb514bfb805e94be356f64839c3d3bff5144887bf1b88bbf74b0a4ced98e2d",
+      "modern_greek_source_pass": 171,
+      "english": "Athenians, I remain always of the same opinion, that we must not yield to the Peloponnesians. I know, of course, that people do not act in war with the same disposition with which they consent to fight, but change their judgement according to the course of events. I see that now too I must give you much the same advice. Those of you who are persuaded ought to support the common decision if we happen to fail, or else claim no share in its wisdom if we succeed. For the course of events can be as unpredictable as the thoughts of men. Hence we are accustomed to blame fortune for what happens contrary to our calculations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.140.2",
+      "label": "Ενότητα 1.140.2",
+      "source_grc_sha256": "9333ed77709acd3b887b106874e314627f7089b17bf8e01b4be9d7f500d271c7",
+      "modern_greek_source_pass": 171,
+      "english": "The Lacedaemonians were plainly plotting against us before, and now more than ever. Although it has been agreed that we should submit our differences mutually to arbitration and that each side should retain what it possesses, they have neither requested arbitration nor accepted our offer of it. They wish to settle their grievances by war rather than discussion. And now they present themselves to give orders, not merely to protest.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.140.3",
+      "label": "Ενότητα 1.140.3",
+      "source_grc_sha256": "ca76dbe3f8bee60cd11c2bf5e8bd223f14cef5375666709c90281591dc13aafe",
+      "modern_greek_source_pass": 171,
+      "english": "They order us to raise the siege of Potidaea, leave Aegina autonomous and repeal the decree concerning the Megarians. And these men who have come last demand that we leave all the Greeks autonomous.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.140.4",
+      "label": "Ενότητα 1.140.4",
+      "source_grc_sha256": "f8646e1d84b11379834207b01fa87c2a4bf20484fd370a31306292cb8c6fc46b",
+      "modern_greek_source_pass": 171,
+      "english": "Let none of you suppose that we shall fight over a trivial matter if we do not repeal the decree concerning the Megarians. They insist above all that if it is repealed there will be no war. Do not retain the idea, reproaching yourselves, that you fought for something trivial.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.140.5",
+      "label": "Ενότητα 1.140.5",
+      "source_grc_sha256": "623affcc1e9722beb51f324a7e4fb2de9655c90e522398222e6536d0111f1ba7",
+      "modern_greek_source_pass": 171,
+      "english": "In this supposedly small matter the whole firmness of your position is at stake and your determination is put to the test. If you yield, they will immediately impose something greater upon you, believing that on this occasion too you obeyed through fear. If you remain steadfast, you will make clear to them that they must deal with you more nearly as equals.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.1",
+      "label": "Ενότητα 1.141.1",
+      "source_grc_sha256": "af0ab50236b335d7df1a5c6553720ec388393d7a8a84a3b837cebcc39f9bc327",
+      "modern_greek_source_pass": 171,
+      "english": "Decide now, therefore, whether you will obey before suffering injury or whether we shall fight, as I judge preferable, yielding neither when the occasion is great nor when it is small, and not holding what we have acquired in fear. For both the greatest and the smallest demand, when imposed by equals upon equals before arbitration, amount to the same enslavement.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.2",
+      "label": "Ενότητα 1.141.2",
+      "source_grc_sha256": "d2587ec889bcfa0048814c8c4d460e44ff00e51a2d357f70e0638cf35692ba2b",
+      "modern_greek_source_pass": 171,
+      "english": "As for the war and the means available to each side, hear them one by one so that you may see that we shall not be the weaker.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.3",
+      "label": "Ενότητα 1.141.3",
+      "source_grc_sha256": "b6cfd54d407a276f1c73503fda861afbf5e86e1720cf979db5fc7cc780ae871e",
+      "modern_greek_source_pass": 171,
+      "english": "The Peloponnesians cultivate their own land and possess money neither individually nor in a common treasury. They have no experience of prolonged or overseas wars, because through poverty they fight among themselves only for brief periods.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.4",
+      "label": "Ενότητα 1.141.4",
+      "source_grc_sha256": "c72cb2061daf54e8d3bb447c9e218ce56e8069839f9437946772efc8141dc3d7",
+      "modern_greek_source_pass": 171,
+      "english": "Men in such a position can neither man fleets nor frequently dispatch armies on land. At the same time they must leave their occupations, spend from their own resources and, moreover, remain excluded from the sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.5",
+      "label": "Ενότητα 1.141.5",
+      "source_grc_sha256": "ad2b6cb252f86d7f2956ae6613b07135bb310139e7d611fa77d6b143ca580ed2",
+      "modern_greek_source_pass": 172,
+      "english": "Financial reserves sustain wars more than compulsory contributions. Those who work their own land are more willing to fight with their bodies than with their money. They believe that they may emerge alive from the dangers, but have no certainty that they will not exhaust their money first, especially if the war, as is probable, lasts longer than they calculate.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.6",
+      "label": "Ενότητα 1.141.6",
+      "source_grc_sha256": "a4ac4d6754cf800c12969926b0a1ae20754b8d7ffbae60fc77013277eb2ce2df",
+      "modern_greek_source_pass": 172,
+      "english": "In a single battle the Peloponnesians and their allies can confront all the Greeks. But they cannot conduct a prolonged war against a power whose military organisation differs from their own. They have no single council so that all may act quickly and at the appropriate moment. All have an equal vote, come from different peoples, and each hastens to serve his own interests. Thus generally nothing is brought to completion.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.141.7",
+      "label": "Ενότητα 1.141.7",
+      "source_grc_sha256": "a20a2eef70ba763d165bb90b1f5cb48f740f9d10ac9ae7d84fe28fee008f0c5f",
+      "modern_greek_source_pass": 172,
+      "english": "Some wish above all to take vengeance upon someone, and others to suffer as little damage as possible to their own possessions. When at last they assemble, they devote little time to common affairs and most to their own business. Each supposes that his own negligence will cause no harm and that someone else will see to making provision for him as well. Because all individually think in this way, they fail to perceive that their common cause as a whole is being ruined.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.1",
+      "label": "Ενότητα 1.142.1",
+      "source_grc_sha256": "e047fb6c8fd401b2f55df06047e83aec2e96d31f3b5842c4c7a83a2c7995a319",
+      "modern_greek_source_pass": 172,
+      "english": "Above all the lack of money will hinder them. They will lose time collecting it slowly, while the opportunities of war do not wait.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.2",
+      "label": "Ενότητα 1.142.2",
+      "source_grc_sha256": "6b3f7bf400319059924c58660afb1308fc81f9477b7072af7ddd920a840b8692",
+      "modern_greek_source_pass": 172,
+      "english": "Neither the establishment of a hostile fortified post in our country nor their fleet is something worth fearing.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.3",
+      "label": "Ενότητα 1.142.3",
+      "source_grc_sha256": "a4cb83ee6ca6cda1b825fc9fe63b61e23296ae1c9e2817756a77fd079d45b114",
+      "modern_greek_source_pass": 172,
+      "english": "For even in peace it is difficult for them to establish a rival fortified city. How much more so in war, when we too shall be fortified against them at least as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.4",
+      "label": "Ενότητα 1.142.4",
+      "source_grc_sha256": "42d8768cd130e4d83b47c40ff919a587e1bfb001c0c9b858ad2fef13c94c778e",
+      "modern_greek_source_pass": 172,
+      "english": "If they build a fort, they may damage some part of our territory by raids and attract deserters. But it will not suffice to prevent us from sailing to their own territory, building a fort there ourselves and defending ourselves with our ships, in which our strength lies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.5",
+      "label": "Ενότητα 1.142.5",
+      "source_grc_sha256": "224e03dcb8f8de4b1987ddbe4e86c5a39ce6a0f5d88f95c862b1bc46e5151368",
+      "modern_greek_source_pass": 172,
+      "english": "For we, through our experience at sea, know more about operations on land than they, through their experience on land, know about naval operations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.6",
+      "label": "Ενότητα 1.142.6",
+      "source_grc_sha256": "28dccbc8c9b1881df9c4ea89f6dc1f8f7165d14822e45282692a2c8c9d86e8f7",
+      "modern_greek_source_pass": 172,
+      "english": "They will not easily acquire knowledge of the sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.7",
+      "label": "Ενότητα 1.142.7",
+      "source_grc_sha256": "b97e62e24dcf1ed2d3464045c1266e975c5ca1fdf93f3c914e9bcac22b00e71f",
+      "modern_greek_source_pass": 172,
+      "english": "Even you have not yet perfected it, although you have been practising since the Persian Wars. What noteworthy achievement, then, could farmers who are not sailors accomplish, especially when we shall not even allow them to practise, keeping many ships continually outside their harbours?",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.8",
+      "label": "Ενότητα 1.142.8",
+      "source_grc_sha256": "02c6ef02fd6bebc10940f50ef8da96b4a38115d3c83441993aa1f87c812000fb",
+      "modern_greek_source_pass": 172,
+      "english": "If a few ships watched them, they might venture out, compensating for their lack of experience with the courage that numbers give them. But when many ships blockade them, they will remain inactive. Without practice they will be less capable and therefore still more hesitant.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.142.9",
+      "label": "Ενότητα 1.142.9",
+      "source_grc_sha256": "0053d488c4a9b840fca32fd8d66401a41612ab7ced845cc23a5281036c3db09c",
+      "modern_greek_source_pass": 172,
+      "english": "Seamanship is an art like any other. One cannot practise it occasionally as a secondary occupation. On the contrary, the naval art requires such devotion that nothing else can be pursued alongside it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.143.1",
+      "label": "Ενότητα 1.143.1",
+      "source_grc_sha256": "e49d032e8d186f9d5dd10f7c7b314da68d15ba50a8789a9c8b25a7116de400d2",
+      "modern_greek_source_pass": 172,
+      "english": "Even if they use money from Olympia or Delphi to attract our foreign sailors with higher wages, this would be dangerous if we and the resident foreigners could not man the ships and confront them. But we have this ability and, more importantly, we have helmsmen who are our citizens and a body of crews more numerous and more capable than that of all the rest of Greece.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.143.2",
+      "label": "Ενότητα 1.143.2",
+      "source_grc_sha256": "e0216c32538dbd3252f3fe414c769c4c1a5e4f3e12f90cdd1a27737e206a4f2e",
+      "modern_greek_source_pass": 172,
+      "english": "In the face of danger no foreign sailor would agree, for a few days of high wages, to become an exile from his country and fight on their side with less hope of victory.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.143.3",
+      "label": "Ενότητα 1.143.3",
+      "source_grc_sha256": "3c99ed80d05eb62a33b343ae8fb999678a884926ff16d250a938a55c7a2933db",
+      "modern_greek_source_pass": 172,
+      "english": "Such approximately is my view of the condition of the Peloponnesians. We do not have the weaknesses I attributed to them and possess in addition other important advantages, which they do not have to the same degree.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.143.4",
+      "label": "Ενότητα 1.143.4",
+      "source_grc_sha256": "0152772a891949b747872288b893df63b28ba139726991f818747a638484b3cb",
+      "modern_greek_source_pass": 172,
+      "english": "If they invade our territory by land, we shall sail to theirs. It is not the same for part of the Peloponnese to be ravaged and for the whole of Attica to be ravaged. They will be unable to acquire other land without fighting, whereas we possess much land both on islands and on the mainland.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.143.5",
+      "label": "Ενότητα 1.143.5",
+      "source_grc_sha256": "613f5ac6cdce509b458cbb4141da1340fc391a84ab43f6bbb852c2781c50d7a0",
+      "modern_greek_source_pass": 172,
+      "english": "For dominion over the sea confers great power. Consider this: if we were islanders, who would be harder to subdue than we? Even now we must think as nearly as possible as though we were islanders. We must abandon our land and houses, guard the sea and the city, and not be carried away by anger over our possessions into battle with the far more numerous Peloponnesians. Even if we win, we shall fight no fewer men on the next occasion. If we are defeated, we shall lose in addition the allies upon whom our power rests, for they will not remain quiet when we are unable to campaign against them. Let us lament for men, not for houses and land. Men acquire these possessions; men are not born from them. If I thought I could persuade you, I would propose that you go out and ravage them yourselves, to show the Peloponnesians that for these things at least you will not yield.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.144.1",
+      "label": "Ενότητα 1.144.1",
+      "source_grc_sha256": "c7ecf60f9414a759a601df8fa2abde032f74e10791544ee84847c0f2dcccf23d",
+      "modern_greek_source_pass": 172,
+      "english": "I have many other reasons also for hoping that we shall prevail, if you are willing not to extend your empire while you are at war and not voluntarily undertake additional dangers. I fear our own mistakes more than the designs of our opponents.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.144.2",
+      "label": "Ενότητα 1.144.2",
+      "source_grc_sha256": "4e4cbf98ca260727ac63b50a85cefa3d437144ccf1d75a0cde7987f1bb52c332",
+      "modern_greek_source_pass": 172,
+      "english": "These matters, however, will become apparent in another discussion as events unfold. Now let us answer the envoys and send them back. We shall allow the Megarians to use the market and harbours if the Lacedaemonians too cease expelling us and our allies. The treaty prohibits neither the one nor the other. We shall leave the cities autonomous if they were autonomous when we concluded the treaty, and when the Lacedaemonians too restore to their own cities the autonomy to live as each wishes, under its own laws, not as suits the Lacedaemonians. We are willing to accept arbitration in accordance with the treaty. We shall not begin war, but shall repel those who begin it. This answer is just and at the same time befitting our city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.144.3",
+      "label": "Ενότητα 1.144.3",
+      "source_grc_sha256": "c53a3ac14d26661b73c6ae48978995fb066898bcb268c74f2a9250206a84417d",
+      "modern_greek_source_pass": 172,
+      "english": "But we must know that war is inevitable. The more readily we accept it, the less our opponents will press us. And from the greatest dangers arise the greatest honours, both for a city and for an individual.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.144.4",
+      "label": "Ενότητα 1.144.4",
+      "source_grc_sha256": "824ea538e090def1565fe93a6d330bf4f83feb62394291deae9f91491af74a46",
+      "modern_greek_source_pass": 172,
+      "english": "Our fathers confronted the Persians without possessing as many resources as we do, having indeed abandoned even what they possessed. With more prudence than fortune and greater daring than strength, they repelled the invader and brought the city to its present position. We must not prove inferior to them. We must repel our enemies in every way and endeavour to hand down to later generations what we have received without having diminished it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.145.1",
+      "label": "Ενότητα 1.145.1",
+      "source_grc_sha256": "4d9acfffb727eeb8ef069e477700c136ac58b6f6193af3106c19981c54811e18",
+      "modern_greek_source_pass": 172,
+      "english": "Thus spoke Pericles. The Athenians judged that he was giving them the best advice and voted for his proposals. They answered the Lacedaemonians in accordance with his judgement, both on the individual demands and as a whole. They would do nothing under orders, but were ready to settle their differences by arbitration in accordance with the treaty, on an equal and reciprocal basis. The envoys returned home and no further embassy came from Sparta.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.146.1",
+      "label": "Ενότητα 1.146.1",
+      "source_grc_sha256": "6b97ca9d6f3c59fcc7d7e753635ec56ad1bc2edb48fcbc08b657825100225844",
+      "modern_greek_source_pass": 172,
+      "english": "These were the accusations and differences between the two sides before the war, which had begun with the events at Epidamnus and Corcyra. Despite their differences, the two sides continued to maintain relations and to visit one another without the escort of a herald, but not without suspicion. For what was happening undermined the treaty and furnished occasions for war.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
