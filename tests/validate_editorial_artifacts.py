@@ -25,6 +25,10 @@ def png(data):
     w,h=struct.unpack(">II",data[16:24])
     assert abs(w/h-148/210)<.002 and w>=1100 and h>=1550,(w,h)
     return w,h
+def cover_pixels(data):
+    pixmap=pymupdf.Pixmap(data)
+    return pixmap.width,pixmap.height,pixmap.n,pixmap.alpha,pixmap.samples
+
 def validate(folder,sample):
     pages=sample["pages"]
     targets=sample["tocTargets"]
@@ -101,8 +105,11 @@ def validate(folder,sample):
     images=[base64.b64decode(b) for b in re.findall(r"data:image/png;base64,([A-Za-z0-9+/=]+)",html)]
     assert len(images)==2
     for b in images:png(b)
-    # The same two composed PNGs must be used for all reflowable/editable outputs.
-    assert docx_faces==epub_faces==images,("Cover pixels/bytes differ",sample["name"])
+    # PNG encoders may vary metadata or compression without changing the rendered cover.
+    for side,docx_face,epub_face,html_face in zip(
+            ("front","back"),docx_faces,epub_faces,images,strict=True):
+        assert cover_pixels(docx_face)==cover_pixels(epub_face)==cover_pixels(html_face),(
+            "Cover pixels differ",sample["name"],side)
     return {"sample":sample["name"],"pages":pages,"active_pdf_links":len(linked),
             "unicode_text":True,"pdf_rendered":True,"docx_cover_package":True,
             "docx_shared_page_plan":True,"epub_navigation":True,"same_cover_png":True}
@@ -115,8 +122,15 @@ def main():
     assert len(faces)==len({r["work_id"] for r in faces})==audit["works"]==4067
     assert sum(r["front_rendered"]==r["back_rendered"]=="1" for r in faces)==audit["facesRenderedBoth"]==4067
     assert audit["failures"]==0
+    volumes=json.loads((a.folder/"thucydides-faces.json").read_text(encoding="utf-8"))
+    assert [v["volume"] for v in volumes]==list(range(1,9))
+    for volume in volumes:
+        assert volume["workId"]==f'dny-aa-{volume["volume"]}' and volume["sections"]>0
+        for side in ("front","back"):
+            face=volume[side]
+            assert face["colors"]>=8 and face["opaqueFraction"]>=0.97
     results=[validate(a.folder,s) for s in audit["samples"]]
-    result={"status":"PASS","pass":audit["translationPass"],"work_faces":4067,"final_samples":results,
+    result={"status":"PASS","pass":audit["translationPass"],"work_faces":4067,"thucydides_faces":2*len(volumes),"final_samples":results,
             "scope":"Actual PDF parsed and rendered; OOXML and EPUB structural tests; Microsoft Word physical repagination and full individual books not certified."}
     (a.folder/"artifact-validation.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(result,ensure_ascii=False))
