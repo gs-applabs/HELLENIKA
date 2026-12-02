@@ -1,0 +1,635 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P164.json",
+      "git_blob": "302da995ca9065228942df126bed4f0295c30481"
+    },
+    {
+      "path": "data/translation-deltas/P180.json",
+      "git_blob": "ada5389e4d132bd30d98fd56b4c7c3539878f8ee"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN005-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.57.6",
+      "note": "Critical obeli preserved around numeral; confirm apparatus at final review."
+    },
+    {
+      "ref": "2.34.1–2.46.2",
+      "note": "Public burial introduction and complete Funeral Oration; retain continuity from 2.35.1 through 2.46.2; final GRC review required, especially constitutional terminology, rhetorical antitheses and 2.45.2."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.57.5",
+      "label": "Ενότητα 1.57.5",
+      "source_grc_sha256": "8dbe9596cea4dda315e7753eeb71bf579258632248fdbffa4770e5d75215c601",
+      "modern_greek_source_pass": 164,
+      "english": "He also tried to persuade the Chalcidians and Bottiaeans on the coast towards Thrace to revolt together with the Potidaeans. He believed that, if he had these neighbouring territories as allies, he could more easily conduct the war alongside them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.57.6",
+      "label": "Ενότητα 1.57.6",
+      "source_grc_sha256": "9d174893f7ef0a280c690a6b394bd6e5e59578e29292636f37998a5e65e8affd",
+      "modern_greek_source_pass": 164,
+      "english": "The Athenians learned of this and wished to forestall the revolt of the cities. As they happened to be sending thirty ships and a thousand hoplites against the territory of Perdiccas, under the general Archestratus, son of Lycomedes, and †ten† others, they instructed the commanders of the fleet to take hostages from the Potidaeans, demolish their wall and keep watch over the neighbouring cities to prevent them from revolting.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.58.1",
+      "label": "Ενότητα 1.58.1",
+      "source_grc_sha256": "1daf356bc64df5b8006da5df02572d11787cb9899c8a45d98346c2e9adda428f",
+      "modern_greek_source_pass": 164,
+      "english": "The Potidaeans sent envoys to Athens in the hope of persuading the Athenians not to alter anything to their detriment. They also went to Sparta with the Corinthians and sought to secure assistance should the need arise. They had long been making efforts at Athens without achieving anything favourable, and the ships sailing against Macedonia were directed no less against them. When, therefore, the Spartan authorities promised to invade Attica if the Athenians moved against Potidaea, they revolted, having bound themselves by a common oath with the Chalcidians and the Bottiaeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.58.2",
+      "label": "Ενότητα 1.58.2",
+      "source_grc_sha256": "ec873ab26876f88e6c0acafedf682a507f7ff2000dc997e45fd35e29b5af9e5d",
+      "modern_greek_source_pass": 164,
+      "english": "Perdiccas persuaded the Chalcidians to abandon and demolish their coastal cities, move to Olynthus and establish a single strong city there. To those who abandoned their homes he granted the use of land from his own territory in Mygdonia, around Lake Bolbe, for as long as the war with the Athenians should last. They accordingly demolished their cities, moved to Olynthus and prepared for war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.59.1",
+      "label": "Ενότητα 1.59.1",
+      "source_grc_sha256": "b6f70921b6e96e6aea4f77b91abf68d874d576f7a7a4240566f7088ab1f6c0f4",
+      "modern_greek_source_pass": 164,
+      "english": "The thirty Athenian ships reached the coast towards Thrace and found that Potidaea and the other cities had already revolted.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.59.2",
+      "label": "Ενότητα 1.59.2",
+      "source_grc_sha256": "e989f19668c047c5e2232ac1d8ad789e2a7d92fdbab2f51798a3c633317ec922",
+      "modern_greek_source_pass": 164,
+      "english": "The generals judged that with the force they had they could not fight Perdiccas and the territories that had jointly revolted at the same time. They therefore turned towards Macedonia, which had been their original destination. On arriving there they began the war in conjunction with Philip and the brothers of Derdas, who had invaded with an army from the interior of the country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.60.1",
+      "label": "Ενότητα 1.60.1",
+      "source_grc_sha256": "13471c130915fcdbe573ea3e0160f21c04d874c0024375f47f7f492456b9e326",
+      "modern_greek_source_pass": 164,
+      "english": "Meanwhile, since Potidaea had revolted and the Athenian ships were in the vicinity of Macedonia, the Corinthians became apprehensive for the city and regarded its danger as their own concern. They sent volunteers from Corinth and other Peloponnesians whom they attracted by wages, in all sixteen hundred hoplites and four hundred lightly armed troops.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.60.2",
+      "label": "Ενότητα 1.60.2",
+      "source_grc_sha256": "17057a1307c33ab65483e4f3ac8ddc0463934bbc12a0c6f00e15947994b2d637",
+      "modern_greek_source_pass": 164,
+      "english": "Their commander was Aristeus, son of Adeimantus. Most of the volunteers from Corinth followed him chiefly out of friendship for him, for he had long been a friend of the Potidaeans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.60.3",
+      "label": "Ενότητα 1.60.3",
+      "source_grc_sha256": "0cfeffea3ff3f7b6e6a70e4495277ab1a583a4c005f8af9c38c20fd0bd7c15e0",
+      "modern_greek_source_pass": 164,
+      "english": "They reached the coast towards Thrace forty days after the revolt of Potidaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.61.1",
+      "label": "Ενότητα 1.61.1",
+      "source_grc_sha256": "51f62767d29d6231f1aa76643bea7155882e1e777d58aab8da433487a848b629",
+      "modern_greek_source_pass": 164,
+      "english": "News that the cities had revolted immediately reached the Athenians as well. When they also learned that the men under Aristeus were approaching, they sent against the revolted cities two thousand of their own hoplites and forty ships under the generals Callias, son of Calliades, and four others.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.61.2",
+      "label": "Ενότητα 1.61.2",
+      "source_grc_sha256": "ab74e61a282d3082aa6a00792931b664f5394dd295acff0bc7812155c87c3e2c",
+      "modern_greek_source_pass": 164,
+      "english": "On arriving first in Macedonia, they found that the thousand men sent earlier had just captured Therme and were besieging Pydna.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.61.3",
+      "label": "Ενότητα 1.61.3",
+      "source_grc_sha256": "a1e626b542429f131b964c86045b3e04c8020922363ba69484af5b74881f827e",
+      "modern_greek_source_pass": 164,
+      "english": "They too encamped before Pydna and took part in the siege. Afterwards, pressed by the situation at Potidaea and the arrival of Aristeus, they came to terms with Perdiccas and concluded an alliance with him out of necessity. They then departed from Macedonia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.61.4",
+      "label": "Ενότητα 1.61.4",
+      "source_grc_sha256": "32f1652506026414ade843d0598df468e8a8243c83eac10d3d8f4cc45ca97bd1",
+      "modern_greek_source_pass": 164,
+      "english": "They reached Beroea and proceeded from there to Strepsa. Having first attempted unsuccessfully to capture the city, they marched overland towards Potidaea with three thousand of their own hoplites, many allied hoplites and six hundred Macedonian cavalrymen under Philip and Pausanias. At the same time seventy ships sailed along the coast.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.61.5",
+      "label": "Ενότητα 1.61.5",
+      "source_grc_sha256": "e61151d2e954f3ba9b0c97a1a3c01e62a2598e58d7c94088772f3a1bade20b68",
+      "modern_greek_source_pass": 164,
+      "english": "Advancing in short marches, they reached Gigonus on the third day and encamped.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.1",
+      "label": "Ενότητα 1.62.1",
+      "source_grc_sha256": "d036a630d29839a6930e661531d8181d0b28cd7a9a99763f3cbf8bfe043f4d3d",
+      "modern_greek_source_pass": 164,
+      "english": "The Potidaeans and the Peloponnesians under Aristeus, awaiting the Athenians, encamped on the isthmus on the side towards Olynthus and had established a market for supplies outside the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.2",
+      "label": "Ενότητα 1.62.2",
+      "source_grc_sha256": "5c56887a297803bde4f34652ea24dbda78b25a9900626ba6e28325388c98f50c",
+      "modern_greek_source_pass": 164,
+      "english": "The allies had elected Aristeus commander of all the infantry and Perdiccas commander of the cavalry. Perdiccas had immediately deserted the Athenians again and allied himself with the Potidaeans, having appointed Iolaus to govern in his place.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.3",
+      "label": "Ενότητα 1.62.3",
+      "source_grc_sha256": "c83f165cb48d955d50b936929c72ae62560010d8d3b7fbb5bebd34e0d8b79ceb",
+      "modern_greek_source_pass": 164,
+      "english": "Aristeus intended to hold his force on the isthmus and await the Athenians there if they advanced against him. The Chalcidians, the allies beyond the isthmus and the two hundred cavalrymen of Perdiccas were to remain at Olynthus. When the Athenians marched against him, they were to come to his assistance by attacking them from behind, so that the enemy would be caught between the two forces.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.4",
+      "label": "Ενότητα 1.62.4",
+      "source_grc_sha256": "8936b09535eb41000ed17761630bdb3e9c39e2bc61c12945052692660b57ef3c",
+      "modern_greek_source_pass": 164,
+      "english": "Callias, the Athenian general, and his colleagues sent the Macedonian cavalry and a few of the allies towards Olynthus to prevent those stationed there from hurrying to assist. They themselves broke camp and advanced towards Potidaea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.5",
+      "label": "Ενότητα 1.62.5",
+      "source_grc_sha256": "be754274c939943a9dce5e515985a5257035ce47e218a8bad5303a27e669abc2",
+      "modern_greek_source_pass": 164,
+      "english": "When they reached the isthmus and saw their opponents preparing for battle, they drew up opposite them and shortly afterwards came into conflict.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.62.6",
+      "label": "Ενότητα 1.62.6",
+      "source_grc_sha256": "4bf57049a6202fa293d694963e56b966095d3605404c60c309dd18311ad5c956",
+      "modern_greek_source_pass": 164,
+      "english": "The wing commanded by Aristeus, which included picked men from the Corinthians and the other allies, routed the troops facing it and pursued them for a considerable distance. The remainder of the Potidaean and Peloponnesian army, however, was defeated by the Athenians and took refuge behind the wall.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.63.1",
+      "label": "Ενότητα 1.63.1",
+      "source_grc_sha256": "f2d2eac10f9f5dd0ac2fb550b4d26d157d019e5aa897c573de154685e8c6fce6",
+      "modern_greek_source_pass": 164,
+      "english": "Returning from the pursuit, Aristeus saw that the rest of the army had been defeated. He hesitated whether to risk making his way towards Olynthus or towards Potidaea. He decided to gather his men in as close a formation as possible and force his way at a run towards Potidaea. With difficulty he passed beside the breakwater through the sea while missiles were being hurled at him. He lost a few men but saved most of them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.63.2",
+      "label": "Ενότητα 1.63.2",
+      "source_grc_sha256": "0c247154698b83528c21f420c07cf8c066f841602ddd2b0f9580fa4866993332",
+      "modern_greek_source_pass": 164,
+      "english": "From Olynthus, which is about sixty stadia distant and visible from Potidaea, the allies of the Potidaeans advanced a short distance to assist them as soon as the battle began and the signals were raised. The Macedonian cavalry drew up opposite them to prevent their advance. When, however, the Athenians quickly prevailed and the signals were lowered, the allies returned within the walls of Olynthus and the Macedonians went back to the Athenians. Neither side had cavalry in the battle.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.63.3",
+      "label": "Ενότητα 1.63.3",
+      "source_grc_sha256": "72b05a7a9ce28db96de2ab7fc3eef6c185bac327e3d6b55ee5faf01f8dda93ff",
+      "modern_greek_source_pass": 164,
+      "english": "After the battle the Athenians erected a trophy and handed over the dead to the Potidaeans under a truce. Of the Potidaeans and their allies a little fewer than three hundred were killed. Of the Athenians themselves a hundred and fifty were killed, as was their general Callias.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.1",
+      "label": "Ενότητα 2.34.1",
+      "source_grc_sha256": "446d3724bf90c81baa02103b12dc30c3a0134418738ed47f070bc5af3acfd36a",
+      "modern_greek_source_pass": 180,
+      "english": "In the same winter the Athenians, observing their ancestral custom, buried at public expense the first men to fall in this war, in the following manner.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.2",
+      "label": "Ενότητα 2.34.2",
+      "source_grc_sha256": "51a158039446ab9639430952afa8719820e689c19057f3277d4f1904c86e68f7",
+      "modern_greek_source_pass": 180,
+      "english": "Three days before the burial they set up a tent in which they display the bones of the dead, and each person brings whatever offering he wishes to his own dead.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.3",
+      "label": "Ενότητα 2.34.3",
+      "source_grc_sha256": "33cdb9b7841c080614967ede51acba2d16a92cc821171430e621e95be6e17fb8",
+      "modern_greek_source_pass": 180,
+      "english": "When the funeral procession takes place, wagons carry coffins of cypress wood, one for each tribe. In each are the bones of the dead belonging to the respective tribe. An empty, adorned funeral bier is also carried for those who are missing and whose bodies have not been recovered.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.4",
+      "label": "Ενότητα 2.34.4",
+      "source_grc_sha256": "4fc121beb500cec87b8febcc7c670e7532cea71e266182e38456132a85f501e7",
+      "modern_greek_source_pass": 180,
+      "english": "Anyone who wishes, citizen or foreigner, joins the procession, and the women related to the dead attend at the grave, lamenting.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.5",
+      "label": "Ενότητα 2.34.5",
+      "source_grc_sha256": "cc87e76b1dede2b5510d75da12a8b28bc0c4412c66ddfda86dbf05bb369bab31",
+      "modern_greek_source_pass": 180,
+      "english": "They lay the dead in the public cemetery, situated in the most beautiful suburb of the city. There they invariably bury those who fall in wars, except those who fell at Marathon. Judging the courage of those men exceptional, they made their grave on the battlefield itself.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.6",
+      "label": "Ενότητα 2.34.6",
+      "source_grc_sha256": "6042d870f8cc5793772a2e3e2fc9824e0269a29b6733119c4c941c9996ab1520",
+      "modern_greek_source_pass": 180,
+      "english": "After they have covered them with earth, a man chosen by the city, considered to possess sound judgement and distinguished by his standing, delivers in their honour a fitting speech of praise. They then depart.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.7",
+      "label": "Ενότητα 2.34.7",
+      "source_grc_sha256": "8e32d32ca2a921f669a70261110aad37ba6160df55dd6f763b2471d8017ff6fe",
+      "modern_greek_source_pass": 180,
+      "english": "In this manner they bury their dead. Throughout the war, whenever a similar occasion arose, they observed the custom.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.34.8",
+      "label": "Ενότητα 2.34.8",
+      "source_grc_sha256": "39d3ee9643900d9f49ec2c5d584c6b369a6df217a055f3a48d402ca9016133b6",
+      "modern_greek_source_pass": 180,
+      "english": "To speak for these first dead, then, Pericles, son of Xanthippus, was chosen. When the appropriate moment came, he advanced from the grave to a raised platform that had been constructed so that as many as possible of the assembled people might hear him, and spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.35.1",
+      "label": "Ενότητα 2.35.1",
+      "source_grc_sha256": "8a19424dd06e9437f4f87180b57076bcffa25c04fefea0002eb166a3752f1e71",
+      "modern_greek_source_pass": 180,
+      "english": "Most of those who have spoken here before praise the man who added this speech to the custom, considering it fitting that such an address should be delivered at the burial of those who fall in wars. To me, however, it would seem sufficient that, since these men proved their courage by their deeds, their honours too should be expressed in deeds, such as those you now see the city has prepared around their grave. Recognition of the courage of so many men ought not to depend upon how well a single man speaks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.35.2",
+      "label": "Ενότητα 2.35.2",
+      "source_grc_sha256": "136d9605e14308d3b3441edf14a58fc680bf4933205ffa94feef181c5e2c67ee",
+      "modern_greek_source_pass": 180,
+      "english": "For it is difficult to speak with due measure when even the conviction that the truth is being told is hard to establish. A listener who knows the facts and is favourably disposed may think something has been inadequately represented in comparison with what he wishes and knows, while one who does not know them may, out of envy, regard certain things as exaggerated if he hears something beyond his own powers. Praise of others is tolerated only so far as each person believes that he himself could accomplish something of what he hears. Once the praise passes that limit, envy makes people incredulous.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.35.3",
+      "label": "Ενότητα 2.35.3",
+      "source_grc_sha256": "471d83573e68221f584655de790cf0b854502b8acb506930ef3a0f823e5ea32a",
+      "modern_greek_source_pass": 180,
+      "english": "Since, however, our predecessors judged this custom to be right, I too must observe it and endeavour to satisfy as far as possible the wishes and judgement of each of you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.36.1",
+      "label": "Ενότητα 2.36.1",
+      "source_grc_sha256": "e0a2ba50352f8469b9e4be87dbfee55088963804d225f467c2cff39f9ed3f690",
+      "modern_greek_source_pass": 180,
+      "english": "I shall begin with our ancestors. It is both just and fitting, on such an occasion, that they should receive this honour of remembrance. Inhabiting this same country continuously through successive generations, they handed it down free to the present day through their courage.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.36.2",
+      "label": "Ενότητα 2.36.2",
+      "source_grc_sha256": "6117667eff11697131fcc23247f50b2e1503c515286787763b9145373b7962e2",
+      "modern_greek_source_pass": 180,
+      "english": "They deserve praise, but our fathers deserve still more. For, adding to what they had inherited the empire we now possess, they bequeathed it to us after labouring to acquire it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.36.3",
+      "label": "Ενότητα 2.36.3",
+      "source_grc_sha256": "0dbd2974417e96a6a612a03edb5a765d6805a725c0b7cefdcb59f73f2f89b838",
+      "modern_greek_source_pass": 180,
+      "english": "We ourselves, who are still in the prime of our mature years, have achieved its greatest expansion and equipped the city with all necessities, so that it is entirely self-sufficient both in war and in peace.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.36.4",
+      "label": "Ενότητα 2.36.4",
+      "source_grc_sha256": "ddce00df4e7264328624f250a3b45f9fe16b901d823bcd16af11b3049f14c903",
+      "modern_greek_source_pass": 180,
+      "english": "The military achievements by which each of these things was acquired, and the occasions on which we or our fathers resolutely repelled a non-Greek or Greek enemy attacking us, I shall pass over, since I do not wish to speak at length before people who know them. But after first showing through what manner of life we attained these things, under what constitution and through what customs they became so great, I shall proceed to the praise of these dead. I consider it not inappropriate that these matters should be spoken of on the present occasion, and beneficial that the whole gathering, citizens and foreigners alike, should hear them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.37.1",
+      "label": "Ενότητα 2.37.1",
+      "source_grc_sha256": "dffafd367826e4188231ac4ba0e33cbcdcaa3fb2c5f5d3e495c389f75e515857",
+      "modern_greek_source_pass": 180,
+      "english": "We have, then, a constitution that does not imitate the laws of our neighbours; we ourselves are rather an example to others than imitators of them. It is called a democracy because the administration is in the hands not of the few but of the greater number. Under the laws all enjoy equal rights in their private disputes. As regards public distinction, according to the sphere in which each person excels, he is preferred for public office on the grounds of merit, not of the social class to which he belongs. Nor, if he can render some good service to the city, is he prevented by poverty and the insignificance of his social position.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.37.2",
+      "label": "Ενότητα 2.37.2",
+      "source_grc_sha256": "73aaf89d9b0956155edd0903160b34f8830368a6cf0ba5fbb24a43fee6ef1c95",
+      "modern_greek_source_pass": 180,
+      "english": "We live freely both in our participation in public affairs and in our everyday dealings, without regarding one another with suspicion, without becoming angry with our neighbour if he does something that pleases him, and without displaying our displeasure by expressions which, though they impose no penalty, are painful to behold.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.37.3",
+      "label": "Ενότητα 2.37.3",
+      "source_grc_sha256": "27a5ca1387f800b91f75b96a1038d89e58e991a249cb445b0adcf65961b46201",
+      "modern_greek_source_pass": 180,
+      "english": "Yet while in our private relations we impose no burdens upon one another, in public affairs we do not transgress the law, chiefly from reverence and fear, obeying those who at any given time hold office and the laws, particularly those established for the protection of the wronged and those which, though unwritten, bring acknowledged shame upon whoever violates them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.38.1",
+      "label": "Ενότητα 2.38.1",
+      "source_grc_sha256": "3c6308c9ddfc18b9deb0d3c5d8d9aaff64c683248e961eab01ecf7ae43bc1e83",
+      "modern_greek_source_pass": 180,
+      "english": "Moreover, we have discovered many ways of giving our minds rest from labour, establishing contests and sacrifices that succeed one another throughout the year, and arranging our private dwellings with good taste, whose daily enjoyment dispels sorrow.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.38.2",
+      "label": "Ενότητα 2.38.2",
+      "source_grc_sha256": "984930afcd4184393f4348bc3fb5b79efe12e604967fd34207da4ca8ad94f821",
+      "modern_greek_source_pass": 180,
+      "english": "Owing to the greatness of the city, everything is imported here from every country, and we enjoy the products of our own land as naturally as those of other peoples.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.39.1",
+      "label": "Ενότητα 2.39.1",
+      "source_grc_sha256": "e82955f1a2cc931b4328b9d13b84c9e78e712bf875a7656a92b5ff100f8aded1",
+      "modern_greek_source_pass": 180,
+      "english": "We differ also from our opponents in military education in the following respects. We keep our city open to everyone and never, by expelling foreigners, prevent anyone from learning or seeing something which an enemy might exploit if he saw it and we did not conceal it from him. For we rely less upon preparations and stratagems than upon the courage that springs from ourselves in action. And in education, while they pursue courage from their youth through arduous training, we, although living at ease, advance with the same courage into dangers equally great.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.39.2",
+      "label": "Ενότητα 2.39.2",
+      "source_grc_sha256": "092c27e31a703964f825405f503fc8539078ed9e3439ba990fd2b70357d5e660",
+      "modern_greek_source_pass": 180,
+      "english": "Here is the proof: the Lacedaemonians do not campaign in our country alone, but with all their allies, whereas we, when we invade the territory of others unaided, usually defeat without much difficulty, on foreign soil, those who fight in defence of their own possessions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.39.3",
+      "label": "Ενότητα 2.39.3",
+      "source_grc_sha256": "2d86ce46f0af4f848e60405b78921a2dc3530bf3429ec4f40a84d88173fbd0f9",
+      "modern_greek_source_pass": 180,
+      "english": "No enemy has ever confronted all our forces assembled together, because we attend at the same time to our fleet and dispatch forces to many places on land. If somewhere they encounter a part of our strength, when they defeat some of us they boast that they have repelled us all, and when they are defeated they claim to have been defeated by us all.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.39.4",
+      "label": "Ενότητα 2.39.4",
+      "source_grc_sha256": "9490f1fb5e8624864fa9ef43ca03a52ee0e49392411bb68eecb33847e541e6d7",
+      "modern_greek_source_pass": 180,
+      "english": "Yet if we are willing to face danger more through our unforced manner of life than through laborious training, and if we draw our courage more from our character than from laws, we have the advantage of not exhausting ourselves beforehand over future hardships and, when we confront them, of proving no less bold than those who labour constantly. In these respects too our city deserves admiration, as it does in others besides.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.40.1",
+      "label": "Ενότητα 2.40.1",
+      "source_grc_sha256": "5007a762098bf186493d0a0fe559210eda0ef2e971221c95a993505f1cbe9a37",
+      "modern_greek_source_pass": 180,
+      "english": "We love beauty with simplicity and cultivate the mind without losing our strength. We employ wealth rather as an opportunity for action than as an occasion for boasting. Acknowledging one's poverty is no disgrace; the greater disgrace is failing to strive through one's work to escape it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.40.2",
+      "label": "Ενότητα 2.40.2",
+      "source_grc_sha256": "e3fe2b6fa2a4e1c5491e5b5cbf3d3edb1c5066689f08ed88e5121b9650476bd0",
+      "modern_greek_source_pass": 180,
+      "english": "The same people are able to attend both to their private affairs and to public matters, and others occupied with their own work can have an adequate knowledge of political questions. For we alone regard a man who takes no part in them not as peaceable but as useless. And we ourselves either decide our affairs or examine them properly, for we do not think that discussion harms action, but rather that harm lies in failing to understand a matter through discussion before proceeding to the necessary action.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.40.3",
+      "label": "Ενότητα 2.40.3",
+      "source_grc_sha256": "8f709375190ce8d1648598f22a429e4490ab1c093cf505f32b66bcf16ecb49f6",
+      "modern_greek_source_pass": 180,
+      "english": "We possess this distinctive quality also: the same men are exceptionally bold and at the same time carefully consider what they are about to undertake. In others ignorance produces rashness and reflection produces hesitation. Those would rightly be judged strongest in spirit who know most clearly both the terrors and the pleasures of life and nevertheless do not turn away from dangers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.40.4",
+      "label": "Ενότητα 2.40.4",
+      "source_grc_sha256": "be939229280c6c399fc03bbcbc986d4aaf1a0531bb4a1782dc00d94bfd6332af",
+      "modern_greek_source_pass": 180,
+      "english": "In conferring benefits too we follow a course opposite to that of most people. For we acquire our friends not by receiving benefits but by bestowing them. The benefactor is the more steadfast friend, since through continued goodwill towards the person he has benefited he preserves the gratitude owed him. Conversely, the person who owes a return is less eager, because he knows that he will repay the benefit not as a favour but as the discharge of a debt.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.40.5",
+      "label": "Ενότητα 2.40.5",
+      "source_grc_sha256": "5ae97c7a30cf7ecc0269260a262d0bccbdc6b4ee297435a46023888c43951529",
+      "modern_greek_source_pass": 180,
+      "english": "And we alone benefit another without fear, not so much from calculation of our own advantage as from the confidence inspired by our free spirit.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.41.1",
+      "label": "Ενότητα 2.41.1",
+      "source_grc_sha256": "705352cda0f5b7fd1b9c3d405220e4a68fbe5e65680fca3681ca4791f1e04c5a",
+      "modern_greek_source_pass": 180,
+      "english": "To sum up, I say that our entire city is a school for Greece, and that each of us, in my judgement, is capable in his own person of meeting the most varied circumstances with the greatest versatility and grace.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.41.2",
+      "label": "Ενότητα 2.41.2",
+      "source_grc_sha256": "42220b7c008fb3a46b69767e517b8e5196eac9fdf5a2efc2220014c931f607d4",
+      "modern_greek_source_pass": 180,
+      "english": "That these words are not merely boasting prompted by the occasion, but truth demonstrated by deeds, is shown by the very power of the city, which we have acquired through these customs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.41.3",
+      "label": "Ενότητα 2.41.3",
+      "source_grc_sha256": "eb8eefe98cb12da99a1f4344e49ee70b91f21a278c90437734421dc6b21a3302",
+      "modern_greek_source_pass": 180,
+      "english": "For alone among the cities of the present day, when put to the test in action, she proves superior to her reputation. And she alone occasions neither resentment in the enemy who has attacked her at the kind of opponents he has and at whose hands he suffers calamities, nor complaint in her subject that he is ruled by men unworthy to rule him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.41.4",
+      "label": "Ενότητα 2.41.4",
+      "source_grc_sha256": "6195ecebbcf08accf6b2b02bbe4a5735d97720a4978d0e518f5c646d6000ed30",
+      "modern_greek_source_pass": 180,
+      "english": "Because we have displayed our power with great evidence, not without proof, we shall be admired by our contemporaries and by posterity. We shall need neither a Homer to praise us nor someone whose verses will afford momentary pleasure while the truth disproves the impression he has created of our deeds. For we have compelled every sea and land to become accessible to our daring and have left everywhere imperishable memorials of the harm and the good we have done.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.41.5",
+      "label": "Ενότητα 2.41.5",
+      "source_grc_sha256": "4caf0c54444303c5b7ea3d2e170cfe1fb0f5c97c2138b21def283b6791afae9a",
+      "modern_greek_source_pass": 180,
+      "english": "For such a city, then, these men, judging that they must not allow it to be taken from them, fought courageously and fell. And it is natural that each of those who remain should wish to labour for its sake.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.42.1",
+      "label": "Ενότητα 2.42.1",
+      "source_grc_sha256": "0dada11a0cb32d07400f0824db003c54f5fefb6ba270956d03904af7c61b5929",
+      "modern_greek_source_pass": 180,
+      "english": "It is for this very reason that I have spoken at length about the city: to demonstrate that the contest does not have the same stakes for us as for those who possess none of these advantages to the same degree, and at the same time to support with visible evidence the praise of the men of whom I now speak.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.42.2",
+      "label": "Ενότητα 2.42.2",
+      "source_grc_sha256": "4f0fd4e72e589e235c26853fd16022cb5a1555a67928bbab5b30273d8101e2e7",
+      "modern_greek_source_pass": 180,
+      "english": "And the most important things pertaining to that praise have been said. For what I celebrated in the city was adorned by the courage of these men and others like them. In the case of few Greeks would words appear, as they do for these men, equal to their deeds. Their death now seems to me to reveal the courage of a man, whether disclosing it for the first time or confirming it finally.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.42.3",
+      "label": "Ενότητα 2.42.3",
+      "source_grc_sha256": "8851f067007718fce3c484d7e47d0252ea88b2c78a4c7ab337b0a70d1993204f",
+      "modern_greek_source_pass": 180,
+      "english": "For even in the case of those who fall short in other respects, it is just that the courage they displayed in wars on behalf of their fatherland should take precedence. Effacing evil with good, they benefited the community more than they injured it by their private actions.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.42.4",
+      "label": "Ενότητα 2.42.4",
+      "source_grc_sha256": "0f3e67570dd5a84c26ce36473e470c8eda9231d60755f3f495228afed8ce39ac",
+      "modern_greek_source_pass": 180,
+      "english": "Of these men none became a coward by preferring the continued enjoyment of his wealth, nor postponed confronting danger in the hope that he might someday escape poverty and become rich. They judged the punishment of their enemies more desirable than these things and considered at the same time that this was the noblest of dangers. They chose, therefore, by undertaking it, to punish their enemies and renounce the other things. They entrusted the uncertain prospect of success to hope, but in action, in the face of what they already saw, they thought it right to trust themselves. Judging it preferable to defend themselves and suffer whatever was destined for them rather than survive by retreating, they escaped the dishonour of ill repute, endured the deed with their bodies, and in the briefest moment determined by fortune departed from life at the height rather of glory than of fear.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.1",
+      "label": "Ενότητα 2.43.1",
+      "source_grc_sha256": "395277622f8d233879216fed6a002be047a29ceb67c8466107208eabf710c426",
+      "modern_greek_source_pass": 180,
+      "english": "These men, then, proved themselves such as befitted their city. The rest of you must pray for a safer outcome, but not demand that your spirit towards the enemy be less bold. Do not consider merely in words the benefit of resisting the enemy, upon which someone might speak at length to you, who know it equally well, by enumerating its advantages. Instead, behold daily in action the power of the city and become lovers of her. And when she appears great to you, reflect that men acquired that greatness who dared, knew their duty and felt shame at dishonour in the performance of their deeds. And when on occasion they failed in an enterprise, they did not consider it right to deprive the city also of their courage, but offered her the noblest contribution.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.2",
+      "label": "Ενότητα 2.43.2",
+      "source_grc_sha256": "4fc2fef710c161ddb61a24472b4213b8512513442bbaa201f6b09f3464fba198",
+      "modern_greek_source_pass": 180,
+      "english": "For by giving their lives for the common good they each acquired individually an ageless praise and the most illustrious grave, not so much the one in which they lie as that in which their glory remains unforgettable in the memory of whoever encounters it, on every fitting occasion of word or deed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.3",
+      "label": "Ενότητα 2.43.3",
+      "source_grc_sha256": "f9b03fb7204b28da6e6eab09c172123dc2535ba5f7fd996ec5db5f6627c2f9be",
+      "modern_greek_source_pass": 180,
+      "english": "For the whole earth is the grave of illustrious men; they are commemorated not only by the inscription upon pillars in their homeland, but in foreign lands too there dwells in each person an unwritten remembrance, more of their spirit than of their deeds.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.4",
+      "label": "Ενότητα 2.43.4",
+      "source_grc_sha256": "9cc5e315435e3252d9a8306dfa41c8dcb5ebaa1b3d604274c3fcd851fd68c99a",
+      "modern_greek_source_pass": 180,
+      "english": "Take these men, then, as your example now, and judging happiness to be freedom and freedom to be courage of spirit, do not hesitate before the dangers of war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.5",
+      "label": "Ενότητα 2.43.5",
+      "source_grc_sha256": "9f26d59dd79861283470bb8a6ef476443a146f888b06972bd34cc7e80019ba0a",
+      "modern_greek_source_pass": 180,
+      "english": "For it would not be more just for those who suffer misfortune and have no hope of anything good to disregard their lives, but rather for those who, while still living, risk a change for the worse and for whom, if they fail, the reversal of fortune will be very great.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.43.6",
+      "label": "Ενότητα 2.43.6",
+      "source_grc_sha256": "6e2ef93fa8c9ffe26f656857531ef3c26be3a33bd85b3af3c8a77d15863921d1",
+      "modern_greek_source_pass": 180,
+      "english": "For to a man of high spirit the humiliation accompanying cowardice is more painful than death which comes imperceptibly amid courageous action and shared hope.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.44.1",
+      "label": "Ενότητα 2.44.1",
+      "source_grc_sha256": "80792f3733dcf9cd09d2504f59acf2bb95a94e588a914da38b74fb941584cc0a",
+      "modern_greek_source_pass": 180,
+      "english": "Therefore, to you parents of these men who are present here, I shall endeavour to offer consolation rather than condolences. For you know that you have grown up amid every kind of change of fortune. Happy, however, are those who have received the most honourable lot, as these men now in their death and you in your grief, and those whose life has been measured so that their happiness coincides with its end.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.44.2",
+      "label": "Ενότητα 2.44.2",
+      "source_grc_sha256": "8a47a73aa611e1d0b8874b705727b5527354451909fec2cfb007e3fe96613dfd",
+      "modern_greek_source_pass": 180,
+      "english": "I know, of course, that it is difficult to persuade you, since the happiness of others will often remind you of those in whom you too once took pride. And grief arises not from deprivation of blessings one has never known, but from the loss of those one has been accustomed to enjoy.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.44.3",
+      "label": "Ενότητα 2.44.3",
+      "source_grc_sha256": "9343826f7bbbe45c428c7046d3d9168de8492ddd7d47ac67d0ef874e909737ff",
+      "modern_greek_source_pass": 180,
+      "english": "Yet those of you who are still of an age to have children must endure in the hope of other children. For some, on a personal level, the children who are born will bring forgetfulness of the dead; and they will benefit the city in two ways, both by preventing its depopulation and by contributing to its security. For it is impossible for those who do not run equal risks, by exposing their own children to danger as well, to decide with equality or justice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.44.4",
+      "label": "Ενότητα 2.44.4",
+      "source_grc_sha256": "313e706134d485db2a8c2f275c47e1b02350dacb395638e7928de26162e4642d",
+      "modern_greek_source_pass": 180,
+      "english": "Those of you, on the other hand, who have passed that age should reckon as a gain the greater part of your lives in which you were happy, reflect that the life remaining will be short, and find relief in the illustrious reputation of these men. For the love of honour alone does not grow old, and when age no longer allows active endeavour, it is not gain, as some say, but honour that gives the greater pleasure.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.45.1",
+      "label": "Ενότητα 2.45.1",
+      "source_grc_sha256": "3062d87fbfde1af4b2546fa9f9e3af9aab57babafafcc8a8ecfaea44096577ba",
+      "modern_greek_source_pass": 180,
+      "english": "For those of you who are here as sons or brothers of these men, I see that your struggle is a great one. For everyone is accustomed to praise those who are no longer alive, and even if you display exceptional courage, you will scarcely be judged their equals, but rather a little inferior. For among the living there is envy towards a rival, whereas the man who is no longer an obstacle is honoured with goodwill free from rivalry.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.45.2",
+      "label": "Ενότητα 2.45.2",
+      "source_grc_sha256": "232b46e46e286b64652df614d0eb0cf5980da511e37f08e45dfc1a6d833abe23",
+      "modern_greek_source_pass": 180,
+      "english": "If I must also speak of the virtue of you women who will henceforth be widows, I shall express everything in a brief exhortation. Great glory for you lies in proving no inferior to the nature that has been given you, and great glory belongs to the woman of whom there is the least possible talk among men, whether for her virtue or for anything deserving of reproach.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.46.1",
+      "label": "Ενότητα 2.46.1",
+      "source_grc_sha256": "deae034b2240088ab1326c1f7cbb49e451a2ca1ce4ba322d473c5740f77eac56",
+      "modern_greek_source_pass": 180,
+      "english": "I too have now said, in accordance with the custom, what I judged fitting in my speech. In deeds the dead have already been honoured. Henceforth the city will maintain their children at public expense until they reach adulthood, thus offering a beneficial crown to both the dead and the survivors of such contests. For where the greatest prizes for courage have been established, there too the best men perform their civic duties.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.46.2",
+      "label": "Ενότητα 2.46.2",
+      "source_grc_sha256": "87b9007c6346cd8a457a27c104353dbaad8189363a73538d447cccd7ece285c6",
+      "modern_greek_source_pass": 180,
+      "english": "Now, therefore, when each of you has mourned his own dead, depart.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
