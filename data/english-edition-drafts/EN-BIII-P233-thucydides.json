@@ -1,0 +1,190 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "New English translations from the repository Modern Greek text, checked against displayed Ancient Greek at Mouseia Book III lines 23–59. Canonical hashes inherited; independent pinned corpus comparison and final English editorial review pending. Existing runtime English preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md",
+    "data/editorial-reviews/P232-thucydides-book-III-el.json"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P187.json",
+      "git_blob": "013629c681a70a8b483f03174e84480377a444de"
+    }
+  ],
+  "editorial_notes": [
+    {
+      "ref": "3.2.3",
+      "note": "Proxenoi: citizens who represented the interests of another city; retained as a technical term."
+    },
+    {
+      "ref": "3.3.3",
+      "note": "Maloëis is the cult title of Apollo; transliteration subject to series style consistency."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "3.1.1",
+      "label": "Ενότητα 3.1.1",
+      "source_grc_sha256": "917be068bd2238eb8c7d69e107568ec651d4957c61e4dd9c30103caac4c97f3d",
+      "modern_greek_source_pass": 187,
+      "english": "In the following summer, when the grain was at its height, the Peloponnesians and their allies invaded Attica. They were led by Archidamus, son of Zeuxidamus, king of the Lacedaemonians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.1.2",
+      "label": "Ενότητα 3.1.2",
+      "source_grc_sha256": "9aa055447bab675ed230fbd9a38665a58875582d6ca525f083537aaa16ae17f9",
+      "modern_greek_source_pass": 187,
+      "english": "They established themselves in Attica and ravaged the land. The Athenian cavalry, as was their practice, attacked wherever opportunity offered and prevented the greater part of the light-armed troops from advancing beyond the heavy infantry and doing damage near the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.1.3",
+      "label": "Ενότητα 3.1.3",
+      "source_grc_sha256": "80e64c1bacd487140d588668b45a1881a4ecb11186bf998a90f1cd5c5a8e1c2a",
+      "modern_greek_source_pass": 187,
+      "english": "They remained as long as their provisions lasted, then withdrew and dispersed to their respective cities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.2.1",
+      "label": "Ενότητα 3.2.1",
+      "source_grc_sha256": "2973a44bd4358b925b9e5a2c7148af46f7334caf56b413c8c02d254b423e4825",
+      "modern_greek_source_pass": 187,
+      "english": "Immediately after the Peloponnesian invasion, Lesbos, except for Methymna, revolted from Athens. The Lesbians had wished to do so even before the war, but the Lacedaemonians had not accepted them. As it was, they were compelled to revolt sooner than they had intended.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.2.2",
+      "label": "Ενότητα 3.2.2",
+      "source_grc_sha256": "dc192fd3ff1dc631546dd5d025dcd8e99bbb68957c29ac215bbb44a62c5400b2",
+      "modern_greek_source_pass": 187,
+      "english": "They had been waiting for the completion of the embankment works in their harbours, the building of their walls and the construction of their ships, as well as for the arrival from the Pontus of archers, grain and the other supplies for which they had sent.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.2.3",
+      "label": "Ενότητα 3.2.3",
+      "source_grc_sha256": "41481879fe678a6631fdb1fce2759a2be39ad3f9631674732bb6567b39452021",
+      "modern_greek_source_pass": 187,
+      "english": "The Tenedians, who were at odds with them, the Methymnaeans, and certain individuals among the Mytilenaeans themselves, acting out of factional rivalry and serving as Athenian proxenoi, informed the Athenians that the Mytilenaeans were forcibly uniting Lesbos around Mytilene and hastening all their preparations for revolt in concert with the Lacedaemonians and their Boeotian kinsmen. Unless action was taken at once to forestall them, they said, the Athenians would lose Lesbos.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.1",
+      "label": "Ενότητα 3.3.1",
+      "source_grc_sha256": "40bfbe65116d883dcf059fd21f44dccb7c95064ee8daad21f900aa7c9404c86c",
+      "modern_greek_source_pass": 187,
+      "english": "The Athenians, worn down by the plague and by the war, which had only recently begun and was now at its height, considered it a formidable undertaking to have Lesbos too as an enemy, since it possessed a fleet and its strength was unimpaired. At first they refused to accept the accusations, attaching greater weight to their wish that they should not be true. But when even an embassy failed to persuade the Mytilenaeans to abandon their political union and preparations, the Athenians took alarm and wished to forestall them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.2",
+      "label": "Ενότητα 3.3.2",
+      "source_grc_sha256": "5dc0da6857427c77cefb9161aecf556806bc43f54fa4868cd6153be66a53bb78",
+      "modern_greek_source_pass": 187,
+      "english": "They therefore dispatched at short notice forty ships that happened to be ready to sail around the Peloponnese. Cleippides, son of Deinias, was one of the three generals in command.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.3",
+      "label": "Ενότητα 3.3.3",
+      "source_grc_sha256": "924b9a1fdfb34d63f50877047c60600843b03cefb7580d0cef2112bd703af5e2",
+      "modern_greek_source_pass": 187,
+      "english": "They had been informed that a festival of Apollo Maloëis was to take place outside the city, attended by the whole population of Mytilene, and that by making haste they might take the inhabitants by surprise. If the attempt succeeded, so much the better; otherwise they were to demand that the Mytilenaeans surrender their ships and demolish their walls, and to make war on them if they refused.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.4",
+      "label": "Ενότητα 3.3.4",
+      "source_grc_sha256": "a58c013219a82abe7e01eb6278775480822c1d90b9d8c31ddd016bdd824bc423",
+      "modern_greek_source_pass": 187,
+      "english": "The ships accordingly set out. The Athenians detained the ten Mytilenaean triremes that happened to be with them as an allied contingent and placed their crews under guard.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.5",
+      "label": "Ενότητα 3.3.5",
+      "source_grc_sha256": "4824e85d9c700793473dc93293eb060a6f3ab86dfafe5791882bdfed24057a78",
+      "modern_greek_source_pass": 187,
+      "english": "A man from Athens crossed to Euboea, proceeded on foot to Geraestus, found a merchant vessel about to sail, and, enjoying a favourable passage, reached Mytilene on the third day after leaving Athens. He announced the approach of the fleet.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.3.6",
+      "label": "Ενότητα 3.3.6",
+      "source_grc_sha256": "b997c011c3d7d135dbf411196fa2f2d5d1d0abbca28f887c0af44ef291455486",
+      "modern_greek_source_pass": 187,
+      "english": "The Mytilenaeans did not go out to the sanctuary of Maloëis. They barricaded the unfinished portions of their walls and harbours and kept them under guard.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.1",
+      "label": "Ενότητα 3.4.1",
+      "source_grc_sha256": "0310e2dd04dee94e6ab45cfc0fb9391c2e6e4df64137f4afaedbdc22adecadff",
+      "modern_greek_source_pass": 187,
+      "english": "When the Athenians arrived not long afterwards and saw the situation, their generals communicated the instructions they had received. As the Mytilenaeans refused to comply, hostilities began.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.2",
+      "label": "Ενότητα 3.4.2",
+      "source_grc_sha256": "b1ed7387f915e38d41d8d9dfe8b414a3234fa31e50b5506d7a265cffa88f0090",
+      "modern_greek_source_pass": 187,
+      "english": "Unprepared and suddenly compelled to fight, the Mytilenaeans made a sortie with their ships a short distance outside the harbour, as though to offer battle. Driven back by the Athenian ships, they then approached the generals with proposals, hoping, if possible, to secure the fleet's departure for the time being by some tolerable agreement.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.3",
+      "label": "Ενότητα 3.4.3",
+      "source_grc_sha256": "a061b937062bbe10b098d6b980f6db967899ce5e2d9507fd963a537fb0ebd08a",
+      "modern_greek_source_pass": 187,
+      "english": "The Athenian generals accepted the proposal, since they too feared that their forces were insufficient to fight the whole of Lesbos.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.4",
+      "label": "Ενότητα 3.4.4",
+      "source_grc_sha256": "5ecc99fd916f647bc1181c9e280de880711c6f11a1b1748ddf3a35bcedb62244",
+      "modern_greek_source_pass": 187,
+      "english": "Having arranged a truce, the Mytilenaeans sent to Athens one of their accusers, who had by now regretted his conduct, together with others, in the hope of persuading the Athenians to withdraw their ships on the assurance that no revolutionary action was intended.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.5",
+      "label": "Ενότητα 3.4.5",
+      "source_grc_sha256": "79cc71f81ca79aeef184d3bd463bedb25e1d09160d55458971836ef0036b1853",
+      "modern_greek_source_pass": 187,
+      "english": "Meanwhile they also dispatched ambassadors to Lacedaemon in a trireme without the knowledge of the Athenian fleet, which lay at anchor at Malea, north of the city. They had little confidence that their negotiations with the Athenians would succeed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.4.6",
+      "label": "Ενότητα 3.4.6",
+      "source_grc_sha256": "e02df115f913b9fcbf032c84d709a9e0ebce0233af78737c8f9dd923186953f4",
+      "modern_greek_source_pass": 187,
+      "english": "The ambassadors bound for Lacedaemon made the difficult crossing of the open sea and endeavoured to obtain assistance for their city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.5.1",
+      "label": "Ενότητα 3.5.1",
+      "source_grc_sha256": "f428761ce10c21593cd67f88e6c670aaf47e9372bf2fb967218809caee9eb17a",
+      "modern_greek_source_pass": 187,
+      "english": "When the ambassadors returned from Athens without achieving anything, the Mytilenaeans and the rest of Lesbos, with the exception of Methymna, entered upon the war. The Methymnaeans had come to the aid of the Athenians, as had the Imbrians, the Lemnians and a few of the other allies.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "3.5.2",
+      "label": "Ενότητα 3.5.2",
+      "source_grc_sha256": "01826f2d77f8159c3e9986b04e78fa959c0c88b648a43a891adc04603e6afa4f",
+      "modern_greek_source_pass": 187,
+      "english": "The Mytilenaeans made a general sortie against the Athenian camp, and a battle followed. Although they had not come off worse, they neither bivouacked on the field nor had confidence in themselves, but withdrew. They then remained inactive, wishing to risk another engagement only if some assistance arrived from the Peloponnese and further preparations had been made. Meleas, a Laconian, and Hermaiondas, a Theban, did indeed arrive: they had been sent before the revolt, but, having failed to precede the arrival of the Athenian fleet, they entered the harbour secretly in a trireme after the battle. They advised that another trireme with ambassadors should be sent out with them, and it was duly dispatched.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
