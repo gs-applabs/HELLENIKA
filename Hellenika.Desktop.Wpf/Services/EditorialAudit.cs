@@ -160,6 +160,22 @@ internal static class EditorialAudit
                 csv.WriteLine(string.Join(",",Csv(work.Id),front?"1":"0",back?"1":"0",synopsis?"1":"0",Num(minFront),Num(minBack),Csv(string.Join("; ",warnings))));
             }
         }
+        var thucydides=repository.Works.Single(work=>work.Id=="dny-aa");
+        var thucydidesDetail=repository.ReadBook(thucydides);
+        var thucydidesFaces=new List<object>();
+        for(int volume=1;volume<=ThucydidesEditions.VolumeCount;volume++)
+        {
+            var (work,detail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,volume);
+            if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
+               detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException($"Incomplete Thucydides edition: {work.Id}.");
+            var front=CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
+            var back=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            thucydidesFaces.Add(new { volume,workId=work.Id,sections=detail.Sections.Count,front,back });
+        }
+        File.WriteAllText(Path.Combine(output,"thucydides-faces.json"),
+            JsonSerializer.Serialize(thucydidesFaces,new JsonSerializerOptions{WriteIndented=true}));
+
         var samples=new List<SampleResult>();
         foreach(var id in new[]{"hgw-by","hgw-bp"})
         {
