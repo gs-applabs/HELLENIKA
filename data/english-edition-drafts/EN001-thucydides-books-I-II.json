@@ -1,0 +1,248 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P157.json",
+      "git_blob": "a824e72fc52f3b9444b511e55370b23db82c67e4"
+    },
+    {
+      "path": "data/translation-deltas/P173.json",
+      "git_blob": "b4b54d54aaf016f9434da5c4010302eaae8e4e5e"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.1.1",
+      "label": "Ενότητα 1.1.1",
+      "source_grc_sha256": "6c42268d5a71abe2fa1cde605aeac6fdcc947d56d78ed82dcf92a6787ee8c283",
+      "modern_greek_source_pass": 157,
+      "english": "Thucydides of Athens wrote the history of the war fought between the Peloponnesians and the Athenians. He began his work as soon as the war broke out, expecting it to be a great war and more worthy of record than any that had preceded it. He inferred this from the fact that both sides entered the war at the height of their military preparedness and from seeing the rest of the Greeks aligning themselves with one side or the other, some at once and others contemplating doing so.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.1.2",
+      "label": "Ενότητα 1.1.2",
+      "source_grc_sha256": "0678fa64d48f1edb41b5c9273d6ffa6ffa1d8fd3519bb5709e58f6cb6eeb0da7",
+      "modern_greek_source_pass": 157,
+      "english": "This was indeed the greatest upheaval to have affected the Greeks and a portion of the non-Greek peoples, extending, one might say, to the greater part of humankind.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.1.3",
+      "label": "Ενότητα 1.1.3",
+      "source_grc_sha256": "797eb0a42e716e3ab3c3f82daa39b1275c3a5fefc1c98aca321273eb73167733",
+      "modern_greek_source_pass": 157,
+      "english": "The events before the war and those of even earlier times could not be established with certainty because of the length of time that had elapsed. Yet, from the evidence I can trust, as far back as my inquiry extends, I judge that nothing of great magnitude occurred in those days, whether in warfare or in other affairs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.1",
+      "label": "Ενότητα 1.2.1",
+      "source_grc_sha256": "bd819c08455c466082812f147bd1ef965b3e0defef165690a75d023307fd13e0",
+      "modern_greek_source_pass": 157,
+      "english": "It appears that the country now called Greece acquired a settled population relatively recently. In earlier times its inhabitants were constantly moving, and each community readily abandoned its land when pressed by others who were more numerous.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.2",
+      "label": "Ενότητα 1.2.2",
+      "source_grc_sha256": "3d644cea19eac3281cec95adc5b278138ae92077cdb04c166b12422f5d950e02",
+      "modern_greek_source_pass": 157,
+      "english": "There was no trade, and people could not travel safely to meet one another, either by land or by sea. Each community cultivated its land only to the extent necessary for subsistence, without accumulating wealth or establishing plantations. Since their settlements had no walls, they could not know when someone else might come and deprive them of their possessions. Believing that they could obtain their daily necessities anywhere, they moved away without much difficulty. Consequently, they acquired no power either through the size of their cities or through any other resources.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.3",
+      "label": "Ενότητα 1.2.3",
+      "source_grc_sha256": "a6bc65815cfed336417c57283849be144b3998ff0aec651dfa914210c9784863",
+      "modern_greek_source_pass": 157,
+      "english": "The most fertile districts were always subject to the most frequent changes of population: the regions now called Thessaly and Boeotia, most of the Peloponnese apart from Arcadia, and the best lands in the rest of the country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.4",
+      "label": "Ενότητα 1.2.4",
+      "source_grc_sha256": "5e7e959a6aee78fe6135ff389c771ea7e947e7c8da210007dc45c8da662b5d4c",
+      "modern_greek_source_pass": 157,
+      "english": "The fertility of the land enabled certain people to acquire greater power, which led to internal conflicts and their ruin; at the same time it exposed them more readily to the designs of other peoples.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.5",
+      "label": "Ενότητα 1.2.5",
+      "source_grc_sha256": "ad6f18095d911abf32fa955a4c7934ec93f80cc588be65ef1ce94970aaacd899",
+      "modern_greek_source_pass": 157,
+      "english": "Attica, however, had been inhabited continuously by the same people from very early times, since the poverty of its soil kept it free from internal strife.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.2.6",
+      "label": "Ενότητα 1.2.6",
+      "source_grc_sha256": "6078dfa35c60ca2f332fddc61bfbbba797d5b03d03aea429baaab8cec09da80c",
+      "modern_greek_source_pass": 157,
+      "english": "Strong evidence for my assertion that migrations prevented other regions from developing in the same way is the following. From the rest of Greece, the most powerful of those displaced by war or civil conflict sought refuge with the Athenians, considering Athens a place of safety. They became citizens and from very early times increased the city's population still further, until eventually Attica could no longer support them and the Athenians sent colonists to Ionia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.3.1",
+      "label": "Ενότητα 1.3.1",
+      "source_grc_sha256": "a83537b5a61eeebb0e293340e75710e4b6362cfd4d0447be12fbb4eb6f40762d",
+      "modern_greek_source_pass": 157,
+      "english": "The weakness of earlier times is also clearly demonstrated to me by the following fact. Before the Trojan War, Greece appears never to have undertaken any enterprise in common.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.3.2",
+      "label": "Ενότητα 1.3.2",
+      "source_grc_sha256": "99e10a8447a3d21365c1ba0b9db0431bf4113f7c4d8119c3005f9c22af971d22",
+      "modern_greek_source_pass": 157,
+      "english": "Indeed, I think that even the name Hellas was not yet applied to the country as a whole. Before Hellen, the son of Deucalion, the designation probably did not exist at all. The various peoples gave their own names to their respective districts, the Pelasgians doing so over the widest area. When Hellen and his sons gained power in Phthiotis and other cities called upon them for assistance, the inhabitants of those cities gradually came to be called Hellenes through their dealings with one another. It was a long time, however, before the name became universal.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.3.3",
+      "label": "Ενότητα 1.3.3",
+      "source_grc_sha256": "47d11c44ea75b3c8ac57913c8363cc142ab4c994a7460400fecdd65229573f1c",
+      "modern_greek_source_pass": 157,
+      "english": "Homer provides the strongest evidence. Although he lived long after the Trojan War, nowhere does he call all the Greeks Hellenes collectively. He applies the name only to the men of Achilles from Phthiotis, who were the first to bear it. In his poems he calls the expeditionary force as a whole Danaans, Argives and Achaeans. Nor does he use the term barbarians, because, I believe, the Hellenes had not yet been distinguished from other peoples as a single body bearing a common name.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.3.4",
+      "label": "Ενότητα 1.3.4",
+      "source_grc_sha256": "a2db3ace00a415e759287ae07fc520c61f41e00de00bcf7c3a5eda0cc73af58d",
+      "modern_greek_source_pass": 157,
+      "english": "Those, then, who came to be called Hellenes, first separately in the cities where they understood one another's language and later collectively, undertook nothing in common before the Trojan War, owing to their weakness and lack of intercourse. Even that expedition was undertaken jointly only after they had become more accustomed to using the sea.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.4.1",
+      "label": "Ενότητα 1.4.1",
+      "source_grc_sha256": "2fd09e1562bea719219fdb9808eac62e5e14cc36ddb8b415a448aaa5fa80b0ad",
+      "modern_greek_source_pass": 157,
+      "english": "Minos was the earliest man known to us by tradition to acquire a fleet. He gained mastery over most of what is now called the Greek sea, established his authority over the Cyclades and was the first to found colonies on most of those islands. He expelled the Carians and installed his sons as rulers there. Naturally, he also sought, as far as he could, to suppress piracy so that his revenues might reach him more readily.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.5.1",
+      "label": "Ενότητα 1.5.1",
+      "source_grc_sha256": "9c3fc5fe2079d689000a615c8a31caa5f32772c40bd39bcdd66ef6f26032953e",
+      "modern_greek_source_pass": 157,
+      "english": "In earlier times, when the Greeks and the non-Greek peoples inhabiting the mainland coasts or the islands began to travel more frequently to one another by ship, they turned to piracy. Their leaders were men of considerable power, seeking profit for themselves and sustenance for the less powerful. They raided unwalled towns whose inhabitants lived in scattered villages, plundered them, and obtained in this way the greater part of their livelihood. Such conduct was not then considered disgraceful; indeed, it brought a certain renown.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.5.2",
+      "label": "Ενότητα 1.5.2",
+      "source_grc_sha256": "70568aa45eec01486ea221e2873fbfb5f67f2e0acf9b91c56b3c18e331c3666f",
+      "modern_greek_source_pass": 157,
+      "english": "This is still apparent today among some inhabitants of the mainland, who take pride in practising robbery skilfully. The poets of old also show it, making those who encounter travellers arriving by sea ask them everywhere in the same terms whether they are pirates. Those questioned regard the occupation as nothing beneath them, and those who wish to know do not put the question as an accusation.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.5.3",
+      "label": "Ενότητα 1.5.3",
+      "source_grc_sha256": "a87ac0af9b5972c46f6836c4c881585dd5eb9ae68f82d2088be1c3a82bcb85b9",
+      "modern_greek_source_pass": 157,
+      "english": "They also plundered one another on land. Even today the old manner of life survives in many parts of Greece, in the districts of the Ozolian Locrians, the Aetolians, the Acarnanians and the surrounding mainland. The custom of carrying arms among these inhabitants is a survival from the former practice of robbery.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.1",
+      "label": "Ενότητα 1.6.1",
+      "source_grc_sha256": "d4ed138ebf9fb47a482b080010ded866d9189290ab3eff297c14e69bf6297c9f",
+      "modern_greek_source_pass": 157,
+      "english": "Indeed, all Greece once went armed, since its settlements were unprotected and travel from place to place was dangerous. People thus grew accustomed to living with weapons, as the non-Greek peoples did.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.2",
+      "label": "Ενότητα 1.6.2",
+      "source_grc_sha256": "f1b69ed18c6b4eef156da3e143c85f4e68e6f38ebd8b6c5412da86a75c858617",
+      "modern_greek_source_pass": 157,
+      "english": "The fact that these parts of Greece still live in this manner is evidence that the same way of life was once common to all.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.3",
+      "label": "Ενότητα 1.6.3",
+      "source_grc_sha256": "9de01538ec14644b24f95738642f6b5137ed92e32c60e642e2e9c96d5adbd324",
+      "modern_greek_source_pass": 157,
+      "english": "The Athenians were among the first to lay aside their weapons and adopt a more comfortable and luxurious manner of life. It was only a short time ago that the older men among the prosperous Athenians ceased, out of their fondness for luxury, to wear linen tunics and bind their hair in a knot with golden clasps shaped like cicadas. Because of their kinship with the Athenians, the same fashion long prevailed among the older Ionians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.4",
+      "label": "Ενότητα 1.6.4",
+      "source_grc_sha256": "17c79e44986eb2852e9ea61fe5e1b1921c32636bcba76c78b7cceac7d1a56f2b",
+      "modern_greek_source_pass": 157,
+      "english": "The Lacedaemonians, on the other hand, were the first to wear simple clothing, as is customary today. In general, those among them who possessed greater wealth brought their way of life closer to that of ordinary people than anyone else did.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.5",
+      "label": "Ενότητα 1.6.5",
+      "source_grc_sha256": "2beef05a1f5530ef9a4bd4211081d71bf3689e8ebec5bfd3ba179e6a2aa04164",
+      "modern_greek_source_pass": 157,
+      "english": "They were also the first to strip in public and anoint themselves with oil for exercise. In earlier times, however, even at the Olympic Games athletes competed wearing a loincloth covering their genitals, and it is only a few years since this custom ceased. Even today among some non-Greek peoples, particularly in Asia, prizes are offered for boxing and wrestling, and the competitors wear loincloths.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.6.6",
+      "label": "Ενότητα 1.6.6",
+      "source_grc_sha256": "3255cac6a3190ce51623d6f9a0f5146ca6a4126fff98ecb01e8e35514dfc0718",
+      "modern_greek_source_pass": 157,
+      "english": "Many other examples could be given to show that in earlier times the Greeks lived in a manner resembling that of non-Greek peoples today.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.1.1",
+      "label": "Ενότητα 2.1.1",
+      "source_grc_sha256": "0a1f318a93cea1bd375a2685aedb1e6a95e227b28e6959b564fc6e1b516bc485",
+      "modern_greek_source_pass": 173,
+      "english": "From this point begins the war between the Athenians and the Peloponnesians, with the allies on either side. During it they no longer communicated with one another except through a herald, and once hostilities began they fought without interruption. The events have been recorded in the order in which they occurred, summer by summer and winter by winter.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.2.1",
+      "label": "Ενότητα 2.2.1",
+      "source_grc_sha256": "ee400595f2dccaf374ea15bf53dc5a5fb47ebf9b7952f418dd977f9adef2e000",
+      "modern_greek_source_pass": 173,
+      "english": "The Thirty Years' Peace concluded after the capture of Euboea was observed for fourteen years. In the fifteenth year, when Chrysis had been priestess at Argos for forty-eight years, Aenesias was ephor at Sparta, and two months remained of the archonship of Pythodorus at Athens, six months after the battle at Potidaea and just as spring was beginning, a little over three hundred armed Thebans entered Plataea in Boeotia, an ally of Athens, shortly after the inhabitants had gone to bed. They were led by the Boeotarchs Pythangelus, son of Phyleides, and Diemporus, son of Onetorides.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.2.2",
+      "label": "Ενότητα 2.2.2",
+      "source_grc_sha256": "252ebef842a02a6ec015fce1b0cf0b8cb01e16ea6f881f94fd392b4d8e3ff3e4",
+      "modern_greek_source_pass": 173,
+      "english": "They had been invited in and admitted through the gates by Naucleides and his supporters in Plataea. To increase their own influence, these men wished to destroy their political opponents and deliver the city to the Thebans.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.2.3",
+      "label": "Ενότητα 2.2.3",
+      "source_grc_sha256": "76866bda23c7ea3e5ecf9998cc60ac96d84a9e2126aa39006470c89629a61bc1",
+      "modern_greek_source_pass": 173,
+      "english": "They arranged the enterprise through Eurymachus, son of Leontiades, one of the most influential Thebans. The Thebans foresaw the coming war and wished to seize Plataea, which had always been hostile to them, while peace still prevailed and open hostilities had not yet begun. They therefore entered more easily without being detected, since no guards had been posted beforehand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.2.4",
+      "label": "Ενότητα 2.2.4",
+      "source_grc_sha256": "d51804e746b5b7b5d0ea1dc1f57b7decc39092886705bb9da08dec9690961f4a",
+      "modern_greek_source_pass": 173,
+      "english": "Having drawn up under arms in the marketplace, they disregarded those who had invited them in and wanted them to act at once against the houses of their opponents. Instead, they preferred to issue conciliatory proclamations and bring the city to an agreement and friendship. The herald announced that anyone who wished to join them in accordance with the ancestral alliance of all the Boeotians could take his place at their side. They thought the city would thereby readily come over to them.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
