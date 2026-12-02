@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/gs-applabs-banner.svg" width="100%" alt="HELLENIKA — GS App Labs"/></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-light.svg"/><img src="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/projects/hellenika-light.svg" alt="HELLENIKA" width="100%"/></picture></p>
 
-<p align="center"><b>BETA DEVELOPMENT · ΑΝΑΠΤΥΞΗ BETA</b><br/><sub>No release has been published yet. / Δεν έχει δημοσιευτεί ακόμη έκδοση.</sub></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/buttons/beta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/buttons/beta-light.svg"/><img src="https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/buttons/beta-light.svg" alt="Beta — content in progress" width="230"/></picture><br/><b>BETA DEVELOPMENT · ΑΝΑΠΤΥΞΗ BETA</b><br/>Συνεχής ενσωμάτωση έργων και μεταφράσεων / Content in continuous development.<br/><sub>No release has been published yet. / Δεν έχει δημοσιευτεί ακόμη έκδοση.</sub></p>
 
 <p align="center"><a href="docs/GS-APP-LABS-FAQ.md">FAQ / Συχνές ερωτήσεις</a> · <a href="../../issues/new/choose">Feedback / Προτάσεις</a></p>
 
@@ -10,12 +10,7 @@
 
 ## Product showcase / Παρουσίαση προϊόντος
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="docs/SHOWCASE.md"><img src="docs/product-snapshots/Parchment-library.png" alt="Parchment / Περγαμηνή" width="100%"/></a><br/><sub>Parchment / Περγαμηνή</sub></td>
-<td width="50%" valign="top"><a href="docs/SHOWCASE.md"><img src="docs/product-snapshots/Dark-library.png" alt="Dark / Σκούρο" width="100%"/></a><br/><sub>Dark / Σκούρο</sub></td>
-</tr>
-</table>
+<p align="center"><a href="docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/product-snapshots/Dark-library.png"/><source media="(prefers-color-scheme: light)" srcset="docs/product-snapshots/Parchment-library.png"/><img src="docs/product-snapshots/Parchment-library.png" width="100%" alt="HELLENIKA — original theme-matched UI preview"/></picture></a><br/><sub>Original Light/Dark captures · full gallery includes both / Πραγματικές λήψεις και των δύο θεμάτων.</sub></p>
 
 **[Explore the visual gallery / Εξερεύνηση της συλλογής (15)](docs/SHOWCASE.md)** · [Original snapshots / Αρχικά στιγμιότυπα](docs/product-snapshots/README.md)
 
