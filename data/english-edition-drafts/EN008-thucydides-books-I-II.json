@@ -1,0 +1,891 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "work_id": "dny-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_REQUIRES_DIRECT_GRC_REVIEW",
+  "source_basis": "English translation of repository Modern Greek text. Book-level editorial documents report completed Greek philological comparison; original delta row flags remain draft. Ancient Greek hashes are inherited, not independently recomputed in this pass. Existing runtime English is preserved.",
+  "eligibility_evidence": [
+    "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md",
+    "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+  ],
+  "source_files": [
+    {
+      "path": "data/translation-deltas/P166.json",
+      "git_blob": "55742cd698a982b45c1e2f5c7bf5cf0e275d0ea2"
+    },
+    {
+      "path": "data/translation-deltas/P182.json",
+      "git_blob": "7812a7715032fe61cfa8099ecaf85bd13c954fee"
+    }
+  ],
+  "previous_draft": "data/english-edition-drafts/EN007-thucydides-books-I-II.json",
+  "editorial_notes": [
+    {
+      "ref": "1.69.1–1.71.7",
+      "note": "Conclusion of Corinthian speech; preserve antitheses of Athenian and Spartan character."
+    },
+    {
+      "ref": "1.75.3, 1.76.2",
+      "note": "Maintain source order of motives in each passage, fear/honour/advantage versus honour/fear/advantage."
+    },
+    {
+      "ref": "2.60.1–2.64.6",
+      "note": "Complete final speech of Pericles; check political vocabulary and figurative language against GRC."
+    },
+    {
+      "ref": "2.65.9, 2.65.12",
+      "note": "Preserve distinction between nominal democracy and effective leadership; retain bracketed numeral [three] pending textual review."
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1.69.1",
+      "label": "Ενότητα 1.69.1",
+      "source_grc_sha256": "76b53356ef8a71834f26ceeef1e83305f52e4df9fb90869b0ee37ae3517928e8",
+      "modern_greek_source_pass": 166,
+      "english": "You are responsible for these things. First you allowed the Athenians to fortify their city after the Persian Wars, and afterwards to raise the Long Walls. To this day you deprive of freedom both those whom they have enslaved and your own allies. For greater responsibility for enslavement rests with the man who can stop it but tolerates it than with the man who imposes it, especially if he claims the honour of liberating Greece.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.69.2",
+      "label": "Ενότητα 1.69.2",
+      "source_grc_sha256": "2b4b2794deb9db641bc6c4361af93cdb6a9dc1adad41cb7a6be455932d23b3ab",
+      "modern_greek_source_pass": 166,
+      "english": "Only now have we succeeded in assembling, and even now we do not begin from matters that ought to be regarded as settled. We should already be considering how to defend ourselves, since the injustice has already been done. Those who act have made their decisions and proceed without delay against those who have not yet decided.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.69.3",
+      "label": "Ενότητα 1.69.3",
+      "source_grc_sha256": "d1e394408ba5158f918bfb9bd0d9a7842912428e1d132c3817068a7c9e4332af",
+      "modern_greek_source_pass": 166,
+      "english": "We know the method the Athenians follow and how they advance gradually against others. As long as they believe they escape notice because you do not perceive what is happening, they display less boldness. As soon as they realise that you know and nevertheless allow them to proceed, they will exert their full strength.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.69.4",
+      "label": "Ενότητα 1.69.4",
+      "source_grc_sha256": "b92655c48d4ef7989e720f97b077dc7ce7ffd5eab1ba483103df375697d13465",
+      "modern_greek_source_pass": 166,
+      "english": "Alone among the Greeks, Lacedaemonians, you remain inactive and attempt to repel your opponent by delays rather than by your strength. You alone try to arrest the growth of hostile power when it has doubled, although you could have checked it at the outset.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.69.5",
+      "label": "Ενότητα 1.69.5",
+      "source_grc_sha256": "95d5ea08248a97cd06f3ac6568ef9ee78b44c7efb0c21a3a228588dcc55e517b",
+      "modern_greek_source_pass": 166,
+      "english": "Yet you had a reputation for making safe decisions. Your reputation, it appears, surpassed your deeds. We know well that the Persian managed to come from the ends of the earth as far as the Peloponnese before you took the necessary measures to confront him. Now you leave the Athenians undisturbed, although they are close at hand, whereas he came from far away. You prefer to repel them when they attack rather than take the initiative yourselves, leaving the outcome to fortune against opponents who will have become much stronger. You know that the Persian failed chiefly through his own errors, and that we too have often prevailed against the Athenians through their mistakes rather than through your assistance. Some, indeed, relying upon the hopes you gave them, remained unprepared and were destroyed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.69.6",
+      "label": "Ενότητα 1.69.6",
+      "source_grc_sha256": "04da74814629714aeeb5981193097653e158e60983d0758b86539594e00f25f8",
+      "modern_greek_source_pass": 166,
+      "english": "Let none of you suppose that we speak more from hostility than from grievance. A grievance is addressed to friends who are at fault; an accusation to enemies who have committed injustice.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.1",
+      "label": "Ενότητα 1.70.1",
+      "source_grc_sha256": "0272ff764705cdb121096bcbb4e510d404a26716fcceb17ebd8eef1a53b5332e",
+      "modern_greek_source_pass": 166,
+      "english": "We believe that, if anyone has the right to criticise others, we have it too, especially when differences have reached such proportions. It seems to us that you neither perceive these matters nor have ever considered what kind of opponents the Athenians are and how different from you they are in every respect.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.2",
+      "label": "Ενότητα 1.70.2",
+      "source_grc_sha256": "98414acd7593ba5f5585a0aa9a285cc169316df772c118721c444ee70eaed178",
+      "modern_greek_source_pass": 166,
+      "english": "They seek innovation, rapidly conceive new plans and carry out what they decide. You safeguard what you possess, devise nothing new and in action fail to accomplish even what is necessary.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.3",
+      "label": "Ενότητα 1.70.3",
+      "source_grc_sha256": "f13f4628f391153dc3e2df03221990dd0eff37b79bf855a24255ab1f2e7ec35f",
+      "modern_greek_source_pass": 166,
+      "english": "They venture beyond their strength, take risks beyond what calculation dictates and retain their hopes in difficulties. You act below your capacities, distrust even what your judgement regards as certain, and believe that you will never escape dangers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.4",
+      "label": "Ενότητα 1.70.4",
+      "source_grc_sha256": "c9f7cd75a301f74aed93863a6936ce607ef5bbfbb9133f4f89554d4c2c54ea2e",
+      "modern_greek_source_pass": 166,
+      "english": "They are indefatigable, you dilatory. They are eager to leave their country, while you are more attached to yours than anyone else. They believe that by going abroad they may gain something; you fear that, by going beyond your borders, you may damage even what you have secured.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.5",
+      "label": "Ενότητα 1.70.5",
+      "source_grc_sha256": "31d40c2a904f9c9cc8b84ca9a9f9b28f53575e119c465924b18b28073d0217a2",
+      "modern_greek_source_pass": 166,
+      "english": "When victorious they advance as far as possible against their enemies, and when defeated they retreat as little as possible.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.6",
+      "label": "Ενότητα 1.70.6",
+      "source_grc_sha256": "f8b8ea1c9870d8c2ffdb27ebd00fcba184e4c6d1d1939650d6d3048e29cea1c4",
+      "modern_greek_source_pass": 166,
+      "english": "In the service of their city they expend their bodies as though these did not belong to them, while they regard their judgement as peculiarly their own, so as to act for its benefit.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.7",
+      "label": "Ενότητα 1.70.7",
+      "source_grc_sha256": "48c33af0b48112d6c9d4ef0a854b3b40da3673fcb75cf7f32c17194eda48f7a7",
+      "modern_greek_source_pass": 166,
+      "english": "If they conceive a plan and do not realise it, they think they have been deprived of something of their own. Whatever they gain by an enterprise they regard as little compared with what they are yet to accomplish. If they happen to fail in an attempt, they make good the loss by directing their hopes towards something else. For them alone, whatever they set their minds upon is as certain in expectation as in possession, because they immediately undertake what they decide.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.8",
+      "label": "Ενότητα 1.70.8",
+      "source_grc_sha256": "e352d306e7cb66d63ee8101150dfe53af971503f6a8d9398bb6a91d74481a6d8",
+      "modern_greek_source_pass": 166,
+      "english": "Thus they labour throughout their lives amid toil and danger. They enjoy very little of what they possess, because they continually seek to acquire more. They regard the fulfilment of duty as a festival and count inactive tranquillity a calamity no less than arduous occupation.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.70.9",
+      "label": "Ενότητα 1.70.9",
+      "source_grc_sha256": "b8a6e9a8df3a1f9ec525e53d9f1a2d805bbb7ff5a19e56841607eb59c1ac3b93",
+      "modern_greek_source_pass": 166,
+      "english": "One would therefore be right in summing up their character by saying that they are formed by nature neither to remain at rest themselves nor to allow others to remain at rest.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.1",
+      "label": "Ενότητα 1.71.1",
+      "source_grc_sha256": "b75b46d9b32e9fc81dd935e2b8d9e56206d115c10f2cf5576aa3274a2aaeebb1",
+      "modern_greek_source_pass": 166,
+      "english": "And although you have such a city confronting you, Lacedaemonians, you continue to delay. You do not think that peace lasts longest for those who have the power to act justly and make it clear that, if wronged, they will not tolerate it. Instead, you regard equality of treatment as not troubling others and defending yourselves only so far as necessary to avoid injury yourselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.2",
+      "label": "Ενότητα 1.71.2",
+      "source_grc_sha256": "95566a7ba295021bb6e40157b3963eeb45cbe6562ace514536e492124009b6ba",
+      "modern_greek_source_pass": 166,
+      "english": "You would scarcely succeed in this even if your neighbour were a city like yourselves. But now, as we have just shown, your practices are antiquated beside theirs.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.3",
+      "label": "Ενότητα 1.71.3",
+      "source_grc_sha256": "7e93325b61899eee585b7baf90626d5994c1424ec7e87a4de4d6c0ad0938bb54",
+      "modern_greek_source_pass": 166,
+      "english": "As in every art, so here the newer methods necessarily prevail. For a city that remains at peace, unchanging institutions are best. Those, however, who are compelled to face many different circumstances also require great inventiveness. Hence the Athenians, through their varied experience, have renewed their methods far more than you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.4",
+      "label": "Ενότητα 1.71.4",
+      "source_grc_sha256": "104bfaf743646fd9731eb892545931840c4877de411a57a50cab83817037009f",
+      "modern_greek_source_pass": 166,
+      "english": "Let your slowness end here. Assist the others and the Potidaeans now, as you promised them, by promptly invading Attica. Do not abandon friends and kinsmen to their bitterest enemies or drive the rest of us in our disappointment into another alliance.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.5",
+      "label": "Ενότητα 1.71.5",
+      "source_grc_sha256": "b7fb47b919fb3e0181353ff588927b12228c511dc01c7605e1a71725d9db6e6f",
+      "modern_greek_source_pass": 166,
+      "english": "If we did so, we would commit no injustice either before the gods who guarantee our oaths or in the eyes of those people who understand what is happening. For it is those who fail to assist their sworn associates who violate the treaty, while the abandoned seek support elsewhere.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.6",
+      "label": "Ενότητα 1.71.6",
+      "source_grc_sha256": "3a0520913e187ad74bda274f1c68fec7e75bc147d84da8610ddf8b1e069c7dc2",
+      "modern_greek_source_pass": 166,
+      "english": "If you are willing to assist us readily, we shall remain in your alliance. In changing allies we would not be acting in accordance with our sacred obligations, nor would we find others with whom we were so familiar.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.71.7",
+      "label": "Ενότητα 1.71.7",
+      "source_grc_sha256": "8c4a9f9fa66a1c079a8cd3f2979086063fd884aa37efd0a356a1cce02040f666",
+      "modern_greek_source_pass": 166,
+      "english": "Consider these matters well, then, and endeavour to lead a Peloponnese at least as powerful as that which your fathers handed down to you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.72.1",
+      "label": "Ενότητα 1.72.1",
+      "source_grc_sha256": "29f141b0957fbc0dc8dbb15af106343bf6bade2d81211808580b15758c1c6c1a",
+      "modern_greek_source_pass": 166,
+      "english": "Thus spoke the Corinthians. An Athenian embassy happened already to be at Sparta on other business. As soon as the Athenians learned what had been said, they decided to appear before the Lacedaemonians. Their intention was to show them that the question as a whole required more time and consideration, without defending themselves against the particular accusations of the cities. They also wished to demonstrate the strength of their city, reminding the older men of what they knew and explaining to the younger what they had not experienced. They believed that in this way they would incline them towards peace rather than war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.72.2",
+      "label": "Ενότητα 1.72.2",
+      "source_grc_sha256": "e8055dc095dfcdf0f08937432722007ad86959941858965903bc31b1af42afce",
+      "modern_greek_source_pass": 166,
+      "english": "They accordingly approached the Lacedaemonians and said that they too wished to address their assembly, if there was no impediment. The Lacedaemonians invited them to appear, and the Athenians came forward and spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.73.1",
+      "label": "Ενότητα 1.73.1",
+      "source_grc_sha256": "ac3b69157c122b5e0734075df26f4e85672c2bdf258b1bb32ed39a1ba3677a9c",
+      "modern_greek_source_pass": 166,
+      "english": "Our city sent us on other business. Our embassy was not intended to dispute with your allies. But as soon as we learned that serious accusations were being levelled against us, we came here so that you might not readily be carried away by your allies and make a bad decision on matters of such magnitude. We shall not answer the accusations of the cities, for neither we nor they speak before you as though you were our judges. We also wish to show, in connection with this entire debate, that we have sound reasons for possessing what we acquired and that our city deserves to be taken seriously.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.73.2",
+      "label": "Ενότητα 1.73.2",
+      "source_grc_sha256": "e4fa14644411da345cd7546c383377c7f01b28b770eda7b3955475d05acc83f0",
+      "modern_greek_source_pass": 166,
+      "english": "What reason is there to speak of events of the distant past, when these are attested chiefly by accounts rather than by what the listeners themselves have witnessed? But of the Persian Wars and what you know at first hand we must speak, even if you are weary of our continually invoking them. When we acted then, we incurred danger for a benefit in which you actually shared. Let us not now be deprived of every benefit from mentioning those deeds, if their mention can assist us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.73.3",
+      "label": "Ενότητα 1.73.3",
+      "source_grc_sha256": "21728fead5b202e764acd547d20fa88b264fdf3b68ca8b6fa83d021c5f75eb52",
+      "modern_greek_source_pass": 166,
+      "english": "What we shall say is intended rather to offer testimony and show what kind of city you will confront if you make a bad decision than to ask for leniency.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.73.4",
+      "label": "Ενότητα 1.73.4",
+      "source_grc_sha256": "6b635be88bd7e470decdc049ad9bc722af9a38e759cea1fd0223327b3eb6a54a",
+      "modern_greek_source_pass": 166,
+      "english": "We maintain, then, that at Marathon we alone first confronted the danger from the Persian. When he came again and we could not repel him on land, we all embarked upon our ships and took part in the naval battle at Salamis. This prevented him from sailing against the cities of the Peloponnese and capturing them one by one, since they could not have assisted one another against so great a fleet.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.73.5",
+      "label": "Ενότητα 1.73.5",
+      "source_grc_sha256": "3635fc5c708173567b020960e360fdd6dfb9da924bc3268e9ee1591d8daa2c62",
+      "modern_greek_source_pass": 166,
+      "english": "He himself furnished the strongest proof. After his defeat at sea, he judged that his power was no longer what it had been and rapidly withdrew with the greater part of his army.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.74.1",
+      "label": "Ενότητα 1.74.1",
+      "source_grc_sha256": "b5e8b0fbb22ac7a5eb1a78ffb452db5d7bef246e5948f32700c7996357933d59",
+      "modern_greek_source_pass": 166,
+      "english": "When this occurred and it became clear that the fate of the Greeks depended upon the ships, we contributed the three most useful things: the greatest number of ships, the wisest commander and the most tireless readiness to act. Of the four hundred ships we furnished a little fewer than two-thirds of the total. We also provided Themistocles as commander, to whom it was chiefly due that the naval battle took place in the straits. This manifestly saved the situation. For that reason you yourselves honoured him more than any other foreigner who had come to your country.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.74.2",
+      "label": "Ενότητα 1.74.2",
+      "source_grc_sha256": "9a88ae8160662a5af55c03516f24c9d215c5ea28654e1a3e53482325f2942235",
+      "modern_greek_source_pass": 166,
+      "english": "We also displayed the boldest readiness to act. No one helped us on land, and all the others as far as our borders had already submitted. We abandoned our city and sacrificed our possessions, yet judged that even then we must not forsake the common struggle of the allies who remained or disperse and become useless to them. We embarked upon our ships and risked our lives without harbouring resentment because you had not hurried to assist us earlier.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.74.3",
+      "label": "Ενότητα 1.74.3",
+      "source_grc_sha256": "efda23c2461b0d8ecb3c9c2324f6e1c1b9e1ba6d6d0b9e1fdbd0c0ef78090a18",
+      "modern_greek_source_pass": 166,
+      "english": "We maintain, therefore, that we benefited you at least as much as we ourselves benefited. You set out from cities which you continued to inhabit and wished to preserve. You came to assist when you feared more for yourselves than for us. While we were still safe, you did not come. We, although the city from which we set out no longer existed and we were risking our lives for a homeland with little hope of deliverance, contributed to the salvation of both you and ourselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.74.4",
+      "label": "Ενότητα 1.74.4",
+      "source_grc_sha256": "25a31fa8ceb8b579038e2a1da30ced15344d71b6720bd3b317f8ce481091fec1",
+      "modern_greek_source_pass": 166,
+      "english": "Had we gone over earlier to the Persian out of fear for our country, as others did, or had we later, believing ourselves ruined, not ventured to embark upon our ships, it would by then have been futile for you to fight at sea, since you did not possess enough ships. He would have accomplished his wishes unopposed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.75.1",
+      "label": "Ενότητα 1.75.1",
+      "source_grc_sha256": "1666168e0bd9750244de09a487e6dee14540431a7b824c30a871f393a2bdadda",
+      "modern_greek_source_pass": 166,
+      "english": "Lacedaemonians, are we not at least entitled, in return for the readiness and prudence we then displayed, to be less begrudged by the Greeks the power we possess?",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.75.2",
+      "label": "Ενότητα 1.75.2",
+      "source_grc_sha256": "10de40139e18b5757ba04774233751e81153b5db3b0f2f9e6dad1ffee2f764a3",
+      "modern_greek_source_pass": 166,
+      "english": "For we acquired this power without employing force. You were unwilling to remain to confront what was left of the Persian threat, while the allies came to us of their own accord and asked us to assume leadership.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.75.3",
+      "label": "Ενότητα 1.75.3",
+      "source_grc_sha256": "4fe12d76e5c46a1caf1b0b779b2e052517d013eee7d2f89db4ea192b65ad44a4",
+      "modern_greek_source_pass": 166,
+      "english": "The course of events itself compelled us from the outset to extend our power to its present limits, chiefly through fear, then for honour, and subsequently also for advantage.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.75.4",
+      "label": "Ενότητα 1.75.4",
+      "source_grc_sha256": "8d7951438de59bfc807cf68dd7acc82e14070e5e0b565ccc3ace4b3ccfbbbbc6",
+      "modern_greek_source_pass": 166,
+      "english": "We had already incurred the hostility of most. Some had already revolted and we had subdued them, while you were no longer as friendly towards us, but suspicious and hostile. We no longer thought it safe to relinquish our power and expose ourselves to danger, since those who revolted would have gone over to you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.75.5",
+      "label": "Ενότητα 1.75.5",
+      "source_grc_sha256": "198c508aea60b29b7072dd36bb8c711a5996bb6a8ad77c9c264ce76fc409ad84",
+      "modern_greek_source_pass": 166,
+      "english": "No one should be blamed for attending to his interests in the face of such great dangers.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.76.1",
+      "label": "Ενότητα 1.76.1",
+      "source_grc_sha256": "2b99959f546b1e81597148ef08c8da215d3fd32444a40a8daba1080f58fab763",
+      "modern_greek_source_pass": 166,
+      "english": "You too, Lacedaemonians, lead the cities of the Peloponnese, having arranged affairs to your own advantage. Had you remained in command then and in the course of time incurred the same hostility as we did, we know well that you would have become equally disagreeable to your allies. You would have been compelled either to exercise your power with a firm hand or to expose yourselves to danger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.76.2",
+      "label": "Ενότητα 1.76.2",
+      "source_grc_sha256": "19103b3564b9cd9868be9aa7a7f8140944fc62ee80291a2b4ff7a876ecc2b141",
+      "modern_greek_source_pass": 166,
+      "english": "We have therefore done nothing strange or contrary to human conduct in accepting the power offered to us and retaining it, yielding to three exceedingly powerful motives: honour, fear and advantage. Nor were we the first to act in this manner. The weaker has always submitted to the stronger. At the same time we considered ourselves worthy of this power, and you believed the same until you began to calculate your interests and now invoke justice. No one hitherto, when afforded an opportunity to acquire something through his strength, has put this argument first so as to relinquish the advantage.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.76.3",
+      "label": "Ενότητα 1.76.3",
+      "source_grc_sha256": "8a67de96ce22c0d61ece89c3a14ffcb8a88528ea2ae3450af45382845f19d264",
+      "modern_greek_source_pass": 166,
+      "english": "Those deserve praise who, in following human nature and exercising power over others, act with greater justice than the balance of strength would compel them to observe.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.76.4",
+      "label": "Ενότητα 1.76.4",
+      "source_grc_sha256": "de868cc0077baf97edf4a2cab83a7d91e72f3009ada2f71d153aa71da2e7fa20",
+      "modern_greek_source_pass": 166,
+      "english": "We believe that others, if they took our place, would demonstrate more clearly whether we do in fact behave with moderation. Yet even from our leniency we have unjustly gained more disrepute than praise.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.1",
+      "label": "Ενότητα 1.77.1",
+      "source_grc_sha256": "bd64d2b9e4e726f9df6dfbe58a086fb14d42679d707abcc9df18a216f9b6400c",
+      "modern_greek_source_pass": 166,
+      "english": "For although we come off at a disadvantage in lawsuits concerning private transactions with our allies, and have arranged for these cases to be heard at Athens under the same laws for both parties, we are regarded as litigious.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.2",
+      "label": "Ενότητα 1.77.2",
+      "source_grc_sha256": "58e2516cd2cad3cfd37643e7b37cd6babb84aa74472d53f074b32bf9e512f70b",
+      "modern_greek_source_pass": 166,
+      "english": "None of them asks why this reproach is not directed at others who exercise power elsewhere and treat their subjects with less moderation than we do. Whoever can impose his will by force has no need of courts at all.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.3",
+      "label": "Ενότητα 1.77.3",
+      "source_grc_sha256": "77579d01875d5dedf784d9c59e99c8ecc8805fd32fbcf2823dda68e96129865c",
+      "modern_greek_source_pass": 166,
+      "english": "Our allies, accustomed to dealing with us on equal terms, if they suffer even a small loss which they judge unjustified, whether through a decision of ours or through the power our empire affords us, feel no gratitude for not having lost more. They resent what they have lost more than they would if from the outset we disregarded the law and openly exploited them. In that case even they would not dispute that the weaker must yield to the stronger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.4",
+      "label": "Ενότητα 1.77.4",
+      "source_grc_sha256": "8453d81c5e08f8ff4acedc394110a638aa77a923711eb7ff7a8c4384dee00cc9",
+      "modern_greek_source_pass": 166,
+      "english": "People, it appears, are more indignant at being wronged than at being compelled. In the first case they feel that someone who deals with them as equals is exploiting that relationship to profit at their expense; in the second they know that they are submitting to the compulsion of a stronger party.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.5",
+      "label": "Ενότητα 1.77.5",
+      "source_grc_sha256": "e7b36a9584fa1ed6126d1ad4c19d821e72fa53e2b7ec619b617c155f1493849b",
+      "modern_greek_source_pass": 166,
+      "english": "From the Persian, for example, they endured worse treatment. Our rule, however, seems burdensome to them, as is natural, for the rule that weighs upon subjects is always the one presently exercised over them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.77.6",
+      "label": "Ενότητα 1.77.6",
+      "source_grc_sha256": "b79bd4f9e3dd880045387354f21e0746fdce9f22f0c539789f41141e66091d3c",
+      "modern_greek_source_pass": 166,
+      "english": "If you overthrew us and took power yourselves, you might soon lose the goodwill you have gained from fear of us, should you again display the same disposition you showed when you briefly led the struggle against the Persian. The institutions you observe in your own country are foreign to those of others, and moreover each of you, when abroad, follows neither your own rules nor those recognised by the rest of Greece.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.78.1",
+      "label": "Ενότητα 1.78.1",
+      "source_grc_sha256": "b5393a3c4b68c9202e9bb4ffca7182d9c20594ece8f7d02bd657899d81cca5cd",
+      "modern_greek_source_pass": 166,
+      "english": "Consider these matters at your leisure, then, for they are of great importance. Do not allow the opinions and grievances of others to burden you with troubles of your own. Before entering upon war, reflect upon how unpredictable it is.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.78.2",
+      "label": "Ενότητα 1.78.2",
+      "source_grc_sha256": "957b6fdc3f75a19c8a3edb27823c45215fead7778f2654c8ec7e8381fffe130a",
+      "modern_greek_source_pass": 166,
+      "english": "For the longer a war continues, the more affairs depend upon fortune. Both sides are equally exposed to the turns of fortune, and we take risks without knowing in which direction the outcome will incline.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "1.78.3",
+      "label": "Ενότητα 1.78.3",
+      "source_grc_sha256": "b642ee1dcd3e0963fa5e7f893544638ebc3c44e905f5df4460b58f110256a9ce",
+      "modern_greek_source_pass": 166,
+      "english": "When people enter upon war, they resort first to the actions they ought to reserve for later, and when they are already suffering they begin negotiations.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.59.3",
+      "label": "Ενότητα 2.59.3",
+      "source_grc_sha256": "fe33966f2fa134d0e85c91da9f73816f2402df4eedafda73f43d3d8a74082b62",
+      "modern_greek_source_pass": 182,
+      "english": "Seeing that they were indignant at the present situation and were doing everything he himself had anticipated, he convened an assembly, for he was still general, with the intention of encouraging them and, by calming their anger, bringing them to a more composed and courageous disposition. He accordingly appeared before them and spoke as follows.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.1",
+      "label": "Ενότητα 2.60.1",
+      "source_grc_sha256": "002e1ffa5ddfb742cb150cccf29db147f97acfc919e0b02297fb9e7f5a0480a9",
+      "modern_greek_source_pass": 182,
+      "english": "I expected the anger you have displayed against me, for I understand its causes. That is why I have convened the popular assembly, to remind you of certain matters and to reproach you if you are unjustly indignant with me or yielding before calamities.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.2",
+      "label": "Ενότητα 2.60.2",
+      "source_grc_sha256": "d629e6b098e9f3e6334e53de01b0470bdd214e466c487d60c41aafd8f3b55228",
+      "modern_greek_source_pass": 182,
+      "english": "For I believe that a city which prospers as a whole benefits its individual citizens more than a city whose citizens prosper individually while it collapses as a whole.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.3",
+      "label": "Ενότητα 2.60.3",
+      "source_grc_sha256": "de46375d298b7d0436220614a7f9d3c6c7029c7fb66c0443abd3f071ba91ac30",
+      "modern_greek_source_pass": 182,
+      "english": "For a man, even if he prospers personally, is ruined along with his country if it is destroyed, whereas if he suffers misfortune in a prosperous city, he has a far greater chance of being saved.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.4",
+      "label": "Ενότητα 2.60.4",
+      "source_grc_sha256": "f1706a82eb699b5c027293e32451f3e6253fe24d1b32d3d649e25c0d968cb9ea",
+      "modern_greek_source_pass": 182,
+      "english": "Since, then, the city can withstand the misfortunes of individuals, whereas each individual is unable to withstand its misfortunes, how can it not be the duty of all to defend it, instead of doing what you are now doing? Overwhelmed by your personal misfortunes, you are abandoning the common cause of salvation and blaming both me, who advised you to go to war, and yourselves, who agreed.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.5",
+      "label": "Ενότητα 2.60.5",
+      "source_grc_sha256": "ab6fd734a2179057b3bbcf7ac9a731dee4ba5ed5c739d0b25721fea974c3d283",
+      "modern_greek_source_pass": 182,
+      "english": "Yet you are angry with me, a man who considers himself inferior to none either in discerning what must be done or in explaining it, who loves his city and is incorruptible.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.6",
+      "label": "Ενότητα 2.60.6",
+      "source_grc_sha256": "1b33b3bd600242f1ddae55acf8bd7aae47b3696bc6b6ae3e041d9b939fb7abcd",
+      "modern_greek_source_pass": 182,
+      "english": "For the man who understands what must be done but does not explain it clearly is in the same position as one who has not considered it at all. And one who possesses both abilities but is not well disposed towards the city will not advise it with the same devotion. If, again, he possesses this virtue also but yields to money, he would sell all the rest for that alone.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.60.7",
+      "label": "Ενότητα 2.60.7",
+      "source_grc_sha256": "4f30bd153c1a67412efa4e56daa89716ac8f4945d04d902d25b891735c66fda8",
+      "modern_greek_source_pass": 182,
+      "english": "If, therefore, believing that I possessed these qualities even a little more than others, you were persuaded to go to war, it would not be reasonable now to accuse me, at least, of wrongdoing.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.61.1",
+      "label": "Ενότητα 2.61.1",
+      "source_grc_sha256": "8f8be596255c6bf4521733f5f6b257f5652b33bbfdf9d853dd0128582712d565",
+      "modern_greek_source_pass": 182,
+      "english": "For those who have freedom of choice and are otherwise prosperous, it is great folly to begin a war. But if it was necessary either to yield and submit immediately to our neighbours or to incur danger and prevail, then the man who evades danger is more blameworthy than the one who confronts it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.61.2",
+      "label": "Ενότητα 2.61.2",
+      "source_grc_sha256": "a012899dbc927aa870085bcdea883192b8163e58f6fe45ac38e849fcb9d81941",
+      "modern_greek_source_pass": 182,
+      "english": "I remain the same and do not change my judgement. You, however, change, because you were persuaded while still uninjured but repent now that you are suffering. My advice appears mistaken because of your own weakness of spirit, since each man already feels what grieves him, whereas the benefit has not yet become evident to all. And since so great a change has befallen you in so short a time, your spirit has been broken and you cannot endure to persist in what you decided.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.61.3",
+      "label": "Ενότητα 2.61.3",
+      "source_grc_sha256": "b4614077adfef5ce77cb33101322c2c663c96ce62741f0e55f2356d7f1f9934c",
+      "modern_greek_source_pass": 182,
+      "english": "For the sudden, the unexpected and what happens contrary to every reasonable expectation crush the spirit. This has happened to you, besides your other calamities, especially through the disease.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.61.4",
+      "label": "Ενότητα 2.61.4",
+      "source_grc_sha256": "27b99b9cd10e9be8905635c32b764f127da9c25e231b170dd4c4fa32683911c4",
+      "modern_greek_source_pass": 182,
+      "english": "Nevertheless, since you inhabit a great city and have been brought up in customs worthy of it, you ought to be willing to confront even the greatest calamities and not efface your reputation. For people consider it equally justifiable to blame someone who through cowardice proves inferior to his existing reputation and to hate someone who through audacity seeks a reputation that does not befit him. You must therefore overcome your grief for your private affairs and undertake the common cause of salvation.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.62.1",
+      "label": "Ενότητα 2.62.1",
+      "source_grc_sha256": "0fdf797ee867285da2f4b1811c675bfd4495df2d1f5066ceb0cec9a90b7c4443",
+      "modern_greek_source_pass": 182,
+      "english": "As for the hardship of the war and your fear that it may prove great without our ultimately prevailing, let what I have repeatedly demonstrated to you in the past suffice, namely that your fear is unjustified. But I shall reveal something else concerning the greatness of your empire, something which you yourselves, it seems to me, have never realised you possess and which I did not mention in my earlier speeches. Even now I would not employ it, since the assertion has something of the character of boasting, had I not seen you excessively disheartened.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.62.2",
+      "label": "Ενότητα 2.62.2",
+      "source_grc_sha256": "bb6c04df56edb2070058f257698b77b39bc036b00a8df66a047d856af2946b14",
+      "modern_greek_source_pass": 182,
+      "english": "You think that you rule only your allies. But I declare to you that of the two domains at our disposal, land and sea, you are absolute masters of one, both to the extent that you now possess it and if you wish to extend it farther. With your present naval power no one will prevent you from sailing wherever you wish, neither the Persian king nor any other nation now existing.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.62.3",
+      "label": "Ενότητα 2.62.3",
+      "source_grc_sha256": "3c8a134b3460e814d1890f56af0b42114fcba9e15bf2d3d7c7c573cbacbc6809",
+      "modern_greek_source_pass": 182,
+      "english": "This power, therefore, cannot be compared in utility with your houses and land, which you regard as great blessings of which you have been deprived. It is not reasonable to grieve over them instead of regarding them as a little garden and ornament of your wealth in comparison with that power, and attaching little importance to them. You must understand that freedom, if we fight for it and preserve it, will enable us easily to recover these things, whereas those who submit to others commonly find even the possessions they had before diminished. You must prove yourselves inferior to your fathers in neither respect. They acquired these blessings through toil, without inheriting them from others, and after preserving them handed them down to you. Indeed, it is more shameful to lose what one already possesses than to fail in attempting to acquire it. Confront your enemies, then, not only with high spirit but also with contempt for their strength.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.62.4",
+      "label": "Ενότητα 2.62.4",
+      "source_grc_sha256": "c91f228b5467e0d6656e4db71c890969a84b5feda2febf16de695e5c51d53203",
+      "modern_greek_source_pass": 182,
+      "english": "For even a coward can boast when fortune favours his ignorance. But the right to regard opponents with contempt belongs to the man who, after rational assessment, is confident of his superiority over them, as is the case with us.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.62.5",
+      "label": "Ενότητα 2.62.5",
+      "source_grc_sha256": "5b886955890be8207a9288467d99b7dc1a3514ed75ce26c1b86d9274fef585fa",
+      "modern_greek_source_pass": 182,
+      "english": "And when the circumstances of fortune are equal, prudence, accompanied by consciousness of superiority, makes daring more secure. It rests less upon hope, whose strength is manifested in uncertainty, and more upon judgement founded upon existing facts, whose foresight is more reliable.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.63.1",
+      "label": "Ενότητα 2.63.1",
+      "source_grc_sha256": "81530b1c9abf2d9fe5054447d0580ff0d40b9b6e44c7bead18684c5d991d39e4",
+      "modern_greek_source_pass": 182,
+      "english": "It is reasonable for you to defend the prestige that the city's empire confers upon her, in which you all take pride, and not to shrink from labour if you wish to claim the honours. Do not think that you are struggling for one thing only, namely to prevent your freedom from becoming slavery, but also to avoid losing your empire and to escape the danger arising from the hatreds you have incurred by exercising it.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.63.2",
+      "label": "Ενότητα 2.63.2",
+      "source_grc_sha256": "deb27a8f627545204e3aea22e8a6ab9bb35146e4643f5981c73fc459bb268528",
+      "modern_greek_source_pass": 182,
+      "english": "It is no longer possible for you even to relinquish it, although someone, frightened by the present situation, may represent withdrawal from public affairs as a sign of virtue. For you now hold it like a tyranny, which it is considered unjust to acquire but dangerous to abandon.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.63.3",
+      "label": "Ενότητα 2.63.3",
+      "source_grc_sha256": "b4d4b642004c20a13b5f244d259bd40f4223c1ace572b071dbe4f6844c049361",
+      "modern_greek_source_pass": 182,
+      "english": "Such people would very quickly destroy a city if they persuaded others, and even in an independent city of their own they would quickly destroy it. For inactivity cannot be preserved unless combined with activity; nor does it benefit a city that exercises power, but rather a subject city that wishes to live securely in its servitude.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.1",
+      "label": "Ενότητα 2.64.1",
+      "source_grc_sha256": "240469cfdf8828abc88562403caa91454bc42d3f78762c13924cd01fec3048d3",
+      "modern_greek_source_pass": 182,
+      "english": "You, however, must neither be led astray by such citizens nor be angry with me, since you yourselves resolved with me to go to war. The enemy, when they invaded, did what it was natural for them to do because you refused to submit; and in addition this disease came upon us beyond what we expected, the one event of all that surpassed every prediction. I know that on account of it you hate me still more, but unjustly, unless you attribute to me every unexpected success of yours as well.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.2",
+      "label": "Ενότητα 2.64.2",
+      "source_grc_sha256": "c9d68cb9c1a96616b3f185d523c6ddb5197bfc49f1f0be76967165a167d3666f",
+      "modern_greek_source_pass": 182,
+      "english": "What comes from the divine will we must endure as inevitable, and what comes from our enemies with courage. For this has always been the custom of our city, and let it not now come to an end with you.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.3",
+      "label": "Ενότητα 2.64.3",
+      "source_grc_sha256": "b7b530400b0e69e3c569876f8dbf68cffc37da80f0e9614fd17e113349b5f919",
+      "modern_greek_source_pass": 182,
+      "english": "Know that the city has acquired the greatest reputation among all men because she does not yield before calamities, has expended the most lives and the greatest labours in war, and has acquired the greatest power hitherto. The memory of that power will remain for ever among later generations, even if we should one day decline, for it is in the nature of all things to decline as well: that we, Greeks ourselves, ruled the greatest number of Greeks, endured the greatest wars against them all together and against each separately, and inhabited the greatest city and the richest in resources of every kind.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.4",
+      "label": "Ενότητα 2.64.4",
+      "source_grc_sha256": "393a8ee11ed07e19138647b3a7cc39b815b5cfcd598aca6dbb5830a6c750815a",
+      "modern_greek_source_pass": 182,
+      "english": "Certainly the inactive man might criticise these achievements, while the man who himself wishes to accomplish something will seek to imitate them. And whoever does not possess them will envy them.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.5",
+      "label": "Ενότητα 2.64.5",
+      "source_grc_sha256": "986d08aaa8db87b20984de6db56f3babac915a5c6c33e85f9e69e4e7ca52cf0d",
+      "modern_greek_source_pass": 182,
+      "english": "To incur hatred and resentment while exercising power has always been the lot of those who have claimed to rule others. But the man who accepts being an object of envy for the sake of the greatest achievements makes a sound decision. For hatred does not endure long, whereas present splendour and future glory remain unforgettable.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.64.6",
+      "label": "Ενότητα 2.64.6",
+      "source_grc_sha256": "08af46e20dc58eb825151af4dff9e4b211cf6c783d8220d8f396bf602fbfd8af",
+      "modern_greek_source_pass": 182,
+      "english": "You, then, foreseeing what will be glorious for the future and what will not be shameful in the present, must secure both by the determination you display now. Do not send heralds to the Lacedaemonians, nor allow it to appear that you are weighed down by your present hardships. For among cities as among individuals, the strongest are those who yield least in spirit before calamities and resist most in action.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.1",
+      "label": "Ενότητα 2.65.1",
+      "source_grc_sha256": "aad37683100d174787fa941066bcc5e29cf19e83803fe3b6ac9b14b7b5801d39",
+      "modern_greek_source_pass": 182,
+      "english": "In saying these things Pericles sought to allay the anger of the Athenians against him and turn their thoughts away from the hardships of the moment.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.2",
+      "label": "Ενότητα 2.65.2",
+      "source_grc_sha256": "4cb186a56dd4006b02bfe27a37e3cc1e38eeec0f8ae594eaceaffb9215d71c84",
+      "modern_greek_source_pass": 182,
+      "english": "In public affairs they were persuaded by his words, no longer sent envoys to the Lacedaemonians and turned with greater determination towards the war. In their private lives, however, they grieved over what they had suffered: the common people because, starting with fewer possessions, they had been deprived even of these; the wealthy because they had lost fine estates in the countryside, buildings and luxurious establishments; and all chiefly because they had war instead of peace.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.3",
+      "label": "Ενότητα 2.65.3",
+      "source_grc_sha256": "be075fbf26869aa2bdbdb11cabcec9818f5f3ed22c26c6c83b82d17859804924",
+      "modern_greek_source_pass": 182,
+      "english": "Nevertheless, the public outcry against him did not subside until they had imposed a fine upon him.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.4",
+      "label": "Ενότητα 2.65.4",
+      "source_grc_sha256": "41e4bc8cba7bb35acf9d7479ac1fc113d73fb900731179a7a3e5747f1574dfc5",
+      "modern_greek_source_pass": 182,
+      "english": "Shortly afterwards, however, as often happens with the multitude, they elected him general again and entrusted all affairs to him. For the pain of each man's personal losses had already abated, whereas for the needs of the city as a whole they considered him more worthy than anyone else.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.5",
+      "label": "Ενότητα 2.65.5",
+      "source_grc_sha256": "bbd9ec6b94bc87110e3d4e9c45c57e49bfb9b2071cf26abeb4283503aeac0f37",
+      "modern_greek_source_pass": 182,
+      "english": "For throughout the time he was at the head of the city in peace, he guided it with moderation and preserved it in safety. And in his time the city became exceedingly powerful. When war began, it became apparent that in this too he had correctly assessed its strength beforehand.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.6",
+      "label": "Ενότητα 2.65.6",
+      "source_grc_sha256": "1805000ff15e10ed19aeb135967f659044c8a6c3eed606dad789c1c87750f053",
+      "modern_greek_source_pass": 182,
+      "english": "He lived for two years and six months after the beginning of the war. And when he died, his foresight concerning the war became even more evident.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.7",
+      "label": "Ενότητα 2.65.7",
+      "source_grc_sha256": "675f99c53bb7138174ec4f7cd63d039c76c7ab793d9b60889a3958a9f11db6f9",
+      "modern_greek_source_pass": 182,
+      "english": "He had said that they would prevail if they remained restrained, attended to their fleet, did not attempt to extend their empire during the war and did not expose the city itself to danger. But they did the opposite in every respect of what he had advised, and, prompted by personal ambitions and private gains, pursued other policies seemingly unrelated to the war, to their own detriment and that of their allies. When these succeeded, they brought honour and advantage chiefly to individuals, whereas when they failed, they damaged the city in the conduct of the war.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.8",
+      "label": "Ενότητα 2.65.8",
+      "source_grc_sha256": "3fa8df9bf45b606ee2bb2fa84b4209d3fd2ead0d50fdb53efdde8586b561e7a3",
+      "modern_greek_source_pass": 182,
+      "english": "The reason was that he, powerful through his standing and judgement and manifestly incorruptible in regard to money, restrained the multitude without abolishing its freedom and was more its leader than its follower. Since he did not acquire his power by improper means, he had no need to speak in order to please it, but could even contradict it, through his standing, and provoke its anger.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.9",
+      "label": "Ενότητα 2.65.9",
+      "source_grc_sha256": "640ee9db18aff9336c42cbe3a3a865c381fa518e71c538043f2393d7b13f51cb",
+      "modern_greek_source_pass": 182,
+      "english": "Whenever, therefore, he perceived that they had become arrogantly confident at an inappropriate moment, he shook them with his words so that they became afraid, whereas when they were afraid without reason he restored their courage. Thus in name there was a democracy, but in practice government belonged to the foremost man.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.10",
+      "label": "Ενότητα 2.65.10",
+      "source_grc_sha256": "60e2c53e7af4be96b69bf67c957a6bc7cc8b677353f7676f3aa5546bc1eaf02b",
+      "modern_greek_source_pass": 182,
+      "english": "The later leaders, by contrast, being more nearly equal to one another and each desiring to become foremost, ended by surrendering even the management of affairs to the wishes of the people.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.11",
+      "label": "Ενότητα 2.65.11",
+      "source_grc_sha256": "b4f6dc7872836b5c01ddb84cba2defb44637cff8c7a6ed463f6806619d2a744a",
+      "modern_greek_source_pass": 182,
+      "english": "From these circumstances arose many other errors, as was natural in a great city exercising an empire, including the expedition to Sicily. This was not so much an error of judgement concerning those against whom they campaigned as an error on the part of those who dispatched the expedition: they did not subsequently decide upon what the men on the expedition needed, but through their personal disputes over the leadership of the people weakened the operations of the army and for the first time caused internal disturbances in the affairs of the city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.12",
+      "label": "Ενότητα 2.65.12",
+      "source_grc_sha256": "078fc24638338d776ebbb21858eaac4d6b64503202289b617cce27de20513673",
+      "modern_greek_source_pass": 182,
+      "english": "Despite their disaster in Sicily, where they lost both other military resources and the greater part of their fleet, and despite the civil discord already existing in the city, they nevertheless held out for [three] years against both their former enemies and the Sicilians who had joined them, as well as against most of their allies, who had now revolted. Later Cyrus, son of the Persian king, was added to their enemies, supplying the Peloponnesians with money for their fleet. And they did not give way until they themselves were brought to an impasse through their personal differences and driven to defeat.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.65.13",
+      "label": "Ενότητα 2.65.13",
+      "source_grc_sha256": "ed69953bb2227dbae37ca84214e0287c2fe95b7fb027321f27fa375467444a3c",
+      "modern_greek_source_pass": 182,
+      "english": "So great were the advantages that Pericles had discerned beforehand that the city could very easily have prevailed in the war against the Peloponnesians alone.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.66.1",
+      "label": "Ενότητα 2.66.1",
+      "source_grc_sha256": "499509ee16379510ac9a74a14dbc8114812ac4364975a0bcef5601281f38e063",
+      "modern_greek_source_pass": 182,
+      "english": "In the same summer the Lacedaemonians and their allies campaigned with a hundred ships against Zacynthus, the island opposite Elis. Its inhabitants were colonists of the Achaeans of the Peloponnese and allies of the Athenians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.66.2",
+      "label": "Ενότητα 2.66.2",
+      "source_grc_sha256": "cc0eb12ad161ecaed4054a5f9b0cde92cb9e67134eab11d994b57f45f0742b75",
+      "modern_greek_source_pass": 182,
+      "english": "A thousand Lacedaemonian hoplites were aboard the ships, and the admiral was Cnemus, a Spartan. They landed on the island and ravaged the greater part of its territory. Since the inhabitants would not yield to their demands, however, they sailed home.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.67.1",
+      "label": "Ενότητα 2.67.1",
+      "source_grc_sha256": "bcf367018e55365d58a30f9b14c4e656ac686003d2d9c88510e2549cf4ca12f2",
+      "modern_greek_source_pass": 182,
+      "english": "Towards the end of the same summer, Aristeus the Corinthian, the Lacedaemonian envoys Aneristus, Nicolaus and Pratodamus, Timagoras of Tegea and Pollis of Argos, who participated on his own initiative, were travelling to Asia to the king, in the hope of persuading him to supply money and join them in the war. They came first to Sitalces, son of Teres, in Thrace, wishing to persuade him, if they could, to abandon his alliance with the Athenians and campaign against Potidaea, where an Athenian army was besieging it. They also wished, in continuing the journey they had begun, to cross with his assistance to the other side of the Hellespont, to Pharnaces, son of Pharnabazus, who was to send them to the king.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.67.2",
+      "label": "Ενότητα 2.67.2",
+      "source_grc_sha256": "49d7b86d1fd0b05fb15aa67a18f6e44bf42e75773e4203b2385feba63c450921",
+      "modern_greek_source_pass": 182,
+      "english": "But the Athenian envoys Learchus, son of Callimachus, and Ameiniades, son of Philemon, happened to be with Sitalces. They persuaded Sadocus, son of Sitalces, who had become an Athenian citizen, to hand these men over to them so that they should not cross into the king's territory and thereby inflict injury upon his city.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.67.3",
+      "label": "Ενότητα 2.67.3",
+      "source_grc_sha256": "eb76372665843cf3f0aba729c968315b0ca81754d00e243124cead800ddaca49",
+      "modern_greek_source_pass": 182,
+      "english": "He was persuaded and, while the men were travelling through Thrace towards the ship on which they were to cross the Hellespont, arrested them before they embarked, sending others with Learchus and Ameiniades with instructions to deliver the men to them. The envoys received them and brought them to Athens.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.67.4",
+      "label": "Ενότητα 2.67.4",
+      "source_grc_sha256": "df804aed5fc04aa254d6b9eb3eb1b6dcf6b45eb6f265a8273a6463758275139a",
+      "modern_greek_source_pass": 182,
+      "english": "When they arrived, the Athenians feared that Aristeus, if he escaped again, might inflict still greater injuries upon them, since previously too he appeared to have organised everything that had happened at Potidaea and on the coast towards Thrace. They put them all to death on the same day without trial, although they wished to say certain things, and threw them into a chasm. They considered it just to repay the Lacedaemonians for what they had done first, when they killed the Athenian merchants and merchants of their allies whom they had captured sailing in merchant vessels around the Peloponnese, and threw them into chasms. For at the beginning of the war the Lacedaemonians put to death as enemies all whom they captured at sea, both those fighting on the side of Athens and those who belonged to neither party.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.1",
+      "label": "Ενότητα 2.68.1",
+      "source_grc_sha256": "614b4bd10d43d58353fa72e9a2faaf513394f192d085c45e169e72e1c86b598f",
+      "modern_greek_source_pass": 182,
+      "english": "About the same time, towards the end of summer, the Ambraciots also campaigned, together with many non-Greek peoples whom they mobilised, against Amphilochian Argos and the rest of Amphilochia.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.2",
+      "label": "Ενότητα 2.68.2",
+      "source_grc_sha256": "44ffc608ef6678fd8bfb33eed82203b8821c0a9e03688494a3d17b9d8b2a45cb",
+      "modern_greek_source_pass": 182,
+      "english": "Their hostility towards the Argives had the following origin.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.3",
+      "label": "Ενότητα 2.68.3",
+      "source_grc_sha256": "8fbde6a025d806ddd7d5622bb111bf349acc18701101833b0632356d4d288698",
+      "modern_greek_source_pass": 182,
+      "english": "Amphilochian Argos and the rest of Amphilochia were founded on the Ambracian Gulf by Amphilochus, son of Amphiaraus, who, upon returning home after the Trojan War, was dissatisfied with the situation at Argos. He named the new city Argos, giving it the same name as his homeland.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.4",
+      "label": "Ενότητα 2.68.4",
+      "source_grc_sha256": "dbf31ed14ee0dd57065f707600717e8cb959267e5c808e677e6b3018741b6a1d",
+      "modern_greek_source_pass": 182,
+      "english": "This city was the greatest in Amphilochia and had the most powerful inhabitants.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.5",
+      "label": "Ενότητα 2.68.5",
+      "source_grc_sha256": "63b560091d6de8756aa904545f7c72eb6e78d0c4e42f8622232743490851a102",
+      "modern_greek_source_pass": 182,
+      "english": "Many generations later, hard pressed by misfortunes, they invited the Ambraciots, who bordered Amphilochia, to settle with them. It was then that they first adopted the Greek language they speak today, from the Ambraciots who settled among them. The remaining Amphilochians are not Greeks.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.6",
+      "label": "Ενότητα 2.68.6",
+      "source_grc_sha256": "da429d9f4b68e8216956dd93a11bf2123af4a1237e315e903a9a537c09f71b49",
+      "modern_greek_source_pass": 182,
+      "english": "In the course of time the Ambraciots expelled the Argives and occupied the city themselves.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.7",
+      "label": "Ενότητα 2.68.7",
+      "source_grc_sha256": "96af352c0b5a804aa909b421f690a430dc4a6e0006e56c46ed864d0659a3c428",
+      "modern_greek_source_pass": 182,
+      "english": "After this the Amphilochians placed themselves under the protection of the Acarnanians. Together the two peoples called upon the Athenians for assistance, who sent them the general Phormio and thirty ships. When Phormio arrived, they took Argos by force and enslaved the Ambraciots. The Amphilochians and the Acarnanians then settled in it jointly.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.8",
+      "label": "Ενότητα 2.68.8",
+      "source_grc_sha256": "fe1afcb1da32eb67b8e9987c1c621b3314500b9b8441a39179f65dba7835d0bd",
+      "modern_greek_source_pass": 182,
+      "english": "After these events an alliance was concluded for the first time between the Athenians and the Acarnanians.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.68.9",
+      "label": "Ενότητα 2.68.9",
+      "source_grc_sha256": "d1206524ea241b60b10504423fc86890a5b108b55687743bca032e98295b44f3",
+      "modern_greek_source_pass": 182,
+      "english": "The Ambraciots, then, became hostile towards the Argives because their own people had been enslaved. Later, during the war, they undertook this expedition with their own forces, the Chaonians and certain other non-Greek peoples from neighbouring regions. When they reached Argos, they gained control of the countryside, but since, despite their attack, they could not capture the city, they returned home, each people departing separately. These events took place in that summer.",
+      "requires_english_philological_review": true
+    },
+    {
+      "ref": "2.69.1",
+      "label": "Ενότητα 2.69.1",
+      "source_grc_sha256": "081dd933c0f2df72c8558567dcb12ef8b6240452d8d39d03f38871b6ed0f9234",
+      "modern_greek_source_pass": 182,
+      "english": "In the winter that followed, the Athenians sent twenty ships around the Peloponnese under the general Phormio. With Naupactus as his base, he guarded the region so that no one should either sail out from Corinth and the Crisaean Gulf or enter them. They sent another six ships to Caria and Lycia under the general Melesander, to collect money from those districts and prevent Peloponnesian pirates, using them as bases, from harming the navigation of merchant ships coming from Phaselis, Phoenicia and the mainland regions beyond them.",
+      "requires_english_philological_review": true
+    }
+  ]
+}
