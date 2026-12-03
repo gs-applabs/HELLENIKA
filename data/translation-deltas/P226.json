@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 226,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "qnq-bp",
+  "edition_file": "editions/eulogikon-qnq-bp.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "78958fb0b3cba43fb28a46fab13d3ef0c85059a9",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "01225c06f0f9f44a92e779bc6967f3206ec911d68032de3b0151681a7a696553",
+      "grc_characters": 17,
+      "modern_greek": "Περί επιρρημάτων.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "2f26e9fa95a426f721084423cbbd876d36de41b8588796cb33332be711d235f1",
+      "grc_characters": 143,
+      "modern_greek": "[Ιλιακή προσωδία, Ε 100:] ἀντικρύ: τονίζεται στην τελευταία συλλαβή με οξεία και έχει μακρό φωνήεν· όταν όμως έχει το ς, βραχύνεται και δεν τονίζεται στην τελευταία συλλαβή. Την αιτία θα την εξηγήσουμε στο Περί επιρρήματος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "fa66433e26f8120fe17aa9ef4506dc73393131a3910ab937563624d1e11678ec",
+      "grc_characters": 140,
+      "modern_greek": "[Περί μονήρους λέξεως 26.10:] ὀψέ: οι Αιολείς πάντως και στην απλή προφορά το εκφέρουν με ι — ίσως πιο σύμφωνα με την αναλογία, όπως αποδεικνύεται στο Περί επιρρημάτων.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "7fe98e7e98220df5e60af2b618b5c819957273e7e5d3e6e438a1dbf506bf4386",
+      "grc_characters": 84,
+      "modern_greek": "[Περί μονήρους λέξεως 27.3:] χαμαί: το πάλαι όμως δεν τονίζεται στην τελευταία συλλαβή. Η αιτία αναφέρεται στο Περί επιρρημάτων.",
+      "requires_philological_review": true
+    }
+  ]
+}

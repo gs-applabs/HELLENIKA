@@ -6356,10 +6356,48 @@
       "new_el": 2,
       "words": 85,
       "pass": 223
+    },
+    {
+      "path": "data/translation-deltas/P224.json",
+      "git_blob": "19c708fdfd972d30583892793a9ca58f27b3dca4",
+      "work_id": "qnq-ak",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 61,
+      "pass": 224
+    },
+    {
+      "path": "data/translation-deltas/P225.json",
+      "git_blob": "787b557b9e7835f08b6a50f8659651f715c86712",
+      "work_id": "qnq-ag",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 55,
+      "pass": 225
+    },
+    {
+      "path": "data/translation-deltas/P226.json",
+      "git_blob": "074993e931edbf79544c870337246baf77cb7222",
+      "work_id": "qnq-bp",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 84,
+      "pass": 226
     }
   ],
   "effective_counts": {
-    "el": 46044,
+    "el": 46052,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -6368,8 +6406,8 @@
   "active_batch": {
     "number": 11,
     "target": 500,
-    "completed": 344,
-    "remaining_target": 156
+    "completed": 352,
+    "remaining_target": 148
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -6490,6 +6528,36 @@
       "delta_refs": 781,
       "completed_at_pass": 156,
       "status": "DRAFT_COVERAGE_COMPLETE_CANONICAL_GAPS_VERIFIED_WINDOWS_AND_PHILOLOGICAL_REVIEW_PENDING"
+    },
+    "qnq-ak": {
+      "title": "Εἰς τὴν Ἀπολλωνίου εἰσαγωγήν",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 224,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qnq-ag": {
+      "title": "Εἰς τὸ περὶ γενῶν Ἀπολλωνίου ὑπόμνημα",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 225,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qnq-bp": {
+      "title": "Περὶ ἐπιρρημάτων",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 226,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
   "source_duplicate_audit": {
