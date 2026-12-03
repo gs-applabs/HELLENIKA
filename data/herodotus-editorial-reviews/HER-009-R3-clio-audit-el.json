@@ -1,0 +1,477 @@
+{
+  "format": "HELLENIKA Herodotus book editorial audit v1",
+  "pass": "HER-009-R3",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_REVIEW_ALL_CHAPTER_RANGES_TOUCHED_NOT_FINAL_CERTIFIED",
+  "previous_audit": "data/herodotus-editorial-reviews/HER-008-R2-clio-audit-el.json",
+  "coverage": {
+    "proem": 1,
+    "chapters": 216,
+    "target_chapters": 216,
+    "book_translation_percent": 100,
+    "work_translation_chapters": 216,
+    "work_target_chapters": 1534,
+    "translation_chars": 216629
+  },
+  "structural_checks": {
+    "count": true,
+    "unique": true,
+    "ordered": true,
+    "nonempty": true,
+    "book_review_not_claimed": true,
+    "canonical_not_claimed": true
+  },
+  "inputs": [
+    {
+      "path": "data/herodotus-edition-drafts/HER-002-book-I-chapters-001-030-el.json",
+      "blob": "715ead138f3c34befb564f39854f61fd2a869fcf",
+      "entries": 31
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-003-book-I-chapters-031-060-el.json",
+      "blob": "6da24948a02a1703aac3f5d42ca2458f1af61d71",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-004-book-I-chapters-061-090-el.json",
+      "blob": "705d18d5c05ba09a23086db36b062993e7f3db6f",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-005-book-I-chapters-091-120-el.json",
+      "blob": "0dd7ece5062ab812cdd81ecef043ab8c2c022ba3",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-book-I-chapters-121-150-el.json",
+      "blob": "7fe64254b41f14b2bd4edf7496c9de30ca33d4b4",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-B-book-I-chapters-151-164-el.json",
+      "blob": "968b169e96727e5b13feb42e839a80a11909b561",
+      "entries": 14
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-A-book-I-chapters-165-190-el.json",
+      "blob": "fa71dea9893aa4a9b555c4d8d2828c64a5ccd98d",
+      "entries": 26
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-B-book-I-chapters-191-216-el.json",
+      "blob": "ce6a7782d8f2d34dfcea97aec9043a8b81b90d7a",
+      "entries": 26
+    }
+  ],
+  "review_scope": [
+    {
+      "file": "HER-005-book-I-chapters-091-120-el.json",
+      "scope": "1.91–120",
+      "status": "TARGETED_NOT_FULL_CLAUSE_BY_CLAUSE",
+      "initial_edits": 14,
+      "second_check_edits": 0
+    },
+    {
+      "file": "HER-006-book-I-chapters-121-150-el.json",
+      "scope": "1.121–150",
+      "status": "TARGETED_NOT_FULL_CLAUSE_BY_CLAUSE",
+      "initial_edits": 14,
+      "second_check_edits": 1
+    },
+    {
+      "file": "HER-006-B-book-I-chapters-151-164-el.json",
+      "scope": "1.151–164",
+      "status": "TARGETED_NOT_FULL_CLAUSE_BY_CLAUSE",
+      "initial_edits": 6,
+      "second_check_edits": 0
+    },
+    {
+      "file": "HER-007-A-book-I-chapters-165-190-el.json",
+      "scope": "1.165–190",
+      "status": "TARGETED_NOT_FULL_CLAUSE_BY_CLAUSE",
+      "initial_edits": 8,
+      "second_check_edits": 1
+    },
+    {
+      "file": "HER-007-B-book-I-chapters-191-216-el.json",
+      "scope": "1.191–216",
+      "status": "TARGETED_NOT_FULL_CLAUSE_BY_CLAUSE",
+      "initial_edits": 11,
+      "second_check_edits": 2
+    }
+  ],
+  "initial_edits": [
+    {
+      "ref": "1.92",
+      "from": "ίσα σε βάρος και όμοια με εκείνα των Δελφών. Όσα",
+      "to": "ίσα σε βάρος και όμοια με εκείνα των Δελφών. […] Όσα",
+      "reason": "92.2: preserve the lacuna marked in the source."
+    },
+    {
+      "ref": "1.92",
+      "from": "σύροντάς τον πάνω σε αγκαθωτό εργαλείο",
+      "to": "σύροντάς τον πάνω σε χτένι επεξεργασίας μαλλιού",
+      "reason": "92.4: κνάφος is a carding comb, not an unspecified thorny object."
+    },
+    {
+      "ref": "1.93",
+      "from": "Η περίμετρος του τάφου",
+      "to": "Η περίμετρος του ταφικού τύμβου",
+      "reason": "93.2–5: distinguish the earthen mound from the grave itself."
+    },
+    {
+      "ref": "1.94",
+      "from": "Ύστερα από πολλούς λαούς που προσπέρασαν",
+      "to": "Αφού πέρασαν από τις χώρες πολλών λαών",
+      "reason": "94.6: smoother rendering of ἔθνεα πολλὰ παραμειψαμένους."
+    },
+    {
+      "ref": "1.95",
+      "from": "δεν επιθυμούν να εξυμνήσουν τα κατορθώματα του Κύρου",
+      "to": "δεν επιθυμούν να εξωραΐσουν την ιστορία του Κύρου",
+      "reason": "95.1: σεμνοῦν τὰ περὶ Κῦρον refers to magnifying the account."
+    },
+    {
+      "ref": "1.98",
+      "from": "ο ένας περίβολος να υπερβαίνει τον επόμενο μόνο κατά τις επάλξεις",
+      "to": "κάθε εσωτερικός περίβολος να είναι ψηλότερος από τον αμέσως εξωτερικό κατά το ύψος μόνο των επάλξεων",
+      "reason": "98.4: clarify concentric walls and height difference."
+    },
+    {
+      "ref": "1.98",
+      "from": "του πέμπτου ερυθρές",
+      "to": "του πέμπτου πορτοκαλοκόκκινες",
+      "reason": "98.5: σανδαράκινοι denotes the hue of sandarac pigment."
+    },
+    {
+      "ref": "1.99",
+      "from": "να κατοικεί γύρω από το τείχος",
+      "to": "να κατοικεί έξω από το τείχος",
+      "reason": "99.1: context distinguishes the royal enclosure from dwellings of the people."
+    },
+    {
+      "ref": "1.103",
+      "from": "πολύ πιο πολεμικός από τους προγόνους του",
+      "to": "πολύ πιο ανδρείος και μαχητικός από τους προγόνους του",
+      "reason": "103.1: ἀλκιμώτερος conveys martial prowess."
+    },
+    {
+      "ref": "1.108",
+      "from": "έναν άνδρα συγγενή του, τον πιο πιστό από τους Μήδους και διαχειριστή όλων των υποθέσεών του",
+      "to": "έναν άνθρωπο του στενού του περιβάλλοντος, τον πιο πιστό από τους Μήδους και διαχειριστή όλων των υποθέσεών του",
+      "reason": "108.3: οἰκήιος does not require an explicit degree of kinship."
+    },
+    {
+      "ref": "1.108",
+      "from": "ούτε να με εξαπατήσεις και, προτιμώντας άλλους, να οδηγήσεις αργότερα τον εαυτό σου στην καταστροφή",
+      "to": "ούτε να με παραμερίσεις και, προτιμώντας άλλους, να βρεθείς αργότερα ο ίδιος σε συμφορά",
+      "reason": "108.4: παραβάλῃ conveys disregard here, not necessarily deception."
+    },
+    {
+      "ref": "1.112",
+      "from": "κατάσκοποι του Άρπαγου για να επιβλέψουν την πράξη",
+      "to": "απεσταλμένοι του Άρπαγου για να ελέγξουν αν εκτελέστηκε η εντολή",
+      "reason": "112.2: agents sent to inspect this specific action."
+    },
+    {
+      "ref": "1.120",
+      "from": "ότι το παιδί έπρεπε να βασιλεύσει",
+      "to": "ότι ήταν πεπρωμένο να βασιλεύσει το παιδί",
+      "reason": "120.1: χρῆν conveys the prediction, not a normative obligation."
+    },
+    {
+      "ref": "1.120",
+      "from": "η εξουσία αποξενώνεται, αφού περνά σ' αυτό το παιδί που είναι Πέρσης",
+      "to": "η εξουσία περνά σε ξένο λαό, αφού περιέρχεται σ' αυτό το παιδί που είναι Πέρσης",
+      "reason": "120.5: clarify political meaning in the Magi's argument."
+    },
+    {
+      "ref": "1.122",
+      "from": "βρισκόταν σε μεγάλη πλάνη",
+      "to": "είχε παραπλανηθεί εντελώς",
+      "reason": "122.2: ἡμαρτηκέναι πλεῖστον, in context of ignorance of parentage."
+    },
+    {
+      "ref": "1.123",
+      "from": "Από εκεί διαδόθηκε αυτή η φήμη.",
+      "to": "Από εκεί προήλθε αυτή η παράδοση.",
+      "reason": "123.1: ἐνθεῦτεν ἡ φάτις αὕτη, origin of the story."
+    },
+    {
+      "ref": "1.124",
+      "from": "Εκδικήσου λοιπόν τώρα τον Αστυάγη, τον φονιά σου",
+      "to": "Εκδικήσου λοιπόν τώρα τον Αστυάγη, που θέλησε να σε σκοτώσει",
+      "reason": "124.1–2: the next sentence explains that he is dead only in Astyages' intention; retain rhetorical force with clarity."
+    },
+    {
+      "ref": "1.125",
+      "from": "η φρατρία των Αχαιμενιδών",
+      "to": "το γένος των Αχαιμενιδών",
+      "reason": "125.3: φρήτρη used for a Persian kinship group, not necessarily an Athenian civic institution."
+    },
+    {
+      "ref": "1.126",
+      "from": "χωρίς να υποβάλλεστε σε κανέναν μόχθο που ταιριάζει σε δούλους",
+      "to": "χωρίς να υποβάλλεστε σε κανέναν δουλικό μόχθο",
+      "reason": "126: compact wording; retain the contrast with freedom."
+    },
+    {
+      "ref": "1.128",
+      "from": "νέους και ηλικιωμένους άνδρες",
+      "to": "νέους και γέροντες",
+      "reason": "128.2: age contrast in νέους τε καὶ πρεσβύτας."
+    },
+    {
+      "ref": "1.132",
+      "from": "γιατί έτσι λένε ότι είναι το άσμα του",
+      "to": "γιατί έτσι χαρακτηρίζουν το άσμα που ψάλλει",
+      "reason": "132.3: preserve the attribution of the identification of the chant."
+    },
+    {
+      "ref": "1.137",
+      "from": "αφήνει έτσι ελεύθερη την οργή του",
+      "to": "τότε μόνο αφήνει ελεύθερη την οργή του",
+      "reason": "137.1: οὕτω marks the condition that must first be met."
+    },
+    {
+      "ref": "1.139",
+      "from": "τα ονόματά τους, που ταιριάζουν με την εμφάνιση και τη μεγαλοπρέπειά τους",
+      "to": "τα ονόματά τους, που αντιστοιχούν στην εμφάνιση και την επιβλητικότητά τους",
+      "reason": "139.1: σώμασι and μεγαλοπρεπείῃ; preserve narrator's observation."
+    },
+    {
+      "ref": "1.140",
+      "from": "προτού το κατασπαράξει κάποιο πουλί ή σκύλος",
+      "to": "προτού το σύρει ή το τραβολογήσει κάποιο πουλί ή σκύλος",
+      "reason": "140.1: ἑλκυσθῇ does not explicitly require complete devouring."
+    },
+    {
+      "ref": "1.142",
+      "from": "τέσσερις διαφορετικές διαλεκτικές μορφές",
+      "to": "τέσσερις διαφορετικές μορφές ομιλίας",
+      "reason": "142.3: τρόπους τέσσερας παραγωγέων; avoid implying four separately established languages."
+    },
+    {
+      "ref": "1.144",
+      "from": "τον κάρφωσε εκεί",
+      "to": "τον στερέωσε με καρφιά στο σπίτι του",
+      "reason": "144.3: προσεπασσάλευσε; identify the location."
+    },
+    {
+      "ref": "1.149",
+      "from": "δεν έτυχαν όμως εξίσου ευνοϊκών εποχών",
+      "to": "δεν έτυχαν όμως εξίσου ευνοϊκών κλιματικών συνθηκών κατά τις εποχές του έτους",
+      "reason": "149.2: ὡρέων; connect to 142.1–2."
+    },
+    {
+      "ref": "1.150",
+      "from": "οι έντεκα πόλεις τούς μοιράστηκαν μεταξύ τους και τους έκαναν δικούς τους πολίτες",
+      "to": "οι έντεκα πόλεις κατένειμαν μεταξύ τους τους Σμυρναίους και τους παραχώρησαν την ιδιότητα του πολίτη",
+      "reason": "150.2: πολιήτας ἐποιήσαντο; precise civic integration."
+    },
+    {
+      "ref": "1.153",
+      "from": "δεν συνηθίζουν καθόλου να χρησιμοποιούν αγορές, ούτε έχουν καθόλου αγορά",
+      "to": "δεν συνηθίζουν να συγκεντρώνονται σε αγορές, ούτε καν διαθέτουν αγορά",
+      "reason": "153: preserve the distinction between practice and institution."
+    },
+    {
+      "ref": "1.155",
+      "from": "να τραγουδούν με συνοδεία έγχορδων",
+      "to": "να παίζουν έγχορδα με τα δάχτυλα",
+      "reason": "155.4: ψάλλειν refers to plucking strings, not necessarily singing."
+    },
+    {
+      "ref": "1.155",
+      "from": "Σκέφτομαι μήπως το καλύτερο είναι να τους υποδουλώσω και να τους πουλήσω",
+      "to": "Σκέφτομαι μήπως το καλύτερο είναι να τους εξανδραποδίσω και να τους πουλήσω",
+      "reason": "155: distinguish enslavement for sale from political subjection."
+    },
+    {
+      "ref": "1.159",
+      "from": "αφαιρούσε τα σπουργίτια και όσα άλλα είδη πουλιών είχαν φωλιάσει στον ναό",
+      "to": "έβγαζε από τον ναό τα σπουργίτια και τα άλλα πουλιά που είχαν φτιάξει εκεί τις φωλιές τους",
+      "reason": "159.3: clarify physical act and place."
+    },
+    {
+      "ref": "1.162",
+      "from": "κυρίευε τις πόλεις με χωμάτινα αναχώματα",
+      "to": "κυρίευε τις πόλεις με την κατασκευή πολιορκητικών αναχωμάτων",
+      "reason": "162.2: χώμασι, context of siege works."
+    },
+    {
+      "ref": "1.163",
+      "from": "με στρογγυλόσκαφα εμπορικά πλοία αλλά με πεντηκοντόρους",
+      "to": "με στρογγυλόσκαφα φορτηγά πλοία αλλά με πεντηκοντόρους",
+      "reason": "163.1: distinguish merchant cargo vessels from oared ships."
+    },
+    {
+      "ref": "1.165",
+      "from": "έναν όγκο σιδήρου",
+      "to": "έναν συμπαγή σβόλο σιδήρου",
+      "reason": "165.2: μύδρον σιδήρεον."
+    },
+    {
+      "ref": "1.166",
+      "from": "μια νίκη σαν την Καδμεία",
+      "to": "μια Καδμεία νίκη, δηλαδή νίκη που τους κόστισε σχεδόν τα πάντα",
+      "reason": "166: clarify the proverbial expression without changing outcome."
+    },
+    {
+      "ref": "1.170",
+      "from": "στο μεγαλύτερο από όλα τα νησιά",
+      "to": "στο μεγαλύτερο από όλα τα νησιά, κατά την αντίληψή τους",
+      "reason": "170.2: contextualize the geographical assertion within Bias's reported proposal."
+    },
+    {
+      "ref": "1.173",
+      "from": "τα παιδιά θεωρούνται νόμιμης και ευγενούς καταγωγής",
+      "to": "τα παιδιά θεωρούνται γνήσιας και ευγενούς καταγωγής",
+      "reason": "173.5: γενναῖα, status of birth rather than specifically marital legality."
+    },
+    {
+      "ref": "1.180",
+      "from": "ήταν και αυτές χάλκινες […] και οδηγούσαν στον ίδιο τον ποταμό",
+      "to": "ήταν και αυτές χάλκινες […] και οδηγούσαν [και αυτές] στον ίδιο τον ποταμό",
+      "reason": "180.4: preserve both lacuna and editorial brackets."
+    },
+    {
+      "ref": "1.185",
+      "from": "κατασκεύασε λίθινη βάση γύρω από ολόκληρη τη λίμνη",
+      "to": "κατασκεύασε λίθινο κρηπίδωμα γύρω από ολόκληρη τη λίμνη",
+      "reason": "185.5: κρηπίς in hydraulic architecture."
+    },
+    {
+      "ref": "1.186",
+      "from": "Με αυτά λοιπόν τα έργα περιέβαλε τον εαυτό της με προστασία σε μεγάλο βάθος",
+      "to": "Με αυτά λοιπόν τα έργα εξασφάλισε προστασία χάρη στο βάθος των υδάτων",
+      "reason": "186.1: clarify ἐκ βάθεος περιεβάλετο without modern strategic jargon."
+    },
+    {
+      "ref": "1.186",
+      "from": "Έκοβε πολύ μακριές πέτρες",
+      "to": "Έβαλε να λαξεύσουν πολύ μακριούς λίθους",
+      "reason": "186.2: royal agency in construction and the prepared stone blocks."
+    },
+    {
+      "ref": "1.191",
+      "from": "ώσπου πληροφορήθηκαν πολύ καλά τι είχε συμβεί",
+      "to": "ώσπου έμαθαν πια για τα καλά τι είχε συμβεί",
+      "reason": "191.6: ἐς ὃ ... κάρτα ἐπύθοντο, retain narrative irony."
+    },
+    {
+      "ref": "1.193",
+      "from": "με δοκούς άντλησης νερού",
+      "to": "με ανυψωτικές δοκούς άντλησης νερού",
+      "reason": "193.1: κηλωνήια, ancient counterweighted water-lifting devices."
+    },
+    {
+      "ref": "1.193",
+      "from": "έχει διαμελιστεί από διώρυγες",
+      "to": "διασχίζεται από ένα δίκτυο διωρύγων",
+      "reason": "193.2: κατατέτμηται ἐς διώρυχας; geographical rather than violent metaphor."
+    },
+    {
+      "ref": "1.194",
+      "from": "φοινικικά δοχεία γεμάτα κρασί",
+      "to": "φοινικικά αγγεία γεμάτα κρασί",
+      "reason": "194.2: βίκους, vessels; retain debated adjective without conjecture."
+    },
+    {
+      "ref": "1.194",
+      "from": "πουλούν με δημόσια διακήρυξη τον σκελετό του πλοίου και όλο το άχυρο",
+      "to": "πουλούν σε δημοπρασία τον σκελετό του πλοίου και όλα τα καλάμια του",
+      "reason": "194.4: ἐκήρυξαν, publicly offer for sale; καλάμη is the reed/stalk material."
+    },
+    {
+      "ref": "1.199",
+      "from": "«Επικαλούμαι για σένα τη θεά Μύλιττα»",
+      "to": "«Σε καλώ στο όνομα της θεάς Μύλιττας»",
+      "reason": "199.3: ritual formula ἐπικαλέω τοι τὴν θεὸν."
+    },
+    {
+      "ref": "1.208",
+      "from": "Αυτές λοιπόν οι γνώμες συγκρούστηκαν μεταξύ τους",
+      "to": "Αυτές λοιπόν ήταν οι δύο αντίθετες γνώμες που διατυπώθηκαν",
+      "reason": "208.1: γνῶμαι ... συνέστασαν, opposed proposals."
+    },
+    {
+      "ref": "1.214",
+      "from": "με δόρατα και εγχειρίδια",
+      "to": "με δόρατα και στιλέτα",
+      "reason": "214.2: ἐγχειρίδιον means dagger here, consistent with 1.12."
+    },
+    {
+      "ref": "1.216",
+      "from": "Αυτή η μοίρα θεωρείται από αυτούς η πιο ευτυχισμένη",
+      "to": "Αυτό το τέλος θεωρείται από αυτούς το πιο ευδαίμον",
+      "reason": "216.3: ὀλβιώτατα; connect the work's recurrent term ὄλβος with its closing ethnography."
+    },
+    {
+      "ref": "1.216",
+      "from": "προσφέρουν το ταχύτερο από όλα τα θνητά πλάσματα",
+      "to": "αποδίδουν ως μερίδιο το ταχύτερο από όλα τα θνητά πλάσματα",
+      "reason": "216.4: δατέονται, allocate as a share."
+    },
+    {
+      "ref": "1.204",
+      "from": "η καλή τύχη που είχε στους πολέμους",
+      "to": "η καλοτυχία που τον συνόδευε στους πολέμους",
+      "reason": "204.2: εὐτυχίη; preserves the recurrent vocabulary of fortune."
+    }
+  ],
+  "second_check_edits": [
+    {
+      "ref": "1.124",
+      "from": "Εκδικήσου λοιπόν τώρα τον Αστυάγη, που θέλησε να σε σκοτώσει",
+      "to": "Εκδικήσου λοιπόν τώρα τον Αστυάγη, τον φονιά σου",
+      "reason": "124.1–2: restore the deliberate paradox φονέα / τέθνηκας; the following sentence itself explains the counterfactual."
+    },
+    {
+      "ref": "1.170",
+      "from": "στο μεγαλύτερο από όλα τα νησιά, κατά την αντίληψή τους",
+      "to": "στο μεγαλύτερο από όλα τα νησιά",
+      "reason": "170.2: remove explanatory interpolation; geographical qualification belongs in notes, not the translation."
+    },
+    {
+      "ref": "1.194",
+      "from": "το γεμίζουν ολόκληρο με άχυρο",
+      "to": "το γεμίζουν ολόκληρο με καλάμια",
+      "reason": "194.2/4: use a consistent rendering of καλάμη in the same chapter."
+    },
+    {
+      "ref": "1.194",
+      "from": "φοινικικά αγγεία γεμάτα κρασί",
+      "to": "δοχεία από ξύλο φοίνικα, γεμάτα κρασί",
+      "reason": "194.2: adopt Godley's material interpretation of βίκους φοινικηίους; alternative interpretation as Phoenician containers remains possible."
+    }
+  ],
+  "initial_edit_count": 53,
+  "secondary_edit_count": 4,
+  "distinct_affected_refs": 44,
+  "source_urls": [
+    "https://scriptura.si/works/herodotus-histories/4/",
+    "https://scriptura.si/works/herodotus-histories/5/",
+    "https://scriptura.si/works/herodotus-histories/6/",
+    "https://scriptura.si/works/herodotus-histories/7/",
+    "https://scriptura.si/works/herodotus-histories/8/"
+  ],
+  "integration": {
+    "work_id": "elu-aa",
+    "existing_audit_tool": "tools/audit_herodotus_chapter_alignment.py",
+    "existing_document": "docs/HERODOTUS-TRANSLATION-INTEGRATION-EL.md",
+    "mapping_run_this_pass": false,
+    "canonical_integration": false
+  },
+  "remaining": [
+    "Full continuous clause-by-clause review remains incomplete; range coverage is not certification.",
+    "Retain critical source marks and resolve alternative readings, e.g. βίκους φοινικηίους in 1.194.",
+    "Run existing read-only canonical audit against pinned base and current index; align translation at canonical paragraph level before materialization.",
+    "Do not overwrite existing approved canonical translations; verify integration and reader/Windows build.",
+    "Complete Book I final editorial review before Book II."
+  ],
+  "final_book_review": false,
+  "canonical_integration": false,
+  "master_roadmap_updated": false
+}
