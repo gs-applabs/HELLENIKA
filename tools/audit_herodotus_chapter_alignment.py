@@ -16,11 +16,11 @@ def load(path):
 
 def chapter_key(ref):
     s = str(ref).strip()
+    if s.lower() in {"1.pr","1.proem","1.0","1.0.1","pr","proem"}:
+        return "1.pr"
     match = re.fullmatch(r"([1-9])\.(\d+)(?:\.\d+)*", s)
     if match:
         return f"{match[1]}.{int(match[2])}"
-    if s.lower() in {"1.pr","1.proem","1.0","1.0.1","pr","proem"}:
-        return "1.pr"
     return None
 
 def main():
