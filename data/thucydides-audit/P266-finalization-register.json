@@ -1,0 +1,144 @@
+{
+  "format": "HELLENIKA finalization register v1",
+  "pass": 266,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "DRAFT_COVERAGE_RECONCILED_NOT_FINAL_CERTIFIED",
+  "base_snapshot": "a131e6761df9801ddf62661001362b369325e01d",
+  "canonical_total": 3587,
+  "indexed_full_drafts": 3580,
+  "remaining_partial_refs": [
+    "4.47.3",
+    "4.48.1",
+    "4.48.2",
+    "4.48.3",
+    "7.29.2",
+    "7.29.3",
+    "7.29.5"
+  ],
+  "books": [
+    {
+      "book": "I",
+      "total": 580,
+      "indexed": 580,
+      "review_note": "Full traversal reported; no independent recertification.",
+      "documentation": "docs/THUCYDIDES-BOOK-I-EDITORIAL-EL.md"
+    },
+    {
+      "book": "II",
+      "total": 463,
+      "indexed": 463,
+      "review_note": "Full traversal reported; no independent recertification.",
+      "documentation": "docs/THUCYDIDES-BOOK-II-EDITORIAL-EL.md"
+    },
+    {
+      "book": "III",
+      "total": 470,
+      "indexed": 470,
+      "review_note": "P226: 444 detailed; later exception reviews P231–233 need reconciliation.",
+      "documentation": "docs/THUCYDIDES-BOOK-III-EDITORIAL-EL.md"
+    },
+    {
+      "book": "IV",
+      "total": 531,
+      "indexed": 527,
+      "review_note": "P242: 525 detailed; two P265 restorations; four partials excluded.",
+      "documentation": "docs/THUCYDIDES-BOOK-IV-EDITORIAL-EL.md"
+    },
+    {
+      "book": "V",
+      "total": 391,
+      "indexed": 391,
+      "review_note": "P246 recorded complete traversal; critical treaty readings remain.",
+      "documentation": "docs/THUCYDIDES-BOOK-V-EDITORIAL-EL.md"
+    },
+    {
+      "book": "VI",
+      "total": 391,
+      "indexed": 391,
+      "review_note": "P251 recorded complete traversal; critical readings remain.",
+      "documentation": "docs/THUCYDIDES-BOOK-VI-EDITORIAL-EL.md"
+    },
+    {
+      "book": "VII",
+      "total": 363,
+      "indexed": 360,
+      "review_note": "P255 traversal of 350, partly reading rather than detailed collation; ten P265 restorations.",
+      "documentation": "docs/THUCYDIDES-BOOK-VII-EDITORIAL-EL.md"
+    },
+    {
+      "book": "VIII",
+      "total": 398,
+      "indexed": 398,
+      "review_note": "P263 traversal 398, 385 detailed; P264 canonical source binding and P266 targeted revisions.",
+      "documentation": "docs/THUCYDIDES-BOOK-VIII-EDITORIAL-EL.md"
+    }
+  ],
+  "technical_baseline": {
+    "commit": "d3166f27adfc802c0880f9d635c52a8012afb661",
+    "windows_ci": 47054596686,
+    "offline_installer": 47054596717,
+    "conclusion": "success"
+  },
+  "new_revisions": [
+    "8.8.3",
+    "8.46.3",
+    "8.69.3",
+    "8.89.2"
+  ],
+  "critical_queue_VIII": [
+    {
+      "ref": "8.8.3",
+      "status": "NEGATION_CORRECTED"
+    },
+    {
+      "ref": "8.46.3",
+      "status": "WORDING_REFINED_CRITICAL_PENDING"
+    },
+    {
+      "ref": "8.56.4",
+      "status": "LACUNA_RETAINED"
+    },
+    {
+      "ref": "8.68.2",
+      "status": "CRUX_RETAINED"
+    },
+    {
+      "ref": "8.69.3",
+      "status": "SETTLER_TERM_CORRECTED_NUMERAL_SCOPE_PENDING"
+    },
+    {
+      "ref": "8.79.1",
+      "status": "VARIANT_PENDING"
+    },
+    {
+      "ref": "8.89.2",
+      "status": "POLARITY_CORRECTED_CRUX_RETAINED"
+    },
+    {
+      "ref": "8.92.6",
+      "status": "CRITICAL_REVIEW_PENDING"
+    },
+    {
+      "ref": "8.94.1",
+      "status": "BRACKETS_RETAINED"
+    },
+    {
+      "ref": "8.100.5",
+      "status": "CONJECTURAL_NUMERAL_RETAINED"
+    },
+    {
+      "ref": "8.101.1",
+      "status": "DENOMINATION_AND_NEGATION_PENDING"
+    },
+    {
+      "ref": "8.109.2",
+      "status": "FINAL_EDITORIAL_BRACKET_RETAINED"
+    }
+  ],
+  "notes": [
+    "Book counts derived from prior book documentation and P265 gap audit, not a fresh independent census.",
+    "Seven incomplete passages remain excluded; no abridged text counted as full.",
+    "All prior source hashes and refs retained."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 266,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "TARGETED_CORRECTIONS_APPLIED_FULL_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "8.8.3",
+      "delta_pass": 215,
+      "source_grc_sha256": "a088b16ae189bc76b15d2d9012f4d7f852fb2b58c674fbdd54342af17ffa05fa",
+      "original": "ώστε οι Αθηναίοι να στρέψουν περισσότερο την προσοχή τους στα πλοία που θα αναχωρούσαν παρά σε εκείνα που θα μεταφέρονταν αργότερα.",
+      "revised": "ώστε οι Αθηναίοι να μη στρέψουν περισσότερο την προσοχή τους στα πλοία που θα αναχωρούσαν παρά σε εκείνα που θα μεταφέρονταν αργότερα.",
+      "note": "Αποκατάσταση του μή, επιβεβαιωμένου και στο Κέντρο Ελληνικής Γλώσσας.",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?hi=916278&page=255&text_id=73",
+      "critical_text_pending": false
+    },
+    {
+      "ref": "8.46.3",
+      "delta_pass": 217,
+      "source_grc_sha256": "d1aeab66a5673bfc247b1ea368fb18552c36ceb0a0db596f144d532ab0dea853",
+      "original": "εκτός αν κάποτε δεν τους εκδίωκαν.",
+      "revised": "εκτός αν τελικά δεν κατόρθωναν να τους εκδιώξουν.",
+      "note": "Αποσαφήνιση της υποθετικής διατύπωσης· η δυσχέρεια της διπλής άρνησης παραμένει.",
+      "source": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6%3A8.46.3/",
+      "critical_text_pending": true
+    },
+    {
+      "ref": "8.69.3",
+      "delta_pass": 218,
+      "source_grc_sha256": "e90b5ee373d459a861e1b6680e24abb6318127803836d1ea624f8a3f621bce29",
+      "original": "και Αιγινήτες από τους αποίκους που είχαν στείλει οι Αθηναίοι για να εγκατασταθούν στην Αίγινα",
+      "revised": "και μερικοί από τους αποίκους που είχαν στείλει οι Αθηναίοι για να εγκατασταθούν στην Αίγινα",
+      "note": "Διάκριση αποίκων στην Αίγινα από γηγενείς Αιγινήτες· διατηρείται η επιφύλαξη για την έκταση της αριθμητικής αναφοράς.",
+      "source": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-grc2%3A8.69.3/",
+      "critical_text_pending": true
+    },
+    {
+      "ref": "8.89.2",
+      "delta_pass": 219,
+      "source_grc_sha256": "03a358c645fc5bc464d38e072421172a025a25862a1a343576b09480d46bd319",
+      "original": "Υποστήριζαν ότι έπρεπε να απομακρυνθούν από την υπερβολική συγκέντρωση της εξουσίας στους λίγους, να αναδείξουν τους Πεντακισχιλίους στην πράξη και όχι κατ' όνομα και να καταστήσουν το πολίτευμα πιο ισότιμο.",
+      "revised": "Δεν ζητούσαν τόσο την κατάργηση της υπερβολικής συγκέντρωσης της εξουσίας στους λίγους, όσο την ανάδειξη των Πεντακισχιλίων στην πράξη και όχι κατ' όνομα και τη διαμόρφωση ενός πιο ισότιμου πολιτεύματος.",
+      "note": "Αποκατάσταση της αντιθετικής σύνταξης οὐ ... ἀλλά· ο σταυρός και η εκδοτική επιφύλαξη παραμένουν.",
+      "source": "https://en.mouseia.org/texts/thucydides/book-8",
+      "critical_text_pending": true
+    }
+  ],
+  "delta_bindings": [
+    {
+      "pass": 215,
+      "old_blob": "ea5318e2996e898db17c554224d197b073766de7",
+      "new_blob": "61bcd6c78a3602b4e743cd9fc411665962ab1f6c"
+    },
+    {
+      "pass": 217,
+      "old_blob": "a17a9e08f710da1d85bb67ce92f00fb885c05161",
+      "new_blob": "8ad9aa7ba060e0323a82e8d98074f74a12cbc50a"
+    },
+    {
+      "pass": 218,
+      "old_blob": "03df7a3ae28762cf4727be26bbfcc0d5590f7b5f",
+      "new_blob": "2654642156c472cbbd387dbc225634b3a5071f47"
+    },
+    {
+      "pass": 219,
+      "old_blob": "d3f301f5d0055233c3f8b25c15f63caa3cfb235f",
+      "new_blob": "ffa99c42796ae8aa84767fb77bed49b002d91a50"
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.68.2",
+      "decision": "Printed cruces unresolved; no conjectural text inserted.",
+      "source": "https://en.mouseia.org/texts/thucydides/book-8"
+    }
+  ],
+  "notes": [
+    "Four targeted revisions; no new translation references or increase in recorded traversal."
+  ]
+}
