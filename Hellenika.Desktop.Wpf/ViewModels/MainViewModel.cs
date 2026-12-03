@@ -128,6 +128,13 @@ public sealed class MainViewModel : INotifyPropertyChanged
         _repository=repository;
         _state=state??ReaderStateStore.Open();
         _state.StatusChanged+=()=>Changed(nameof(StateWarning));
+        int total=repository.Works.Count;
+        LibraryProgress=[
+            new("Έργα στον κατάλογο",total,4067),
+            new("Πλήρη νέα ελληνικά",repository.Works.Count(w=>w.GreekTotal>0 && w.GreekTranslated>=w.GreekTotal),total),
+            new("Πλήρη αγγλικά",repository.Works.Count(w=>w.EnglishTotal>0 && w.EnglishTranslated>=w.EnglishTotal),total),
+            new("Οπισθόφυλλα με σύνοψη",repository.SynopsisCount,total)
+        ];
         _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.Ordinal)
             .ThenBy(w=>GreekAlphabet.SortKey(w.AuthorName),StringComparer.Ordinal).ToArray();
         GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
@@ -177,6 +184,30 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
     public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
+    public IReadOnlyList<ProgressMetric> LibraryProgress { get; }
+
+    public sealed record ProgressMetric(string Label,int Completed,int Total)
+    {
+        private double Ratio=>Total>0?Math.Clamp((double)Completed/Total,0,1):0;
+        public string Percent=>Ratio.ToString("P1");
+        public string Counts=>$"{Completed:N0} / {Total:N0}";
+        public System.Windows.Media.Geometry Ring
+        {
+            get
+            {
+                if(Ratio<=0)return System.Windows.Media.Geometry.Empty;
+                var center=new Point(24,24);
+                if(Ratio>=1)return new System.Windows.Media.EllipseGeometry(center,21,21);
+                double angle=2*Math.PI*Ratio;
+                var figure=new System.Windows.Media.PathFigure {StartPoint=new Point(24,3)};
+                figure.Segments.Add(new System.Windows.Media.ArcSegment(
+                    new Point(24+21*Math.Sin(angle),24-21*Math.Cos(angle)),
+                    new Size(21,21),0,Ratio>0.5,System.Windows.Media.SweepDirection.Clockwise,true));
+                return new System.Windows.Media.PathGeometry([figure]);
+            }
+        }
+    }
+
     public string PageCaption=>_filtered.Count==0?"Κανένα αποτέλεσμα":$"{_page*PageSize+1}–{Math.Min((_page+1)*PageSize,_filtered.Count)} από {_filtered.Count} έργα";
     private int PageCount=>Math.Max(1,(_filtered.Count+PageSize-1)/PageSize);
     public WorkRecord? SelectedWork

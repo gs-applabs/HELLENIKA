@@ -2,7 +2,7 @@
  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
  xmlns:views="clr-namespace:Hellenika.Desktop.Wpf.Views"
- Title="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ — v1.1.0 BETA · WPF / .NET 11" Icon="/Resources/Hellenika.ico"
+ Title="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ — v1.1.1 BETA · WPF / .NET 11" Icon="/Resources/Hellenika.ico"
  Width="1560" Height="930" MinWidth="960" MinHeight="620"
  WindowStartupLocation="CenterScreen" KeyDown="Window_OnKeyDown" Background="{DynamicResource ShellBrush}" FontFamily="Segoe UI" Foreground="{DynamicResource ForegroundBrush}">
  <Grid>
@@ -346,8 +346,24 @@
     <TextBlock DockPanel.Dock="Top" Text="{Binding StateWarning}" Foreground="OrangeRed" TextWrapping="Wrap" FontSize="12" FontWeight="SemiBold">
      <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding StateWarning}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
     </TextBlock>
-    <TextBlock Text="Πλήρως offline · αναγνωστήριο, σημειώσεις και εξαγωγές" Foreground="{DynamicResource MutedBrush}" FontSize="12"/>
-    <TextBlock Text="{Binding TotalWorkCount, StringFormat={}{0:N0} έργα · v1.1.0 BETA}" Foreground="{DynamicResource AccentBrush}" FontSize="12" DockPanel.Dock="Right" HorizontalAlignment="Right"/>
+    <ItemsControl ItemsSource="{Binding LibraryProgress}" AutomationProperties.Name="Πρόοδος βιβλιοθήκης">
+     <ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+     <ItemsControl.ItemTemplate><DataTemplate>
+      <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+       <Grid Width="48" Height="48" Margin="0,0,8,0">
+        <Ellipse Margin="1.5" Stroke="{DynamicResource StrokeBrush}" StrokeThickness="3"/>
+        <Path Data="{Binding Ring}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="3" Stretch="None"
+              HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <TextBlock Text="{Binding Percent}" HorizontalAlignment="Center" VerticalAlignment="Center"
+                   FontSize="10" FontWeight="SemiBold"/>
+       </Grid>
+       <StackPanel VerticalAlignment="Center">
+        <TextBlock Text="{Binding Label}" Foreground="{DynamicResource AccentBrush}" FontSize="12"/>
+        <TextBlock Text="{Binding Counts}" Foreground="{DynamicResource MutedBrush}" FontSize="11"/>
+       </StackPanel>
+      </StackPanel>
+     </DataTemplate></ItemsControl.ItemTemplate>
+    </ItemsControl>
    </DockPanel>
   </Border>
  </Grid>

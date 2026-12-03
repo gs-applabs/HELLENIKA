@@ -28,6 +28,12 @@ try {
   Copy-Item "$root/tests" $stage -Recurse
   New-Item -ItemType Directory -Path "$stage/data" -Force | Out-Null
   Copy-Item "$root/data/translation-deltas" "$stage/data" -Recurse
+  $artStage=New-Item -ItemType Directory -Path "$stage/docs/art" -Force
+  foreach ($series in @(@{Name='thucydides'; Faces=16},@{Name='herodotus'; Faces=18})) {
+    $faces=@(Get-ChildItem "$root/docs/art" -Filter "$($series.Name)-book-*-cover.webp" -File)
+    if ($faces.Count -ne $series.Faces) { throw "Missing $($series.Name) volume artwork" }
+    Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
+  }
   Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE" $stage
   New-Item -ItemType Directory -Path "$stage/installer/languages" -Force | Out-Null
   Copy-Item "$root/installer/languages/INNO-LICENSE.txt" "$stage/installer/languages"
@@ -48,7 +54,7 @@ try {
   if(!$InnoSetup){throw 'Inno Setup 6.3+ required (ISCC.exe).'}
   & $InnoSetup /DPayloadDir="$stage/publish" /O"$dist" "$root/installer/HELLENIKA.iss"
   CheckExit 'Setup.exe compilation failed'
-  $setup=Join-Path $dist 'HELLENIKA-1.1.0-BETA-Setup.exe'
+  $setup=Join-Path $dist 'HELLENIKA-1.1.1-BETA-Setup.exe'
   if(!(Test-Path $setup)){throw 'Installer missing'}
   foreach($file in @($setup)) {
     (Get-FileHash $file -Algorithm SHA256).Hash.ToLowerInvariant() | Set-Content "$file.sha256" -Encoding ascii

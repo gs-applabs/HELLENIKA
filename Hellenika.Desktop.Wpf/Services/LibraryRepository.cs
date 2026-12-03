@@ -179,6 +179,9 @@ public sealed class LibraryRepository : IDisposable
         { _artCache.Remove(first.Value);_artLru.RemoveFirst(); }
         return image;
     }
+    public int SynopsisCount=>Works.Count(work=>_backcovers.TryGetValue(work.Id,out var paragraphs)
+        && paragraphs.Length>=2 && paragraphs.Take(2).All(p=>!string.IsNullOrWhiteSpace(p)));
+
     public BookDetail ReadBook(WorkRecord work)
     {
         using var doc=ReadJson("editions/"+work.Bundle+".json");var root=doc.RootElement;

@@ -1,4 +1,4 @@
-name: Hellenika 1.1.0 BETA installer CI
+name: Hellenika 1.1.1 BETA installer CI
 on:
   push:
     branches: [main]
@@ -84,7 +84,7 @@ jobs:
       - name: Exercise silent install, run, uninstall
         shell: pwsh
         run: |
-          $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.0-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+          $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.1-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
           foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe')) {
             $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
@@ -101,9 +101,9 @@ jobs:
       - name: Preserve external installer only; real data required
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: HELLENIKA-1.1.0-BETA-setup-components-REQUIRE-PINNED-DATA
+          name: HELLENIKA-1.1.1-BETA-setup-components-REQUIRE-PINNED-DATA
           path: |
-            external-setup/HELLENIKA-1.1.0-BETA-Setup.exe
+            external-setup/HELLENIKA-1.1.1-BETA-Setup.exe
             external-setup/Bootstrap.exe
           retention-days: 7
           if-no-files-found: error
