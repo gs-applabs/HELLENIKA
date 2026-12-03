@@ -1,0 +1,162 @@
+{
+  "format": "HELLENIKA Herodotus book editorial audit v1",
+  "pass": "HER-007-R1",
+  "book": 1,
+  "language": "el",
+  "status": "TRANSLATION_COMPLETE_STRUCTURAL_AUDIT_PASS_FINAL_PHILOLOGICAL_REVIEW_IN_PROGRESS",
+  "base_commit": "54df35fda894fd40939ab21a783268dfadfde4ce",
+  "structural_checks": {
+    "count": true,
+    "unique": true,
+    "ordered": true,
+    "nonempty": true
+  },
+  "coverage": {
+    "proem": 1,
+    "chapters": 216,
+    "target_chapters": 216,
+    "book_translation_percent": 100,
+    "work_translation_chapters": 216,
+    "work_target_chapters": 1534,
+    "translation_chars": 215845
+  },
+  "inputs": [
+    {
+      "path": "data/herodotus-edition-drafts/HER-002-book-I-chapters-001-030-el.json",
+      "blob": "7011da090ed139e09d90bcf1b79164a97bd717f1",
+      "entries": 31
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-003-book-I-chapters-031-060-el.json",
+      "blob": "0e140580471ca2f6f8e86910d6b3de456feebbf0",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-004-book-I-chapters-061-090-el.json",
+      "blob": "a1d09a188d058cfa587bd737920e74e0501bb0bb",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-005-book-I-chapters-091-120-el.json",
+      "blob": "9692db45cdc90f2ddbad6dec1da8f7bcb84413de",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-book-I-chapters-121-150-el.json",
+      "blob": "8c1ea46376075700ff67e0875754ecf8e2a923f4",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-B-book-I-chapters-151-164-el.json",
+      "blob": "4d8a20609a14f5b72d801e5cb64a759f98c7776a",
+      "entries": 14
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-A-book-I-chapters-165-190-el.json",
+      "blob": "dc2bf537d81a02493c0918d485ece7f934db70b2",
+      "entries": 26
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-B-book-I-chapters-191-216-el.json",
+      "blob": "b7a599f42432c5a3fa3f79688d14a4d01e80c14c",
+      "entries": 26
+    }
+  ],
+  "targeted_corrections_applied": [
+    {
+      "ref": "1.62",
+      "from": "οι τόνοι θα ορμήσουν μέσα στη φεγγαρόλουστη νύχτα",
+      "to": "τα τονόψαρα θα ορμήσουν μέσα στη φεγγαρόλουστη νύχτα",
+      "reason": "θύννοι = tuna fish; remove ambiguity of modern Greek τόνοι."
+    },
+    {
+      "ref": "1.167",
+      "from": "οι Καρχηδόνιοι και οι Τυρσηνοί τούς μοιράστηκαν με κλήρο, και από τους Τυρσηνούς οι Αγυλλαίοι έλαβαν κατά πολύ τους περισσότερους",
+      "to": "οι Καρχηδόνιοι και οι Τυρσηνοί [τούς μοιράστηκαν με κλήρο, και από τους Τυρσηνούς οι Αγυλλαίοι] έλαβαν κατά πολύ τους περισσότερους",
+      "reason": "Retain brackets in the Greek digital edition at 167.1; brackets indicate editorial textual restoration."
+    },
+    {
+      "ref": "1.174",
+      "from": "Έτσι ολόκληρη η χώρα θα βρισκόταν στο εσωτερικό·",
+      "to": "Έτσι ολόκληρη η χώρα τους θα βρισκόταν από τη μέσα πλευρά της τάφρου·",
+      "reason": "Clarify ἐντὸς δὲ πᾶσά σφι ἐγίνετο in geographical context."
+    },
+    {
+      "ref": "1.194",
+      "from": " Τέτοια είναι λοιπόν τα πλοία τους.",
+      "to": "",
+      "reason": "Chapter boundary in printed Godley edition."
+    },
+    {
+      "ref": "1.195",
+      "from": "Χρησιμοποιούν την ακόλουθη ενδυμασία:",
+      "to": "Τέτοια είναι λοιπόν τα πλοία τους. Χρησιμοποιούν την ακόλουθη ενδυμασία:",
+      "reason": "Restore beginning of chapter 195 according to printed Godley."
+    },
+    {
+      "ref": "1.202",
+      "from": " Η Κασπία Θάλασσα είναι χωριστή και δεν ενώνεται με την άλλη θάλασσα. Γιατί ολόκληρη η θάλασσα στην οποία ταξιδεύουν οι Έλληνες, η θάλασσα πέρα από τις στήλες του Ηρακλή που ονομάζεται Ατλαντίδα, και η Ερυθρά αποτελούν μία ενιαία θάλασσα.",
+      "to": "",
+      "reason": "Printed Godley and Perseus CTS identify this as the beginning of 203."
+    },
+    {
+      "ref": "1.203",
+      "from": "Η Κασπία όμως είναι άλλη θάλασσα, χωριστή.",
+      "to": "Η Κασπία Θάλασσα είναι χωριστή και δεν ενώνεται με την άλλη θάλασσα. Γιατί ολόκληρη η θάλασσα στην οποία ταξιδεύουν οι Έλληνες, η θάλασσα πέρα από τις στήλες του Ηρακλή που ονομάζεται Ατλαντίδα, και η Ερυθρά αποτελούν μία ενιαία θάλασσα. Η Κασπία όμως είναι άλλη θάλασσα, χωριστή.",
+      "reason": "Restore 203 boundary following printed Godley; KΕΓ has alternative segmentation."
+    },
+    {
+      "ref": "1.214",
+      "from": "τοξευόταν ο ένας εναντίον του άλλου",
+      "to": "τόξευαν οι μεν εναντίον των δε",
+      "reason": "Greek plural τοξεύειν; grammar correction."
+    },
+    {
+      "ref": "1.200",
+      "from": "ζυμώνει το υλικό σαν μάζα από αλεύρι και το τρώει",
+      "to": "το ζυμώνει σαν πλακούντα από αλεύρι και το τρώει",
+      "reason": "Distinguish μᾶζα as prepared meal/cake from generic mass."
+    }
+  ],
+  "checked_textual_features": [
+    {
+      "ref": "1.45.3",
+      "finding": "Greek καθήραντος creates a narrative tension with 1.35 and 1.43; retained transmitted wording rather than silently emending."
+    },
+    {
+      "ref": "1.146–147",
+      "finding": "Scriptura Greek row 147.1 places ταῦτα δὲ ἦν γινόμενα ἐν Μιλήτῳ at the opening of 147; draft agrees."
+    },
+    {
+      "ref": "1.180.4",
+      "finding": "Lacuna explicitly retained."
+    },
+    {
+      "ref": "1.193.2",
+      "finding": "Lacuna explicitly retained."
+    },
+    {
+      "ref": "1.196.5",
+      "finding": "Editorial brackets explicitly retained."
+    }
+  ],
+  "source_crosscheck": [
+    "https://scriptura.si/works/herodotus-histories/2/",
+    "https://scriptura.si/works/herodotus-histories/3/",
+    "https://scriptura.si/works/herodotus-histories/6/",
+    "https://scriptura.si/works/herodotus-histories/7/",
+    "https://scriptura.si/works/herodotus-histories/8/",
+    "https://penelope.uchicago.edu/Thayer/H/Roman/Texts/Herodotus/1D*.html",
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-grc2/1.203.1-1.203.2"
+  ],
+  "remaining": [
+    "Perform systematic clause-by-clause review across proem and 1.1–216; targeted edits alone do not constitute final certification.",
+    "Normalize source alignment to actual internal corpus work ID/subsection refs without overwriting existing approved translations.",
+    "Apply canonical integration and test reader/build.",
+    "Reconcile master roadmap with current status.",
+    "Begin Book II after completing Book I final editorial review."
+  ],
+  "final_book_review": false,
+  "canonical_integration": false,
+  "master_roadmap_updated": false
+}
