@@ -1,0 +1,69 @@
+{
+  "pass": "SHORT-004",
+  "language": "el",
+  "status": "editorial_candidates_not_runtime_applied",
+  "work_id": "emo-ai",
+  "bundle": "eulogikon-emo-ai",
+  "source_path": "data/library-audit/P220/e5ff8ede6d2e/emo-ai-source.json",
+  "source_blob_sha": "014ed7018d3c547a3fcccea0eb7d31c3fc20f740",
+  "existing_coverage": "100% in P220 snapshot",
+  "note": "Independent source-based rendering; existing translation not retrieved or compared. Attribution and textual variants of the lion verses require verification. No final certification or coverage increase claimed.",
+  "sections": [
+    {
+      "ref": "1",
+      "label": "book 255.1.1",
+      "grc": "Κυανέη καὶ τούσδε μενεγχέας ὤλεσεν ἄνδρας",
+      "source_grc_sha256": "b8f2c025fe188054a1ea9296c2f215d0f653c6400ad046fb41bbf0443e255ceb",
+      "el_candidate": "Η σκοτεινή Μοίρα αφάνισε κι αυτούς τους γενναίους άνδρες",
+      "editorial_note": "Κυανέη: σκοτεινή, με το Μοῖρα του επόμενου στίχου· μενεγχέας: γενναίους, σταθερούς στη μάχη."
+    },
+    {
+      "ref": "2",
+      "label": "book 255.1.2",
+      "grc": "Μοῖρα πολύρρηνον πατρίδα ῥυομένους.",
+      "source_grc_sha256": "ac2adf773014151bfe556c3aec747cf7fde9b85ee6db6843663c3bae78340b40",
+      "el_candidate": "που υπερασπίζονταν την πλούσια σε κοπάδια πατρίδα τους.",
+      "editorial_note": "πολύρρηνον: πλούσια σε πρόβατα· ῥυομένους: υπερασπιζόμενους."
+    },
+    {
+      "ref": "3",
+      "label": "book 255.1.3",
+      "grc": "ζωὸν δὲ φθιμένων πέλεται κλέος, οἵ ποτε γυίοις",
+      "source_grc_sha256": "914e1419c16421d5d21eb4f781d3e72711d1818674d9f7492071f47ac12ad3fb",
+      "el_candidate": "Μα ζωντανή μένει η δόξα των νεκρών, που κάποτε τα μέλη τους",
+      "editorial_note": "ζωὸν / φθιμένων: αντίθεση ζωντανής δόξας και νεκρών· γυίοις συνδέεται με τον επόμενο στίχο."
+    },
+    {
+      "ref": "4",
+      "label": "book 255.1.4",
+      "grc": "τλήμονες Ὀσσαίαν ἀμφιέσαντο κόνιν.",
+      "source_grc_sha256": "0b1e0f009f582f82ac145b2100e82cfa16f55b2a741e4133973da44a8892d8e1",
+      "el_candidate": "οι καρτερικοί, έντυσαν με το χώμα της Όσσας.",
+      "editorial_note": "Ὀσσαίαν: της Όσσας· ἀμφιέσαντο: μεταφορά ένδυσης με χώμα. τλήμονες: καρτερικοί ή δυστυχείς."
+    },
+    {
+      "ref": "5",
+      "label": "book 110.1.1",
+      "grc": "Οὐ χρὴ λέοντος σκύμνον ἐν πόλει τρέφειν·",
+      "source_grc_sha256": "41d913599d463a47e84acf0a74a13b13410b562dc58a2a1633cec7e66812e48e",
+      "el_candidate": "Δεν πρέπει να ανατρέφεις λιονταρόπουλο μέσα στην πόλη·",
+      "editorial_note": "σκύμνον: νεογνό λιονταριού. Να ελεγχθεί η σχέση με Αριστοφάνη, Βατράχους 1431–1432 και η απόδοση ομιλητή."
+    },
+    {
+      "ref": "6",
+      "label": "book 110.1.2",
+      "grc": "μάλιστα μὲν λέοντα μὴ πόλει τρέφειν·",
+      "source_grc_sha256": "7e2a181b48165138aa82d0dd336c7378295b75187b5c60328aaf4994001e05ea",
+      "el_candidate": "προπάντων, να μην ανατρέφεις λιοντάρι για την πόλη·",
+      "editorial_note": "Η επανάληψη διατηρείται αντί να συγχωνευτεί με τον προηγούμενο στίχο. Να ελεγχθεί η κειμενική παραλλαγή και η πηγή."
+    },
+    {
+      "ref": "7",
+      "label": "book 110",
+      "grc": "ἢν δ’ ἐκτραφῇ τις, τοῖς τρόποις ὑπηρετεῖν.",
+      "source_grc_sha256": "1b4f0519643e8fbe85e5df55c02e90fd8891986d95ca6b24aee9503709cf89e5",
+      "el_candidate": "αν όμως ανατραφεί κάποιο, πρέπει να υπηρετείς τους τρόπους του.",
+      "editorial_note": "ὑπηρετεῖν: υπηρετώ, συμμορφώνομαι προς· πολιτική αλληγορία. Η συγγραφική ταξινόμηση χρειάζεται επαλήθευση."
+    }
+  ]
+}
