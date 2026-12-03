@@ -1,0 +1,501 @@
+{
+  "format": "HELLENIKA Herodotus book editorial audit v1",
+  "pass": "HER-008-R2",
+  "book": 1,
+  "language": "el",
+  "status": "REVIEW_IN_PROGRESS",
+  "previous_audit": "data/herodotus-editorial-reviews/HER-007-R1-clio-audit-el.json",
+  "base_commit": "297558b20d3e5e8731a6f24b8c0fb8ac7be0d61a",
+  "coverage": {
+    "proem": 1,
+    "chapters": 216,
+    "target_chapters": 216,
+    "book_translation_percent": 100,
+    "work_translation_chapters": 216,
+    "work_target_chapters": 1534,
+    "translation_chars": 216290
+  },
+  "structural_checks": {
+    "count": true,
+    "unique": true,
+    "ordered": true,
+    "nonempty": true,
+    "book_review_not_claimed": true,
+    "canonical_not_claimed": true
+  },
+  "inputs": [
+    {
+      "path": "data/herodotus-edition-drafts/HER-002-book-I-chapters-001-030-el.json",
+      "blob": "715ead138f3c34befb564f39854f61fd2a869fcf",
+      "entries": 31
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-003-book-I-chapters-031-060-el.json",
+      "blob": "6da24948a02a1703aac3f5d42ca2458f1af61d71",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-004-book-I-chapters-061-090-el.json",
+      "blob": "705d18d5c05ba09a23086db36b062993e7f3db6f",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-005-book-I-chapters-091-120-el.json",
+      "blob": "9692db45cdc90f2ddbad6dec1da8f7bcb84413de",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-book-I-chapters-121-150-el.json",
+      "blob": "8c1ea46376075700ff67e0875754ecf8e2a923f4",
+      "entries": 30
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-006-B-book-I-chapters-151-164-el.json",
+      "blob": "4d8a20609a14f5b72d801e5cb64a759f98c7776a",
+      "entries": 14
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-A-book-I-chapters-165-190-el.json",
+      "blob": "dc2bf537d81a02493c0918d485ece7f934db70b2",
+      "entries": 26
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-007-B-book-I-chapters-191-216-el.json",
+      "blob": "b7a599f42432c5a3fa3f79688d14a4d01e80c14c",
+      "entries": 26
+    }
+  ],
+  "review_scope": [
+    {
+      "first_ref": "1.pr",
+      "last_ref": "1.30",
+      "scope": "FIRST_EDITORIAL_COMPARISON_OF_RANGE",
+      "status": "NOT_FINAL_CERTIFIED",
+      "changes": 21
+    },
+    {
+      "first_ref": "1.31",
+      "last_ref": "1.60",
+      "scope": "FIRST_EDITORIAL_COMPARISON_OF_RANGE",
+      "status": "NOT_FINAL_CERTIFIED",
+      "changes": 23
+    },
+    {
+      "first_ref": "1.61",
+      "last_ref": "1.90",
+      "scope": "TARGETED_COMPARISON_ONLY",
+      "status": "NOT_FINAL_CERTIFIED",
+      "changes": 21
+    }
+  ],
+  "applied_changes": [
+    {
+      "ref": "1.pr",
+      "from": "Η παρούσα έκθεση της έρευνας του Ηροδότου από την Αλικαρνασσό αποβλέπει στο να μη σβήσουν",
+      "to": "Ο Ηρόδοτος από την Αλικαρνασσό παρουσιάζει εδώ τα αποτελέσματα της έρευνάς του, ώστε να μη σβήσουν",
+      "reason": "ἱστορίης ἀπόδεξις ἥδε: natural authorial opening."
+    },
+    {
+      "ref": "1.1",
+      "from": "υπερείχε σε όλα από τις άλλες πόλεις",
+      "to": "υπερείχε σε όλα έναντι των άλλων πόλεων",
+      "reason": "Grammar; προεῖχε ἅπασι."
+    },
+    {
+      "ref": "1.3",
+      "from": "αφού ούτε εκείνοι τιμωρήθηκαν",
+      "to": "αφού ούτε εκείνοι είχαν δώσει επανόρθωση",
+      "reason": "διδόναι δίκας repeats the reparation motif of 1.2."
+    },
+    {
+      "ref": "1.5",
+      "from": "τις μικρές και τις μεγάλες ανθρώπινες πόλεις",
+      "to": "τις μικρές και τις μεγάλες πόλεις των ανθρώπων",
+      "reason": "Avoid unnatural adjective; ἄστεα ἀνθρώπων."
+    },
+    {
+      "ref": "1.7",
+      "from": "ενώ προηγουμένως λεγόταν Μηίονες",
+      "to": "ενώ προηγουμένως ονομαζόταν λαός των Μηιόνων",
+      "reason": "Singular subject and ethnonym agreement."
+    },
+    {
+      "ref": "1.8",
+      "from": "που ήταν ο πιο αγαπητός του από τους δορυφόρους του",
+      "to": "που ξεχώριζε στην εύνοιά του ανάμεσα στους δορυφόρους του",
+      "reason": "Remove repeated possessives; ἀρεσκόμενος μάλιστα."
+    },
+    {
+      "ref": "1.8",
+      "from": "Μαζί με τον χιτώνα που βγάζει μια γυναίκα αποβάλλει και την αιδώ της",
+      "to": "Μαζί με τον χιτώνα της, μια γυναίκα αποβάλλει και την αιδώ της",
+      "reason": "Syntax; preserve the speaker's proverb."
+    },
+    {
+      "ref": "1.9",
+      "from": "πίσω από την πόρτα που ανοίγει",
+      "to": "πίσω από το φύλλο της πόρτας όταν ανοίξει",
+      "reason": "Clarify ὄπισθε τῆς ἀνοιγομένης θύρης."
+    },
+    {
+      "ref": "1.12",
+      "from": "ένα εγχειρίδιο",
+      "to": "ένα στιλέτο",
+      "reason": "ἐγχειρίδιον means dagger here, not a manual."
+    },
+    {
+      "ref": "1.13",
+      "from": "η εκδίκηση για τους Ηρακλείδες θα έφτανε στον πέμπτο απόγονο του Γύγη",
+      "to": "οι Ηρακλείδες θα έπαιρναν εκδίκηση στο πρόσωπο του πέμπτου απογόνου του Γύγη",
+      "reason": "τίσις ἥξει ἐς: clarify beneficiary and target."
+    },
+    {
+      "ref": "1.14",
+      "from": "στον θησαυρό των Κορινθίων και έχουν βάρος τριάντα ταλάντων",
+      "to": "στο οικοδόμημα που λέγεται θησαυρός των Κορινθίων και ζυγίζουν συνολικά τριάντα τάλαντα",
+      "reason": "θησαυρός denotes a sanctuary treasury building, collective weight."
+    },
+    {
+      "ref": "1.14",
+      "from": "στο κοινό των Κορινθίων",
+      "to": "στην κοινότητα των Κορινθίων",
+      "reason": "τοῦ δημοσίου: civic rather than private ownership."
+    },
+    {
+      "ref": "1.17",
+      "from": "υπό τους ήχους συρίγγων, πηκτίδων και αυλών γυναικείου και ανδρικού τύπου",
+      "to": "με τη συνοδεία συρίγγων, πηκτίδων και αυλών γυναικείου και ανδρικού τύπου",
+      "reason": "Register; preserve ancient instrument categories without assuming exact pitches."
+    },
+    {
+      "ref": "1.20",
+      "from": "Αυτό γνωρίζω ότι έγινε έτσι, επειδή το άκουσα από τους Δελφούς",
+      "to": "Γνωρίζω ότι αυτά συνέβησαν έτσι, επειδή τα άκουσα από τους Δελφίους",
+      "reason": "Δελφῶν ἀκούσας refers to people, not a place."
+    },
+    {
+      "ref": "1.24",
+      "from": "και περίμενε με προσοχή τους ναυτικούς",
+      "to": "και περίμενε με αγωνιώδη προσοχή την επιστροφή των ναυτικών",
+      "reason": "ἀνακῶς ἔχειν: anxious vigilance."
+    },
+    {
+      "ref": "1.26",
+      "from": "Αυτός επιτέθηκε πρώτα από όλους τους Έλληνες στους Εφεσίους",
+      "to": "Από τους Έλληνες, πρώτα επιτέθηκε στους Εφεσίους",
+      "reason": "Avoid suggesting Croesus was Greek; Ἑλλήνων πρώτοισι."
+    },
+    {
+      "ref": "1.27",
+      "from": "εναντίον των παιδιών των Λυδών",
+      "to": "εναντίον των γιων των Λυδών",
+      "reason": "Retain idiom without implying small children."
+    },
+    {
+      "ref": "1.29",
+      "from": "ο Κροίσος τούς προσάρτησε στους Λυδούς",
+      "to": "ο Κροίσος τούς πρόσθεσε στους λαούς που εξουσίαζε μαζί με τους Λυδούς",
+      "reason": "προσεπικτωμένου ... Λυδοῖσι: acquisition in addition to Lydians."
+    },
+    {
+      "ref": "1.30",
+      "from": "ο ευτυχέστερος από όλους",
+      "to": "ο πιο ευδαίμων από όλους",
+      "reason": "ὀλβιώτατον: harmonize key Solonian term with 1.31–32."
+    },
+    {
+      "ref": "1.30",
+      "from": "ο πιο ευτυχισμένος από τους ανθρώπους",
+      "to": "ο πιο ευδαίμων από τους ανθρώπους",
+      "reason": "ὀλβιώτατος: thematic consistency."
+    },
+    {
+      "ref": "1.30",
+      "from": "ο ευτυχέστερος;",
+      "to": "ο πιο ευδαίμων;",
+      "reason": "ὀλβιώτατον: thematic consistency."
+    },
+    {
+      "ref": "1.31",
+      "from": "περιγράφοντας την τόσο μεγάλη ευδαιμονία του Τέλλου, κέντρισε την περιέργεια του Κροίσου",
+      "to": "εξιστορώντας τα πολλά και ευδαίμονα περιστατικά της ζωής του Τέλλου, παρακίνησε τον Κροίσο να ρωτήσει κι άλλο",
+      "reason": "προετρέψατο: eliciting a further question rather than mere curiosity."
+    },
+    {
+      "ref": "1.31",
+      "from": "και δεν σηκώθηκαν πια, αλλά έμειναν σ' αυτό το τέλος",
+      "to": "και δεν σηκώθηκαν πια· εκεί βρήκαν το τέλος της ζωής τους",
+      "reason": "ἐν τέλεϊ τούτῳ ἔσχοντο: natural phrasing."
+    },
+    {
+      "ref": "1.31",
+      "from": "κατασκεύασαν ομοιώματά τους",
+      "to": "έφτιαξαν αγάλματά τους",
+      "reason": "εἰκόνας: statues in votive context."
+    },
+    {
+      "ref": "1.32",
+      "from": "το θείο είναι ολόκληρο φθονερό και προκαλεί αναστατώσεις",
+      "to": "το θείο είναι πέρα για πέρα φθονερό και προκαλεί αναστατώσεις",
+      "reason": "πᾶν intensifies the predication; smoother syntax."
+    },
+    {
+      "ref": "1.32",
+      "from": "τόσο πολύ λοιπόν εκμηδενίζεις τη δική μας ευδαιμονία",
+      "to": "τόσο λίγο λοιπόν υπολογίζεις τη δική μας ευδαιμονία",
+      "reason": "ἀπέρριπται ἐς τὸ μηδέν: dismissing the value, not causing its destruction."
+    },
+    {
+      "ref": "1.32",
+      "from": "Ο πρώτος έχει μεγαλύτερη δυνατότητα να εκπληρώσει μια επιθυμία και να αντέξει μια μεγάλη συμφορά που θα τον βρει",
+      "to": "Ο πρώτος έχει μεγαλύτερη δυνατότητα να ικανοποιήσει μια επιθυμία και να αντέξει μια μεγάλη συμφορά που θα τον βρει",
+      "reason": "ἐπιθυμίην ἐκτελέσαι: idiomatic rendering."
+    },
+    {
+      "ref": "1.32",
+      "from": "γιατί ο θεός σε πολλούς έδειξε πρώτα την ευδαιμονία και ύστερα τους ξερίζωσε ολοκληρωτικά",
+      "to": "γιατί σε πολλούς ο θεός προέβαλε πρώτα την προοπτική της ευδαιμονίας και ύστερα τους ανέτρεψε συθέμελα",
+      "reason": "ὑποδέξας ὄλβον / προρρίζους ἀνέτρεψε: prospect and metaphor."
+    },
+    {
+      "ref": "1.34",
+      "from": "ο ένας είχε σοβαρή αναπηρία, γιατί ήταν κωφός",
+      "to": "ο ένας ήταν ανάπηρος ως προς την ακοή, γιατί ήταν κωφός",
+      "reason": "κωφός plus explicit hearing impairment at 1.38.2; avoid unsupported diagnosis."
+    },
+    {
+      "ref": "1.35",
+      "from": "Ο καθαρμός είναι παρόμοιος στους Λυδούς και στους Έλληνες",
+      "to": "Η τελετή του καθαρμού είναι παρόμοια στους Λυδούς και στους Έλληνες",
+      "reason": "Clarify ritual, not ordinary hygiene."
+    },
+    {
+      "ref": "1.36",
+      "from": "ολόκληρο το κυνηγετικό σώμα",
+      "to": "όλους τους κυνηγούς",
+      "reason": "τὸ κυνηγέσιον πᾶν: avoid implying a formal institution."
+    },
+    {
+      "ref": "1.38",
+      "from": "δεν σε στέλνω στις υποθέσεις που αναλαμβάνουμε",
+      "to": "δεν σε στέλνω στις επιχειρήσεις που αναλαμβάνουμε",
+      "reason": "τὰ παραλαμβανόμενα: military undertakings in context."
+    },
+    {
+      "ref": "1.40",
+      "from": "σε κάποιο βαθμό με νικάς με την κρίση που διατυπώνεις για το όνειρο",
+      "to": "ως έναν βαθμό με πείθεις με τον τρόπο που ερμηνεύεις το όνειρο",
+      "reason": "νικᾷς γνώμην ἀποφαίνων: argumentative victory."
+    },
+    {
+      "ref": "1.41",
+      "from": "αυτό ταιριάζει στην πατρική σου καταγωγή",
+      "to": "αυτό είναι παράδοση της οικογένειάς σου",
+      "reason": "πατρώιόν: inherited custom."
+    },
+    {
+      "ref": "1.44",
+      "from": "Αγανακτώντας φοβερά για τη συμφορά",
+      "to": "Όντας συντετριμμένος από τη συμφορά",
+      "reason": "περιημεκτέων: distress in context; preserve grief."
+    },
+    {
+      "ref": "1.47",
+      "from": "της άμμου τον αριθμό",
+      "to": "τον αριθμό των κόκκων της άμμου",
+      "reason": "ψάμμου ἀριθμόν: make the image intelligible."
+    },
+    {
+      "ref": "1.50",
+      "from": "ημιπλίνθια ήταν από λευκό χρυσό",
+      "to": "ημιπλίνθια ήταν από λευκό χρυσό (κράμα χρυσού και αργύρου)",
+      "reason": "λευκοῦ χρυσοῦ: avoid modern nickel-alloy jewelry association."
+    },
+    {
+      "ref": "1.51",
+      "from": "Το παιδί, από το χέρι του οποίου ρέει το νερό",
+      "to": "Το ομοίωμα του παιδιού, από το χέρι του οποίου ρέει το νερό",
+      "reason": "ὁ παῖς refers to a sculpted figure."
+    },
+    {
+      "ref": "1.54",
+      "from": "την προεδρία στις εορτές",
+      "to": "το δικαίωμα να κάθονται στις τιμητικές πρώτες θέσεις",
+      "reason": "προεδρίην: privilege of front seating, not chairing ceremonies."
+    },
+    {
+      "ref": "1.56",
+      "from": "από τους οποίους ο ένας ήταν κατά τα αρχαία χρόνια πελασγικός και ο άλλος ελληνικός. Ο πρώτος δεν είχε μέχρι τότε μετακινηθεί πουθενά, ενώ ο δεύτερος είχε περιπλανηθεί πάρα πολύ",
+      "to": "από τους οποίους ο ιωνικός ήταν κατά τα αρχαία χρόνια πελασγικός και ο δωρικός ελληνικός. Ο πελασγικός λαός δεν είχε μέχρι τότε μετακινηθεί πουθενά, ενώ ο ελληνικός είχε περιπλανηθεί πάρα πολύ",
+      "reason": "Resolve antecedent inversion from mention of Spartans first; 1.57–58 establish identification."
+    },
+    {
+      "ref": "1.59",
+      "from": "οδήγησε το ζευγάρι στην αγορά",
+      "to": "οδήγησε την άμαξα με τα μουλάρια στην αγορά",
+      "reason": "τὸ ζεῦγος: team/vehicle, not a couple."
+    },
+    {
+      "ref": "1.59",
+      "from": "αυτοί δεν έγιναν δορυφόροι του Πεισίστρατου, αλλά κορυνηφόροι",
+      "to": "αυτοί δεν έγιναν λογχοφόροι σωματοφύλακες του Πεισίστρατου, αλλά ροπαλοφόροι",
+      "reason": "δορυφόροι / κορυνηφόροι: preserve weapon-name contrast."
+    },
+    {
+      "ref": "1.60",
+      "from": "να πάρει την κόρη του γυναίκα με αντάλλαγμα την τυραννική εξουσία",
+      "to": "να παντρευτεί την κόρη του με τον όρο ότι θα ανακτούσε την τυραννική εξουσία",
+      "reason": "ἐπὶ τῇ τυραννίδι: terms of restoration."
+    },
+    {
+      "ref": "1.60",
+      "from": "κάτι που, κατά τη γνώμη μου, ήταν μακράν το πιο ανόητο τέχνασμα",
+      "to": "ένα τέχνασμα που, κατά τη γνώμη μου, ήταν κατά πολύ το πιο ανόητο",
+      "reason": "μακρῷ: literary Greek register."
+    },
+    {
+      "ref": "1.61",
+      "from": "επειδή λέγονταν καταραμένοι οι Αλκμεωνίδες",
+      "to": "επειδή οι Αλκμεωνίδες θεωρούνταν ότι έφεραν θρησκευτικό μίασμα",
+      "reason": "ἐναγέων: association with ritual pollution, not a generic curse."
+    },
+    {
+      "ref": "1.61",
+      "from": "Ο Μεγακλής, μέσα στην οργή του, συμφιλιώθηκε με τους αντιπάλους της παράταξής του",
+      "to": "Ο Μεγακλής, μέσα στην οργή του, έβαλε τέλος στην έχθρα του με τους πολιτικούς αντιπάλους του",
+      "reason": "καταλλάσσετο τὴν ἔχθρην: settlement of factional strife."
+    },
+    {
+      "ref": "1.62",
+      "from": "και παρατάχθηκαν αντικριστά",
+      "to": "και στρατοπέδευσαν αντικριστά",
+      "reason": "ἀντία ἔθεντο τὰ ὅπλα: setting arms down in opposite camps."
+    },
+    {
+      "ref": "1.62",
+      "from": "Ρίχτηκε κιόλας η βολή και το δίχτυ απλώθηκε",
+      "to": "Το δίχτυ ρίχτηκε κιόλας και απλώθηκε",
+      "reason": "βόλος in fishing context: cast of net, not projectile."
+    },
+    {
+      "ref": "1.62",
+      "from": "τα τονόψαρα θα ορμήσουν",
+      "to": "οι τόνοι, τα ψάρια, θα ορμήσουν",
+      "reason": "Use familiar modern fish name with disambiguation; θύννοι."
+    },
+    {
+      "ref": "1.63",
+      "from": "είχαν εκείνη την ώρα στραφεί στο γεύμα τους",
+      "to": "είχαν εκείνη την ώρα καταπιαστεί με το πρωινό τους γεύμα",
+      "reason": "ἄριστον: daytime first meal; avoid modern lunch-time inference."
+    },
+    {
+      "ref": "1.65",
+      "from": "τέτοιες περιστάσεις κατείχαν τους Αθηναίους",
+      "to": "τέτοιες δυσκολίες αντιμετώπιζαν οι Αθηναίοι",
+      "reason": "κατέχοντα: circumstances holding them down."
+    },
+    {
+      "ref": "1.65",
+      "from": "τις ενωμοτίες, τις τριακάδες και τα συσσίτια",
+      "to": "τις ενωμοτίες, τα σώματα των τριάντα ανδρών και τα συσσίτια",
+      "reason": "τριηκάδας: clarify institutional term."
+    },
+    {
+      "ref": "1.67",
+      "from": "όπου δύο άνεμοι φυσούν από ισχυρή ανάγκη",
+      "to": "όπου δύο άνεμοι φυσούν κάτω από ισχυρό καταναγκασμό",
+      "reason": "κρατερῆς ὑπʼ ἀνάγκης: preserves mechanical clue to bellows."
+    },
+    {
+      "ref": "1.69",
+      "from": "να προσεταιριστώ τον Έλληνα ως φίλο",
+      "to": "να κερδίσω τη φιλία των Ελλήνων",
+      "reason": "τὸν Ἕλληνα: collective singular."
+    },
+    {
+      "ref": "1.71",
+      "from": "δεν χρησιμοποιούν κρασί, αλλά πίνουν νερό",
+      "to": "δεν πίνουν κρασί, αλλά νερό",
+      "reason": "οὐκ οἴνῳ διαχρέωνται / ὑδροποτέουσι: natural Greek."
+    },
+    {
+      "ref": "1.74",
+      "from": "χωρίς ισχυρό δεσμό οι ισχυρές συμφωνίες δεν μένουν συνήθως σταθερές",
+      "to": "χωρίς ισχυρό δεσμό που να τις επιβάλλει, ακόμη και οι ισχυρές συμφωνίες δύσκολα διατηρούνται",
+      "reason": "ἀναγκαίης ἰσχυρῆς: compulsion as guarantee of treaty."
+    },
+    {
+      "ref": "1.76",
+      "from": "κυρίευσε και όλους τους γύρω τόπους",
+      "to": "κυρίευσε και όλους τους γύρω οικισμούς",
+      "reason": "περιοικίδας: surrounding settlements, not generic places."
+    },
+    {
+      "ref": "1.77",
+      "from": "να συγκεντρωθούν στις Σάρδεις τον πέμπτο μήνα",
+      "to": "να συγκεντρωθούν στις Σάρδεις μέσα στον πέμπτο μήνα",
+      "reason": "ἐς πέμπτον μῆνα: relative interval, not calendar month May."
+    },
+    {
+      "ref": "1.78",
+      "from": "Έλεγαν ότι το φίδι είναι παιδί της γης",
+      "to": "Έλεγαν ότι το φίδι είναι γέννημα της ίδιας της γης",
+      "reason": "γῆς παῖδα: preserve symbolic autochthony."
+    },
+    {
+      "ref": "1.80",
+      "from": "την πόλη Φώκαια",
+      "to": "την πόλη της Φώκαιας",
+      "reason": "Natural toponym inflection."
+    },
+    {
+      "ref": "1.82",
+      "from": "Από τότε λοιπόν οι Αργείοι έκοψαν τα μαλλιά τους",
+      "to": "Από τότε λοιπόν οι Αργείοι άρχισαν να κόβουν κοντά τα μαλλιά τους",
+      "reason": "ἐκείνου ἐς τόδε: ongoing custom rather than a single act."
+    },
+    {
+      "ref": "1.85",
+      "from": "Πολύ καλύτερα για σένα να μείνει μακριά αυτή η στιγμή",
+      "to": "Πολύ καλύτερα για σένα να μείνει όπως είναι, χωρίς φωνή",
+      "reason": "τὸ ... ἀμφὶς ἔμμεναι: separation from wished-for speech."
+    },
+    {
+      "ref": "1.86",
+      "from": "τον ανέβασε γι' αυτόν τον λόγο στην πυρά",
+      "to": "ίσως γι' αυτόν τον λόγο τον ανέβασε στην πυρά",
+      "reason": "Preserve narrator's third alternative rather than asserting motive."
+    },
+    {
+      "ref": "1.86",
+      "from": "την περιφρόνησε με τα λόγια που προανέφερα",
+      "to": "δεν τη θεώρησε άξια λόγου, όπως προανέφερα",
+      "reason": "Distinguish assessment of prosperity from personal contempt."
+    },
+    {
+      "ref": "1.90",
+      "from": "τις αλυσίδες ως τις απαρχές που του απέφερε εκείνη η εκστρατεία",
+      "to": "τις αλυσίδες ως τα πρώτα λάφυρα που του απέφερε εκείνη η εκστρατεία",
+      "reason": "ἀκροθίνια: first offerings from spoils; retain irony."
+    }
+  ],
+  "unique_changed_refs": 49,
+  "source_urls": [
+    "https://scriptura.si/works/herodotus-histories/1/",
+    "https://scriptura.si/works/herodotus-histories/2/",
+    "https://scriptura.si/works/herodotus-histories/3/",
+    "https://scriptura.si/works/herodotus-histories/4/"
+  ],
+  "remaining": [
+    "Continue detailed source comparison for all unverified clauses, including any gaps in 1.1–60; 1.61–90 has targeted edits only.",
+    "Review 1.91–216 and resolve textual variants, terminology, names and historical annotations.",
+    "Recheck previous targeted R1 corrections in context.",
+    "Locate and update existing master roadmap; four attempted conventional paths were not found, so no replacement roadmap was created.",
+    "Identify canonical work/subsection IDs, reconcile existing translations without overwriting approved material, and test reader/build.",
+    "Begin Euterpe only after final Clio review."
+  ],
+  "final_book_review": false,
+  "canonical_integration": false,
+  "master_roadmap_updated": false
+}
