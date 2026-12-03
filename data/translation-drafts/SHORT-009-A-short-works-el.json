@@ -1,0 +1,322 @@
+{
+  "pass": "SHORT-009-A",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_NOT_RUNTIME_APPLIED",
+  "note": "Three internally reviewed records; papyrus gaps and uncertain lexical entries remain marked. No independent certification.",
+  "works": [
+    {
+      "work_id": "hhq-aa",
+      "bundle": "eulogikon-hhq-aa",
+      "title": "Ἀποσπάσματα καὶ Τίτλος",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-hhq-aa-source.json",
+      "source_blob_sha": "2e228a769f2538cda3821890ac13fc8cd594fa63",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "345",
+          "grc": "εἰς Ἔρωτα οὐκ ἔστι πενίας οὐδὲν ἀθλιώτερον ἐν τῷ βίῳ σύμπτωμα· καὶ γὰρ ἂν φύσει σπουδαῖος ᾖς, πένης δέ, κατάγελως ἔσῃ.",
+          "source_grc_sha256": "879e0a1725595bd9cf7aced8fb88a369bea264f7a34aacb91b119a4e66b06b56",
+          "modern_greek": "[Στον Έρωτα:] Δεν υπάρχει στη ζωή συμφορά πιο άθλια από τη φτώχεια· γιατί, ακόμη κι αν είσαι από τη φύση σου αξιόλογος, αν είσαι φτωχός θα γίνεις περίγελος.",
+          "editorial_note": "σπουδαῖος: αξιόλογος, όχι απλώς εργατικός.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "346",
+          "grc": "τὸ γὰρ διάφορον καὶ φρονίμους πάντας ποεῖ, τὸ σωφρονεῖν δ’ ἔνεστιν ἐν τούτῳ μόνῳ.",
+          "source_grc_sha256": "ebe3ab9acae9d86916b0c962caeaf8d8c59491d34cf376c799fe167e9fc7470c",
+          "modern_greek": "Γιατί τα χρήματα κάνουν τους πάντες και συνετούς, και μόνο σ' αυτά βρίσκεται η σωφροσύνη.",
+          "editorial_note": "διάφορον: χρήματα, περιουσία· διατηρείται η ειρωνεία.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "hps-ah",
+      "bundle": "eulogikon-hps-ah",
+      "title": "Ἀποσπάσματα τῆς Ἀσπίδος",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-hps-ah-source.json",
+      "source_blob_sha": "ddd24975d681ded04018a01c8d2837d5583ef4d5",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "ὢ τρισάθλιοι, τί πλέον ἔχουσι τῶν ἄλλων; βίον ὡς οἰκτρὸν ἐξαντλοῦσιν οἱ τὰ φρούρια",
+          "source_grc_sha256": "8c10e767b078c1a84802d2f7bf53bcfe35898789fe95c767e20ce86e0fe6c267",
+          "modern_greek": "Ω, τρισάθλιοι! Τι περισσότερο έχουν από τους άλλους; Τι αξιολύπητη ζωή περνούν όσοι τα φρούρια",
+          "editorial_note": "Συνεχίζεται στο επόμενο χωρίο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τηροῦντες, οἱ τὰς ἀκροπόλεις κεκτημένοι.[ln_5]εἰ πάντας ὑπονοοῦσιν οὕτω ῥαιδίως ἐγχειρίδιον ἔχοντας αὑτοῖς",
+          "source_grc_sha256": "f032b278ccb8949ff1588cc6410a1241a6294a5f8632de0757de33fb8817a7d1",
+          "modern_greek": "φρουρούν, όσοι κατέχουν τις ακροπόλεις! Αν τόσο εύκολα υποψιάζονται πως όλοι, κρατώντας στιλέτο, τους",
+          "editorial_note": "ἐγχειρίδιον: μικρό εγχειρίδιο όπλο, στιλέτο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "προσιέναι, οἵαν δίκην διδόασιν.",
+          "source_grc_sha256": "3efae59a60fd0b315f59eba75d3f925781c97a61f5af90d2161372898b0914ed",
+          "modern_greek": "πλησιάζουν, τι τίμημα πληρώνουν!",
+          "editorial_note": "δίκην διδόναι: πληρώνω την ποινή ή το τίμημα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "grc": "Ἑλληνίς, οὐκ Ἰβηρίς·",
+          "source_grc_sha256": "b72e5857eb4d9c105405aec657e0791a0fa1d7a71052f9ad72049eacd89de770",
+          "modern_greek": "Ελληνίδα, όχι Ιβηρίδα·",
+          "editorial_note": "Απομονωμένη αντιδιαστολή εθνικών ονομασιών.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "vmw-al",
+      "bundle": "eulogikon-vmw-al",
+      "title": "Σχόλια εἰς Ὕμνον Γ΄",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-vmw-al-source.json",
+      "source_blob_sha": "815ba74be296ecb937a9784e7c17e2d546c97be0",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 48",
+          "grc": "Μελιγουν(ὶς) τὸ πρό|τερο(ν) ἐκαλεῖτο | ἡ νῦν Λιπάρα",
+          "source_grc_sha256": "2b564f5d5162e17ec052de05b733c59195f01eb45d36451521b0b85e8e61efc6",
+          "modern_greek": "Μελιγουνίς ονομαζόταν παλαιότερα η σημερινή Λιπάρα.",
+          "editorial_note": "Διατηρείται το αρχαίο τοπωνύμιο.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 50",
+          "grc": "τετύκο(ντο): κατεσκεύαζον",
+          "source_grc_sha256": "07995c7a21852ad161ccf730909cd17daad221c047c1900bc5ac93f89b164e37",
+          "modern_greek": "τετύκοντο: κατασκεύαζαν.",
+          "editorial_note": "Διατηρείται το αρχαίο λήμμα και αποδίδεται η ερμηνεία.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 52",
+          "grc": "〈πρηόσιν Ὀσσαίοισιν:〉 Ὄσσα Θεσσαλ[ί]ας | ὄρο(ς) ὑψηλότατ(ον)|· πρηόνες οἱ ὑψηλό|τατοι κ(αὶ) πετρώ|δεις τ(ῶν) ὀρῶ(ν)| λόφοι",
+          "source_grc_sha256": "b3630e2afb306dd821b9cb54190284117213bb5e3997e03ee24595ee8f5497d2",
+          "modern_greek": "[Στις πλαγιές της Όσσας:] Η Όσσα είναι πολύ ψηλό βουνό της Θεσσαλίας· πρηόνες είναι οι ψηλότεροι και βραχώδεις λόφοι των βουνών.",
+          "editorial_note": "Το λήμμα είναι εκδοτικά συμπληρωμένο· διατηρείται η αρχαία ερμηνεία.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "czs-ae",
+      "bundle": "eulogikon-czs-ae",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-czs-ae-source.json",
+      "source_blob_sha": "656124541d318dee784cc406ba1ce2a07f815235",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 179.1",
+          "grc": "ἰωνικὸν δὲ μᾶλλον ἰδίωμα. πολλὰ γὰρ οὗτοι τῶν ὀνομάτων",
+          "source_grc_sha256": "b081b79e4130523372a4fb70ac7009ee086954742fee9737eef676919f883595",
+          "modern_greek": "Είναι μάλλον ιωνικό ιδίωμα. Γιατί αυτοί πολλά από τα ουσιαστικά",
+          "editorial_note": "Ο λόγος αφορά το γραμματικό γένος.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 179.2",
+          "grc": "χαίρουσι θηλυκῶς ἐκφέροντες, οἷον τήν",
+          "source_grc_sha256": "c333930b04e5345208c6c30e9721ab56a803691836b23f417085629c573f47fc",
+          "modern_greek": "συνηθίζουν να τα εκφέρουν στο θηλυκό, όπως",
+          "editorial_note": "Συνεχίζεται στο επόμενο χωρίο.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 179.3",
+          "grc": "τε λίθον. καὶ τὴν κίονα. καὶ ἔτι τὴν μαραθῶνα. κρατῖνος “εὐιπποτάτη μαραθών.” νίκαν‐[ln_5]δρος “ἐυκτιμένην μαραθῶνα.”",
+          "source_grc_sha256": "46157a6bd2e1bf2e08001b7ac39fc03ea8156af0a5b7a78c7177f5df473bf81c",
+          "modern_greek": "«τὴν λίθον», «τὴν κίονα» και ακόμη «τὴν μαραθῶνα». Ο Κρατίνος: «εὐιπποτάτη μαραθών» (Μαραθώνας με εξαίρετα άλογα). Ο Νίκανδρος: «ἐυκτιμένην μαραθῶνα» (καλοχτισμένη Μαραθώνα).",
+          "editorial_note": "Οι αρχαίοι τύποι διατηρούνται αυτούσιοι επειδή αποτελούν αντικείμενο γραμματικής παρατήρησης.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "4",
+          "label": "book 180",
+          "grc": "κεράμιον οἰνηρόν Ἡρόδοτος καὶ Κρατῖνος.",
+          "source_grc_sha256": "6fcc9aa0b9c3144c251bbddf284fb6d94f48086b8bea00188b3deb8e4316a579",
+          "modern_greek": "«Αγγείο κρασιού»: Ηρόδοτος και Κρατίνος.",
+          "editorial_note": "κεράμιον οἰνηρόν: πήλινο δοχείο κρασιού.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "duw-ac",
+      "bundle": "eulogikon-duw-ac",
+      "title": "Ἀποσπάσματα περὶ Οἰκογενειακῆς Στάσεως",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-duw-ac-source.json",
+      "source_blob_sha": "8c1a9b783204b344d88e3383459bf0ec39c84932",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "ἡμῖν δ’ ἀνίει δεῦρο σὺ τἀγαθὰ τοῖς τήνδ’ ἔχουσι τὴν πόλιν ἵλεως.",
+          "source_grc_sha256": "f0d8d8c95ca098b5f5bfb17acd0a68afafd3cd1c005386a48c79d7150e246c0e",
+          "modern_greek": "Σ' εμάς όμως στείλε εδώ τα αγαθά, όντας ευμενής προς όσους κατέχουν αυτή την πόλη.",
+          "editorial_note": "ἵλεως: ευμενής· αβέβαιη αναφορά της ευχής.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "σὺ δ’ εἰσιοῦσα δουλικῶς ἐνσκεύασαι καὶ τἄνδον ἀνακάλλυνον.",
+          "source_grc_sha256": "902ae76a81f5599485ffd4a89f87e279ee06a8bad5eb1243ee16fae26fc27031",
+          "modern_greek": "Κι εσύ μπες μέσα, ετοιμάσου σαν δούλη και στόλισε όσα βρίσκονται στο εσωτερικό.",
+          "editorial_note": "ἐνσκεύασαι: ετοιμάσου ή ντύσου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "ἄσιτος, ἄποτος, ἀναπόνιπτος.",
+          "source_grc_sha256": "8e8d7e5eb6d7288d8d323158be72997f75c36557a61d4df6094e4647d63e3fcc",
+          "modern_greek": "Νηστικός, χωρίς να έχει πιει, άπλυτος.",
+          "editorial_note": "Τριπλή στερητική διατύπωση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4.1",
+          "grc": "ἐν",
+          "source_grc_sha256": "b54dde23852133bdbef5b10623b18c7ab384cc0017cdef663bf34a6ec9ad474a",
+          "modern_greek": "Μέσα σε",
+          "editorial_note": "Συνέχεια στην επόμενη ενότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4.2",
+          "grc": "χαλεπαῖς ὀργαῖς ἀναπηροβίων 〈τρι〉γερόντων.",
+          "source_grc_sha256": "7157db423941c143724d1cb494a0c7561cb47d9521adb95e28436395d2698c74",
+          "modern_greek": "σκληρές οργές υπέργηρων ανθρώπων που ζουν με αναπηρία.",
+          "editorial_note": "ἀναπηροβίων: δύσκολος σύνθετος τύπος· η συμπλήρωση τρι- εντείνει το γήρας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5",
+          "grc": "ἀμυκλᾷδες.",
+          "source_grc_sha256": "86693f3d22cecab8ba6045ebd2312470c2c12a097affeb45b872a66c9171e2d8",
+          "modern_greek": "Αμυκλαίδες [είδος υποδημάτων].",
+          "editorial_note": "Λεξικογραφικός τύπος συνδεόμενος με τις Αμύκλες· απαιτείται διασταύρωση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "σκυζᾶν.",
+          "source_grc_sha256": "8147d5ec502edbcc5c0823895278d9c441e3eaccddbf786fca168bb90c732571",
+          "modern_greek": "Να οργίζεται / να δείχνει αποστροφή.",
+          "editorial_note": "σκυζᾶν: εχθρική διάθεση, θυμός.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 7",
+          "grc": "ἀνθρωπικὴ παρασκευή.",
+          "source_grc_sha256": "33668775f3f981e1cea823b66a2814b1e837f070711d7f53ee60d7a2c1773eef",
+          "modern_greek": "Ανθρώπινη προετοιμασία / εξάρτυση.",
+          "editorial_note": "Η σημασία του παρασκευή εξαρτάται από τα συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 8",
+          "grc": "ἀντιδικεῖν.",
+          "source_grc_sha256": "2bf7ad84ccc454608dffe3e03c11258bfb52f2ddd622131400854126bb51e8a6",
+          "modern_greek": "Να αντιδικεί.",
+          "editorial_note": "Δικαστικό ή γενικό εριστικό λεξιλόγιο.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "oqk-an",
+      "bundle": "eulogikon-oqk-an",
+      "title": "Ἑρμοῦ τρισμεγίστου βίβλος ἱερὰ πρὸς Ἀσκληπιὸν",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-oqk-an-source.json",
+      "source_blob_sha": "384633c47eeb89812673bdf7ef153174b0a3afa8",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "19.(16)",
+          "grc": "Ἑρμοῦ τρισμεγίστου βίβλος ἱερὰ πρὸς Ἀσκληπιὸν προσφωνηθεῖσα οὐσιώδης, ὑλικόν οὐσιώδη κόσμος, ἀριθμητικὴν ὕλη, ὕλη ὕλη Ἅιδης ἰδεῖν Ἅιδης, οὐσία〈σ〉.",
+          "source_grc_sha256": "4bc416b559e3bd05d42be759f8972d0635dc16fdd99e12ffc2a4b40cd1643d1a",
+          "modern_greek": "Ιερό βιβλίο του Ερμή του Τρισμέγιστου, που απευθύνεται στον Ασκληπιό: ουσιώδης, υλικός, ουσιώδης κόσμος, αριθμητική ύλη, ύλη, ύλη, Άδης, να δει, Άδης, ουσία[ς].",
+          "editorial_note": "Το πρωτότυπο είναι σειρά ασύνδετων λημμάτων, όχι συνεχής πραγματεία. Δεν εξομαλύνονται οι πτώσεις ή οι επαναλήψεις.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "40",
+          "grc": "οὐσιάρχης οὐσιάρχης οὐσιάρχης Παντόμορφον οὐσιάρχας, Εἱμαρμένην, οὐσιάρχης εἱμαρμένη εἱμαρμένην εἱμαρμένη εἱμαρμένη εἱμαρμένη, εἱμαρμένη εἱμαρμένη",
+          "source_grc_sha256": "11759186498989ab4c254bcd699f599a4e9c14cb03e7f0ab542157ceebff0a8d",
+          "modern_greek": "Άρχοντας της ουσίας, άρχοντας της ουσίας, άρχοντας της ουσίας, παντόμορφος, άρχοντες της ουσίας [;], Ειμαρμένη, άρχοντας της ουσίας, Ειμαρμένη, Ειμαρμένη, Ειμαρμένη, Ειμαρμένη, Ειμαρμένη, Ειμαρμένη, Ειμαρμένη.",
+          "editorial_note": "Διατηρούνται οι επαναλήψεις· οὐσιάρχας είναι αβέβαιος τύπος. Χρειάζεται έλεγχος αν πρόκειται για λεμματικό ευρετήριο.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "kau-ac",
+      "bundle": "eulogikon-kau-ac",
+      "title": "Ἀποσπάσματα περὶ τοῦ Τρωικοῦ Πολέμου",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-kau-ac-source.json",
+      "source_blob_sha": "ea6fa7939fb46418f94f6204c72558f8f4b4e81f",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "14bis.(l1)",
+          "grc": "ANON. PAP. MICHIG. 1316 v , 5—9 ed. Jeffrey S. Rusten· [...] Ἴλιον αὐτοὺς ἀγαγών· ἀκολουˈ[θήσας δὲ] Διονυσίω 〈ι〉 Ἡσιόνην τὴν Λαοˈ[μέδοντος πρ]οκειμένην τῶι κήτει ἰδόν[τα ]. [α]ὐτῆς σὺν Τελαμῶνι βουλευˈ[ ] στίχοις διαθέμενος παντ .. []",
+          "source_grc_sha256": "cb5c853d8584018095b9c9de53d1024cc26c20ed1b543bf94e6f726f69efc9be",
+          "modern_greek": "[Ανώνυμος πάπυρος του Μίσιγκαν 1316, πίσω όψη, στίχοι 5–9, έκδ. Jeffrey S. Rusten.] […] αφού τους οδήγησε στο Ίλιο· ακολουθώντας [τον] Διονύσιο […] που είδε την Ησιόνη, την κόρη του Λαομέδοντα, εκτεθειμένη στο θαλάσσιο τέρας […] μαζί με τον Τελαμώνα […] έχοντας διατυπώσει σε στίχους […]",
+          "editorial_note": "Διακρίνονται τα βιβλιογραφικά στοιχεία από το κείμενο. Οι αποκαταστάσεις και οι συντακτικές σχέσεις παραμένουν αβέβαιες· δεν ανακατασκευάζεται ο μύθος.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "aqy-ae",
+      "bundle": "eulogikon-aqy-ae",
+      "title": "Ἀποσπάσματα περὶ Γλαύκου",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-aqy-ae-source.json",
+      "source_blob_sha": "0a40efb230309194783c9625f86b971ed4a6ac81",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "2bis (l1)",
+          "grc": "PAP. OX. 2442 fr. 29, 5f. (s. 3 p.; vol. 26, 1961, 49f. [Taf. 3]; Schol. Pind. Pai. 8 p. 43 Snell—Mähler [1975]) ... Ἐπιμε ν ]ίδης ] ˈ δ ’ ἐν ξ Γε [ νεαλο γ ]ιῶν ὑπὸ Γλαύκου ἐρίσαντα (scil. Κλύμενον ἀναιρεθῆναι) τῶι ζεύγει τ’ [...",
+          "source_grc_sha256": "ee447871ece7c3657395deee254dcc780bd9035cc90e22fe645d237760903a68",
+          "modern_greek": "[Πάπυρος Οξυρύγχου 2442, απόσπ. 29, στ. 5 κ.ε.· βλ. τα εκδοτικά στοιχεία του πρωτοτύπου.] […] Ο Επιμενίδης […] στις Γενεαλογίες […] ότι [ο Κλύμενος, κατά την εκδοτική σημείωση], αφού φιλονίκησε, σκοτώθηκε από τον Γλαύκο […] με το ζευγάρι [ζώων] […]",
+          "editorial_note": "Η αναφορά στον Κλύμενο αποτελεί εκδοτική διευκρίνιση. Το τῷ ζεύγει και η σύνδεσή του με τα προηγούμενα παραμένουν αβέβαια.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
