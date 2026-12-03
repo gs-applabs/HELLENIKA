@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 239,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fim-ac",
+  "edition_file": "editions/eulogikon-fim-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "2f5f841ed0c45d32061484dcc66c96a53663eaca",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 9.1",
+      "source_grc_sha256": "4d05638efe7d2ad22181198954b48d847bdc4c68f0645d983a080183edc464c2",
+      "grc_characters": 3,
+      "modern_greek": "των…",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 9.2",
+      "source_grc_sha256": "124235e3733e98afc57646c98db437a11a1884d7789c5d21a3e3c7cd2879c8e7",
+      "grc_characters": 155,
+      "modern_greek": "Κάποιος μετά τον Όμηρο, αφού έδωσε στο μῆλον τον δωρικό τύπο μᾶλον και αντικατέστησε την ὄψιν με το εἶδος, μεταθέτοντας τις λέξεις — ήταν ο κωμικός Αλκαίος — ονόμασε κάποιον «εἰδομαλίδην»",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 9.3",
+      "source_grc_sha256": "0d5cb23e783d1c5f275baba16e890e32fcd6ce6eca8b2373d4dbac5776aaf4c5",
+      "grc_characters": 9,
+      "modern_greek": "σκωπτικά,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 9.4",
+      "source_grc_sha256": "ede10d2f2ef15a65bfffc30a9b31868bcd0f36bb7551fd887f04a5cfb73e71b0",
+      "grc_characters": 83,
+      "modern_greek": "επειδή καλλώπιζε τα μάγουλα του προσώπου του, κοκκινίζοντάς τα, δηλαδή, με μάλλον επιτηδευμένο τρόπο.",
+      "requires_philological_review": true
+    }
+  ]
+}

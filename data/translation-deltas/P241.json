@@ -1,0 +1,65 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 241,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "msu-ai",
+  "edition_file": "editions/eulogikon-msu-ai.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "2393af1c83acec934978e2ad4c2fde6dfaa58a33",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "subscriptio",
+      "source_grc_sha256": "d1fb69a129b248d0d1e18d2ba7f6d35f24d1cc5f86b68c267adf72904807e68f",
+      "grc_characters": 60,
+      "modern_greek": "[Φιλοδήμου, Περί θεών, βιβλίο 8· τελικός τίτλος του παπύρου PHerc. 139, σ. 6.]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "fr. 1",
+      "source_grc_sha256": "ebeeae572fa51907141907aeeb510f3c1c4dc8e03868786ec0fd032468677466",
+      "grc_characters": 29,
+      "modern_greek": "Χωρίς πρόνοια.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "fr. 2",
+      "source_grc_sha256": "5219ada1253df42aec978a396ae40dba219249b91b89f2a01d7e0e73fdd28808",
+      "grc_characters": 18,
+      "modern_greek": "Αόρατα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "fr. 3",
+      "source_grc_sha256": "05c171b0e6f1ff503736e3ec05067a7fceb31081bef9caee6a8a3627371b372c",
+      "grc_characters": 31,
+      "modern_greek": "Και το σύμφωνο με τη φύση.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "fr. 4",
+      "source_grc_sha256": "efbad0e8187318c03a6354c08e1cf520abbc13d285dc84611456bcb5eea0a10d",
+      "grc_characters": 36,
+      "modern_greek": "Και όλα χωρίς κόπους.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "fr. 5",
+      "source_grc_sha256": "6c908c2e218a5a0d4843a0535cb6798f749edf865d7200289bf3fc39363e7451",
+      "grc_characters": 18,
+      "modern_greek": "Νοητικό / προικισμένο με νόηση.",
+      "requires_philological_review": true
+    }
+  ]
+}

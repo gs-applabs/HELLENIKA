@@ -6609,20 +6609,118 @@
       "new_el": 45,
       "words": 2132,
       "pass": 236
+    },
+    {
+      "path": "data/translation-deltas/P237.json",
+      "git_blob": "f87569a96adda5775bd390b035a9d2370f1b274f",
+      "work_id": "gcw-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "new_el": 7,
+      "words": 45,
+      "pass": 237
+    },
+    {
+      "path": "data/translation-deltas/P238.json",
+      "git_blob": "7af86be5f5452a0c04f9833671b5a6611a13fc67",
+      "work_id": "gcw-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 50,
+      "pass": 238
+    },
+    {
+      "path": "data/translation-deltas/P239.json",
+      "git_blob": "7e19a8bdca722eeddf8d04f26bd887868875e883",
+      "work_id": "fim-ac",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 47,
+      "pass": 239
+    },
+    {
+      "path": "data/translation-deltas/P240.json",
+      "git_blob": "e4201c142c41845fafec1636adae0f360dc6655a",
+      "work_id": "cxa-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "new_el": 9,
+      "words": 55,
+      "pass": 240
+    },
+    {
+      "path": "data/translation-deltas/P241.json",
+      "git_blob": "536f5ba046c42da460bc4e68915bc5f85b023036",
+      "work_id": "msu-ai",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "new_el": 6,
+      "words": 31,
+      "pass": 241
+    },
+    {
+      "path": "data/translation-deltas/P242.json",
+      "git_blob": "589f7e7f833f31f1f56108f88cc73cbd8fcda95b",
+      "work_id": "bbs-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 75,
+      "pass": 242
     }
   ],
   "effective_counts": {
-    "el": 46167,
+    "el": 46205,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
     "aristotle_total": 5754
   },
   "active_batch": {
-    "number": 11,
+    "number": 12,
     "target": 500,
-    "completed": 467,
-    "remaining_target": 33
+    "completed": 5,
+    "remaining_target": 495
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -6691,6 +6789,15 @@
       "completed_at_pass": 215,
       "completion_ref": "8.23.2",
       "work_id": "dny-aa"
+    },
+    {
+      "number": 11,
+      "target": 500,
+      "completed": 500,
+      "remaining_target": 0,
+      "completed_at_pass": 241,
+      "completion_ref": "5",
+      "work_id": "msu-ai"
     }
   ],
   "completed_works": {
@@ -6852,6 +6959,66 @@
       "base_refs": 0,
       "delta_refs": 2,
       "completed_at_pass": 235,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "gcw-ab": {
+      "title": "Ἀποσπάσματα περὶ Ῥητορικῆς καὶ Πόλεων",
+      "language": "el",
+      "total": 7,
+      "covered": 7,
+      "base_refs": 0,
+      "delta_refs": 7,
+      "completed_at_pass": 237,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "gcw-aa": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 238,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "fim-ac": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 239,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "cxa-ab": {
+      "title": "Ἀποσπάσματα περὶ Βίου Καθημερινοῦ Κωμικά",
+      "language": "el",
+      "total": 9,
+      "covered": 9,
+      "base_refs": 0,
+      "delta_refs": 9,
+      "completed_at_pass": 240,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "msu-ai": {
+      "title": "Περὶ θεῶν (Η̅)",
+      "language": "el",
+      "total": 6,
+      "covered": 6,
+      "base_refs": 0,
+      "delta_refs": 6,
+      "completed_at_pass": 241,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "bbs-aa": {
+      "title": "Ἀποσπάσματα ἀδήλου θέσεως",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 242,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
