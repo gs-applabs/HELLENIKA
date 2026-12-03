@@ -2,8 +2,8 @@
   "pass": 265,
   "canonical_total": 3587,
   "indexed_before": 3568,
-  "indexed_after": 3578,
-  "added": 10,
+  "indexed_after": 3580,
+  "added": 12,
   "source_proof_run": 47053678726,
   "source_proof_job": 144071632286,
   "delta_blob": "0380ec39531465be06336a10460299b94a272107",
@@ -17,11 +17,11 @@
     "7.84.5",
     "7.85.1",
     "7.85.2",
-    "7.85.4"
+    "7.85.4",
+    "4.46.5",
+    "4.47.1"
   ],
   "remaining_refs": [
-    "4.46.5",
-    "4.47.1",
     "4.47.3",
     "4.48.1",
     "4.48.2",
@@ -30,5 +30,15 @@
     "7.29.3",
     "7.29.5"
   ],
-  "status": "CANONICAL_BINDING_APPLIED_MATERIALIZER_RETEST_PENDING"
+  "status": "CANONICAL_BINDING_APPLIED_MATERIALIZER_RETEST_PENDING",
+  "additional_delta": {
+    "path": "data/translation-deltas/P223.json",
+    "blob": "375d15eca3d42a33ff5dfebc023b1665c725c04c",
+    "refs": [
+      "4.46.5",
+      "4.47.1"
+    ],
+    "source_url": "https://en.mouseia.org/texts/thucydides/book-4",
+    "source_hash_exact_match": true
+  }
 }
