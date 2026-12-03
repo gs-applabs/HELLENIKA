@@ -23,6 +23,43 @@ def chapter_key(ref):
         return f"{match[1]}.{int(match[2])}{match[3].upper()}"
     return None
 
+def audit_section_candidates(source, translated):
+    """Compare staged section translations with the exact pinned Greek records.
+    Never mutate the corpus or the translation index.
+    """
+    results = []
+    seen = set()
+    for path in sorted((ROOT/"data/herodotus-editorial-reviews").glob("HER-*-clio-sections-*-el.json")):
+        d = load(path)
+        require(d.get("format") == "HELLENIKA Herodotus section candidate v1", "Unexpected candidate format: "+path.name)
+        require(d.get("work_id") == WORK and d.get("language") == "el", "Wrong candidate work/language")
+        rows = d["entries"]
+        require(d.get("entry_count") == len(rows), "Candidate count mismatch: "+path.name)
+        records = []
+        for e in rows:
+            ref = str(e["ref"])
+            require(ref not in seen, "Duplicate staged candidate: "+ref)
+            seen.add(ref)
+            require(str(e["source_grc"]).strip() and str(e["modern_greek"]).strip(), "Empty candidate: "+ref)
+            row = source.get(ref)
+            if row is None:
+                records.append({"ref":ref,"status":"UNKNOWN_CANONICAL_REF"})
+                continue
+            grc = row["grc"]
+            exact = e["source_grc"] == grc
+            whitespace_match = " ".join(e["source_grc"].split()) == " ".join(grc.split())
+            status = ("ALREADY_INDEXED" if ref in translated else
+                      "EXACT_SOURCE_MATCH" if exact else
+                      "WHITESPACE_ONLY_MATCH" if whitespace_match else "SOURCE_DIFFERENCE_REVIEW_REQUIRED")
+            rec = {"ref":ref,"status":status,"label":row.get("label"),
+                   "grc_characters":len(grc),"source_grc_sha256":hashlib.sha256(grc.encode("utf-8")).hexdigest()}
+            if not exact and not whitespace_match:
+                rec["canonical_grc"] = grc
+            records.append(rec)
+        results.append({"file":str(path.relative_to(ROOT)).replace("\\","/"),"count":len(records),
+                        "statuses":dict(Counter(r["status"] for r in records)),"records":records})
+    return results
+
 def main():
     idx = load(ROOT/"data/translation-deltas/index.json")
     corpus = ROOT / BASE_NAME
@@ -79,6 +116,7 @@ def main():
         group=[r for k,v in groups.items() if k.startswith(f"{book}.") for r in v]
         by_book[str(book)]={"canonical_sections":len(group),"indexed_sections":sum(r["translated"] for r in group),"chapter_groups":sum(k.startswith(f"{book}.") for k in groups),"draft_chapters":sum(k.startswith(f"{book}.") for k in drafts)}
     report={"status":"READ_ONLY_MAPPING_NOT_TRANSLATION_CERTIFICATION","work_id":WORK,"edition_file":name,"source_corpus_sha256":idx["base_corpus_sha256"],"materializer_proof":proof,"canonical_total":len(rows),"base_translated":len(base),"delta_translated":len(indexed),"by_book":by_book,"draft_files":files,"draft_unique_refs":len(drafts),"duplicate_draft_refs":duplicates,"unmapped_draft_refs":unmapped,"unknown_canonical_refs":unknown,"mapping":mapping}
+    report["section_candidate_audits"] = audit_section_candidates(source, base | set(indexed))
     Path("P268-herodotus-canonical-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in report.items() if k!="mapping"},ensure_ascii=False,indent=2))
 if __name__=="__main__":
