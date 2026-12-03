@@ -268,8 +268,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Visibility BookEditionVisibility=>ThucydidesEditions.CountFor(SelectedWork?.Id)>0 && _detail!=null
         ?Visibility.Visible:Visibility.Collapsed;
     public IReadOnlyList<string> BookEditionLabels =>
-        new[] { "Όλες οι Ιστορίαι" }.Concat(Enumerable.Range(1,ThucydidesEditions.CountFor(SelectedWork?.Id))
-            .Select(volume=>"Ιστορίαι · "+ThucydidesEditions.VolumeName(volume))).ToArray();
+        new[] { "Όλο το έργο" }.Concat(Enumerable.Range(1,ThucydidesEditions.CountFor(SelectedWork?.Id))
+            .Select(volume=>ThucydidesEditions.VolumeName(volume))).ToArray();
     public int EditionIndex
     {
         get=>_editionIndex;

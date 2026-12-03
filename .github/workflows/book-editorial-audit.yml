@@ -16,6 +16,8 @@ on:
       - 'Hellenika.Desktop.Wpf/Editorial/thucydides-editions.json'
       - 'docs/art/thucydides-book-*-cover.webp'
       - 'docs/art/herodotus-book-*-cover.webp'
+      - 'docs/art/xenophon-anabasis-book-*-cover.webp'
+      - 'Hellenika.Desktop.Wpf/Editorial/xenophon-anabasis-editions.json'
       - 'Hellenika.Desktop.Wpf/Editorial/herodotus-editions.json'
       - 'tests/validate_editorial_artifacts.py'
       - '.github/workflows/book-editorial-audit.yml'
@@ -64,6 +66,9 @@ jobs:
           Copy-Item "docs/art/herodotus-book-*-cover.webp" "$stage/docs/art"
           $herodotusFaces = Get-ChildItem "$stage/docs/art" -Filter "herodotus-book-*-cover.webp"
           if ($herodotusFaces.Count -ne 18) { throw 'Expected nine Herodotus cover pairs in the build stage' }
+          Copy-Item "docs/art/xenophon-anabasis-book-*-cover.webp" "$stage/docs/art"
+          $anabasisFaces = Get-ChildItem "$stage/docs/art" -Filter "xenophon-anabasis-book-*-cover.webp"
+          if ($anabasisFaces.Count -ne 14) { throw 'Expected seven Anabasis cover pairs in the build stage' }
           Copy-Item LICENSE,THIRD_PARTY_NOTICES.md $stage
           Remove-Item "$stage/Hellenika.Desktop.Wpf/Data" -Recurse -Force
           python "$stage/tests/make_ci_fixture.py"

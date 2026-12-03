@@ -192,7 +192,26 @@ internal static class EditorialAudit
         if(herodotusSections!=herodotusDetail.Sections.Count)
             throw new InvalidDataException("Herodotus volume selection omitted sections.");
 
+        var anabasis=repository.Works.Single(work=>work.Id=="ezq-am");
+        var anabasisDetail=repository.ReadBook(anabasis);
+        int anabasisSections=0;
         var samples=new List<SampleResult>();
+        for(int volume=1;volume<=ThucydidesEditions.CountFor(anabasis.Id);volume++)
+        {
+            var (work,detail)=ThucydidesEditions.Create(anabasis,anabasisDetail,volume);
+            if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
+               detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException($"Incomplete Anabasis edition: {work.Id}.");
+            CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
+            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            anabasisSections+=detail.Sections.Count;
+            var sample=Sample(output,$"xenophon-anabasis-book-{volume}-grc",work,detail,Modes[0]);
+            if(sample.tocTargets.Length!=detail.Sections.Count)
+                throw new InvalidDataException($"Anabasis volume {volume} export omitted sections.");
+            samples.Add(sample);
+        }
+        if(anabasisSections!=anabasisDetail.Sections.Count)
+            throw new InvalidDataException("Anabasis volume selection omitted sections.");
         string[] herodotusVolumes=["i","ii","iii","iv","v","vi","vii","viii","ix"];
         for(int index=0;index<herodotusVolumes.Length;index++)
         {

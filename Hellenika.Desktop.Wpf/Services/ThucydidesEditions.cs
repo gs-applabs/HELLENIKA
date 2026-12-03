@@ -15,6 +15,7 @@ internal static class ThucydidesEditions
     });
     private static readonly Lazy<Dictionary<int,string[]>> Synopses=LoadSynopses("thucydides");
     private static readonly Lazy<Dictionary<int,string[]>> HerodotusSynopses=LoadSynopses("herodotus");
+    private static readonly Lazy<Dictionary<int,string[]>> AnabasisSynopses=LoadSynopses("xenophon-anabasis");
     private static readonly (string Key, string Number)[] Volumes=
     [
         ("i","Α"), ("ii","Β"), ("iii","Γ"), ("iv","Δ"),
@@ -25,12 +26,15 @@ internal static class ThucydidesEditions
     {
         "dny-aa"=>VolumeCount,
         "elu-aa"=>Volumes.Length,
+        "ezq-am"=>7,
         _=>0
     };
     private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] Artwork=Volumes
         .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt("thucydides",volume.Key))).ToArray();
     private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] HerodotusArtwork=Volumes
         .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt("herodotus",volume.Key))).ToArray();
+    private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] AnabasisArtwork=Volumes.Take(7)
+        .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt("xenophon-anabasis",volume.Key))).ToArray();
     internal static string VolumeName(int volume)=>"Βιβλίο "+Volumes[volume-1].Number+"΄";
     private static Stream Open(string name)=>typeof(ThucydidesEditions).Assembly.GetManifestResourceStream(Prefix+name)
         ??throw new InvalidDataException("Missing embedded edition resource: "+name);
@@ -48,14 +52,19 @@ internal static class ThucydidesEditions
         if (volume<1 || volume>CountFor(work.Id)) throw new ArgumentOutOfRangeException(nameof(volume));
         string prefix=volume.ToString(System.Globalization.CultureInfo.InvariantCulture)+".";
         var sections=detail.Sections.Where(section=>section.Ref.StartsWith(prefix,StringComparison.Ordinal)).ToArray();
-        bool isHerodotus=work.Id=="elu-aa";
-        var art=(isHerodotus?HerodotusArtwork:Artwork)[volume-1].Value;
+        var (artwork,synopses)=work.Id switch
+        {
+            "elu-aa"=>(HerodotusArtwork,HerodotusSynopses),
+            "ezq-am"=>(AnabasisArtwork,AnabasisSynopses),
+            _=>(Artwork,Synopses)
+        };
+        var art=artwork[volume-1].Value;
         return (new WorkRecord {
             Id=work.Id+"-"+volume,Title=work.Title+" · "+VolumeName(volume),
             AuthorId=work.AuthorId,AuthorName=work.AuthorName,Genre=work.Genre,Bundle=work.Bundle,
             SeriesSeal=work.SeriesSeal,FrontArtwork=art.Front,BackArtwork=art.Back
         },new BookDetail {
-            Sections=sections,BackcoverParagraphs=(isHerodotus?HerodotusSynopses:Synopses).Value[volume],
+            Sections=sections,BackcoverParagraphs=synopses.Value[volume],
             EditorialNote=detail.EditorialNote,Sources=detail.Sources
         });
     }

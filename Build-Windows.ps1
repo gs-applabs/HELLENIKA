@@ -29,7 +29,7 @@ try {
   New-Item -ItemType Directory -Path "$stage/data" -Force | Out-Null
   Copy-Item "$root/data/translation-deltas" "$stage/data" -Recurse
   $artStage=New-Item -ItemType Directory -Path "$stage/docs/art" -Force
-  foreach ($series in @(@{Name='thucydides'; Faces=16},@{Name='herodotus'; Faces=18})) {
+  foreach ($series in @(@{Name='thucydides'; Faces=16},@{Name='herodotus'; Faces=18},@{Name='xenophon-anabasis'; Faces=14})) {
     $faces=@(Get-ChildItem "$root/docs/art" -Filter "$($series.Name)-book-*-cover.webp" -File)
     if ($faces.Count -ne $series.Faces) { throw "Missing $($series.Name) volume artwork" }
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName

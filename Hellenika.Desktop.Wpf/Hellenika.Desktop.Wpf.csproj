@@ -27,12 +27,13 @@
       <WithCulture>false</WithCulture>
     </EmbeddedResource>
     <!-- Editable Git-native backcover supplements, embedded for offline reading and exports. -->
-    <EmbeddedResource Include="..\docs\art\thucydides-book-*-cover.webp;..\docs\art\herodotus-book-*-cover.webp">
+    <EmbeddedResource Include="..\docs\art\thucydides-book-*-cover.webp;..\docs\art\herodotus-book-*-cover.webp;..\docs\art\xenophon-anabasis-book-*-cover.webp">
       <LogicalName>Hellenika.Editions.%(Filename)%(Extension)</LogicalName>
       <WithCulture>false</WithCulture>
     </EmbeddedResource>
     <EmbeddedResource Include="Editorial\thucydides-editions.json" LogicalName="Hellenika.Editions.thucydides.json" />
     <EmbeddedResource Include="Editorial\herodotus-editions.json" LogicalName="Hellenika.Editions.herodotus.json" />
+    <EmbeddedResource Include="Editorial\xenophon-anabasis-editions.json" LogicalName="Hellenika.Editions.xenophon-anabasis.json" />
     <EmbeddedResource Include="Editorial\backcovers-E*.json">
       <LogicalName>Hellenika.Editorial.%(Filename)%(Extension)</LogicalName>
       <WithCulture>false</WithCulture>
