@@ -1,0 +1,255 @@
+{
+  "pass": "SHORT-008-B",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_DRAFT_NOT_RUNTIME_APPLIED",
+  "note": "Four additional catalogue records; damaged text and lexical uncertainties are retained. The overlap dxo-aa/dxo-ab is not independent new translation. The revised ἀκρατισώμεθα reading requires harmonization.",
+  "works": [
+    {
+      "work_id": "hwq-ab",
+      "bundle": "eulogikon-hwq-ab",
+      "title": "Ἀποσπάσματα περὶ Σικελίας",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-hwq-ab-source.json",
+      "source_blob_sha": "9b74f483f7eaaad792663d61de78a9c3fa7cc323",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "691",
+          "grc": "γαίῃ δ’ ἐν Σικελῶν Τρινακρίδι χεῦμα λέλειπται αἰνότατον, λίμνη καίπερ ἐοῦς’ ὀλίγη, ἐχθρὸν ἀεὶ νήκτῃσιν, ὃ πρὶν ποσὶ παῦρα τινάξαι ῥηϊδίως ξηρὴν ἤλασεν ἐς ψάμαθον.",
+          "source_grc_sha256": "97c5747e381686e30ca3a377de923bd6c66193ba3fe791c710ce31f54ee67af9",
+          "modern_greek": "Στη γη των Σικελών, στην Τρινακρία, έχει απομείνει ένα φοβερότατο υδάτινο ρεύμα, μια λίμνη, μικρή έστω, πάντοτε εχθρική στους κολυμβητές, που, προτού προλάβει κανείς να κινήσει λίγο τα πόδια του, τον σπρώχνει εύκολα στη στεγνή άμμο.",
+          "editorial_note": "Χεῦμα: ρεύμα ή υδάτινη μάζα. Το υποκείμενο του τινάξαι και το αντικείμενο του ἤλασεν συνάγονται από τα συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "693.(t)",
+          "grc": "Dubium ... φυλάττων ἅτερον κέστρον",
+          "source_grc_sha256": "be3566cfde5e0aad5d413a74a2899dbbde0a382eb74d0a1859608ca49702f5ff",
+          "modern_greek": "[…] φυλάγοντας το άλλο κέστρο.",
+          "editorial_note": "Dubium: αμφίβολη απόδοση πατρότητας, όχι μέρος του αρχαίου κειμένου. Κέστρον: αιχμηρό εργαλείο ή βλήμα· η ειδική σημασία παραμένει αβέβαιη.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dxo-aa",
+      "bundle": "eulogikon-dxo-aa",
+      "title": "Ἀποσπάσματα περὶ Ἀθηναίων Γυναικῶν",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-dxo-aa-source.json",
+      "source_blob_sha": "957eec38063b237b9a1c2f62348f0571ef37ebf7",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "κιθαρῳδὸν ἐξηγείρατ’ Ἀράβιον",
+          "source_grc_sha256": "0e34a398c8f6e1c5c7eadc5ad9aa1a72b7edb9c79358f816b125b8475cf3a429",
+          "modern_greek": "Ξεσήκωσε Άραβα κιθαρωδό…",
+          "editorial_note": "Παράλληλο χωρίο dxo-ab· διατηρείται η ίδια απόδοση προσωρινά.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "χορόν.",
+          "source_grc_sha256": "c80d5012e9e45a89451c2f74e93fe2ff15c722765f786cea0f8e5b62b094fa12",
+          "modern_greek": "χορό.",
+          "editorial_note": "Απομονωμένη αιτιατική.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2",
+          "grc": "βαρύσταθμον",
+          "source_grc_sha256": "d83e1951ccfaf501212b4b30357005110735235a77535d70b39e5ae2a0e53362",
+          "modern_greek": "Με μεγάλο βάρος.",
+          "editorial_note": "βαρύσταθμος: βαρύς στη ζύγιση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3",
+          "grc": "βαυβήσομεν",
+          "source_grc_sha256": "c8797c2ed6fc44fcd60c72a771a918c8190b65c89b4c7a608b12e78db6fd3a55",
+          "modern_greek": "Θα κοιμίσουμε [ή: θα νανουρίσουμε].",
+          "editorial_note": "βαυβάω/βαυβέω: πιθανή σημασία νανουρίσματος· χρειάζεται λεξικογραφική διασταύρωση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4",
+          "grc": "ἐλᾶν",
+          "source_grc_sha256": "2042b01de4fd6cce569c7bc4093760040153e5bb3b44ecf2ab272f8a5ec1d71e",
+          "modern_greek": "Να οδηγεί / να προελαύνει.",
+          "editorial_note": "ἐλᾶν: απαρέμφατο, χωρίς αντικείμενο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5.1",
+          "grc": "γυναῖκ’ Ἀθηναίαν καλήν",
+          "source_grc_sha256": "94dce6f38d968a40609020d09220abe07fb6201b45f54671ca1ff585d50682ec",
+          "modern_greek": "Μια όμορφη Αθηναία γυναίκα",
+          "editorial_note": "Συνεχίζεται στον επόμενο στίχο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 5.2",
+          "grc": "τε κἀγαθήν",
+          "source_grc_sha256": "bdeaee8fca851d88b2ad1cf1b7706400694262f02b318bddd067fbac44063b39",
+          "modern_greek": "και καλή.",
+          "editorial_note": "Καλός κἀγαθός: αξιολογικό ιδίωμα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 6",
+          "grc": "Κυδωνίοις μήλοισιν εἰς τὰ τιτθία",
+          "source_grc_sha256": "2ef566bbccb4d4d39bb6bb681c1647276750064b6195aaa0065f29b787a3cdfe",
+          "modern_greek": "Με κυδώνια ως προς τα στήθη.",
+          "editorial_note": "Ελλιπής παρομοίωση, χωρίς συμπλήρωση ρήματος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 7",
+          "grc": "ἀναπεῖσαι",
+          "source_grc_sha256": "4c6abad38ba80bc1d69ee56839f17825ff32ca17ec832921d2a186d2f0f8c25f",
+          "modern_greek": "Να μεταπείσει.",
+          "editorial_note": "ἀναπείθω: πείθω, παρακινώ.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 8",
+          "grc": "[spk_β]οὐκοῦν ἀκρατισώμεθ’ αὐτοῦ. Β. μηδαμῶς· Ἰσθμοῖ γὰρ ἀριστήσομεν.",
+          "source_grc_sha256": "a752b0660b2b72f48e3bdc29513a5cf4ea24bf7871ea9942282614768ca1ee71",
+          "modern_greek": "— Λοιπόν, να πάρουμε εδώ το πρωινό μας; Β: Καθόλου· γιατί θα γευματίσουμε στον Ισθμό.",
+          "editorial_note": "ἀκρατίζομαι: παίρνω πρωινό με άκρατο οίνο· αὐτοῦ ως τοπικό επίρρημα. Αναθεώρηση της προσωρινής απόδοσης dxo-ab, απαιτείται εναρμόνιση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 10",
+          "grc": "λέκιθος",
+          "source_grc_sha256": "6ad02fe0148b2c7359fe15cc53815951fd4d6bfbb969fe90487f112b143bfda2",
+          "modern_greek": "Λέκιθος [κρόκος αυγού ή πολτός οσπρίων].",
+          "editorial_note": "Η ακριβής σημασία εξαρτάται από τα συμφραζόμενα.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dac-ad",
+      "bundle": "eulogikon-dac-ad",
+      "title": "Ἀποσπάσματα περὶ Ἐρατοσθένους",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-dac-ad-source.json",
+      "source_blob_sha": "a20ad5da3f83cec578bab83ee4356a72e1033eb4",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 68.1",
+          "grc": "καὶ Ἐρατος[θένης δέ φη‐ σι κτλ...[ln_20]‵—′Κράτητα μ[έντοι τὸν κωμικὸν",
+          "source_grc_sha256": "d14359082d75ac4e4a8d4baaea01fa8cb5d1f3094689749a2851598fbf4759ff",
+          "modern_greek": "Και ο Ερατοσθένης λέει κ.λπ. […] Ωστόσο τον Κράτητα, τον κωμικό",
+          "editorial_note": "Εκδοτικά συμπληρωμένο και φθαρμένο χωρίο. Το κτλ. διατηρείται ως συντομογραφία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 68.2",
+          "grc": "ποιη[τὴν γεγραφότα τὸν [ τον ἐν τῆι ἀ[ρχῆι τῆς ἀντεπιρρήσεως[[ln_25]πλειον[ δε καὶ μ[[ln_26]— — — —",
+          "source_grc_sha256": "0d71b345133fb2967ac5b879342e1f51ce77b7101211efe0593f31df9ce4a66f",
+          "modern_greek": "ποιητή, που είχε γράψει […] στην αρχή της αντίκρουσης […]",
+          "editorial_note": "Τα αποσπασματικά γράμματα δεν αποκαθίστανται αυθαίρετα.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "eem-ab",
+      "bundle": "eulogikon-eem-ab",
+      "title": "Ἀποσπάσματα περὶ Συμποσίων καὶ Εὐωχίας",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-eem-ab-source.json",
+      "source_blob_sha": "29251ecf8503220fa2839d0923b6293639aaadbd",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Κύαθον λάβοιμι",
+          "source_grc_sha256": "2515b3ca6063462dde68241eab2b34c054ae51cb96e833b3bce283d87a5849e8",
+          "modern_greek": "Μακάρι να έπαιρνα έναν κύαθο",
+          "editorial_note": "Κύαθος: μικρό αγγείο άντλησης ή μέτρο υγρών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τοῖς ὑπωπίοις.",
+          "source_grc_sha256": "b93bcff592a800ebfcb42995381fc61ec0a07340914ea569caa457fd7755741b",
+          "modern_greek": "για τα μαυρισμένα μάτια.",
+          "editorial_note": "ὑπώπια: μώλωπες κάτω από τα μάτια· αβέβαιη σχέση με το προηγούμενο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.1",
+          "grc": "Πρώτιστα δὲ τῶν μυρρινῶν ἐπὶ τὴν",
+          "source_grc_sha256": "5727b1b2ed3d810bd381a280aa8b8a1223591c4af15b1519e8c91218106770a2",
+          "modern_greek": "Πρώτα πρώτα θέλω από τις μυρτιές πάνω στο",
+          "editorial_note": "Συνεχίζεται στην επόμενη ενότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.2",
+          "grc": "τράπεζαν βούλομαι, ἃς διαμασῶμ’ ὅταν",
+          "source_grc_sha256": "f4e4a57f3fef934e71e760a099b4d31a1e8ce25efcbb82c962b6a168e81a6c01",
+          "modern_greek": "τραπέζι, για να τις μασώ όταν",
+          "editorial_note": "Η αντωνυμία αναφέρεται στις μυρτιές.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.3",
+          "grc": "τι βουλεύειν δέῃ, τὰς",
+          "source_grc_sha256": "f9ce471b0d51b48b0bc7fb797ada448c3144332a1355203a9bafd80022b41a17",
+          "modern_greek": "χρειάζεται να σκεφτώ κάτι, και τις",
+          "editorial_note": "Διατηρείται η εκκρεμής σύνταξη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 1.4",
+          "grc": "φιβάλεως δὲ πάνυ καλὰς",
+          "source_grc_sha256": "12c91e3060bcbee405b933d655a980e165dde90da2c9814a4d8852db74a6d78f",
+          "modern_greek": "του Φιβάλεως [;], πολύ όμορφες",
+          "editorial_note": "φιβάλεως: αβέβαιος τύπος· η απόδοση ως όνομα είναι προσωρινή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 1.5",
+          "grc": "στεφανωτρίδας.",
+          "source_grc_sha256": "7495e6299cfd554e5a55163e330a47e0c74a08cc73ac70a7099e9cc858134d71",
+          "modern_greek": "που πλέκουν στεφάνια.",
+          "editorial_note": "Στεφανωτρίδες: γυναίκες που πλέκουν στεφάνια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 2",
+          "grc": "Καὶ λεπαστά μ’ ἁδύοινος εὐφρανεῖ δι’ ἡμέρας.",
+          "source_grc_sha256": "3e408e353e30d6e09cf3ad42f9aa7a8195d6feb35c9ad42ccc9000d8ce333a89",
+          "modern_greek": "Και μια πλατιά κούπα με γλυκό κρασί θα με ευφραίνει όλη την ημέρα.",
+          "editorial_note": "Λεπαστά: δωρικός τύπος ονομασίας αγγείου πόσης.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
