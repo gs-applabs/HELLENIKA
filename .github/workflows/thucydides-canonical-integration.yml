@@ -90,7 +90,7 @@ jobs:
           $pass=$index.deltas[-1].pass
           $n=($index.deltas | Measure-Object -Property new_el -Sum).Sum
           $target=Join-Path $env:TEMP ('Hellenika-real-'+[Guid]::NewGuid().ToString('N'))
-          $setup=Join-Path $pwd 'dist/HELLENIKA-1.1.1-BETA-Setup.exe'
+          $setup=Join-Path $pwd 'dist/HELLENIKA-1.1.2-BETA-Setup.exe'
           $p=Start-Process $setup -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw 'Real installer failed' }
           try {
@@ -115,8 +115,8 @@ jobs:
         with:
           name: HELLENIKA-BETA-real-offline-installer
           path: |
-            dist/HELLENIKA-1.1.1-BETA-Setup.exe
-            dist/HELLENIKA-1.1.1-BETA-Setup.exe.sha256
+            dist/HELLENIKA-1.1.2-BETA-Setup.exe
+            dist/HELLENIKA-1.1.2-BETA-Setup.exe.sha256
             dist/translation-runtime-receipt.txt
           if-no-files-found: error
           retention-days: 7

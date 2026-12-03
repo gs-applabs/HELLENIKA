@@ -4,15 +4,15 @@
 #ifndef OutputFolder
   #define OutputFolder "..\dist"
 #endif
-#define AppVersion "1.1.1-beta"
+#define AppVersion "1.1.2-beta"
 #ifdef Fixture
   #define ProductName "HELLENIKA CI FIXTURE - DO NOT DISTRIBUTE"
   #define ProductID "HELLENIKA-CI-TEST"
   #define FileName "HELLENIKA-CI-Setup"
 #else
-  #define ProductName "HELLENIKA 1.1.1 BETA"
+  #define ProductName "HELLENIKA 1.1.2 BETA"
   #define ProductID "HELLENIKA"
-  #define FileName "HELLENIKA-1.1.1-BETA-Setup"
+  #define FileName "HELLENIKA-1.1.2-BETA-Setup"
 #endif
 [Setup]
 AppId={#ProductID}

@@ -54,7 +54,7 @@ try {
   if(!$InnoSetup){throw 'Inno Setup 6.3+ required (ISCC.exe).'}
   & $InnoSetup /DPayloadDir="$stage/publish" /O"$dist" "$root/installer/HELLENIKA.iss"
   CheckExit 'Setup.exe compilation failed'
-  $setup=Join-Path $dist 'HELLENIKA-1.1.1-BETA-Setup.exe'
+  $setup=Join-Path $dist 'HELLENIKA-1.1.2-BETA-Setup.exe'
   if(!(Test-Path $setup)){throw 'Installer missing'}
   foreach($file in @($setup)) {
     (Get-FileHash $file -Algorithm SHA256).Hash.ToLowerInvariant() | Set-Content "$file.sha256" -Encoding ascii

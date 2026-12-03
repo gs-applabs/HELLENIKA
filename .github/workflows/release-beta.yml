@@ -1,8 +1,8 @@
-name: Hellenika 1.1.1 BETA release
+name: Hellenika 1.1.2 BETA release
 on:
   push:
     branches: [main]
-    paths: ['docs/RELEASE-1.1.1-BETA.md']
+    paths: ['docs/RELEASE-1.1.2-BETA.md']
   workflow_dispatch:
     inputs:
       build_full:
@@ -31,8 +31,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if ! gh release view v1.1.1-beta --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create v1.1.1-beta --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HELLENIKA 1.1.1 BETA" --draft --prerelease --notes-file docs/RELEASE-1.1.1-BETA.md
+          if ! gh release view v1.1.2-beta --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create v1.1.2-beta --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HELLENIKA 1.1.2 BETA" --draft --prerelease --notes-file docs/RELEASE-1.1.2-BETA.md
           fi
   full:
     if: github.event_name == 'push' || inputs.build_full
@@ -63,7 +63,7 @@ jobs:
         shell: pwsh
         run: |
           $target=Join-Path $env:TEMP ('Hellenika-production-'+[Guid]::NewGuid().ToString('N'))
-          $p=Start-Process (Join-Path $pwd 'dist/HELLENIKA-1.1.1-BETA-Setup.exe') -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
+          $p=Start-Process (Join-Path $pwd 'dist/HELLENIKA-1.1.2-BETA-Setup.exe') -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw 'Production install failed' }
           if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne '77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716') { throw 'Installed corpus mismatch' }
           foreach ($arg in @('--verify-production','--smoke-ui','--smoke-reader')) {
@@ -77,12 +77,12 @@ jobs:
         env:
           PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
         run: |
-          $draft = gh release view v1.1.1-beta --repo $env:GITHUB_REPOSITORY --json isDraft --jq .isDraft
+          $draft = gh release view v1.1.2-beta --repo $env:GITHUB_REPOSITORY --json isDraft --jq .isDraft
           if ($LASTEXITCODE -ne 0) { throw 'Release not found' }
           if ($draft -ne 'true' -and $env:PUBLISH -ne 'true') { throw 'The release is already public. Tick "publish" to replace its files.' }
-          gh release upload v1.1.1-beta dist/HELLENIKA-1.1.1-BETA-Setup.exe dist/HELLENIKA-1.1.1-BETA-Setup.exe.sha256 --repo $env:GITHUB_REPOSITORY --clobber
+          gh release upload v1.1.2-beta dist/HELLENIKA-1.1.2-BETA-Setup.exe dist/HELLENIKA-1.1.2-BETA-Setup.exe.sha256 --repo $env:GITHUB_REPOSITORY --clobber
           if ($LASTEXITCODE -ne 0) { throw 'Release upload failed' }
           if ($env:PUBLISH -eq 'true') {
-            gh release edit v1.1.1-beta --repo $env:GITHUB_REPOSITORY --draft=false --prerelease=true
+            gh release edit v1.1.2-beta --repo $env:GITHUB_REPOSITORY --draft=false --prerelease=true
             if ($LASTEXITCODE -ne 0) { throw 'Release publication failed' }
           }
