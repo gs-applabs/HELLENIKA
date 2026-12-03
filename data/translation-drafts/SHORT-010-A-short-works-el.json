@@ -1,0 +1,430 @@
+{
+  "pass": "SHORT-010-A",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_NOT_RUNTIME_APPLIED",
+  "note": "Five records internally reviewed; two pairs of parallel catalogue records retained without independent textual count. No independent certification or runtime integration.",
+  "works": [
+    {
+      "work_id": "jzq-ab",
+      "bundle": "eulogikon-jzq-ab",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-jzq-ab-source.json",
+      "source_blob_sha": "dda31e27d809af01870fcf0aaa757dda4eb5df38",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "[spk_β]Τούτῳ προέπιεν ὁ βασιλεὺς κώμην",
+          "source_grc_sha256": "fea078f1331e580ae5e5d52548cc6c05e5882327ec1fbf80726e2172f1068f44",
+          "modern_greek": "[Β:] Σ' αυτόν ο βασιλιάς πρόσφερε, πίνοντας στην υγειά του, ένα χωριό",
+          "editorial_note": "Το προπίνω έχει εδώ κωμική χρήση: δωρεά κατά την πρόποση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τινά. Β. καινόν",
+          "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
+          "modern_greek": "κάποιο. Β: Καινούριο",
+          "editorial_note": "Συνεχίζεται η ερώτηση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "τι τοῦτο γέγονε νῦν",
+          "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
+          "modern_greek": "είδος είναι αυτό τώρα",
+          "editorial_note": "Συνδέεται με το ποτήριον.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "grc": "ποτήριον; Σ. κώμη μὲν οὖν τίς ἐστι",
+          "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
+          "modern_greek": "ποτηριού; Σ: Μα πρόκειται για ένα χωριό",
+          "editorial_note": "Λογοπαίγνιο πρόποσης και δωρεάς.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "grc": "περὶ τὴν Θουρίαν. Β. εἰς τὰς ῥοδιακὰς ὅλος ἀπηνέχθην ἐγώ[ln_5]καὶ τοὺς ἐφήβους, Σωσία, τοὺς δυσχερεῖς.",
+          "source_grc_sha256": "3c5e2cef8c03a90909651ab37df69d04553f0a0f0c4f041a3be561ba89f7bcda",
+          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου πήγε ολόκληρος στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
+          "editorial_note": "Τα ῥοδιακά είναι ουσιαστικοποιημένο επίθετο· η συμπλήρωση ποτήρια είναι πιθανή, όχι βέβαιη.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "jzq-aa",
+      "bundle": "eulogikon-jzq-aa",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-jzq-aa-source.json",
+      "source_blob_sha": "e7fe6eb9123c2199b7431043ef1a337aec3d0731",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "[spk_σ]Σ. τούτῳ προέπιεν ὁ βασιλεὺς κώμην",
+          "source_grc_sha256": "3eb9e36fc076dd175e706b8c87315925a4c6afdd7b21dc57a321b31298789d9c",
+          "modern_greek": "Σ: Σ' αυτόν ο βασιλιάς πρόσφερε, πίνοντας στην υγειά του, ένα χωριό",
+          "editorial_note": "Παράλληλη καταχώριση jzq-ab με διαφορετική ένδειξη ομιλητή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τινά. Β. καινόν",
+          "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
+          "modern_greek": "κάποιο. Β: Καινούριο",
+          "editorial_note": "Διατηρείται η συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "τι τοῦτο γέγονε νῦν",
+          "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
+          "modern_greek": "είδος είναι αυτό τώρα",
+          "editorial_note": "Συνδέεται με το ποτήριον.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "grc": "ποτήριον; Σ. κώμη μὲν οὖν τίς ἐστι",
+          "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
+          "modern_greek": "ποτηριού; Σ: Μα πρόκειται για ένα χωριό",
+          "editorial_note": "Διατηρείται το λογοπαίγνιο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "grc": "περὶ τὴν Θουρίαν. Β. εἰς τὰς Ῥοδιακὰς ὅλος ἀπηνέχθην ἐγὼ[ln_5]καὶ τοὺς ἐφήβους, Σωσία, τοὺς δυσχερεῖς.",
+          "source_grc_sha256": "d429673095f3338d6ff0a98d7f6456271907e8af51144a0075ae9478e580ef70",
+          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου πήγε ολόκληρος στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
+          "editorial_note": "Η συμπλήρωση του ουσιαστικού παραμένει ερμηνευτική.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "gcw-ab",
+      "bundle": "eulogikon-gcw-ab",
+      "title": "Ἀποσπάσματα περὶ Ῥητορικῆς καὶ Πόλεων",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-gcw-ab-source.json",
+      "source_blob_sha": "ff0f2f72f3741110f6cbe9ec40616e027ef06bbd",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Εἰς τὸ μεταπεῖσαι ῥᾳδίως ἃ βούλεται",
+          "source_grc_sha256": "027677e533ac1c016ad2321c320912c8674d45c15ebc65ac856dc9504ee41c91",
+          "modern_greek": "Για να πείθει εύκολα για όσα θέλει,",
+          "editorial_note": "Το υποκείμενο κλίνη ακολουθεί.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "πιθανοὺς ἔχειν εἴωθεν ἡ κλίνη λόγους.",
+          "source_grc_sha256": "ce534492f4faa2055bf42851c2977fabe5f18e53edbbdd679d1506ca479c1441",
+          "modern_greek": "το κρεβάτι συνηθίζει να έχει πειστικά επιχειρήματα.",
+          "editorial_note": "Προσωποποίηση της κλίνης.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.1",
+          "grc": "Οὐκ ἔστιν ὦ μάταιε σὺν ῥᾳθυμίᾳ τὰ τῶν",
+          "source_grc_sha256": "017507d3495182c319cbbf20815af9c70a32553ba439b931bc832afd2cd575ad",
+          "modern_greek": "Δεν γίνεται, ανόητε, με την αργία, τα αγαθά εκείνων που",
+          "editorial_note": "Το αντικείμενο εννοείται από την κτητική γενική.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.2",
+          "grc": "πονούντων μὴ πονήσαντας λαβεῖν.",
+          "source_grc_sha256": "71f6af4ba32b816df55a04750c4b7ae5ae572ef8ee49e1c10820ba6535ff2222",
+          "modern_greek": "κοπιάζουν να τα πάρουν όσοι δεν κοπίασαν.",
+          "editorial_note": "Αντίθεση εργαζομένων και αργών.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "5",
+          "label": "book 2",
+          "grc": "Ὁ Πειραιεὺς κάρυον μέγ’ ἐστὶ καὶ κενόν.",
+          "source_grc_sha256": "0fd8900935dcb57bf7f1e78a04599f43a19002c099e0f0aff54b6a314472cce5",
+          "modern_greek": "Ο Πειραιάς είναι μεγάλο κι άδειο καρύδι.",
+          "editorial_note": "Διατηρείται η κωμική μεταφορά.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "6",
+          "label": "book 3.1",
+          "grc": "Χρηστῶν",
+          "source_grc_sha256": "b555ac641f8407ac190ae358b92e3fbdbcd35c69de49b9e2b91b9f02573ea711",
+          "modern_greek": "Αξιόλογων",
+          "editorial_note": "Γενική που προσδιορίζει τους Έλληνες.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "7",
+          "label": "book 3.2",
+          "grc": "σφόδρ’ ἔσθ’ ἡ Χαλκὶς Ἑλλήνων πόλις.",
+          "source_grc_sha256": "948a49a6616bfabac0d13d81da21d8b27ba3548e7d319d84a82d396b13923c7a",
+          "modern_greek": "Ελλήνων είναι κατεξοχήν πόλη η Χαλκίδα.",
+          "editorial_note": "σφόδρα: έντονη έμφαση.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "gcw-aa",
+      "bundle": "eulogikon-gcw-aa",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-gcw-aa-source.json",
+      "source_blob_sha": "83e108b25c883041789d692d3b77529a246b9bb5",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "εἰς τὸ μεταπεῖσαι ῥᾳδίως ἃ βούλεται",
+          "source_grc_sha256": "0a5a37b40222a1e8f037290c39dc544cbb81cbb28139b4844c966c64ed3882c8",
+          "modern_greek": "Για να πείθει εύκολα για όσα θέλει,",
+          "editorial_note": "Παράλληλο gcw-ab.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "πιθανοὺς ἔχειν εἴωθεν ἡ κλίνη λόγους.",
+          "source_grc_sha256": "ce534492f4faa2055bf42851c2977fabe5f18e53edbbdd679d1506ca479c1441",
+          "modern_greek": "το κρεβάτι συνηθίζει να έχει πειστικά επιχειρήματα.",
+          "editorial_note": "Ίδια μεταφορά.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 2",
+          "grc": "ὁ Πειραιεὺς κάρυον μέγ’ ἐστὶ καὶ κενόν.",
+          "source_grc_sha256": "5238bcc4ee69467bf17770d40cad34e162ddd00710a127b70116009240c2413b",
+          "modern_greek": "Ο Πειραιάς είναι μεγάλο κι άδειο καρύδι.",
+          "editorial_note": "Διατηρείται η εικόνα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "4",
+          "label": "book 3.1",
+          "grc": "χρηστῶν",
+          "source_grc_sha256": "71ce2527a1f0500e91bb9b99c7d1c48412cf8f78f58ef5bf759121bbc4f85397",
+          "modern_greek": "Αξιόλογων",
+          "editorial_note": "Γενική προσδιοριστική.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "5",
+          "label": "book 3.2",
+          "grc": "σφόδρ’ ἔσθ’ ἡ Χαλκὶς Ἑλλήνων πόλις.",
+          "source_grc_sha256": "948a49a6616bfabac0d13d81da21d8b27ba3548e7d319d84a82d396b13923c7a",
+          "modern_greek": "Ελλήνων είναι κατεξοχήν πόλη η Χαλκίδα.",
+          "editorial_note": "Διατηρείται η έμφαση.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "6",
+          "label": "book 4.1",
+          "grc": "οὐκ ἔστιν, ὦ μάταιε, σὺν ῥᾳθυμίᾳ τὰ τῶν",
+          "source_grc_sha256": "6de58f069b19d20dc4dc1c4598eff9a658cac14125793f3e577efb5838e2cc0e",
+          "modern_greek": "Δεν γίνεται, ανόητε, με την αργία, τα αγαθά εκείνων που",
+          "editorial_note": "Συνέχεια στην επόμενη ενότητα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "7",
+          "label": "book 4.2",
+          "grc": "πονούντων μὴ πονήσαντας λαβεῖν.",
+          "source_grc_sha256": "71f6af4ba32b816df55a04750c4b7ae5ae572ef8ee49e1c10820ba6535ff2222",
+          "modern_greek": "κοπιάζουν να τα πάρουν όσοι δεν κοπίασαν.",
+          "editorial_note": "Διατηρείται η αντίθεση.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "8",
+          "label": "book 5",
+          "grc": "πολιτογραφεῖν",
+          "source_grc_sha256": "a22e62b8423fef5f85a7b0df012527d6d51ea42cadae34e98b600fa3f92b89a4",
+          "modern_greek": "Να εγγράφει κάποιον ως πολίτη.",
+          "editorial_note": "πολιτογραφεῖν: παραχώρηση ή καταχώριση ιδιότητας πολίτη.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "fbe-ac",
+      "bundle": "eulogikon-fbe-ac",
+      "title": "Ἀποσπάσματα περὶ Ἁρμονίας",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fbe-ac-source.json",
+      "source_blob_sha": "db829156b7d5cc83fabfdb0257417e97562be5b9",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "120b1",
+          "grc": "SCHOL. N HESIOD. THEOG. 937 p. 117, 7 Di Gregorio: ‘Ἁρμονίην‘] τὴν κόλλησιν τῶν σωμάτων. Ἔφορος ἐν ὧι τὴν Ἁρμονίαν Διὸς καὶ Ἠλέκτρας φησί ...",
+          "source_grc_sha256": "d502399c69addb64f37b19c9fae4ba394d41539b567d742551bc8399d596aea5",
+          "modern_greek": "[Σχόλιο Ν στη Θεογονία του Ησιόδου, 937:] «Ἁρμονίην»: την ένωση των σωμάτων. Ο Έφορος, στο έργο όπου λέει ότι η Αρμονία είναι [κόρη] του Δία και της Ηλέκτρας…",
+          "editorial_note": "Διατηρείται το λήμμα· η συγγένεια συμπληρώνεται από το επόμενο παράλληλο χωρίο, με αγκύλες.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "120b2",
+          "grc": "SCHOL. X ebd. p. 117, 10: ‘Ἁρμονία‘ δὲ ἡ κόλλησις τῶν σωμάτων.",
+          "source_grc_sha256": "1875efffc33902e1df0c9ac8bb390409bcd262d94e3dea4ba15026d0ee0f4747",
+          "modern_greek": "[Σχόλιο Χ, στο ίδιο χωρίο:] «Ἁρμονία»: η ένωση των σωμάτων.",
+          "editorial_note": "κόλλησις: συνένωση.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "120b2",
+          "grc": "Ἔφορος δὲ τὴν Ἁρμονίαν Ἠλέκτρας καὶ Διός φησιν.",
+          "source_grc_sha256": "35deef6f454e8615685173f295ec937367a34726795f7f4a65855013a5b31a05",
+          "modern_greek": "Ο Έφορος λέει ότι η Αρμονία είναι [κόρη] της Ηλέκτρας και του Δία.",
+          "editorial_note": "Η γενική δηλώνει καταγωγή· το εννοούμενο κόρη σημειώνεται.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "coo-ab",
+      "bundle": "eulogikon-coo-ab",
+      "title": "Ἀποσπάσματα περὶ Ὁμηρικῆς Ἑρμηνείας",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-coo-ab-source.json",
+      "source_blob_sha": "4f10607d5e40e10ba6ef41346c41492570adbc1b",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "PORPHYR. Quaest. hom. I 137, 14 Schrader Νέσσος δὲ ὁ Χῖος καὶ τὸ α [in I 378 ‘τίω δέ μιν ἐν καρὸς αἴσηι] μηκύνει οὐδὲν φροντίσας τοῦ μέτρου.",
+          "source_grc_sha256": "77450bf3a96720b0ebdef06d636c6a93cc49e51ff0e8ae39780911c1d7d14162",
+          "modern_greek": "[Πορφύριος, Ομηρικά ζητήματα, I 137,14:] Ο Νέσσος ο Χίος μακραίνει ακόμη και το α [στο Ι 378: «τίω δέ μιν ἐν καρὸς αἴσηι»], χωρίς να νοιάζεται καθόλου για το μέτρο.",
+          "editorial_note": "Το α είναι αντικείμενο προσωδιακής παρατήρησης· διατηρείται το ομηρικό παράθεμα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "grc": "PROCL. in Hes. Opp. 84 Νέσσος δὲ ὁ Χῖος 〈διάκτορον λέγει〉 ἀπὸ τοῦ διάγειν τὰς τῶν τελευτώντων ψυχάς.",
+          "source_grc_sha256": "09037a5ff2402ee1093ef2f9c31c1b46b7104e8f5bbb9d450942cc09f8715ecb",
+          "modern_greek": "[Πρόκλος, σχόλιο στα Έργα του Ησιόδου 84:] Ο Νέσσος ο Χίος [ερμηνεύει το «διάκτορον»] από το ότι οδηγεί τις ψυχές των νεκρών.",
+          "editorial_note": "Διατηρείται η εκδοτική συμπλήρωση και η ετυμολογική σύνδεση διάκτορος/διάγειν.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "fim-ac",
+      "bundle": "eulogikon-fim-ac",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fim-ac-source.json",
+      "source_blob_sha": "aa03e7a6f0805eb9c101d98c9a81640fe7a97a61",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 9.1",
+          "grc": "τῶν",
+          "source_grc_sha256": "4d05638efe7d2ad22181198954b48d847bdc4c68f0645d983a080183edc464c2",
+          "modern_greek": "των…",
+          "editorial_note": "Αποσπασματική γενική χωρίς ασφαλή σύνδεση.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 9.2",
+          "grc": "τις δὲ μεθ’ Ὅμηρον τὸ μὲν μῆλον δωρίσας εἰς μᾶλον τὴν δὲ ὄψιν εἰς εἶδος μεταλαβὼν καὶ μεταθεὶς τὰς λέξεις, Ἀλκαῖος δὲ ἦν ἐκεῖνος ὁ κωμικός, εἰδομαλίδην ἔφη",
+          "source_grc_sha256": "124235e3733e98afc57646c98db437a11a1884d7789c5d21a3e3c7cd2879c8e7",
+          "modern_greek": "Κάποιος μετά τον Όμηρο, αφού έδωσε στο μῆλον τον δωρικό τύπο μᾶλον και αντικατέστησε την ὄψιν με το εἶδος, μεταθέτοντας τις λέξεις — ήταν ο κωμικός Αλκαίος — ονόμασε κάποιον «εἰδομαλίδην»",
+          "editorial_note": "Διατηρούνται οι αρχαίοι τύποι επειδή εξηγείται λογοπαίγνιο.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 9.3",
+          "grc": "σκωπτικῶς",
+          "source_grc_sha256": "0d5cb23e783d1c5f275baba16e890e32fcd6ce6eca8b2373d4dbac5776aaf4c5",
+          "modern_greek": "σκωπτικά,",
+          "editorial_note": "Επιρρηματικός προσδιορισμός.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "4",
+          "label": "book 9.4",
+          "grc": "τινα διὰ τὸ καλλωπί‐[ln_5]ζεσθαι τὰ μῆλα τῆς ὄψεως, ἐρευθόμενον δηλαδὴ κομικώτερον.",
+          "source_grc_sha256": "ede10d2f2ef15a65bfffc30a9b31868bcd0f36bb7551fd887f04a5cfb73e71b0",
+          "modern_greek": "επειδή καλλώπιζε τα μάγουλα του προσώπου του, κοκκινίζοντάς τα, δηλαδή, με μάλλον επιτηδευμένο τρόπο.",
+          "editorial_note": "μῆλα: μάγουλα· κομικώτερον: πιο κομψά ή επιτηδευμένα.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "ccg-ae",
+      "bundle": "eulogikon-ccg-ae",
+      "title": "Ἀποσπάσματα περὶ Διονύσου καὶ Ἔρωτος",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-ccg-ae-source.json",
+      "source_blob_sha": "6e17733bca631da4bceff9f026dc06642bbd1368",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "tit",
+          "grc": "INCERTI LOCI",
+          "source_grc_sha256": "d0a29b6378ca28f7ae047af77a413b5e0a384c1700a425f51b7b8671c1ea774d",
+          "modern_greek": "[Αποσπάσματα αβέβαιης θέσης]",
+          "editorial_note": "Λατινική εκδοτική επικεφαλίδα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "5",
+          "grc": "ἄδαμον παῖδα ταυρωπόν, νέον οὐ νέον, ἥδιστον πρόπολον βαρυγδούπων ἐρώτων, οἶνον ἀερσίνοον ἀνθρώπων πρύτανιν.",
+          "source_grc_sha256": "42dc6f63c66bcd3336834eb1dc2cf5334c9064b0a3c9c7c0adbe856359471009",
+          "modern_greek": "Το αδάμαστο παιδί με όψη ταύρου, νέο και όχι νέο, τον γλυκύτατο υπηρέτη των βροντερών ερώτων, το κρασί που ξεσηκώνει τον νου, άρχοντα των ανθρώπων.",
+          "editorial_note": "ἀερσίνοος: που εξάπτει τον νου· πρύτανις: άρχοντας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "6",
+          "grc": "ἀοῖον ἀεροφοίταν ἀστέρα μείναμεν, ἀελίου λευκᾶι πτέρυγι πρόδρομον.",
+          "source_grc_sha256": "64e9f78cef6ebdf01e2a1757e849d7ed76f2c8a8e418ffe918c668c9f4b74cd4",
+          "modern_greek": "Περιμέναμε το πρωινό αστέρι που διασχίζει τον αέρα, πρόδρομο του ήλιου με λευκή φτερούγα.",
+          "editorial_note": "Διατηρείται η ποιητική εικόνα του άστρου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "7",
+          "grc": "οὐδ’ ὅ γε σῶμα τυπεὶς διφυεῖς τε κόρας ἐπιλάθεται ἀλκᾶς, ἀλλ’ ὀλιγοδρανέων φθογγάζεται· θάνατον δ’ ὅ γε δουλοσύνας προβέβουλε.",
+          "source_grc_sha256": "9ffe1b85b97b9da1d604b85bc3f823720257327254d52f34852ed4415f798182",
+          "modern_greek": "Ούτε αυτός, χτυπημένος στο σώμα και στις διφυείς κόρες [;], ξεχνά την ανδρεία του, αλλά μιλά με λιγοστή δύναμη· προτιμά τον θάνατο από τη δουλεία.",
+          "editorial_note": "Η αναφορά του διφυεῖς κόρας είναι αβέβαιη· απαιτείται εξέταση της κειμενικής παράδοσης.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
