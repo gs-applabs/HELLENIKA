@@ -1,0 +1,273 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 261,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "TARGETED_REVISIONS_APPLIED_FULL_REVIEW_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-8",
+  "source_lines": "591–729 (selected passages)",
+  "first_ref": "8.90.1",
+  "last_ref": "8.109.2",
+  "next_review_ref": "8.90.1",
+  "inspected_sections": 13,
+  "detailed_review_sections": 0,
+  "limited_sections": 13,
+  "changed_sections": 13,
+  "canonical_book_VIII_target": 398,
+  "indexed_book_VIII_target": 397,
+  "base_delta": {
+    "pass": 220,
+    "git_blob": "bf8d0c3ffee5b78979d45c0dd4c810494376faea"
+  },
+  "applied_delta_blob": "3484af70b31ff02a6fd6183efa6a68fe5d4e3a31",
+  "reviewed_refs": [
+    {
+      "ref": "8.90.1",
+      "source_grc_sha256": "a344bab5892ae491a212c738757584ca2c63cca3d7632c6b9c0248c42fef2f47",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.92.5",
+      "source_grc_sha256": "137d7ec0cc4cbf3d93b6832887cf5d96ceaa9763b2115a28015c5e2e89e36b03",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.96.5",
+      "source_grc_sha256": "3236d5f8d72c50b2051087e486db6bccf597c7c8f30ab02609c78b49a74ec298",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.97.2",
+      "source_grc_sha256": "abfcc378f82c2644615775f75730dd235535f8fac2d0e51ad927777df7365772",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.97.3",
+      "source_grc_sha256": "466d26581d0b4acb4cba7010e3e9fee32e827ecaebd70b83fc7878fbe70810a4",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.98.3",
+      "source_grc_sha256": "00ba8f76378f7fb0e2a69e1142ddea4a0f01fc7babd09721adea23f34cc076f6",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.101.1",
+      "source_grc_sha256": "a4f4c8e8c01f79b66ff893b4751844352d1dafab444a95983d5481f7a500bf55",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.106.2",
+      "source_grc_sha256": "c5a1c0b9fc27213da4e233b5fbf08dffeb94e3b617075dedf14d7f2f9c4289d5",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.106.4",
+      "source_grc_sha256": "46401de85e2367dfc979b3a40a27febf3f6fb70af8964e32e764742ed7862ed7",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.106.5",
+      "source_grc_sha256": "1a32da67be5244fd66027c8d5c3ce6a7a1db2066964d1a73980721c6132d72c4",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.107.1",
+      "source_grc_sha256": "a12d403732e9f9e6bfaa97138dbb787ce2e572027b667acbfa41671ec19fb867",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.108.3",
+      "source_grc_sha256": "8b0018cccf87b751aa01fccc297877d93168e4ee00fd8f101628f6136689de96",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.109.1",
+      "source_grc_sha256": "4b325bd1b9d34be96e324a4e15dd85c606cd08513b50db53a80bfdc64c0259ec",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "8.90.1",
+      "source_grc_sha256": "a344bab5892ae491a212c738757584ca2c63cca3d7632c6b9c0248c42fef2f47",
+      "changes": [
+        {
+          "original": "επιδίωκαν με ζήλο τη συμφωνία",
+          "revised": "επιδίωκαν με ζήλο να συνάψουν συμφωνία με τους Λακεδαιμονίους",
+          "note": "τὴν ὁμολογίαν: σαφές συμβαλλόμενο μέρος."
+        }
+      ]
+    },
+    {
+      "ref": "8.92.5",
+      "source_grc_sha256": "137d7ec0cc4cbf3d93b6832887cf5d96ceaa9763b2115a28015c5e2e89e36b03",
+      "changes": [
+        {
+          "original": "το κύριο σώμα των οπλιτών επιθυμούσε αυτά τα πράγματα",
+          "revised": "η μεγάλη μάζα των οπλιτών επιθυμούσε αυτή την εξέλιξη",
+          "note": "τὸ στῖφος: το συμπαγές σώμα των οπλιτών."
+        }
+      ]
+    },
+    {
+      "ref": "8.96.5",
+      "source_grc_sha256": "3236d5f8d72c50b2051087e486db6bccf597c7c8f30ab02609c78b49a74ec298",
+      "changes": [
+        {
+          "original": "οι μεν ήταν γρήγοροι και οι δε αργοί, οι μεν επιχειρηματικοί και οι δε άτολμοι",
+          "revised": "οι Αθηναίοι ενεργούσαν γρήγορα και οι Λακεδαιμόνιοι αργά, οι πρώτοι αναλάμβαναν πρωτοβουλίες και οι δεύτεροι δίσταζαν",
+          "note": "ἐπιχειρηταί: άνθρωποι που αναλαμβάνουν εγχειρήματα, όχι επιχειρηματίες με οικονομική έννοια."
+        }
+      ]
+    },
+    {
+      "ref": "8.97.2",
+      "source_grc_sha256": "abfcc378f82c2644615775f75730dd235535f8fac2d0e51ad927777df7365772",
+      "changes": [
+        {
+          "original": "από τις οποίες προέκυψαν ψηφίσματα για νομοθέτες και για τα υπόλοιπα ζητήματα του πολιτεύματος",
+          "revised": "στις οποίες ψήφισαν τον ορισμό νομοθετών και αποφάσεις για τα υπόλοιπα ζητήματα του πολιτεύματος",
+          "note": "ἐψηφίσαντο: ενεργητική θεσμική απόφαση."
+        },
+        {
+          "original": "μετρημένη ανάμειξη των συμφερόντων των ολίγων και των πολλών",
+          "revised": "ισορροπημένος συνδυασμός της συμμετοχής των ολίγων και των πολλών στην εξουσία",
+          "note": "μετρία ξύγκρασις: σύνθεση πολιτειακών στοιχείων, όχι μόνο οικονομικών συμφερόντων."
+        }
+      ]
+    },
+    {
+      "ref": "8.97.3",
+      "source_grc_sha256": "466d26581d0b4acb4cba7010e3e9fee32e827ecaebd70b83fc7878fbe70810a4",
+      "changes": [
+        {
+          "original": "να αναλάβουν και πάλι ενεργό μέρος στις υποθέσεις",
+          "revised": "να συμβάλουν και πάλι ενεργά στην κοινή υπόθεση",
+          "note": "ἀνθάπτεσθαι τῶν πραγμάτων: ανάληψη δράσης για την πόλη."
+        }
+      ]
+    },
+    {
+      "ref": "8.98.3",
+      "source_grc_sha256": "00ba8f76378f7fb0e2a69e1142ddea4a0f01fc7babd09721adea23f34cc076f6",
+      "changes": [
+        {
+          "original": "αποχώρησαν με ανακωχή",
+          "revised": "αποχώρησαν βάσει συμφωνίας για ασφαλή έξοδο",
+          "note": "ὑπόσπονδοι: υπό την προστασία ειδικής συμφωνίας."
+        }
+      ]
+    },
+    {
+      "ref": "8.101.1",
+      "source_grc_sha256": "a4f4c8e8c01f79b66ff893b4751844352d1dafab444a95983d5481f7a500bf55",
+      "changes": [
+        {
+          "original": "τρεις χιακές τεσσαρακοστές ο καθένας",
+          "revised": "τρία χιακά «τεσσαρακοστά» ο καθένας (νομισματική μονάδα αβέβαιης ακριβούς αξίας)",
+          "note": "Lexicon Thucydideum: Chian coin; competing numismatic identifications. No fixed modern equivalence."
+        }
+      ]
+    },
+    {
+      "ref": "8.106.2",
+      "source_grc_sha256": "c5a1c0b9fc27213da4e233b5fbf08dffeb94e3b617075dedf14d7f2f9c4289d5",
+      "changes": [
+        {
+          "original": "να θεωρούν πλέον αξιόλογους τους εχθρούς τους στις ναυτικές επιχειρήσεις",
+          "revised": "να θεωρούν ακόμη τους αντιπάλους τους υπολογίσιμους στις ναυτικές επιχειρήσεις",
+          "note": "ἀπηλλάγησαν ... ἔτι ... νομίζειν: παύση της προηγούμενης αντίληψης."
+        }
+      ]
+    },
+    {
+      "ref": "8.106.4",
+      "source_grc_sha256": "46401de85e2367dfc979b3a40a27febf3f6fb70af8964e32e764742ed7862ed7",
+      "changes": [
+        {
+          "original": "συγκέντρωσαν τα ναυάγια",
+          "revised": "ρυμούλκησαν τα ναυάγια",
+          "note": "προσαγαγόμενοι: μεταφορά των ναυαγίων προς το μέρος τους."
+        }
+      ]
+    },
+    {
+      "ref": "8.106.5",
+      "source_grc_sha256": "1a32da67be5244fd66027c8d5c3ce6a7a1db2066964d1a73980721c6132d72c4",
+      "changes": [
+        {
+          "original": "ήταν ακόμη δυνατόν να επικρατήσουν στις υποθέσεις τους, αν τις αναλάμβαναν με προθυμία",
+          "revised": "μπορούσαν ακόμη να επικρατήσουν, αν αναλάμβαναν με αποφασιστικότητα την κοινή υπόθεση",
+          "note": "τὰ πράγματα ... περιγενέσθαι: δυνατότητα διάσωσης και επικράτησης της πόλης."
+        }
+      ]
+    },
+    {
+      "ref": "8.107.1",
+      "source_grc_sha256": "a12d403732e9f9e6bfaa97138dbb787ce2e572027b667acbfa41671ec19fb867",
+      "changes": [
+        {
+          "original": "την προσεταιρίστηκαν πάλι και εισέπραξαν χρήματα",
+          "revised": "την επανέφεραν στην υποταγή τους και απαίτησαν χρηματική καταβολή",
+          "note": "προσηγάγοντο πάλιν / χρήματα ἀνέπραξαν: επαναφορά στην αθηναϊκή εξουσία και είσπραξη."
+        }
+      ]
+    },
+    {
+      "ref": "8.108.3",
+      "source_grc_sha256": "8b0018cccf87b751aa01fccc297877d93168e4ee00fd8f101628f6136689de96",
+      "changes": [
+        {
+          "original": "αναχώρησε και προχωρούσε προς την Ιωνία",
+          "revised": "σήκωσε το στρατόπεδό του και κατευθύνθηκε προς την Ιωνία",
+          "note": "ἀναζεύξας: αναχώρηση από στρατόπεδο."
+        }
+      ]
+    },
+    {
+      "ref": "8.109.1",
+      "source_grc_sha256": "4b325bd1b9d34be96e324a4e15dd85c606cd08513b50db53a80bfdc64c0259ec",
+      "changes": [
+        {
+          "original": "είχε περιέλθει σε μεγάλη δυσμένεια κοντά τους",
+          "revised": "είχε υπονομευθεί σοβαρά η σχέση του μαζί τους",
+          "note": "διαβεβλῆσθαι: επιδείνωση σχέσεων λόγω αμοιβαίας δυσπιστίας."
+        },
+        {
+          "original": "αφού τους δεχόταν κοντά του σε μικρότερο χρόνο και με μικρότερη δαπάνη",
+          "revised": "αφού τους δεχόταν κοντά του για λιγότερο χρόνο και με μικρότερη δαπάνη",
+          "note": "ἐξ ἐλάσσονος χρόνου καὶ δαπάνης: λιγότερος χρόνος και κόστος."
+        },
+        {
+          "original": "με όσο το δυνατόν πιο ευλογοφανή τρόπο",
+          "revised": "με όσο το δυνατόν πιο πειστικό και ευπρεπή τρόπο",
+          "note": "εὐπρεπέστατα: φαινομενικά εύλογη απολογία, χωρίς προεξόφληση της αλήθειας."
+        }
+      ]
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.101.1",
+      "decision": "Keep the ancient denomination with explicit uncertainty; see Lexicon Thucydideum and The Landmark Thucydides currency appendix.",
+      "sources": [
+        "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alexicon-thucydideum-4453/",
+        "https://erenow.org/ancient/the-landmark-thucydides-a-comprehensive-guide-to-the-peloponnesian-war/23.php"
+      ]
+    },
+    {
+      "ref": "8.108.4",
+      "decision": "Excluded partial entry confirmed in staged draft P220; complete rendering and canonical source fingerprint not established. Do not count as complete."
+    },
+    {
+      "ref": "8.109.2",
+      "decision": "Retain final editorial brackets; no invented continuation."
+    }
+  ],
+  "notes": [
+    "Targeted source-based edits only; no claim of complete section-by-section collation or final philological certification.",
+    "All existing references retained; no changes to English files. Source fingerprints inherited, not independently recomputed.",
+    "Prior cumulative traversal remains 267; targeted revisions do not increase detailed or complete traversal count."
+  ]
+}

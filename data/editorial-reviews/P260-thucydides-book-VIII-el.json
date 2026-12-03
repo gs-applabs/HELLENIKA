@@ -1,0 +1,314 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 260,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "TARGETED_REVISIONS_APPLIED_FULL_REVIEW_PENDING",
+  "source_url": "https://en.mouseia.org/texts/thucydides/book-8",
+  "source_lines": "502–588 (selected passages)",
+  "first_ref": "8.77.1",
+  "last_ref": "8.89.4",
+  "next_review_ref": "8.77.1",
+  "inspected_sections": 17,
+  "detailed_review_sections": 0,
+  "limited_sections": 17,
+  "changed_sections": 17,
+  "canonical_book_VIII_target": 398,
+  "indexed_book_VIII_target": 397,
+  "base_delta": {
+    "pass": 219,
+    "git_blob": "976eea324f581e3131bc5227756e691389a01df2"
+  },
+  "applied_delta_blob": "68a53d59a823b299cb144578ceb4c57dbb97f780",
+  "reviewed_refs": [
+    {
+      "ref": "8.77.1",
+      "source_grc_sha256": "f55e36003b49684217ec89dd2a894f4c69195bd8fc814d00ce373f2fdc834640",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.78.1",
+      "source_grc_sha256": "36eff962c93dfb42f1431d7930aada83e33c26f3fefadcaf03ee95a359df5299",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.81.1",
+      "source_grc_sha256": "eff0a2895e36f21701c78410d2e198717216dec73d9e58f4a0d35e6f9191a78f",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.81.2",
+      "source_grc_sha256": "6de38b80256d4b228efb772f85db0d38e6ad7e1ac1f3a5a2bfa8b24187c79217",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.81.3",
+      "source_grc_sha256": "6ae186df40938b2e72d00a69b61c2d48eb8ba43c11f065ff9aaef4874d14e135",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.82.3",
+      "source_grc_sha256": "e114f83d4e2706c3fad1b7a93e690e3d428d1b16841a5eeb743b14091cc2dfee",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.84.5",
+      "source_grc_sha256": "22234dddd2c936130c30f3f55ba4fb16dafff756f8523d2886c7bbc871ce40f6",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.85.2",
+      "source_grc_sha256": "366fc3e64b318e4b10c409d61f432748535468f03cc258828b1c70be44d7f19a",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.85.3",
+      "source_grc_sha256": "4a8913307fb8e9c0cad918691fa76a574a054b288c86d45fa208df36d1024094",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.86.4",
+      "source_grc_sha256": "bed4706c46b3374690a8fc8c3956cf55da7245a3713144b5d4ecf1f53848f821",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.86.6",
+      "source_grc_sha256": "a7d1866704c0770b3cb823ae99d2530b692e689d8aa5c906a3b1956997fab42c",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.86.7",
+      "source_grc_sha256": "c627d7ec49a7225750907073ff25559bc4fb2892b2c78fc18beeb89fc6da66c5",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.86.9",
+      "source_grc_sha256": "f66c0ea79175fb513ab3496c8f248ee2edea672953a4c068910482be3a23c169",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.87.4",
+      "source_grc_sha256": "b87570401ae6656237712115965c4a6f15c7cd5431ab5295c46908868ef75957",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.87.5",
+      "source_grc_sha256": "6a9f4f1c72602f0c29d471c4af925770c04d16a41197fba4d580c714491978f0",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.89.3",
+      "source_grc_sha256": "d280c11e1c05b43d26e11918e4211fbd2876e953c2672aed0d4e3fe359ad7a9a",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    },
+    {
+      "ref": "8.89.4",
+      "source_grc_sha256": "c8095c4133f84ff09e140fcd4f3a06577034a3e3d45ea93242c9033916225d36",
+      "scope": "TARGETED_EDITORIAL_REVISION_ONLY"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "8.77.1",
+      "source_grc_sha256": "f55e36003b49684217ec89dd2a894f4c69195bd8fc814d00ce373f2fdc834640",
+      "changes": [
+        {
+          "original": "ενθάρρυναν τους εαυτούς τους",
+          "revised": "ενθάρρυναν ο ένας τον άλλο",
+          "note": "παραθαρσύναντες σφᾶς αὐτούς: αμοιβαία ενθάρρυνση του στρατεύματος."
+        }
+      ]
+    },
+    {
+      "ref": "8.78.1",
+      "source_grc_sha256": "36eff962c93dfb42f1431d7930aada83e33c26f3fefadcaf03ee95a359df5299",
+      "changes": [
+        {
+          "original": "που υπήρχαν μόνο κατ' όνομα και όχι στην πραγματικότητα",
+          "revised": "που δεν ήταν παρά μια υπόσχεση χωρίς αντίκρισμα",
+          "note": "ἄλλως ὄνομα καὶ οὐκ ἔργον: διάκριση υπόσχεσης και πραγματικής συνδρομής, όχι αμφισβήτηση της ύπαρξης των πλοίων."
+        }
+      ]
+    },
+    {
+      "ref": "8.81.1",
+      "source_grc_sha256": "eff0a2895e36f21701c78410d2e198717216dec73d9e58f4a0d35e6f9191a78f",
+      "changes": [
+        {
+          "original": "την επιστροφή και την αμνηστία του Αλκιβιάδη",
+          "revised": "την ανάκληση από την εξορία και την εγγύηση ασφάλειας του Αλκιβιάδη",
+          "note": "κάθοδον καὶ ἄδειαν: ασφαλής επιστροφή, όχι αναγκαστικά γενική αμνηστία."
+        }
+      ]
+    },
+    {
+      "ref": "8.81.2",
+      "source_grc_sha256": "6de38b80256d4b228efb772f85db0d38e6ad7e1ac1f3a5a2bfa8b24187c79217",
+      "changes": [
+        {
+          "original": "τους γέμισε με σημαντικές ελπίδες για το μέλλον",
+          "revised": "τους ενέπνευσε μεγάλες ελπίδες για το μέλλον",
+          "note": "ἐς ἐλπίδας ... οὐ σμικράς: λιτότητα της αρχαίας διατύπωσης."
+        }
+      ]
+    },
+    {
+      "ref": "8.81.3",
+      "source_grc_sha256": "6ae186df40938b2e72d00a69b61c2d48eb8ba43c11f065ff9aaef4874d14e135",
+      "changes": [
+        {
+          "original": "να μετατρέψει σε χρήματα το ίδιο του το κρεβάτι",
+          "revised": "να πουλήσει ακόμη και το ίδιο του το κρεβάτι",
+          "note": "ἐξαργυρῶσαι: ρευστοποίηση περιουσιακού αγαθού."
+        }
+      ]
+    },
+    {
+      "ref": "8.82.3",
+      "source_grc_sha256": "e114f83d4e2706c3fad1b7a93e690e3d428d1b16841a5eeb743b14091cc2dfee",
+      "changes": [
+        {
+          "original": "για να φαίνεται ότι συμβουλευόταν εκείνον για όλα",
+          "revised": "για να φαίνεται ότι συνεννοούνταν μαζί του για τα πάντα",
+          "note": "κοινοῦσθαι: κοινή συνεννόηση, όχι αποκλειστικά συμβουλή."
+        }
+      ]
+    },
+    {
+      "ref": "8.84.5",
+      "source_grc_sha256": "22234dddd2c936130c30f3f55ba4fb16dafff756f8523d2886c7bbc871ce40f6",
+      "changes": [
+        {
+          "original": "να υποτάσσονται στον Τισσαφέρνη σε εύλογο βαθμό και να τον εξυπηρετούν",
+          "revised": "να υποτάσσονται στον Τισσαφέρνη μέχρι ενός εύλογου ορίου και να καλλιεργούν την εύνοιά του",
+          "note": "δουλεύειν ... τὰ μέτρια καὶ ἐπιθεραπεύειν: πολιτική υποτέλεια και κατευνασμός."
+        }
+      ]
+    },
+    {
+      "ref": "8.85.2",
+      "source_grc_sha256": "366fc3e64b318e4b10c409d61f432748535468f03cc258828b1c70be44d7f19a",
+      "changes": [
+        {
+          "original": "να αποδείξει ότι ο Τισσαφέρνης",
+          "revised": "να καταγγείλει ότι ο Τισσαφέρνης",
+          "note": "ἀποφαίνειν: να καταδείξει ή να καταγγείλει ενώπιον των αρχών, χωρίς προεξόφληση της απόδειξης."
+        }
+      ]
+    },
+    {
+      "ref": "8.85.3",
+      "source_grc_sha256": "4a8913307fb8e9c0cad918691fa76a574a054b288c86d45fa208df36d1024094",
+      "changes": [
+        {
+          "original": "είχε προβάλει την έχθρα εναντίον του",
+          "revised": "είχε εκδηλώσει την έχθρα του εναντίον του",
+          "note": "τὴν ἔχθραν ... προθοῖτο: αιτία της εχθρότητας κατά τον ισχυρισμό του Τισσαφέρνη."
+        }
+      ]
+    },
+    {
+      "ref": "8.86.4",
+      "source_grc_sha256": "bed4706c46b3374690a8fc8c3956cf55da7245a3713144b5d4ecf1f53848f821",
+      "changes": [
+        {
+          "original": "τότε για πρώτη φορά ο Αλκιβιάδης ωφέλησε την πόλη όσο κανένας άλλος",
+          "revised": "τότε για πρώτη φορά ο Αλκιβιάδης προσέφερε στην πόλη υπηρεσία όχι μικρότερη από οποιουδήποτε άλλου",
+          "note": "οὐδενὸς ἔλασσον: όχι κατ' ανάγκη αποκλειστική υπεροχή."
+        }
+      ]
+    },
+    {
+      "ref": "8.86.6",
+      "source_grc_sha256": "a7d1866704c0770b3cb823ae99d2530b692e689d8aa5c906a3b1956997fab42c",
+      "changes": [
+        {
+          "original": "να αποκαταστήσουν τη βουλή όπως προηγουμένως, τους Πεντακοσίους",
+          "revised": "να αποκαταστήσουν την προηγούμενη Βουλή των Πεντακοσίων",
+          "note": "σαφής θεσμική ονομασία."
+        }
+      ]
+    },
+    {
+      "ref": "8.86.7",
+      "source_grc_sha256": "c627d7ec49a7225750907073ff25559bc4fb2892b2c78fc18beeb89fc6da66c5",
+      "changes": [
+        {
+          "original": "δεν θα υπήρχε πια κανείς με τον οποίο θα μπορούσε να συμφιλιωθεί κανείς",
+          "revised": "δεν θα απέμενε πλέον άλλη πλευρά με την οποία θα μπορούσαν να συμφιλιωθούν",
+          "note": "οὐδ’ ὅτῳ διαλλαγήσεταί τις: απώλεια του άλλου μέρους της πολιτικής κοινότητας."
+        }
+      ]
+    },
+    {
+      "ref": "8.86.9",
+      "source_grc_sha256": "f66c0ea79175fb513ab3496c8f248ee2edea672953a4c068910482be3a23c169",
+      "changes": [
+        {
+          "original": "φέρνοντας από το Άργος τους πρέσβεις",
+          "revised": "φέρνοντας από το Άργος τους Αργείους πρέσβεις",
+          "note": "Η αρχή της ενότητας και το 8.86.8 ταυτίζουν τους τελευταίους πρέσβεις με τους Αργείους· οι πρέσβεις των Τετρακοσίων είχαν ήδη παραδοθεί στους Αργείους."
+        }
+      ]
+    },
+    {
+      "ref": "8.87.4",
+      "source_grc_sha256": "b87570401ae6656237712115965c4a6f15c7cd5431ab5295c46908868ef75957",
+      "changes": [
+        {
+          "original": "να καθυστερεί και να κρατά σε εκκρεμότητα τις υποθέσεις των Ελλήνων",
+          "revised": "να παρατείνει τον πόλεμο και να εμποδίζει τη λύση της ελληνικής σύγκρουσης",
+          "note": "διατριβῆς ἕνεκα καὶ ἀνοκωχῆς: ερμηνεία της καθυστέρησης ως πολιτικής εξισορρόπησης."
+        }
+      ]
+    },
+    {
+      "ref": "8.87.5",
+      "source_grc_sha256": "6a9f4f1c72602f0c29d471c4af925770c04d16a41197fba4d580c714491978f0",
+      "changes": [
+        {
+          "original": "αν, χωρίς να δαπανήσει πολλά από τα αγαθά του βασιλιά",
+          "revised": "αν, χωρίς να δαπανήσει πολλά από τους πόρους του βασιλιά",
+          "note": "τῶν βασιλέως: βασιλικοί οικονομικοί πόροι."
+        }
+      ]
+    },
+    {
+      "ref": "8.89.3",
+      "source_grc_sha256": "d280c11e1c05b43d26e11918e4211fbd2876e953c2672aed0d4e3fe359ad7a9a",
+      "changes": [
+        {
+          "original": "επιδίδονταν ακριβώς σε εκείνο που κυρίως καταστρέφει",
+          "revised": "ακολουθούσαν ακριβώς τη συμπεριφορά που περισσότερο καταστρέφει",
+          "note": "τῷ τοιούτῳ προσέκειντο: προσωπική φιλοδοξία ως μηχανισμός αποσταθεροποίησης."
+        }
+      ]
+    },
+    {
+      "ref": "8.89.4",
+      "source_grc_sha256": "c8095c4133f84ff09e140fcd4f3a06577034a3e3d45ea93242c9033916225d36",
+      "changes": [
+        {
+          "original": "πρώτος προστάτης του λαού",
+          "revised": "ο πρώτος πολιτικός υπερασπιστής του δήμου",
+          "note": "προστάτης τοῦ δήμου: πολιτική ηγεσία της δημοκρατικής παράταξης."
+        }
+      ]
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.79.1",
+      "decision": "Retain existing wording provisionally; textual variant not resolved."
+    },
+    {
+      "ref": "8.89.2",
+      "decision": "Printed crux remains explicit; no conjectural reconstruction."
+    }
+  ],
+  "notes": [
+    "Targeted source-based edits only; no claim of complete section-by-section collation or final philological certification.",
+    "All existing references retained; no changes to English files. Source fingerprints inherited, not independently recomputed.",
+    "Prior cumulative traversal remains 267; targeted revisions do not increase detailed or complete traversal count."
+  ]
+}
