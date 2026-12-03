@@ -1,0 +1,700 @@
+{
+  "format": "HELLENIKA editorial review v1",
+  "pass": 263,
+  "work_id": "dny-aa",
+  "language": "el",
+  "status": "APPLIED_TO_CANONICAL_INDEX_FULL_REVIEW_PENDING",
+  "source_url": "https://www.tha.de/~harsch/graeca/Chronologia/S_ante05/Thukydides/thu_pe84.html",
+  "source_lines": "39–104",
+  "first_ref": "8.90.1",
+  "last_ref": "8.109.2",
+  "next_review_ref": "8.108.4 (canonical binding)",
+  "inspected_sections": 81,
+  "detailed_review_sections": 75,
+  "limited_sections": 6,
+  "changed_sections": 20,
+  "restored_drafts": 1,
+  "cumulative_book_VIII_traversal_sections": 398,
+  "canonical_book_VIII_target": 398,
+  "indexed_book_VIII_target": 397,
+  "base_delta": {
+    "pass": 220,
+    "git_blob": "3484af70b31ff02a6fd6183efa6a68fe5d4e3a31"
+  },
+  "applied_delta_blob": "dc56cfda7d0925f24e335afedf2990d6eff632da",
+  "reviewed_refs": [
+    {
+      "ref": "8.90.1",
+      "source_grc_sha256": "a344bab5892ae491a212c738757584ca2c63cca3d7632c6b9c0248c42fef2f47",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.90.2",
+      "source_grc_sha256": "552b467882b9b629ff067fd04092f7d64ca0a5d0999ebb0c30fc1554818d037e",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.90.3",
+      "source_grc_sha256": "bb934857d85dccc79c083670c729f0947c5524c377cb1dc2dbdd832e494e9c4b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.90.4",
+      "source_grc_sha256": "ab687c2bcb79d282c438aaff110638766face7edd2fefd5930909e8b99592e73",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.90.5",
+      "source_grc_sha256": "bf7736c9b24cb15c6ed83f6a198c90dd9c163dd3c5ea7a234fecfecb61e959bb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.91.1",
+      "source_grc_sha256": "c2b5e690af965187627c72064c264b15df02d73e037ae18492b3a0f010e792b1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.91.2",
+      "source_grc_sha256": "ec27377bd998e54eafd93cdd648b7f2ca31c9f8538bdf9eb700055bbdf80e0c4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.91.3",
+      "source_grc_sha256": "c9e7242ca15f46588e5d3614e14fb4b71c51de3792383b7666f808fa2137f8d2",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.1",
+      "source_grc_sha256": "9dbaff41e03fa9a7082e38d68142b78b2962ab4905c4988ddee0b3332bb486e1",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.2",
+      "source_grc_sha256": "32a08cb66ef0c32809a8bc087476d36b6b999a9fa1caae5b141ad1ec856420df",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.3",
+      "source_grc_sha256": "deadd4cf511c1540920732ed060425c68f5dc0ffe2d695958d70c641a47a74ec",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.4",
+      "source_grc_sha256": "0b958d9b14741833ec81d774c3a6d6a292893c10a28898f40ef920cf7a699f76",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.5",
+      "source_grc_sha256": "137d7ec0cc4cbf3d93b6832887cf5d96ceaa9763b2115a28015c5e2e89e36b03",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.6",
+      "source_grc_sha256": "d7e7c61d2180feac41b3b7a76c2e7c08aaf9d41524e542a5b3e1db5541cd8141",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.92.7",
+      "source_grc_sha256": "b166327ca6f558f011e13cc5cc364cabd0df82ee0703790b6a3651ddfbf0a9ca",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.8",
+      "source_grc_sha256": "781e736accb5551d5ec42f357b897f7b6365f69dc9410a939e64c186d0b34bba",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.9",
+      "source_grc_sha256": "7e0821c56e72b676f3c7d6150ac6a8ca388dddf42ac5148dca6f2a01ae160155",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.10",
+      "source_grc_sha256": "4ec72b127ffbc9665f4cbcecf68001570c86051fc23757c7b2eb5b23e94dfab0",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.92.11",
+      "source_grc_sha256": "b1d669db4eaee5cf27c76ce66d62b334e54d7448ad30a241026f1be127c6677a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.93.1",
+      "source_grc_sha256": "093aa483d12333e4094a85fec5a49f747829e822c33828962e3dca65bbcf42d6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.93.2",
+      "source_grc_sha256": "5bc557109295565d9932fb9ef4ff0233e0933869dbb76847a88eae11500283f6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.93.3",
+      "source_grc_sha256": "b582e7f6d625e132c667be103cc31df77d0c699fbb1c24eaf2dacba4db41db69",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.94.1",
+      "source_grc_sha256": "fab0237b88f804bc64ba5114f5d12573b0b74e77e7fa487cebd9a7e5f8a55e06",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.94.2",
+      "source_grc_sha256": "08079316d17e0d79a465aea0450c8ee91d2024ffa76def9ba86fb21ac076e645",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.94.3",
+      "source_grc_sha256": "f598cba8e78dd73b2efc3b93d59ac21cbbc67e6f1df095ebadc3acdfc3880196",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.1",
+      "source_grc_sha256": "0de8d34d9468da4df4bc7c9b13531c8d17c26a2185cdc41cd087124d913b6a46",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.2",
+      "source_grc_sha256": "32d9d67a13fb4020fb894c33ad741deffef54eca63e3ac17e0b82f0b507f5524",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.3",
+      "source_grc_sha256": "a912cb2185e9ddd5ac12fc7e01c4c27b42ae9843f30109f56ca135397cdf900a",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.4",
+      "source_grc_sha256": "34acce8720e47fa9b964349bd9741d884d25ba329519ffcfc07808492d3156fd",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.5",
+      "source_grc_sha256": "f336c8efcfa65d374b3ae38b78e13c2b741711dbfd7afff053074685262f266c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.6",
+      "source_grc_sha256": "c8647e02ce3fcb1c38c381b2592331c2510a06f372db2e6c5bf62341e102c2df",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.95.7",
+      "source_grc_sha256": "9fddcea3728ada320cb87019997324d3f4067b46b63638f55b4e6c5cd74f240b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.96.1",
+      "source_grc_sha256": "f98027a25a86ab0f3c44a4da251d8cb7a7d5d424ddcfca272b4e643d1625e886",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.96.2",
+      "source_grc_sha256": "c79422087afce86bb12b9f50688c7b598e42fdd8aca6b79fb68787c0f622bf0b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.96.3",
+      "source_grc_sha256": "4abba7492e7497c444f29ea6b9ebacf70bd35dbe49dfdbc885927bf2bbaeb3dc",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.96.4",
+      "source_grc_sha256": "d635a8bcce574feae55431f81737973405e1908213e6e74b02b14e3b8dba8792",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.96.5",
+      "source_grc_sha256": "3236d5f8d72c50b2051087e486db6bccf597c7c8f30ab02609c78b49a74ec298",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.97.1",
+      "source_grc_sha256": "c0ad6bcab419292903f9df075760438e48d49483c503d8a237c9306ddddcde48",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.97.2",
+      "source_grc_sha256": "abfcc378f82c2644615775f75730dd235535f8fac2d0e51ad927777df7365772",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.97.3",
+      "source_grc_sha256": "466d26581d0b4acb4cba7010e3e9fee32e827ecaebd70b83fc7878fbe70810a4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.98.1",
+      "source_grc_sha256": "e0dba093633eb20da0ba7f16f6098ad1f35e4a45ee044ba5a2a3dbd6d0c2b885",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.98.2",
+      "source_grc_sha256": "5edd0914adbe7d7975a748a62d1470ab6d64d3f17ad556ca5160f67bf35face2",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.98.3",
+      "source_grc_sha256": "00ba8f76378f7fb0e2a69e1142ddea4a0f01fc7babd09721adea23f34cc076f6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.98.4",
+      "source_grc_sha256": "b3e4ea43d6b51efec1b8787e62861bc1b2d16af041fc1a9aceef40315278f92c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.99.1",
+      "source_grc_sha256": "1b088977ca5ddae54bc018d17332f0e24857aede1ddc5f68162a361067641253",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.100.1",
+      "source_grc_sha256": "128537296fa67e6a87a55d0498086793ffac0eeedc85deeb6c7139243fbc5c7d",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.100.2",
+      "source_grc_sha256": "754a8f089bf0d45ad261a05b5caf63332ded96d7c4fecbeea83d07e382f9782b",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.100.3",
+      "source_grc_sha256": "05f53836e76d198dd74d4289a6072e3dc6113b30019b0622b5ae96da369966af",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.100.4",
+      "source_grc_sha256": "7f8b8dc139e6ff2905a0b15c933c54ae84633452867ca0c5b38d9b98ec0d5469",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.100.5",
+      "source_grc_sha256": "e96e98ef81c0ed786d1dc29a8b769338c589cdd175bc8bc1d75ca7e98c33473b",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.101.1",
+      "source_grc_sha256": "a4f4c8e8c01f79b66ff893b4751844352d1dafab444a95983d5481f7a500bf55",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    },
+    {
+      "ref": "8.101.2",
+      "source_grc_sha256": "3ffbd20625e71a7d1305a3b62fec6e962d5d11b39e6d8d6f139d9aa65c2122d6",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.101.3",
+      "source_grc_sha256": "f1766551d2296cf8241b9af12e7687c80136cdf6ae3e154655a967b800f5b8f8",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.102.1",
+      "source_grc_sha256": "09f44d7509985053c0fb8f610648d285ba2496e940cfffd9c409c018028e0f6f",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.102.2",
+      "source_grc_sha256": "9cf040bdf107cd832be275e622b10c56228c801215a940a6cbacea8825e05a4c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.102.3",
+      "source_grc_sha256": "1ce9449c899d162fcbf649d40c23a6f5ab3e067e58ffe51f69b14ae59fb68384",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.103.1",
+      "source_grc_sha256": "cd1107eb4a1e82e1f8f132f60d60ecf16afe3ae053e74976e5053a7a09a7d832",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.103.2",
+      "source_grc_sha256": "74d9371554e80e514fb64897a6a00c75104d3f6e199464278fc0cca45ef241db",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.103.3",
+      "source_grc_sha256": "2ecebe537cfb512098637eb12f893342213a3d8bcaec582c3807f37144c363c4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.104.1",
+      "source_grc_sha256": "491de1cb49be3a8229b205d7df9a1ee9044f4ade27f1749888c3929abc2b1695",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.104.2",
+      "source_grc_sha256": "01265b79ba46f21e33ca7d7137a9898f3ee418d2a1dced26eeb5ab4b26198315",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.104.3",
+      "source_grc_sha256": "432bc98b13c2852ec3730aa44e6e75774c6654d63e48465cbd81071c60fc5287",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.104.4",
+      "source_grc_sha256": "b9d848638d3a66866de26fd22dd505bed1e575a8e937fb7cd11887f98b181af5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.104.5",
+      "source_grc_sha256": "6c0de3c6a78143b40c4e41db919511037dd2dd0823b0c340ad101b37610dd564",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.105.1",
+      "source_grc_sha256": "b188146d21e25451e593acf0fc4a20bad410e4c4b6258ed7e264a676893e04f7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.105.2",
+      "source_grc_sha256": "552e572d1efd2e603e75eee499237b6768ccb4b04f4c4c0b638157e90f69d724",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.105.3",
+      "source_grc_sha256": "6f8116c213c652a9629e0922008daf1e706181bfbcfbb9af37537c34b8d95c0c",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.106.1",
+      "source_grc_sha256": "f1fb208814858d6b290a1a23979c8a492ad60e6a1e8b1423983f3d4ec93bafdb",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.106.2",
+      "source_grc_sha256": "c5a1c0b9fc27213da4e233b5fbf08dffeb94e3b617075dedf14d7f2f9c4289d5",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.106.3",
+      "source_grc_sha256": "a7b588b27bef8f4464ca44d19ec9e604e55dbda0ef0e6fa94c03752bc11c4108",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.106.4",
+      "source_grc_sha256": "46401de85e2367dfc979b3a40a27febf3f6fb70af8964e32e764742ed7862ed7",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.106.5",
+      "source_grc_sha256": "1a32da67be5244fd66027c8d5c3ce6a7a1db2066964d1a73980721c6132d72c4",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.107.1",
+      "source_grc_sha256": "a12d403732e9f9e6bfaa97138dbb787ce2e572027b667acbfa41671ec19fb867",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.107.2",
+      "source_grc_sha256": "48247c4b1b40d8b3b79de9ee65df007a6c98e08450eecb1ce571e8d339a98254",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.108.1",
+      "source_grc_sha256": "65a9d3b282d2917533b65cf34d9b69d96eee35a3f1d4bacc66acccb2fff4a610",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.108.2",
+      "source_grc_sha256": "87f2b447cf496b57d916bef0a41eaf44bb4ac1fe3be7555f30078f1d564045a2",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.108.3",
+      "source_grc_sha256": "8b0018cccf87b751aa01fccc297877d93168e4ee00fd8f101628f6136689de96",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.108.4",
+      "scope": "COMPLETE_PUBLIC_EDITION_DRAFT_CANONICAL_BINDING_PENDING"
+    },
+    {
+      "ref": "8.108.5",
+      "source_grc_sha256": "e8a002562f21f7aadb34e056a78f8b5bcfdfd93a9b73568770dc692d3d4fe1a9",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.109.1",
+      "source_grc_sha256": "4b325bd1b9d34be96e324a4e15dd85c606cd08513b50db53a80bfdc64c0259ec",
+      "scope": "EDITORIAL_COMPARISON"
+    },
+    {
+      "ref": "8.109.2",
+      "source_grc_sha256": "33311f87782545a0a2880e52aa47f1b0a3bfb2eb6044ac7b812025e4b52f7671",
+      "scope": "LIMITED_CRITICAL_TEXT_PENDING"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "8.90.2",
+      "source_grc_sha256": "552b467882b9b629ff067fd04092f7d64ca0a5d0999ebb0c30fc1554818d037e",
+      "changes": [
+        {
+          "original": "επειδή φοβούνταν τόσο την εκεί κατάσταση όσο και όσα συνέβαιναν στη Σάμο",
+          "revised": "επειδή φοβούνταν τόσο την κατάσταση στην Αθήνα όσο και όσα συνέβαιναν στη Σάμο",
+          "note": "τὰ αὐτοῦ: τα τοπικά γεγονότα στην Αθήνα, έναντι όσων έρχονταν από τη Σάμο."
+        },
+        {
+          "original": "να συμφιλιωθούν με τους Λακεδαιμονίους με οποιονδήποτε έστω και κάπως ανεκτό τρόπο",
+          "revised": "να συνάψουν συμφωνία με τους Λακεδαιμονίους με οποιουσδήποτε όρους ήταν έστω και στοιχειωδώς ανεκτοί",
+          "note": "παντὶ τρόπῳ ὅστις καὶ ὁπωσοῦν ἀνεκτός: αποδοχή οποιωνδήποτε στοιχειωδώς ανεκτών όρων."
+        }
+      ]
+    },
+    {
+      "ref": "8.90.4",
+      "source_grc_sha256": "ab687c2bcb79d282c438aaff110638766face7edd2fefd5930909e8b99592e73",
+      "changes": [
+        {
+          "original": "είναι βραχίονας του λιμένα του Πειραιά",
+          "revised": "είναι χερσαία προεξοχή που σχηματίζει βραχίονα του λιμένα του Πειραιά",
+          "note": "χηλή: φυσικός βραχίονας, όχι κατ' ανάγκη τεχνητός λιμενοβραχίονας."
+        }
+      ]
+    },
+    {
+      "ref": "8.90.5",
+      "source_grc_sha256": "bf7736c9b24cb15c6ed83f6a198c90dd9c163dd3c5ea7a234fecfecb61e959bb",
+      "changes": [
+        {
+          "original": "να ξεφορτώνουν εκεί τόσο τα υπάρχοντα σιτηρά όσο και εκείνα που έφταναν με πλοία",
+          "revised": "να συγκεντρώνουν εκεί τόσο τα ήδη διαθέσιμα σιτηρά όσο και εκείνα που έφταναν με πλοία",
+          "note": "τὸν ὑπάρχοντά τε καὶ τὸν ἐσπλέοντα: διακρίνονται τα αποθέματα από τις νέες εισαγωγές."
+        }
+      ]
+    },
+    {
+      "ref": "8.91.1",
+      "source_grc_sha256": "c2b5e690af965187627c72064c264b15df02d73e037ae18492b3a0f010e792b1",
+      "changes": [
+        {
+          "original": "χωρίς να έχουν επιτύχει κάποια συμφωνία για το σύνολο των πολιτών",
+          "revised": "χωρίς να έχουν εξασφαλίσει τίποτε που θα ήταν αποδεκτό από το σύνολο των πολιτών",
+          "note": "οὐδὲν ... τοῖς ξύμπασι ξυμβατικόν: αποδοχή από το σύνολο."
+        }
+      ]
+    },
+    {
+      "ref": "8.91.3",
+      "source_grc_sha256": "c9e7242ca15f46588e5d3614e14fb4b71c51de3792383b7666f808fa2137f8d2",
+      "changes": [
+        {
+          "original": "και ο λόγος δεν ήταν εντελώς απλή συκοφαντία",
+          "revised": "και η κατηγορία δεν ήταν απλώς συκοφαντία",
+          "note": "οὐ πάνυ διαβολὴ μόνον τοῦ λόγου: μερική επιβεβαίωση των υποψιών από τον αφηγητή."
+        }
+      ]
+    },
+    {
+      "ref": "8.92.8",
+      "source_grc_sha256": "781e736accb5551d5ec42f357b897f7b6365f69dc9410a939e64c186d0b34bba",
+      "changes": [
+        {
+          "original": "έμπαινε με προθυμία στον δρόμο του καθενός",
+          "revised": "προσπαθούσε με ζήλο να ανακόψει τον καθένα",
+          "note": "ἐμποδών τε ἑκάστοις γιγνομένου: ενεργή παρεμπόδιση."
+        }
+      ]
+    },
+    {
+      "ref": "8.93.2",
+      "source_grc_sha256": "5bc557109295565d9932fb9ef4ff0233e0933869dbb76847a88eae11500283f6",
+      "changes": [
+        {
+          "original": "Μερικοί που είχαν εκλεγεί από τους Τετρακοσίους",
+          "revised": "Μερικοί εκπρόσωποι που είχαν επιλεγεί από τους Τετρακοσίους",
+          "note": "ἀπὸ τῶν τετρακοσίων τινὲς ᾑρημένοι: αποστολή επιλεγμένων εκπροσώπων."
+        },
+        {
+          "original": "θα αναδείκνυαν τους Πεντακισχιλίους",
+          "revised": "θα ανακοίνωναν ποιοι αποτελούσαν τους Πεντακισχιλίους",
+          "note": "ἀποφανεῖν: αποκάλυψη της σύνθεσης του σώματος."
+        }
+      ]
+    },
+    {
+      "ref": "8.94.1",
+      "source_grc_sha256": "fab0237b88f804bc64ba5114f5d12573b0b74e77e7fa487cebd9a7e5f8a55e06",
+      "changes": [
+        {
+          "original": "και λίγο έλειπε να έχουν συγκεντρωθεί, αναγγέλλεται",
+          "revised": "και είχαν σχεδόν συγκεντρωθεί, αναγγέλθηκε",
+          "note": "ὅσον οὐ ξυνειλεγμένοι: είχαν σχεδόν συγκεντρωθεί· ιστορικός ενεστώτας σε ομοιόμορφο παρελθοντικό χρόνο."
+        }
+      ]
+    },
+    {
+      "ref": "8.95.2",
+      "source_grc_sha256": "32d9d67a13fb4020fb894c33ad741deffef54eca63e3ac17e0b82f0b507f5524",
+      "changes": [
+        {
+          "original": "βιαστικά πληρώματα που δεν είχαν συγκροτηθεί και εξασκηθεί",
+          "revised": "εσπευσμένα συγκροτημένα πληρώματα χωρίς συνοχή",
+          "note": "ἀξυγκροτήτοις πληρώμασιν: ανεπαρκής συγκρότηση πληρωμάτων, όχι ρητή αναφορά σε άσκηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.96.4",
+      "source_grc_sha256": "d635a8bcce574feae55431f81737973405e1908213e6e74b02b14e3b8dba8792",
+      "changes": [
+        {
+          "original": "θα διαιρούσαν ακόμη περισσότερο την πόλη",
+          "revised": "θα όξυναν ακόμη περισσότερο τη διαίρεση της πόλης",
+          "note": "διέστησαν ἂν ἔτι μᾶλλον τὴν πόλιν: επιδείνωση της ήδη υπάρχουσας στάσης."
+        }
+      ]
+    },
+    {
+      "ref": "8.97.1",
+      "source_grc_sha256": "c0ad6bcab419292903f9df075760438e48d49483c503d8a237c9306ddddcde48",
+      "changes": [
+        {
+          "original": "Αν κάποιος παραβίαζε αυτήν την απόφαση, τον καθιστούσαν καταραμένο.",
+          "revised": "Θέσπισαν κατάρα για όποιον θα ενεργούσε αντίθετα προς αυτή την απόφαση.",
+          "note": "ἐπάρατον ἐποιήσαντο: θεσμοθετημένη κατάρα."
+        }
+      ]
+    },
+    {
+      "ref": "8.97.2",
+      "source_grc_sha256": "abfcc378f82c2644615775f75730dd235535f8fac2d0e51ad927777df7365772",
+      "changes": [
+        {
+          "original": "και αυτό πρώτο ανόρθωσε την πόλη από την άσχημη κατάσταση στην οποία είχαν περιέλθει οι υποθέσεις της",
+          "revised": "και αυτή ήταν η πρώτη αιτία ανάκαμψης της πόλης από την οδυνηρή κατάσταση στην οποία είχε περιέλθει",
+          "note": "τοῦτο πρῶτον ἀνήνεγκε: έναρξη ανάκαμψης λόγω της πολιτειακής σύγκρασης."
+        }
+      ]
+    },
+    {
+      "ref": "8.100.3",
+      "source_grc_sha256": "05f53836e76d198dd74d4289a6072e3dc6113b30019b0622b5ae96da369966af",
+      "changes": [
+        {
+          "original": "μερικοί από τους εξόριστους Μηθυμναίους, όχι από τους πιο αδύναμους",
+          "revised": "μερικοί από τους εξόριστους Μηθυμναίους, που διέθεταν σημαντική επιρροή",
+          "note": "οὐχ οἱ ἀδυνατώτατοι: λιτότητα για πολιτική δύναμη."
+        }
+      ]
+    },
+    {
+      "ref": "8.101.2",
+      "source_grc_sha256": "3ffbd20625e71a7d1305a3b62fec6e962d5d11b39e6d8d6f139d9aa65c2122d6",
+      "changes": [
+        {
+          "original": "και γευμάτισαν, παρέπλευσαν",
+          "revised": "και πήραν το πρωινό τους γεύμα, παρέπλευσαν",
+          "note": "ἀριστοποιησάμενοι έναντι δειπνοποιοῦνται: διάκριση πρώτου γεύματος και δείπνου."
+        }
+      ]
+    },
+    {
+      "ref": "8.101.3",
+      "source_grc_sha256": "f1766551d2296cf8241b9af12e7687c80136cdf6ae3e154655a967b800f5b8f8",
+      "changes": [
+        {
+          "original": "γευμάτισαν και, παραπλέοντας γρήγορα",
+          "revised": "πήραν το πρωινό τους γεύμα και, παραπλέοντας γρήγορα",
+          "note": "ἀριστοποιησάμενοι: πρώτο γεύμα της ημέρας."
+        }
+      ]
+    },
+    {
+      "ref": "8.103.2",
+      "source_grc_sha256": "74d9371554e80e514fb64897a6a00c75104d3f6e199464278fc0cca45ef241db",
+      "changes": [
+        {
+          "original": "που είχαν διαψευστεί από τις προσδοκίες τους σχετικά με τους παρατηρητές",
+          "revised": "που είχαν διαψευστεί στις προσδοκίες τους από τους παρατηρητές",
+          "note": "ψευσθέντες τῶν σκοπῶν: αποτυχία της αναμενόμενης επιτήρησης."
+        }
+      ]
+    },
+    {
+      "ref": "8.104.1",
+      "source_grc_sha256": "491de1cb49be3a8229b205d7df9a1ee9044f4ade27f1749888c3929abc2b1695",
+      "changes": [
+        {
+          "original": "Ύστερα από αυτό ναυμαχούσαν με τον ακόλουθο τρόπο.",
+          "revised": "Ύστερα από αυτό έδωσαν ναυμαχία με τον ακόλουθο τρόπο.",
+          "note": "ἐναυμάχουν: φυσικότερη αφηγηματική απόδοση."
+        }
+      ]
+    },
+    {
+      "ref": "8.106.1",
+      "source_grc_sha256": "f1fb208814858d6b290a1a23979c8a492ad60e6a1e8b1423983f3d4ec93bafdb",
+      "changes": [
+        {
+          "original": "Απέκτησαν όμως τη νίκη σε αυτή τη ναυμαχία στην πλέον κατάλληλη στιγμή.",
+          "revised": "Η νίκη τους όμως στη ναυμαχία αυτή ήρθε στην πιο κατάλληλη στιγμή.",
+          "note": "ἐπικαιροτάτην: εξαιρετικά επίκαιρη νίκη."
+        }
+      ]
+    },
+    {
+      "ref": "8.107.1",
+      "source_grc_sha256": "a12d403732e9f9e6bfaa97138dbb787ce2e572027b667acbfa41671ec19fb867",
+      "changes": [
+        {
+          "original": "την επανέφεραν στην υποταγή τους και απαίτησαν χρηματική καταβολή",
+          "revised": "την επανέφεραν στην υποταγή τους και εισέπραξαν χρήματα",
+          "note": "χρήματα ἀνέπραξαν: πραγματοποιημένη είσπραξη, όχι μόνο απαίτηση."
+        }
+      ]
+    },
+    {
+      "ref": "8.109.1",
+      "source_grc_sha256": "4b325bd1b9d34be96e324a4e15dd85c606cd08513b50db53a80bfdc64c0259ec",
+      "changes": [
+        {
+          "original": "αφού τους δεχόταν κοντά του για λιγότερο χρόνο και με μικρότερη δαπάνη",
+          "revised": "αφού τους δεχόταν κοντά του, με λιγότερο χρόνο και μικρότερη δαπάνη",
+          "note": "ἐξ ἐλάσσονος χρόνου καὶ δαπάνης: λιγότεροι πόροι για επίτευξη μεγαλύτερου αποτελέσματος, όχι συντομότερη παραμονή."
+        },
+        {
+          "original": "με όσο το δυνατόν πιο πειστικό και ευπρεπή τρόπο",
+          "revised": "με όσο το δυνατόν πιο ευλογοφανή τρόπο",
+          "note": "εὐπρεπέστατα: διατήρηση του στοιχείου της φαινομενικής δικαιολόγησης."
+        }
+      ]
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "8.92.6",
+      "decision": "Negative construction in printed text difficult; retained provisional reading."
+    },
+    {
+      "ref": "8.94.1",
+      "decision": "Both bracketed supplements retained."
+    },
+    {
+      "ref": "8.100.5",
+      "decision": "Conjectural numeral preserved in angle brackets."
+    },
+    {
+      "ref": "8.101.1",
+      "decision": "Conjectural negation preserved; monetary denomination unresolved."
+    },
+    {
+      "ref": "8.108.4",
+      "decision": "Full independent translation restored as separate draft; source hash proof required before canonical indexing.",
+      "candidate": "data/translation-drafts/P263-thucydides-8.108.4.json"
+    },
+    {
+      "ref": "8.109.2",
+      "decision": "Final editorial bracket retained; no continuation invented."
+    }
+  ],
+  "notes": [
+    "Greek-only; all indexed refs and existing source hashes preserved; no independent recomputation of earlier fingerprints.",
+    "P262 CI success verified. Existing traversal figures inherited, not recertified.",
+    "Public edition comparison does not imply critical-edition or production certification."
+  ]
+}

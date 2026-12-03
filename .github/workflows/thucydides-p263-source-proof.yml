@@ -1,0 +1,52 @@
+name: Thucydides P263 canonical source proof
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/translation-drafts/P263-thucydides-8.108.4.json'
+      - '.github/workflows/thucydides-p263-source-proof.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Reconstruct and verify immutable corpus
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+          python3 tools/verify_consolidated.py
+      - name: Extract exact canonical passage and check public-edition alignment
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, zipfile, unicodedata
+          from pathlib import Path
+          from tools.apply_translation_deltas import ROOT, BASE_NAME
+          draft=json.loads((ROOT/'data/translation-drafts/P263-thucydides-8.108.4.json').read_bytes())
+          corpus=ROOT/BASE_NAME
+          digest=hashlib.sha256(corpus.read_bytes()).hexdigest()
+          assert digest==draft['source_corpus_sha256'], 'Unexpected corpus hash'
+          with zipfile.ZipFile(corpus) as z:
+              ed=json.loads(z.read(draft['edition_file']))
+          rows=[s for s in ed['sections'] if str(s['ref'])==draft['ref']]
+          assert len(rows)==1 and rows[0]['label']==draft['label'], 'Reference or label mismatch'
+          grc=rows[0]['grc']
+          assert grc.strip()
+          def norm(s):
+              s=unicodedata.normalize('NFD',s.lower()).replace('\u0345','ι')
+              return ''.join(c for c in s if c.isalpha()).replace('ς','σ')
+          proof={'ref':draft['ref'],'label':rows[0]['label'],'source_corpus_sha256':digest,'source_grc_sha256':hashlib.sha256(grc.encode('utf-8')).hexdigest(),'grc_characters':len(grc),'canonical_grc':grc,'normalized_public_edition_match':norm(grc)==norm(draft['source_grc']),'status':'CANONICAL_SOURCE_EXTRACTED_NOT_INDEXED'}
+          Path('P263-source-proof.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps(proof,ensure_ascii=False))
+          PY
+      - name: Retain source proof
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: thucydides-P263-source-proof
+          path: P263-source-proof.json
+          retention-days: 7
