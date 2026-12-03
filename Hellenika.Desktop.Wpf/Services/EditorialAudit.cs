@@ -193,11 +193,15 @@ internal static class EditorialAudit
             throw new InvalidDataException("Herodotus volume selection omitted sections.");
 
         var samples=new List<SampleResult>();
-        var (herodotusWork,herodotusBook)=ThucydidesEditions.Create(herodotus,herodotusDetail,1);
-        var herodotusSample=Sample(output,"herodotus-book-i-grc",herodotusWork,herodotusBook,Modes[0]);
-        if(herodotusSample.tocTargets.Length!=herodotusBook.Sections.Count)
-            throw new InvalidDataException("Herodotus Book I export omitted sections.");
-        samples.Add(herodotusSample);
+        string[] herodotusVolumes=["i","ii","iii","iv","v","vi","vii","viii","ix"];
+        for(int index=0;index<herodotusVolumes.Length;index++)
+        {
+            var (work,detail)=ThucydidesEditions.Create(herodotus,herodotusDetail,index+1);
+            var sample=Sample(output,$"herodotus-book-{herodotusVolumes[index]}-grc",work,detail,Modes[0]);
+            if(sample.tocTargets.Length!=detail.Sections.Count)
+                throw new InvalidDataException($"Herodotus volume {index+1} export omitted sections.");
+            samples.Add(sample);
+        }
         foreach(var (volume,number) in new[]{(1,"i"),(2,"ii")})
         {
             var (work,detail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,volume);
