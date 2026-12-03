@@ -132,6 +132,62 @@ def main():
         short_index.append({**{k:v for k,v in candidate.items() if k!="sections"},"rank":rank,"file":filename})
     write_json(args.output/"short-untranslated-index.json",{"status":"SOURCE_ONLY_NOT_TRANSLATED","eligible_works":len(short_candidates),"exported_works":len(short_index),"ranking":"estimated Greek word count, section count, work ID","works":short_index})
     summary["short_untranslated"]={"eligible_works":len(short_candidates),"exported_works":len(short_index)}
+    # SHORT draft reconciliation: read-only, never promotes draft counts to runtime.
+    first_index=json.loads((ROOT/"data/library-audit/P220/0343e7dfd823/short-untranslated-index.json").read_text(encoding="utf-8"))
+    first_ids={w["work_id"] for w in first_index["works"]}
+    short_seen=set()
+    short_report=[]
+    short_reviewed=[]
+    short_fingerprints={}
+    current_rows={r["work_id"]:r for r in rows}
+    with zipfile.ZipFile(corpus) as short_zip:
+        for draft_path in sorted((ROOT/"data/translation-drafts").glob("SHORT-*-short-works-el.json")):
+            pack=json.loads(draft_path.read_text(encoding="utf-8"))
+            if pack.get("language")!="el":
+                raise ValueError("Unexpected SHORT language: "+str(draft_path))
+            for work in pack["works"]:
+                wid=work["work_id"]
+                if wid in short_seen:
+                    raise ValueError("Duplicate SHORT work: "+wid)
+                short_seen.add(wid)
+                current=current_rows[wid]
+                if work["bundle"]!=current["bundle"]:
+                    raise ValueError("SHORT bundle mismatch: "+wid)
+                edition=json.loads(short_zip.read("editions/"+current["bundle"]+".json"))
+                actual={str(s["ref"]):s for s in edition["sections"] if str(s.get("grc","")).strip()}
+                refs=set()
+                for s in work["sections"]:
+                    ref=str(s["ref"])
+                    if ref in refs or ref not in actual:
+                        raise ValueError("SHORT duplicate or missing ref: "+wid+"/"+ref)
+                    refs.add(ref)
+                    src=actual[ref]
+                    if s["grc"]!=src["grc"] or s["label"]!=src.get("label","") or s["source_grc_sha256"]!=hashlib.sha256(src["grc"].encode("utf-8")).hexdigest():
+                        raise ValueError("SHORT source mismatch: "+wid+"/"+ref)
+                    if not str(s.get("modern_greek","")).strip() or not str(s.get("editorial_note","")).strip():
+                        raise ValueError("SHORT missing rendering or note: "+wid+"/"+ref)
+                if refs!=set(actual):
+                    raise ValueError("SHORT incomplete ref inventory: "+wid)
+                fingerprint=hashlib.sha256("\\n".join(actual[ref]["grc"] for ref in actual).encode("utf-8")).hexdigest()
+                short_fingerprints.setdefault(fingerprint,[]).append(wid)
+                status=work.get("review_status","ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED")
+                existing=set(edition.get("directGreek",{}).get("sections",{}))|delta.get(wid,set())
+                internally_reviewed=status=="INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED" and all(s.get("requires_philological_review") is False for s in work["sections"])
+                entry={"work_id":wid,"bundle":work["bundle"],"draft_file":str(draft_path.relative_to(ROOT)),"sections":len(refs),"status":status,"existing_translation_refs":sorted(refs&existing),"source_fingerprint":fingerprint,"internally_reviewed":internally_reviewed}
+                short_report.append(entry)
+                if internally_reviewed and not refs&existing:
+                    short_reviewed.append(entry)
+    first_done=first_ids&short_seen
+    write_json(args.output/"short-draft-audit.json",{"status":"SOURCE_ALIGNMENT_VERIFIED_NOT_RUNTIME_CERTIFICATION","first_group_total":len(first_ids),"first_group_processed":len(first_done),"first_group_missing":sorted(first_ids-short_seen),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"internally_reviewed_records":sum(x["internally_reviewed"] for x in short_report),"status_counts":dict(Counter(x["status"] for x in short_report)),"exact_parallel_groups":[v for v in short_fingerprints.values() if len(v)>1],"records":short_report})
+    write_json(args.output/"short-reviewed-integration-candidates.json",{"status":"CANDIDATES_ONLY_NOT_APPLIED","records":short_reviewed,"note":"Source alignment and absence of an existing translation are structural checks, not independent philological certification."})
+    next_index=[]
+    for rank,candidate in enumerate((x for x in short_candidates if x["work_id"] not in short_seen),1):
+        if rank>100: break
+        filename=f"short-next-{candidate['work_id']}-source.json"
+        write_json(args.output/filename,candidate)
+        next_index.append({**{k:v for k,v in candidate.items() if k!="sections"},"rank":rank,"file":filename})
+    write_json(args.output/"short-next-untranslated-index.json",{"status":"SOURCE_ONLY_NOT_TRANSLATED","excluded_processed_records":len(short_seen),"exported_works":len(next_index),"ranking":"estimated Greek word count, section count, work ID","works":next_index})
+    summary["short_drafts"]={"first_group_total":len(first_ids),"first_group_processed":len(first_done),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"reviewed_integration_candidates":len(short_reviewed),"next_group_exported":len(next_index)}
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
     # Translation coverage affects priority, but every catalogue work can receive a synopsis.
     queue=[r for r in rows if not r["backcover_paragraphs"]]
