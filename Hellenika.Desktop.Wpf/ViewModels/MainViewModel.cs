@@ -209,7 +209,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
             }
             Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
             Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
-            Changed(nameof(ThucydidesEditionVisibility));
+            Changed(nameof(BookEditionVisibility));
+            Changed(nameof(BookEditionLabels));
             UpdateEdition();
             Changed(nameof(TableOfContents));
             Changed(nameof(TocSelectedIndex));
@@ -233,24 +234,24 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public BookDetail? CurrentBook =>_detail;
     private int _editionIndex;
     private (WorkRecord Work, BookDetail Detail)? _edition;
-    public Visibility ThucydidesEditionVisibility=>SelectedWork?.Id=="dny-aa" && _detail!=null
+    public Visibility BookEditionVisibility=>ThucydidesEditions.CountFor(SelectedWork?.Id)>0 && _detail!=null
         ?Visibility.Visible:Visibility.Collapsed;
-    public IReadOnlyList<string> ThucydidesEditionLabels { get; } =
-        new[] { "Όλες οι Ιστορίαι" }.Concat(Enumerable.Range(1,ThucydidesEditions.VolumeCount)
+    public IReadOnlyList<string> BookEditionLabels =>
+        new[] { "Όλες οι Ιστορίαι" }.Concat(Enumerable.Range(1,ThucydidesEditions.CountFor(SelectedWork?.Id))
             .Select(volume=>"Ιστορίαι · "+ThucydidesEditions.VolumeName(volume))).ToArray();
     public int EditionIndex
     {
         get=>_editionIndex;
         set
         {
-            if(value<0 || value>ThucydidesEditions.VolumeCount || value==_editionIndex)return;
+            if(value<0 || value>ThucydidesEditions.CountFor(SelectedWork?.Id) || value==_editionIndex)return;
             _editionIndex=value;
             UpdateEdition();
         }
     }
     private void UpdateEdition()
     {
-        _edition=SelectedWork is { Id:"dny-aa" } work && _detail is { } detail && _editionIndex>0
+        _edition=SelectedWork is { } work && _detail is { } detail && _editionIndex>0
             ?ThucydidesEditions.Create(work,detail,_editionIndex):null;
         Changed(nameof(EditionIndex));
         Changed(nameof(EditionWork));

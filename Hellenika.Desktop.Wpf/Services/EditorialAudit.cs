@@ -176,7 +176,28 @@ internal static class EditorialAudit
         File.WriteAllText(Path.Combine(output,"thucydides-faces.json"),
             JsonSerializer.Serialize(thucydidesFaces,new JsonSerializerOptions{WriteIndented=true}));
 
+        var herodotus=repository.Works.Single(work=>work.Id=="elu-aa");
+        var herodotusDetail=repository.ReadBook(herodotus);
+        int herodotusSections=0;
+        for(int volume=1;volume<=ThucydidesEditions.CountFor(herodotus.Id);volume++)
+        {
+            var (work,detail)=ThucydidesEditions.Create(herodotus,herodotusDetail,volume);
+            if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
+               detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException($"Incomplete Herodotus edition: {work.Id}.");
+            CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
+            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            herodotusSections+=detail.Sections.Count;
+        }
+        if(herodotusSections!=herodotusDetail.Sections.Count)
+            throw new InvalidDataException("Herodotus volume selection omitted sections.");
+
         var samples=new List<SampleResult>();
+        var (herodotusWork,herodotusBook)=ThucydidesEditions.Create(herodotus,herodotusDetail,1);
+        var herodotusSample=Sample(output,"herodotus-book-i-grc",herodotusWork,herodotusBook,Modes[0]);
+        if(herodotusSample.tocTargets.Length!=herodotusBook.Sections.Count)
+            throw new InvalidDataException("Herodotus Book I export omitted sections.");
+        samples.Add(herodotusSample);
         foreach(var (volume,number) in new[]{(1,"i"),(2,"ii")})
         {
             var (work,detail)=ThucydidesEditions.Create(thucydides,thucydidesDetail,volume);

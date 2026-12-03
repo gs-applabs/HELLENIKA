@@ -320,7 +320,7 @@
          <Expander x:Name="SourcesPanel" Header="Πηγές και άδειες" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0" IsExpanded="True">
           <TextBox Text="{Binding SourcesText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0" Background="Transparent" FontSize="12" Padding="4,6" AutomationProperties.Name="Πηγές και άδειες"/>
          </Expander>
-         <ComboBox Visibility="{Binding ThucydidesEditionVisibility}" ItemsSource="{Binding ThucydidesEditionLabels}"
+         <ComboBox Visibility="{Binding BookEditionVisibility}" ItemsSource="{Binding BookEditionLabels}"
                    SelectedIndex="{Binding EditionIndex}" Margin="0,8,0,0" AutomationProperties.Name="Βιβλίο για εξώφυλλα, προεπισκόπηση και εξαγωγή"/>
          <Expander x:Name="BackcoverPanel" Header="Οπισθόφυλλο · Εκδοτική τεκμηρίωση" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0">
           <StackPanel Margin="4,8">

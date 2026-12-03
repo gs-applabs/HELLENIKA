@@ -8,24 +8,34 @@ namespace Hellenika.Desktop.Wpf.Services;
 internal static class ThucydidesEditions
 {
     private const string Prefix="Hellenika.Editions.";
-    private static readonly Lazy<Dictionary<int,string[]>> Synopses=new(() =>
+    private static Lazy<Dictionary<int,string[]>> LoadSynopses(string series)=>new(() =>
     {
-        using var stream=Open("thucydides.json");
-        return JsonSerializer.Deserialize<Dictionary<int,string[]>>(stream) ?? throw new InvalidDataException("Missing Thucydides synopses.");
+        using var stream=Open(series+".json");
+        return JsonSerializer.Deserialize<Dictionary<int,string[]>>(stream) ?? throw new InvalidDataException("Missing edition synopses.");
     });
+    private static readonly Lazy<Dictionary<int,string[]>> Synopses=LoadSynopses("thucydides");
+    private static readonly Lazy<Dictionary<int,string[]>> HerodotusSynopses=LoadSynopses("herodotus");
     private static readonly (string Key, string Number)[] Volumes=
     [
         ("i","Α"), ("ii","Β"), ("iii","Γ"), ("iv","Δ"),
-        ("v","Ε"), ("vi","ΣΤ"), ("vii","Ζ"), ("viii","Η")
+        ("v","Ε"), ("vi","ΣΤ"), ("vii","Ζ"), ("viii","Η"), ("ix","Θ")
     ];
-    internal static int VolumeCount=>Volumes.Length;
+    internal static int VolumeCount=>Volumes.Length-1;
+    internal static int CountFor(string? workId)=>workId switch
+    {
+        "dny-aa"=>VolumeCount,
+        "elu-aa"=>Volumes.Length,
+        _=>0
+    };
     private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] Artwork=Volumes
-        .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt(volume.Key))).ToArray();
+        .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt("thucydides",volume.Key))).ToArray();
+    private static readonly Lazy<(BitmapImage Front,BitmapImage Back)>[] HerodotusArtwork=Volumes
+        .Select(volume=>new Lazy<(BitmapImage Front,BitmapImage Back)>(()=>ReadArt("herodotus",volume.Key))).ToArray();
     internal static string VolumeName(int volume)=>"Βιβλίο "+Volumes[volume-1].Number+"΄";
     private static Stream Open(string name)=>typeof(ThucydidesEditions).Assembly.GetManifestResourceStream(Prefix+name)
         ??throw new InvalidDataException("Missing embedded edition resource: "+name);
-    private static (BitmapImage,BitmapImage) ReadArt(string roman)=>
-        (Decode($"thucydides-book-{roman}-cover.webp"),Decode($"thucydides-book-{roman}-back-cover.webp"));
+    private static (BitmapImage,BitmapImage) ReadArt(string series,string roman)=>
+        (Decode($"{series}-book-{roman}-cover.webp"),Decode($"{series}-book-{roman}-back-cover.webp"));
     private static BitmapImage Decode(string name)
     {
         using var stream=Open(name);
@@ -35,16 +45,17 @@ internal static class ThucydidesEditions
     }
     internal static (WorkRecord Work,BookDetail Detail) Create(WorkRecord work,BookDetail detail,int volume)
     {
-        if (volume<1 || volume>VolumeCount) throw new ArgumentOutOfRangeException(nameof(volume));
+        if (volume<1 || volume>CountFor(work.Id)) throw new ArgumentOutOfRangeException(nameof(volume));
         string prefix=volume.ToString(System.Globalization.CultureInfo.InvariantCulture)+".";
         var sections=detail.Sections.Where(section=>section.Ref.StartsWith(prefix,StringComparison.Ordinal)).ToArray();
-        var art=Artwork[volume-1].Value;
+        bool isHerodotus=work.Id=="elu-aa";
+        var art=(isHerodotus?HerodotusArtwork:Artwork)[volume-1].Value;
         return (new WorkRecord {
             Id=work.Id+"-"+volume,Title=work.Title+" · "+VolumeName(volume),
             AuthorId=work.AuthorId,AuthorName=work.AuthorName,Genre=work.Genre,Bundle=work.Bundle,
             SeriesSeal=work.SeriesSeal,FrontArtwork=art.Front,BackArtwork=art.Back
         },new BookDetail {
-            Sections=sections,BackcoverParagraphs=Synopses.Value[volume],
+            Sections=sections,BackcoverParagraphs=(isHerodotus?HerodotusSynopses:Synopses).Value[volume],
             EditorialNote=detail.EditorialNote,Sources=detail.Sources
         });
     }
