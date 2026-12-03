@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 229,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "iti-ac",
+  "edition_file": "editions/eulogikon-iti-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "ec2fa3f52677279ed6ea1679dc55cf308ea7d3bd",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "unit_1.1",
+      "source_grc_sha256": "e61e4c4f265c006f8d8d9610c6e71b46cf4bf372cd2ba143abbdfb36d2f6484b",
+      "grc_characters": 30,
+      "modern_greek": "Αν, αφού μάθαινα, δεν ήταν αναγκαίο",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "unit_1.2",
+      "source_grc_sha256": "92928fd75249da84a2630699e489a0f065c6a741a66c7682b16909317f7483a3",
+      "grc_characters": 120,
+      "modern_greek": "να πάθω όσα είναι αναπόφευκτο να πάθω, τότε πρέπει βέβαια να μάθω. Αν όμως πρέπει να πάθω, ακόμη κι αν μάθω, γιατί πρέπει να μάθω; Άρα δεν πρέπει να μαθαίνω όσα είναι αναπόφευκτο να πάθω· γιατί πρέπει",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "unit_1.3",
+      "source_grc_sha256": "4b18daaf229a1d5f540e9ce7980e205a324a8cf576dd12c365bada1c3428818c",
+      "grc_characters": 7,
+      "modern_greek": "να τα πάθω.",
+      "requires_philological_review": true
+    }
+  ]
+}

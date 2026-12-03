@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 234,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "coo-ab",
+  "edition_file": "editions/eulogikon-coo-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "2f5f841ed0c45d32061484dcc66c96a53663eaca",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "77450bf3a96720b0ebdef06d636c6a93cc49e51ff0e8ae39780911c1d7d14162",
+      "grc_characters": 140,
+      "modern_greek": "[Πορφύριος, Ομηρικά ζητήματα, I 137,14:] Ο Νέσσος ο Χίος μακραίνει ακόμη και το α [στο Ι 378: «τίω δέ μιν ἐν καρὸς αἴσηι»], χωρίς να νοιάζεται καθόλου για το μέτρο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "09037a5ff2402ee1093ef2f9c31c1b46b7104e8f5bbb9d450942cc09f8715ecb",
+      "grc_characters": 100,
+      "modern_greek": "[Πρόκλος, σχόλιο στα Έργα του Ησιόδου 84:] Ο Νέσσος ο Χίος [ερμηνεύει το «διάκτορον»] από το ότι οδηγεί τις ψυχές των νεκρών.",
+      "requires_philological_review": true
+    }
+  ]
+}

@@ -6452,10 +6452,112 @@
       "new_el": 48,
       "words": 2178,
       "pass": 227
+    },
+    {
+      "path": "data/translation-deltas/P228.json",
+      "git_blob": "5a3f1b07f66a6c3120a9263837bb58002424d74e",
+      "work_id": "atg-ac",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 43,
+      "pass": 228
+    },
+    {
+      "path": "data/translation-deltas/P229.json",
+      "git_blob": "7844bd0fc9cdd812b32ec015770c95e7c84ad0e5",
+      "work_id": "iti-ac",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 46,
+      "pass": 229
+    },
+    {
+      "path": "data/translation-deltas/P230.json",
+      "git_blob": "de89c1b760330b3a6ffae631c96bed65dfc7cd45",
+      "work_id": "hhq-aa",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 43,
+      "pass": 230
+    },
+    {
+      "path": "data/translation-deltas/P231.json",
+      "git_blob": "4aedff8106c90b88461f65f3010c94879c089040",
+      "work_id": "vmw-al",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 29,
+      "pass": 231
+    },
+    {
+      "path": "data/translation-deltas/P232.json",
+      "git_blob": "cd85929b97412ce430d3031f83f0794826427847",
+      "work_id": "czs-ae",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 44,
+      "pass": 232
+    },
+    {
+      "path": "data/translation-deltas/P233.json",
+      "git_blob": "b4a0300b043ad5150446896c75836de69d076aa7",
+      "work_id": "fbe-ac",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 51,
+      "pass": 233
+    },
+    {
+      "path": "data/translation-deltas/P234.json",
+      "git_blob": "6cfc311ad2b82cbba9b2ab135891120a737bb6b1",
+      "work_id": "coo-ab",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 52,
+      "pass": 234
+    },
+    {
+      "path": "data/translation-deltas/P235.json",
+      "git_blob": "d9319d859bd97d9bec6f25b8bc86857501eed025",
+      "work_id": "aaa-ac",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 55,
+      "pass": 235
     }
   ],
   "effective_counts": {
-    "el": 46100,
+    "el": 46122,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -6464,8 +6566,8 @@
   "active_batch": {
     "number": 11,
     "target": 500,
-    "completed": 400,
-    "remaining_target": 100
+    "completed": 422,
+    "remaining_target": 78
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -6615,6 +6717,86 @@
       "base_refs": 0,
       "delta_refs": 4,
       "completed_at_pass": 226,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "atg-ac": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 228,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "iti-ac": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 229,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hhq-aa": {
+      "title": "Ἀποσπάσματα καὶ Τίτλος",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 230,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "vmw-al": {
+      "title": "Σχόλια εἰς Ὕμνον Γ΄",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 231,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "czs-ae": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 232,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "fbe-ac": {
+      "title": "Ἀποσπάσματα περὶ Ἁρμονίας",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 233,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "coo-ab": {
+      "title": "Ἀποσπάσματα περὶ Ὁμηρικῆς Ἑρμηνείας",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 234,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "aaa-ac": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 235,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },

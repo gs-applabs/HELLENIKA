@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 232,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "czs-ae",
+  "edition_file": "editions/eulogikon-czs-ae.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "1c9f47c6f6001a7ce2ff1c2789db9afb1496049c",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 179.1",
+      "source_grc_sha256": "b081b79e4130523372a4fb70ac7009ee086954742fee9737eef676919f883595",
+      "grc_characters": 54,
+      "modern_greek": "Είναι μάλλον ιωνικό ιδίωμα. Γιατί αυτοί πολλά από τα ουσιαστικά",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 179.2",
+      "source_grc_sha256": "c333930b04e5345208c6c30e9721ab56a803691836b23f417085629c573f47fc",
+      "grc_characters": 37,
+      "modern_greek": "συνηθίζουν να τα εκφέρουν στο θηλυκό, όπως",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 179.3",
+      "source_grc_sha256": "46157a6bd2e1bf2e08001b7ac39fc03ea8156af0a5b7a78c7177f5df473bf81c",
+      "grc_characters": 117,
+      "modern_greek": "«τὴν λίθον», «τὴν κίονα» και ακόμη «τὴν μαραθῶνα». Ο Κρατίνος: «εὐιπποτάτη μαραθών» (Μαραθώνας με εξαίρετα άλογα). Ο Νίκανδρος: «ἐυκτιμένην μαραθῶνα» (καλοχτισμένη Μαραθώνα).",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 180",
+      "source_grc_sha256": "6fcc9aa0b9c3144c251bbddf284fb6d94f48086b8bea00188b3deb8e4316a579",
+      "grc_characters": 39,
+      "modern_greek": "«Αγγείο κρασιού»: Ηρόδοτος και Κρατίνος.",
+      "requires_philological_review": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 228,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "atg-ac",
+  "edition_file": "editions/eulogikon-atg-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "ec2fa3f52677279ed6ea1679dc55cf308ea7d3bd",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "50f8b01959aa9a0daeda1d9adfe7d2f26d5f2dff17bd8422e5ea2ccbe34f11e1",
+      "grc_characters": 39,
+      "modern_greek": "Ακούστε, λαέ! Ο Σουσαρίων λέει τα εξής, γιος",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "a99fcb3dbb23b6911dde69262853cfd6cd98acf1bd89d13df9beb89ed49cba73",
+      "grc_characters": 17,
+      "modern_greek": "του Φιλίνου, από τα Μέγαρα,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "b33f34fe6ffe01462784f06005fd1de06a2e825cf19927b013537b79fd33a75a",
+      "grc_characters": 132,
+      "modern_greek": "από τον Τριποδίσκο: κακό είναι οι γυναίκες, κι όμως, συμπολίτες, δεν γίνεται να κατοικείς σε σπίτι χωρίς κακό. Γιατί και το να παντρευτείς και το να μην παντρευτείς είναι κακό.",
+      "requires_philological_review": true
+    }
+  ]
+}

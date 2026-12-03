@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 231,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "vmw-al",
+  "edition_file": "editions/eulogikon-vmw-al.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "1c9f47c6f6001a7ce2ff1c2789db9afb1496049c",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 48",
+      "source_grc_sha256": "2b564f5d5162e17ec052de05b733c59195f01eb45d36451521b0b85e8e61efc6",
+      "grc_characters": 51,
+      "modern_greek": "Μελιγουνίς ονομαζόταν παλαιότερα η σημερινή Λιπάρα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 50",
+      "source_grc_sha256": "07995c7a21852ad161ccf730909cd17daad221c047c1900bc5ac93f89b164e37",
+      "grc_characters": 25,
+      "modern_greek": "τετύκοντο: κατασκεύαζαν.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 52",
+      "source_grc_sha256": "b3630e2afb306dd821b9cb54190284117213bb5e3997e03ee24595ee8f5497d2",
+      "grc_characters": 122,
+      "modern_greek": "[Στις πλαγιές της Όσσας:] Η Όσσα είναι πολύ ψηλό βουνό της Θεσσαλίας· πρηόνες είναι οι ψηλότεροι και βραχώδεις λόφοι των βουνών.",
+      "requires_philological_review": true
+    }
+  ]
+}

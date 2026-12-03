@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 230,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hhq-aa",
+  "edition_file": "editions/eulogikon-hhq-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "1c9f47c6f6001a7ce2ff1c2789db9afb1496049c",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "345",
+      "source_grc_sha256": "879e0a1725595bd9cf7aced8fb88a369bea264f7a34aacb91b119a4e66b06b56",
+      "grc_characters": 118,
+      "modern_greek": "[Στον Έρωτα:] Δεν υπάρχει στη ζωή συμφορά πιο άθλια από τη φτώχεια· γιατί, ακόμη κι αν είσαι από τη φύση σου αξιόλογος, αν είσαι φτωχός θα γίνεις περίγελος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "346",
+      "source_grc_sha256": "ebe3ab9acae9d86916b0c962caeaf8d8c59491d34cf376c799fe167e9fc7470c",
+      "grc_characters": 81,
+      "modern_greek": "Γιατί τα χρήματα κάνουν τους πάντες και συνετούς, και μόνο σ' αυτά βρίσκεται η σωφροσύνη.",
+      "requires_philological_review": true
+    }
+  ]
+}

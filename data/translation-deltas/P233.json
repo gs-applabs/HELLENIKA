@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 233,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fbe-ac",
+  "edition_file": "editions/eulogikon-fbe-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "2f5f841ed0c45d32061484dcc66c96a53663eaca",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "120b1",
+      "source_grc_sha256": "d502399c69addb64f37b19c9fae4ba394d41539b567d742551bc8399d596aea5",
+      "grc_characters": 141,
+      "modern_greek": "[Σχόλιο Ν στη Θεογονία του Ησιόδου, 937:] «Ἁρμονίην»: την ένωση των σωμάτων. Ο Έφορος, στο έργο όπου λέει ότι η Αρμονία είναι [κόρη] του Δία και της Ηλέκτρας…",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "120b2",
+      "source_grc_sha256": "1875efffc33902e1df0c9ac8bb390409bcd262d94e3dea4ba15026d0ee0f4747",
+      "grc_characters": 62,
+      "modern_greek": "[Σχόλιο Χ, στο ίδιο χωρίο:] «Ἁρμονία»: η ένωση των σωμάτων.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "120b2",
+      "source_grc_sha256": "35deef6f454e8615685173f295ec937367a34726795f7f4a65855013a5b31a05",
+      "grc_characters": 47,
+      "modern_greek": "Ο Έφορος λέει ότι η Αρμονία είναι [κόρη] της Ηλέκτρας και του Δία.",
+      "requires_philological_review": true
+    }
+  ]
+}

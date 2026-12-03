@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 235,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "aaa-ac",
+  "edition_file": "editions/eulogikon-aaa-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5d404de84f4b717d38974491465e0c50246f4cb5",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "3b,451,T 1",
+      "source_grc_sha256": "ecdc36597d0ce0311f59da7ebfe94354d6f9774188f7e14f91f681820d87e450",
+      "grc_characters": 137,
+      "modern_greek": "[Κλήμης Αλεξανδρεύς, Στρωματείς 6.26.7:] Τα έργα του Ησιόδου τα μετέτρεψαν σε πεζό λόγο και τα παρουσίασαν ως δικά τους οι ιστοριογράφοι Εύμηλος και Ακουσίλαος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "3b,451,T 2",
+      "source_grc_sha256": "c28bb57ffcc27b23219afb748bc0cd6e222dc42cc1dcd7d2358bcb05e2b74a5e",
+      "grc_characters": 165,
+      "modern_greek": "[Παυσανίας 2.1.1:] Ο Εύμηλος, γιος του Αμφιλύτου, από τους λεγόμενους Βακχιάδες, ο οποίος λέγεται ότι συνέθεσε και τα έπη, αναφέρει στην Κορινθιακή συγγραφή — αν πράγματι η συγγραφή είναι του Ευμήλου.",
+      "requires_philological_review": true
+    }
+  ]
+}
