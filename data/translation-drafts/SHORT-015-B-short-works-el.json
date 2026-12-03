@@ -1,0 +1,407 @@
+{
+  "pass": "SHORT-015-B",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_NOT_RUNTIME_APPLIED",
+  "note": "Three second-cohort records; two requiring further review and one fragmentary trace only. Parallel material is not a distinct textual translation.",
+  "works": [
+    {
+      "work_id": "fly-aa",
+      "bundle": "eulogikon-fly-aa",
+      "title": "Ἀποσπάσματα περὶ Θεῶν καὶ Βροτῶν",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-fly-aa-source.json",
+      "source_blob_sha": "d56be4d398fb20277e3a00c70c1c4b803a1453d8",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "πέλανον καλοῦμεν ἡμεῖς οἱ θεοί, ἃ καλεῖτε",
+          "source_grc_sha256": "b012f5e7b16e6e67dd5d01e4f5122a065cdfc0f6aaa80dee7022e00877f6024d",
+          "modern_greek": "Πέλανο ονομάζουμε εμείς οι θεοί όσα εσείς αποκαλείτε",
+          "editorial_note": "Παράλληλη καταχώριση fly-ab· πέλανος: προσφορά από αλεύρι ή πολτό.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "σεμνῶς ἄλφιθ’ ὑμεῖς οἱ βροτοί.",
+          "source_grc_sha256": "63d2dbe2df3ee1676685d7a0069429806bd2badbb64f2873c0188e6773fe07e7",
+          "modern_greek": "με επισημότητα κριθάλευρο, εσείς οι θνητοί.",
+          "editorial_note": "Διατηρείται η κωμική αντιδιαστολή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2",
+          "grc": "Μέλητον τὸν ἀπὸ Ληναίου νεκρόν",
+          "source_grc_sha256": "3d82b4b7840e887a15e5da6c7355f60ecf6bdebc144fc8763149b71c77234368",
+          "modern_greek": "Τον νεκρό Μέλητο από το Λήναιο.",
+          "editorial_note": "Απομονωμένη αιτιατική· η ακριβής ταυτότητα δεν συμπληρώνεται.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3",
+          "grc": "ὦ βατίδες, ὦ γλαύκων κάρα",
+          "source_grc_sha256": "c8285877ed26de402f8d19fe6c5c9b0619fbbaea4ab38bf0d40132388116668f",
+          "modern_greek": "Ω σαλάχια, ω κεφάλια γλαύκων.",
+          "editorial_note": "Πιθανή ονομασία ψαριών· παράλληλο fly-ab.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4.1",
+          "grc": "κεραμικὴν γαῖαν",
+          "source_grc_sha256": "287b0217cfbe9c6162562df6c41e768ba6d4b588e7db2c651ca09f41bddd5937",
+          "modern_greek": "Τη γη του Κεραμεικού",
+          "editorial_note": "Συνέχεια στην επόμενη ενότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 4.2",
+          "grc": "στρέφων",
+          "source_grc_sha256": "38776acc09d19ae3a6da97a801e81eb329e7d33ed12a2dbec347b355010df4ce",
+          "modern_greek": "αναμοχλεύοντας.",
+          "editorial_note": "στρέφων: περιστρέφοντας, γυρίζοντας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "ναύκληρος",
+          "source_grc_sha256": "48af25bb7bf84dce348079e3e13d591c40445a928ad725a5341a787d5fd094e4",
+          "modern_greek": "Πλοιοκτήτης / κυβερνήτης εμπορικού πλοίου.",
+          "editorial_note": "ναύκληρος: ο υπεύθυνος ή ιδιοκτήτης εμπορικού πλοίου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 7",
+          "grc": "πολιτοκοπεῖν καὶ πολιτοκοπία",
+          "source_grc_sha256": "2585d3fbbcd43ff8306a815906b3eea7d77684d25e589ee8757dc9ca68aeb6dd",
+          "modern_greek": "Να κατασκευάζει κανείς πολίτες· κατασκευή πολιτών.",
+          "editorial_note": "πολιτοκοπεῖν, πολιτοκοπία: κωμικοί όροι, ενδεχομένως για καταχρηστική πολιτογράφηση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 8",
+          "grc": "τί οὖν γενόμενος εἰς ὀπὴν ἐνδύσομαι; ζητητέον· φέρ’ εἰ γενοίμην μυγαλῆ. ἀλλ’ Ἡγέλοχος οὗτός με μηνύσειεν ἂν ὁ τραγικὸς ἀνακράγοι τ’ ἂν εἰς ἐχθροὺς μέγα[ln_5]‘ἐκ κυμάτων γὰρ αὖθις αὖ γαλῆν ὁρῶ.‘",
+          "source_grc_sha256": "0d059ed7f13fbbfb90184f5db7a25ba5a382d865613edb9eadf6b2922b104028",
+          "modern_greek": "Τι λοιπόν να γίνω για να χωθώ σε μια τρύπα; Πρέπει να το σκεφτώ. Για να δω, αν γινόμουν μυγαλή. Μα αυτός ο τραγικός Ηγέλοχος θα με πρόδιδε και θα φώναζε δυνατά στους εχθρούς: «Γιατί πάλι μέσα από τα κύματα βλέπω νυφίτσα».",
+          "editorial_note": "Η μυγαλῆ (μυγαλή) διακρίνεται από το γαλῆν (νυφίτσα)· διατηρείται η παρωδία της τραγικής εκφοράς γαλήν/γαλῆν.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 10.1",
+          "grc": "φθείρεσθ’ ἐπίτριπτοι",
+          "source_grc_sha256": "b949ffc50a466844119120ff5d7590eba92d96adb689f17b07fa878dcba65299",
+          "modern_greek": "Χαθείτε, καταραμένοι",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 10.2",
+          "grc": "ψωμοκόλακες.",
+          "source_grc_sha256": "67b2ca47caa0728c8acf17cb39c1ee9eaafaf64bc801a908b9620bbf8ed6b70c",
+          "modern_greek": "κόλακες για ένα κομμάτι ψωμί.",
+          "editorial_note": "ψωμοκόλακες: κωμικό σύνθετο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 11",
+          "grc": "κεκτημένον",
+          "source_grc_sha256": "6f45788758d33d082520f308f15fca37ce3d807ea87e79a3f8f123335c3dbdd7",
+          "modern_greek": "Αυτόν που έχει αποκτήσει [κάτι].",
+          "editorial_note": "Απομονωμένη μετοχή· το αντικείμενο δεν σώζεται.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "daw-aj",
+      "bundle": "eulogikon-daw-aj",
+      "title": "Ἀποσπάσματα περὶ Ἀναξαγόρου καὶ Κοινωνίας",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-daw-aj-source.json",
+      "source_blob_sha": "6a7177855f7d75a02110fd11290a68aae81e06f7",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 344b",
+          "grc": "ὄκλασμα",
+          "source_grc_sha256": "23fcce20824c539ed36511cff3762eebccff258ba6a4aff47b33bb9d76ed004c",
+          "modern_greek": "Βαθύ κάθισμα / λύγισμα των γονάτων.",
+          "editorial_note": "ὄκλασμα: στάση οκλαδόν ή βαθύ λύγισμα, πιθανώς χορευτική κίνηση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 644b.1",
+          "grc": "ὅταν φίλοι",
+          "source_grc_sha256": "873058e9976168794b3aaf1b9be183fa1ebf61a45ac45c5aea14409dd41714e0",
+          "modern_greek": "Όταν οι φίλοι",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 644b.2",
+          "grc": "παρῆσαν ἐπὶ τὴν ἐκφοράν",
+          "source_grc_sha256": "9f03ae84ab820146aad0f27b10b012a22762b73ff77334b6f63b0f15cb749137",
+          "modern_greek": "ήταν παρόντες στην εκφορά του νεκρού.",
+          "editorial_note": "ἐκφορά: μεταφορά του νεκρού προς ταφή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 645b",
+          "grc": "εἷς ἐστι δοῦλος οἰκίας ὁ δεσπότης.",
+          "source_grc_sha256": "1e065563362cdb7de3b07a3ef4b1689e27471d8cef47d1e6531812ca8ef06248",
+          "modern_greek": "Ένας είναι ο δούλος του σπιτιού, ο αφέντης.",
+          "editorial_note": "Διατηρείται το παράδοξο γνωμικό.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 676b.1",
+          "grc": "ὁ δ’ Ἀναξαγόρου",
+          "source_grc_sha256": "9a90a6199ede8ee1ecab80061031690082c64bbf69f6b57aa445dc556ab2727b",
+          "modern_greek": "Κι αυτός του Αναξαγόρα",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 676b.2",
+          "grc": "τρόφιμος",
+          "source_grc_sha256": "eea230006796dfbfdd4e7232047e8ae6386343b5ca56e6c071cc5e363b4eed1d",
+          "modern_greek": "ο μαθητής,",
+          "editorial_note": "τρόφιμος: μαθητής, προστατευόμενος· δεν διπλασιάζεται στην απόδοση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 676b.3",
+          "grc": "χαιοῦ στρυφνὸς μὲν ἔμοιγε",
+          "source_grc_sha256": "fe13bbbc38261bc79fc61b17fcd0fe5106a95e16dfed4501eb329c5c8c2348fe",
+          "modern_greek": "[χαιοῦ: αβέβαιη γραφή], απότομος για μένα",
+          "editorial_note": "Η μορφή χαιοῦ απαιτεί έλεγχο· δεν συμπληρώνεται εικαστικά.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 676b.4",
+          "grc": "προσειπεῖν καὶ μισόγελως καὶ τωθάζειν οὐδὲ παρ’ οἶνον μεμαθηκώς, ἀλλ’ ὅ τι γράψαι, τοῦτ’ ἂν μέλιτος καὶ Σειρήνων ἐτετεύχει.",
+          "source_grc_sha256": "cac88e6fb4c6a2ee67115bba0a8a7b5b71f8cf26765b52402ae73a5ab651d5d4",
+          "modern_greek": "στη συνομιλία, μισούσε το γέλιο και δεν είχε μάθει ούτε στο κρασί να αστειεύεται· ό,τι όμως έγραφε, ήταν καμωμένο από μέλι και Σειρήνες.",
+          "editorial_note": "τωθάζειν: περιπαίζω, αστειεύομαι. Η μεταφορά δηλώνει τη γοητεία της γραφής.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 692b.1",
+          "grc": "διὰ τῆς",
+          "source_grc_sha256": "dfe3183650365cd180974fd903edfb254b41701def4f235721d9fd2d2496b247",
+          "modern_greek": "Μέσα από την",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 692b.2",
+          "grc": "τρήμης",
+          "source_grc_sha256": "161cd4e0ee27189bfb49a08a0120d8cb7020cfcd003761a60b4ba87299a4f34d",
+          "modern_greek": "τρύπα",
+          "editorial_note": "τρήμη: οπή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 692b.3",
+          "grc": "παρακύπτων",
+          "source_grc_sha256": "d9c7b862d28425bccc34562669dba661ca977a72ea39a1787cb99dea049997bd",
+          "modern_greek": "σκύβοντας για να κοιτάξει.",
+          "editorial_note": "παρακύπτω: προβάλλω το κεφάλι και κοιτάζω.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 739b",
+          "grc": "ἀκάτια",
+          "source_grc_sha256": "42bf36b7eb489810e392c88ed976e0135b824e4fd7afadd69cd502e286f6c913",
+          "modern_greek": "Μικρά πλοιάρια.",
+          "editorial_note": "ἀκάτια: υποκοριστικό του ἄκατος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 899b",
+          "grc": "ἀγὼν γὰρ οὐ μέλλοντος ἀθλητοῦ μένει ἀλκήν.",
+          "source_grc_sha256": "e7c451a0b052d384bf68e1c304959dd6edbd0823fc2bb97ef1eede4b34abf395",
+          "modern_greek": "Γιατί ο αγώνας δεν περιμένει την ανδρεία του αθλητή που χρονοτριβεί.",
+          "editorial_note": "μέλλων: αυτός που καθυστερεί· διατηρείται η γνωμική μορφή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 900b",
+          "grc": "κατ’ οἶκον ἐστρωφᾶτο μισητὸς βάβαξ.",
+          "source_grc_sha256": "8e350c5779779aa403f8d0f11dd311e805ec00847160c0adaee01ccca716726a",
+          "modern_greek": "Στριφογύριζε μέσα στο σπίτι ένας μισητός φλύαρος.",
+          "editorial_note": "βάβαξ: φλύαρος ή πολυλογάς, πιθανή ερμηνεία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 901b.1",
+          "grc": "ἄγροικός εἰμι· τὴν",
+          "source_grc_sha256": "18cf0f28d15d85c75134c4a584fcd1261ccce6b5a65ab13d0a27090452996656",
+          "modern_greek": "Είμαι χωριάτης· τη",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "book 901b.2",
+          "grc": "σκάφην",
+          "source_grc_sha256": "cadda1a84d494facdc90364258975acf2f00125dac98f0a8639607052ee4add4",
+          "modern_greek": "σκάφη",
+          "editorial_note": "σκάφη: σκαφίδι ή λεκάνη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "book 901b.3",
+          "grc": "σκάφην λέγω.",
+          "source_grc_sha256": "cde1e7bcb40930dae06214c59a9271dfa44b4a231d1260d013b64f408d240ed5",
+          "modern_greek": "σκάφη τη λέω.",
+          "editorial_note": "Παροιμιακή έκφραση για τον ευθύ λόγο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "book 902b.1",
+          "grc": "σὺ δ’ ἐκ",
+          "source_grc_sha256": "89b90671b2edebbf0f131f2bc6f2fc4b15f3bd2e0190a03fb9900220c40954e9",
+          "modern_greek": "Εσύ όμως από",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "book 902b.2",
+          "grc": "ποίου",
+          "source_grc_sha256": "7900b7a15bb6854ad4211ee83005032149ea339362377d67e00910ad0dc5d376",
+          "modern_greek": "ποιο",
+          "editorial_note": "Συνέχεια.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "book 902b.3",
+          "grc": "τελεῖς",
+          "source_grc_sha256": "74c4a5c93e8fdcbd1ebe7c0e029d98afdc798e9655aaf24f77c4dfd14590d0bd",
+          "modern_greek": "ανήκεις",
+          "editorial_note": "τελεῖν ἐκ: ανήκω σε ομάδα ή κατηγορία· η συντακτική σχέση είναι δυσχερής.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "21",
+          "label": "book 902b.4",
+          "grc": "τοῦ δαπέδου;",
+          "source_grc_sha256": "76238ba4640c1b30324bd56840376331287e92d2550e3714afa5b061ce6dd7b7",
+          "modern_greek": "δάπεδο;",
+          "editorial_note": "Πιθανή κωμική έκφραση περί καταγωγής· απαιτείται έλεγχος.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "qsg-bp",
+      "bundle": "eulogikon-qsg-bp",
+      "title": "Χρονικόν",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-qsg-bp-source.json",
+      "source_blob_sha": "187ac990c8b94d5793d553404d3bb83600c3564b",
+      "review_status": "FRAGMENTARY_TRACE_ONLY",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "Verso",
+          "grc": ".....",
+          "source_grc_sha256": "f85d30e7d95a052f65167f1f1095186d1190c91502b4ab7aedab460a6eab8870",
+          "modern_greek": "[…]",
+          "editorial_note": "Χάσμα χωρίς αναγνωρίσιμο κείμενο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "Verso",
+          "grc": "[ ]κ . [ [ ]τε .. [ [ε]θνη της [ ]ιας.",
+          "source_grc_sha256": "90bb53bb592a93f371fd2227e6c0a5eb529e2b8f3fc852dc3ab58a3c7a51802f",
+          "modern_greek": "[…] έθνη της […]",
+          "editorial_note": "Αποσπασματική γενική· δεν συμπληρώνεται το γεωγραφικό όνομα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "Verso",
+          "grc": "[ ]σιν. Αρα [ε]ν γαρ τω [] Αραβια [ ] [ ] . αι [ ] []οι γεγονασιν [Ε]υρωπ[η] [ ] [] προσηγοριας [Α]ρκαδες. []ωνες. του [ ] Ποντικοι. [ ]ανες. [ Πα]μφυλοι.",
+          "source_grc_sha256": "75fa3d2ee851c293ede8d457b688a3074c70b0059c2efa2d8402b86045141f8c",
+          "modern_greek": "[…] στην Αραβία […] έχουν γεννηθεί […] Ευρώπη […] ονομασίας […] Αρκάδες […] Ποντικοί […] Πάμφυλοι.",
+          "editorial_note": "Κατάλογος εθνών, με εκτεταμένες απώλειες· οι αποκαταστάσεις δεν θεωρούνται ασφαλείς.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "Verso",
+          "grc": "[ ] [ ] .. αι .....",
+          "source_grc_sha256": "83e239d25305ed8e295f714ea01e6077a9119831e2910b82367381315bfc727d",
+          "modern_greek": "[…]",
+          "editorial_note": "Ανεπαρκή λεκτικά ίχνη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "Recto,col1.(21)",
+          "grc": "........ ]ες ] ] ] ] ] ] ] . ν ] ] . ] .. ] .. ] .",
+          "source_grc_sha256": "38a5bd9cdc5cf8f7b36413e7765750cbfe1224e2a8b574a4569f005819ec98ef",
+          "modern_greek": "[…]",
+          "editorial_note": "Ανεπαρκή λεκτικά ίχνη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "Recto,col1.(21)",
+          "grc": "] ] . ] . ] ] .",
+          "source_grc_sha256": "f2f7f64a322919f1a959d1d285f67a524b38b2804bedf6bd5aebee4f1e9de68b",
+          "modern_greek": "[…]",
+          "editorial_note": "Ανεπαρκή λεκτικά ίχνη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "Recto,col1.(21)",
+          "grc": "........",
+          "source_grc_sha256": "d09f0ad06d6e59b908037317d6c044f7ababd3466cb46d5b901cf6f0855baf04",
+          "modern_greek": "[…]",
+          "editorial_note": "Χάσμα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "Recto,col2.(50)",
+          "grc": "........ μβ Τεκτοσ[αγες μγ Γαλατ[αι μδ Παφλ[αγονες με Φρυγε[ς μϛ .... [ . [ . ]αιαλ[ μζ Θετταλ[οι μη Μακαιδ[ονες μθ Θρακες [ ν Μυσοι [ να Βεσσοι [ νβ Δαρδαν[οι νγ Σαρμα[ται νδ Γρ[ νε Π[ [ νϛ Γ[ νζ Δ[ ........",
+          "source_grc_sha256": "c8e7af736e2f55e26550098096dba29b67198807babc8d0fd534896c65d276fa",
+          "modern_greek": "[…] 42. Τεκτόσαγες· 43. Γαλάτες· 44. Παφλαγόνες· 45. Φρύγες· 46. […]· 47. Θεσσαλοί· 48. Μακεδόνες· 49. Θράκες· 50. Μυσοί· 51. Βέσσοι· 52. Δάρδανοι· 53. Σαρμάτες· 54. Γρ[…]· 55. Π[…]· 56. Γ[…]· 57. Δ[…].",
+          "editorial_note": "Οι αριθμοί αποδίδονται από τα ελληνικά αριθμητικά σημεία. Τα ελλιπή εθνωνύμια διατηρούνται ως ίχνη, όχι εικαστικές συμπληρώσεις.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
