@@ -1,0 +1,31 @@
+name: Herodotus P268 canonical chapter alignment
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit_herodotus_chapter_alignment.py'
+      - '.github/workflows/herodotus-p268-canonical-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Reconstruct immutable corpus
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+          python3 tools/verify_consolidated.py
+      - name: Audit chapter alignment and translation coverage
+        run: python3 tools/audit_herodotus_chapter_alignment.py
+      - name: Retain mapping
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: P268-herodotus-canonical-audit
+          path: P268-herodotus-canonical-audit.json
+          retention-days: 7

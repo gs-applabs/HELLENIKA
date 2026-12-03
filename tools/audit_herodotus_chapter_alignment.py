@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Read-only inventory of Herodotus canonical sections and chapter drafts.
+Never merge chapter-level translations into paragraph-level runtime records.
+"""
+import hashlib
+import json
+import re
+import zipfile
+from collections import Counter, defaultdict
+from pathlib import Path
+from apply_translation_deltas import ROOT, BASE_NAME, stage, require
+
+WORK = "elu-aa"
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def chapter_key(ref):
+    s = str(ref).strip()
+    match = re.fullmatch(r"([1-9])\.(\d+)(?:\.\d+)*", s)
+    if match:
+        return f"{match[1]}.{int(match[2])}"
+    if s.lower() in {"1.pr","1.proem","1.0","1.0.1","pr","proem"}:
+        return "1.pr"
+    return None
+
+def main():
+    idx = load(ROOT/"data/translation-deltas/index.json")
+    corpus = ROOT / BASE_NAME
+    proof = stage(corpus, None, idx, verify_only=True)
+    with zipfile.ZipFile(corpus) as z:
+        cat = json.loads(z.read("catalog.json"))
+        w = next(w for w in cat["works"] if w["id"] == WORK)
+        name = "editions/" + w["bundle"] + ".json"
+        ed = json.loads(z.read(name))
+    rows = ed["sections"]
+    source = {str(s["ref"]):s for s in rows}
+    require(len(source)==len(rows), "Duplicate canonical ref")
+    base = set(ed.get("directGreek",{}).get("sections",{}))
+    indexed = [str(r) for d in idx["deltas"] if d["work_id"] == WORK for r in d["refs"]]
+    require(len(indexed)==len(set(indexed)) and not base.intersection(indexed), "Duplicate runtime translation")
+    require((base|set(indexed))<=set(source), "Unknown translated refs")
+    groups=defaultdict(list)
+    unknown=[]
+    for ref, row in source.items():
+        key=chapter_key(ref)
+        if key is None:
+            unknown.append({"ref":ref,"label":row.get("label")})
+            continue
+        grc=row["grc"]
+        require(grc.strip(),"Empty source: "+ref)
+        groups[key].append({"ref":ref,"label":row.get("label"),"grc_characters":len(grc),"source_grc_sha256":hashlib.sha256(grc.encode("utf-8")).hexdigest(),"translated":ref in base or ref in indexed})
+    drafts=defaultdict(list)
+    files=[]
+    for path in sorted((ROOT/"data/herodotus-edition-drafts").glob("*.json")):
+        d=load(path)
+        if d.get("language")!="el" or not isinstance(d.get("entries"),list):
+            continue
+        entries=d["entries"]
+        seen=set()
+        for e in entries:
+            ref=str(e["ref"])
+            require(ref not in seen and str(e.get("el","")).strip(), f"Duplicate/empty draft {path.name}: {ref}")
+            seen.add(ref)
+            drafts[ref].append(path.name)
+        files.append({"file":path.name,"entries":len(entries),"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+    duplicates={ref:files for ref,files in drafts.items() if len(files)>1}
+    unmapped=sorted(set(drafts)-set(groups))
+    mapping=[]
+    for key, records in groups.items():
+        mapping.append({"chapter":key,"canonical_sections":records,"draft_files":drafts.get(key,[]),"requires_segmentation":bool(drafts.get(key)) and len(records)>1})
+    by_book={}
+    for book in range(1,10):
+        group=[r for k,v in groups.items() if k.startswith(f"{book}.") for r in v]
+        by_book[str(book)]={"canonical_sections":len(group),"indexed_sections":sum(r["translated"] for r in group),"chapter_groups":sum(k.startswith(f"{book}.") for k in groups),"draft_chapters":sum(k.startswith(f"{book}.") for k in drafts)}
+    report={"status":"READ_ONLY_MAPPING_NOT_TRANSLATION_CERTIFICATION","work_id":WORK,"edition_file":name,"source_corpus_sha256":idx["base_corpus_sha256"],"materializer_proof":proof,"canonical_total":len(rows),"base_translated":len(base),"delta_translated":len(indexed),"by_book":by_book,"draft_files":files,"draft_unique_refs":len(drafts),"duplicate_draft_refs":duplicates,"unmapped_draft_refs":unmapped,"unknown_canonical_refs":unknown,"mapping":mapping}
+    Path("P268-herodotus-canonical-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(json.dumps({k:v for k,v in report.items() if k!="mapping"},ensure_ascii=False,indent=2))
+if __name__=="__main__":
+    main()
