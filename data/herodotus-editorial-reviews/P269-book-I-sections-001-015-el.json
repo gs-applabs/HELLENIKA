@@ -1,0 +1,281 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 269,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "SECTION_ALIGNED_DRAFTS_INDEXED_FINAL_PHILOLOGICAL_REVIEW_PENDING",
+  "source_edition": "Herodotus, ed. A. D. Godley, Loeb Classical Library, 1920–1925; Perseus Digital Library (CC BY-SA 4.0 digital edition)",
+  "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml#L110-L369",
+  "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "source_proof_run": 47083134936,
+  "source_proof_job": 144172022462,
+  "source_proof_artifact": 15706884027,
+  "base_draft": {
+    "path": "HER-002-book-I-chapters-001-030-el.json",
+    "blob": "715ead138f3c34befb564f39854f61fd2a869fcf"
+  },
+  "delta": {
+    "pass": 227,
+    "path": "data/translation-deltas/P227.json",
+    "blob": "3570b730c7bd576bb2d6b1551fc48b0d73f44b6c"
+  },
+  "first_ref": "1.1.0",
+  "last_ref": "1.15.1",
+  "next_ref": "1.16.1",
+  "examined_sections": 48,
+  "exact_public_source_matches": 45,
+  "editorial_marker_exceptions": [
+    "1.4.4",
+    "1.9.1",
+    "1.12.2"
+  ],
+  "reviewed_refs": [
+    {
+      "ref": "1.1.0",
+      "source_grc_sha256": "d9dfa368659a02bf582094df17353a1871eef92d5e1de02500870ed4fbadb658",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.1.1",
+      "source_grc_sha256": "7e57418caab409a8a52fe7370d3d38e7c2424f9cb4c07956003f0d11443ffb4a",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.1.2",
+      "source_grc_sha256": "2b147810c0ddd8901af379b4781d9c493c03a1debd356f2ca08e79d8ad62ddf8",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.1.3",
+      "source_grc_sha256": "f78001ddb63092b1de48f91f4beae45737e9dfe94c130f5cce8e62ce3cf63df6",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.1.4",
+      "source_grc_sha256": "37b9b8728997536ff165212d9075079b0cc657dba80bcc63c5451337d2a371d0",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.2.1",
+      "source_grc_sha256": "f102e0405c246a3d4f4920de8d74e518150c16247d03f43e92878dc8fcc0d9cd",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.2.2",
+      "source_grc_sha256": "f50ee468bac23c70c368fc27704dd7d9fd58892c8a8a3097026a9237f06dca35",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.2.3",
+      "source_grc_sha256": "192060b635c17cc3c1a9a41913c0a80bcc7ae3b12ce6f65cbd39d42538533e3a",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.3.1",
+      "source_grc_sha256": "603d99e0d4da0dbb3ed8e737c0cf7c38fee60a8302872572eb28f790a14460d1",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.3.2",
+      "source_grc_sha256": "9da2a3c0277b789bbddef3d265f358753c7825ee7b2e32a9abcfaaef124a07f4",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.4.1",
+      "source_grc_sha256": "466130d41eb0f59b75ef70b656580867a732eb49fcedc153f1f882d9210ff79c",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.4.2",
+      "source_grc_sha256": "b7a918d2154240f73ff54c886d5f9ef72ba233b0c42b64adb0600c45b71d5706",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.4.3",
+      "source_grc_sha256": "5be08ade9d70d6b3326139819b894024563e718896bde6c0b2e0231bd48045a1",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.4.4",
+      "source_grc_sha256": "c0e46c95b0f1deefa01805264ca9e1c7d701a02da40578b0f0572aab48fcd413",
+      "scope": "CANONICAL_HASH_BOUND_EXTERNAL_NOTE_MARKER_DIFFERENCE"
+    },
+    {
+      "ref": "1.5.1",
+      "source_grc_sha256": "4c79999428ccc0e488789a3bb508e78cb0351d0f8199f9fc0f86ab6e5ebac283",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.5.2",
+      "source_grc_sha256": "0c3ef1d4f31bb9ac24291249f21a49472ed2ead9ba2a341ed8b67faf2c6ecc19",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.5.3",
+      "source_grc_sha256": "77027836f654c5209fd066241af6955320fdbdcd788de7541f5cde990b962106",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.5.4",
+      "source_grc_sha256": "1c64cb8cdca10f7bd85e5ed02e758b55e809e70ce868c751dbd67f867d0f1712",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.6.1",
+      "source_grc_sha256": "810fa05483d5d4184f10c95d60a2a0078a736417eb1d0451e2a98cfaa4bd0a97",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.6.2",
+      "source_grc_sha256": "34861898befd47a4fbbcf5e8bf08b6066b371808d278e87b19ae135991619162",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.6.3",
+      "source_grc_sha256": "983f51a7ef682ed3f063eb1bfce6f9dd5f21cb123d9cfc6fb3f3455c3cc2a706",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.7.1",
+      "source_grc_sha256": "00a0524e2daf4eb6f07f94d7c5ca37a8dc5977caf370434bc7fa0188ff87f421",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.7.2",
+      "source_grc_sha256": "d61520a0fa5a94aef94c7ca6b777e3cd238ca3122caaa97fee6fad16565243a4",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.7.3",
+      "source_grc_sha256": "346df5504fbab0a45686359d41822ed2aab609d487157a50d040a96183adcb72",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.7.4",
+      "source_grc_sha256": "896e1862c79e7b0bf115a63b551d28fe46612d1e7fa1c41e8dad715c1e5d704d",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.8.1",
+      "source_grc_sha256": "2cf53310a2f7daf0b2ff74be0e3827a399ede976fa2bb5bf856c52474d25b15e",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.8.2",
+      "source_grc_sha256": "96153982ba58ec60e981202c320c5dfba5ce6778f6ac8a7cbba5b07192b38461",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.8.3",
+      "source_grc_sha256": "fb0f21df2392d9ef58d7ae5889236269287979f9fd40738dcdcc17d777946005",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.8.4",
+      "source_grc_sha256": "61fce56f1f26dc863bd72ca57db46307a1b98283bf94bd56babeda5a14ddf962",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.9.1",
+      "source_grc_sha256": "cf5293230cd04aff51cb8fa1a490f7b9791dc987245c9b00235c43b8c2fc13bf",
+      "scope": "CANONICAL_HASH_BOUND_EXTERNAL_NOTE_MARKER_DIFFERENCE"
+    },
+    {
+      "ref": "1.9.2",
+      "source_grc_sha256": "7dc47e9cef0cf944343d679e9b351d674fd8ae45027fce89000daef8ed75364d",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.9.3",
+      "source_grc_sha256": "80cbaab7c78daec5c9976006fd26c970b15b88d39f051cbc3934286a3bd4de7b",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.10.1",
+      "source_grc_sha256": "9a0629b8685c3aed19ec9aace058ccd4fda905e5853bf43c484e1c1af5610b5a",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.10.2",
+      "source_grc_sha256": "76dc75a7050ccc03e0638815e7be6ca1e63f5429337d628a7381aae5c4c75474",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.10.3",
+      "source_grc_sha256": "d6e10ebad764fbe06305b486f91f41c2be01c0675078b3774122e4e27825c292",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.11.1",
+      "source_grc_sha256": "084a2457162090afccff5d3c9c5b11f1edac52abf54b0c776dfd827329792d7d",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.11.2",
+      "source_grc_sha256": "7d9b7db92bf4a4695ca09780dd988f23bc8beb3f495f32382364fa6394cbb2f2",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.11.3",
+      "source_grc_sha256": "970cdb98ab09d15075cb4c22d332cbe0153dcf3628b268c9a915b6dc6403a490",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.11.4",
+      "source_grc_sha256": "a39adddfabbf55244cb4ed904e3337fc0df6271aa85ac3872981427eb9ecd0bc",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.11.5",
+      "source_grc_sha256": "2a4e85531758a23c2b76d3d742a137af30ba9abd244dcdd3148347f2453df029",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.12.1",
+      "source_grc_sha256": "427d2902e04d51fd189c1e2fc8ec59d762035739bfe463503b56672bffbaf117",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.12.2",
+      "source_grc_sha256": "c26d036035329a69c4a27bf28b26804579787e34259305aef0221e26b1d464a7",
+      "scope": "CANONICAL_HASH_BOUND_EXTERNAL_NOTE_MARKER_DIFFERENCE"
+    },
+    {
+      "ref": "1.13.1",
+      "source_grc_sha256": "43804cf4fec3bf86b8d7563075887dbb71dead1dc05581357302198b7ec7b878",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.13.2",
+      "source_grc_sha256": "3e4d9c5d2a6b6dbc28ba38139805b6590ba067f0874ab9cf7d395af2f6501d15",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.14.1",
+      "source_grc_sha256": "bc642d8cd211c51c32aa9770462105d7924f958c776141d0909b6dd585c8ec59",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.14.2",
+      "source_grc_sha256": "264dfbea593f0ecce3a265c53dd9164911c0516fdb03aabc40a6cbff4c05b565",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.14.3",
+      "source_grc_sha256": "c561a166a17439acbc7e52ffef6cc667b82f4128d733a3bd47ddc84a95c64fff",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    },
+    {
+      "ref": "1.15.1",
+      "source_grc_sha256": "2c1bb24a42641f7d1ab6865d478ccb8a43f30a8a4d820b938c60243a5d408e8f",
+      "scope": "EXACT_EXTERNAL_HASH_MATCH_SECTION_REVIEW"
+    }
+  ],
+  "notes": [
+    "Existing chapter-level translation segmented against the original section boundaries; minor punctuation and lexical refinement.",
+    "All source hashes are from the canonical corpus audit, not inferred from the public XML.",
+    "The three source XML sections with editorial note markers differ by one character under naive flattening; the exact public-to-runtime byte match remains open. Canonical reference/hash identity is known.",
+    "No final philological certification asserted."
+  ]
+}

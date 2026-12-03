@@ -16,11 +16,11 @@ def load(path):
 
 def chapter_key(ref):
     s = str(ref).strip()
-    if s.lower() in {"1.pr","1.proem","1.0","1.0.1","pr","proem"}:
+    if s.lower() in {"1.pr","1.proem","1.0","1.0.1","1.1.0","pr","proem"}:
         return "1.pr"
-    match = re.fullmatch(r"([1-9])\.(\d+)(?:\.\d+)*", s)
+    match = re.fullmatch(r"([1-9])\.(\d+)([A-Za-z]?)(?:\.\d+)*", s)
     if match:
-        return f"{match[1]}.{int(match[2])}"
+        return f"{match[1]}.{int(match[2])}{match[3].upper()}"
     return None
 
 def main():
@@ -64,10 +64,16 @@ def main():
             drafts[ref].append(path.name)
         files.append({"file":path.name,"entries":len(entries),"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
     duplicates={ref:files for ref,files in drafts.items() if len(files)>1}
-    unmapped=sorted(set(drafts)-set(groups))
+    # A numerical chapter draft can cover several lettered canonical groups.
+    # Preserve the exact canonical refs and flag any shared draft for segmentation.
+    base_group = lambda key: re.sub(r"[A-Z]$", "", key)
+    known_keys = set(groups) | {base_group(k) for k in groups}
+    unmapped=sorted(set(drafts)-known_keys)
     mapping=[]
     for key, records in groups.items():
-        mapping.append({"chapter":key,"canonical_sections":records,"draft_files":drafts.get(key,[]),"requires_segmentation":bool(drafts.get(key)) and len(records)>1})
+        parent=base_group(key)
+        matched=sorted(set(drafts.get(key,[])+([] if parent==key else drafts.get(parent,[]))))
+        mapping.append({"chapter":key,"canonical_sections":records,"draft_files":matched,"requires_segmentation":bool(matched) and (len(records)>1 or (parent!=key and parent in drafts))})
     by_book={}
     for book in range(1,10):
         group=[r for k,v in groups.items() if k.startswith(f"{book}.") for r in v]
