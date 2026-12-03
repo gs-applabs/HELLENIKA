@@ -1,0 +1,322 @@
+{
+  "pass": "SHORT-012-B",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_NOT_RUNTIME_APPLIED",
+  "note": "Three internally reviewed records. Damaged fragments remain explicitly uncertain. No independent certification or runtime integration.",
+  "works": [
+    {
+      "work_id": "brw-ad",
+      "bundle": "eulogikon-brw-ad",
+      "title": "Ἐρωτικὰ Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-brw-ad-source.json",
+      "source_blob_sha": "f98207f79d5b2434c6552574ff175d21c2f176d3",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "... εὖτε τὴν ἀπ’ ἀγκύλης ἵησι",
+          "source_grc_sha256": "64d7139d70d66c80afa736e6621bfc030b91dfe9cf5deb5ee6b23e5db328b3e8",
+          "modern_greek": "[…] όταν εκτοξεύει από την αγκύλη [κάτι]",
+          "editorial_note": "ἀγκύλη: θηλιά ή ιμάντας· το αντικείμενο λείπει.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τοῖσδε",
+          "source_grc_sha256": "6ad708df809a3fb5f1578f8200a5c175d5df1d9d03dbca9ac800120c0d4b7cc1",
+          "modern_greek": "σ' αυτούς",
+          "editorial_note": "Δεικτική αντωνυμία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "τοῖς νεανίαις λευκὸν ἀντείνασα πῆχυν",
+          "source_grc_sha256": "0fac8f4413d25e9b5646a3a394d372473d398a6486d8e676c38c2e7ff3c3889f",
+          "modern_greek": "τους νεαρούς, τεντώνοντας απέναντί τους τον λευκό βραχίονα.",
+          "editorial_note": "πῆχυς: πήχης, βραχίονας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "grc": "Ἦ καλὸς Θεόκριτος· οὐ μοῦνος ἀνθρώπων ὁρᾷς.",
+          "source_grc_sha256": "c5095b4273b74a0fcab9f925e1ff307432cfa901376cff8ac4d275cecf293de0",
+          "modern_greek": "Πράγματι, όμορφος είναι ο Θεόκριτος· δεν βλέπεις μόνο έναν από τους ανθρώπους.",
+          "editorial_note": "Η σχέση των δύο μερών είναι αβέβαιη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 3.1",
+          "grc": "[Σὺ δὲ σ]ὺν",
+          "source_grc_sha256": "c8fc24903076f0f3c826c99cdde6f64a1e2454de1c02d80e75822492775f0184",
+          "modern_greek": "[Κι εσύ] με",
+          "editorial_note": "Εκδοτική συμπλήρωση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 3.2",
+          "grc": "χιτῶνι μούνῳ παρὰ τὴν φίλην γυναῖκα",
+          "source_grc_sha256": "b4312c969907625481034a1ce7df6de27f7dc56d4902d1094fb3d4a2f8dd4cdc",
+          "modern_greek": "μόνο έναν χιτώνα, από την αγαπημένη γυναίκα σου",
+          "editorial_note": "παρά με αιτιατική μπορεί να δηλώνει κίνηση προς· η σύνδεση με φεύγεις χρειάζεται έλεγχο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 3.3",
+          "grc": "φεύγεις. [ ].μάχαις [][ln_5][ ]ο..[.].[ ]ς [.....]απατ[η]ς καὶ ψίθυ[ρος] [....ἐπ]ίορκος. [Σὺ δὲ σὺ]ν",
+          "source_grc_sha256": "fc6bd7b4eacf1bea47b8863506510a0f892bd0c24a620cb331f8d81547d1a1fc",
+          "modern_greek": "φεύγεις. […] μάχες […] απάτη […] και ψίθυρος […] επίορκος. [Κι εσύ] με",
+          "editorial_note": "Διατηρούνται τα χάσματα και η επανάληψη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 3.4",
+          "grc": "χιτῶνι μούνῳ παρὰ τὴν φίλην γυναῖκα",
+          "source_grc_sha256": "b4312c969907625481034a1ce7df6de27f7dc56d4902d1094fb3d4a2f8dd4cdc",
+          "modern_greek": "μόνο έναν χιτώνα, από την αγαπημένη γυναίκα σου",
+          "editorial_note": "Παράλληλη επανάληψη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 3.5",
+          "grc": "φεύγεις.",
+          "source_grc_sha256": "0ddf8e4bb5f758250acc69f23820aa1151b13141ef731d70a432c0f357210a75",
+          "modern_greek": "φεύγεις.",
+          "editorial_note": "Δεν συμπληρώνεται το συμφραζόμενο.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "qnq-ag",
+      "bundle": "eulogikon-qnq-ag",
+      "title": "Εἰς τὸ περὶ γενῶν Ἀπολλωνίου ὑπόμνημα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-qnq-ag-source.json",
+      "source_blob_sha": "5f0342ce7a89c22bcf8ed9a269288a92afe8f5db",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "ΕΙΣ ΤΟ ΠΕΡΙ ΓΕΝΩΝ ΑΠΟΛΛΩΝΙΟΥ ΥΠΟΜΝΗΜΑ.",
+          "source_grc_sha256": "145c10be03ae76a0cc4a22a3d1c758cecf6bfb38d10e4059cb7ae946e36dfd02",
+          "modern_greek": "Υπόμνημα στο Περί γενών του Απολλωνίου.",
+          "editorial_note": "Γραμματικά γένη.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "grc": "Steph. Byz. 359, 7 s. v. Καρία: ὑπομνηματίζων τὸ περὶ γενῶν Ἀπολλωνίου διὰ τοῦ ι μακροῦ (sc. τὸ Κάϊρα) φησιν ὁ Ἡρω διανός. ἔστι γὰρ ὅτε μετὰ τὴν διαίρεσιν ἔκτασις γίνεται, ὀΐομαι, ὄϊγον, ὄϊδα παρ’ Αἰολεῦσιν ἀντὶ τοῦ οἶδα. ἡ χρῆσις δὲ διὰ διφθόγγου κατὰ συνεκδρομὴν τοῦ σώτειρα, ὀλέτειρα.",
+          "source_grc_sha256": "00a215aa29ec559b9f092b86ac7c2bcd050a6da0ac0d9647ff2ba56890237a7e",
+          "modern_greek": "[Στέφανος Βυζάντιος 359.7, λήμμα Καρία:] Ο Ηρωδιανός, σχολιάζοντας το Περί γενών του Απολλωνίου, λέει ότι [το Κάϊρα] γράφεται με μακρό ι. Γιατί κάποτε, ύστερα από τη διαίρεση, συμβαίνει επιμήκυνση: ὀΐομαι, ὄϊγον, ὄϊδα στους Αιολείς αντί του οἶδα. Η χρήση όμως με δίφθογγο ακολουθεί κατ' αναλογία τους τύπους σώτειρα, ὀλέτειρα.",
+          "editorial_note": "Τα αρχαία λήμματα διατηρούνται αμετάβλητα ως αντικείμενα προσωδιακής παρατήρησης. Η διαίρεση αφορά χωριστή εκφορά φωνηέντων.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "kms-ad",
+      "bundle": "eulogikon-kms-ad",
+      "title": "Ποιητικὰ Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-kms-ad-source.json",
+      "source_blob_sha": "90d241a8e1fa2d7a36fca7fdc248fbe495b514db",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "336?",
+          "grc": "ἀσύμβολον κώθωνα μὴ παραλίμπανε.",
+          "source_grc_sha256": "998bbe1a95bfc896b134ad6712116ee392e87e635bbbc2f5a362fc6c9d648022",
+          "modern_greek": "Μην παραλείπεις το συμπόσιο χωρίς συνεισφορά.",
+          "editorial_note": "κώθων: πόση ή συμπόσιο, επίσης αγγείο· ἀσύμβολος: χωρίς καταβολή μεριδίου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "337?",
+          "grc": "κώθων δ’ οὐ παραλειπτὸς ἀσύμβολος, ἀλλὰ διωκτός.",
+          "source_grc_sha256": "771dd65134cbb935e3c05481f30b81f0e47dce0d4a44f97159abb21b4a07b9f1",
+          "modern_greek": "Το συμπόσιο χωρίς συνεισφορά δεν πρέπει να το παραλείπεις, αλλά να το επιδιώκεις.",
+          "editorial_note": "Διατηρείται η γνωμική επανάληψη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "338",
+          "grc": "εὖ εἰδὼς ὅτι θνητὸς ἔφυς σὸν θυμὸν ἄεξε, τερπόμενος μύθοισι· φαγόντι σοι οὔτις ὄνησις. καὶ γὰρ ἐγὼ ῥάκος εἰμί, φαγὼν ὡς πλεῖστα καὶ ἡσθείς. ταῦτ’ ἔχω ὅσς’ ἔμαθον καὶ ἐφρόντισα καὶ μετὰ τούτων ἔσθλ’ ἔπαθον· τὰ δὲ λοιπὰ καὶ ἡδέα πάντα λέλειπται. *",
+          "source_grc_sha256": "8551841ccecbe11cbbcf79a4c5d7f36e0fb114763e2dcfceff04283f73f1762c",
+          "modern_greek": "Ξέροντας καλά πως γεννήθηκες θνητός, καλλιέργησε την ψυχή σου, ευχαριστούμενος με διηγήσεις· από το φαγητό δεν έχεις κανένα όφελος. Γιατί κι εγώ είμαι κουρέλι, αφού έφαγα όσο περισσότερο μπορούσα και απόλαυσα. Αυτά έχω, όσα έμαθα και στοχάστηκα, κι όσα καλά έζησα μαζί μ' αυτά· όλα τα υπόλοιπα και όλες οι απολαύσεις έχουν μείνει πίσω.",
+          "editorial_note": "Αντίθεση πνευματικού κέρδους και παροδικής ηδονής. ἔσθλ᾽ ἔπαθον: βίωσα καλά πράγματα.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "skw-ad",
+      "bundle": "eulogikon-skw-ad",
+      "title": "Μετίοχος καὶ Παρθενόπη",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-skw-ad-source.json",
+      "source_blob_sha": "5341ff0f72969dfd0abdd2f63f94d9669275bacd",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "[Break in Text (point at which text breaks off for an unknown length)] [ ] . ε [] . α .... εν, Παρ[θ]ενόπη, καὶ τοῦ σοῦ [Μ]ητιόχου λήσμων [ε]ἶ· ἐγὼ μέν, ἀφ’ ἧς ἡμέρας [ἀ]πῆλθες, ὥσπερ ἀνακεκολλημένων ἰξῷ τῶν ὀμμάτων ὕπνον οὐκ [ ...... ] [ ... ] .. [] [Break in Text (point at which text breaks off for an unknown length)]",
+          "source_grc_sha256": "669378c5cc3f8071c51c5b0668b74040037c2c296cb95eed1f642f7a7756131a",
+          "modern_greek": "[…] Παρθενόπη, και έχεις ξεχάσει τον δικό σου Μετίοχο. Εγώ όμως, από την ημέρα που έφυγες, σαν να είχαν κολλήσει τα μάτια μου με ξόβεργο, ύπνο δεν […]",
+          "editorial_note": "Διατηρείται η παρομοίωση με την κολλητική ουσία ἰξός και το χάσμα του τελικού ρήματος.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "brw-ah",
+      "bundle": "eulogikon-brw-ah",
+      "title": "Ἀποσπάσματα Πρὸς τὴν Προσωδίαν",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-brw-ah-source.json",
+      "source_blob_sha": "95c616668b816825678d819bd302a4d4fd1cf836",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1a.1",
+          "grc": "Εἷς ὅρος, μία βροτοῖσίν ἐστιν εὐτυχίας ὁδός, θυμὸν εἴ τις ἔχων ἀπενθῆ δύναται διατελεῖν βίον· ὃς δὲ μυ‐ [para]ρία μὲν ἀμφιπολεῖ φρενί,[ln_5]τὸ δὲ παρ’ ἆμάρ",
+          "source_grc_sha256": "43c0d08cf832b63942795c71a36a63a20fc7014c36177c399bf0d23d33081745",
+          "modern_greek": "Ένα είναι το όριο, ένας ο δρόμος της ευτυχίας για τους θνητούς: αν μπορεί κανείς να περνά τη ζωή του με ψυχή δίχως λύπη. Όποιος όμως καταγίνεται με μύρια πράγματα στον νου του, και μέρα",
+          "editorial_note": "Δωρικοί τύποι· η περίοδος συνεχίζεται.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1a.2",
+          "grc": "τε 〈καὶ〉 νύκτα μελλόντων χάριν αἰὲν ἰάπτεται [para]κέαρ, ἄκαρπον ἔχει πόνον",
+          "source_grc_sha256": "0401a605c9a8074828bdd11dc9faf4fc3dd59a82edf24fe3cf28b4852ee66178",
+          "modern_greek": "και νύχτα η καρδιά του βασανίζεται αδιάκοπα για όσα πρόκειται να συμβούν, έχει άκαρπο μόχθο.",
+          "editorial_note": "ἰάπτεται: πλήττεται, βασανίζεται· μελλόντων: μελλοντικά πράγματα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1b",
+          "grc": "τί γὰρ ἐλαφρὸν ἔτ’ ἐστὶν ἄ‐ [para]πρακτ’ ὀδυρόμενον δονεῖν[ln_5]καρδίαν;",
+          "source_grc_sha256": "742d04d5a77d5337791576ee501c17fe2a0858d0ccd5be26f6d57f3aa068c41a",
+          "modern_greek": "Γιατί τι ελαφρυντικό υπάρχει πια στο να ταράζει κανείς την καρδιά του θρηνώντας μάταια;",
+          "editorial_note": "ἄπρακτα: χωρίς αποτέλεσμα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "grc": "πάντεσσι θνατοῖσι δαίμων ἐπέταξε πόνους ἄλλοισιν ἄλλους",
+          "source_grc_sha256": "4438ba5f9a3cf407ab25865f7041a258f31ca3901952081163d50f09288482a3",
+          "modern_greek": "Σε όλους τους θνητούς η θεία δύναμη όρισε μόχθους, άλλους στον έναν και άλλους στον άλλο.",
+          "editorial_note": "δαίμων: θεία δύναμη ή μοίρα· διατηρείται η διανεμητική επανάληψη.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "ios-ac",
+      "bundle": "eulogikon-ios-ac",
+      "title": "Ἀποσπάσματα τοῦ Ἀποκλειωμένου",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-ios-ac-source.json",
+      "source_blob_sha": "ba25199345cd9a9ba655833390f883851e2a9184",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 218.1",
+          "grc": "— — — — — —[ln_1]]εστιν ὄγκωι σα.[ ]σιαικινωι ].το λήιδιον ].οστι..πι",
+          "source_grc_sha256": "1b46e93fbc5cc011657ae46a20e256b57b40df6624ec0c0d53a483cfaf1b2cd1",
+          "modern_greek": "[…] με όγκο […] μικρό λάφυρο [;] […]",
+          "editorial_note": "Εξαιρετικά φθαρμένο χωρίο· λήιδιον προσωρινά.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 218.2",
+          "grc": "παγκρατὲς[ln_5]].. κροκωτ[ίω]ι ]ιτα",
+          "source_grc_sha256": "f932df250767cb76e915b43b43acf986d11d7b2d190cde54f2386be2339b5595",
+          "modern_greek": "[…] πανίσχυρο […] κροκόχρωμο ένδυμα […]",
+          "editorial_note": "Μόνο αναγνωρίσιμοι τύποι.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 218.3",
+          "grc": "πλείω λέγεις ]... ἡμιφόρμιον[ln_7]quot versus desint non constat ].[.]αι[.]φ.α...[ c]τεφαν.....[[ln_10]].ητα",
+          "source_grc_sha256": "5ccb7560e514aba6a5019b471ac40dc7380a1463405a8468be2da098ddff31ac",
+          "modern_greek": "Λες περισσότερα […] μισό φορμίον […]",
+          "editorial_note": "Το ἡμιφόρμιον είναι αβέβαιο· το εκδοτικό σχόλιο δηλώνει άγνωστο αριθμό χαμένων στίχων.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 218.4",
+          "grc": "πολλὰ λαμβά[ν]..[ ὑμεῖς δὲ] λοιπόν, [ὦν]δρες οἱ συνηγμένοι, κροτήσα]θ’ ἡμᾶς· ἡ δὲ φιλόγελως θεὰ Νίκη μεθ’ ἡμῶν εὐμενὴς ἕποιτ’ ἀεί.[ln_13]Ἀποκλειομένη[ln_15]Π]ΟΣΕΙΔΙΠΠΟΥ",
+          "source_grc_sha256": "18bce6f252f741425259f1d5d09f3177f692c184af44263ed9995400d9356b86",
+          "modern_greek": "[…] παίρνετε πολλά […] Εσείς λοιπόν, άνδρες που συγκεντρωθήκατε, χειροκροτήστε μας· και η θεά Νίκη, που αγαπά το γέλιο, είθε να μας ακολουθεί πάντοτε ευμενής. [Αποκλειομένη, του Ποσειδίππου.]",
+          "editorial_note": "Το σωζόμενο κλείσιμο αποδίδεται πλήρως· ο τίτλος και η πατρότητα διατηρούνται χωριστά.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "siy-ab",
+      "bundle": "eulogikon-siy-ab",
+      "title": "Ἀποσπάσματα Π. Ὄσλο Ἰνβ. ͵αυοηʹ",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-siy-ab-source.json",
+      "source_blob_sha": "cb0a88dc91617c0d0a0db178d93701e848e23b78",
+      "review_status": "FRAGMENTARY_TRACE_ONLY",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "f.(112)",
+          "grc": "— — — — — — — ] . μαι[ ]υ ην[ ] . αι μ . [ ]ναι .. [ — — — — — — — — — — — — — — ]ει .. κ[ ]την . [ ]ν ελθ[ ] .. [ — — — — — — — — — — — — — — ] .... ]ποιμένω(ν) ] . [ ] . δεδρα] . νομο] . ἅπαντες ] . μετὰ ω ]ν χε[ . ]ν ] . κειω μ(?)]έλους ]Λέσβος ]π .... ]αιω ]μυρια ]μενοι ] . οι τῃ πο] . μετέρω(ν) ὀ]φείλω τῇ ο — — — — — — — .. [ . ομ[ . α . [ τουτ[ οτε[ και[ ει .. [ [ . ] . υ[ τ .. [ ω . [ ἑμὲ . [ πις μ[ νος ε[ ηκετ . [ καν .. [ τῷ ἰδί[ῳ διδω[ δὲ ἄλλο[",
+          "source_grc_sha256": "3abb6b0282d09762c0b62b74a2101ddc6471cc5e095e06911f4737da9fbb8b8d",
+          "modern_greek": "[…] ποιμένων […] όλοι […] Λέσβος […] οφείλω […] εμένα […] στον δικό του […] δίνει […] αλλά άλλο […]",
+          "editorial_note": "Παπυρικά ίχνη χωρίς ασφαλή συνεχή σύνταξη. Δεν χαρακτηρίζονται ολοκληρωμένη μετάφραση.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "coo-aa",
+      "bundle": "eulogikon-coo-aa",
+      "title": "Μαρτυρίαι",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-coo-aa-source.json",
+      "source_blob_sha": "680e1bbfb22c4114a54848033cfa4665f0e84f0a",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "EUS. P. E. XIV 17, 10 Παρμενίδης· τούτου Μέλισσος, οὗ Ζήνων, οὗ Λεύκιππος, οὗ Δημόκριτος, οὗ Πρωταγόρας καὶ Νεσσᾶ ς· τοῦ δὲ Νεσσᾶ Μητρόδωρος, οὗ Διογένης, οὗ Ἀνάξαρχος· Ἀναξάρχου δὲ γνώριμος γέγονε Πύρρων.",
+          "source_grc_sha256": "2b5f3610d73707c8da2a87118df036dfacf364015469f895a61fbea66565bdb5",
+          "modern_greek": "[Ευσέβιος, Ευαγγελική προπαρασκευή XIV 17.10:] Ο Παρμενίδης· μαθητής του ο Μέλισσος, του οποίου μαθητής ο Ζήνων, έπειτα ο Λεύκιππος, ο Δημόκριτος, ο Πρωταγόρας και ο Νεσσάς· του Νεσσά μαθητής ο Μητρόδωρος, του οποίου μαθητής ο Διογένης, και του Διογένη ο Ανάξαρχος· του Αναξάρχου γνώριμος έγινε ο Πύρρων.",
+          "editorial_note": "Αποδίδεται η παραδοσιακή διαδοχή όπως την παραθέτει ο μάρτυρας, όχι ως ιστορικά πιστοποιημένη αλυσίδα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "grc": "DIOG. IX 58 (Anaxarchos) ἤκουσε Διογένους τοῦ Σμυρναίου, ὁ δὲ Μητροδώρου τοῦ Χίου, ὃς ἔλεγε μηδ’ αὐτὸ τοῦτ’ εἰδέναι ὅτι οὐδὲν οἶδε. Μητρόδωρον δὲ Νεσσᾶ τοῦ Χίο υ, οἱ δὲ Δημοκρίτου φασὶν ἀκοῦσαι.",
+          "source_grc_sha256": "cfb3337482b7df4b83a977fc02b1e0c21ec2fed7a121fdce7ec99bdfa5ee74e8",
+          "modern_greek": "[Διογένης Λαέρτιος IX 58:] Ο Ανάξαρχος άκουσε τον Διογένη τον Σμυρναίο, κι εκείνος τον Μητρόδωρο τον Χίο, ο οποίος έλεγε πως δεν γνωρίζει ούτε καν αυτό, ότι δηλαδή δεν γνωρίζει τίποτε. Ο Μητρόδωρος άκουσε τον Νεσσά τον Χίο, ενώ άλλοι λένε ότι άκουσε τον Δημόκριτο.",
+          "editorial_note": "ἀκούω με γενική: μαθητεύω, παρακολουθώ διδασκαλία. Διατηρείται η εναλλακτική παράδοση.",
+          "requires_philological_review": false
+        }
+      ]
+    }
+  ]
+}
