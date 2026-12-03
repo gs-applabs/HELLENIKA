@@ -1,0 +1,314 @@
+{
+  "pass": "SHORT-007-B",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_DRAFT_NOT_RUNTIME_APPLIED",
+  "note": "Parallel catalogue records fqy-aa/fqy-ab and gmm-aa/gmm-ab are retained but must not be counted as distinct textual translations. One unresolved lexical item is explicitly marked. No final certification.",
+  "works": [
+    {
+      "work_id": "brw-af",
+      "bundle": "eulogikon-brw-af",
+      "title": "Ἀποσπάσματα Ὕμνων",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-brw-af-source.json",
+      "source_blob_sha": "24b1cb71ac6ffd6b9622c68da7ed0a0340e5ce13",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "[ln_1]ὀρνυ[ ] Λοξίᾱ[ ]",
+          "source_grc_sha256": "e6ca34a59d55bf08c0bfa4fcaaa7ce6e21263553d8f49994f53feb1d743a9094",
+          "modern_greek": "[…] Λοξία […]",
+          "editorial_note": "Το ὀρνυ- είναι ελλιπές· Λοξίας είναι προσωνύμιο του Απόλλωνα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "[ln_1]Ἑκάτα[ δαϊδοφόρε] ταν ἱε[ρ] Νυκτὸς μεγαλοκόλπου θύγατερ σὺ κα[ ][ln_5]βα.[ ]",
+          "source_grc_sha256": "14eec1ed1b7e3ec31ca07de344e79badb5670ae6b3184f0002538cff9aca17e9",
+          "modern_greek": "Εκάτη [δαδοφόρε], […] κόρη της Νύχτας με τους μεγάλους κόλπους, εσύ […]",
+          "editorial_note": "Η συμπλήρωση δαϊδοφόρε είναι εκδοτική· η συνέχεια είναι φθαρμένη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "Αἰαῖ τέκος ἁμέτερον, μεῖζον ἢ πενθεῖν ἐφάνη κακόν, ἀφθέγκτοισιν ἶσον.",
+          "source_grc_sha256": "3bacd33d0ff8302baad9595147e252c9cf8453a6c41be008b8c2c882f3ee5a1c",
+          "modern_greek": "Αλίμονο, παιδί μας, φάνηκε συμφορά μεγαλύτερη απ’ όση μπορεί κανείς να θρηνήσει, όμοια με τα ανείπωτα.",
+          "editorial_note": "Διατηρείται το επιφώνημα και η υπερβολή του πένθους.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "Κελεός",
+          "source_grc_sha256": "ce5c5c001859b21d94965dbc8d347d071996a041755ce127267e02c6d1342d23",
+          "modern_greek": "Κελεός.",
+          "editorial_note": "Απομονωμένος τύπος· μπορεί να είναι κύριο όνομα ή ονομασία πτηνού.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "fqy-aa",
+      "bundle": "eulogikon-fqy-aa",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fqy-aa-source.json",
+      "source_blob_sha": "23780938a1eaa3a5c238f3fae9628edd402f2192",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Ἀλεκτρυόνα τὸν",
+          "source_grc_sha256": "5e18f099b593c4a06838be8869c7c854f0f6425cc33c011e82f9269b29bfa990",
+          "modern_greek": "Τον Αλεκτρυόνα…",
+          "editorial_note": "Κύριο όνομα με λογοπαίγνιο προς τον πετεινό.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τοῦ Φιλίππου",
+          "source_grc_sha256": "9014c81fb47455d30bfbaa2b3d5d960e20190667fabf6c7c738e95c374097c9b",
+          "modern_greek": "του Φιλίππου…",
+          "editorial_note": "Γενική εξάρτησης, χωρίς αυθαίρετη συμπλήρωση συγγένειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "παραλαβὼν ἀωρὶ κοκκύζοντα καὶ πλανώμενον κατέκοψεν· οὐ γὰρ εἶχεν οὐδέπω λόφον. ἕνα κατακόψας μάλα",
+          "source_grc_sha256": "24fb122a158f4e716d1d2748d6dc7dc771b1be1686c5f1081d20eb925f17142b",
+          "modern_greek": "τον έπιασε να λαλεί παράκαιρα και να περιπλανιέται και τον κατακομμάτιασε· γιατί δεν είχε ακόμη λοφίο. Αφού κατακομμάτιασε έναν…",
+          "editorial_note": "Η κωμική αμφισημία του λοφίου διατηρείται.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "grc": "συχνοὺς ἐδείπνισεν[ln_5]Χάρης Ἀθηναίων τόθ’, ὡς γενναῖος ἦν.",
+          "source_grc_sha256": "e68f3919dc57347c52ed18c423ed8d8b2dead3f09df0df4ea577cdf07870c6db",
+          "modern_greek": "πάρα πολλούς φίλεψε σε δείπνο τότε ο Χάρης των Αθηναίων, τόσο γενναίος ήταν.",
+          "editorial_note": "Ειρωνικός τόνος· το μάλα της προηγούμενης ενότητας συνδέεται με το συχνούς.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "fqy-ab",
+      "bundle": "eulogikon-fqy-ab",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fqy-ab-source.json",
+      "source_blob_sha": "8a5ee8242b827b699b0d14794c5867f3b9f85931",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Ἀλεκτρυόνα τὸν",
+          "source_grc_sha256": "5e18f099b593c4a06838be8869c7c854f0f6425cc33c011e82f9269b29bfa990",
+          "modern_greek": "Τον Αλεκτρυόνα…",
+          "editorial_note": "Πανομοιότυπο χωρίο με fqy-aa· ίδια απόδοση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τοῦ Φιλίππου",
+          "source_grc_sha256": "9014c81fb47455d30bfbaa2b3d5d960e20190667fabf6c7c738e95c374097c9b",
+          "modern_greek": "του Φιλίππου…",
+          "editorial_note": "Δεν συμπληρώνεται η σχέση αυθαίρετα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "παραλαβὼν ἀωρὶ κοκκύζοντα καὶ πλανώμενον κατέκοψεν· οὐ γὰρ εἶχεν οὐδέπω λόφον. ἕνα κατακόψας μάλα",
+          "source_grc_sha256": "24fb122a158f4e716d1d2748d6dc7dc771b1be1686c5f1081d20eb925f17142b",
+          "modern_greek": "τον έπιασε να λαλεί παράκαιρα και να περιπλανιέται και τον κατακομμάτιασε· γιατί δεν είχε ακόμη λοφίο. Αφού κατακομμάτιασε έναν…",
+          "editorial_note": "Διατηρείται το λογοπαίγνιο με τον πετεινό.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "grc": "συχνοὺς ἐδείπνισεν[ln_5]Χάρης Ἀθηναίων τόθ’, ὡς γενναῖος ἦν.",
+          "source_grc_sha256": "e68f3919dc57347c52ed18c423ed8d8b2dead3f09df0df4ea577cdf07870c6db",
+          "modern_greek": "πάρα πολλούς φίλεψε σε δείπνο τότε ο Χάρης των Αθηναίων, τόσο γενναίος ήταν.",
+          "editorial_note": "Παράλληλη καταχώριση, όχι ανεξάρτητο νέο κείμενο.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "gmm-aa",
+      "bundle": "eulogikon-gmm-aa",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-gmm-aa-source.json",
+      "source_blob_sha": "e50bfd43c113205e4001e243e7e86958c4735679",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
+          "source_grc_sha256": "47b9c363646fa4d16554a224fed648e772dbc28b265eaf562a943b11a59b7d95",
+          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω…",
+          "editorial_note": "Η χρονική αντίθεση οργανώνει την πρόταση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τι βούλομαι.",
+          "source_grc_sha256": "a45a60ca225d4de7e9cdab9c339e1e27921ca9da8ec7fc32ab3b7b9c099cfa46",
+          "modern_greek": "θέλω να έχω κάτι.",
+          "editorial_note": "Συμπληρώνει το προηγούμενο χωρίο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2.1",
+          "grc": "Βοιωτὸν ἄνδρα",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "modern_greek": "Έναν Βοιωτό άνδρα…",
+          "editorial_note": "Αιτιατική του επόμενου ρήματος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2.2",
+          "grc": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος…",
+          "editorial_note": "Διατηρείται η προστακτική.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 2.3",
+          "grc": "χρηστός, ἡ δ’ ἐφίμερος.",
+          "source_grc_sha256": "1095c3455d6d44366ab4b90807c4e2977a19874db21eaedbd75fb20772fb2c5f",
+          "modern_greek": "είναι καλός, κι εκείνη αξιαγάπητη.",
+          "editorial_note": "Διάκριση άνδρα και χώρας.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "gmm-ab",
+      "bundle": "eulogikon-gmm-ab",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-gmm-ab-source.json",
+      "source_blob_sha": "929cc6181a2542f6eb58db083763fcdccf050315",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
+          "source_grc_sha256": "7e182f17ef4f543f07b3d3cbd1642cd4c3d9a803ffe2136366de7a5e86cacf8c",
+          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω…",
+          "editorial_note": "Παράλληλο χωρίο gmm-aa.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τι βοίλομαι.",
+          "source_grc_sha256": "7880325c55c7e3d5a9ef53110ea7dcd4f10ca5d0fa9b226f7fd9210b2e6f2580",
+          "modern_greek": "θέλω να έχω κάτι.",
+          "editorial_note": "Ο τύπος βοίλομαι φαίνεται γραφική παραλλαγή του βούλομαι.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.1",
+          "grc": "Βοιωτὸν ἄνδρα",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "modern_greek": "Έναν Βοιωτό άνδρα…",
+          "editorial_note": "Αιτιατική του στέργε.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.2",
+          "grc": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος…",
+          "editorial_note": "Διατηρείται η αντίθεση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.3",
+          "grc": "χρηστὸς ἡ δ’ ἐφίμερος.",
+          "source_grc_sha256": "b08f1739e8a468104094ffb54677b3bb1236399428d2b2461e52d241f9f3b46a",
+          "modern_greek": "είναι καλός, κι εκείνη αξιαγάπητη.",
+          "editorial_note": "Παραλλαγή στίξης χωρίς μεταβολή νοήματος.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "fcs-ac",
+      "bundle": "eulogikon-fcs-ac",
+      "title": "Ἀποσπάσματα τῶν Νηρηίδων",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fcs-ac-source.json",
+      "source_blob_sha": "fdbf1a0274100c978a02ddc2049d504468ee94fc",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "Νηρῇδες.",
+          "source_grc_sha256": "2649fa4a81be1c23c98c3342deb43654868da0f66b5d1f6d5f32f2d48864a107",
+          "modern_greek": "Νηρηίδες.",
+          "editorial_note": "Τίτλος ή μεμονωμένη αναφορά.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "τὸν ἀναλφάβητον, τὸν ἄπονον.",
+          "source_grc_sha256": "80ba17afb15a19a544db5700603c286295648be44dd83b642774e56253f0f472",
+          "modern_greek": "τον αγράμματο, τον άκοπο [ή: αυτόν που δεν κοπιάζει].",
+          "editorial_note": "Απομονωμένοι χαρακτηρισμοί· το ἄπονος επιδέχεται διαφορετικές αποχρώσεις.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "ἀλλ’ εἰλήμμεθα λαβὴν ἄφυκτον.",
+          "source_grc_sha256": "abab04be962584bc506a37d78286c3031c0f348e089c9dd6bc3675c60c34d7f4",
+          "modern_greek": "Μα έχουμε πιαστεί σε λαβή από την οποία δεν υπάρχει διαφυγή.",
+          "editorial_note": "Διατηρείται η μεταφορά της πάλης.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "εἰ πεύσομαί 〈σε κἂν〉 τὸν ἀηδόνιον ὕπνον τῆς νυκτὸς ἀποδαρθόντα, σαυτὸν αἰτιῶ.",
+          "source_grc_sha256": "c0a87426331eae434bde498eb543c0e0f098ea0efb9fbdc14b5d07e1dbfc3412",
+          "modern_greek": "Αν μάθω πως κοιμήθηκες έστω και τον αηδονίσιο ύπνο της νύχτας, τον εαυτό σου να κατηγορείς.",
+          "editorial_note": "Η φράση σε κἂν είναι εκδοτική συμπλήρωση· η σημασία του ἀηδόνιον απαιτεί έλεγχο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 5",
+          "grc": "ἀμιθρεῖν.",
+          "source_grc_sha256": "1a104c7ff054f68f5d03379a46361d1615529e197674ddb8e05133698e09ec7e",
+          "modern_greek": "ἀμιθρεῖν [αβέβαιη σημασία].",
+          "editorial_note": "Δεν επινοείται απόδοση σπάνιου απομονωμένου τύπου· απαιτείται λεξικογραφικός έλεγχος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 6",
+          "grc": "ῥηγνὺς δὲ πολλὰς κυμάτων ἀναρρόας.",
+          "source_grc_sha256": "537d13ab5e0c59153924dc9abead568c572b4d7eade1f8c18c7eee2a64b6e343",
+          "modern_greek": "σχίζοντας πολλές παλινδρομικές ροές των κυμάτων.",
+          "editorial_note": "ἀναρρόα: ροή προς τα πίσω, αναρροή.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
