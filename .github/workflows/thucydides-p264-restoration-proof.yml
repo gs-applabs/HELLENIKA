@@ -1,0 +1,32 @@
+name: Thucydides P264 restoration source proof
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/translation-drafts/P264-thucydides-book-VII-restorations.json'
+      - 'tools/verify_thucydides_restoration_sources.py'
+      - '.github/workflows/thucydides-p264-restoration-proof.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Reconstruct and verify immutable corpus
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+          python3 tools/verify_consolidated.py
+      - name: Verify entire canonical index and remaining references
+        run: python3 tools/verify_thucydides_restoration_sources.py
+      - name: Retain verification evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: thucydides-P264-restoration-proof
+          path: P264-restoration-proof.json
+          retention-days: 7
