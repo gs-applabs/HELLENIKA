@@ -1,0 +1,384 @@
+{
+  "pass": "SHORT-008-A",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_NOT_RUNTIME_APPLIED",
+  "note": "Internal review of two complete source records; remaining records contain unresolved lexical or contextual issues. No independent certification, no runtime coverage claim.",
+  "works": [
+    {
+      "work_id": "atg-ac",
+      "bundle": "eulogikon-atg-ac",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-atg-ac-source.json",
+      "source_blob_sha": "c10a8f7214a2fba796ca7e41aabe99c492666504",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Ἀκούετε λεῴ· Σουσαρίων λέγει τάδε, υἱὸς",
+          "source_grc_sha256": "50f8b01959aa9a0daeda1d9adfe7d2f26d5f2dff17bd8422e5ea2ccbe34f11e1",
+          "modern_greek": "Ακούστε, λαέ! Ο Σουσαρίων λέει τα εξής, γιος",
+          "editorial_note": "Σώζεται η εισαγωγική αυτοπαρουσίαση του ποιητή.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "Φιλίνου Μεγαρόθεν",
+          "source_grc_sha256": "a99fcb3dbb23b6911dde69262853cfd6cd98acf1bd89d13df9beb89ed49cba73",
+          "modern_greek": "του Φιλίνου, από τα Μέγαρα,",
+          "editorial_note": "Το Μεγαρόθεν δηλώνει προέλευση.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "Τριποδίσκιος· κακὸν γυναῖκες, ἀλλ’ ὅμως, ὦ δημόται, οὐκ ἔστιν οἰκεῖν οἰκίαν ἄνευ κακοῦ.[ln_5]καὶ γὰρ τὸ γῆμαι καὶ τὸ μὴ γῆμαι κακόν.",
+          "source_grc_sha256": "b33f34fe6ffe01462784f06005fd1de06a2e825cf19927b013537b79fd33a75a",
+          "modern_greek": "από τον Τριποδίσκο: κακό είναι οι γυναίκες, κι όμως, συμπολίτες, δεν γίνεται να κατοικείς σε σπίτι χωρίς κακό. Γιατί και το να παντρευτείς και το να μην παντρευτείς είναι κακό.",
+          "editorial_note": "Διατηρείται η μισογυνική κωμική διατύπωση του πρωτοτύπου ως ιστορικό κείμενο, καθώς και η συμμετρία γῆμαι / μὴ γῆμαι.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "iti-ac",
+      "bundle": "eulogikon-iti-ac",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-iti-ac-source.json",
+      "source_blob_sha": "6cafd566f5fddeafaf39ef0d8f9d0041325c49bd",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "unit_1.1",
+          "grc": "[ln_1]εἰ μετὰ τὸ μαθεῖν οὐκ ἦν",
+          "source_grc_sha256": "e61e4c4f265c006f8d8d9610c6e71b46cf4bf372cd2ba143abbdfb36d2f6484b",
+          "modern_greek": "Αν, αφού μάθαινα, δεν ήταν αναγκαίο",
+          "editorial_note": "Η υποθετική πρόταση συνεχίζεται στην επόμενη ενότητα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "2",
+          "label": "unit_1.2",
+          "grc": "παθεῖν, ἃ δεῖ παθεῖν, δεῖ γὰρ μαθεῖν· εἰ δεῖ παθεῖν με, κἂν μάθω, τί δεῖ μαθεῖν; οὐ δεῖ μαθεῖν ἄρ’ ἃ δεῖ παθεῖν· δεῖ γὰρ",
+          "source_grc_sha256": "92928fd75249da84a2630699e489a0f065c6a741a66c7682b16909317f7483a3",
+          "modern_greek": "να πάθω όσα είναι αναπόφευκτο να πάθω, τότε πρέπει βέβαια να μάθω. Αν όμως πρέπει να πάθω, ακόμη κι αν μάθω, γιατί πρέπει να μάθω; Άρα δεν πρέπει να μαθαίνω όσα είναι αναπόφευκτο να πάθω· γιατί πρέπει",
+          "editorial_note": "Διατηρείται το λογοπαίγνιο μαθεῖν / παθεῖν και η επαναλαμβανόμενη αναγκαιότητα.",
+          "requires_philological_review": false
+        },
+        {
+          "ref": "3",
+          "label": "unit_1.3",
+          "grc": "παθεῖν.",
+          "source_grc_sha256": "4b18daaf229a1d5f540e9ce7980e205a324a8cf576dd12c365bada1c3428818c",
+          "modern_greek": "να τα πάθω.",
+          "editorial_note": "Το αντικείμενο εννοείται από το προηγούμενο χωρίο.",
+          "requires_philological_review": false
+        }
+      ]
+    },
+    {
+      "work_id": "hps-aa",
+      "bundle": "eulogikon-hps-aa",
+      "title": "Ἀποσπάσματα τοῦ Διπλοῦ Ἀπατεῶνος",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-hps-aa-source.json",
+      "source_blob_sha": "33f4b443a6d2dba7b71e59c69cffb3e96cb781fb",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "πρὸς τῶν θεῶν, μειράκιον,",
+          "source_grc_sha256": "d7bbe6f5dca26a3edfc571b7cdc766a89e9d67c8be0f4a5eac1010df1b806562",
+          "modern_greek": "Για όνομα των θεών, νεαρέ,",
+          "editorial_note": "Πρὸς τῶν θεῶν: επίκληση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "βουληφόρως 〈τὴν〉 ἡμετέραν, 〈ὦ〉 Δημέα, προκατέλαβες ὅρασιν.",
+          "source_grc_sha256": "f772c19ad125836235f8da66d5e3c1acb1a863bf75cb05754095214c55d3aca1",
+          "modern_greek": "με σύνεση, Δημέα, πρόλαβες να παρουσιαστείς μπροστά στα μάτια μας.",
+          "editorial_note": "Αβέβαιη σύνταξη του προκατέλαβες ὅρασιν· εκδοτικές συμπληρώσεις.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "ἐμοὶ παράστα· τὴν θύραν κόψας ἐγὼ καλῶ τιν’ αὐτῶν.",
+          "source_grc_sha256": "84c87ab49dfb2f4e2efae3d4197d15387e40aa2b9454f4d797294d49d381c80c",
+          "modern_greek": "Στάσου δίπλα μου· θα χτυπήσω την πόρτα και θα φωνάξω κάποιον από αυτούς.",
+          "editorial_note": "Κόψας: χτυπώντας την πόρτα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "ὃν οἱ θεοὶ φιλοῦσιν ἀποθνήισκει νέος.",
+          "source_grc_sha256": "98ac2bf9776fce8436e1d322cf31ca32e63042b0b8f4abcd4bfb4c403eaa501b",
+          "modern_greek": "Όποιον αγαπούν οι θεοί πεθαίνει νέος.",
+          "editorial_note": "Διατηρείται η γνωμική μορφή.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 5",
+          "grc": "οὐ Μεγάβυζος ἦν ὅστις γένοιτο ζάκορος.",
+          "source_grc_sha256": "659ca41effe0aecef440890924079f145127a4404839b213fce3b2395d6a9ef4",
+          "modern_greek": "Δεν ήταν Μεγάβυζος όποιος τυχόν γινόταν νεωκόρος.",
+          "editorial_note": "Μεγάβυζος: ιερατικός τίτλος ή όνομα· ζάκορος: υπηρέτης ναού. Αβέβαιη αναφορά.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "ebk-ac",
+      "bundle": "eulogikon-ebk-ac",
+      "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Πειθοῦς",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-ebk-ac-source.json",
+      "source_blob_sha": "7a89d380542e3e5373276e28189d818b95b3f581",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "ἀπαγκωνισάμενος.",
+          "source_grc_sha256": "4104f187318361ce771f2d2a131c6e03d5a78dac8d96505aac76e2cb1f123fa2",
+          "modern_greek": "Αφού στήριξε τον αγκώνα του [ή: απομάκρυνε τον αγκώνα του].",
+          "editorial_note": "Σπάνιος τύπος χωρίς συμφραζόμενα· χρειάζεται λεξικογραφικός έλεγχος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "ὦ μάκαρ, ὃς ἐπὶ χλανιδοφόροις κόραισι τὸν ἀφροδίσιον κῆπον ἀποδρέπεις.",
+          "source_grc_sha256": "5d1e5a2d3a10fc2ef8e0267c246855ac0a56485b509ee4b753d4da738e762e33",
+          "modern_greek": "Ω ευτυχισμένε, που κοντά στις κοπέλες με τους μανδύες δρέπεις τον κήπο της Αφροδίτης.",
+          "editorial_note": "Διατηρείται η ερωτική μεταφορά.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "κηρίνην θρυαλλίδα.",
+          "source_grc_sha256": "76f16f0f5b1731193aea52078ac4c1b71fe58c7c27b5889539957299967371bf",
+          "modern_greek": "Κέρινο φιτίλι.",
+          "editorial_note": "Θρυαλλίς: φιτίλι.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "αἱματορρόφος.",
+          "source_grc_sha256": "63043c13289a7e7573471e67e2c02f351995bfb1f5bb78aad0b97c1b2ff904da",
+          "modern_greek": "Αυτός που ρουφά αίμα.",
+          "editorial_note": "Σύνθετο επίθετο χωρίς συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 5",
+          "grc": "ἀναστῶ.",
+          "source_grc_sha256": "85732b59ec388a0d25ac8277ba4f882c07967fb66a9dfd66c043d02a96edf174",
+          "modern_greek": "Θα σηκωθώ.",
+          "editorial_note": "Απομονωμένος ρηματικός τύπος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 6",
+          "grc": "Πειθοῦς γὰρ οὐκ ἦν οὔτε βωμὸς οὔτε πῦρ, οὔτ’ ἐν γυναιξὶν οὔτ’ ἐν ἀνδρείᾳ φύσει.",
+          "source_grc_sha256": "b00d7e4e339e4a27840e7784794190665e9e0f6d7689a7a7397895e21ecb6a10",
+          "modern_greek": "Γιατί δεν υπήρχε ούτε βωμός ούτε φωτιά της Πειθούς, ούτε στις γυναίκες ούτε στην ανδρική φύση.",
+          "editorial_note": "Η Πειθώ ως προσωποποιημένη δύναμη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 7",
+          "grc": "ἀγροῦ πυγή",
+          "source_grc_sha256": "9a540d96256a3cd47b68a09f9fb4584262f25d17036f357066bfe5aedde26310",
+          "modern_greek": "Τα οπίσθια του αγρού.",
+          "editorial_note": "Κυριολεκτική απόδοση ελλιπούς, πιθανώς κωμικής μεταφοράς.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "hks-ab",
+      "bundle": "eulogikon-hks-ab",
+      "title": "Αποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-hks-ab-source.json",
+      "source_blob_sha": "df23512e8853b5a476e250bcb8b7ea520441f40b",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "227.(t)",
+          "grc": "in Archytam ὦ πέπον Ἀρχύτα, ψαλληγενές, ὀλβιότυφε, τῆς ὑπάτης ἔριδος πάντων ἐμπειρότατ’ ἀνδρῶν.",
+          "source_grc_sha256": "d9e05af2449c95d28da408fac65397e2dbf795e8ea7d834c99d39241bbf8fb9d",
+          "modern_greek": "[Κατά του Αρχύτα:] Αγαπητέ Αρχύτα, γεννημένε για τα έγχορδα (;), φαντασμένε για την ευτυχία σου (;), ο πιο έμπειρος από όλους τους άνδρες στην ύψιστη έριδα.",
+          "editorial_note": "Τα ψαλληγενές και ὀλβιότυφε είναι σπάνιοι σκωπτικοί τύποι· η ὑπάτη μπορεί να υπαινίσσεται μουσική χορδή. Απαιτείται έλεγχος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "228",
+          "grc": "ὦ ξέν’, ἐπεὶ οὔτε κακῷ οὔτ’ ἄφρονι φωτὶ ἔοικας, οὖλέ τε καὶ μέγα χαῖρε, θεοί νύ τοι ὄλβια δοῖεν.",
+          "source_grc_sha256": "92e8447de6e96ae56a1108160e9eac064feaddc8de2f03859e4a9b81459377c6",
+          "modern_greek": "Ξένε, αφού δεν μοιάζεις ούτε με κακό ούτε με ασύνετο άνθρωπο, να είσαι καλά και να χαίρεσαι πολύ· είθε οι θεοί να σου χαρίσουν ευτυχία.",
+          "editorial_note": "Οὖλε: ευχή υγείας. Φώς: άνθρωπος.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dac-ac",
+      "bundle": "eulogikon-dac-ac",
+      "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Εὐσχημοσύνης",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-dac-ac-source.json",
+      "source_blob_sha": "fc1a303c3439430cabb0b6c243933860074b3b0b",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "σὲ δὲ χρὴ σιγᾶν μηδ’ ἀναγρύζειν.",
+          "source_grc_sha256": "87a50653dc9883b1b360553ece4e965b615f60fdb6c8268ccf639f94004b4d56",
+          "modern_greek": "Εσύ πρέπει να σωπαίνεις και ούτε να βγάζεις άχνα.",
+          "editorial_note": "ἀναγρύζειν: εκφέρω έστω και ελάχιστο ήχο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "–– καὶ μάλιστ’ ἀφροδισίοις ἀθύρμασιν· ἡδὺ γὰρ κἀκεῖνο τὸ δρᾶν, λέγε‐[ln_5]σθαι δ’ οὐ καλόν 〈ἐστιν〉.",
+          "source_grc_sha256": "c116fdc3457ad5ca140de91ef6c0cf9268c6f7914d7c95d1df5111c917e816df",
+          "modern_greek": "Και μάλιστα στις ερωτικές διασκεδάσεις· γιατί κι εκείνο είναι ευχάριστο να το κάνεις, αλλά δεν είναι πρέπον να το λες.",
+          "editorial_note": "Αντίθεση πράξης και λόγου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3.1",
+          "grc": "ἀνδριστὶ μιμεῖσθαι",
+          "source_grc_sha256": "ad563aa29bbf6bb50691e61e8a898d10995ca4b72f0e1ea2fca2fa5b3938a7b8",
+          "modern_greek": "Να μιμείσαι σαν άνδρας",
+          "editorial_note": "Συνδέεται με την επόμενη ενότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3.2",
+          "grc": "φωνήν.",
+          "source_grc_sha256": "322cd4e697d8cbf06a60200bef238ef9e190dc3fef634d5f7026f3611b29317a",
+          "modern_greek": "τη φωνή.",
+          "editorial_note": "Αντικείμενο του μιμεῖσθαι.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4",
+          "grc": "ἀναστῶ.",
+          "source_grc_sha256": "85732b59ec388a0d25ac8277ba4f882c07967fb66a9dfd66c043d02a96edf174",
+          "modern_greek": "Θα σηκωθώ.",
+          "editorial_note": "Απομονωμένος τύπος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5",
+          "grc": "ἀντάκουε νῦν ἐμοῦ.",
+          "source_grc_sha256": "969212f4575479f88e889874b17471fed6618888e027cd1d3e919c1d7f80def2",
+          "modern_greek": "Άκου τώρα κι εμένα με τη σειρά σου.",
+          "editorial_note": "ἀντάκουε: άκουσε σε ανταπόδοση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "‚ἄναλτος χύτρα‛.",
+          "source_grc_sha256": "35926365303a2113fe32f9b154cfd4fa51ef884bb53739f89941be3315bb4433",
+          "modern_greek": "Ακόρεστη χύτρα.",
+          "editorial_note": "Παροιμιακή ή σκωπτική φράση· αβέβαιη ειδική σημασία.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "equ-ab",
+      "bundle": "eulogikon-equ-ab",
+      "title": "Ἀποσπάσματα περὶ Ἑταιρῶν καὶ Κώμων",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-equ-ab-source.json",
+      "source_blob_sha": "5d38cd8721317b0810302bbe27098b9be05f2e46",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Ὑμῖν ὀρχηστρίδας εἶπον ἑταίρας ὡραίας",
+          "source_grc_sha256": "1603ecf06243d1d754e1e663b2da8865006729894e21b7c39afa513d102d104f",
+          "modern_greek": "Σας μίλησα για νεαρές εταίρες που χορεύουν,",
+          "editorial_note": "Η λέξη πρότερον βρίσκεται στην επόμενη ενότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "πρότερον· νῦν δ’ οὐχ ὑμῖν ἀγορεύω ἄρτι",
+          "source_grc_sha256": "be99b8daddac653741e96186f6bbf3699abea2abbf6904193f551d93c7944ddc",
+          "modern_greek": "προηγουμένως· τώρα όμως δεν σας μιλώ",
+          "editorial_note": "Πρότερον προσδιορίζει το εἶπον της προηγούμενης ενότητας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "χνοαζούσας αὐλητρίδας, αἵτε τάχιστα ἀνδρῶν",
+          "source_grc_sha256": "092b426050443cfe497dcc6daa217eea4492633919efc0ef364d6931e39cd2b2",
+          "modern_greek": "για νεαρές αυλητρίδες που μόλις χνουδιάζουν, οι οποίες πολύ γρήγορα",
+          "editorial_note": "χνοαζούσας: στην πρώτη νεότητα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "grc": "φορτηγῶν ὑπὸ γούνατα μισθοῦ ἔλυσαν.",
+          "source_grc_sha256": "8cc5cecaf39dc7bbd30392443a32053aff81dfc402ba09267f49e8459d62ae8a",
+          "modern_greek": "λύγισαν τα γόνατα χοντροκομμένων ανδρών έναντι αμοιβής.",
+          "editorial_note": "φορτηγός: χονδροειδής, βάναυσος· πιθανός ερωτικός υπαινιγμός.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 2.1",
+          "grc": "Ὥσπερ ἐπειδὰν δειπνῶμέν",
+          "source_grc_sha256": "8f4da37318fb74d3764216d05367affa2dd65a86281d58716a931bc2b8c507e3",
+          "modern_greek": "Όπως όταν δειπνούμε",
+          "editorial_note": "Συνδέεται με τα επόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 2.2",
+          "grc": "που, τότε",
+          "source_grc_sha256": "e8225cdd9af91d2857986b1290b9aa0b9d6e8c32f8a90c077759cce5aff98408",
+          "modern_greek": "κάπου, τότε",
+          "editorial_note": "Διατηρείται η ακολουθία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 2.3",
+          "grc": "πλεῖστα λαλοῦμεν[ln_1]ἅπαντες.",
+          "source_grc_sha256": "dce55d9e49593f9130e0dbde274b3c300109bba176716c1938ecd63434404ac1",
+          "modern_greek": "όλοι μιλάμε πάρα πολύ.",
+          "editorial_note": "Αποδίδεται η έμφαση πλεῖστα.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
