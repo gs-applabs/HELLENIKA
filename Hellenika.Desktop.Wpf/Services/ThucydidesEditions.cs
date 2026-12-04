@@ -43,14 +43,17 @@ internal static class ThucydidesEditions
     private static readonly Dictionary<string,Lazy<(BitmapImage Front,BitmapImage Back)>> StandaloneArtwork =
         new Dictionary<string,string>
         {
-            ["ezq-af"]="memorabilia",
-            ["ezq-ad"]="hipparchikos",
-            ["ezq-ac"]="hippike",
-            ["ezq-ae"]="poroi",
-            ["ezq-ao"]="hieron"
+            ["ezq-af"]="xenophon-memorabilia",
+            ["ezq-ad"]="xenophon-hipparchikos",
+            ["ezq-ac"]="xenophon-hippike",
+            ["ezq-ae"]="xenophon-poroi",
+            ["ezq-ao"]="xenophon-hieron",
+            ["qtk-aa"]="qtk-aa",
+            ["hzi-aa"]="hzi-aa",
+            ["ubo-aa"]="ubo-aa"
         }.ToDictionary(pair=>pair.Key,pair=>new Lazy<(BitmapImage,BitmapImage)>(()=>
         {
-            string stem="xenophon-"+pair.Value;
+            string stem=pair.Value;
             return (Decode(stem+"-cover.webp"),Decode(stem+"-back-cover.webp"));
         }),StringComparer.Ordinal);
 
