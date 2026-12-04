@@ -15,10 +15,11 @@
   "delta": {
     "pass": 255,
     "path": "data/translation-deltas/P255.json",
-    "blob": "8b04ae3fb5a50fbe91c59cde4a3f2cbdba5dcf4b"
+    "blob": "d725444f8432176db949d78bf26eabf983246639",
+    "original_blob": "8b04ae3fb5a50fbe91c59cde4a3f2cbdba5dcf4b"
   },
   "added": 43,
-  "words": 2087,
+  "words": 2107,
   "next_ref": "1.86.1",
   "earliest_unindexed_ref": "1.86.1",
   "deferred_refs": [
@@ -95,5 +96,11 @@
     "remaining_to_minimum": 219,
     "remaining_to_target": 436
   },
-  "exact_public_source_matches": 43
+  "exact_public_source_matches": 43,
+  "editorial_revision": {
+    "pass": 286,
+    "review": "data/herodotus-editorial-reviews/P285-book-I-sections-203-216-recheck-el.json",
+    "changes": 13,
+    "affected_sections": 12
+  }
 }
