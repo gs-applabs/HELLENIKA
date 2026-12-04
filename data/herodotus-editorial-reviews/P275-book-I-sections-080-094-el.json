@@ -1,0 +1,390 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 275,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "SECTION_ALIGNED_DRAFTS_INDEXED_FINAL_PHILOLOGICAL_REVIEW_PENDING",
+  "source_edition": "Herodotus, ed. A. D. Godley, Loeb Classical Library, 1920–1925; Perseus Digital Library (CC BY-SA 4.0 digital edition)",
+  "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml#L1560-L1930",
+  "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "source_proof_run": 47088882446,
+  "source_proof_job": 144192217992,
+  "source_proof_artifact": 15709553555,
+  "base_drafts": [
+    {
+      "path": "data/herodotus-edition-drafts/HER-004-book-I-chapters-061-090-el.json",
+      "blob": "705d18d5c05ba09a23086db36b062993e7f3db6f"
+    },
+    {
+      "path": "data/herodotus-edition-drafts/HER-005-book-I-chapters-091-120-el.json",
+      "blob": "0dd7ece5062ab812cdd81ecef043ab8c2c022ba3"
+    }
+  ],
+  "delta": {
+    "pass": 247,
+    "path": "data/translation-deltas/P247.json",
+    "blob": "1e899b993a5ac035362168e1b507f9b62a45355f"
+  },
+  "first_ref": "1.80.1",
+  "last_ref": "1.94.7",
+  "next_ref": "1.95.1",
+  "deferred_refs": [
+    "1.86.1",
+    "1.86.2",
+    "1.86.3",
+    "1.86.4",
+    "1.86.5",
+    "1.86.6",
+    "1.87.1",
+    "1.87.2",
+    "1.87.3",
+    "1.87.4"
+  ],
+  "examined_sections": 57,
+  "reviewed_refs": [
+    {
+      "ref": "1.80.1",
+      "source_grc_sha256": "1c774037bd1efae7913a157476407b4aabd89db009613464f2e426a7ac7096a3",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.80.2",
+      "source_grc_sha256": "22ca7e11f222d5b8d8d142ff73de6491bd2242c37b3c1db651550c31a436b867",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.80.3",
+      "source_grc_sha256": "1ed6f8d91279f38621d922dda7fb2efe42b8d7ec064cc951050f9521b62ed2cc",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.80.4",
+      "source_grc_sha256": "77a63b61981da5716b65eb19a57b7e0fb09e9a8b4f0661fa3d9e42b6aaff2f19",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.80.5",
+      "source_grc_sha256": "045a44acd4d7bb1d9cb1957a6b1a7022707fbef4c77ddbaaf84d8cb7ad7cff5f",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.80.6",
+      "source_grc_sha256": "a831c699918b8be97837c08f9972af5c9837226f3f2c4636513fcc599f0172c9",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.81.1",
+      "source_grc_sha256": "24825a92f727e47c21e7a006c0ff5d684be31ce983ec7ab85adb935d4b5cffd0",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.1",
+      "source_grc_sha256": "bfa63ed5893666650063aeaad75d37914fdca6f9cd91328c0c8f935002c5f078",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.2",
+      "source_grc_sha256": "5e6464740a46592f02b76a520627abb27bcaba20eedba545f89f2d921e87160b",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.3",
+      "source_grc_sha256": "feeb31865627cbf3469e8eeda9d378e820e9ea7702e9d1f139c9a2ac704c85b1",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.4",
+      "source_grc_sha256": "1e20ffeca7f53ea5bbc304f0a7853c2f6a4fe7ab58de2e025ed0f135ba70914c",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.5",
+      "source_grc_sha256": "4a2bb256001b0dc27820608622ed9a509becb43886263f934d5127f21aa2c1f7",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.6",
+      "source_grc_sha256": "fa41b41fb96aa650866a2d0c266434f92bc6181223c5d0dc9adc7b0fec45ef7e",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.7",
+      "source_grc_sha256": "b5a818456bed8d9add6ce9706f97650ce5afddef0aadb808ce881d2fccb03451",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.82.8",
+      "source_grc_sha256": "e72ea7c1232f441562af73e0076a3b35e31de58b78c3f30770dc1558a3b653ee",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.83.1",
+      "source_grc_sha256": "0438b42fb355aa2c712a4bf95b1c859f227794edf8cade538387840c146e3cd4",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.84.1",
+      "source_grc_sha256": "01ea6a6e0041ef8559be585e6ee5cb476d65300d2283624da8045557d63c40db",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.84.2",
+      "source_grc_sha256": "bbf99835a4fc20080ff5f37a79298b0dbb6a9d322965a646b0f52b8e7bb265a3",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.84.3",
+      "source_grc_sha256": "191e28c86d6ee1acdffc63cd9215660584f5a2dd81aac851e251c826924468ab",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.84.4",
+      "source_grc_sha256": "cc835c5a3a2bbbf19b68ffe0cc621bd83e324655e7a0e3f8196c091374befb46",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.84.5",
+      "source_grc_sha256": "1e683440c2133bb602e4dd242b000f8a1b4f027b9662baf07ca4a4183d16e1dd",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.85.1",
+      "source_grc_sha256": "377168c78e46fa05b281b7b631d06cdacf108cd1e7b277a8beba2bd94bf9603d",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.85.2",
+      "source_grc_sha256": "d5ff3d8fc3ad3bf925bcd14770e40d7db6636179c72e7855fc272a00c2e8fd67",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.85.3",
+      "source_grc_sha256": "d73b99335f09b836002effcbf38aec36f2d323dfc252fc778cfdb1a1e505b8ec",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.85.4",
+      "source_grc_sha256": "f9fd66d5c46473097c833c5c9fb9eec097748500a585bf93f795cdd3a1e6b611",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.88.1",
+      "source_grc_sha256": "a966dd74d6a6ac94e8c1dac4c41bba11b6730f71e7a16f58f3176fbdaecd60a6",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.88.2",
+      "source_grc_sha256": "35e1163de9a3a83a0d985e499b694f2487d85b5874ca438e80f287bd5fff7d49",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.88.3",
+      "source_grc_sha256": "306285a3dbf5e5a15afc66056082d7d8d4706cb6beec5d61d5b98d759282446d",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.89.1",
+      "source_grc_sha256": "b220a50a80658e0148a6340233ed72fd9779addef3856cb05afad5523f73ded5",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.89.2",
+      "source_grc_sha256": "bb27625f6a36cb1da55d83916a6b1a1ec1a9fb3c2673d53779c02d93c35107a3",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.89.3",
+      "source_grc_sha256": "ac4e5afd07dfee9639d4d9aa748f61359a731de2542cdbb0bcec98cf004269c0",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.90.1",
+      "source_grc_sha256": "ba02b769acb98cff024fff2f67d5fc7854b78204599a9a0af469f22204b0d175",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.90.2",
+      "source_grc_sha256": "0c1b23cb132c4c427efa82cb6cc0f237eb1a030fa841668855b3efe2028d030e",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.90.3",
+      "source_grc_sha256": "f909fb756ed16539e5b21e8a50f9155def7cd78edff32938f94ba8ed4f131531",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.90.4",
+      "source_grc_sha256": "df849763148e71c57fe1a0a6d8f2b717f0770bb0ae940ade437d77c29cecc5f3",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.1",
+      "source_grc_sha256": "28d5f905c0d74522fe7551f4f257703009ae2edb0217f582a9fa6a57aa2ca5d7",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.2",
+      "source_grc_sha256": "f9c9b440d7f6a07e87b0aec56798e382c68eb75343e188ebd3fe6243fe1d83d2",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.3",
+      "source_grc_sha256": "d5d0064ce269c5bb3d4960bab9de59daa9b555e015f2713134c0535d74e400eb",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.4",
+      "source_grc_sha256": "0c62a3e0cd2f9e7636b25c92c41655732514c7e03ea933fdd0e443019ff5c874",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.5",
+      "source_grc_sha256": "218ebd6443fce0fe2bc37656e4fe8abfb2b2d0f8d17cae69b0ed03fa3a50ed95",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.91.6",
+      "source_grc_sha256": "c0dd90e0d1a93acf12837d186a87e98137995b0be74bd3f8ae975668d785a639",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.92.1",
+      "source_grc_sha256": "18b12cb873a7ea36d8c3502a8e2170aacf97a7fd41bda16763d5a289112762ef",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.92.2",
+      "source_grc_sha256": "ba32587c1a885fa7ff301842b50b78ea7ad4a999b9f97220eaf60593c9c105ac",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.92.3",
+      "source_grc_sha256": "f47bebd651a02dd0cd826142ab37889264dc791142d51a18ffe6b56df101ea38",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.92.4",
+      "source_grc_sha256": "ac8a100828cbbd978398ef34cec9915530bf6c9709d0079382163f3eb3370f50",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.93.1",
+      "source_grc_sha256": "f9532ff2576c9d5c6b706a1e2a29d1cfe5a89779103fcae5ea27974b1625ac33",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.93.2",
+      "source_grc_sha256": "a40f24f2799c552983d6037731d57e77ed59d55d1f05558882f8f35af48050bb",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.93.3",
+      "source_grc_sha256": "c2c972c0da952333b77b48ac0de8054898ddec35232ca6060d1dbf97145fc497",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.93.4",
+      "source_grc_sha256": "86d177f53e323db5058729fa5a8a8460bb89cd1d79e14956a7e25c7e2ffeb4a0",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.93.5",
+      "source_grc_sha256": "66311bac05ff921e52c61bb5706c256224647fdb0368af0bfadc26c99be26ca5",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.1",
+      "source_grc_sha256": "2d00b393f5c2ec05d091ee14a70fb73142977ad4d43943fd97c79f72cba1a41b",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.2",
+      "source_grc_sha256": "6ef2923f106455490cd7a2c285495a38e96270a1226996c678be8c09a4b7f574",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.3",
+      "source_grc_sha256": "1ef2d9102265d685e7bd673fbf77c1565984fd9cf5eb4f11aedda1095e9680b3",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.4",
+      "source_grc_sha256": "5ed27b165ff17e1eb5d5187b53847f20c3a33581a9bbbd5de8af3acd4da49ef5",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.5",
+      "source_grc_sha256": "3123cbb563472033e0a75a5da749cc48f395e3bf7a09a3289d13e9f737a6bd15",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.6",
+      "source_grc_sha256": "20b1e2f8cc804eead48a9a580197b334fe7def482630d467a7f48df858ce3da4",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    },
+    {
+      "ref": "1.94.7",
+      "source_grc_sha256": "4c5aae106e47fc7c8745eb7d95c6175eae223a3e3083237b3e891d38a0737d7f",
+      "scope": "SECTION_BOUNDARY_COMPARISON_DRAFT"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.80.1",
+      "from": "Φώκαιας—,",
+      "to": "Φώκαιας).",
+      "note": "Close the geographical parenthesis independently."
+    },
+    {
+      "ref": "1.80.1",
+      "from": "βλάστηση —μέσα",
+      "to": "βλάστηση (μέσα",
+      "note": "Balance the parenthesis."
+    },
+    {
+      "ref": "1.80.2",
+      "from": "τότε ο Κύρος",
+      "to": "Τότε ο Κύρος",
+      "note": "Capitalization of section."
+    },
+    {
+      "ref": "1.89.2",
+      "from": "από τη φύση τους επιρρεπείς στην αλαζονική βία",
+      "to": "από τη φύση τους επιρρεπείς στην ύβρη",
+      "note": "ὑβρισταί: preserve ethical vocabulary as speech attributed to Croesus."
+    },
+    {
+      "ref": "1.91.1",
+      "from": "Την πεπρωμένη μοίρα",
+      "to": "Την ορισμένη από τη μοίρα τύχη",
+      "note": "πεπρωμένη μοῖρα: avoid unnecessary tautology."
+    },
+    {
+      "ref": "1.92.2",
+      "from": "[…]",
+      "to": "[εκδοτική επιφύλαξη]",
+      "note": "Existing apparent omission marker is retained as explicit editorial reservation; no invented missing text."
+    },
+    {
+      "ref": "1.94.1",
+      "from": "Πρώτοι από τους ανθρώπους που γνωρίζουμε έκοψαν και χρησιμοποίησαν νομίσματα από χρυσό και άργυρο",
+      "to": "Πρώτοι, από όσους γνωρίζουμε, έκοψαν και χρησιμοποίησαν νομίσματα από χρυσό και άργυρο",
+      "note": "Preserve narrator's knowledge limitation."
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "1.92.2",
+      "note": "Public XML contains footnote marker between clauses, chapter draft has omission marker. Preserve editorial reservation pending apparatus check."
+    },
+    {
+      "ref": "1.86–87",
+      "note": "Ten sections deferred to special editorial review; not included in coverage."
+    }
+  ],
+  "notes": [
+    "Canonical hashes read from downloaded P269 audit artifact; no new external byte comparison.",
+    "Existing chapter drafts segmented at source boundaries; final semantic collation pending."
+  ]
+}
