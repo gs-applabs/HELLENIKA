@@ -235,6 +235,19 @@ internal static class EditorialAudit
             samples.Add(ancient);
             samples.Add(modern);
         }
+        foreach(var id in new[]{"qtk-aa","hzi-aa","ubo-aa"})
+        {
+            var work=repository.Works.Single(candidate=>candidate.Id==id);
+            if(work.FrontArtwork==null||work.BackArtwork==null)
+                throw new InvalidDataException($"Missing bespoke cover pair for {id}.");
+            var detail=repository.ReadBook(work);
+            if(detail.BackcoverParagraphs.Count!=2||detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException($"Missing two-paragraph synopsis for {id}.");
+            var sample=Sample(output,$"{id}-grc",work,detail,Modes[0]);
+            if(sample.tocTargets.Length!=detail.Sections.Count)
+                throw new InvalidDataException($"Export omitted sections for {id}.");
+            samples.Add(sample);
+        }
         foreach(var id in new[]{"hgw-by","hgw-bp"})
         {
             var work=repository.Works.First(w=>w.Id==id);work.CoverImage=repository.CoverFor(work);
