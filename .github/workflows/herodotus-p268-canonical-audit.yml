@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/audit_herodotus_chapter_alignment.py'
+      - 'data/herodotus-editorial-reviews/HER-*-clio-sections-*-el.json'
       - '.github/workflows/herodotus-p268-canonical-audit.yml'
   workflow_dispatch:
 permissions:
