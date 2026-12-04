@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA Herodotus binding register v1",
+  "pass": 273,
+  "work_id": "elu-aa",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "canonical_total": 4338,
+  "book_I_total": 711,
+  "book_I_indexed": 215,
+  "work_indexed": 215,
+  "remaining_book_I": 496,
+  "remaining_work": 4123,
+  "source_proof_run": 47088882446,
+  "source_proof_job": 144192217992,
+  "source_proof_artifact": 15709553555,
+  "delta": {
+    "pass": 245,
+    "path": "data/translation-deltas/P245.json",
+    "blob": "af2ce42009d72c45a7c54eb909996a31b38db1a9"
+  },
+  "added": 51,
+  "words": 2627,
+  "next_ref": "1.69.1",
+  "status": "DELTA_INDEXED_MATERIALIZER_RETEST_PENDING",
+  "program": {
+    "session": 2,
+    "total_sessions": 50,
+    "baseline": 126,
+    "minimum": 868,
+    "target": 1085,
+    "remaining_to_minimum": 653,
+    "remaining_to_target": 870
+  }
+}
