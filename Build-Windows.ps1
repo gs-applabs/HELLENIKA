@@ -35,7 +35,7 @@ try {
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
   }
   Copy-Item "$root/docs/art/xenophon-*-cover.webp" $artStage.FullName
-  foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa')) {
+  foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak')) {
     $faces=@(Get-ChildItem "$root/docs/art" -Filter "$id*cover.webp" -File)
     if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
