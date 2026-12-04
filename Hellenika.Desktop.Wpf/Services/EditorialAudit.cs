@@ -235,7 +235,7 @@ internal static class EditorialAudit
             samples.Add(ancient);
             samples.Add(modern);
         }
-        foreach(var id in new[]{"qtk-aa","hzi-aa","ubo-aa","lcw-aa","lcw-ab","qta-aa","ezq-ag","ezq-ak"})
+        foreach(var id in new[]{"qtk-aa","hzi-aa","ubo-aa","lcw-aa","lcw-ab","qta-aa","ezq-ag","ezq-ak","ffk-ap","ffk-am","ffk-at","ffk-ak","ffk-ar","ffk-bd"})
         {
             var work=repository.Works.Single(candidate=>candidate.Id==id);
             if(work.FrontArtwork==null||work.BackArtwork==null)

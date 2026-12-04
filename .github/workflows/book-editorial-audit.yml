@@ -25,6 +25,7 @@ on:
       - 'docs/art/qta-aa*cover.webp'
       - 'docs/art/ezq-ag*cover.webp'
       - 'docs/art/ezq-ak*cover.webp'
+      - 'docs/art/ffk-*-cover.webp'
       - 'Hellenika.Desktop.Wpf/Editorial/xenophon-anabasis-editions.json'
       - 'Hellenika.Desktop.Wpf/Editorial/herodotus-editions.json'
       - 'tests/validate_editorial_artifacts.py'
@@ -78,7 +79,7 @@ jobs:
           $anabasisFaces = Get-ChildItem "$stage/docs/art" -Filter "xenophon-anabasis-book-*-cover.webp"
           if ($anabasisFaces.Count -ne 14) { throw 'Expected seven Anabasis cover pairs in the build stage' }
           Copy-Item "docs/art/xenophon-*-cover.webp" "$stage/docs/art"
-          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak')) {
+          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd')) {
             $faces=@(Get-ChildItem 'docs/art' -Filter "$id*cover.webp" -File)
             if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
             Copy-Item -LiteralPath $faces.FullName -Destination "$stage/docs/art"
