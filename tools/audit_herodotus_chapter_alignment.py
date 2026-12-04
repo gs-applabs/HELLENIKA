@@ -117,6 +117,7 @@ def main():
         by_book[str(book)]={"canonical_sections":len(group),"indexed_sections":sum(r["translated"] for r in group),"chapter_groups":sum(k.startswith(f"{book}.") for k in groups),"draft_chapters":sum(k.startswith(f"{book}.") for k in drafts)}
     report={"status":"READ_ONLY_MAPPING_NOT_TRANSLATION_CERTIFICATION","work_id":WORK,"edition_file":name,"source_corpus_sha256":idx["base_corpus_sha256"],"materializer_proof":proof,"canonical_total":len(rows),"base_translated":len(base),"delta_translated":len(indexed),"by_book":by_book,"draft_files":files,"draft_unique_refs":len(drafts),"duplicate_draft_refs":duplicates,"unmapped_draft_refs":unmapped,"unknown_canonical_refs":unknown,"mapping":mapping}
     report["section_candidate_audits"] = audit_section_candidates(source, base | set(indexed))
+    report["candidate_status_totals"] = dict(Counter(r["status"] for group in report["section_candidate_audits"] for r in group["records"]))
     Path("P268-herodotus-canonical-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in report.items() if k!="mapping"},ensure_ascii=False,indent=2))
 if __name__=="__main__":
