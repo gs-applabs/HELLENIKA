@@ -142,14 +142,15 @@ internal static class EditorialAudit
                     var detail=repository.ReadBook(work);
                     synopsis=detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
                     if(!synopsis)missing++;
-                    var dynamic=new[]{work.DisplayTitle,work.DisplayAuthor};
+                    bool bespoke=work.FrontArtwork!=null&&work.BackArtwork!=null;
+                    var dynamic=bespoke?Array.Empty<string>():new[]{work.DisplayTitle,work.DisplayAuthor};
                     var frontResult=CheckFace(new BookCoverView{DataContext=work},dynamic);
                     front=true;minFront=frontResult.minimumDynamicFontPt;
-                    var backResult=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},dynamic.Concat(detail.BackcoverParagraphs).ToArray());
+                    var backResult=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},bespoke?Array.Empty<string>():dynamic.Concat(detail.BackcoverParagraphs).ToArray());
                     back=true;minBack=backResult.minimumDynamicFontPt;
                     if(frontResult.outsidePage||backResult.outsidePage)throw new InvalidDataException("Dynamic text outside page bounds.");
-                    if(minFront<=0||minBack<=0)throw new InvalidDataException("No visible dynamic title text.");
-                    if(minFront<7||minBack<7){small++;warnings.Add("DYNAMIC_FONT_BELOW_7PT_REVIEW");}
+                    if(!bespoke&&(minFront<=0||minBack<=0))throw new InvalidDataException("No visible dynamic title text.");
+                    if(!bespoke&&(minFront<7||minBack<7)){small++;warnings.Add("DYNAMIC_FONT_BELOW_7PT_REVIEW");}
                     good++;
                 }
                 catch(Exception ex){bad++;warnings.Add(ex.GetType().Name+": "+ex.Message);}

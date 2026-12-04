@@ -34,6 +34,7 @@ try {
     if ($faces.Count -ne $series.Faces) { throw "Missing $($series.Name) volume artwork" }
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
   }
+  Copy-Item "$root/docs/art/xenophon-*-cover.webp" $artStage.FullName
   Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE" $stage
   New-Item -ItemType Directory -Path "$stage/installer/languages" -Force | Out-Null
   Copy-Item "$root/installer/languages/INNO-LICENSE.txt" "$stage/installer/languages"

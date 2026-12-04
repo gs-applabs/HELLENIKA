@@ -40,6 +40,23 @@ internal static class ThucydidesEditions
         ??throw new InvalidDataException("Missing embedded edition resource: "+name);
     private static (BitmapImage,BitmapImage) ReadArt(string series,string roman)=>
         (Decode($"{series}-book-{roman}-cover.webp"),Decode($"{series}-book-{roman}-back-cover.webp"));
+    private static readonly Dictionary<string,Lazy<(BitmapImage Front,BitmapImage Back)>> StandaloneArtwork =
+        new Dictionary<string,string>
+        {
+            ["ezq-af"]="memorabilia",
+            ["ezq-ad"]="hipparchikos",
+            ["ezq-ac"]="hippike",
+            ["ezq-ae"]="poroi",
+            ["ezq-ao"]="hieron"
+        }.ToDictionary(pair=>pair.Key,pair=>new Lazy<(BitmapImage,BitmapImage)>(()=>
+        {
+            string stem="xenophon-"+pair.Value;
+            return (Decode(stem+"-cover.webp"),Decode(stem+"-back-cover.webp"));
+        }),StringComparer.Ordinal);
+
+    internal static (BitmapImage? Front,BitmapImage? Back) StandaloneArt(string id)
+        => StandaloneArtwork.TryGetValue(id,out var artwork)?artwork.Value:default;
+
     private static BitmapImage Decode(string name)
     {
         using var stream=Open(name);
