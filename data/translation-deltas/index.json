@@ -7771,10 +7771,102 @@
       "new_el": 3,
       "words": 116,
       "pass": 278
+    },
+    {
+      "path": "data/translation-deltas/P279.json",
+      "git_blob": "4dc48f33a555b8288a3550d0bedb1fbbc3a3c068",
+      "work_id": "gmm-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 38,
+      "pass": 279
+    },
+    {
+      "path": "data/translation-deltas/P280.json",
+      "git_blob": "a637d70b3fe0b75c5d1e919c6203a5eefa4f7bdf",
+      "work_id": "gmm-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 38,
+      "pass": 280
+    },
+    {
+      "path": "data/translation-deltas/P281.json",
+      "git_blob": "f709778e076bf2fd7a91443970c95e8060aca4e7",
+      "work_id": "gdg-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 53,
+      "pass": 281
+    },
+    {
+      "path": "data/translation-deltas/P282.json",
+      "git_blob": "d53ca60d9f3daebd8ae68ce12abb6c6ed2cbb98c",
+      "work_id": "lig-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "new_el": 12,
+      "words": 92,
+      "pass": 282
+    },
+    {
+      "path": "data/translation-deltas/P283.json",
+      "git_blob": "d21e6cc501127a52c3ff9ca165af61fe2c30c7f2",
+      "work_id": "lig-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "new_el": 12,
+      "words": 93,
+      "pass": 283
     }
   ],
   "effective_counts": {
-    "el": 46909,
+    "el": 46951,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -7783,8 +7875,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 209,
-    "remaining_target": 291
+    "completed": 251,
+    "remaining_target": 249
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -8312,6 +8404,56 @@
       "base_refs": 0,
       "delta_refs": 3,
       "completed_at_pass": 278,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "gmm-aa": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 279,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "gmm-ab": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 280,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "gdg-ab": {
+      "title": "Ἀποσπάσματα περὶ Ἠθικῶν",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 281,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "lig-ab": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 12,
+      "covered": 12,
+      "base_refs": 0,
+      "delta_refs": 12,
+      "completed_at_pass": 282,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "lig-aa": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 12,
+      "covered": 12,
+      "base_refs": 0,
+      "delta_refs": 12,
+      "completed_at_pass": 283,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
