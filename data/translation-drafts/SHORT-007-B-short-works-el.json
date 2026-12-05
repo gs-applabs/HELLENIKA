@@ -155,9 +155,9 @@
           "label": "book 1.1",
           "grc": "τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
           "source_grc_sha256": "47b9c363646fa4d16554a224fed648e772dbc28b265eaf562a943b11a59b7d95",
-          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω…",
-          "editorial_note": "Η χρονική αντίθεση οργανώνει την πρόταση.",
-          "requires_philological_review": true
+          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "editorial_note": "Το τῶν μετ’ ἐμαυτόν προσδιορίζει νοηματικά την υστεροφημία· η ασυμφωνία του άρθρου με το ενικό εἰκόνος διατηρείται στο πρωτότυπο. Δεν προτείνεται νέα γραφή.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -165,26 +165,26 @@
           "grc": "τι βούλομαι.",
           "source_grc_sha256": "a45a60ca225d4de7e9cdab9c339e1e27921ca9da8ec7fc32ab3b7b9c099cfa46",
           "modern_greek": "θέλω να έχω κάτι.",
-          "editorial_note": "Συμπληρώνει το προηγούμενο χωρίο.",
-          "requires_philological_review": true
+          "editorial_note": "Το ζῶν αντιδιαστέλλει την εν ζωή κατοχή προς τη μεταθανάτια εικόνα. Το βοίλομαι της δεύτερης καταχώρισης αποδίδεται όπως το βούλομαι.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
           "label": "book 2.1",
           "grc": "Βοιωτὸν ἄνδρα",
           "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
-          "modern_greek": "Έναν Βοιωτό άνδρα…",
-          "editorial_note": "Αιτιατική του επόμενου ρήματος.",
-          "requires_philological_review": true
+          "modern_greek": "Έναν Βοιωτό άνδρα",
+          "editorial_note": "Αρχή χωριστού γνωμικού· δεν συνδέεται με το προηγούμενο απόσπασμα.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
           "label": "book 2.2",
           "grc": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
           "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
-          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος…",
-          "editorial_note": "Διατηρείται η προστακτική.",
-          "requires_philological_review": true
+          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "editorial_note": "στέργε: να αγαπάς, να αποδέχεσαι. Η αντίθεση προσώπου και τόπου διατηρείται.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -192,10 +192,12 @@
           "grc": "χρηστός, ἡ δ’ ἐφίμερος.",
           "source_grc_sha256": "1095c3455d6d44366ab4b90807c4e2977a19874db21eaedbd75fb20772fb2c5f",
           "modern_greek": "είναι καλός, κι εκείνη αξιαγάπητη.",
-          "editorial_note": "Διάκριση άνδρα και χώρας.",
-          "requires_philological_review": true
+          "editorial_note": "χρηστός: καλός, αξιόλογος· ἐφίμερος: επιθυμητός, αξιαγάπητος. Παράλληλη καταχώριση, όχι ανεξάρτητη μετάφραση.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "review_pass": "SHORT-019"
     },
     {
       "work_id": "gmm-ab",
@@ -209,9 +211,9 @@
           "label": "book 1.1",
           "grc": "Τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
           "source_grc_sha256": "7e182f17ef4f543f07b3d3cbd1642cd4c3d9a803ffe2136366de7a5e86cacf8c",
-          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω…",
-          "editorial_note": "Παράλληλο χωρίο gmm-aa.",
-          "requires_philological_review": true
+          "modern_greek": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "editorial_note": "Το τῶν μετ’ ἐμαυτόν προσδιορίζει νοηματικά την υστεροφημία· η ασυμφωνία του άρθρου με το ενικό εἰκόνος διατηρείται στο πρωτότυπο. Δεν προτείνεται νέα γραφή.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -219,26 +221,26 @@
           "grc": "τι βοίλομαι.",
           "source_grc_sha256": "7880325c55c7e3d5a9ef53110ea7dcd4f10ca5d0fa9b226f7fd9210b2e6f2580",
           "modern_greek": "θέλω να έχω κάτι.",
-          "editorial_note": "Ο τύπος βοίλομαι φαίνεται γραφική παραλλαγή του βούλομαι.",
-          "requires_philological_review": true
+          "editorial_note": "Το ζῶν αντιδιαστέλλει την εν ζωή κατοχή προς τη μεταθανάτια εικόνα. Το βοίλομαι της δεύτερης καταχώρισης αποδίδεται όπως το βούλομαι.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
           "label": "book 1.1",
           "grc": "Βοιωτὸν ἄνδρα",
           "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
-          "modern_greek": "Έναν Βοιωτό άνδρα…",
-          "editorial_note": "Αιτιατική του στέργε.",
-          "requires_philological_review": true
+          "modern_greek": "Έναν Βοιωτό άνδρα",
+          "editorial_note": "Αρχή χωριστού γνωμικού· δεν συνδέεται με το προηγούμενο απόσπασμα.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
           "label": "book 1.2",
           "grc": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
           "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
-          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος…",
-          "editorial_note": "Διατηρείται η αντίθεση.",
-          "requires_philological_review": true
+          "modern_greek": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "editorial_note": "στέργε: να αγαπάς, να αποδέχεσαι. Η αντίθεση προσώπου και τόπου διατηρείται.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -246,10 +248,12 @@
           "grc": "χρηστὸς ἡ δ’ ἐφίμερος.",
           "source_grc_sha256": "b08f1739e8a468104094ffb54677b3bb1236399428d2b2461e52d241f9f3b46a",
           "modern_greek": "είναι καλός, κι εκείνη αξιαγάπητη.",
-          "editorial_note": "Παραλλαγή στίξης χωρίς μεταβολή νοήματος.",
-          "requires_philological_review": true
+          "editorial_note": "χρηστός: καλός, αξιόλογος· ἐφίμερος: επιθυμητός, αξιαγάπητος. Παράλληλη καταχώριση, όχι ανεξάρτητη μετάφραση.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
+      "review_pass": "SHORT-019"
     },
     {
       "work_id": "fcs-ac",
