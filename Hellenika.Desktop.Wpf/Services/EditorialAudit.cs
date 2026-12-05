@@ -235,7 +235,7 @@ internal static class EditorialAudit
             samples.Add(ancient);
             samples.Add(modern);
         }
-        foreach(var id in new[]{"qtk-aa","hzi-aa","ubo-aa","lcw-aa","lcw-ab","qta-aa","ezq-ag","ezq-ak","ffk-ap","ffk-am","ffk-at","ffk-ak","ffk-ar","ffk-bd","ffk-bb","ffk-ai","ffk-bg","ffk-bk","ffk-bn","ffk-al","ffk-ay","ffk-bo","ffk-ao","ffk-ba","ffk-an","ffk-aq","ffk-ac","ffk-ad","ffk-ae","ffk-af","ffk-aw","ffk-bl"})
+        foreach(var id in new[]{"qtk-aa","hzi-aa","ubo-aa","lcw-aa","lcw-ab","qta-aa","ezq-ag","ezq-ak","ffk-ap","ffk-am","ffk-at","ffk-ak","ffk-ar","ffk-bd","ffk-bb","ffk-ai","ffk-bg","ffk-bk","ffk-bn","ffk-al","ffk-ay","ffk-bo","ffk-ao","ffk-ba","ffk-an","ffk-aq","ffk-ac","ffk-ad","ffk-ae","ffk-af","ffk-aw","ffk-bl","ffk-be","ffk-aj","ffk-bh","ffk-ah"})
         {
             var work=repository.Works.Single(candidate=>candidate.Id==id);
             if(work.FrontArtwork==null||work.BackArtwork==null)
