@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 270,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "qnq-av",
+  "edition_file": "editions/eulogikon-qnq-av.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "7e0aa9956c261fae19bd43b460cce063033c00a4",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "7bb68c076a0a4c7d701b74544e0d6388f51ac7580000f1c1bd229c0e81686276",
+      "grc_characters": 25,
+      "modern_greek": "Μονόβιβλο περί του ὕδωρ.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "103fb5dcfb43ead50c365c7c4a2c3764508a0023c8e23a75a51f0e7d82468296",
+      "grc_characters": 228,
+      "modern_greek": "[Χοιροβοσκός, Dict., σ. 208· Bekker, Anecdota 1193:] Ο Ηρωδιανός λέει στο μονόβιβλό του περί του [ἡδύ] ὕδωρ ότι τέτοιες δοτικές δεν πρέπει να προφέρονται με δύο σίγμα, αλλά με ένα, όπως χαρίεσι, τιμήεσι, όπως και Πλάτωσι, Πάρισι, Δημοσθένεσι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "4c522b522d719e51f8469e6174148ae93d6b2ad3dff30279e109e2501b83eb4a",
+      "grc_characters": 243,
+      "modern_greek": "[Χοιροβοσκός, Dict. 381.19· Ετυμολογικόν Μέγα 491.35:] Ο Ηρωδιανός λέει στο μονόβιβλό του ότι τα ουδέτερα σε -αρ με ω στην παραλήγουσα είναι άκλιτα, όπως μῶμαρ (σημαίνει ψόγο), βῶμαρ (σημαίνει βωμό), νῶκαρ (σημαίνει στέρηση της ψυχής).",
+      "requires_philological_review": true
+    }
+  ]
+}

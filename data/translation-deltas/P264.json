@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 264,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "qnq-bt",
+  "edition_file": "editions/eulogikon-qnq-bt.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "73fb74a1cb86096bad478d75886001b0e0bfb264",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "6a084db2e76256bc31d8761e2099e957840d3a51cb05be536e8e68a02f5a1dea",
+      "grc_characters": 15,
+      "modern_greek": "Περί πνευμάτων.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "a87e2db1156f1bbc4788095e745ab3b3c7d656758bffc8492f661f7b7f147985",
+      "grc_characters": 247,
+      "modern_greek": "[Θεόγνωστος, Cr. II 19.30, Bekker, Anecdota 1428:] Το υ στην αρχή λέξης πριν από ζ, ξ ή ψ δεν έχει βρεθεί παρά μόνο στο ὕψος. Λένε ότι αυτό προήλθε από το ὄπτω, που σημαίνει βλέπω: ὄψω, ὄψος και, με αιολική τροπή, ὕψος. Έτσι λέει ο Ηρωδιανός στο Περί πνευμάτων. Πρβλ. Mon. 22.3.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "f0f6a921e0f94dbbdeea18d03cefdfbb3c6b26f12bdd4c0e847f0bcd14c0aca7",
+      "grc_characters": 116,
+      "modern_greek": "[Cramer, Anecdota Parisina I 397.23:] Ο τίτλος Ἁλαεῖς, δράμα του Μενάνδρου, παίρνει δασεία, επειδή η υπόθεση διαδραματίζεται στις Αλές Αραφηνίδες.",
+      "requires_philological_review": true
+    }
+  ]
+}

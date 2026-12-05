@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 258,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "brw-ah",
+  "edition_file": "editions/eulogikon-brw-ah.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "721877c5697c9c2588f907738c706ef55c3d54fd",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1a.1",
+      "source_grc_sha256": "43c0d08cf832b63942795c71a36a63a20fc7014c36177c399bf0d23d33081745",
+      "grc_characters": 155,
+      "modern_greek": "Ένα είναι το όριο, ένας ο δρόμος της ευτυχίας για τους θνητούς: αν μπορεί κανείς να περνά τη ζωή του με ψυχή δίχως λύπη. Όποιος όμως καταγίνεται με μύρια πράγματα στον νου του, και μέρα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1a.2",
+      "source_grc_sha256": "0401a605c9a8074828bdd11dc9faf4fc3dd59a82edf24fe3cf28b4852ee66178",
+      "grc_characters": 75,
+      "modern_greek": "και νύχτα η καρδιά του βασανίζεται αδιάκοπα για όσα πρόκειται να συμβούν, έχει άκαρπο μόχθο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1b",
+      "source_grc_sha256": "742d04d5a77d5337791576ee501c17fe2a0858d0ccd5be26f6d57f3aa068c41a",
+      "grc_characters": 72,
+      "modern_greek": "Γιατί τι ελαφρυντικό υπάρχει πια στο να ταράζει κανείς την καρδιά του θρηνώντας μάταια;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 2",
+      "source_grc_sha256": "4438ba5f9a3cf407ab25865f7041a258f31ca3901952081163d50f09288482a3",
+      "grc_characters": 55,
+      "modern_greek": "Σε όλους τους θνητούς η θεία δύναμη όρισε μόχθους, άλλους στον έναν και άλλους στον άλλο.",
+      "requires_philological_review": true
+    }
+  ]
+}

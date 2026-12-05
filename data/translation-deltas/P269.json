@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 269,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "bli-ac",
+  "edition_file": "editions/eulogikon-bli-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "7e0aa9956c261fae19bd43b460cce063033c00a4",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "145 bis a.(l1)",
+      "source_grc_sha256": "bc9caa6a7116cee5df9a91e73a5015512a54a564e8915bf0f6a6a3e2ca385a75",
+      "grc_characters": 55,
+      "modern_greek": "[Ηρωδιανός, Καθολική προσωδία 7, βιεννέζικος κώδικας Hist. Gr.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "145 bis a.(l1)",
+      "source_grc_sha256": "e349cbe271402ac47f90b6e87846657933221e8725bd64a5c199c577d9166f49",
+      "grc_characters": 367,
+      "modern_greek": "10, φύλλο 6 recto, έκδ. H. Hunger, 1967, σ. 16.] […] Αυτά είπαμε ότι τονίζονται στην παραλήγουσα, εννοώ τα ἁπλόος, διπλόος, τριπλόος και όσα είναι παρόμοια. Ότι δεν είναι σύνθετα θα το εξηγήσουμε στην κατάληξη -ους. Τα κύρια ονόματα όμως, αν και βρέθηκαν σπάνια, τονίζονται στην προπαραλήγουσα, όπως το Σίγγοος· είναι πόλη, όπως λέει ο Εκαταίος στην Περιήγηση της Ευρώπης.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "145bisb.(l1)",
+      "source_grc_sha256": "e954e0ed42c96d2f372bbf0bb8373ba244d20dd401f332bee7bf1c02f3642252",
+      "grc_characters": 141,
+      "modern_greek": "[Ετυμολογικόν Μέγα 613.30, Gaisford· πρβλ. Ηρωδιανός I 127.14 Lentz, όπου σίστοος:] Τα ονόματα με κατάληξη -οος τονίζονται στην προπαραλήγουσα, όπως Σίγδοος, Πείροος.",
+      "requires_philological_review": true
+    }
+  ]
+}
