@@ -38,7 +38,7 @@
       "title": "Ἀποσπάσματα τῆς Ἀσπίδος",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-hps-ah-source.json",
       "source_blob_sha": "ddd24975d681ded04018a01c8d2837d5583ef4d5",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
@@ -46,8 +46,8 @@
           "grc": "ὢ τρισάθλιοι, τί πλέον ἔχουσι τῶν ἄλλων; βίον ὡς οἰκτρὸν ἐξαντλοῦσιν οἱ τὰ φρούρια",
           "source_grc_sha256": "8c10e767b078c1a84802d2f7bf53bcfe35898789fe95c767e20ce86e0fe6c267",
           "modern_greek": "Ω, τρισάθλιοι! Τι περισσότερο έχουν από τους άλλους; Τι αξιολύπητη ζωή περνούν όσοι τα φρούρια",
-          "editorial_note": "Συνεχίζεται στο επόμενο χωρίο.",
-          "requires_philological_review": true
+          "editorial_note": "Η σύγκριση τί πλέον ἔχουσι τῶν ἄλλων αφορά την υποτιθέμενη υπεροχή των κατόχων εξουσίας.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -55,8 +55,8 @@
           "grc": "τηροῦντες, οἱ τὰς ἀκροπόλεις κεκτημένοι.[ln_5]εἰ πάντας ὑπονοοῦσιν οὕτω ῥαιδίως ἐγχειρίδιον ἔχοντας αὑτοῖς",
           "source_grc_sha256": "f032b278ccb8949ff1588cc6410a1241a6294a5f8632de0757de33fb8817a7d1",
           "modern_greek": "φρουρούν, όσοι κατέχουν τις ακροπόλεις! Αν τόσο εύκολα υποψιάζονται πως όλοι, κρατώντας στιλέτο, τους",
-          "editorial_note": "ἐγχειρίδιον: μικρό εγχειρίδιο όπλο, στιλέτο.",
-          "requires_philological_review": true
+          "editorial_note": "Το ἐγχειρίδιον εδώ δηλώνει μικρό όπλο· το αὑτοῖς εξαρτάται από το προσιέναι.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -64,19 +64,20 @@
           "grc": "προσιέναι, οἵαν δίκην διδόασιν.",
           "source_grc_sha256": "3efae59a60fd0b315f59eba75d3f925781c97a61f5af90d2161372898b0914ed",
           "modern_greek": "πλησιάζουν, τι τίμημα πληρώνουν!",
-          "editorial_note": "δίκην διδόναι: πληρώνω την ποινή ή το τίμημα.",
-          "requires_philological_review": true
+          "editorial_note": "δίκην διδόναι: πληρώνω ποινή ή τίμημα· διατηρείται η ηθική αιχμή.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
           "label": "book 2",
           "grc": "Ἑλληνίς, οὐκ Ἰβηρίς·",
           "source_grc_sha256": "b72e5857eb4d9c105405aec657e0791a0fa1d7a71052f9ad72049eacd89de770",
-          "modern_greek": "Ελληνίδα, όχι Ιβηρίδα·",
-          "editorial_note": "Απομονωμένη αντιδιαστολή εθνικών ονομασιών.",
-          "requires_philological_review": true
+          "modern_greek": "Ελληνίδα, όχι Ιβηρίδα.",
+          "editorial_note": "Αυτοτελές απομονωμένο απόσπασμα· δεν συνδέεται τεχνητά με το προηγούμενο.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-018"
     },
     {
       "work_id": "vmw-al",
