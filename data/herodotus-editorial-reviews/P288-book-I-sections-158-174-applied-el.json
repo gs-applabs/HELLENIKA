@@ -1,0 +1,371 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 288,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "path": "data/herodotus-editorial-reviews/P280-book-I-sections-158-174-el.json",
+    "blob": "c285c2ea2b117e29b0368060fa01d8f0b542c932",
+    "public_edition_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+  },
+  "delta": {
+    "pass": 252,
+    "path": "data/translation-deltas/P252.json",
+    "previous_blob": "869df13db5c662f1a54b16d6462176987628e0ca",
+    "revised_blob": "c9ffabe45ab5fa5463380eaa9df09e2cf71e960b"
+  },
+  "examined_sections": 33,
+  "reviewed_refs": [
+    {
+      "ref": "1.158.1",
+      "source_grc_sha256": "14c029ac19f83badd7d5164dc9730b34d108669337634dcbf05ee2ec13896504",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.158.2",
+      "source_grc_sha256": "50894d21acbf366ba5863f20a07dccb071d66154793179b7d466469cdd58dde3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.159.1",
+      "source_grc_sha256": "6edbf9d87c8529d21a5f286afcfb1a22c6b82f79695eeb61367603e07d2984fc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.159.2",
+      "source_grc_sha256": "c50d56ae747e93c3a75bccc50840d9697c4618f36dd4eac7c089d8cce36d1d7e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.159.3",
+      "source_grc_sha256": "9c141108426f9173f89637e8dd4c69da86b736b0337017e109c6b98e013a927e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.159.4",
+      "source_grc_sha256": "d8eb4b6da18fcfbeafe80b3d223876b85e9c720d4bcf47d0c3cf764816e5ee5a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.160.1",
+      "source_grc_sha256": "0456c182cf2e4a0595ba9c692492d31ad52d1b46ed2c443933af73ecf30d7aa8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.160.2",
+      "source_grc_sha256": "3784875910f9bdafe8f245cd8458aee2162c3e6c9e93aa22d038f0dabd45125a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.160.3",
+      "source_grc_sha256": "b4cdf6fd5ee967bd9afe18018b932cfb9c6e103f84a1ab1871b80eb3da4af361",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.160.4",
+      "source_grc_sha256": "9e5cb10f05548dbd6dac97224572d7637c5bd5247aa8e9f1b324e48f149d3545",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.160.5",
+      "source_grc_sha256": "b3aca2b51723434f52d7b38b00765afd406bca63c6e0c88dd43b9f661b12de6a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.170.1",
+      "source_grc_sha256": "d8d2ed2a96e4f35b356d27ba9d9cdf80d62cee500c353ebef53efbe0052dce09",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.170.2",
+      "source_grc_sha256": "723e3c9b58840c1de29923e7ea1b2b8fd16e3f2b49edc48c3827bf941010268a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.170.3",
+      "source_grc_sha256": "fd3e7d0d4158602373c19d627781b0e21bf07dd49886d6f8fe83f58882a565a0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.1",
+      "source_grc_sha256": "83259859b4374faaa2d033f62c6537e62333c6c7567a48e02490ddf4f3ab2910",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.2",
+      "source_grc_sha256": "a290c26987586bae847210b8628f1327c79c356bd972c8dba79f1a4fcc6f1cdf",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.3",
+      "source_grc_sha256": "5d096352aec3d198fb65ed81a92382e3b254b5a40a3932cd804af4da867aa06d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.4",
+      "source_grc_sha256": "65c741b877f23dc4b090de9b0933f7504a0a31e5836af9987c7b435f43194230",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.5",
+      "source_grc_sha256": "7eb0bf1635ba16955a0360933f5453a0c9769c96ff45e6dde470eb60d2887f61",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.171.6",
+      "source_grc_sha256": "3d53dc8113c2ef7c98d3dba20d39161f39a66f95beeb0a94eea2a1c7a31c7f2b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.172.1",
+      "source_grc_sha256": "02d4221f2c65f418efaf2f6e18f1f1ebc4df8a6d9bb61f3f7bce08ea049bb510",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.172.2",
+      "source_grc_sha256": "5ea2ad62144dbf136d16ece17dec68a0b03f4e2bb00c91d0ddc4313727d619dd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.173.1",
+      "source_grc_sha256": "f02d176fe28af3bbd2d97e79453d8e761dc956cd13006abad1cd6483993f1a09",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.173.2",
+      "source_grc_sha256": "19dc6485f5c7b02b6235d5863fa0c1bbec7436dd4dff833907fb3827f63cfd99",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.173.3",
+      "source_grc_sha256": "4af3864a449de986244c0337cda81f7520a9e4f139ebfe1d5427a764803c33c8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.173.4",
+      "source_grc_sha256": "f6b5315004936c4fc65dfdcf303b3129d9fc67550ac6da25b5b0982de82708f1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.173.5",
+      "source_grc_sha256": "5b75d5dd222847d77725907c0943b2360627d4fe6f1738c81207175ce069b529",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.1",
+      "source_grc_sha256": "215ac8d05e23bda1377147903cae0f6a7b10ae0e2dde13ae19277897fa8cd166",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.2",
+      "source_grc_sha256": "4a8b542dafa9ef469c745306b33e6e61d19ea49c0c7ec636f0f0cdf200cb876e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.3",
+      "source_grc_sha256": "7a1bf4bc378feda7460ef4a72dffa4a9eb7b532de276f1ddb55185d242462e64",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.4",
+      "source_grc_sha256": "2789f615753cab0434e96ce875873fc9dd299cf1f3f3a31a1485538bb4a7945b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.5",
+      "source_grc_sha256": "ed7eff91d875f8a66f6a14c715b1643dd5196c91c429c8554f27b57279d64777",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.174.6",
+      "source_grc_sha256": "75ffca3214432fc4978dd860d66a6a5358755b3aebcc5d3f31fe1632c951f040",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.158.1",
+      "from": "έστειλαν θεοπρόπους στις Βραγχίδες",
+      "to": "έστειλαν απεσταλμένους στο μαντείο των Βραγχιδών",
+      "note": "θεοπρόποι: delegates consulting an oracle; clarify on first occurrence."
+    },
+    {
+      "ref": "1.158.1",
+      "from": "ήταν έτοιμοι να τον παραδώσουν",
+      "to": "έσπευδαν να τον παραδώσουν",
+      "note": "ὁρμέατο: were bent on proceeding."
+    },
+    {
+      "ref": "1.158.2",
+      "from": "Ενώ όμως το πλήθος είχε αυτή την πρόθεση",
+      "to": "Ενώ όμως το πλήθος είχε αποφασίσει να ενεργήσει έτσι",
+      "note": "ὁρμημένου: collective resolve."
+    },
+    {
+      "ref": "1.159.1",
+      "from": "προστάζοντας τους Κυμαίους να τον παραδώσουν.»",
+      "to": "προστάζοντας τους Κυμαίους να τον παραδώσουν.",
+      "note": "Speech continues in 1.159.2."
+    },
+    {
+      "ref": "1.159.2",
+      "from": "«Εμείς όμως",
+      "to": "Εμείς όμως",
+      "note": "Remove artificial reopening of continuous speech."
+    },
+    {
+      "ref": "1.159.2",
+      "from": "προτού μας φανερωθεί με ακρίβεια από εσένα ποιο από τα δύο πρέπει να πράξουμε",
+      "to": "προτού μας δηλώσεις με σαφήνεια ποιο από τα δύο πρέπει να πράξουμε",
+      "note": "Render passive construction idiomatically without losing ἀτρεκέως."
+    },
+    {
+      "ref": "1.159.3",
+      "from": "Σ' αυτή την απάντηση",
+      "to": "Ύστερα από αυτή την απάντηση",
+      "note": "Temporal response."
+    },
+    {
+      "ref": "1.159.3",
+      "from": "περιφερόμενος γύρω από τον ναό, έβγαζε από τον ναό τα σπουργίτια και τα άλλα πουλιά που είχαν φτιάξει εκεί τις φωλιές τους",
+      "to": "γύριζε γύρω από τον ναό και έδιωχνε τα σπουργίτια και όλα τα άλλα είδη πουλιών που είχαν φωλιάσει εκεί",
+      "note": "ὅσα ... γένεα: retain all kinds; avoid repetition."
+    },
+    {
+      "ref": "1.159.4",
+      "from": "χωρίς να βρεθεί σε αμηχανία",
+      "to": "χωρίς να διστάσει",
+      "note": "οὐκ ἀπορήσαντα: not at a loss for a reply."
+    },
+    {
+      "ref": "1.160.2",
+      "from": "πόση ακριβώς ήταν δεν μπορώ να το πω, γιατί η συμφωνία δεν πραγματοποιήθηκε",
+      "to": "πόση ήταν αυτή δεν μπορώ να πω με ακρίβεια, γιατί η συμφωνία δεν ολοκληρώθηκε",
+      "note": "Retain authorial qualification."
+    },
+    {
+      "ref": "1.160.3",
+      "from": "Από εκεί, αφού τον απέσπασαν οι Χίοι από το ιερό της πολιούχου Αθηνάς, τον παρέδωσαν.",
+      "to": "Εκεί οι Χίοι τον απέσπασαν από το ιερό της πολιούχου Αθηνάς και τον παρέδωσαν στους Πέρσες.",
+      "note": "Clarify destination from context."
+    },
+    {
+      "ref": "1.160.5",
+      "from": "Για πολύ μεγάλο διάστημα",
+      "to": "Για μεγάλο χρονικό διάστημα",
+      "note": "οὐκ ὀλίγος: substantial, not explicit superlative."
+    },
+    {
+      "ref": "1.170.2",
+      "from": "στη Σαρδώ (Σαρδηνία)",
+      "to": "στη Σαρδώ",
+      "note": "Keep modern identification in editorial note rather than translated text."
+    },
+    {
+      "ref": "1.170.2",
+      "from": "έπειτα να ιδρύσουν μία πόλη όλων των Ιώνων",
+      "to": "έπειτα να ιδρύσουν μία κοινή πόλη για όλους τους Ίωνες",
+      "note": "Preserve pan-Ionian settlement."
+    },
+    {
+      "ref": "1.170.3",
+      "from": "τις υπόλοιπες κατοικημένες πόλεις να τις θεωρούν εξίσου σαν να ήταν δήμοι",
+      "to": "να εξακολουθούν να κατοικούν στις υπόλοιπες πόλεις και να τις θεωρούν σαν δήμους",
+      "note": "οἰκεομένας μηδὲν ἧσσον: continuing settlement; constitutional contrast."
+    },
+    {
+      "ref": "1.171.2",
+      "from": "όσο τουλάχιστον μπορώ να φτάσω προς τα πίσω με τις πληροφορίες που άκουσα",
+      "to": "όσο τουλάχιστον μπορώ να ανατρέξω στο απώτατο παρελθόν με βάση όσα έχω ακούσει",
+      "note": "Preserve ἀκοῇ as hearsay."
+    },
+    {
+      "ref": "1.171.3",
+      "from": "ευτυχούσε στον πόλεμο",
+      "to": "είχε καλή τύχη στους πολέμους",
+      "note": "εὐτυχέοντος: fortune rather than emotional happiness."
+    },
+    {
+      "ref": "1.171.4",
+      "from": "οι Κάρες καθιέρωσαν να προσαρμόζονται λοφία στις περικεφαλαίες και να κατασκευάζονται εμβλήματα πάνω στις ασπίδες",
+      "to": "οι Κάρες πρώτοι έδειξαν πώς να στερεώνουν λοφία στις περικεφαλαίες και να κατασκευάζουν εμβλήματα πάνω στις ασπίδες",
+      "note": "καταδέξαντες: introduced/made known."
+    },
+    {
+      "ref": "1.171.6",
+      "from": "έχουν δικαίωμα συμμετοχής οι Μυσοί και οι Λυδοί",
+      "to": "μετέχουν στη λατρεία οι Μυσοί και οι Λυδοί",
+      "note": "μέτεστι in sanctuary context."
+    },
+    {
+      "ref": "1.172.1",
+      "from": "Ως προς τη γλώσσα έχουν πλησιάσει το καρικό έθνος, ή οι Κάρες το καυνιακό",
+      "to": "Η γλώσσα τους έχει προσεγγίσει εκείνη των Καρών, ή η γλώσσα των Καρών εκείνη των Καυνίων",
+      "note": "Clarify linguistic convergence and uncertainty."
+    },
+    {
+      "ref": "1.172.1",
+      "from": "Θεωρούν δηλαδή ωραιότατο",
+      "to": "Θεωρούν δηλαδή εξαιρετικά πρέπον",
+      "note": "κάλλιστον social approval."
+    },
+    {
+      "ref": "1.172.2",
+      "from": "αποφάσισαν να λατρεύουν μόνο τους πατροπαράδοτους θεούς",
+      "to": "αποφάσισαν να κάνουν σπονδές μόνο στους πατροπαράδοτους θεούς",
+      "note": "χέασθαι: pouring libations specifically."
+    },
+    {
+      "ref": "1.172.2",
+      "from": "φόρεσαν τα όπλα τους",
+      "to": "οπλίστηκαν",
+      "note": "ἐνδύντες τὰ ὅπλα: natural equivalent."
+    },
+    {
+      "ref": "1.173.5",
+      "from": "τα παιδιά θεωρούνται γνήσιας και ευγενούς καταγωγής",
+      "to": "τα παιδιά θεωρούνται νόμιμα και γνήσιας καταγωγής",
+      "note": "γενναῖα: legitimacy/status in civic context."
+    },
+    {
+      "ref": "1.173.5",
+      "from": "τα παιδιά του στερούνται τα πολιτικά τους δικαιώματα",
+      "to": "τα παιδιά του δεν έχουν πολιτικά δικαιώματα",
+      "note": "ἄτιμα γίνεται: status, not loss of prior rights."
+    },
+    {
+      "ref": "1.174.4",
+      "from": "όταν θρυμματιζόταν η πέτρα",
+      "to": "από τα θραύσματα της πέτρας καθώς τη θρυμμάτιζαν",
+      "note": "Clarify injury mechanism without adding extraneous detail."
+    },
+    {
+      "ref": "1.174.5",
+      "from": "Τον ισθμό μήτε να οχυρώνετε μήτε να σκάβετε",
+      "to": "Τον ισθμό μήτε να οχυρώνετε με πύργους μήτε να σκάβετε",
+      "note": "πυργοῦτε: tower fortification."
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "1.159.1–2",
+      "note": "Continuous speech across source boundaries; reader must preserve opening and closing quotations."
+    },
+    {
+      "ref": "1.170.2",
+      "note": "Σαρδώ is Sardinia; the ancient claim about size is retained."
+    },
+    {
+      "ref": "1.172.2",
+      "note": "Libation specifically, not generic worship."
+    },
+    {
+      "ref": "1.173.5",
+      "note": "Preserve narrator's account of civic legitimacy; do not present as modern law."
+    }
+  ],
+  "final_book_review": false,
+  "canonical_integration": true
+}
