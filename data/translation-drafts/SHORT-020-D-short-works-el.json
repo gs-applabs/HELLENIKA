@@ -480,7 +480,7 @@
       "title": "Κατάλογος Μύθων",
       "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-tro-ak-source.json",
       "source_blob_sha": "1cb270e9ee183131d5cc4fa697be30abd61ac029",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
@@ -488,8 +488,8 @@
           "grc": "ΚΑΤΑΛΟΓΟΣ ΤΩΝ ΑΙΣΧΥΛΟΥ ΔΡΑΜΑΤΩΝ.",
           "source_grc_sha256": "49acf87f75b3204dd07f2ff98c879061149c2e93a9b74cf4afba6d8f19dcd60a",
           "modern_greek": "Κατάλογος των δραμάτων του Αισχύλου.",
-          "editorial_note": "Κατάλογος τίτλων δραμάτων, όχι κατάλογος μυθολογικών αφηγήσεων. Διατηρείται το αναγνωριστικό και ο τίτλος της βάσης.",
-          "requires_philological_review": true
+          "editorial_note": "Ο πρωτότυπος τίτλος δηλώνει κατάλογο δραμάτων του Αισχύλου. Η καταχώριση διατηρεί τον αρχικό τίτλο της βάσης για λόγους συμβατότητας.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -497,8 +497,8 @@
           "grc": "Ἀγαμέμνων. Ἀθάμας. Αἰγύπτιοι. Αἰτναῖαι γνήσιοι.",
           "source_grc_sha256": "02af108f0dfa82e0abbeba48a289b229bb5a1b8722420a6b0f11dc64034847f3",
           "modern_greek": "Αγαμέμνων. Αθάμας. Αιγύπτιοι. Αιτναίες (γνήσιες).",
-          "editorial_note": "γνήσιοι: χαρακτηρισμός του αρχαίου καταλόγου.",
-          "requires_philological_review": true
+          "editorial_note": "Οι χαρακτηρισμοί γνήσιοι/νόθοι ανήκουν στον αρχαίο κατάλογο, όχι σε νέα πιστοποίηση πατρότητας.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -506,8 +506,8 @@
           "grc": "Αἰτναῖαι νόθοι. Ἀμυμώνη. Ἀργεῖοι. Ἀργὼ ἢ Κωπευστής. Ἀταλάντη.",
           "source_grc_sha256": "1c53c8fa17ed59da00e10ec3b7d9beffe156ae910453854f1cf45e7c15e66122",
           "modern_greek": "Αιτναίες (νόθες). Αμυμώνη. Αργείοι. Αργώ ή Κωπηλάτης. Αταλάντη.",
-          "editorial_note": "νόθοι: χαρακτηρισμός του καταλόγου, όχι νέα κρίση πατρότητας.",
-          "requires_philological_review": true
+          "editorial_note": "Κωπευστής: κωπηλάτης· ο διαζευκτικός τίτλος διατηρείται.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -515,8 +515,8 @@
           "grc": "Βάκχαι. Βασσάραι.",
           "source_grc_sha256": "4aef1d5e92f5d888a5b86ae3fe119539a629228d0a2bcaa18ab4984ca0b320c3",
           "modern_greek": "Βάκχες. Βασσάρες.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Δύο χωριστοί τίτλοι.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -524,8 +524,8 @@
           "grc": "Γλαῦκος πόντιος. Δαναΐδες. Δικτυουργοί.",
           "source_grc_sha256": "73ce7d3d37320f49d56c519d52f651accbe7f2439dfc80d1658b4c94c3ffe2cb",
           "modern_greek": "Γλαύκος ο θαλάσσιος. Δαναΐδες. Δικτυουργοί.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Δικτυουργοί: κατασκευαστές ή χρήστες δικτύων· καθιερωμένη μορφή τίτλου.",
+          "requires_philological_review": false
         },
         {
           "ref": "6",
@@ -533,8 +533,8 @@
           "grc": "Ἕπτ’ ἐπὶ Θήβας. Εὐμενίδες Ἐπίγονοι. Ἐλευσίνιοι. Ἡλιάδες.",
           "source_grc_sha256": "6d86c78edb0982fbde554e97061349ca9bfce0f26fe08d1e939e5cbbc4a9de8d",
           "modern_greek": "Επτά επί Θήβας. Ευμενίδες. Επίγονοι. Ελευσίνιοι. Ηλιάδες.",
-          "editorial_note": "Η στίξη μεταξύ Ευμενίδων και Επιγόνων αποδίδεται ως χωριστοί τίτλοι.",
-          "requires_philological_review": true
+          "editorial_note": "Διαχωρίζονται οι Ευμενίδες από τους Επιγόνους σύμφωνα με τη σειρά των ονοματικών τίτλων.",
+          "requires_philological_review": false
         },
         {
           "ref": "7",
@@ -542,8 +542,8 @@
           "grc": "Ἠδωνοί. Ἡρακλεῖδαι. Θρῇσσαι. Θεωροὶ ἢ Ἰσθμιασταί.",
           "source_grc_sha256": "9a85f54a912ee40768406fc57208d003e064eb6869882fb0307bd618d7b96248",
           "modern_greek": "Ηδωνοί. Ηρακλείδες. Θράσσες. Θεωροί ή Ισθμιαστές.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Θεωροί/Ισθμιασταί: εναλλακτικοί τίτλοι, χωρίς νέα εικασία για την πλοκή.",
+          "requires_philological_review": false
         },
         {
           "ref": "8",
@@ -551,8 +551,8 @@
           "grc": "Ἰφιγένεια.",
           "source_grc_sha256": "aac817ac252f9a00f9a8e943a8b6ecde238255cb4dbd498a96c66e818e63d84f",
           "modern_greek": "Ιφιγένεια.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Αυτοτελής τίτλος.",
+          "requires_philological_review": false
         },
         {
           "ref": "9",
@@ -560,8 +560,8 @@
           "grc": "Ἰξίων. Ἱκέτιδες. Κάβειροι. Καλλιστώ. Κρῆσσαι.",
           "source_grc_sha256": "1ed76f4e2a324a49f9cc01d0834c09049d8695a7a067fc4e41b715bf47c2d296",
           "modern_greek": "Ιξίων. Ικέτιδες. Κάβειροι. Καλλιστώ. Κρητικές.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Κρῆσσαι: γυναίκες από την Κρήτη.",
+          "requires_philological_review": false
         },
         {
           "ref": "10",
@@ -569,8 +569,8 @@
           "grc": "Κερκύων. Κίρκη σατυρική. Κήρυκες. Κᾶρες ἢ Εὐρώπη. Λάϊος.",
           "source_grc_sha256": "48495444d807f978a7487c26a5dca41d2d779557dd63426cbb0979c22577d229",
           "modern_greek": "Κερκύων. Κίρκη (σατυρικό δράμα). Κήρυκες. Κάρες ή Ευρώπη. Λάιος.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Διατηρείται η ρητή ένδειξη σατυρική και ο εναλλακτικός τίτλος Κάρες ή Ευρώπη.",
+          "requires_philological_review": false
         },
         {
           "ref": "11",
@@ -578,8 +578,8 @@
           "grc": "Λέων. Λήμνιοι. Λυκοῦργος. Μέμνων. Μυσοί.",
           "source_grc_sha256": "e7e70215bded3f0318a8d986f13ef631badccc1d99aa35e846f83e643535e49d",
           "modern_greek": "Λέων. Λήμνιοι. Λυκούργος. Μέμνων. Μυσοί.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Διακριτοί ονοματικοί τίτλοι.",
+          "requires_philological_review": false
         },
         {
           "ref": "12",
@@ -587,8 +587,8 @@
           "grc": "Μυρμιδόνες. Νεανίσκοι. Νεμέα. Νηρεΐδες. Νιόβη.",
           "source_grc_sha256": "6ba12e7b0fb2dd05ff20385d46825445d4f9906196b2a70e20c2725edc8317b9",
           "modern_greek": "Μυρμιδόνες. Νεανίσκοι. Νεμέα. Νηρηίδες. Νιόβη.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Νεανίσκοι: νεαροί άνδρες· διατηρείται η ιστορική μορφή του τίτλου.",
+          "requires_philological_review": false
         },
         {
           "ref": "13",
@@ -596,8 +596,8 @@
           "grc": "Ξάντριαι. Οἰδίπους. Ὅπλων κρίσις.",
           "source_grc_sha256": "ef1cdacab0b6904642dcb1476e1a5f7411e85cefe142862aee608337e0bce496",
           "modern_greek": "Ξάντριες. Οιδίπους. Κρίση των όπλων.",
-          "editorial_note": "Ξάντριαι: γυναίκες που ξαίνουν μαλλί· διατηρείται ο τίτλος.",
-          "requires_philological_review": true
+          "editorial_note": "Ξάντριαι: γυναίκες που ξαίνουν μαλλί· ὅπλων κρίσις: κρίση για τα όπλα.",
+          "requires_philological_review": false
         },
         {
           "ref": "14",
@@ -605,8 +605,8 @@
           "grc": "Ὀστολόγοι. Πενθεύς.",
           "source_grc_sha256": "a3b34b133edbc70960be7f9ad194effeb074b5e50a9431459ca2775321dd564d",
           "modern_greek": "Συλλέκτες οστών. Πενθέας.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "ὀστολόγοι: συλλέκτες οστών.",
+          "requires_philological_review": false
         },
         {
           "ref": "15",
@@ -614,8 +614,8 @@
           "grc": "Περραιβίδες. Πρωτεύς. Πέρσαι. Πηνελόπη. Προπομποί.",
           "source_grc_sha256": "4e29bf71aa19454034171c32300d44f23c9f0aa391cc1f53b1223b4178ba5640",
           "modern_greek": "Περραιβίδες. Πρωτέας. Πέρσες. Πηνελόπη. Προπομποί.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Περραιβίδες: γυναίκες της Περραιβίας· Προπομποί: συνοδοί/προπομποί.",
+          "requires_philological_review": false
         },
         {
           "ref": "16",
@@ -623,8 +623,8 @@
           "grc": "Προμηθεὺς δεσμώτης. Προμηθεὺς πυρφόρος. Προμηθεὺς λυόμενος. Πολυδέκτης. Σαλαμίνιαι.",
           "source_grc_sha256": "584d978d2e6043812f03989fdd3f7624e7088273c6be4316864ea8a166b79072",
           "modern_greek": "Προμηθέας Δεσμώτης. Προμηθέας Πυρφόρος. Προμηθέας Λυόμενος. Πολυδέκτης. Σαλαμίνιες.",
-          "editorial_note": "Οι τρεις τίτλοι του Προμηθέα δεν συνεπάγονται σύγχρονη πιστοποίηση πατρότητας.",
-          "requires_philological_review": true
+          "editorial_note": "Πυρφόρος: αυτός που φέρει φωτιά· λυόμενος: αυτός που λύνεται από τα δεσμά του.",
+          "requires_philological_review": false
         },
         {
           "ref": "17",
@@ -632,8 +632,8 @@
           "grc": "Σεμέλη ἢ Ὑδροφόροι. Σίσυφος δραπέτης. Σφίγξ. Τοξότιδες. Τήλεφος.",
           "source_grc_sha256": "77931973a4f39fad788a7d145e9e05620762762b43dc32e8dd72e73b83924cb0",
           "modern_greek": "Σεμέλη ή Υδροφόρες. Σίσυφος Δραπέτης. Σφίγγα. Τοξότριες. Τήλεφος.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Σεμέλη ή Υδροφόροι: εναλλακτικοί τίτλοι· ο θηλυκός τύπος Τοξότιδες αποδίδεται Τοξότριες.",
+          "requires_philological_review": false
         },
         {
           "ref": "18",
@@ -641,8 +641,8 @@
           "grc": "Τροφοί. Ὑψιπύλη. Φιλοκτήτης. Φορκίδες. Φρύγες ἢ Ἕκτορος λύτρα.",
           "source_grc_sha256": "0484a3b2ac1f6198f5834808992fe310efa01cf6b2d40eb1de599a81268ad55c",
           "modern_greek": "Τροφοί. Υψιπύλη. Φιλοκτήτης. Φορκίδες. Φρύγες ή Λύτρα του Έκτορα.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Τροφοί: τροφείς· Φορκίδες: κόρες του Φόρκυ.",
+          "requires_philological_review": false
         },
         {
           "ref": "19",
@@ -650,8 +650,8 @@
           "grc": "Χοηφόροι. Ψυχοστασία.",
           "source_grc_sha256": "bf5a606f337b18bacd0e19a8afc00ffa222a2a97a75f467c2549e1abae88294e",
           "modern_greek": "Χοηφόρες. Ζύγιση των ψυχών.",
-          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Ψυχοστασία: ζύγιση ψυχών.",
+          "requires_philological_review": false
         },
         {
           "ref": "20",
@@ -659,10 +659,11 @@
           "grc": "Ψυχαγωγοί.",
           "source_grc_sha256": "492e44cbaff534ce4201b5b21b586022cf9c87662a2fdac4163a149ec3cd60cf",
           "modern_greek": "Ψυχαγωγοί (οδηγοί των ψυχών).",
-          "editorial_note": "Ψυχαγωγοί: οδηγοί ή ανακλητές ψυχών, όχι η σημερινή έννοια της ψυχαγωγίας.",
-          "requires_philological_review": true
+          "editorial_note": "Ψυχαγωγοί: οδηγοί/ανακλητές ψυχών, όχι η σημερινή σημασία της ψυχαγωγίας.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-020"
     },
     {
       "work_id": "efq-ac",
