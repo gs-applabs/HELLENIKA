@@ -1,0 +1,966 @@
+{
+  "pass": "SHORT-020-D",
+  "language": "el",
+  "status": "SOURCE_ALIGNED_DRAFT_NOT_RUNTIME_APPLIED",
+  "note": "Four records, including the Aeschylus drama catalogue. No final certification.",
+  "works": [
+    {
+      "work_id": "fcs-aa",
+      "bundle": "eulogikon-fcs-aa",
+      "title": "Ἀποσπάσματα Νικοχάρους Συμποτικά",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-fcs-aa-source.json",
+      "source_blob_sha": "6d7e130fcbde7836ad9e6ceabbfefb7d52436a90",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Οἰνόμαος οὗτος",
+          "source_grc_sha256": "cf05c4a4995ccc6bf492dbf04b1164c05133444d1915f37cc016ae1a3b28b1d7",
+          "modern_greek": "Αυτός ο Οινόμαος…",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "χαῖρε, πέντε καὶ δύο, κἀγώ τε καὶ σὺ συμπόται γενοίμεθα.",
+          "source_grc_sha256": "da960d28a8eb85858a89f71baa489b462ed2444911d917a4db135cc001ef5c01",
+          "modern_greek": "Χαίρε, πέντε και δύο· κι εγώ κι εσύ ας γίνουμε συνδαιτυμόνες.",
+          "editorial_note": "Αριθμητική προσφώνηση χωρίς ασφαλή συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2.1",
+          "grc": "σοφαῖσι",
+          "source_grc_sha256": "79f4d3de433606a4601311720d0766944c9e45f15a63a60954f95b876d5cb0d5",
+          "modern_greek": "Με επιδέξια",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2.2",
+          "grc": "παλάμαις",
+          "source_grc_sha256": "875645228d3262dac179b1511ddd76606999cacbf306687cbee40abf8f5e51c0",
+          "modern_greek": "χέρια",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 2.3",
+          "grc": "τεκτόνων εἰργασμένον καὶ πόλλ’ ἐν αὑτῷ λέπτ’ ἔχον καδίσκια κυμινοδόκον",
+          "source_grc_sha256": "0360fffd60d85f6ea9683fc369357a5a868f035215e31c77e9616af4074a51b4",
+          "modern_greek": "τεχνιτών κατασκευασμένο, με πολλά μικρά δοχεία μέσα του, για να δέχεται κύμινο.",
+          "editorial_note": "κυμινοδόκος: σκεύος υποδοχής κύμινου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 3.1",
+          "grc": "τί δῆτ’; ἀπαιδευτότερος εἶ Φιλωνίδου",
+          "source_grc_sha256": "061f842f9b3c4f9ea2b2bdfcab3ec76605f981b53f1189ead9769c5b633e5f69",
+          "modern_greek": "Τι λοιπόν; Είσαι πιο αμόρφωτος από τον Φιλωνίδη",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 3.2",
+          "grc": "τοῦ Μελιτέως;",
+          "source_grc_sha256": "ef316f534e621ded5facc7866986b722fbbd66f6742fd72385844c98b07fbe9a",
+          "modern_greek": "τον Μελιτέα;",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 5.1",
+          "grc": "φέρε νῦν",
+          "source_grc_sha256": "7fdb42c513bc7040e42b829d06c9ce0138a9f1ac0873bf2b950c9477dfe3e4f8",
+          "modern_greek": "Φέρε τώρα",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 5.2",
+          "grc": "ταχέως",
+          "source_grc_sha256": "ce1cf5b333f0c455311b634e743632317ac0270c7d5b585d8342812486b4f91e",
+          "modern_greek": "γρήγορα",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 5.3",
+          "grc": "χιτῶνα τόνδ’ ἐπενδύτην.",
+          "source_grc_sha256": "9882456e940cae4d93494c83353fae642a66e9c77c530738ac4730a52cf9bed0",
+          "modern_greek": "αυτόν τον χιτώνα, το πανωφόρι.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 7",
+          "grc": "ἀγοράν",
+          "source_grc_sha256": "7bf0af0dbf77204792801dd2275d61deb5c1d79a70bfb122803ed4cd8753de1d",
+          "modern_greek": "Αγορά.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 8",
+          "grc": "δαρθείς",
+          "source_grc_sha256": "1497ea650f1b82e7834d0d801e98d11bbf5a22e8e5efe792c5992c7cd13cd493",
+          "modern_greek": "Αφού ξυλοκοπήθηκε.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 9.1",
+          "grc": "τὸ τρυπάνοις ἀντίπαλον ὄπεαρ",
+          "source_grc_sha256": "7cc7059378b18f6c887e05633f095688b567c7b8d76c36a698de02bf769ca363",
+          "modern_greek": "Το σουβλί που ανταγωνίζεται τα τρυπάνια",
+          "editorial_note": "ὄπεαρ: πιθανώς σουβλί, ο στίχος αποσπασματικός.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 9.2",
+          "grc": "χιλίοις",
+          "source_grc_sha256": "fdacf4ce00872fe056b1dcad9782abe4cbd899896c1f63918038af3bf9d9c20f",
+          "modern_greek": "τα χίλια.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 11.1",
+          "grc": "τριχίας δὲ καὶ τὰς",
+          "source_grc_sha256": "21ece3a2c2f09e914e777c91106f553c1b6c411e65e412f3f7b393ebead35ff8",
+          "modern_greek": "Και τις τριχίες και τις",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "book 11.2",
+          "grc": "πρημνάδας τὰς θυννίδας ἐπὶ δεῖπνον ἡκούσας ὑπερπληθεῖς . .",
+          "source_grc_sha256": "d6e14b243d5d1b47319e213d6c07c2dfe29a557ac8ea304a9724b1e3ce8983c3",
+          "modern_greek": "πρημνάδες, τους μικρούς τόνους, που ήρθαν στο δείπνο υπερβολικά γεμάτες […].",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "book 12",
+          "grc": "πλέομεν, ὦ κόρη, ’πὶ κῶς.",
+          "source_grc_sha256": "46d0b6d369b96d6d2ef34e7a6f7199442cb568cee298518df09604e0778ce973",
+          "modern_greek": "Πλέουμε, κοπέλα μου, προς την Κω [;].",
+          "editorial_note": "Η γραφή ἐπὶ κῶς παραμένει αβέβαιη· η Κως δεν θεωρείται ασφαλής ταύτιση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "book 14",
+          "grc": "κακκάβους",
+          "source_grc_sha256": "2a592c9e6a3b1bfee85ac4890586de447d93465eed98483adc8d648db868e743",
+          "modern_greek": "Μαγειρικά δοχεία.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "book 15",
+          "grc": "εἰς αὔριον δ’ ἀντὶ ῥαφάνων ἑψήσομεν βαλάνιον, ἵνα νῷν ἐξάγῃ τὴν κραιπάλην.",
+          "source_grc_sha256": "2c51cba9545de86f684728c315ce54383422a657272a29ad02276a0191c0f321",
+          "modern_greek": "Αύριο, αντί για ραπάνια, θα ετοιμάσουμε λουτρό, για να διώξει από τους δυο μας τη μέθη της προηγούμενης νύχτας.",
+          "editorial_note": "Κωμική αντιπαράθεση λουτρού και μαγειρέματος· δεν πρόκειται για τεχνική οδηγία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "book 16",
+          "grc": "εἰ πεύσομαι τὸν ἀηδόνειον . . . ὕπνον ἀποδαρθόντ’, αὐτὸς αὑτὸν αἰτιῶ.",
+          "source_grc_sha256": "5672e3ec611b0442af733dd45bc580650b7e1ea2fd9e4b941ae267f089d5b565",
+          "modern_greek": "Αν μάθω πως κοιμήθηκες τον αηδονίσιο […] ύπνο, εσύ ο ίδιος τον εαυτό σου να κατηγορείς.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "21",
+          "label": "book 17",
+          "grc": "κύουσαν δέλφακα",
+          "source_grc_sha256": "599de869ed13950090b4333eed1f8b921a6c27ef0307a20705b75264111cc484",
+          "modern_greek": "Έγκυο γουρούνα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "22",
+          "label": "book 18.1",
+          "grc": "τὴν ἀλάστορα",
+          "source_grc_sha256": "f2ac240802966045da5b81181e338c9c9ee77bd97cc012b84f3272a66bd21e18",
+          "modern_greek": "Την καταραμένη",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "23",
+          "label": "book 18.2",
+          "grc": "Σφίγγα",
+          "source_grc_sha256": "910b171b82c260a8b5218cfb3faef0f33ddbf1694c5497b1a6b3c65702cfb2b5",
+          "modern_greek": "Σφίγγα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "24",
+          "label": "book 19",
+          "grc": "ἄζειν",
+          "source_grc_sha256": "da4c139609e89dea8d5e8d2557ac59c749b04aea01793b8fd58a470012e7d1cf",
+          "modern_greek": "Να ξεραίνει / να σέβεται [;].",
+          "editorial_note": "ἄζειν: αβέβαιη ερμηνεία χωρίς συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "25",
+          "label": "book 20",
+          "grc": "ἀνηλεήμων",
+          "source_grc_sha256": "e1cf38a04da25ddcad66b906b21c39448583856dbf6311028f44c19b244ef7ec",
+          "modern_greek": "Ανελεήμων.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "26",
+          "label": "book 21",
+          "grc": "ὁ παιδαριώδης",
+          "source_grc_sha256": "11d4b6402dac5a071e80ed08dc54df16653aa2896afa6010581d4d188c326e4c",
+          "modern_greek": "Ο παιδαριώδης.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dxy-ac",
+      "bundle": "eulogikon-dxy-ac",
+      "title": "Ἀποσπάσματα περὶ τῶν Ἀνθρωπίνων Πραγμάτων",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-dxy-ac-source.json",
+      "source_blob_sha": "3094680ad33bf67935e463944d32fe7c47bf1c84",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "ἀμφίμαλλον.",
+          "source_grc_sha256": "62bf3e8e7e8d2bafe9d64429d3d205036c158e57a937133630e2ab115e4491c5",
+          "modern_greek": "Μάλλινο και από τις δύο πλευρές.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "ὦ Ζεῦ, καλῶς γ’ ἀνταποδίδως μοι τὴν χάριν.",
+          "source_grc_sha256": "d4026e2859f29c9bfe921d22120241ec675fdbd29c0c56c4d3b0598eeee224cd",
+          "modern_greek": "Ω Δία, ωραία μου ανταποδίδεις τη χάρη!",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3",
+          "grc": "ἀνταπόδος.",
+          "source_grc_sha256": "a91e0fa7e4c740ad4ef74980a2bb2ed66919dbe645d1131afec7ff27fff73914",
+          "modern_greek": "Ανταπόδωσε.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "ἁνὴρ ἀναρριπίζεται.",
+          "source_grc_sha256": "25c10a028fe9484011d368c739b19762f15e8dde5d7257571853a63861554cec",
+          "modern_greek": "Ο άνδρας αναρριπίζεται [;].",
+          "editorial_note": "Η σημασία του ἀναρριπίζεται απαιτεί λεξικογραφική διασταύρωση.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 5",
+          "grc": "ῥαίνειν, ἀνακορεῖν ἀγοράς.",
+          "source_grc_sha256": "ab205507d7224df455423f7961ab7aebfc0eb3cf4585a8350827a35ed7523a62",
+          "modern_greek": "Να ραντίζει, να σκουπίζει τις αγορές.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 6",
+          "grc": "ἐβάδιζον δ’ ἀπὸ δείπνου· κνέφας δ’ ἦν ἄρτι κοὐκ ἀωρία.",
+          "source_grc_sha256": "d716a3412c7aaec7a9dfe7be265c673dc9ca0863a5de55c4266e4a9c2885a91d",
+          "modern_greek": "Περπατούσα επιστρέφοντας από δείπνο· μόλις είχε σουρουπώσει και δεν ήταν περασμένη ώρα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 7",
+          "grc": "ἀμφέξομαι.",
+          "source_grc_sha256": "c26cd35563eb566ab1060be7019bd131c3be4f05608e06c6c54ae763bc39159c",
+          "modern_greek": "Θα κρατηθώ γύρω [του] / θα περιβάλω [;].",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 8",
+          "grc": "ἀνελεύθερον σῶμα.",
+          "source_grc_sha256": "b262c464c5eded13a3b9a39c410076c7871eff9babbfdaae05a2f52d0812fe82",
+          "modern_greek": "Σώμα ανελεύθερου ανθρώπου.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 9",
+          "grc": "τί δ’ αὐτὸ λίαν ὧδε λιπαρεῖς θεόν;",
+          "source_grc_sha256": "de9d82588feecc4f96b51e4e3ed6fb0888d9f247665927ca41895240149ecce7",
+          "modern_greek": "Γιατί παρακαλείς τόσο επίμονα τον θεό γι' αυτό;",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 10",
+          "grc": "ὥστ’ ἀνέρρωγε〈ν〉 τὸ φώνημ’ εὐθὺς ὀξὺ καὶ μέγα.",
+          "source_grc_sha256": "e04c941dd3fb829e2cddba900582a748330a8c41959d0e7c9c1fb0601a37dc02",
+          "modern_greek": "Ώστε ξέσπασε αμέσως η φωνή, οξεία και δυνατή.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 11",
+          "grc": "ζῆθι.",
+          "source_grc_sha256": "8451f24c8ebac3783deb241b3e03a0d97c3b848efb18122906b54eb799e287af",
+          "modern_greek": "Να ζεις.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 12.1",
+          "grc": "ὦ Χάριτες, ἀφροδίσιόν",
+          "source_grc_sha256": "5006285c7895bf76da8f881548541dd31151e22d5acf82e40e67d6e809367494",
+          "modern_greek": "Ω Χάριτες, έναν ερωτικό",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 12.2",
+          "grc": "τιν’ ὑμέναιον ὑμνεῖτε γαμικόν",
+          "source_grc_sha256": "627db414fcf391ec9354e8bade1b62d00908f2fe0fca98a498a27b07093f2e7d",
+          "modern_greek": "υμέναιο, γαμήλιο άσμα, να υμνείτε",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 12.3",
+          "grc": "τε.",
+          "source_grc_sha256": "328b69d951b3979c6c367f569e930d59f1264fce50630fe549346546f9affd2e",
+          "modern_greek": "κιόλας.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 13",
+          "grc": "οὐδ’ εἰς Ἑταίρας οὐδ’ Ἀφροδίτου πώποτε.",
+          "source_grc_sha256": "a2cad863b29391a2568007244f595d2a84dec66ea65428f3cde69509b79c6e9c",
+          "modern_greek": "Ούτε ποτέ [στο έργο] Εταίρες ούτε [στο έργο] του Αφροδίτου [;].",
+          "editorial_note": "Αβέβαιη σχέση των κεφαλαιογραφημένων ονομάτων· δεν βεβαιώνεται ότι πρόκειται για τίτλους.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "book 14",
+          "grc": "ἀναστῶ.",
+          "source_grc_sha256": "85732b59ec388a0d25ac8277ba4f882c07967fb66a9dfd66c043d02a96edf174",
+          "modern_greek": "Θα σηκωθώ.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "book 15",
+          "grc": "ἀνάσχωμαι.",
+          "source_grc_sha256": "660c705cb9120c59115046fb79213d895b94d58f36f9ca21bd5ab7bca5b129d6",
+          "modern_greek": "Να συγκρατηθώ / να υπομείνω.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "book 16",
+          "grc": "ἀνδράποδον (de serva).",
+          "source_grc_sha256": "db45e7e75183293c04951bfa805715f340f693fa951b4576f19e43e19ce17f5f",
+          "modern_greek": "Δούλη.",
+          "editorial_note": "Η λατινική ένδειξη de serva προσδιορίζει θηλυκό πρόσωπο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "book 17",
+          "grc": "ἀνδροκάπραινα καὶ μεθύση καὶ φαρμακίς.",
+          "source_grc_sha256": "4ca8b84328942ff58137b8dcdd0c8cdcdf3b73f0ea8c75fac5680ca8bbccf8f3",
+          "modern_greek": "Αγριογούρουνα με ανδρική όψη, μεθύστρα και μάγισσα.",
+          "editorial_note": "Διατηρείται η κωμική ύβρις ως λόγος του πρωτοτύπου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "book 18",
+          "grc": "ἀνέζεσεν αἷμα.",
+          "source_grc_sha256": "47ab96b534627133e0aa8bcba031d73b4a7fa05ca27a9e1607eac7ce81c05dd1",
+          "modern_greek": "Έβρασε το αίμα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "21",
+          "label": "book 19",
+          "grc": "ἀνούστατος.",
+          "source_grc_sha256": "10e5fe11ebbe438210f4f49565c7b1afefe9f2a9e121046fcf7f5822a537c518",
+          "modern_greek": "Πολύ ανόητος.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "22",
+          "label": "book 20",
+          "grc": "ἀντιβλέπει.",
+          "source_grc_sha256": "4dc8f7cf90f8ea150ae15ca46fc1d8b842a0d09d821ae99b7ca64382cb26191a",
+          "modern_greek": "Κοιτάζει κατάματα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "23",
+          "label": "book 21",
+          "grc": "μείξοφρυς μέλαιν’ ἐπιεικῶς κατ’ ἐμέ.",
+          "source_grc_sha256": "12ee14deced9c58dc7e9fda4b330e445fa572fd1afb679926807185ea161f44a",
+          "modern_greek": "Με ενωμένα φρύδια, αρκετά μελαχρινή κατά τη γνώμη μου.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "24",
+          "label": "book 22",
+          "grc": "Φερε]κράτους.[ln_1][ἀνὴρ γὰρ ὅστις ἀπ]οθανούσης δυσφορ[εῖ] [γυναικός, οὗτος οὐκ] ἐπίστατ’ εὐτυχεῖν.",
+          "source_grc_sha256": "a24d0e62b60f8d57f95a0f092c747a61bae04e29f6819fc363d6bd2df78c6cf9",
+          "modern_greek": "[Του Φερεκράτη.] [Γιατί όποιος άνδρας] δυσφορεί όταν πεθάνει [η γυναίκα του, αυτός δεν] ξέρει να ευτυχεί.",
+          "editorial_note": "Το μεγαλύτερο μέρος του γνωμικού είναι εκδοτική συμπλήρωση, όχι ασφαλώς σωζόμενο κείμενο.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "tro-ak",
+      "bundle": "eulogikon-tro-ak",
+      "title": "Κατάλογος Μύθων",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-tro-ak-source.json",
+      "source_blob_sha": "1cb270e9ee183131d5cc4fa697be30abd61ac029",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "ΚΑΤΑΛΟΓΟΣ ΤΩΝ ΑΙΣΧΥΛΟΥ ΔΡΑΜΑΤΩΝ.",
+          "source_grc_sha256": "49acf87f75b3204dd07f2ff98c879061149c2e93a9b74cf4afba6d8f19dcd60a",
+          "modern_greek": "Κατάλογος των δραμάτων του Αισχύλου.",
+          "editorial_note": "Κατάλογος τίτλων δραμάτων, όχι κατάλογος μυθολογικών αφηγήσεων. Διατηρείται το αναγνωριστικό και ο τίτλος της βάσης.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "grc": "Ἀγαμέμνων. Ἀθάμας. Αἰγύπτιοι. Αἰτναῖαι γνήσιοι.",
+          "source_grc_sha256": "02af108f0dfa82e0abbeba48a289b229bb5a1b8722420a6b0f11dc64034847f3",
+          "modern_greek": "Αγαμέμνων. Αθάμας. Αιγύπτιοι. Αιτναίες (γνήσιες).",
+          "editorial_note": "γνήσιοι: χαρακτηρισμός του αρχαίου καταλόγου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "3",
+          "grc": "Αἰτναῖαι νόθοι. Ἀμυμώνη. Ἀργεῖοι. Ἀργὼ ἢ Κωπευστής. Ἀταλάντη.",
+          "source_grc_sha256": "1c53c8fa17ed59da00e10ec3b7d9beffe156ae910453854f1cf45e7c15e66122",
+          "modern_greek": "Αιτναίες (νόθες). Αμυμώνη. Αργείοι. Αργώ ή Κωπηλάτης. Αταλάντη.",
+          "editorial_note": "νόθοι: χαρακτηρισμός του καταλόγου, όχι νέα κρίση πατρότητας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "4",
+          "grc": "Βάκχαι. Βασσάραι.",
+          "source_grc_sha256": "4aef1d5e92f5d888a5b86ae3fe119539a629228d0a2bcaa18ab4984ca0b320c3",
+          "modern_greek": "Βάκχες. Βασσάρες.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "5",
+          "grc": "Γλαῦκος πόντιος. Δαναΐδες. Δικτυουργοί.",
+          "source_grc_sha256": "73ce7d3d37320f49d56c519d52f651accbe7f2439dfc80d1658b4c94c3ffe2cb",
+          "modern_greek": "Γλαύκος ο θαλάσσιος. Δαναΐδες. Δικτυουργοί.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "6",
+          "grc": "Ἕπτ’ ἐπὶ Θήβας. Εὐμενίδες Ἐπίγονοι. Ἐλευσίνιοι. Ἡλιάδες.",
+          "source_grc_sha256": "6d86c78edb0982fbde554e97061349ca9bfce0f26fe08d1e939e5cbbc4a9de8d",
+          "modern_greek": "Επτά επί Θήβας. Ευμενίδες. Επίγονοι. Ελευσίνιοι. Ηλιάδες.",
+          "editorial_note": "Η στίξη μεταξύ Ευμενίδων και Επιγόνων αποδίδεται ως χωριστοί τίτλοι.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "7",
+          "grc": "Ἠδωνοί. Ἡρακλεῖδαι. Θρῇσσαι. Θεωροὶ ἢ Ἰσθμιασταί.",
+          "source_grc_sha256": "9a85f54a912ee40768406fc57208d003e064eb6869882fb0307bd618d7b96248",
+          "modern_greek": "Ηδωνοί. Ηρακλείδες. Θράσσες. Θεωροί ή Ισθμιαστές.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "8",
+          "grc": "Ἰφιγένεια.",
+          "source_grc_sha256": "aac817ac252f9a00f9a8e943a8b6ecde238255cb4dbd498a96c66e818e63d84f",
+          "modern_greek": "Ιφιγένεια.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "9",
+          "grc": "Ἰξίων. Ἱκέτιδες. Κάβειροι. Καλλιστώ. Κρῆσσαι.",
+          "source_grc_sha256": "1ed76f4e2a324a49f9cc01d0834c09049d8695a7a067fc4e41b715bf47c2d296",
+          "modern_greek": "Ιξίων. Ικέτιδες. Κάβειροι. Καλλιστώ. Κρητικές.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "10",
+          "grc": "Κερκύων. Κίρκη σατυρική. Κήρυκες. Κᾶρες ἢ Εὐρώπη. Λάϊος.",
+          "source_grc_sha256": "48495444d807f978a7487c26a5dca41d2d779557dd63426cbb0979c22577d229",
+          "modern_greek": "Κερκύων. Κίρκη (σατυρικό δράμα). Κήρυκες. Κάρες ή Ευρώπη. Λάιος.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "11",
+          "grc": "Λέων. Λήμνιοι. Λυκοῦργος. Μέμνων. Μυσοί.",
+          "source_grc_sha256": "e7e70215bded3f0318a8d986f13ef631badccc1d99aa35e846f83e643535e49d",
+          "modern_greek": "Λέων. Λήμνιοι. Λυκούργος. Μέμνων. Μυσοί.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "12",
+          "grc": "Μυρμιδόνες. Νεανίσκοι. Νεμέα. Νηρεΐδες. Νιόβη.",
+          "source_grc_sha256": "6ba12e7b0fb2dd05ff20385d46825445d4f9906196b2a70e20c2725edc8317b9",
+          "modern_greek": "Μυρμιδόνες. Νεανίσκοι. Νεμέα. Νηρηίδες. Νιόβη.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "13",
+          "grc": "Ξάντριαι. Οἰδίπους. Ὅπλων κρίσις.",
+          "source_grc_sha256": "ef1cdacab0b6904642dcb1476e1a5f7411e85cefe142862aee608337e0bce496",
+          "modern_greek": "Ξάντριες. Οιδίπους. Κρίση των όπλων.",
+          "editorial_note": "Ξάντριαι: γυναίκες που ξαίνουν μαλλί· διατηρείται ο τίτλος.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "14",
+          "grc": "Ὀστολόγοι. Πενθεύς.",
+          "source_grc_sha256": "a3b34b133edbc70960be7f9ad194effeb074b5e50a9431459ca2775321dd564d",
+          "modern_greek": "Συλλέκτες οστών. Πενθέας.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "(50)",
+          "grc": "Περραιβίδες. Πρωτεύς. Πέρσαι. Πηνελόπη. Προπομποί.",
+          "source_grc_sha256": "4e29bf71aa19454034171c32300d44f23c9f0aa391cc1f53b1223b4178ba5640",
+          "modern_greek": "Περραιβίδες. Πρωτέας. Πέρσες. Πηνελόπη. Προπομποί.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "(50)",
+          "grc": "Προμηθεὺς δεσμώτης. Προμηθεὺς πυρφόρος. Προμηθεὺς λυόμενος. Πολυδέκτης. Σαλαμίνιαι.",
+          "source_grc_sha256": "584d978d2e6043812f03989fdd3f7624e7088273c6be4316864ea8a166b79072",
+          "modern_greek": "Προμηθέας Δεσμώτης. Προμηθέας Πυρφόρος. Προμηθέας Λυόμενος. Πολυδέκτης. Σαλαμίνιες.",
+          "editorial_note": "Οι τρεις τίτλοι του Προμηθέα δεν συνεπάγονται σύγχρονη πιστοποίηση πατρότητας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "(50)",
+          "grc": "Σεμέλη ἢ Ὑδροφόροι. Σίσυφος δραπέτης. Σφίγξ. Τοξότιδες. Τήλεφος.",
+          "source_grc_sha256": "77931973a4f39fad788a7d145e9e05620762762b43dc32e8dd72e73b83924cb0",
+          "modern_greek": "Σεμέλη ή Υδροφόρες. Σίσυφος Δραπέτης. Σφίγγα. Τοξότριες. Τήλεφος.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "(50)",
+          "grc": "Τροφοί. Ὑψιπύλη. Φιλοκτήτης. Φορκίδες. Φρύγες ἢ Ἕκτορος λύτρα.",
+          "source_grc_sha256": "0484a3b2ac1f6198f5834808992fe310efa01cf6b2d40eb1de599a81268ad55c",
+          "modern_greek": "Τροφοί. Υψιπύλη. Φιλοκτήτης. Φορκίδες. Φρύγες ή Λύτρα του Έκτορα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "(50)",
+          "grc": "Χοηφόροι. Ψυχοστασία.",
+          "source_grc_sha256": "bf5a606f337b18bacd0e19a8afc00ffa222a2a97a75f467c2549e1abae88294e",
+          "modern_greek": "Χοηφόρες. Ζύγιση των ψυχών.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "(50)",
+          "grc": "Ψυχαγωγοί.",
+          "source_grc_sha256": "492e44cbaff534ce4201b5b21b586022cf9c87662a2fdac4163a149ec3cd60cf",
+          "modern_greek": "Ψυχαγωγοί (οδηγοί των ψυχών).",
+          "editorial_note": "Ψυχαγωγοί: οδηγοί ή ανακλητές ψυχών, όχι η σημερινή έννοια της ψυχαγωγίας.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "efq-ac",
+      "bundle": "eulogikon-efq-ac",
+      "title": "Ἀποσπάσματα τῆς Κωμικῆς Ἀφροδίτης",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-efq-ac-source.json",
+      "source_blob_sha": "3f23d70bc52dbc93cde9b52bfd3affc665ed36aa",
+      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "αὐτὴ δ’ ἀμαυρὸς ἀσθενής τ’ ἐγιγνόμην.",
+          "source_grc_sha256": "cbcd9029a361221aedbe348c22f8401a408243849888c601ebef62600b3957b5",
+          "modern_greek": "Κι εγώ η ίδια γινόμουν άτονη και αδύναμη.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "grc": "ἀφροδίσιος λόγος.",
+          "source_grc_sha256": "8f020c7ab14e4bf4995057a96bb6f903d1f31d9d196ab8d488664c4cf85afb99",
+          "modern_greek": "Ερωτικός λόγος.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3.1",
+          "grc": "οἴμοι τάλας, ἀπολεῖς μ’ Ἀφροδιταρίδιον γλυκύτατον, ἱκετεύω σε, μή με",
+          "source_grc_sha256": "040ce9c79afb0cba96f17f476dba7030fec02813f6f8296db5473d94cba58a3d",
+          "modern_greek": "Αλίμονό μου, ο δύστυχος, θα με καταστρέψεις, γλυκύτατη μικρή Αφροδίτη· σε ικετεύω, μη με",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3.2",
+          "grc": "περιίδῃς.",
+          "source_grc_sha256": "5f007a0be4ee33dd3f39b1f6afd8eaff3f1a61331ffe37a333cd7570293c9ec3",
+          "modern_greek": "παραμελήσεις.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4",
+          "grc": "τὼ προσεμφερῆ τὴν σοφίαν.",
+          "source_grc_sha256": "113c081bde926c05c3eca4bc57cc3ed87d276eff2638113e573871c0acdf8301",
+          "modern_greek": "Οι δυο τους όμοιοι στη σοφία.",
+          "editorial_note": "Δυϊκός αριθμός.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5",
+          "grc": "ἀπαμβρακοῦ καὶ μὴ προδῷς σαυτήν.",
+          "source_grc_sha256": "5e517c224474dae569f18aa721ce96c9c2dd1e3e180d39e70f93834c24fb321d",
+          "modern_greek": "Συγκρατήσου [;] και μην προδώσεις τον εαυτό σου.",
+          "editorial_note": "ἀπαμβρακοῦ: αβέβαιη γραφή και σημασία.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "ὧδ’ ἀναισχυντοῦντε τὼ μιλτηλιφῆ.",
+          "source_grc_sha256": "89c6125db107d3bfebd8055c2907942cffc27fcce32adfd6d9cb227203605569",
+          "modern_greek": "Έτσι ξεδιάντροπα φέρονται οι δύο βαμμένοι με μίλτο.",
+          "editorial_note": "Δυϊκός αριθμός· μιλτηλιφής: αλειμμένος με μίλτο.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 7",
+          "grc": "τοῖς νεῴς.",
+          "source_grc_sha256": "b97e331c1790cc90469697d7225640c907bf08aa79a1764b767d0cad2e0c8894",
+          "modern_greek": "Με τους νέους / στους ναούς [;].",
+          "editorial_note": "Η μορφή νεῴς είναι δυσχερής χωρίς συμφραζόμενα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 8",
+          "grc": "ᾠδικῶς.",
+          "source_grc_sha256": "f21ec64b74d321842cbf11aacdaa0bac90c85d49277e2a93901f1ad185d49669",
+          "modern_greek": "Με τρόπο τραγουδιστό.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 9",
+          "grc": "ἀντικαταλαβεῖν.",
+          "source_grc_sha256": "f93e182bac477464a6653730b12438250ec630f369da9c207ee33c6bb6bd05b8",
+          "modern_greek": "Να προλάβει με τη σειρά του.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 10",
+          "grc": "ἀναλαβεῖν.",
+          "source_grc_sha256": "c41aa0fe2b042756f82aabbd64bd873f1e39aceca48dba2142cab7083b5152e9",
+          "modern_greek": "Να πάρει ξανά.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 11",
+          "grc": "ἀνεκτά.",
+          "source_grc_sha256": "4bf97b321f93df6cdaa0d7d9eb4b9ae091897473d776ed426c5dd004a0c126fc",
+          "modern_greek": "Ανεκτά.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 12",
+          "grc": "ἀντασπάζομαι.",
+          "source_grc_sha256": "a414219f174426b53310b5ceb228b44846610ae7628bb880491babdfc5a9ad5a",
+          "modern_greek": "Ανταποδίδω τον χαιρετισμό.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 13",
+          "grc": "χρησμῳδόληρος",
+          "source_grc_sha256": "3689547de097ed20cc53d1169cc05dfe11243b462fd888858bccaf73494fe7b9",
+          "modern_greek": "Αυτός που φλυαρεί με χρησμούς.",
+          "editorial_note": "Κωμικός σύνθετος χαρακτηρισμός.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 14",
+          "grc": "τὸν ἀλεκτρυόνα τὸν ᾠδὸν ἀποπνίξασά μου.",
+          "source_grc_sha256": "6d12b809768f383a82daf639e752a88bc0dcdb24b600d5ac20fd07e4a8c25248",
+          "modern_greek": "Αφού μου έπνιξε τον πετεινό που λαλούσε.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "book 15.1",
+          "grc": "ἵναπερ",
+          "source_grc_sha256": "b29a25b1bf20fec7e5eeaa03e80bda38e03a95a82f789ffe59b87eba2b56d1f8",
+          "modern_greek": "Εκεί ακριβώς όπου.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "book 15.2",
+          "grc": "ποδώκης ἐστ’ Ἀχιλλεὺς ὅ τε Μίνως.",
+          "source_grc_sha256": "b9126ffb2105fef98eede9dc3adef7405941a9df1cbdb67888551602eac90290",
+          "modern_greek": "Βρίσκεται ο γοργοπόδαρος Αχιλλέας και ο Μίνωας.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "book 16",
+          "grc": "αὐχμηρόβιος.",
+          "source_grc_sha256": "ec404f45f33ab478d6d82a0bbf4a0e10efadbdace02fee511d7f85cf389d6048",
+          "modern_greek": "Αυτός που ζει μέσα στη στέρηση / στη βρομιά.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "book 17",
+          "grc": "...ὦ τᾶν, ταχὺ τρέχων ἀπωλόμην.",
+          "source_grc_sha256": "46efc11fb248c37d71bf1244d7f06349f948b66c5b8234a2850ceb8ff32c5907",
+          "modern_greek": "[…] Φίλε μου, τρέχοντας γρήγορα χάθηκα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "book 18",
+          "grc": "ἄγναπτος χλαῖνα.",
+          "source_grc_sha256": "b2ae8d8ed6e00d859c2ceaa418ffd05a6a70cbada5cbff31fd2ca36fd0df2878",
+          "modern_greek": "Χλαμύδα από ύφασμα που δεν έχει κατεργαστεί ο γναφέας.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "21",
+          "label": "book 19",
+          "grc": "φιλόζωος.",
+          "source_grc_sha256": "b1373c41f60c8b39acc26d05351ee2924d545406d0299032e0aac0cfdd7c3598",
+          "modern_greek": "Αυτός που αγαπά τη ζωή.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "22",
+          "label": "book 20",
+          "grc": "πατρὶς 〈δ’〉 Ἀθῆναί μοὔστιν 〈αἱ〉 χρυσάμπυκες.",
+          "source_grc_sha256": "f0064a7ee4f46f285075f7a2437f141e2d3af38ef4882657c209219a54aa3f9c",
+          "modern_greek": "Και πατρίδα μου είναι η Αθήνα με τα χρυσά διαδήματα.",
+          "editorial_note": "χρυσάμπυκες: με χρυσά διαδήματα.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "23",
+          "label": "book 21",
+          "grc": "αἰκάλλειν.",
+          "source_grc_sha256": "66a9c8ffa1ee527ef0ad0ac51f7b8010c7090224c35cb8d0c051780ab6cdc664",
+          "modern_greek": "Να καλοπιάνει.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "24",
+          "label": "book 22",
+          "grc": "ἁμάρτια(?)",
+          "source_grc_sha256": "68da03d2f5698e9f44dc7e6d5086fd35cd0cff8182ba4c5c82d1ed7deb12b3d0",
+          "modern_greek": "Σφάλματα [;].",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "25",
+          "label": "book 23",
+          "grc": "ἀμβλώψ, ἀμβλωπός.",
+          "source_grc_sha256": "dddd39f542d5d68d6de8713fe7b1a8557045aa98a51b8466283b916bf59ab3e4",
+          "modern_greek": "Με αδύναμη όραση.",
+          "editorial_note": "Δύο παραλλαγές του ίδιου επιθέτου.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "26",
+          "label": "book 24",
+          "grc": "ἀμφίδρομος πορθμός.",
+          "source_grc_sha256": "f9309cfaf84de6b1c5958e7df106c30c310c0c45a82476d91856a8d86bd3076e",
+          "modern_greek": "Πέρασμα με κίνηση και προς τις δύο κατευθύνσεις.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "27",
+          "label": "book 25",
+          "grc": "ἀνακαλπάζει (vel καλπάζει).",
+          "source_grc_sha256": "861f51de7233ca89794d8911f53eef6041f7af2f684e11f73d60e95949793c37",
+          "modern_greek": "Καλπάζει επάνω / καλπάζει.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "28",
+          "label": "book 26",
+          "grc": "ἀναπλήσας.",
+          "source_grc_sha256": "fad56cb02a12658b2054ac4b7d01f2ec9414ee1ba0431246a19abcd35059bf40",
+          "modern_greek": "Αφού γέμισε.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "29",
+          "label": "book 27",
+          "grc": "βόα νῦν ἀντίδουπά μοι.",
+          "source_grc_sha256": "891db04a4f9857a89a793779ee2fd961c2c5cf1df183b1b72f5df8ef52f9dadc",
+          "modern_greek": "Φώναξε τώρα, αντιλαλώντας σ' εμένα.",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "30",
+          "label": "book 28.1",
+          "grc": "Πλάτ]ωνος·[ln_1][... γυναῖκα κρ]εῖσσόν ἐστ’ ἐν οἰκίαι [ἢ φαρμακίτα]c τῶν",
+          "source_grc_sha256": "a2e4cdfa39dc57248bc366faed25fae1e30a24ee3e0351306b6373f39c076a27",
+          "modern_greek": "[Του Πλάτωνα.] […] είναι καλύτερο στο σπίτι [να συντηρεί κανείς γυναίκα παρά μάγους] από εκείνους",
+          "editorial_note": "Εκτεταμένη εκδοτική συμπλήρωση· η πρόταση δεν θεωρείται βέβαιη.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "31",
+          "label": "book 28.2",
+          "grc": "παρ’ Εὐδήμου",
+          "source_grc_sha256": "f059b332c947ea420f86fccc77a8c1d7ec022fad9a331a667b116881300fb86e",
+          "modern_greek": "που βρίσκονται κοντά στον Εύδημο,",
+          "editorial_note": "Απόδοση του σωζόμενου χωρίου· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "32",
+          "label": "book 28.3",
+          "grc": "τρέφειν.",
+          "source_grc_sha256": "7cd9262e820d8f4440ee7e08116b5a29211c87a315b3153bcbfeb4f914179d41",
+          "modern_greek": "να συντηρεί.",
+          "editorial_note": "Το απαρέμφατο αποδίδεται στην αρχαία θέση· η συνεχής σύνταξη απαιτεί επανέλεγχο.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
