@@ -1,0 +1,423 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 292,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "public_edition": "Godley, Perseus Greek TEI, Book I chapters 041-055"
+  },
+  "delta": {
+    "pass": 244,
+    "path": "data/translation-deltas/P244.json",
+    "previous_blob": "10b0ada7cac53fdf7a2de47959a930fa0fa0fcf5",
+    "revised_blob": "0a7e4c32e90bd0ec33e6a517b4ace5f0eb01589b"
+  },
+  "examined_sections": 38,
+  "reviewed_refs": [
+    {
+      "ref": "1.41.1",
+      "source_grc_sha256": "57ade12ce2309032db71b3a79292fcd01894fdcf52b5bae08320520b9218d70e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.41.2",
+      "source_grc_sha256": "b197d211b26b0fd890bc4a9b422c3d108c6d83b67bb666afc9d18e31abaae002",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.41.3",
+      "source_grc_sha256": "37368c5293befa0aa22c606e803a774b005286ac19a8924e7a4c1e277586111f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.42.1",
+      "source_grc_sha256": "70c6dd4672c2da250f8b1ca37a91ea13f0b22adc4c7b85e8c5373167daa53d0d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.42.2",
+      "source_grc_sha256": "45b8533bae7f1e60e0c789cc71fab35f988512e8f6257dda95b78544049b28c9",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.43.1",
+      "source_grc_sha256": "0d039199db8b0075f13ebad08b62a04e4ebc49d4b7aac04521007ba8cf9422b1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.43.2",
+      "source_grc_sha256": "d631cbb0e6d9ce713752f1ce274ac6d390df5d58b9436dfd8a5cf60d1bf1f772",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.43.3",
+      "source_grc_sha256": "c4a905c8383f5778c22af6698aa58c402e489e548d80995342ea26557dcd029f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.44.1",
+      "source_grc_sha256": "30cc85ac4e467025abbf94da76948132cac034925472cb0fb38b598c0d206c95",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.44.2",
+      "source_grc_sha256": "db759fed10cf8399cc47c63ead44d026360434863984d4a8cf57e978a640290e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.45.1",
+      "source_grc_sha256": "3a2f1836dd16ac0be02997687204001e24a4afa57b73b13ba982a59b14adb81c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.45.2",
+      "source_grc_sha256": "270a6eb8d9a1483053752acb63f0f19221c122bf652bed2fa033539b705573c2",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.45.3",
+      "source_grc_sha256": "f417c2b29e50ca259043fd0850f8b494d2988432de5b414ee4002e90b78093db",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.46.1",
+      "source_grc_sha256": "0e5d8d9c83ed68495f14166c010b252184a041bdbe786611b63d0cb6f5e2ffc4",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.46.2",
+      "source_grc_sha256": "293ea80e564d6cabe480515366ee3d1f73c41f82778edf90fa835c239bff1d39",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.46.3",
+      "source_grc_sha256": "e8e54e00fa332a6ae0f4e4094bc584d8bb051645b84adbbe5f91e38d8062a1bf",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.47.1",
+      "source_grc_sha256": "1bd7b61dfbd871769029110b17cf07cecad582936100dcc4625eafdf81e2a3b1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.47.2",
+      "source_grc_sha256": "157272510cc5af444068c5513929d7afa07747eb7f20ad19fa6f23f59eb5ded1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.47.3",
+      "source_grc_sha256": "e96fbddb722a40b1248d075fd13dc20bf04485e71db34384c0303f3b4565e7a0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.48.1",
+      "source_grc_sha256": "f2a422328c4856ea11ee574b822206bf43e5f2f3d365505e3500b504596271cc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.48.2",
+      "source_grc_sha256": "e1022ac9f4c2f00123222fcfcd0546f6282f79dfd39a6a8a9af2eec67898a4f8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.49.1",
+      "source_grc_sha256": "4e2ee2d95ff8cd6de6e2121681d368990f38040aaf98827fd2fddaeabeff7d4e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.50.1",
+      "source_grc_sha256": "e0d1603079e1bee5e673c45083e5ad9b201887840ad4f9750e36f831c15e7313",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.50.2",
+      "source_grc_sha256": "5af644a16d38e62e57edfe6c7b759052c6e6487ec3a258bddd84edd9d62bd6f5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.50.3",
+      "source_grc_sha256": "d3a537fecc6835cc533f81881d2ce70db8803a212d4f4dc26b717344c3508ef3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.51.1",
+      "source_grc_sha256": "d56d64a8df5e0365739331f0baad09d625285701d4f062226956efb6282fd5ec",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.51.2",
+      "source_grc_sha256": "2d65d1840096409826e5d4ba067f41cc2da3eccde54ada713623afabb16e381d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.51.3",
+      "source_grc_sha256": "144042a4b465190839ca85c35448d3d2598a7d118407d0058b817fe70d8d793a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.51.4",
+      "source_grc_sha256": "106c00e5d44ba693e9c767cc93f9a5f1f47d3246fa89b20513af47424cde3d90",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.51.5",
+      "source_grc_sha256": "981bed25c698deb02ecb9801d32ed13efa4c5a882a6e2d54fc7f095e64e1eda7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.52.1",
+      "source_grc_sha256": "6873ecbebc783d6638be806b6eb28b91163259184e11e4cbbdb0b2576b4b2d32",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.53.1",
+      "source_grc_sha256": "5601ede451080eabb95ebce14615aac8934d743693e77586e6e45e60531ea109",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.53.2",
+      "source_grc_sha256": "a4488abfa9b3c8df28d0c26377c4e6d60181fee31ec89bae7c3eecb2334192f3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.53.3",
+      "source_grc_sha256": "7c44eaad217971f147155d58a359e23b98b0dffaa193e3e9ffb49c833155114b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.54.1",
+      "source_grc_sha256": "fd5aa9fa60b6756fcacdbf429240a29b1992f336a03d6f8fc4e7d8e2d27d3a30",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.54.2",
+      "source_grc_sha256": "ba40de53d29c7cba534b038c5b43b2b2f1c30c4f6b6270577455c0e3918ec7b5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.55.1",
+      "source_grc_sha256": "d4d18ccabbb9916429fc95c17d2b5ad08b5d7a10d29b1b7f7b1d6e915bfd74d2",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.55.2",
+      "source_grc_sha256": "550ab33c7ec10c5d20297f4aadc85b7f73f70ea7ba9e755c0cb575877301d609",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.41.1",
+      "from": "για την οποία δεν σε κατηγορώ",
+      "to": "για την οποία δεν σου απευθύνω μομφή",
+      "note": "οὐκ ὀνειδίζω: no reproach."
+    },
+    {
+      "ref": "1.41.1",
+      "from": "αναλαμβάνοντας κάθε έξοδό σου.»",
+      "to": "αναλαμβάνοντας όλα τα έξοδά σου.",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.41.3",
+      "from": "«Εκτός από αυτό, πρέπει κι εσύ να πηγαίνεις εκεί όπου θα λαμπρυνθείς με τα έργα σου",
+      "to": "Επιπλέον, πρέπει κι εσύ να πηγαίνεις εκεί όπου θα διακριθείς με τα κατορθώματά σου",
+      "note": "Continuous speech; idiomatic ἀπολαμπρυνέαι."
+    },
+    {
+      "ref": "1.42.1",
+      "from": "σε τέτοιον αγώνα",
+      "to": "σε τέτοιο κυνήγι",
+      "note": "ἄεθλον refers to the hunt."
+    },
+    {
+      "ref": "1.42.1",
+      "from": "και για πολλούς λόγους θα συγκρατούσα τον εαυτό μου.»",
+      "to": "και για πολλούς λόγους θα απέφευγα να πάω.",
+      "note": "ἶσχον ἐμεωυτόν; continuous speech."
+    },
+    {
+      "ref": "1.42.2",
+      "from": "«Τώρα όμως, επειδή εσύ το επιθυμείς",
+      "to": "Τώρα όμως, επειδή εσύ το επιθυμείς",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.42.2",
+      "from": "να τον περιμένεις να γυρίσει αβλαβής, όσο αυτό εξαρτάται από τον φύλακά του",
+      "to": "να περιμένεις ότι θα επιστρέψει σώος, τουλάχιστον όσον αφορά τη φροντίδα του φύλακά του",
+      "note": "ἀπήμονα ... εἵνεκεν; retain tragic irony."
+    },
+    {
+      "ref": "1.43.1",
+      "from": "ξεκίνησαν εφοδιασμένοι με επίλεκτους νέους και σκυλιά",
+      "to": "ξεκίνησαν μαζί με επίλεκτους νέους και κυνηγετικά σκυλιά",
+      "note": "Avoid treating people as equipment."
+    },
+    {
+      "ref": "1.43.3",
+      "from": "εκπλήρωσε την προφητεία του ονείρου",
+      "to": "επαλήθευσε την προφητεία του ονείρου",
+      "note": "ἐξέπλησε τὴν φήμην."
+    },
+    {
+      "ref": "1.44.2",
+      "from": "τον είχε βρει τον χειρότερο εχθρό του",
+      "to": "είχε βρει στο πρόσωπό του τον χειρότερο εχθρό του",
+      "note": "Natural syntax."
+    },
+    {
+      "ref": "1.45.1",
+      "from": "είχε αφανίσει αυτόν που τον εξάγνισε",
+      "to": "είχε καταστρέψει τη ζωή εκείνου που τον εξάγνισε",
+      "note": "ἀπολωλεκώς: figurative in context, since Croesus survives."
+    },
+    {
+      "ref": "1.45.2",
+      "from": "έχω πάρει από σένα ολόκληρη την ικανοποίηση που μου οφείλεις",
+      "to": "μου έχεις ήδη δώσει όλη την ικανοποίηση που δικαιούμαι",
+      "note": "πᾶσαν τὴν δίκην: full satisfaction."
+    },
+    {
+      "ref": "1.45.3",
+      "from": "φονιάς εκείνου που τον εξάγνισε",
+      "to": "φονιάς, κατά κάποιον τρόπο, και εκείνου που τον εξάγνισε",
+      "note": "Preserve narrator's figurative identification, not a second literal killing of Croesus."
+    },
+    {
+      "ref": "1.46.1",
+      "from": "και τον έβαλαν στη σκέψη μήπως μπορούσε",
+      "to": "και τον έκαναν να σκεφτεί μήπως μπορούσε",
+      "note": "Natural syntax."
+    },
+    {
+      "ref": "1.46.3",
+      "from": "ώστε, αν διαπιστωνόταν ότι γνώριζαν την αλήθεια, να τα ρωτήσει με δεύτερη αποστολή",
+      "to": "ώστε, αν διαπιστωνόταν ότι γνώριζαν την αλήθεια, να στείλει ξανά ανθρώπους να τα ρωτήσουν",
+      "note": "δεύτερα πέμπων."
+    },
+    {
+      "ref": "1.47.2",
+      "from": "και έθεταν την ερώτηση που τους είχε ανατεθεί",
+      "to": "και έθεσαν την ερώτηση που τους είχε ανατεθεί",
+      "note": "Sequence after entry."
+    },
+    {
+      "ref": "1.47.3",
+      "from": "που βράζει σε χαλκό μαζί με κρέατα αρνιού",
+      "to": "που βράζει σε χάλκινο σκεύος μαζί με κρέας αρνιού",
+      "note": "ἐν χαλκῷ: vessel implied; collective κρέεσσιν."
+    },
+    {
+      "ref": "1.48.1",
+      "from": "αμέσως προσευχήθηκε και το αποδέχτηκε",
+      "to": "αμέσως προσκύνησε τον θεό και αποδέχτηκε τον χρησμό",
+      "note": "Explicit object of worship and acceptance."
+    },
+    {
+      "ref": "1.48.2",
+      "from": "έστειλε τους θεοπρόπους στα μαντεία",
+      "to": "έστειλε τους απεσταλμένους στα μαντεία",
+      "note": "Consistent rendering θεοπρόποι."
+    },
+    {
+      "ref": "1.49.1",
+      "from": "Έτσι λοιπόν χρησμοδοτήθηκαν στον Κροίσο όσα προέρχονταν από τους Δελφούς.",
+      "to": "Αυτόν λοιπόν τον χρησμό έλαβε ο Κροίσος από τους Δελφούς.",
+      "note": "Natural syntax."
+    },
+    {
+      "ref": "1.49.1",
+      "from": "θεώρησε πως είχε αποκτήσει και αυτό ως αψευδές μαντείο",
+      "to": "θεώρησε πως και αυτό ήταν μαντείο που δεν ψευδόταν",
+      "note": "ἀψευδές, natural phrasing."
+    },
+    {
+      "ref": "1.50.1",
+      "from": "Θυσίασε τρεις χιλιάδες ζώα από όλα τα είδη που ήταν κατάλληλα για θυσία",
+      "to": "Θυσίασε συνολικά τρεις χιλιάδες ζώα από όλα τα είδη που επιτρέπονταν για θυσία",
+      "note": "Clarify collective numeral."
+    },
+    {
+      "ref": "1.50.2",
+      "from": "έλιωσε άφθονο χρυσάφι και σφυρηλάτησε από αυτό ημιπλίνθια",
+      "to": "έλιωσε άφθονο χρυσάφι και το σφυρηλάτησε σε μικρές πλάκες σχήματος μισής πλίνθου",
+      "note": "ἡμιπλίνθια: explanatory rendering."
+    },
+    {
+      "ref": "1.51.1",
+      "from": "τα έστειλε στους Δελφούς και μαζί τους και τα εξής άλλα",
+      "to": "τα έστειλε στους Δελφούς μαζί με τα εξής ακόμη αναθήματα",
+      "note": "Remove redundant conjunction."
+    },
+    {
+      "ref": "1.51.2",
+      "from": "αναμειγνύουν σ' αυτόν τον οίνο στα Θεοφάνια",
+      "to": "αναμειγνύουν σ' αυτόν το κρασί με νερό κατά τη γιορτή των Θεοφανίων",
+      "note": "ἐπικίρναται: ritual mixing; distinguish ancient festival."
+    },
+    {
+      "ref": "1.51.3",
+      "from": "Στο χρυσό υπάρχει επιγραφή",
+      "to": "Στο χρυσό περιρραντήριο υπάρχει επιγραφή",
+      "note": "Clarify noun."
+    },
+    {
+      "ref": "1.52.1",
+      "from": "στη Θήβα, στον ναό του Ισμηνίου Απόλλωνα των Θηβαίων",
+      "to": "στις Θήβες, στον ναό του Ισμηνίου Απόλλωνα των Θηβαίων",
+      "note": "Consistent toponym."
+    },
+    {
+      "ref": "1.53.1",
+      "from": "να προσθέσει στη δύναμή του κάποιον φιλικό στρατό",
+      "to": "να ενισχύσει τις δυνάμεις του με κάποιον φιλικό στρατό",
+      "note": "Natural military-diplomatic terminology."
+    },
+    {
+      "ref": "1.53.3",
+      "from": "οι κρίσεις των δύο μαντείων συνέπεσαν",
+      "to": "οι απαντήσεις των δύο μαντείων συμφώνησαν",
+      "note": "γνῶμαι in oracle context."
+    },
+    {
+      "ref": "1.54.1",
+      "from": "χάρηκε υπερβολικά με τους χρησμούς",
+      "to": "χάρηκε πάρα πολύ με τους χρησμούς",
+      "note": "ὑπερήσθη: intensity, not explicit moral criticism."
+    },
+    {
+      "ref": "1.54.2",
+      "from": "το δικαίωμα της κατά προτεραιότητα χρησμοδότησης",
+      "to": "το δικαίωμα να λαμβάνουν χρησμό κατά προτεραιότητα",
+      "note": "προμαντηίην: clear formulation."
+    },
+    {
+      "ref": "1.55.1",
+      "from": "το χρησιμοποιούσε δίχως να το χορταίνει",
+      "to": "δεν χόρταινε να το συμβουλεύεται",
+      "note": "ἐνεφορέετο."
+    },
+    {
+      "ref": "1.55.1",
+      "from": "Κατά τη χρησμοδότηση ρωτούσε το εξής: αν",
+      "to": "Συμβουλευόμενος το μαντείο, ρώτησε αν",
+      "note": "Avoid noun-heavy construction."
+    }
+  ],
+  "skipped": [],
+  "critical_notes": [
+    {
+      "ref": "1.45.1–3",
+      "note": "Croesus's figurative destruction must not imply he literally died."
+    },
+    {
+      "ref": "1.50–51",
+      "note": "Ancient units and numerical values retained."
+    }
+  ],
+  "final_book_review": false,
+  "canonical_integration": true
+}

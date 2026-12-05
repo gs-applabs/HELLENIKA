@@ -1,0 +1,446 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 292,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "public_edition": "Godley, Perseus Greek TEI, Book I chapters 031-040"
+  },
+  "delta": {
+    "pass": 243,
+    "path": "data/translation-deltas/P243.json",
+    "previous_blob": "38096dfc6d0a20d3f57ec94afbaab7df920142ef",
+    "revised_blob": "56d8d5be56ae9f6662819f2434d49c77fdedccc6"
+  },
+  "examined_sections": 33,
+  "reviewed_refs": [
+    {
+      "ref": "1.31.1",
+      "source_grc_sha256": "1c1294a49c13e7ccdca9b1634327afb7167f1da0768a755596c1880965f5fadc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.31.2",
+      "source_grc_sha256": "de668f29397c7427f47477bdc02bc5d67e7029a753acc735e9c0e9d36ff59a75",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.31.3",
+      "source_grc_sha256": "8846e8dbd12a341d801963289443fd270602bb71b3b441bc85d7055e9fec705d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.31.4",
+      "source_grc_sha256": "0255484f6ca35df7677a9ecea9daeba0157da64648c2f3bc355998b34f9b415d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.31.5",
+      "source_grc_sha256": "8f18172ac338ebf2b0cb6c955a40f624ca2c0f3dad82dd10e5dfe2d9384231eb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.1",
+      "source_grc_sha256": "6f2e357154b4dc98db86aec4d7bbaf9c5ff0cad14b34c21a37cac72e0e8f7d8c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.2",
+      "source_grc_sha256": "279b161375a92eb5b0405bf0024c0ecc19078e29d5f6eb56f8bf9cc17ba17874",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.3",
+      "source_grc_sha256": "4ce615b1a95cdf58b7cf278e9be942cb71ce7ae2cd54c88eae4558f1f1fcf830",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.4",
+      "source_grc_sha256": "e55e4590cc407e24f340cbcd28021041dd261a776476c345eba786a2983f230a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.5",
+      "source_grc_sha256": "fb7b8aa018b9516a3f72f11878d32934f2dcbd6c0af572aa7a9d6644905b8c1e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.6",
+      "source_grc_sha256": "583180b8e06cd4a3e698569bfb687a00c7ff5fc01fd2981f9be769ebadffc9d7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.7",
+      "source_grc_sha256": "48f1620965b9326f7e074933b933ba077f68c4f71384a136a46479ce69026a0b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.8",
+      "source_grc_sha256": "c2f5361940da09130e26d8ce074178a83374abe146ad2e28bdcfbb22dade8643",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.32.9",
+      "source_grc_sha256": "cc209757333043cf6ca385849b5bff112b742813993066c4bd81474d5d6e6718",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.33.1",
+      "source_grc_sha256": "33bd5c5456a256467ff22cae5f23325ad9bd36e55db1de5d6ad5773acb916ce5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.34.1",
+      "source_grc_sha256": "c75eba1f99ae717c974bcf5397ec67b43dd5abbf21d46cf2a461cfea2a17067f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.34.2",
+      "source_grc_sha256": "627d2935e49470e2af513c039927c1397191f246571a0fac19594df1dbfecb50",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.34.3",
+      "source_grc_sha256": "a6b69e2bc850b58feb878524269ee865554f560834a1e71c8ae01185e0ed3a61",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.35.1",
+      "source_grc_sha256": "04f4b57351045b7c2a95a1605d547ed1cd8beb36d68c2f9a9fe54e1d06cb9288",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.35.2",
+      "source_grc_sha256": "d1259a22fc66b94db2a186584e2c49bab03bf61af2f80479a5f977b7f2d338bf",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.35.3",
+      "source_grc_sha256": "98b38342ec44f3d44577e41fe9b31c52342e60092c340bdf1d10ea6257adfae5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.35.4",
+      "source_grc_sha256": "293c827e6d6ba98d32174541612deebee465b7cd7cbc3c1f85f24ba23989cd09",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.36.1",
+      "source_grc_sha256": "14a6560e5260d6d2dab859c362e78b6dd81ca51c00497b884fc1bef4c8a42c47",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.36.2",
+      "source_grc_sha256": "1fbc4fd4549a0d6c9a4bae7a6b71458b56131a83501368687d8ef637f528d253",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.36.3",
+      "source_grc_sha256": "c7300aadf5b2d57cd56e659a5fc414b7706160d8cc186e41a3eb87877b4a892f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.37.1",
+      "source_grc_sha256": "b091c082d3798c6daffd7e9c7c36500d6df96a0ec16425b95d7128aec4a485bc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.37.2",
+      "source_grc_sha256": "4acecdf2a54e7e29f046240e379c4e9aadd3e89e86792f413f1a0c53e2da2f51",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.37.3",
+      "source_grc_sha256": "ee8a90893effb93958f15fa50f6008c82832a311331e1dba5a32bc3f8f8183a8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.38.1",
+      "source_grc_sha256": "6f3d5e0ccf5cd18951f17f617faba3f83a0e26fc6bf6de39c89f78295c5ad5cd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.38.2",
+      "source_grc_sha256": "a03e98358d811ddcdf1e333316846370832ad2a02d5a69c10258c8875e40d227",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.39.1",
+      "source_grc_sha256": "ac0079aceeed7f8afa021197722979fc0126791a70c0ba4983092448513b58a4",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.39.2",
+      "source_grc_sha256": "feaba03b967d23466180570560c804c7644637c1e661d58fa44529f72a7dee5c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.40.1",
+      "source_grc_sha256": "478f32eb745a2a91989d60d3475150b384dbf7094fecc70684bc74ab96305c47",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.31.1",
+      "from": "εξιστορώντας τα πολλά και ευδαίμονα περιστατικά της ζωής του Τέλλου",
+      "to": "διηγούμενος τα πολλά ευτυχή περιστατικά της ζωής του Τέλλου",
+      "note": "Narrative register."
+    },
+    {
+      "ref": "1.31.1",
+      "from": "βέβαιος ότι τουλάχιστον τη δεύτερη θέση θα την κέρδιζε ο ίδιος",
+      "to": "πεπεισμένος ότι τουλάχιστον τη δεύτερη θέση θα την κέρδιζε ο ίδιος",
+      "note": "δοκέων πάγχυ: belief, not objective certainty."
+    },
+    {
+      "ref": "1.31.1",
+      "from": "«Τον Κλέοβη και τον Βίτωνα.»",
+      "to": "«Τον Κλέοβη και τον Βίτωνα.",
+      "note": "Solon's answer continues."
+    },
+    {
+      "ref": "1.31.2",
+      "from": "είχαν αρκετά μέσα για να ζουν",
+      "to": "είχαν επαρκή μέσα βιοπορισμού",
+      "note": "βίος ἀρκέων."
+    },
+    {
+      "ref": "1.31.2",
+      "from": "και οι δύο ήταν νικητές σε αθλητικούς αγώνες",
+      "to": "και οι δύο είχαν αναδειχθεί νικητές σε αθλητικούς αγώνες",
+      "note": "ἀεθλοφόροι."
+    },
+    {
+      "ref": "1.31.3",
+      "from": "τους έλαχε το καλύτερο τέλος της ζωής τους",
+      "to": "τους έλαχε το καλύτερο δυνατό τέλος της ζωής τους",
+      "note": "ἀρίστη τελευτή; retain ancient narrative perspective."
+    },
+    {
+      "ref": "1.31.3",
+      "from": "ενώ οι Αργείες μακάριζαν τη μητέρα τους για τα παιδιά που της είχαν δοθεί",
+      "to": "ενώ οι Αργείες μακάριζαν τη μητέρα τους για το τι παιδιά είχε αποκτήσει",
+      "note": "οἵων τέκνων ἐκύρησε."
+    },
+    {
+      "ref": "1.31.5",
+      "from": "«Ύστερα από αυτή την ευχή",
+      "to": "Ύστερα από αυτή την ευχή",
+      "note": "Continuous narrative within Solon's speech."
+    },
+    {
+      "ref": "1.31.5",
+      "from": "και δεν σηκώθηκαν πια· εκεί βρήκαν το τέλος της ζωής τους",
+      "to": "και δεν ξύπνησαν πια· έτσι τελείωσε η ζωή τους",
+      "note": "ἀνέστησαν; preserve context without changing narrative."
+    },
+    {
+      "ref": "1.32.1",
+      "from": "τόσο λίγο λοιπόν υπολογίζεις τη δική μας ευδαιμονία",
+      "to": "τόσο ανάξια λόγου θεωρείς λοιπόν τη δική μας ευδαιμονία",
+      "note": "ἀπέρριπται ἐς τὸ μηδέν."
+    },
+    {
+      "ref": "1.32.1",
+      "from": "το θείο είναι πέρα για πέρα φθονερό και προκαλεί αναστατώσεις.»",
+      "to": "το θείο είναι πέρα για πέρα φθονερό και προκαλεί αναστατώσεις.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.32.2",
+      "from": "Στο μεγάλο διάστημα του χρόνου",
+      "to": "Στο πέρασμα πολλών χρόνων",
+      "note": "Natural expression."
+    },
+    {
+      "ref": "1.32.3",
+      "from": "κάθε δεύτερο χρόνο να τον κάνουμε μακρύτερο κατά έναν μήνα",
+      "to": "να προσθέτουμε έναν μήνα κάθε δεύτερο χρόνο",
+      "note": "Calendar arithmetic, not modern conversion."
+    },
+    {
+      "ref": "1.32.4",
+      "from": "ο άνθρωπος είναι ολότελα έρμαιο των περιστάσεων",
+      "to": "ο άνθρωπος εξαρτάται ολότελα από τις μεταπτώσεις της τύχης",
+      "note": "συμφορή: contingency, central theme."
+    },
+    {
+      "ref": "1.32.5",
+      "from": "εκείνο όμως που με ρώτησες δεν μπορώ ακόμη να το πω για σένα",
+      "to": "αλλά δεν μπορώ ακόμη να σου δώσω την ιδιότητα για την οποία με ρώτησες",
+      "note": "Elliptical question about blessedness."
+    },
+    {
+      "ref": "1.32.5",
+      "from": "αν δεν τον συνοδεύσει η τύχη ώστε να τελειώσει καλά τη ζωή του, έχοντας όλα τα αγαθά του",
+      "to": "αν η τύχη δεν του επιτρέψει να τελειώσει καλά τη ζωή του, διατηρώντας όλα τα αγαθά του",
+      "note": "Clarify condition."
+    },
+    {
+      "ref": "1.32.6",
+      "from": "είναι αρτιμελής, υγιής, δεν έχει υποφέρει από δεινά, έχει καλά παιδιά και ωραία εμφάνιση",
+      "to": "είναι αρτιμελής, υγιής, δεν έχει υποφέρει από συμφορές, έχει καλά παιδιά και ωραία εμφάνιση",
+      "note": "Consistent terminology for misfortune."
+    },
+    {
+      "ref": "1.32.7",
+      "from": "Πριν όμως πεθάνει, συγκρατήσου και μην τον αποκαλείς ακόμη ευδαίμονα, αλλά καλότυχο",
+      "to": "Πριν όμως πεθάνει, κράτησε την κρίση σου και μην τον αποκαλείς ακόμη ευδαίμονα, παρά μόνο καλότυχο",
+      "note": "Preserve contrast ὄλβιος/εὐτυχής."
+    },
+    {
+      "ref": "1.32.8",
+      "from": "Είναι αδύνατο ένας άνθρωπος να συγκεντρώσει όλα αυτά",
+      "to": "Είναι αδύνατο να συγκεντρώσει ένας άνθρωπος όλα αυτά τα αγαθά",
+      "note": "Explicit reference."
+    },
+    {
+      "ref": "1.32.9",
+      "from": "«Όποιος από αυτούς",
+      "to": "Όποιος από αυτούς",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.32.9",
+      "from": "και ύστερα τελειώσει τη ζωή του ευχάριστα",
+      "to": "και στο τέλος πεθάνει με ευτυχισμένο τέλος",
+      "note": "εὐχαρίστως; maintain criterion of life ending."
+    },
+    {
+      "ref": "1.32.9",
+      "from": "ο θεός προέβαλε πρώτα την προοπτική της ευδαιμονίας",
+      "to": "ο θεός έδειξε πρώτα την προοπτική της ευδαιμονίας",
+      "note": "ὑποδέξας: offered a prospect."
+    },
+    {
+      "ref": "1.33.1",
+      "from": "χωρίς να του δώσει καμιά σημασία",
+      "to": "χωρίς να τον εκτιμήσει καθόλου",
+      "note": "λόγου ... οὐδενός: held in no account."
+    },
+    {
+      "ref": "1.34.1",
+      "from": "μεγάλη τιμωρία από τον θεό",
+      "to": "μεγάλη θεϊκή τιμωρία",
+      "note": "νέμεσις: divine retribution."
+    },
+    {
+      "ref": "1.34.2",
+      "from": "ο ένας ήταν ανάπηρος ως προς την ακοή, γιατί ήταν κωφός",
+      "to": "ο ένας είχε πρόβλημα ακοής, καθώς ήταν κωφός",
+      "note": "Render impairment without gratuitous wording."
+    },
+    {
+      "ref": "1.34.3",
+      "from": "τρομοκρατημένος πάντρεψε τον γιο του",
+      "to": "τρομοκρατημένος από το όνειρο, πάντρεψε τον γιο του",
+      "note": "Restore explicit τὸν ὄνειρον."
+    },
+    {
+      "ref": "1.35.1",
+      "from": "και είχε χέρια μολυσμένα από φόνο",
+      "to": "και τα χέρια του ήταν μολυσμένα από φόνο",
+      "note": "Ritual impurity."
+    },
+    {
+      "ref": "1.35.3",
+      "from": "«Άνθρωπέ μου, ποιος είσαι",
+      "to": "«Άνθρωπε, ποιος είσαι",
+      "note": "ὤνθρωπε: no possessive."
+    },
+    {
+      "ref": "1.35.4",
+      "from": "Και θα κερδίσεις περισσότερο αν σηκώνεις αυτή τη συμφορά όσο πιο ελαφρά μπορείς",
+      "to": "Και το μεγαλύτερο όφελος θα έχεις αν υπομείνεις αυτή τη συμφορά όσο πιο ήρεμα μπορείς",
+      "note": "κουφότατα φέρων."
+    },
+    {
+      "ref": "1.36.2",
+      "from": "για να τον βγάλουμε από τη χώρα",
+      "to": "για να τον διώξουμε από τη χώρα",
+      "note": "ἐξέλωμεν."
+    },
+    {
+      "ref": "1.36.3",
+      "from": "και όλους τους κυνηγούς",
+      "to": "και ολόκληρο το κυνηγετικό σώμα",
+      "note": "τὸ κυνηγέσιον πᾶν."
+    },
+    {
+      "ref": "1.37.2",
+      "from": "το ωραιότερο και ευγενέστερο για εμάς",
+      "to": "το πιο τιμητικό και ευγενές για εμάς",
+      "note": "κάλλιστα ... γενναιότατα."
+    },
+    {
+      "ref": "1.37.2",
+      "from": "όταν πηγαίνω στην αγορά και όταν επιστρέφω από αυτήν;»",
+      "to": "όταν πηγαίνω στην αγορά και όταν επιστρέφω από αυτήν;",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.37.3",
+      "from": "«Τι άνθρωπος θα φαίνομαι",
+      "to": "Τι άνθρωπος θα φαίνομαι",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.38.1",
+      "from": "στον ύπνο μου παρουσιάστηκε μια ονειρική οπτασία",
+      "to": "είδα στον ύπνο μου ένα όραμα",
+      "note": "Remove pleonasm."
+    },
+    {
+      "ref": "1.38.1",
+      "from": "ότι θα χαθείς από σιδερένια αιχμή.»",
+      "to": "ότι θα χαθείς από σιδερένια αιχμή.",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.38.2",
+      "from": "«Εξαιτίας αυτού του οράματος",
+      "to": "Εξαιτίας αυτού του οράματος",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.38.2",
+      "from": "δεν τον υπολογίζω σαν να τον είχα",
+      "to": "λογαριάζω σαν να μην τον έχω",
+      "note": "οὐκ εἶναί μοι λογίζομαι: retain character's prejudiced statement accurately."
+    },
+    {
+      "ref": "1.39.1",
+      "from": "εκείνο που δεν καταλαβαίνεις και που σου έχει διαφύγει στο όνειρο.»",
+      "to": "εκείνο που δεν καταλαβαίνεις και που σου έχει διαφύγει στο όνειρο.",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.39.2",
+      "from": "«Λες ότι το όνειρο",
+      "to": "Λες ότι το όνειρο",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.40.1",
+      "from": "Αφού λοιπόν νικήθηκα από σένα, αλλάζω γνώμη",
+      "to": "Αφού λοιπόν με νίκησες με τα επιχειρήματά σου, αλλάζω γνώμη",
+      "note": "Context of argument."
+    }
+  ],
+  "skipped": [],
+  "critical_notes": [
+    {
+      "ref": "1.31–32",
+      "note": "Preserve Solon's distinction between enduring blessedness and good fortune; ancient statements about death are attributed to the speaker."
+    },
+    {
+      "ref": "1.32.3–4",
+      "note": "Ancient calendrical arithmetic retained."
+    }
+  ],
+  "final_book_review": false,
+  "canonical_integration": true
+}
