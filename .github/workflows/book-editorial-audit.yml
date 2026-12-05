@@ -14,6 +14,7 @@ on:
       - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
       - 'Hellenika.Desktop.Wpf/Services/ThucydidesEditions.cs'
       - 'Hellenika.Desktop.Wpf/Editorial/thucydides-editions.json'
+      - 'Hellenika.Desktop.Wpf/Editorial/backcovers-*.json'
       - 'docs/art/thucydides-book-*-cover.webp'
       - 'docs/art/herodotus-book-*-cover.webp'
       - 'docs/art/xenophon-*-cover.webp'
@@ -35,7 +36,7 @@ permissions:
   contents: read
 concurrency:
   group: real-book-editorial-audit
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   audit:
     runs-on: windows-latest
