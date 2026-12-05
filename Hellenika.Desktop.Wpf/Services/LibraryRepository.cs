@@ -111,7 +111,10 @@ public sealed class LibraryRepository : IDisposable
                 var paragraphs=entry.Value.GetProperty("paragraphs").EnumerateArray().Select(p=>p.GetString()??"").ToArray();
                 if(paragraphs.Length!=2||paragraphs.Any(string.IsNullOrWhiteSpace))
                     throw new InvalidDataException("Invalid two-paragraph supplement: "+entry.Name);
-                _backcovers.TryAdd(entry.Name,paragraphs); // never overwrite earlier valid editorial work
+                if(entry.Value.TryGetProperty("replace_existing_synopsis",out var replace) && replace.ValueKind==JsonValueKind.True)
+                    _backcovers[entry.Name]=paragraphs;
+                else
+                    _backcovers.TryAdd(entry.Name,paragraphs);
                 if(GetString(entry.Value,"thematic_asset") is {} file&&!_specific.ContainsKey(entry.Name)&&!_themes.ContainsKey(entry.Name))
                 {
                     if(Path.GetFileName(file)!=file||!_scenes.Values.Contains(file,StringComparer.OrdinalIgnoreCase)||

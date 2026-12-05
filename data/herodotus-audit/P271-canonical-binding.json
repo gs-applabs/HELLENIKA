@@ -15,10 +15,11 @@
   "delta": {
     "pass": 243,
     "path": "data/translation-deltas/P243.json",
-    "blob": "38096dfc6d0a20d3f57ec94afbaab7df920142ef"
+    "blob": "56d8d5be56ae9f6662819f2434d49c77fdedccc6",
+    "original_blob": "38096dfc6d0a20d3f57ec94afbaab7df920142ef"
   },
   "added": 33,
-  "words": 1682,
+  "words": 1686,
   "next_ref": "1.41.1",
   "status": "DELTA_INDEXED_MATERIALIZER_RETEST_PENDING",
   "active_batch": {
@@ -27,5 +28,11 @@
     "completed": 38,
     "remaining_target": 462
   },
-  "concurrent_batch_completion_preserved": true
+  "concurrent_batch_completion_preserved": true,
+  "editorial_revision": {
+    "pass": 292,
+    "review": "data/herodotus-editorial-reviews/P292-book-I-sections-031-040-applied-el.json",
+    "changes": 41,
+    "affected_sections": 29
+  }
 }
