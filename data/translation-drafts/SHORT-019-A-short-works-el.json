@@ -798,7 +798,7 @@
       "title": "Ἀποσπάσματα",
       "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-lig-ab-source.json",
       "source_blob_sha": "0bce50e76ba4cc5f900c5434268bc5daf266f601",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
@@ -806,8 +806,8 @@
           "grc": "Ἐάσαθ’ οὕτως ὡς ἔχει. τὸ πῦρ μόνον",
           "source_grc_sha256": "2f1bc3a02fae87a21237ec8c8c3594bdc1d71e13ef686c99377153f11d77d2d0",
           "modern_greek": "Αφήστε το όπως είναι. Μόνο τη φωτιά",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Διατηρείται η προστακτική πληθυντικού.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -815,8 +815,8 @@
           "grc": "ποιεῖτε",
           "source_grc_sha256": "a69120bd692f27a0069eaae5142dd1329ee27cf2c16da186058b98686b813e2b",
           "modern_greek": "κρατήστε",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "ποιεῖτε: ρυθμίστε ή κρατήστε, σε σχέση με τη φωτιά.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -824,8 +824,8 @@
           "grc": "τοῖς ὀπτοῖσι μήτ’ ἀνειμένον, τὸ γὰρ",
           "source_grc_sha256": "5e34bd16bee35dfca23435cc80bf70559fdef096ec7fcbcddd9cd6797142c4d5",
           "modern_greek": "για τα ψητά ούτε χαλαρή, γιατί",
-          "editorial_note": "ἀνειμένος: χαλαρός, ασθενής· αναφέρεται στην ένταση της φωτιάς.",
-          "requires_philological_review": true
+          "editorial_note": "ἀνειμένος: χαλαρός, όχι δυνατός.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -833,8 +833,8 @@
           "grc": "τοιοῦτ’ οὐκ ὀπτὸν ἀλλ’ ἑφθὸν",
           "source_grc_sha256": "a62fe057d8995003906d7746b6e6999af98540aaa9f1e65ecf56e56c7b9f3b96",
           "modern_greek": "μια τέτοια φωτιά δεν τα κάνει ψητά αλλά βραστά,",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "ὀπτός έναντι ἑφθός: ψητός έναντι βραστού.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -842,17 +842,17 @@
           "grc": "ποιεῖ· μήτ’ ὀξύ, κατακάει γὰρ ὅς’ ἂν ἔξω λάβῃ[ln_5]τοῦτο πάλιν, εἰς τὴν σάρκα δ’ οὐκ ἐνδύεται. μάγειρός ἐστιν οὐκ ἐὰν ζωμήρυσιν ἔχων",
           "source_grc_sha256": "bdbadd6842ecca02087b75eb93a93c8a52125e39da80d6330ff0ede903c21dbc",
           "modern_greek": "ούτε δυνατή, γιατί καίει πάλι όσα αγγίξει εξωτερικά, αλλά δεν εισχωρεί στη σάρκα. Μάγειρας δεν είναι όποιος κρατώντας κουτάλα",
-          "editorial_note": "ζωμήρυσις: κουτάλα για ζωμό.",
-          "requires_philological_review": true
+          "editorial_note": "ὀξύς: έντονος, οξύς· ζωμήρυσις: κουτάλα ζωμού.",
+          "requires_philological_review": false
         },
         {
           "ref": "6",
           "label": "book 1.6",
           "grc": "τις ἔλθῃ καὶ μάχαιραν",
           "source_grc_sha256": "6ea0c8bb7c256103d8bb2a370ef728b08e470e14dbcab2516fcdd49243f195f9",
-          "modern_greek": "και μαχαίρι έρχεται",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "modern_greek": "και μαχαίρι έρχεται κανείς",
+          "editorial_note": "Το τις υποδηλώνει γενικό υποκείμενο.",
+          "requires_philological_review": false
         },
         {
           "ref": "7",
@@ -860,26 +860,26 @@
           "grc": "πρός",
           "source_grc_sha256": "d10ae96ff613bd6b6f1a8963cd75088604fa07431c98a0bc9ea422c3ceb4b522",
           "modern_greek": "προς",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Συνεχίζεται η πρόθεση προς.",
+          "requires_philological_review": false
         },
         {
           "ref": "8",
           "label": "book 1.8",
           "grc": "τινα, οὐδ’ ἄν",
           "source_grc_sha256": "ccae37295839bcf5925bc59a42b7198364f97fec2a6f43ab841fced17ab43e45",
-          "modern_greek": "κάποιον, ούτε αν",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "modern_greek": "κάποιον, ούτε όποιος",
+          "editorial_note": "Συνεχίζεται το υποθετικό σχήμα.",
+          "requires_philological_review": false
         },
         {
           "ref": "9",
           "label": "book 1.9",
           "grc": "τις εἰς τὰς λοπάδας ἰχθῦς ἐμβάλῃ· ἀλλ’ ἔστι",
           "source_grc_sha256": "9ae45b3a017b1fc58779079c123432aa15d6aba14c8c023f9cf9f85c970e4595",
-          "modern_greek": "ρίχνει ψάρια στα τηγάνια· αλλά υπάρχει",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "modern_greek": "ρίχνει ψάρια στα μαγειρικά σκεύη· αλλά υπάρχει",
+          "editorial_note": "λοπάς: μαγειρικό σκεύος· η αντίθεση είναι εξοπλισμού και δεξιότητας.",
+          "requires_philological_review": false
         },
         {
           "ref": "10",
@@ -887,8 +887,8 @@
           "grc": "τις",
           "source_grc_sha256": "ba3b679130286ff6a6e925326ccf058925ab42035ef9668a001f1191da337b25",
           "modern_greek": "κάποια",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "Το τις προσδιορίζει τη φρόνησιν.",
+          "requires_philological_review": false
         },
         {
           "ref": "11",
@@ -896,8 +896,8 @@
           "grc": "φρόνησις ἐν τῷ πράγματι.",
           "source_grc_sha256": "e74b806673c4ee5b60caea1e987cc2f7fbe47f4d128f6d9b2d9d47b3852eeefd",
           "modern_greek": "σύνεση στην υπόθεση.",
-          "editorial_note": "Προσωρινή απόδοση· απαιτείται έλεγχος συμφραζομένων και συνέχειας.",
-          "requires_philological_review": true
+          "editorial_note": "φρόνησις: πρακτική σύνεση, δεξιότητα.",
+          "requires_philological_review": false
         },
         {
           "ref": "12",
@@ -905,10 +905,11 @@
           "grc": "[spk_β]Τίς οὗτός ἐστιν; Β. ἰατρός. Α. ὡς κακῶς ἔχει ἅπας ἰατρός, ἂν κακῶς μηδεὶς ἔχῃ. Μόνῳ δ’ ἰατρῷ τοῦτο καὶ συνηγόρῳ ἔξεστ’, ἀποκτείνειν μὲν ἀποθνήσκειν δὲ μή.",
           "source_grc_sha256": "c9c4bc9bea35069da973eba88cca7d57427b8c7c50cbb748da7aa5d7b0ded55e",
           "modern_greek": "[Β:] Ποιος είναι αυτός; Β: Γιατρός. Α: Πόσο άσχημα περνά κάθε γιατρός, αν κανείς δεν είναι άρρωστος! Μόνο στον γιατρό και στον συνήγορο επιτρέπεται αυτό: να σκοτώνουν, αλλά να μην πεθαίνουν.",
-          "editorial_note": "Κωμικό γνωμικό, όχι πραγματική νομική ή ιατρική θέση.",
-          "requires_philological_review": true
+          "editorial_note": "Κωμικό λογοπαίγνιο κακῶς ἔχειν: περνώ άσχημα / είμαι άρρωστος. Το χάσμα, όπου υπάρχει, διατηρείται. Δεν αποτελεί πραγματική κρίση για γιατρούς ή δικηγόρους.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-019"
     }
   ]
 }
