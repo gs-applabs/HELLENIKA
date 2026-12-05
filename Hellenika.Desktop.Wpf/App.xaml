@@ -5,7 +5,8 @@
  <Application.Resources>
   <ResourceDictionary>
    <ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="Resources/OpsisUI.xaml"/>
+    <ResourceDictionary Source="/Opsis.UI.Wpf;component/Themes/opsis-ui6-light.xaml"/>
+    <ResourceDictionary Source="/Opsis.UI.Wpf;component/Themes/Controls.xaml"/>
     <ResourceDictionary Source="Resources/OpsisControls.xaml"/>
    </ResourceDictionary.MergedDictionaries>
   <SolidColorBrush x:Key="ShellBrush" Color="#F5F2EB"/>
