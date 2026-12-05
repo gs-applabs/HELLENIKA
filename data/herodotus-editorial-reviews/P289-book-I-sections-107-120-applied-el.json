@@ -1,0 +1,552 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 289,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "public_edition": "Godley, Perseus Greek TEI, Book I chapters 107–120"
+  },
+  "delta": {
+    "pass": 249,
+    "path": "data/translation-deltas/P249.json",
+    "previous_blob": "042970b959ede068a8fba9068537bc39ec4c8f6c",
+    "revised_blob": "6a9939d8f2611987d76a093dc3e9e4e6b6d65791"
+  },
+  "examined_sections": 51,
+  "reviewed_refs": [
+    {
+      "ref": "1.107.1",
+      "source_grc_sha256": "c4b42090043d7ee2c52be96f92ed07df1e25d6d9cd12aab528fc180e2aa1a1cf",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.107.2",
+      "source_grc_sha256": "2a81071982e8b7f7e365da4ce985e57c672ceaae10a0e551cbbf205beadf1532",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.108.1",
+      "source_grc_sha256": "e2fe3d69d0a3048345db6380da373131ab998bbdce38dd47e935a1826df01468",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.108.2",
+      "source_grc_sha256": "833f25442f3ab86363fb2186a9373e121981db88e323a4e8d3934067b0330a45",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.108.3",
+      "source_grc_sha256": "300dc7fe9e5d9e62107aa61b9ff27a3386117caff31d0868cec0f996a14b9c77",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.108.4",
+      "source_grc_sha256": "8b1fba74b9eb0e50ca466b6354578115e39d816725a0aa2ca398a02b9c50af40",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.108.5",
+      "source_grc_sha256": "c5830572081c648a268068a0fd00a7c37d42a5db3a9d808d128b5c73e8cd6465",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.109.1",
+      "source_grc_sha256": "cd69d2f5af5428e75bfd1c2431b5e516cf5f5473deb137186f41e4120cde0317",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.109.2",
+      "source_grc_sha256": "c571be7f886ee7a834b84fc6f1d11294a1f2e9e90a029cc8dd4b6f992327aaeb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.109.3",
+      "source_grc_sha256": "db3be9ae87101d15fa8bd2c50d580330f1069e5eae29d22b212d6e30be9ff72f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.109.4",
+      "source_grc_sha256": "1002324838a79cae8118c9d9f5dd3136f42ba9fc1049a236853acd0b6d509ca8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.110.1",
+      "source_grc_sha256": "0c8a5276ad1e66dd3e87e7c1dccbaf4957769658b67c5faca834ed69147daccd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.110.2",
+      "source_grc_sha256": "de80d34ab6492ef2e53a36bfca4720c4c1e031081c66966a6fa8a2ef06058d0c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.110.3",
+      "source_grc_sha256": "84ec3ccb287fa421f3318daee99e610f7dc671ba1af2d24591d0da78ad39ea6f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.111.1",
+      "source_grc_sha256": "e2b5f4b8dbb28200f3e1080b2590fa7f605ebe3bec217296cbbf2926360f47e6",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.111.2",
+      "source_grc_sha256": "49b41b233ec1f2c19834f4712e90d6201f3b72b3277aee927eb47b1a1e3bbace",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.111.3",
+      "source_grc_sha256": "5cbea07b3871afdd9889aca171cfd10e6e6b7485715b06fb700bb6ab82c90305",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.111.4",
+      "source_grc_sha256": "b7bb3d1753d221b7f2ac9e35062aa9454477a8e9dd0d0fa49c286d7801dfa070",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.111.5",
+      "source_grc_sha256": "67b7c2b8aa840d4df3f57dad50db35aaffee57631cca973cb5dddeedfc98bf4a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.112.1",
+      "source_grc_sha256": "6e069b13a7f94efd18b7f15c4aa953018c99f8ff3b3fe8763be5997f7925301b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.112.2",
+      "source_grc_sha256": "8f2bd5f8d4c0204e33b4a55db0da9e3ee08100edd6c2c940192b3e3f1e460011",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.112.3",
+      "source_grc_sha256": "c206a1bda1d02a4cc6e9f3949ac7a0900c7cb31334d5750c46f01c483c394d5a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.113.1",
+      "source_grc_sha256": "5da0b52dfbe7e536e4807efc88c808b269770df8cad1e2baeaef6a57641bbe03",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.113.2",
+      "source_grc_sha256": "3e87bc71fe534e3163752341ce842effa11b112a6ffda30de8b1db57a28f2b0e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.113.3",
+      "source_grc_sha256": "b884d4d34787c4ce6f8a1879e4844abf8571621c4d24fc31ec9ff9b0733c21e2",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.114.1",
+      "source_grc_sha256": "90d2ea5905b35c71eadfd2ffa4b787e9f8c7dc71c92607d14cfb9d967b2c76c7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.114.2",
+      "source_grc_sha256": "adfadddb53c386ef67d878aae928c09e9e0321b878cf13e01d42e06b95899e77",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.114.3",
+      "source_grc_sha256": "10b649a6322ae1baeaf7834fb14c8330ec3ecfa23a50e681fbb153b9ddbc1d61",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.114.4",
+      "source_grc_sha256": "3abc2458bab47292d520dad75b8108bace1b6bafeb50a2f933bb771b696bae16",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.114.5",
+      "source_grc_sha256": "0d6dddf03bd6022ece9015692039466c633b9f123e4053df5ba8acc10c9b5fbd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.115.1",
+      "source_grc_sha256": "7245bdc008968b3d96dc20d192aa6eaf7e963cbaa3e5d4f4ff5d8963dba10d49",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.115.2",
+      "source_grc_sha256": "2beeceea18f0a3dd5aee1f4bf12df95c97a2beddebf0a6ab3f0cae5027482261",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.115.3",
+      "source_grc_sha256": "56c98ae2f652019777de8cddc80d365be71eb5ba19e9aa04c9daa391486dcd3e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.116.1",
+      "source_grc_sha256": "a8bd8f1937d54a2e4767137e6e167c23c35477ca938a63bb45bf39222fb8ff39",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.116.2",
+      "source_grc_sha256": "1171b0e3e5e57e37cbeb605c17cd0532f827be1790537c9556eaee99bd145659",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.116.3",
+      "source_grc_sha256": "1b3a339128b280ca6846ea08859f0cad217459b67df613c8917b40b4cac62177",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.116.4",
+      "source_grc_sha256": "0f49b8602c880404aafa965b1336441d5b5a0bf6bdcf52bc0eda898ad46c22e5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.116.5",
+      "source_grc_sha256": "532303f65fde2764293405b13a1b2f5e8441492c878ed216ed6915f6985c1ff9",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.117.1",
+      "source_grc_sha256": "e2aefc9fb7c8efaee82f6a598a51a17810bb97fc1f884cd8a2e43a7dee41ac8b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.117.2",
+      "source_grc_sha256": "0a15e22400a0d90c5ce382b40238170a7ccf4b6d73b2d3ee65b0fe49e1ef45b7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.117.3",
+      "source_grc_sha256": "b28175311f5fda5786adaf752eec037f0685d8dbcd9442a80fbdd07daf3f9f5d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.117.4",
+      "source_grc_sha256": "02c0804b5bb6ff4ece32ec42073b7057efe787f1265dedde227582fe1f3dc5a6",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.117.5",
+      "source_grc_sha256": "2ab37aeb64219fe2b2c85973c28bc4933ea06ce52cec6cd5381b83d06a6af47a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.118.1",
+      "source_grc_sha256": "b453341fddb8431c1fcfc86f91fa8b40abae1ad3a13a83a02084294c21429874",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.118.2",
+      "source_grc_sha256": "420c26b02c8b4e6ae744cc6965c353ab435f4274e12ae2231fc4f3cf80cfe0be",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.1",
+      "source_grc_sha256": "c645761499ff7ee996da8c865bb8f35a3b76341bba0263802a82ea53c8696c05",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.2",
+      "source_grc_sha256": "67e46cd176c024a5c9e86f4bb88bdb0a71fa96b8278cb8021b2940bb52c85c12",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.3",
+      "source_grc_sha256": "725a9814f48f0cfbad83a6455f8f57043c37d42fa142392557716d456a7212fc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.4",
+      "source_grc_sha256": "c85495199617dc36312d14621dda10cb8c3889add43a225affd94504420b596c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.5",
+      "source_grc_sha256": "384db3b12bafd2aa1331e0218b33704277f7f0b900192beb0a281647a5f8471b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.120.6",
+      "source_grc_sha256": "583e40b8a1a6ccc2b741f850ba74451004dc30cc621a7961f37ccf1ad45e2203",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.107.1",
+      "from": "φοβήθηκε μαθαίνοντας από αυτούς το νόημα του οράματος",
+      "to": "φοβήθηκε όταν έμαθε από αυτούς με κάθε λεπτομέρεια το νόημα του ονείρου",
+      "note": "αὐτὰ ἕκαστα: every particular."
+    },
+    {
+      "ref": "1.107.2",
+      "from": "που ήταν άξιοί του",
+      "to": "που ήταν της δικής του κοινωνικής τάξης",
+      "note": "τῶν ἑωυτοῦ ἀξίων: peers in rank."
+    },
+    {
+      "ref": "1.108.3",
+      "from": "έναν άνθρωπο του στενού του περιβάλλοντος",
+      "to": "έναν δικό του άνθρωπο",
+      "note": "οἰκήιον: close associate, potentially kin."
+    },
+    {
+      "ref": "1.108.4",
+      "from": "ούτε να με παραμερίσεις και, προτιμώντας άλλους, να βρεθείς αργότερα ο ίδιος σε συμφορά",
+      "to": "ούτε να με παραμερίσεις, επιλέγοντας άλλους, και να πέσεις αργότερα ο ίδιος σε συμφορά",
+      "note": "Preserve causal sequence."
+    },
+    {
+      "ref": "1.108.5",
+      "from": "ποτέ ως τώρα δεν είδες σ' αυτόν τον άνδρα κάτι δυσάρεστο, και θα προφυλαχθούμε και στο μέλλον ώστε να μην κάνουμε κανένα σφάλμα απέναντί σου",
+      "to": "ποτέ ως τώρα δεν διαπίστωσες τίποτε δυσάρεστο σ' εμένα, και θα προσέχω και στο μέλλον να μη σφάλω απέναντί σου",
+      "note": "Clarify self-reference and plural of deference in modern Greek."
+    },
+    {
+      "ref": "1.109.2",
+      "from": "ούτε αν χάσει τα λογικά του και παραφρονήσει χειρότερα από ό,τι παραφρονεί τώρα, δεν θα συμμορφωθώ με τη θέλησή του ούτε θα τον υπηρετήσω σε έναν τέτοιο φόνο.»",
+      "to": "ακόμη κι αν χάσει τα λογικά του και παραφρονήσει χειρότερα απ' ό,τι τώρα, εγώ δεν θα συμμορφωθώ με τη θέλησή του ούτε θα τον υπηρετήσω σε έναν τέτοιο φόνο.",
+      "note": "Continuous speech and unambiguous negative."
+    },
+    {
+      "ref": "1.109.4",
+      "from": "«Αν μετά τον θάνατό του",
+      "to": "Αν μετά τον θάνατό του",
+      "note": "Remove reopening of speech."
+    },
+    {
+      "ref": "1.110.1",
+      "from": "που ήταν και εκείνη δούλη",
+      "to": "που ήταν σύνδουλή του",
+      "note": "συνδούλῃ: shared servile status."
+    },
+    {
+      "ref": "1.111.1",
+      "from": "ακολουθούσε τον ίδιο δρόμο για την επιστροφή του",
+      "to": "πήρε τον ίδιο δρόμο για την επιστροφή του",
+      "note": "Historical narrative."
+    },
+    {
+      "ref": "1.111.1",
+      "from": "Κατά σύμπτωση, η γυναίκα του, που ήταν ετοιμόγεννη από μέρα σε μέρα, γέννησε τότε, με τη θεία πρόνοια",
+      "to": "Η γυναίκα του, που περίμενε να γεννήσει από μέρα σε μέρα, έτυχε, με τη θέληση της θεότητας, να γεννήσει τότε",
+      "note": "κατὰ δαίμονα: divine agency without theological overstatement."
+    },
+    {
+      "ref": "1.111.2",
+      "from": "Εγώ, κατάπληκτος, μπήκα μέσα.»",
+      "to": "Εγώ, κατάπληκτος, μπήκα μέσα.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.111.4",
+      "from": "Θαύμασα όμως βλέποντας το χρυσάφι και τα πολύτιμα ενδύματα που είχε πάνω του",
+      "to": "Απορούσα όμως βλέποντας το χρυσάφι και τα ενδύματα με τα οποία ήταν στολισμένο",
+      "note": "ἐθάμβεον: astonishment, not admiration; no added adjective."
+    },
+    {
+      "ref": "1.111.5",
+      "from": "«Γρήγορα, στον δρόμο, μαθαίνω όλη την υπόθεση",
+      "to": "Σύντομα, στον δρόμο, μαθαίνω όλη την υπόθεση",
+      "note": "Continuous speech; historical present."
+    },
+    {
+      "ref": "1.112.1",
+      "from": "τον παρακαλούσε με κανέναν τρόπο να μην το εγκαταλείψει",
+      "to": "τον παρακαλούσε να μην το εγκαταλείψει με κανέναν τρόπο",
+      "note": "Scope of negation."
+    },
+    {
+      "ref": "1.112.2",
+      "from": "Γιατί γέννησα κι εγώ, αλλά γέννησα νεκρό παιδί.»",
+      "to": "Γιατί γέννησα κι εγώ, αλλά γέννησα νεκρό παιδί.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.112.3",
+      "from": "«Πάρε αυτό και εγκατέλειψέ το",
+      "to": "Πάρε αυτό και εγκατέλειψέ το",
+      "note": "Remove reopening."
+    },
+    {
+      "ref": "1.112.3",
+      "from": "ούτε εμείς θα έχουμε αποφασίσει άσχημα",
+      "to": "ούτε εμείς θα έχουμε πάρει κακή απόφαση",
+      "note": "Idiomatic deliberation."
+    },
+    {
+      "ref": "1.113.1",
+      "from": "το έβαλε στο καλάθι με το οποίο έφερε το άλλο",
+      "to": "το έβαλε στο δοχείο με το οποίο είχε φέρει το άλλο",
+      "note": "ἄγγος: container, not specifically basket."
+    },
+    {
+      "ref": "1.113.2",
+      "from": "Όταν πέρασε η τρίτη ημέρα από την εγκατάλειψη του παιδιού",
+      "to": "Την τρίτη ημέρα από την εγκατάλειψη του παιδιού",
+      "note": "τρίτη ἡμέρη ... ἐγένετο: on third day."
+    },
+    {
+      "ref": "1.114.1",
+      "from": "συνέβη σ' αυτό το ακόλουθο περιστατικό και το φανέρωσε",
+      "to": "συνέβη το ακόλουθο περιστατικό, που αποκάλυψε την ταυτότητά του",
+      "note": "ἐξέφηνέ μιν: revelation of identity."
+    },
+    {
+      "ref": "1.114.2",
+      "from": "να εισάγει τα μηνύματα",
+      "to": "να μεταφέρει τα μηνύματα",
+      "note": "φέρειν: carry."
+    },
+    {
+      "ref": "1.114.3",
+      "from": "ο Κύρος μεταχειρίστηκε το παιδί πολύ σκληρά με μαστίγωση",
+      "to": "ο Κύρος μαστίγωσε το παιδί με μεγάλη σκληρότητα",
+      "note": "Direct verbal rendering."
+    },
+    {
+      "ref": "1.114.5",
+      "from": "πήρε μαζί του το παιδί και έλεγε ότι είχαν υποστεί ανάρμοστα πράγματα, λέγοντας",
+      "to": "φέρνοντας μαζί του το παιδί, παραπονέθηκε ότι είχαν υποστεί απαράδεκτη μεταχείριση και είπε",
+      "note": "Remove redundant participles."
+    },
+    {
+      "ref": "1.115.1",
+      "from": "θέλοντας να τιμωρήσει το παιδί για χάρη της τιμής του Αρτεμβάρη",
+      "to": "θέλοντας να δικαιώσει το παιδί από σεβασμό προς τη θέση του Αρτεμβάρη",
+      "note": "τιμωρῆσαι with dative refers to helping wronged child, not punishing it."
+    },
+    {
+      "ref": "1.115.2",
+      "from": "εγώ του έκανα αυτά δικαιολογημένα",
+      "to": "εγώ του φέρθηκα έτσι σύμφωνα με το δίκαιο",
+      "note": "σὺν δίκῃ."
+    },
+    {
+      "ref": "1.115.2",
+      "from": "επειδή τους φαινόμουν ο πιο κατάλληλος γι' αυτό.»",
+      "to": "επειδή τους φαινόμουν ο πιο κατάλληλος γι' αυτό.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.115.3",
+      "from": "«Τα άλλα παιδιά λοιπόν",
+      "to": "Τα άλλα παιδιά λοιπόν",
+      "note": "Remove reopening."
+    },
+    {
+      "ref": "1.116.1",
+      "from": "και η απάντησή του ήταν πιο ελεύθερη",
+      "to": "και η απάντησή του έδειχνε μεγαλύτερη παρρησία",
+      "note": "ἐλευθερωτέρη: freeborn frankness."
+    },
+    {
+      "ref": "1.116.4",
+      "from": "δεν σκεφτόταν σωστά, αφού επιθυμούσε να περιέλθει σε μεγάλη ανάγκη",
+      "to": "δεν φερόταν συνετά, αφού φαινόταν να επιθυμεί να υποβληθεί σε σκληρό εξαναγκασμό",
+      "note": "ἀνάγκας: coercion in interrogation context."
+    },
+    {
+      "ref": "1.116.5",
+      "from": "Αρχίζοντας από την αρχή, τα διηγιόταν όλα σύμφωνα με την αλήθεια",
+      "to": "Τα διηγήθηκε όλα από την αρχή, χωρίς να κρύψει την αλήθεια",
+      "note": "Remove repetition, preserve truth."
+    },
+    {
+      "ref": "1.117.1",
+      "from": "επειδή κατηγορούσε πολύ τον Άρπαγο",
+      "to": "επειδή έριχνε μεγάλη ευθύνη στον Άρπαγο",
+      "note": "μεμφόμενος: blame."
+    },
+    {
+      "ref": "1.117.2",
+      "from": "μήπως συλληφθεί και διαψευστεί",
+      "to": "για να μη συλληφθεί να ψεύδεται όταν θα τον έλεγχαν",
+      "note": "ἐλεγχόμενος ἁλίσκηται."
+    },
+    {
+      "ref": "1.117.3",
+      "from": "χωρίς να γίνω φονιάς ούτε απέναντι στην κόρη σου ούτε απέναντι σ' εσένα.»",
+      "to": "και, χωρίς να σφάλω απέναντί σου, να μη γίνω φονιάς ενός συγγενούς ούτε για την κόρη σου ούτε για σένα.",
+      "note": "Restore ἀναμάρτητος and αὐθέντης; continuous speech."
+    },
+    {
+      "ref": "1.117.5",
+      "from": "«Όταν εκείνος έκανε",
+      "to": "Όταν εκείνος έκανε",
+      "note": "Remove reopening."
+    },
+    {
+      "ref": "1.118.1",
+      "from": "φανέρωνε την αλήθεια",
+      "to": "έλεγε λοιπόν την αλήθεια",
+      "note": "ἰθὺν λόγον: straightforward account."
+    },
+    {
+      "ref": "1.118.2",
+      "from": "είχα γίνει εχθρός της κόρης μου",
+      "to": "είχα έρθει σε ρήξη με την κόρη μου",
+      "note": "διαβεβλημένος: estrangement."
+    },
+    {
+      "ref": "1.120.2",
+      "from": "Το παιδί υπάρχει και είναι ζωντανό",
+      "to": "Το παιδί ζει και έχει σωθεί",
+      "note": "ἔστι ... περίεστι: survival emphasis."
+    },
+    {
+      "ref": "1.120.2",
+      "from": "και ασκούσε έτσι την εξουσία.»",
+      "to": "και ασκούσε έτσι την εξουσία.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.120.3",
+      "from": "«Τώρα λοιπόν πού σας φαίνεται",
+      "to": "Τώρα λοιπόν πού σας φαίνεται",
+      "note": "Remove reopening."
+    },
+    {
+      "ref": "1.120.3",
+      "from": "τα σχετικά με τα όνειρα συχνά καταλήγουν σε πράγματα μικρής σημασίας",
+      "to": "όσα προαναγγέλλουν τα όνειρα συχνά καταλήγουν σε κάτι εντελώς ασήμαντο",
+      "note": "τελέως ἐς ἀσθενές."
+    },
+    {
+      "ref": "1.120.5",
+      "from": "και εμείς έχουμε μερίδιο στην εξουσία και απολαμβάνουμε μεγάλες τιμές από εσένα.»",
+      "to": "και εμείς έχουμε μερίδιο στην εξουσία και απολαμβάνουμε μεγάλες τιμές από εσένα.",
+      "note": "Speech continues."
+    },
+    {
+      "ref": "1.120.6",
+      "from": "«Έτσι λοιπόν πρέπει",
+      "to": "Έτσι λοιπόν πρέπει",
+      "note": "Remove reopening."
+    },
+    {
+      "ref": "1.120.6",
+      "from": "θα σου τον προλέγαμε ολόκληρο",
+      "to": "θα σου τον φανερώναμε ολόκληρο εκ των προτέρων",
+      "note": "προεφράζομεν: disclose in advance."
+    }
+  ],
+  "skipped": [],
+  "critical_notes": [
+    {
+      "ref": "1.110.1",
+      "note": "Κυνώ/Σπακώ is central to the etymological explanation in 1.122.3."
+    },
+    {
+      "ref": "1.115.1",
+      "note": "τιμωρῆσαι with dative παιδί refers to redress for Artembares' son."
+    },
+    {
+      "ref": "1.119",
+      "note": "Already addressed in P256, not duplicated."
+    }
+  ],
+  "final_book_review": false,
+  "canonical_integration": true
+}
