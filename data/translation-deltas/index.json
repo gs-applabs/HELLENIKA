@@ -7863,10 +7863,69 @@
       "new_el": 12,
       "words": 93,
       "pass": 283
+    },
+    {
+      "path": "data/translation-deltas/P284.json",
+      "git_blob": "3cede191f456d3fb5f36c48a3505a2372f7a4fba",
+      "work_id": "tro-ak",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "new_el": 20,
+      "words": 109,
+      "pass": 284
+    },
+    {
+      "path": "data/translation-deltas/P285.json",
+      "git_blob": "aa7be25cdab30d92c248ee9ce88ebc47a23c05a1",
+      "work_id": "rrg-cg",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "new_el": 6,
+      "words": 110,
+      "pass": 285
+    },
+    {
+      "path": "data/translation-deltas/P286.json",
+      "git_blob": "a59732f294ade3b030975758182b6bf238fdc815",
+      "work_id": "swk-aa",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 118,
+      "pass": 286
     }
   ],
   "effective_counts": {
-    "el": 46951,
+    "el": 46980,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -7875,8 +7934,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 251,
-    "remaining_target": 249
+    "completed": 280,
+    "remaining_target": 220
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -8454,6 +8513,36 @@
       "base_refs": 0,
       "delta_refs": 12,
       "completed_at_pass": 283,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "tro-ak": {
+      "title": "Κατάλογος Μύθων",
+      "language": "el",
+      "total": 20,
+      "covered": 20,
+      "base_refs": 0,
+      "delta_refs": 20,
+      "completed_at_pass": 284,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rrg-cg": {
+      "title": "Ἐκλογὴ περὶ Μηνῶν",
+      "language": "el",
+      "total": 6,
+      "covered": 6,
+      "base_refs": 0,
+      "delta_refs": 6,
+      "completed_at_pass": 285,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "swk-aa": {
+      "title": "Μελέτη γ",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 286,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
