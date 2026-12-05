@@ -1,0 +1,585 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 290,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "public_edition": "Godley, Perseus Greek TEI, Book I chapters 80–94"
+  },
+  "delta": {
+    "pass": 247,
+    "path": "data/translation-deltas/P247.json",
+    "previous_blob": "1e899b993a5ac035362168e1b507f9b62a45355f",
+    "revised_blob": "acb2569aaabe5082d1fa6da4dbcef69c0a9e863c"
+  },
+  "examined_sections": 57,
+  "reviewed_refs": [
+    {
+      "ref": "1.80.1",
+      "source_grc_sha256": "1c774037bd1efae7913a157476407b4aabd89db009613464f2e426a7ac7096a3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.80.2",
+      "source_grc_sha256": "22ca7e11f222d5b8d8d142ff73de6491bd2242c37b3c1db651550c31a436b867",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.80.3",
+      "source_grc_sha256": "1ed6f8d91279f38621d922dda7fb2efe42b8d7ec064cc951050f9521b62ed2cc",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.80.4",
+      "source_grc_sha256": "77a63b61981da5716b65eb19a57b7e0fb09e9a8b4f0661fa3d9e42b6aaff2f19",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.80.5",
+      "source_grc_sha256": "045a44acd4d7bb1d9cb1957a6b1a7022707fbef4c77ddbaaf84d8cb7ad7cff5f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.80.6",
+      "source_grc_sha256": "a831c699918b8be97837c08f9972af5c9837226f3f2c4636513fcc599f0172c9",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.81.1",
+      "source_grc_sha256": "24825a92f727e47c21e7a006c0ff5d684be31ce983ec7ab85adb935d4b5cffd0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.1",
+      "source_grc_sha256": "bfa63ed5893666650063aeaad75d37914fdca6f9cd91328c0c8f935002c5f078",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.2",
+      "source_grc_sha256": "5e6464740a46592f02b76a520627abb27bcaba20eedba545f89f2d921e87160b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.3",
+      "source_grc_sha256": "feeb31865627cbf3469e8eeda9d378e820e9ea7702e9d1f139c9a2ac704c85b1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.4",
+      "source_grc_sha256": "1e20ffeca7f53ea5bbc304f0a7853c2f6a4fe7ab58de2e025ed0f135ba70914c",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.5",
+      "source_grc_sha256": "4a2bb256001b0dc27820608622ed9a509becb43886263f934d5127f21aa2c1f7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.6",
+      "source_grc_sha256": "fa41b41fb96aa650866a2d0c266434f92bc6181223c5d0dc9adc7b0fec45ef7e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.7",
+      "source_grc_sha256": "b5a818456bed8d9add6ce9706f97650ce5afddef0aadb808ce881d2fccb03451",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.82.8",
+      "source_grc_sha256": "e72ea7c1232f441562af73e0076a3b35e31de58b78c3f30770dc1558a3b653ee",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.83.1",
+      "source_grc_sha256": "0438b42fb355aa2c712a4bf95b1c859f227794edf8cade538387840c146e3cd4",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.84.1",
+      "source_grc_sha256": "01ea6a6e0041ef8559be585e6ee5cb476d65300d2283624da8045557d63c40db",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.84.2",
+      "source_grc_sha256": "bbf99835a4fc20080ff5f37a79298b0dbb6a9d322965a646b0f52b8e7bb265a3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.84.3",
+      "source_grc_sha256": "191e28c86d6ee1acdffc63cd9215660584f5a2dd81aac851e251c826924468ab",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.84.4",
+      "source_grc_sha256": "cc835c5a3a2bbbf19b68ffe0cc621bd83e324655e7a0e3f8196c091374befb46",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.84.5",
+      "source_grc_sha256": "1e683440c2133bb602e4dd242b000f8a1b4f027b9662baf07ca4a4183d16e1dd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.85.1",
+      "source_grc_sha256": "377168c78e46fa05b281b7b631d06cdacf108cd1e7b277a8beba2bd94bf9603d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.85.2",
+      "source_grc_sha256": "d5ff3d8fc3ad3bf925bcd14770e40d7db6636179c72e7855fc272a00c2e8fd67",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.85.3",
+      "source_grc_sha256": "d73b99335f09b836002effcbf38aec36f2d323dfc252fc778cfdb1a1e505b8ec",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.85.4",
+      "source_grc_sha256": "f9fd66d5c46473097c833c5c9fb9eec097748500a585bf93f795cdd3a1e6b611",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.88.1",
+      "source_grc_sha256": "a966dd74d6a6ac94e8c1dac4c41bba11b6730f71e7a16f58f3176fbdaecd60a6",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.88.2",
+      "source_grc_sha256": "35e1163de9a3a83a0d985e499b694f2487d85b5874ca438e80f287bd5fff7d49",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.88.3",
+      "source_grc_sha256": "306285a3dbf5e5a15afc66056082d7d8d4706cb6beec5d61d5b98d759282446d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.89.1",
+      "source_grc_sha256": "b220a50a80658e0148a6340233ed72fd9779addef3856cb05afad5523f73ded5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.89.2",
+      "source_grc_sha256": "bb27625f6a36cb1da55d83916a6b1a1ec1a9fb3c2673d53779c02d93c35107a3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.89.3",
+      "source_grc_sha256": "ac4e5afd07dfee9639d4d9aa748f61359a731de2542cdbb0bcec98cf004269c0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.90.1",
+      "source_grc_sha256": "ba02b769acb98cff024fff2f67d5fc7854b78204599a9a0af469f22204b0d175",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.90.2",
+      "source_grc_sha256": "0c1b23cb132c4c427efa82cb6cc0f237eb1a030fa841668855b3efe2028d030e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.90.3",
+      "source_grc_sha256": "f909fb756ed16539e5b21e8a50f9155def7cd78edff32938f94ba8ed4f131531",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.90.4",
+      "source_grc_sha256": "df849763148e71c57fe1a0a6d8f2b717f0770bb0ae940ade437d77c29cecc5f3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.1",
+      "source_grc_sha256": "28d5f905c0d74522fe7551f4f257703009ae2edb0217f582a9fa6a57aa2ca5d7",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.2",
+      "source_grc_sha256": "f9c9b440d7f6a07e87b0aec56798e382c68eb75343e188ebd3fe6243fe1d83d2",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.3",
+      "source_grc_sha256": "d5d0064ce269c5bb3d4960bab9de59daa9b555e015f2713134c0535d74e400eb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.4",
+      "source_grc_sha256": "0c62a3e0cd2f9e7636b25c92c41655732514c7e03ea933fdd0e443019ff5c874",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.5",
+      "source_grc_sha256": "218ebd6443fce0fe2bc37656e4fe8abfb2b2d0f8d17cae69b0ed03fa3a50ed95",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.91.6",
+      "source_grc_sha256": "c0dd90e0d1a93acf12837d186a87e98137995b0be74bd3f8ae975668d785a639",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.92.1",
+      "source_grc_sha256": "18b12cb873a7ea36d8c3502a8e2170aacf97a7fd41bda16763d5a289112762ef",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.92.2",
+      "source_grc_sha256": "ba32587c1a885fa7ff301842b50b78ea7ad4a999b9f97220eaf60593c9c105ac",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.92.3",
+      "source_grc_sha256": "f47bebd651a02dd0cd826142ab37889264dc791142d51a18ffe6b56df101ea38",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.92.4",
+      "source_grc_sha256": "ac8a100828cbbd978398ef34cec9915530bf6c9709d0079382163f3eb3370f50",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.93.1",
+      "source_grc_sha256": "f9532ff2576c9d5c6b706a1e2a29d1cfe5a89779103fcae5ea27974b1625ac33",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.93.2",
+      "source_grc_sha256": "a40f24f2799c552983d6037731d57e77ed59d55d1f05558882f8f35af48050bb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.93.3",
+      "source_grc_sha256": "c2c972c0da952333b77b48ac0de8054898ddec35232ca6060d1dbf97145fc497",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.93.4",
+      "source_grc_sha256": "86d177f53e323db5058729fa5a8a8460bb89cd1d79e14956a7e25c7e2ffeb4a0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.93.5",
+      "source_grc_sha256": "66311bac05ff921e52c61bb5706c256224647fdb0368af0bfadc26c99be26ca5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.1",
+      "source_grc_sha256": "2d00b393f5c2ec05d091ee14a70fb73142977ad4d43943fd97c79f72cba1a41b",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.2",
+      "source_grc_sha256": "6ef2923f106455490cd7a2c285495a38e96270a1226996c678be8c09a4b7f574",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.3",
+      "source_grc_sha256": "1ef2d9102265d685e7bd673fbf77c1565984fd9cf5eb4f11aedda1095e9680b3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.4",
+      "source_grc_sha256": "5ed27b165ff17e1eb5d5187b53847f20c3a33581a9bbbd5de8af3acd4da49ef5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.5",
+      "source_grc_sha256": "3123cbb563472033e0a75a5da749cc48f395e3bf7a09a3289d13e9f737a6bd15",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.6",
+      "source_grc_sha256": "20b1e2f8cc804eead48a9a580197b334fe7def482630d467a7f48df858ce3da4",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.94.7",
+      "source_grc_sha256": "4c5aae106e47fc7c8745eb7d95c6175eae223a3e3083237b3e891d38a0737d7f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.80.1",
+      "from": "Όταν συναντήθηκαν στην πεδιάδα",
+      "to": "Οι δύο στρατοί συναντήθηκαν στην πεδιάδα",
+      "note": "Repair unfinished subordinate sentence across section boundary."
+    },
+    {
+      "ref": "1.80.1",
+      "from": "μεγάλη και γυμνή από βλάστηση",
+      "to": "που είναι μεγάλη και χωρίς δέντρα",
+      "note": "ψιλόν: bare/open terrain, not necessarily entirely devoid of vegetation."
+    },
+    {
+      "ref": "1.80.4",
+      "from": "δεν αντέχει ούτε να τη βλέπει ούτε να μυρίζει την οσμή της",
+      "to": "δεν αντέχει ούτε τη θέα ούτε την οσμή της",
+      "note": "Remove redundant verbs while preserving parallel clauses."
+    },
+    {
+      "ref": "1.80.5",
+      "from": "Όταν λοιπόν ήρθαν στη μάχη",
+      "to": "Όταν λοιπόν συγκρούστηκαν στη μάχη",
+      "note": "Natural rendering of συνήισαν."
+    },
+    {
+      "ref": "1.80.6",
+      "from": "Με τον καιρό, αφού έπεσαν πολλοί και από τις δύο πλευρές",
+      "to": "Ύστερα από αρκετή ώρα, αφού έπεσαν πολλοί και από τις δύο πλευρές",
+      "note": "χρόνῳ describes duration of battle, not a long historical period."
+    },
+    {
+      "ref": "1.81.1",
+      "from": "Αυτοί λοιπόν είχαν βρεθεί σε κατάσταση πολιορκίας.",
+      "to": "Έτσι λοιπόν βρέθηκαν πολιορκημένοι.",
+      "note": "Natural narrative."
+    },
+    {
+      "ref": "1.82.2",
+      "from": "τόσο στην ηπειρωτική χώρα όσο και η νήσος των Κυθήρων και τα υπόλοιπα νησιά",
+      "to": "στην ηπειρωτική χώρα, καθώς και η νήσος των Κυθήρων και τα υπόλοιπα νησιά",
+      "note": "Repair syntactic parallelism."
+    },
+    {
+      "ref": "1.82.3",
+      "from": "ήρθαν σε συνεννοήσεις",
+      "to": "ήρθαν σε διαπραγματεύσεις",
+      "note": "ἐς λόγους συνελθόντες: negotiations."
+    },
+    {
+      "ref": "1.82.6",
+      "from": "οι δε αποδεικνύοντας ότι οι άλλοι είχαν φύγει",
+      "to": "οι δε υποστηρίζοντας ότι οι αντίπαλοί τους είχαν τραπεί σε φυγή",
+      "note": "πεφευγότας is their disputed claim; avoid narrator endorsing it."
+    },
+    {
+      "ref": "1.82.7",
+      "from": "ενώ προηγουμένως ήταν υποχρεωτικό να τα αφήνουν μακριά",
+      "to": "ενώ προηγουμένως ήταν υποχρεωμένοι να τα αφήνουν μακριά",
+      "note": "Clarify subject of ἐπάναγκες κομῶντες."
+    },
+    {
+      "ref": "1.83.1",
+      "from": "Και ενώ είχαν ήδη ετοιμαστεί και τα πλοία τους ήταν έτοιμα",
+      "to": "Κι ενώ είχαν ήδη κάνει τις προετοιμασίες τους και τα πλοία ήταν έτοιμα",
+      "note": "Preserve distinction between preparations and ship readiness."
+    },
+    {
+      "ref": "1.84.2",
+      "from": "και ενώ οι άλλοι είχαν σταματήσει",
+      "to": "ενώ οι άλλοι είχαν εγκαταλείψει την προσπάθεια",
+      "note": "πεπαυμένων: cessation of effort."
+    },
+    {
+      "ref": "1.84.4",
+      "from": "Το παρατήρησε και το κράτησε στον νου του.",
+      "to": "Το αντιλήφθηκε και το συγκράτησε στον νου του.",
+      "note": "ἐφράσθη / ἐς θυμὸν ἐβάλετο: perception and retention."
+    },
+    {
+      "ref": "1.85.1",
+      "from": "Στην περασμένη λοιπόν ευημερία του",
+      "to": "Στα χρόνια λοιπόν της προηγούμενης ευημερίας του",
+      "note": "ἐν τῇ παρελθούσῃ εὐεστοῖ: temporal context."
+    },
+    {
+      "ref": "1.85.2",
+      "from": "Πολύ καλύτερα για σένα να μείνει όπως είναι, χωρίς φωνή·",
+      "to": "Πολύ καλύτερα για σένα να μην ακούσεις τη φωνή αυτή·",
+      "note": "ἀμφὶς ἔμμεναι: be apart from the wished-for utterance."
+    },
+    {
+      "ref": "1.85.3",
+      "from": "δεν έδινε σημασία και δεν τον ενδιέφερε καθόλου αν θα τον χτυπούσαν και θα πέθαινε",
+      "to": "δεν νοιαζόταν και του ήταν αδιάφορο αν θα δεχόταν το χτύπημα και θα πέθαινε",
+      "note": "Preserve indifference, singular agent implied."
+    },
+    {
+      "ref": "1.88.1",
+      "from": "τον περιέβαλλε με μεγάλη φροντίδα",
+      "to": "τον είχε υπό την ιδιαίτερη φροντίδα του",
+      "note": "ἐν πολλῇ προμηθίῃ εἶχε."
+    },
+    {
+      "ref": "1.88.3",
+      "from": "Αυτό το μεγάλο πλήθος, με τι ασχολείται εκεί με τόση προθυμία;",
+      "to": "Τι κάνει αυτό το μεγάλο πλήθος με τόση σπουδή;",
+      "note": "τί ταῦτα ... ἐργάζεται: direct question."
+    },
+    {
+      "ref": "1.88.3",
+      "from": "Τα δικά σου όμως αρπάζουν και μεταφέρουν",
+      "to": "Τα δικά σου αγαθά όμως αρπάζουν και παίρνουν μαζί τους",
+      "note": "Preserve contrast of possession."
+    },
+    {
+      "ref": "1.89.1",
+      "from": "θεωρώ δίκαιο, αν βλέπω κάτι περισσότερο, να σου το επισημαίνω.»",
+      "to": "θεωρώ δίκαιο, αν διακρίνω κάτι που σου διαφεύγει, να σου το επισημαίνω.",
+      "note": "ἐνορέω πλέον: perceive more; continuous speech."
+    },
+    {
+      "ref": "1.89.3",
+      "from": "«Τοποθέτησε άνδρες",
+      "to": "Τοποθέτησε άνδρες",
+      "note": "Remove artificial reopening of continuous speech."
+    },
+    {
+      "ref": "1.90.1",
+      "from": "να ενεργείς και να μιλάς με τρόπο έντιμο",
+      "to": "να πράττεις και να λες ωφέλιμα πράγματα",
+      "note": "χρηστά: good/useful, not solely honest."
+    },
+    {
+      "ref": "1.90.2",
+      "from": "αυτές τις αλυσίδες",
+      "to": "αυτές τις ποδοπέδες",
+      "note": "πέδας: consistent with P256 terminology."
+    },
+    {
+      "ref": "1.90.3",
+      "from": "όλο τον συλλογισμό του",
+      "to": "όλα όσα είχε κατά νου",
+      "note": "διάνοια: thinking/intention."
+    },
+    {
+      "ref": "1.90.4",
+      "from": "τις αλυσίδες",
+      "to": "τις ποδοπέδες",
+      "note": "Consistent terminology, first occurrence."
+    },
+    {
+      "ref": "1.90.4",
+      "from": "τις αλυσίδες ως τα πρώτα λάφυρα",
+      "to": "τις ποδοπέδες ως τα πρώτα λάφυρα",
+      "note": "Consistent terminology, second occurrence."
+    },
+    {
+      "ref": "1.91.1",
+      "from": "Την ορισμένη από τη μοίρα τύχη",
+      "to": "Το πεπρωμένο",
+      "note": "Avoid pleonasm for πεπρωμένην μοῖραν."
+    },
+    {
+      "ref": "1.91.1",
+      "from": "που καθόλου δεν του ανήκε.»",
+      "to": "που καθόλου δεν του ανήκε.",
+      "note": "Pythia's speech continues through 1.91.6."
+    },
+    {
+      "ref": "1.91.2",
+      "from": "να μεταστρέψει τις Μοίρες",
+      "to": "να μεταπείσει τις Μοίρες",
+      "note": "παραγαγεῖν: turn aside/persuade."
+    },
+    {
+      "ref": "1.91.3",
+      "from": "τον βοήθησε όταν επρόκειτο να καεί",
+      "to": "τον βοήθησε την ώρα που καιγόταν",
+      "note": "καιομένῳ: simultaneous present participle."
+    },
+    {
+      "ref": "1.91.4",
+      "from": "ούτε κατάλαβε όσα του είπαν ούτε ξαναρώτησε",
+      "to": "ούτε κατάλαβε τι του ειπώθηκε ούτε ξαναρώτησε",
+      "note": "τὸ ῥηθέν: singular utterance."
+    },
+    {
+      "ref": "1.91.6",
+      "from": "«Εκείνη ήταν Μήδη",
+      "to": "Εκείνη ήταν Μήδη",
+      "note": "Remove artificial reopening of oracle speech."
+    },
+    {
+      "ref": "1.91.6",
+      "from": "συζούσε με τη δική του κυρά",
+      "to": "συζούσε με τη γυναίκα που ήταν και δέσποινά του",
+      "note": "δεσποίνῃ: social hierarchy."
+    },
+    {
+      "ref": "1.92.1",
+      "from": "Υπάρχουν και άλλα αναθήματα του Κροίσου στην Ελλάδα",
+      "to": "Υπάρχουν πολλά ακόμη αναθήματα του Κροίσου στην Ελλάδα",
+      "note": "Restore πολλὰ."
+    },
+    {
+      "ref": "1.92.1",
+      "from": "Στη Θήβα των Βοιωτών",
+      "to": "Στις Θήβες της Βοιωτίας",
+      "note": "Conventional modern toponym."
+    },
+    {
+      "ref": "1.92.2",
+      "from": "απαρχές της πατρικής του περιουσίας",
+      "to": "απαρχή της πατρικής του περιουσίας",
+      "note": "ἀπαρχήν singular; retain existing editorial caution."
+    },
+    {
+      "ref": "1.93.2",
+      "from": "οι άνθρωποι της αγοράς",
+      "to": "οι έμποροι της αγοράς",
+      "note": "ἀγοραῖοι in context of occupational groups."
+    },
+    {
+      "ref": "1.93.3",
+      "from": "το έργο των κοριτσιών ήταν το μεγαλύτερο",
+      "to": "το μέρος που είχαν κατασκευάσει οι κοπέλες ήταν το μεγαλύτερο",
+      "note": "Clarify relative contribution, not total work."
+    },
+    {
+      "ref": "1.94.1",
+      "from": "έκοψαν και χρησιμοποίησαν νομίσματα από χρυσό και άργυρο",
+      "to": "έκοψαν και χρησιμοποίησαν χρυσά και αργυρά νομίσματα",
+      "note": "Natural modern terminology."
+    },
+    {
+      "ref": "1.94.3",
+      "from": "μεγάλη έλλειψη τροφίμων",
+      "to": "σοβαρή έλλειψη σιτηρών",
+      "note": "σιτοδείην: food/grain shortage; preserve agricultural context."
+    },
+    {
+      "ref": "1.94.4",
+      "from": "τη μία από τις δύο ημέρες",
+      "to": "τη μία ημέρα",
+      "note": "Alternate-day sequence without artificial qualification."
+    },
+    {
+      "ref": "1.94.6",
+      "from": "έφτασαν στους Ομβρικούς",
+      "to": "έφτασαν στη χώρα των Ομβρικών",
+      "note": "Natural geographic reference."
+    },
+    {
+      "ref": "1.94.7",
+      "from": "Αντί για Λυδοί, άλλαξαν το όνομά τους και ονομάστηκαν σύμφωνα με τον γιο του βασιλιά που τους οδήγησε εκεί· από το όνομά του ονομάστηκαν Τυρσηνοί.",
+      "to": "Άλλαξαν το όνομα Λυδοί και πήραν το όνομα του γιου του βασιλιά που τους οδήγησε εκεί· από εκείνον ονομάστηκαν Τυρσηνοί.",
+      "note": "Retain explicit etymological derivation."
+    }
+  ],
+  "critical_notes": [
+    {
+      "ref": "1.86–87",
+      "note": "Already addressed in P256; no duplicate changes."
+    },
+    {
+      "ref": "1.89–91",
+      "note": "Continuous dialogue and oracle quotation across sections."
+    },
+    {
+      "ref": "1.92.2",
+      "note": "Existing textual caution remains; final source-critical verification needed."
+    },
+    {
+      "ref": "1.93–94",
+      "note": "Claims on Lydia and Tyrrhenian origins are attributed to Herodotus and his informants."
+    }
+  ],
+  "final_book_review": false,
+  "canonical_integration": true
+}
