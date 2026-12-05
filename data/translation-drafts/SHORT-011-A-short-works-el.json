@@ -365,25 +365,25 @@
       "title": "Ἀποσπάσματα περὶ Ἠθικῶν",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-gdg-ab-source.json",
       "source_blob_sha": "0d97de7fbf5261416c59911cc785d4b9972ed685",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
           "label": "book 1",
           "grc": "Παναγεῖς γενεάν, πορνοτελῶναι, Μεγαρῆς, δεινοὶ πατρα‐[ln_1]λοῖαι.",
           "source_grc_sha256": "d01216aa95b6128a8965fa8665a733a9b3e66882ff63b9fae07b26484fcc701c",
-          "modern_greek": "Καταραμένοι στη γενιά σας, πορνοτελώνες, Μεγαρείς, φοβεροί πατροκτόνοι.",
-          "editorial_note": "Κωμική ύβρις· πορνοτελῶναι: εισπράκτορες φόρου από πορνεία ή εκμεταλλευτές.",
-          "requires_philological_review": true
+          "modern_greek": "Μιαροί από γενιάς, πορνοτελώνες, Μεγαρείς, φοβεροί πατροκτόνοι.",
+          "editorial_note": "πανᾰγής: μιαρός, καταραμένος· πορνοτελῶναι: εισπράκτορες φόρου επί πορνείας, κωμική ύβρις.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
           "label": "book 2-3.1",
           "grc": "Ὑποδέχεσθαι καὶ βατίσι καὶ τηγάνοις.[ln_1]* * * — —Ὀσφρομένην τῶν",
           "source_grc_sha256": "a3157bae23c32306f1f375c3310b4088b8ea39b93b092207aed5fdf0e458e1cb",
-          "modern_greek": "Να υποδέχεται και με σαλάχια και με τηγάνια. […] Μια γυναίκα που μυρίζεται τα",
-          "editorial_note": "βατίς: σαλάχι· διατηρείται το χάσμα.",
-          "requires_philological_review": true
+          "modern_greek": "Να υποδέχεται και με σαλάχια και με τηγάνια. […] Αυτήν που μυρίζει τα",
+          "editorial_note": "Η βατίς είναι είδος σαλαχιού. Το δεύτερο χωρίο αρχίζει μετά από εκδοτικό χάσμα.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -391,8 +391,8 @@
           "grc": "τηγάνων.",
           "source_grc_sha256": "e55a3c723cb3ce48d8c699bc8457dc17f50be739aab3f95177c5df0abf591390",
           "modern_greek": "τηγάνια.",
-          "editorial_note": "Συνέχεια του προηγουμένου.",
-          "requires_philological_review": true
+          "editorial_note": "Η γενική τῶν τηγάνων εξαρτάται από τη μετοχή ὀσφρομένην.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -400,8 +400,8 @@
           "grc": "Ἐγὼ δ’ ἀπόσιτος ὢν",
           "source_grc_sha256": "2f1615ede633677debd15964d3f8ac335b295a8e203509e634249d84613dacc3",
           "modern_greek": "Εγώ όμως, που είμαι νηστικός,",
-          "editorial_note": "ἀπόσιτος: χωρίς τροφή.",
-          "requires_philological_review": true
+          "editorial_note": "ἀπόσιτος: χωρίς τροφή, νηστικός.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -409,8 +409,8 @@
           "grc": "τοιαῦτ’ οὐκ ἀνέχομαι.",
           "source_grc_sha256": "b2c991a842cd9bad40aeb700ef691dbd809d56f438af52f8fd938cb6d3b64049",
           "modern_greek": "δεν ανέχομαι τέτοια πράγματα.",
-          "editorial_note": "Συνέχεια.",
-          "requires_philological_review": true
+          "editorial_note": "Το τοιαῦτα παραπέμπει σε μη σωζόμενα συμφραζόμενα.",
+          "requires_philological_review": false
         },
         {
           "ref": "6",
@@ -418,17 +418,17 @@
           "grc": "Ὅρκους δὲ μοιχῶν εἰς τέφραν ἐγὼ γράφω.",
           "source_grc_sha256": "239e14084d6c2183fd4fe30dc5698c43acb0acee229db1726067c27e01f14d2d",
           "modern_greek": "Τους όρκους των μοιχών εγώ τους γράφω στη στάχτη.",
-          "editorial_note": "Διατηρείται η μεταφορά της εφήμερης αξιοπιστίας.",
-          "requires_philological_review": true
+          "editorial_note": "Διατηρείται η μεταφορά της στάχτης ως επιφάνειας που σβήνει εύκολα.",
+          "requires_philological_review": false
         },
         {
           "ref": "7",
           "label": "book 2",
           "grc": "Κατάκειμαι, ὡς ὁρᾶτε, δεκάπαλαι.",
           "source_grc_sha256": "0eb497f70c08cf5f535498410f75582483cee8778fd74000751a2ddfbef076e1",
-          "modern_greek": "Είμαι ξαπλωμένος, όπως βλέπετε, εδώ και πάρα πολύ καιρό.",
-          "editorial_note": "δεκάπαλαι: εντατικός κωμικός τύπος.",
-          "requires_philological_review": true
+          "modern_greek": "Είμαι ξαπλωμένος, όπως βλέπετε, από πάρα πολύ παλιά.",
+          "editorial_note": "δεκάπαλαι: υπερβολική, κωμική έκφραση του πολύ παλιά.",
+          "requires_philological_review": false
         },
         {
           "ref": "8",
@@ -436,10 +436,11 @@
           "grc": "Τὰ καταχύσματα αὐτοῖσιν ὄξος οὐκ ἔχει.",
           "source_grc_sha256": "0db70e56998684e0ebc908097317ce7d5d5c2303591f422851868b93814949ff",
           "modern_greek": "Οι σάλτσες τους δεν έχουν ξίδι.",
-          "editorial_note": "καταχύσματα: περιχύματα, σάλτσες.",
-          "requires_philological_review": true
+          "editorial_note": "καταχύσματα: περιχύματα φαγητού, σάλτσες.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-019"
     },
     {
       "work_id": "cxa-aa",
