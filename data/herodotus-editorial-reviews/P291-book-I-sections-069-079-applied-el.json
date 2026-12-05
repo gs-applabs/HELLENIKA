@@ -1,0 +1,406 @@
+{
+  "format": "HELLENIKA Herodotus sectional editorial review v1",
+  "pass": 291,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_APPLIED_RETEST_PENDING",
+  "source": {
+    "public_edition": "Godley, Perseus Greek TEI, Book I chapters 069-079"
+  },
+  "delta": {
+    "pass": 246,
+    "path": "data/translation-deltas/P246.json",
+    "previous_blob": "7734a67c6146480d964265100ad7e3a472603ac8",
+    "revised_blob": "c211575b6783d6434536a42a0f9f03f74cbcd539"
+  },
+  "examined_sections": 45,
+  "reviewed_refs": [
+    {
+      "ref": "1.69.1",
+      "source_grc_sha256": "e7d56f8eca0324e7e78618df379d3aa18ad6fc6554effdf61e3ad1676d575452",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.69.2",
+      "source_grc_sha256": "464b261227de04182b81434ad7c844803577b2b1e42041efb5db68705906c57f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.69.3",
+      "source_grc_sha256": "af1be0b2cb677f174ba2244575f79e8ed534f77f4cacc3468164e252c9bed670",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.69.4",
+      "source_grc_sha256": "f108e8ec46be443608bc6cb1e97ef99b9b11917c159f80e36ab3011a6fc0fc67",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.70.1",
+      "source_grc_sha256": "f57736174ca3a4c0d4435b21822115f5f6065d4eb289b074d2a03c7a104840f0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.70.2",
+      "source_grc_sha256": "27f6d0c9b3842d693dffada3234d40f713fc14e0f0fe2fc4ec32907d604d8c6d",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.70.3",
+      "source_grc_sha256": "b8bfc883abd4cec6c50747efa74e2dadcf8acbf1825a93e9e710114ef511f32e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.71.1",
+      "source_grc_sha256": "9f8ff3e206df5718519d30783fb0bc9b0c82417eb8445e964d473fde0508d0a5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.71.2",
+      "source_grc_sha256": "93eeaea27b0990f8073d30cdbe5bd41aadde401957abd6553b87925365fb7e87",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.71.3",
+      "source_grc_sha256": "33b2799b126aedf2b3fbde1c2335ee61e3c245b436c20f4fdfcc0e6de3f07ffd",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.71.4",
+      "source_grc_sha256": "a89074cc798734c8af6b8f3487adef27b1614c3f10fe9d5d6c28634b6552c2d6",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.72.1",
+      "source_grc_sha256": "0f74f46e6dad86987d73ee8b6c0bfe3d1fe8c28ae2ccbee5d1ddb1dd8e936d5a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.72.2",
+      "source_grc_sha256": "b846695a3ba7cb0eb561cadcb62a87cba772ef65280e607249a8867a2231d5b0",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.72.3",
+      "source_grc_sha256": "fbec3ff27c3cc7a594784decab46657549168fd94c6a108e9407f0d2e6c1c590",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.1",
+      "source_grc_sha256": "fea75c888b366e9641b660e31745cf1acce5c938e7306100c8f798391525afac",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.2",
+      "source_grc_sha256": "02b0aff0e71bfed8382e0deb9aa3bb2911a36a1019d4dc99f68791f388f235a1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.3",
+      "source_grc_sha256": "db05ba5b6c601fed57ae2e299815351fa75fce13cd5412e237971aeae541da97",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.4",
+      "source_grc_sha256": "7ee0083a78cd4fc09fcaf539b6339d9a299f26c7dd5c101d2ca161f8dec611e1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.5",
+      "source_grc_sha256": "5772cb7c0320dd20e3f029ac4500b68ec1371ed62770f1c9acee0397ba4a1cb3",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.73.6",
+      "source_grc_sha256": "3c648737b1c3060f0c6700247bfb22acd082840307fd9561e1de0e61fe8036cb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.74.1",
+      "source_grc_sha256": "91716976062c7586776c36306a9c6a3ffd37f37fe2302ee0724f498ead1e3d3f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.74.2",
+      "source_grc_sha256": "949b574cccea5b09f9c88e78395613bfdaf41646008caa10c5eb669571eb9f00",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.74.3",
+      "source_grc_sha256": "33c91c57b1cc490963bcce9738040a589f96fadd2b7ed83c1a48fab6145828d8",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.74.4",
+      "source_grc_sha256": "5cf104c4b85a2e1cac1b6a0d9d81d58f632c91775001aa91788b896702776d3f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.74.5",
+      "source_grc_sha256": "7c03621908b5285aa17dd0f9f811952c02b491728f10249e1075751575dce4a5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.1",
+      "source_grc_sha256": "1ecef45c17a698b5fb17c736144f84fa28a3c6f18ef5299323d7d4e6cab2731f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.2",
+      "source_grc_sha256": "439ec3b1d8c379307b27878f68b67c9ce190c035b0b862a5168dc0c6adfa157a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.3",
+      "source_grc_sha256": "5262629e14c54cef0ecb13d332e0b10395ec2bfa3cdcfe7be2c1568618f34e54",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.4",
+      "source_grc_sha256": "37f308b54ed571fbb635438acfdef4633bbefffc204b245e3f657aa15947063e",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.5",
+      "source_grc_sha256": "90b55fab478bb1910bbc25680fc9c8005acea2bbed1fe794c9ea40bc3a220960",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.75.6",
+      "source_grc_sha256": "0ab364708ca5fe03e7e6e70e53592e0686bd7fd288fdc755b26b444475dffaa5",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.76.1",
+      "source_grc_sha256": "c72ea35725c2345d87de3b3971965914705a3c593b0d639af5c35d330a336a61",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.76.2",
+      "source_grc_sha256": "4ecc2dcca5d7d062acfe4236469b6656d9d976e0c07df1ca18ec6f3d18afbf88",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.76.3",
+      "source_grc_sha256": "e9968ffc85cc98193af420dd7565709ca4428c616153a38cd23f70caa92bb0c4",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.76.4",
+      "source_grc_sha256": "def66f8d81ecb64c7fcf1134ecce09c3f7634d1d7f42894f0a127cfe8f3f1afb",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.77.1",
+      "source_grc_sha256": "e6c52c5be6309e032c409b92fb9d872bd5bd3e038e81fc1a4426879a563ced3a",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.77.2",
+      "source_grc_sha256": "fd0bca16ec692bf941f2919b8b9ca4114471ebfb7a80dd8eb6a96507eea39f85",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.77.3",
+      "source_grc_sha256": "b1cb1b0f28e3a4ab1fc3e1198f6ada09a4934bb7edda9a9ea6d2bc53c4f05142",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.77.4",
+      "source_grc_sha256": "1e4ccfcd6566b358c9db5f4324fae09a9f27a397ddcbb9c101ce6c500cc04057",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.78.1",
+      "source_grc_sha256": "cfca026fa6e1e739ff6054eab6d245f34a3030b23542899f0391b84dc038f9a2",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.78.2",
+      "source_grc_sha256": "4011a0c1e3208b3019908200143aa63a4c520a8391ee50d85a8bde97ceaa3e1f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.78.3",
+      "source_grc_sha256": "de8814c10638d7649b057972d41398d152f86cd5f054c1d2df8a95c22e27ae63",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.79.1",
+      "source_grc_sha256": "40804cb81ccb3db486012c02e1ac138d5416c513fdba7cd7180e185529a4bcb1",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.79.2",
+      "source_grc_sha256": "120ccc41ce829efe6381c2d38694e0bd39589e18c808636db469637d62f74de6",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    },
+    {
+      "ref": "1.79.3",
+      "source_grc_sha256": "b6460aa14ecec16c20ee2ee52b848f7c6e718f86abe6da46730c965d25a3ba0f",
+      "scope": "PUBLIC_EDITION_SEMANTIC_RECHECK"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.69.1",
+      "from": "που έφερναν δώρα και θα ζητούσαν συμμαχία",
+      "to": "για να προσφέρουν δώρα και να ζητήσουν συμμαχία",
+      "note": "Purpose of both participles."
+    },
+    {
+      "ref": "1.69.3",
+      "from": "συνήψαν ένορκες συμφωνίες επίσημης ξενίας και συμμαχίας",
+      "to": "έδωσαν αμοιβαίους όρκους ξενίας και συμμαχίας",
+      "note": "Ritual guest-friendship."
+    },
+    {
+      "ref": "1.69.3",
+      "from": "γιατί δεσμεύονταν ήδη από ορισμένες προηγούμενες ευεργεσίες του Κροίσου",
+      "to": "γιατί είχαν ήδη δεχθεί ορισμένες ευεργεσίες από τον Κροίσο",
+      "note": "Prior benefits."
+    },
+    {
+      "ref": "1.70.1",
+      "from": "γεμάτο εξωτερικά με μικρές παραστάσεις μορφών γύρω από το χείλος",
+      "to": "διακοσμημένο εξωτερικά με μικρές μορφές γύρω από το χείλος",
+      "note": "ζῴδια: decorative figures."
+    },
+    {
+      "ref": "1.70.2",
+      "from": "για δύο διαφορετικούς λόγους που αναφέρονται στις ακόλουθες διηγήσεις",
+      "to": "και γι' αυτό αναφέρονται δύο διαφορετικές εκδοχές",
+      "note": "Competing accounts."
+    },
+    {
+      "ref": "1.71.1",
+      "from": "να καταλύσει την εξουσία του Κύρου και τη δύναμη των Περσών",
+      "to": "να ανατρέψει τον Κύρο και να καταλύσει τη δύναμη των Περσών",
+      "note": "Direct object."
+    },
+    {
+      "ref": "1.71.2",
+      "from": "κατοικούν σε τραχιά χώρα.»",
+      "to": "κατοικούν σε τραχιά χώρα.",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.71.3",
+      "from": "θα προσκολληθούν σ' αυτά και δεν θα μπορούν πια να απομακρυνθούν",
+      "to": "θα προσκολληθούν σ' αυτά και δεν θα μπορούμε να τους απομακρύνουμε",
+      "note": "ἀπωστοί: not to be driven away."
+    },
+    {
+      "ref": "1.71.4",
+      "from": "«Εγώ λοιπόν ευγνωμονώ",
+      "to": "Εγώ λοιπόν ευγνωμονώ",
+      "note": "Continuous speech."
+    },
+    {
+      "ref": "1.72.2",
+      "from": "από τα βουνά της Αρμενίας μέσα από την Κιλικία",
+      "to": "από το αρμενικό όρος μέσα από τη χώρα των Κιλίκων",
+      "note": "Singular mountain."
+    },
+    {
+      "ref": "1.72.3",
+      "from": "την κάτω Ασία",
+      "to": "την Κάτω Ασία",
+      "note": "Geographical term."
+    },
+    {
+      "ref": "1.72.3",
+      "from": "για έναν άνδρα που ταξιδεύει χωρίς βάρη",
+      "to": "για έναν ταξιδιώτη με ελαφρύ εξοπλισμό",
+      "note": "εὐζώνῳ."
+    },
+    {
+      "ref": "1.73.1",
+      "from": "ήθελε να τιμωρήσει τον Κύρο για χάρη του Αστυάγη",
+      "to": "ήθελε να εκδικηθεί τον Κύρο για όσα είχε κάνει στον Αστυάγη",
+      "note": "τίσασθαι ὑπέρ."
+    },
+    {
+      "ref": "1.73.3",
+      "from": "τους εμπιστεύθηκε παιδιά για να μάθουν τη γλώσσα και την τέχνη της τοξοβολίας",
+      "to": "τους εμπιστεύθηκε παιδιά για να διδαχθούν τη γλώσσα τους και την τέχνη της τοξοβολίας",
+      "note": "Clarify pupils."
+    },
+    {
+      "ref": "1.74.4",
+      "from": "Αυτοί φρόντισαν να γίνει η ένορκη συμφωνία τους και συνήψαν και δεσμό γάμου",
+      "to": "Αυτοί φρόντισαν να επισφραγιστεί η συμφωνία με όρκους και κανόνισαν επίσης έναν γάμο που θα συνέδεε τους δύο οίκους",
+      "note": "Dynastic marriage."
+    },
+    {
+      "ref": "1.75.1",
+      "from": "για έναν λόγο που θα εξηγήσω στην ακόλουθη αφήγηση",
+      "to": "για έναν λόγο που θα εξηγήσω παρακάτω",
+      "note": "Later narrative."
+    },
+    {
+      "ref": "1.75.5",
+      "from": "Αρχίζοντας από σημείο ψηλότερα από το στρατόπεδο",
+      "to": "Αρχίζοντας από σημείο ανάντη του στρατοπέδου",
+      "note": "River context."
+    },
+    {
+      "ref": "1.76.1",
+      "from": "καταστρέφοντας τους αγρούς των Σύρων",
+      "to": "ρημάζοντας τους κλήρους γης των Σύρων",
+      "note": "κλήρους."
+    },
+    {
+      "ref": "1.76.3",
+      "from": "δοκίμαζαν με όλη τους τη δύναμη ο ένας τον άλλο",
+      "to": "δοκίμαζαν ο ένας τη δύναμη του άλλου",
+      "note": "ἐπειρῶντο ἀλλήλων."
+    },
+    {
+      "ref": "1.77.1",
+      "from": "Είχε στον νου του να καλέσει τους Αιγυπτίους σύμφωνα με την ένορκη συμφωνία τους,",
+      "to": "Σκόπευε να καλέσει τους Αιγυπτίους σύμφωνα με την ένορκη συμφωνία τους",
+      "note": "Repair clause linking."
+    },
+    {
+      "ref": "1.77.2",
+      "from": "Γιατί είχε συνάψει συμμαχία με τον Άμαση, τον βασιλιά της Αιγύπτου, πριν ακόμη συνάψει με τους Λακεδαιμονίους, και να μετακαλέσει και τους Βαβυλωνίους —γιατί και μ' αυτούς είχε συνάψει συμμαχία, και εκείνη την εποχή κυβερνούσε τους Βαβυλωνίους ο Λαβύνητος—,",
+      "to": "(γιατί είχε συνάψει συμμαχία με τον Άμαση, τον βασιλιά της Αιγύπτου, πριν ακόμη συμμαχήσει με τους Λακεδαιμονίους), και να καλέσει επίσης τους Βαβυλωνίους (γιατί και μ' αυτούς είχε συνάψει συμμαχία, και τότε βασίλευε στους Βαβυλωνίους ο Λαβύνητος).",
+      "note": "Restore continuous syntax."
+    },
+    {
+      "ref": "1.77.3",
+      "from": "Αφού συγκέντρωνε αυτούς και συνέλεγε τον δικό του στρατό",
+      "to": "Αφού συγκέντρωνε τους συμμάχους και τον δικό του στρατό",
+      "note": "Clarify antecedent."
+    },
+    {
+      "ref": "1.77.4",
+      "from": "μέσα στον πέμπτο μήνα",
+      "to": "τον πέμπτο μήνα",
+      "note": "Consistent 1.81.1."
+    },
+    {
+      "ref": "1.78.1",
+      "from": "πήγαιναν κοντά τους και τα καταβρόχθιζαν",
+      "to": "πήγαιναν στα φίδια και τα καταβρόχθιζαν",
+      "note": "Clarify antecedent."
+    },
+    {
+      "ref": "1.78.2",
+      "from": "Αμέσως έστειλε θεοπρόπους στους ερμηνευτές των σημείων της Τελμησσού.",
+      "to": "Αμέσως έστειλε απεσταλμένους στους ερμηνευτές των οιωνών στην Τελμησσό.",
+      "note": "Technical terminology."
+    },
+    {
+      "ref": "1.79.2",
+      "from": "έφτασε ο ίδιος ως αγγελιαφόρος της άφιξής του στον Κροίσο",
+      "to": "έφτασε στον Κροίσο προτού προλάβει να φτάσει η είδηση της έλευσής του",
+      "note": "Irony of αὐτὸς ἄγγελος."
+    }
+  ],
+  "skipped": [],
+  "final_book_review": false,
+  "canonical_integration": true
+}

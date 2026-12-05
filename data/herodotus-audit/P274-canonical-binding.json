@@ -15,10 +15,11 @@
   "delta": {
     "pass": 246,
     "path": "data/translation-deltas/P246.json",
-    "blob": "7734a67c6146480d964265100ad7e3a472603ac8"
+    "blob": "c211575b6783d6434536a42a0f9f03f74cbcd539",
+    "original_blob": "7734a67c6146480d964265100ad7e3a472603ac8"
   },
   "added": 45,
-  "words": 2049,
+  "words": 2046,
   "next_ref": "1.80.1",
   "status": "DELTA_INDEXED_MATERIALIZER_RETEST_PENDING",
   "program": {
@@ -29,5 +30,11 @@
     "target": 1085,
     "remaining_to_minimum": 608,
     "remaining_to_target": 825
+  },
+  "editorial_revision": {
+    "pass": 291,
+    "review": "data/herodotus-editorial-reviews/P291-book-I-sections-069-079-applied-el.json",
+    "changes": 26,
+    "affected_sections": 24
   }
 }
