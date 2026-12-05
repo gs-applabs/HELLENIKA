@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 275,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hps-ah",
+  "edition_file": "editions/eulogikon-hps-ah.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "4e38c5c555501b7a51420dd7c6fcac101a4e4c42",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "8c10e767b078c1a84802d2f7bf53bcfe35898789fe95c767e20ce86e0fe6c267",
+      "grc_characters": 82,
+      "modern_greek": "Ω, τρισάθλιοι! Τι περισσότερο έχουν από τους άλλους; Τι αξιολύπητη ζωή περνούν όσοι τα φρούρια",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "f032b278ccb8949ff1588cc6410a1241a6294a5f8632de0757de33fb8817a7d1",
+      "grc_characters": 106,
+      "modern_greek": "φρουρούν, όσοι κατέχουν τις ακροπόλεις! Αν τόσο εύκολα υποψιάζονται πως όλοι, κρατώντας στιλέτο, τους",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "3efae59a60fd0b315f59eba75d3f925781c97a61f5af90d2161372898b0914ed",
+      "grc_characters": 31,
+      "modern_greek": "πλησιάζουν, τι τίμημα πληρώνουν!",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 2",
+      "source_grc_sha256": "b72e5857eb4d9c105405aec657e0791a0fa1d7a71052f9ad72049eacd89de770",
+      "grc_characters": 20,
+      "modern_greek": "Ελληνίδα, όχι Ιβηρίδα.",
+      "requires_philological_review": true
+    }
+  ]
+}

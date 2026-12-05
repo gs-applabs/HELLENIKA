@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 272,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "kfu-ah",
+  "edition_file": "editions/eulogikon-kfu-ah.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1b11d7b93cb7d3c0915ea906248eee3aead7bd70",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "9e323725a53e8077a2ec9f1c036617c91302722b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 344.1",
+      "source_grc_sha256": "7cfb7acb2a508db68ca0fe77b97034f8c79ad15ed059fa44a90f810193697b1f",
+      "grc_characters": 32,
+      "modern_greek": "Από το έργο του Υψικράτη Κωμωδούμενοι, τα βιβλία 6 και 7,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 344.2",
+      "source_grc_sha256": "b65b5284ed02156727d0bcedf4c30bbedb4ed66225e0edd51e4691ef5aeac0de",
+      "grc_characters": 51,
+      "modern_greek": "αφού τα ετοιμάσεις, στείλ’ τα μου. Γιατί ο Αρποκρατίων λέει ότι",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 344.3",
+      "source_grc_sha256": "a2549cfe7bbe758e5809b854e2d0782a5567a827ff2a881ec1d5a9c26486ec2a",
+      "grc_characters": 70,
+      "modern_greek": "βρίσκονται στα βιβλία του Πωλίωνα· είναι πιθανό να τα είχαν και άλλοι.",
+      "requires_philological_review": true
+    }
+  ]
+}

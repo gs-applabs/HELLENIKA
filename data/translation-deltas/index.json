@@ -7679,10 +7679,102 @@
       "new_el": 11,
       "words": 101,
       "pass": 271
+    },
+    {
+      "path": "data/translation-deltas/P272.json",
+      "git_blob": "f81778a92d977a00c43d99b9ae0fdc955d6af81d",
+      "work_id": "kfu-ah",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 34,
+      "pass": 272
+    },
+    {
+      "path": "data/translation-deltas/P273.json",
+      "git_blob": "bd190b86cb268ac186c1dba76697cab2d571363d",
+      "work_id": "fqy-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 38,
+      "pass": 273
+    },
+    {
+      "path": "data/translation-deltas/P274.json",
+      "git_blob": "6a754992825a5d9387cfc12783ca67c48deda3b8",
+      "work_id": "fqy-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 38,
+      "pass": 274
+    },
+    {
+      "path": "data/translation-deltas/P275.json",
+      "git_blob": "213ff37cf91022ba5f0cea18bc01e4046deaa692",
+      "work_id": "hps-ah",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 36,
+      "pass": 275
+    },
+    {
+      "path": "data/translation-deltas/P276.json",
+      "git_blob": "a59a27c7e78a8f02da588938dd79d2cd4198d0e1",
+      "work_id": "aqo-ai",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 106,
+      "pass": 276
+    },
+    {
+      "path": "data/translation-deltas/P277.json",
+      "git_blob": "d6818b8c61eae7f894660eacdd9518be61c9d490",
+      "work_id": "qsg-ae",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 100,
+      "pass": 277
+    },
+    {
+      "path": "data/translation-deltas/P278.json",
+      "git_blob": "8e4f4e6cf516a2c62417b641735d254ec58bc983",
+      "work_id": "rhq-af",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 116,
+      "pass": 278
     }
   ],
   "effective_counts": {
-    "el": 46887,
+    "el": 46909,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -7691,8 +7783,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 187,
-    "remaining_target": 313
+    "completed": 209,
+    "remaining_target": 291
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -8150,6 +8242,76 @@
       "base_refs": 0,
       "delta_refs": 11,
       "completed_at_pass": 271,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "kfu-ah": {
+      "title": "Κωμῳδούμενοι",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 272,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "fqy-aa": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 273,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "fqy-ab": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 274,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hps-ah": {
+      "title": "Ἀποσπάσματα τῆς Ἀσπίδος",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 275,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "aqo-ai": {
+      "title": "Μῦθος Νικηφόρου",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 276,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qsg-ae": {
+      "title": "Ἀπόσπασμα περὶ Ἀναστάσεως καὶ Ἀφθαρσίας",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 277,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rhq-af": {
+      "title": "Ἱστορίαι Ῥωμαϊκαί",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 278,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
