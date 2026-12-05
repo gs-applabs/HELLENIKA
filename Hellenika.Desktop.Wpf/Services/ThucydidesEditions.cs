@@ -67,7 +67,13 @@ internal static class ThucydidesEditions
             ["ffk-bg"]="ffk-bg",
             ["ffk-bk"]="ffk-bk",
             ["ffk-bn"]="ffk-bn",
-            ["ffk-al"]="ffk-al"
+            ["ffk-al"]="ffk-al",
+            ["ffk-ay"]="ffk-ay",
+            ["ffk-bo"]="ffk-bo",
+            ["ffk-ao"]="ffk-ao",
+            ["ffk-ba"]="ffk-ba",
+            ["ffk-an"]="ffk-an",
+            ["ffk-aq"]="ffk-aq"
         }.ToDictionary(pair=>pair.Key,pair=>new Lazy<(BitmapImage,BitmapImage)>(()=>
         {
             string stem=pair.Value;
