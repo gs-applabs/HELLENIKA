@@ -15,10 +15,11 @@
   "delta": {
     "pass": 251,
     "path": "data/translation-deltas/P251.json",
-    "blob": "741b2588fe28f442fc4f2f53054ff319c13f6d05"
+    "blob": "65b915ecec1bbfc1a3b01fba799dbcbcab4bd1d3",
+    "original_blob": "741b2588fe28f442fc4f2f53054ff319c13f6d05"
   },
   "added": 46,
-  "words": 2467,
+  "words": 2461,
   "next_ref": "1.158.1",
   "earliest_unindexed_ref": "1.86.1",
   "deferred_refs": [
@@ -67,5 +68,11 @@
     "target": 1085,
     "remaining_to_minimum": 382,
     "remaining_to_target": 599
+  },
+  "editorial_revision": {
+    "pass": 288,
+    "review": "data/herodotus-editorial-reviews/P288-book-I-sections-141-157-applied-el.json",
+    "changes": 36,
+    "affected_sections": 31
   }
 }
