@@ -8124,10 +8124,97 @@
       "new_el": 27,
       "words": 1501,
       "pass": 299
+    },
+    {
+      "path": "data/translation-deltas/P300.json",
+      "git_blob": "bac5aee1d0a63d34af33da943bf74e0ad0175f50",
+      "work_id": "jbu-ab",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 53,
+      "pass": 300
+    },
+    {
+      "path": "data/translation-deltas/P301.json",
+      "git_blob": "b193ae9e761325da5a8d302e1208988275d66968",
+      "work_id": "rrg-bl",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 81,
+      "pass": 301
+    },
+    {
+      "path": "data/translation-deltas/P302.json",
+      "git_blob": "82dcb54b31c5b3a4a2f30649f968584d00fbc90c",
+      "work_id": "agy-aa",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 100,
+      "pass": 302
+    },
+    {
+      "path": "data/translation-deltas/P303.json",
+      "git_blob": "632a18528b2978e70be0d30fbc9c7b853e729827",
+      "work_id": "qnq-aw",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 117,
+      "pass": 303
+    },
+    {
+      "path": "data/translation-deltas/P304.json",
+      "git_blob": "30f00d3c7d982c8e423f36af9743fbabcb9f169a",
+      "work_id": "klo-ak",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 129,
+      "pass": 304
+    },
+    {
+      "path": "data/translation-deltas/P305.json",
+      "git_blob": "aaa8f4709f24015abd35a150628389794d6ceaab",
+      "work_id": "rhq-aq",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 146,
+      "pass": 305
+    },
+    {
+      "path": "data/translation-deltas/P306.json",
+      "git_blob": "4350ca98c11b36630d91cec7465b4135c04ea020",
+      "work_id": "rrg-ca",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 118,
+      "pass": 306
     }
   ],
   "effective_counts": {
-    "el": 47052,
+    "el": 47069,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -8136,8 +8223,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 352,
-    "remaining_target": 148
+    "completed": 369,
+    "remaining_target": 131
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -8865,6 +8952,76 @@
       "base_refs": 0,
       "delta_refs": 1,
       "completed_at_pass": 298,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "jbu-ab": {
+      "title": "Ἀποσπάσματα περὶ τῆς Ὀλυμπικῆς Χώρας",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 300,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rrg-bl": {
+      "title": "Συμπέρασμα τῆς ποιήσεως",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 301,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "agy-aa": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 302,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qnq-aw": {
+      "title": "Μονόβιβλον περὶ τοῦ ἦν",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 303,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "klo-ak": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 304,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rhq-aq": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 305,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rrg-ca": {
+      "title": "Ὀνόματα τῶν χρυσοποιητῶν",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 306,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
