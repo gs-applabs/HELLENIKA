@@ -1,0 +1,57 @@
+{
+  "format": "HELLENIKA critical apparatus review v1",
+  "pass": 295,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "CRITICAL_MARKERS_REVIEWED_NOT_FINAL_BOOK_CERTIFICATION",
+  "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "previous_revision": {
+    "pass": 290,
+    "previous_blob": "1e899b993a5ac035362168e1b507f9b62a45355f",
+    "review_path": "data/herodotus-editorial-reviews/P290-book-I-sections-080-094-applied-el.json",
+    "changes": 43,
+    "affected_refs": 37,
+    "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+  },
+  "notes": [
+    {
+      "ref": "1.92.2",
+      "type": "gap",
+      "source": "<gap reason=\"ellipsis\"/>",
+      "decision": "Ακριβής σήμανση […] αντί γενικής εκδοτικής επιφύλαξης."
+    },
+    {
+      "ref": "1.148.2",
+      "type": "deletion",
+      "decision": "Διατηρείται η μετάφραση ολόκληρου του διαγραμμένου χωρίου σε αγκύλες."
+    },
+    {
+      "ref": "1.167.1",
+      "type": "deletion",
+      "decision": "Διατηρείται η σήμανση της φράσης διέλαχον, τῶν δὲ Τυρσηνῶν οἱ Ἀγυλλαῖοι."
+    },
+    {
+      "ref": "1.180.4",
+      "type": "gap_and_deletion",
+      "decision": "Διατηρούνται χωριστά το […] και οι αγκύλες για καὶ αὐταὶ."
+    },
+    {
+      "ref": "1.193.2",
+      "type": "gap",
+      "decision": "Διατηρείται το […] στο τέλος του χωρίου."
+    },
+    {
+      "ref": "1.196.5",
+      "type": "deletion",
+      "decision": "Διατηρούνται οι αγκύλες για ἵνα μὴ ἀδικοῖεν αὐτὰς μηδʼ εἰς ἑτέραν πόλιν ἄγωνται."
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.92.2",
+      "from": "[εκδοτική επιφύλαξη]",
+      "to": "[…]"
+    }
+  ]
+}
