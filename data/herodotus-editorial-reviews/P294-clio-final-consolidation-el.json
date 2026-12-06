@@ -1,0 +1,74 @@
+{
+  "format": "HELLENIKA Herodotus consolidation review v1",
+  "pass": 294,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_CONSOLIDATION_APPLIED_CERTIFICATION_PENDING",
+  "base_commit": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "coverage": {
+    "canonical_sections": 711,
+    "unique_indexed_sections": 711,
+    "documented_review_coverage": 711,
+    "review_coverage_verified_in_pass": 293
+  },
+  "changes": [
+    {
+      "pass": 243,
+      "path": "data/translation-deltas/P243.json",
+      "previous_blob": "56d8d5be56ae9f6662819f2434d49c77fdedccc6",
+      "revised_blob": "6155e693404cd282d409c2a3a8369f3ce4e49be5",
+      "changes": [
+        {
+          "ref": "1.32.9",
+          "from": "και στο τέλος πεθάνει με ευτυχισμένο τέλος",
+          "to": "και έπειτα τελειώσει ευτυχισμένα τη ζωή του",
+          "note": "Remove tautology, retain εὐχαρίστως."
+        }
+      ]
+    },
+    {
+      "pass": 246,
+      "path": "data/translation-deltas/P246.json",
+      "previous_blob": "c211575b6783d6434536a42a0f9f03f74cbcd539",
+      "revised_blob": "f7ce2a96e44b1e252bc70a8658140116150b5a76",
+      "changes": [
+        {
+          "ref": "1.76.3",
+          "from": "δοκίμαζαν ο ένας τη δύναμη του άλλου",
+          "to": "δοκίμαζαν ο ένας τη δύναμη του άλλου με όλες τους τις δυνάμεις",
+          "note": "Restore κατὰ τὸ ἰσχυρόν omitted in P291."
+        }
+      ]
+    },
+    {
+      "pass": 254,
+      "path": "data/translation-deltas/P254.json",
+      "previous_blob": "72c06cad1e60214046fe89144597b6d34545c70d",
+      "revised_blob": "3df17b5c607b96f7f3432427e314c770fd963400",
+      "changes": [
+        {
+          "ref": "1.191.2",
+          "from": "Παρέταξε τον στρατό του στο σημείο",
+          "to": "Παρέταξε ολόκληρο τον στρατό του στο σημείο",
+          "note": "Restore ἅπασαν."
+        },
+        {
+          "ref": "1.192.2",
+          "from": "αντιστοιχεί στο ένα τρίτο της δύναμης της Ασίας",
+          "to": "ισοδυναμεί σε δύναμη με το ένα τρίτο της υπόλοιπης Ασίας",
+          "note": "τῆς ἄλλης Ἀσίης; retain other/rest."
+        },
+        {
+          "ref": "1.199.3",
+          "from": "ένα ασημένιο νόμισμα στην ποδιά",
+          "to": "χρήματα στην ποδιά",
+          "note": "ἀργύριον does not explicitly identify a single coin."
+        }
+      ]
+    }
+  ],
+  "change_count": 5,
+  "final_book_review": false,
+  "canonical_integration": true
+}
