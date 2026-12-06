@@ -1,0 +1,68 @@
+{
+  "format": "HELLENIKA Herodotus binding register v1",
+  "pass": 296,
+  "work_id": "elu-aa",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "canonical_total": 4338,
+  "book_I_total": 711,
+  "book_I_indexed": 711,
+  "book_II_indexed": 72,
+  "work_indexed": 783,
+  "remaining_work": 3555,
+  "source_proof_run": 47609681152,
+  "source_proof_job": 145956256915,
+  "source_proof_artifact": 15971165076,
+  "delta": {
+    "pass": 307,
+    "path": "data/translation-deltas/P307.json",
+    "blob": "2dd1df0a376d52ba1041c93e8c17ca2fbb673857"
+  },
+  "added": 45,
+  "words": 2431,
+  "next_ref": "2.26.1",
+  "earliest_unindexed_ref": "2.26.1",
+  "exact_public_source_matches": 45,
+  "whitespace_only_matches": 0,
+  "changes": [
+    {
+      "ref": "2.11.3",
+      "from": "Τα ενδότερα άκρα τους σχεδόν συναντιούνταν και μόνο μικρή έκταση γης τα χώριζε.",
+      "to": "Τα ενδότερα άκρα τους σχεδόν συναντιούνταν, με μικρή μόνο απόκλιση το ένα από το άλλο μέσα στη χώρα.",
+      "note": "παραλλάσσοντας: passing slightly beyond each other; avoid asserting land barrier alone"
+    },
+    {
+      "ref": "2.15.3",
+      "from": "οι Θήβες, των οποίων η περίμετρος",
+      "to": "οι Θήβες· η περίμετρος αυτής της περιοχής",
+      "note": "τῆς refers to Egypt as the Theban region"
+    },
+    {
+      "ref": "2.21.1",
+      "from": "λιγότερο επιστημονικά θεμελιωμένη",
+      "to": "ακόμη λιγότερο στηριγμένη στη γνώση",
+      "note": "avoid anachronistic scientific terminology"
+    },
+    {
+      "ref": "2.23.1",
+      "from": "δεν επιδέχεται έλεγχο",
+      "to": "δεν μπορεί να ελεγχθεί ως προς την αλήθεια του ισχυρισμού του",
+      "note": "ἔλεγχον: verification"
+    },
+    {
+      "ref": "2.25.4",
+      "from": "οι άλλοι ποταμοί ρέουν μεγάλοι",
+      "to": "οι άλλοι ποταμοί ρέουν με άφθονο νερό",
+      "note": "idiomatic Greek"
+    }
+  ],
+  "status": "BOOK_II_DRAFT_INDEXED_FINAL_PHILOLOGICAL_REVIEW_AND_RETEST_PENDING",
+  "program": {
+    "session": 25,
+    "total_sessions": 50,
+    "baseline": 126,
+    "minimum": 868,
+    "target": 1085,
+    "remaining_to_minimum": 85,
+    "remaining_to_target": 302
+  }
+}
