@@ -1,0 +1,73 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 288,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "dac-ac",
+  "edition_file": "editions/eulogikon-dac-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "ca70b6336a373c73a60ec0e008e6a4188f79a7d1",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "87a50653dc9883b1b360553ece4e965b615f60fdb6c8268ccf639f94004b4d56",
+      "grc_characters": 32,
+      "modern_greek": "Εσύ πρέπει να σωπαίνεις και να μη βγάζεις άχνα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 2",
+      "source_grc_sha256": "c116fdc3457ad5ca140de91ef6c0cf9268c6f7914d7c95d1df5111c917e816df",
+      "grc_characters": 99,
+      "modern_greek": "Και μάλιστα στις ερωτικές διασκεδάσεις· γιατί κι αυτό είναι ευχάριστο να το κάνεις, αλλά δεν είναι πρέπον να το λες.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 3.1",
+      "source_grc_sha256": "ad563aa29bbf6bb50691e61e8a898d10995ca4b72f0e1ea2fca2fa5b3938a7b8",
+      "grc_characters": 18,
+      "modern_greek": "Να μιμείσαι με ανδρικό τρόπο",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 3.2",
+      "source_grc_sha256": "322cd4e697d8cbf06a60200bef238ef9e190dc3fef634d5f7026f3611b29317a",
+      "grc_characters": 6,
+      "modern_greek": "τη φωνή.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 4",
+      "source_grc_sha256": "85732b59ec388a0d25ac8277ba4f882c07967fb66a9dfd66c043d02a96edf174",
+      "grc_characters": 7,
+      "modern_greek": "Θα σηκωθώ.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 5",
+      "source_grc_sha256": "969212f4575479f88e889874b17471fed6618888e027cd1d3e919c1d7f80def2",
+      "grc_characters": 18,
+      "modern_greek": "Άκου τώρα κι εμένα με τη σειρά σου.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "book 6",
+      "source_grc_sha256": "35926365303a2113fe32f9b154cfd4fa51ef884bb53739f89941be3315bb4433",
+      "grc_characters": 16,
+      "modern_greek": "Χύτρα που δεν χορταίνει.",
+      "requires_philological_review": true
+    }
+  ]
+}

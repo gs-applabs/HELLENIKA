@@ -7922,10 +7922,175 @@
       "new_el": 3,
       "words": 118,
       "pass": 286
+    },
+    {
+      "path": "data/translation-deltas/P287.json",
+      "git_blob": "597f142466be3ef0d9ec247965632ab870de2669",
+      "work_id": "hps-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 37,
+      "pass": 287
+    },
+    {
+      "path": "data/translation-deltas/P288.json",
+      "git_blob": "cfb08fdaa8894ef72844a9c44169273ed83b43be",
+      "work_id": "dac-ac",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "new_el": 7,
+      "words": 50,
+      "pass": 288
+    },
+    {
+      "path": "data/translation-deltas/P289.json",
+      "git_blob": "dda22558857e44711bc36711972d3a78eaeefff0",
+      "work_id": "cgm-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 48,
+      "pass": 289
+    },
+    {
+      "path": "data/translation-deltas/P290.json",
+      "git_blob": "9539484853a66231056eecd1797f964ec43ae9b6",
+      "work_id": "cgm-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 48,
+      "pass": 290
+    },
+    {
+      "path": "data/translation-deltas/P291.json",
+      "git_blob": "130f3e554c3835ad0746de0eed52c1edc59dcd28",
+      "work_id": "kqe-ab",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 50,
+      "pass": 291
+    },
+    {
+      "path": "data/translation-deltas/P292.json",
+      "git_blob": "4bc560ea0c260d86307d5b7c1fc4a41f046dd31b",
+      "work_id": "kqe-aa",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 54,
+      "pass": 292
+    },
+    {
+      "path": "data/translation-deltas/P293.json",
+      "git_blob": "8470d4ba8032f6f7779325f8a218537869dd72ac",
+      "work_id": "jzq-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 44,
+      "pass": 293
+    },
+    {
+      "path": "data/translation-deltas/P294.json",
+      "git_blob": "bcd9889cde9f0bf9070a3b6139bce5c283ee043c",
+      "work_id": "jzq-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 44,
+      "pass": 294
+    },
+    {
+      "path": "data/translation-deltas/P295.json",
+      "git_blob": "4eeaa46b497363825db97f68b7ca5a4365b6d417",
+      "work_id": "kms-ad",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 77,
+      "pass": 295
+    },
+    {
+      "path": "data/translation-deltas/P296.json",
+      "git_blob": "5ab27edd5c711d7c3814139676cf3cf434c34032",
+      "work_id": "owy-ad",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 76,
+      "pass": 296
+    },
+    {
+      "path": "data/translation-deltas/P297.json",
+      "git_blob": "13aa1d182da64273bd16bcfed198a8a0665c0afb",
+      "work_id": "bta-ab",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 87,
+      "pass": 297
+    },
+    {
+      "path": "data/translation-deltas/P298.json",
+      "git_blob": "9895cbd3a9c302bf87202f41aea9dd9afc7c860c",
+      "work_id": "tqa-ao",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 75,
+      "pass": 298
     }
   ],
   "effective_counts": {
-    "el": 46980,
+    "el": 47025,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -7934,8 +8099,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 280,
-    "remaining_target": 220
+    "completed": 325,
+    "remaining_target": 175
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -8543,6 +8708,126 @@
       "base_refs": 0,
       "delta_refs": 3,
       "completed_at_pass": 286,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hps-aa": {
+      "title": "Ἀποσπάσματα τοῦ Διπλοῦ Ἀπατεῶνος",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 287,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "dac-ac": {
+      "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Εὐσχημοσύνης",
+      "language": "el",
+      "total": 7,
+      "covered": 7,
+      "base_refs": 0,
+      "delta_refs": 7,
+      "completed_at_pass": 288,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "cgm-ab": {
+      "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Εὐωχίας",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 289,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "cgm-aa": {
+      "title": "Ἀποσπάσματα περὶ Συμποσίου",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 290,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "kqe-ab": {
+      "title": "Ἀποσπάσματα περὶ Θαλασσῶν Πυρίνων",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 291,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "kqe-aa": {
+      "title": "Ἀποσπάσματα καὶ Τίτλος",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 292,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "jzq-ab": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 293,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "jzq-aa": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 294,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "kms-ad": {
+      "title": "Ποιητικὰ Ἀποσπάσματα",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 295,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "owy-ad": {
+      "title": "Προβλήματα ἀριθμητικά",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 296,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "bta-ab": {
+      "title": "Ἀποσπάσματα περὶ τοῦ Μύθου Ὀρέστου",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 297,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "tqa-ao": {
+      "title": "Γραμματικὸν Ἀπόσπασμα",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 298,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },

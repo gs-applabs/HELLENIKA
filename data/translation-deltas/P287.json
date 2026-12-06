@@ -1,0 +1,57 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 287,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hps-aa",
+  "edition_file": "editions/eulogikon-hps-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "ca70b6336a373c73a60ec0e008e6a4188f79a7d1",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "d7bbe6f5dca26a3edfc571b7cdc766a89e9d67c8be0f4a5eac1010df1b806562",
+      "grc_characters": 25,
+      "modern_greek": "Για όνομα των θεών, νεαρέ,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 2",
+      "source_grc_sha256": "f772c19ad125836235f8da66d5e3c1acb1a863bf75cb05754095214c55d3aca1",
+      "grc_characters": 58,
+      "modern_greek": "με σύνεση, Δημέα, πρόλαβες να μας συναντήσεις.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 3",
+      "source_grc_sha256": "84c87ab49dfb2f4e2efae3d4197d15387e40aa2b9454f4d797294d49d381c80c",
+      "grc_characters": 50,
+      "modern_greek": "Στάσου δίπλα μου· θα χτυπήσω την πόρτα και θα φωνάξω κάποιον από αυτούς.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 4",
+      "source_grc_sha256": "98ac2bf9776fce8436e1d322cf31ca32e63042b0b8f4abcd4bfb4c403eaa501b",
+      "grc_characters": 37,
+      "modern_greek": "Όποιον αγαπούν οι θεοί πεθαίνει νέος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 5",
+      "source_grc_sha256": "659ca41effe0aecef440890924079f145127a4404839b213fce3b2395d6a9ef4",
+      "grc_characters": 38,
+      "modern_greek": "Δεν ήταν Μεγάβυζος όποιος γινόταν ζάκορος.",
+      "requires_philological_review": true
+    }
+  ]
+}

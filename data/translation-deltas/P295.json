@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 295,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "kms-ad",
+  "edition_file": "editions/eulogikon-kms-ad.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "713d64d9011c3a0155a753a094231fd58a06f0ce",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "336?",
+      "source_grc_sha256": "998bbe1a95bfc896b134ad6712116ee392e87e635bbbc2f5a362fc6c9d648022",
+      "grc_characters": 32,
+      "modern_greek": "Μην αφήνεις ανεκμετάλλευτο ένα συμπόσιο χωρίς συνεισφορά.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "337?",
+      "source_grc_sha256": "771dd65134cbb935e3c05481f30b81f0e47dce0d4a44f97159abb21b4a07b9f1",
+      "grc_characters": 48,
+      "modern_greek": "Το συμπόσιο χωρίς συνεισφορά δεν είναι για να το παραλείπεις, αλλά για να το επιδιώκεις.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "338",
+      "source_grc_sha256": "8551841ccecbe11cbbcf79a4c5d7f36e0fb114763e2dcfceff04283f73f1762c",
+      "grc_characters": 245,
+      "modern_greek": "Ξέροντας καλά πως γεννήθηκες θνητός, δυνάμωνε την ψυχή σου, βρίσκοντας χαρά στις διηγήσεις· από το φαγητό δεν έχεις κανένα όφελος. Γιατί κι εγώ είμαι κουρέλι, αφού έφαγα όσο περισσότερο μπορούσα και απόλαυσα. Αυτά έχω, όσα έμαθα και στοχάστηκα και όσα καλά έζησα μαζί με αυτά· όλα τα υπόλοιπα και όλες οι απολαύσεις έχουν μείνει πίσω.",
+      "requires_philological_review": true
+    }
+  ]
+}
