@@ -3,6 +3,7 @@ $ErrorActionPreference='Stop'
 $root=$PSScriptRoot
 $dist=Join-Path $root 'dist'
 $stage=Join-Path ([IO.Path]::GetTempPath()) ('Hellenika-build-'+[Guid]::NewGuid().ToString('N'))
+. "$PSScriptRoot/tools/app-check.ps1"
 function CheckExit([string]$message) { if($LASTEXITCODE -ne 0){throw $message} }
 try {
   $env:PYTHONUTF8='1'
@@ -52,7 +53,7 @@ try {
   Copy-Item "$root/Hellenika.Desktop.Wpf/Data" "$stage/publish" -Recurse
   foreach($arg in @('--verify-production','--smoke-ui','--smoke-reader','--smoke-print','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
     Remove-Item "$env:TEMP/Hellenika-WPF-*.txt" -Force -ErrorAction SilentlyContinue
-    $p=Start-Process "$stage/publish/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+    $p=Invoke-AppCheck "$stage/publish/HELLENIKA.exe" $arg
     Get-ChildItem "$env:TEMP/Hellenika-WPF-*.txt" -ErrorAction SilentlyContinue | Get-Content
     if($p.ExitCode -ne 0){throw "Windows verification failed: $arg"}
   }
