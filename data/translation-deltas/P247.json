@@ -361,7 +361,7 @@
       "label": "Ενότητα 1.92.2",
       "grc_characters": 371,
       "source_grc_sha256": "ba32587c1a885fa7ff301842b50b78ea7ad4a999b9f97220eaf60593c9c105ac",
-      "modern_greek": "Τα αναθήματα του Κροίσου στις Βραγχίδες της περιοχής της Μιλήτου ήταν, όπως πληροφορούμαι, ίσα σε βάρος και όμοια με εκείνα των Δελφών. [εκδοτική επιφύλαξη] Όσα αφιέρωσε στους Δελφούς και στον Αμφιάραο ήταν δικά του, απαρχή της πατρικής του περιουσίας, ενώ τα υπόλοιπα αναθήματα προέρχονταν από την περιουσία ενός εχθρού του, ο οποίος, προτού βασιλεύσει ο Κροίσος, είχε αντιταχθεί σ' αυτόν και είχε προσπαθήσει να περιέλθει η εξουσία των Λυδών στον Πανταλέοντα.",
+      "modern_greek": "Τα αναθήματα του Κροίσου στις Βραγχίδες της περιοχής της Μιλήτου ήταν, όπως πληροφορούμαι, ίσα σε βάρος και όμοια με εκείνα των Δελφών. […] Όσα αφιέρωσε στους Δελφούς και στον Αμφιάραο ήταν δικά του, απαρχή της πατρικής του περιουσίας, ενώ τα υπόλοιπα αναθήματα προέρχονταν από την περιουσία ενός εχθρού του, ο οποίος, προτού βασιλεύσει ο Κροίσος, είχε αντιταχθεί σ' αυτόν και είχε προσπαθήσει να περιέλθει η εξουσία των Λυδών στον Πανταλέοντα.",
       "requires_philological_review": true
     },
     {
@@ -488,11 +488,20 @@
     }
   ],
   "editorial_revision": {
-    "pass": 290,
-    "previous_blob": "1e899b993a5ac035362168e1b507f9b62a45355f",
-    "review_path": "data/herodotus-editorial-reviews/P290-book-I-sections-080-094-applied-el.json",
-    "changes": 43,
-    "affected_refs": 37,
-    "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    "pass": 295,
+    "previous_blob": "acb2569aaabe5082d1fa6da4dbcef69c0a9e863c",
+    "review_path": "data/herodotus-editorial-reviews/P295-clio-critical-apparatus-el.json",
+    "review_blob": "2d37a4b612cc11f47ae2c691565b2ba6fc568a5b",
+    "changes": 1,
+    "affected_refs": 1,
+    "previous_revision": {
+      "pass": 290,
+      "previous_blob": "1e899b993a5ac035362168e1b507f9b62a45355f",
+      "review_path": "data/herodotus-editorial-reviews/P290-book-I-sections-080-094-applied-el.json",
+      "changes": 43,
+      "affected_refs": 37,
+      "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    },
+    "scope": "CRITICAL_MARKERS_REVIEWED_NOT_FINAL_BOOK_CERTIFICATION"
   }
 }

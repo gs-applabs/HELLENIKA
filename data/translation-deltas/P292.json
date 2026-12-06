@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 292,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "kqe-aa",
+  "edition_file": "editions/eulogikon-kqe-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5d812892bf59c9d631f860b8da575620fe9773fa",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "466",
+      "source_grc_sha256": "1e42d51880aeb4538c690bd9aa0008a37756f711bbda5bf3bd8b1891744b71bf",
+      "grc_characters": 156,
+      "modern_greek": "[Φαινόμενα — Περί Σελήνης:] Ολόκληρη αυτή λάμπει ολόγυρα από φωτιά, ενώ στη μέση φαίνεται πιο γλαυκή κι από τον κύανο, σαν το μάτι μιας κόρης και το υγρό μέτωπό της· αυτά μοιάζουν με πρόσωπο που βρίσκεται απέναντι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "467",
+      "source_grc_sha256": "fb757266164a9ab8663508abad68463abdaa150ca19f4c4330b352e22637ef5c",
+      "grc_characters": 85,
+      "modern_greek": "Ή θα φαινόταν σαν είδωλο, σε καθρέφτη που φλέγεται, ένα μεγάλο κύμα της θάλασσας που κυματίζει απέναντι.",
+      "requires_philological_review": true
+    }
+  ]
+}

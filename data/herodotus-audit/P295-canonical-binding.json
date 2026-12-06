@@ -1,0 +1,74 @@
+{
+  "format": "HELLENIKA Herodotus binding register v1",
+  "pass": 295,
+  "work_id": "elu-aa",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "canonical_total": 4338,
+  "book_I_total": 711,
+  "book_I_indexed": 711,
+  "book_II_indexed": 27,
+  "work_indexed": 738,
+  "remaining_work": 3600,
+  "source_proof_run": 47609090108,
+  "source_proof_job": 145954378247,
+  "source_proof_artifact": 15969814130,
+  "delta": {
+    "pass": 299,
+    "path": "data/translation-deltas/P299.json",
+    "blob": "3de0bd69e64989e129ed1bb13a8dbc64d0eb6297"
+  },
+  "added": 27,
+  "words": 1501,
+  "next_ref": "2.11.1",
+  "earliest_unindexed_ref": "2.11.1",
+  "exact_public_source_matches": 27,
+  "whitespace_only_matches": 0,
+  "changes": [
+    {
+      "ref": "2.2.3",
+      "from": "ποια λέξη θα πρόφεραν πρώτη",
+      "to": "ποιον ήχο θα έβγαζαν πρώτα",
+      "note": "φωνή is broader than word"
+    },
+    {
+      "ref": "2.2.4",
+      "from": "ποιοι άνθρωποι ονόμαζαν κάτι",
+      "to": "ποιος λαός ονόμαζε κάτι",
+      "note": "ethnolinguistic question"
+    },
+    {
+      "ref": "2.6.1",
+      "from": "Από εκεί λοιπόν υπολογίζονται οι εξήντα σχοίνοι.",
+      "to": "Αυτή λοιπόν είναι η απόσταση των εξήντα σχοίνων.",
+      "note": "ταύτης ἄπο refers to extent of Egypt"
+    },
+    {
+      "ref": "2.6.2",
+      "from": "όσοι στερούνται γης λιγότερο",
+      "to": "όσοι έχουν κάπως περισσότερη γη",
+      "note": "natural comparison"
+    },
+    {
+      "ref": "2.7.1",
+      "from": "πλούσια σε νερό και λασπώδης",
+      "to": "γεμάτη νερά και ιλύ",
+      "note": "ἔνυδρος καὶ ἰλύς"
+    },
+    {
+      "ref": "2.10.3",
+      "from": "Μπορώ να αναφέρω τα ονόματα και άλλων, και προπάντων του Αχελώου",
+      "to": "Μπορώ να αναφέρω ονόματα και άλλων ποταμών, και ιδίως του Αχελώου",
+      "note": "clarity"
+    }
+  ],
+  "status": "BOOK_II_DRAFT_INDEXED_FINAL_PHILOLOGICAL_REVIEW_AND_RETEST_PENDING",
+  "program": {
+    "session": 24,
+    "total_sessions": 50,
+    "baseline": 126,
+    "minimum": 868,
+    "target": 1085,
+    "remaining_to_minimum": 130,
+    "remaining_to_target": 347
+  }
+}

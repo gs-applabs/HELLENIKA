@@ -129,7 +129,7 @@
       "label": "Ενότητα 1.32.9",
       "grc_characters": 263,
       "source_grc_sha256": "cc209757333043cf6ca385849b5bff112b742813993066c4bd81474d5d6e6718",
-      "modern_greek": "Όποιος από αυτούς διατηρεί τα περισσότερα αγαθά σε όλη τη ζωή του και στο τέλος πεθάνει με ευτυχισμένο τέλος, αυτός, κατά τη γνώμη μου, βασιλιά, δικαιούται να φέρει αυτό το όνομα. Πρέπει να εξετάζουμε το τέλος κάθε πράγματος, πώς θα αποβεί· γιατί σε πολλούς ο θεός έδειξε πρώτα την προοπτική της ευδαιμονίας και ύστερα τους ανέτρεψε συθέμελα».",
+      "modern_greek": "Όποιος από αυτούς διατηρεί τα περισσότερα αγαθά σε όλη τη ζωή του και έπειτα τελειώσει ευτυχισμένα τη ζωή του, αυτός, κατά τη γνώμη μου, βασιλιά, δικαιούται να φέρει αυτό το όνομα. Πρέπει να εξετάζουμε το τέλος κάθε πράγματος, πώς θα αποβεί· γιατί σε πολλούς ο θεός έδειξε πρώτα την προοπτική της ευδαιμονίας και ύστερα τους ανέτρεψε συθέμελα».",
       "requires_philological_review": true
     },
     {
@@ -286,11 +286,19 @@
     }
   ],
   "editorial_revision": {
-    "pass": 292,
-    "previous_blob": "38096dfc6d0a20d3f57ec94afbaab7df920142ef",
-    "review_path": "data/herodotus-editorial-reviews/P292-book-I-sections-031-040-applied-el.json",
-    "changes": 41,
-    "affected_refs": 29,
-    "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    "pass": 294,
+    "previous_blob": "56d8d5be56ae9f6662819f2434d49c77fdedccc6",
+    "previous_revision": {
+      "pass": 292,
+      "previous_blob": "38096dfc6d0a20d3f57ec94afbaab7df920142ef",
+      "review_path": "data/herodotus-editorial-reviews/P292-book-I-sections-031-040-applied-el.json",
+      "changes": 41,
+      "affected_refs": 29,
+      "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    },
+    "review_path": "data/herodotus-editorial-reviews/P294-clio-final-consolidation-el.json",
+    "changes": 1,
+    "affected_refs": 1,
+    "scope": "FINAL_CONSOLIDATION_TARGETED_CORRECTIONS_CERTIFICATION_PENDING"
   }
 }

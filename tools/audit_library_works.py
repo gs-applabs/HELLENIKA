@@ -178,10 +178,19 @@ def main():
                 if internally_reviewed and not refs&existing:
                     short_reviewed.append(entry)
     first_done=first_ids&short_seen
+    second_index=json.loads((ROOT/"data/library-audit/P223/1b11d7b93cb7/short-next-untranslated-index.json").read_text(encoding="utf-8"))
+    second_ids={w["work_id"] for w in second_index["works"]}
+    if first_ids & second_ids:
+        raise ValueError("SHORT cohort overlap")
+    short_by_id={x["work_id"]:x for x in short_report}
+    def cohort_stats(ids):
+        records=[short_by_id[wid] for wid in sorted(ids & short_seen)]
+        return {"total":len(ids),"processed":len(records),"missing":sorted(ids-short_seen),"internally_reviewed":sum(x["internally_reviewed"] for x in records),"runtime_covered":sum(len(x["existing_translation_refs"])==x["sections"] for x in records),"sections":sum(x["sections"] for x in records),"status_counts":dict(Counter(x["status"] for x in records))}
+    write_json(args.output/"short-cohort-progress.json",{"status":"STRUCTURAL_AUDIT_NOT_INDEPENDENT_PHILOLOGICAL_CERTIFICATION","first":cohort_stats(first_ids),"second":cohort_stats(second_ids),"combined":cohort_stats(first_ids|second_ids)})
     write_json(args.output/"short-draft-audit.json",{"status":"SOURCE_ALIGNMENT_VERIFIED_NOT_RUNTIME_CERTIFICATION","first_group_total":len(first_ids),"first_group_processed":len(first_done),"first_group_missing":sorted(first_ids-short_seen),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"internally_reviewed_records":sum(x["internally_reviewed"] for x in short_report),"status_counts":dict(Counter(x["status"] for x in short_report)),"exact_parallel_groups":[v for v in short_fingerprints.values() if len(v)>1],"records":short_report})
     write_json(args.output/"short-reviewed-integration-candidates.json",{"status":"CANDIDATES_ONLY_NOT_APPLIED","records":short_reviewed,"note":"Source alignment and absence of an existing translation are structural checks, not independent philological certification."})
     next_index=[]
-    for rank,candidate in enumerate((x for x in short_candidates if x["work_id"] not in short_seen),1):
+    for rank,candidate in enumerate((x for x in short_candidates if x["work_id"] not in short_seen and x["work_id"] not in first_ids and x["work_id"] not in second_ids),1):
         if rank>100: break
         filename=f"short-next-{candidate['work_id']}-source.json"
         write_json(args.output/filename,candidate)

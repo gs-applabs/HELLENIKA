@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 304,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "klo-ak",
+  "edition_file": "editions/eulogikon-klo-ak.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "ba128ecf2dc197ff07b529a63a37adcac974d20e",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "74b52e2d0c56198d2ea2232cd66fca075094716d",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "3b,347,F 1",
+      "source_grc_sha256": "98c6dddc28513a820ee46b3d63d855f756b3bcaf6468d34dd03e5bcdf811325f",
+      "grc_characters": 495,
+      "modern_greek": "[Αθήναιος 13.51, 586F· Αρποκρατίων, λήμμα Ἀντίκυρα:] Στον λόγο Κατά Φιλωνίδου για βιαιοπραγία ο Λυσίας, αν ο λόγος είναι γνήσιος, μνημονεύει και την εταίρα Ναΐδα, ενώ στον λόγο Προς Μέδοντα για ψευδομαρτυρία [την Αντίκυρα]. Αυτό είναι προσωνύμιο εταίρας· γιατί το πραγματικό της όνομα ήταν Οία, όπως είπε ο Αριστοφάνης στο Περί εταιρών. Ισχυρίζεται ότι ονομάστηκε Αντίκυρα είτε επειδή έπινε μαζί με ανθρώπους που είχαν χάσει τα λογικά τους και με μανιακούς είτε επειδή ο γιατρός Νικόστρατος, που την είχε πάρει κοντά του, πεθαίνοντας της άφησε πολύ ελλέβορο και τίποτε άλλο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "3b,347,F 2*",
+      "source_grc_sha256": "a4fd0e4c39d4457fccd6e713c746e31bd57542c8ecf756e4dcc3b9618e1f2daf",
+      "grc_characters": 242,
+      "modern_greek": "[Αιλιανός, Ποικίλη ιστορία 12.5 (14.35):] Η εταίρα Λαΐδα, όπως λέει ο Αριστοφάνης ο Βυζάντιος, ονομαζόταν και Αξίνη. Αυτό το προσωνύμιο φανέρωνε την αγριότητα του χαρακτήρα της και ότι απαιτούσε μεγάλη αμοιβή, ακόμη μεγαλύτερη από τους ξένους, επειδή αυτοί έφευγαν γρηγορότερα.",
+      "requires_philological_review": true
+    }
+  ]
+}

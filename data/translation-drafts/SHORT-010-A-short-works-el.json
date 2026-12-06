@@ -10,16 +10,16 @@
       "title": "Ἀπόσπασμα",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-jzq-ab-source.json",
       "source_blob_sha": "dda31e27d809af01870fcf0aaa757dda4eb5df38",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
           "label": "book 1.1",
           "grc": "[spk_β]Τούτῳ προέπιεν ὁ βασιλεὺς κώμην",
           "source_grc_sha256": "fea078f1331e580ae5e5d52548cc6c05e5882327ec1fbf80726e2172f1068f44",
-          "modern_greek": "[Β:] Σ' αυτόν ο βασιλιάς πρόσφερε, πίνοντας στην υγειά του, ένα χωριό",
-          "editorial_note": "Το προπίνω έχει εδώ κωμική χρήση: δωρεά κατά την πρόποση.",
-          "requires_philological_review": true
+          "modern_greek": "[Β:] Σ’ αυτόν ο βασιλιάς χάρισε, πίνοντας στην υγειά του, ένα χωριό",
+          "editorial_note": "προπίνω: πίνω στην υγειά κάποιου και, εδώ, προσφέρω δώρο· διατηρείται η ασυμφωνία των σημάνσεων ομιλητών.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -27,8 +27,8 @@
           "grc": "τινά. Β. καινόν",
           "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
           "modern_greek": "κάποιο. Β: Καινούριο",
-          "editorial_note": "Συνεχίζεται η ερώτηση.",
-          "requires_philological_review": true
+          "editorial_note": "Η κωμική παρεξήγηση αφορά τη λέξη κώμη.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -36,8 +36,8 @@
           "grc": "τι τοῦτο γέγονε νῦν",
           "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
           "modern_greek": "είδος είναι αυτό τώρα",
-          "editorial_note": "Συνδέεται με το ποτήριον.",
-          "requires_philological_review": true
+          "editorial_note": "Συνέχεια της ερώτησης.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -45,19 +45,20 @@
           "grc": "ποτήριον; Σ. κώμη μὲν οὖν τίς ἐστι",
           "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
           "modern_greek": "ποτηριού; Σ: Μα πρόκειται για ένα χωριό",
-          "editorial_note": "Λογοπαίγνιο πρόποσης και δωρεάς.",
-          "requires_philological_review": true
+          "editorial_note": "Ο ομιλητής διορθώνει την παρεξήγηση.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
           "label": "book 1.5",
           "grc": "περὶ τὴν Θουρίαν. Β. εἰς τὰς ῥοδιακὰς ὅλος ἀπηνέχθην ἐγώ[ln_5]καὶ τοὺς ἐφήβους, Σωσία, τοὺς δυσχερεῖς.",
           "source_grc_sha256": "3c5e2cef8c03a90909651ab37df69d04553f0a0f0c4f041a3be561ba89f7bcda",
-          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου πήγε ολόκληρος στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
-          "editorial_note": "Τα ῥοδιακά είναι ουσιαστικοποιημένο επίθετο· η συμπλήρωση ποτήρια είναι πιθανή, όχι βέβαιη.",
-          "requires_philological_review": true
+          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου είχε παρασυρθεί εντελώς στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
+          "editorial_note": "Τα ροδιακά πιθανώς υπονοούν αγγεία πόσης λόγω του συμφραζομένου· η συμπλήρωση δηλώνεται. Δεν εξομοιώνονται οι παράλληλες μαρτυρίες με χωριστά έργα.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-021"
     },
     {
       "work_id": "jzq-aa",
@@ -65,16 +66,16 @@
       "title": "Ἀπόσπασμα",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-jzq-aa-source.json",
       "source_blob_sha": "e7fe6eb9123c2199b7431043ef1a337aec3d0731",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
           "label": "book 1.1",
           "grc": "[spk_σ]Σ. τούτῳ προέπιεν ὁ βασιλεὺς κώμην",
           "source_grc_sha256": "3eb9e36fc076dd175e706b8c87315925a4c6afdd7b21dc57a321b31298789d9c",
-          "modern_greek": "Σ: Σ' αυτόν ο βασιλιάς πρόσφερε, πίνοντας στην υγειά του, ένα χωριό",
-          "editorial_note": "Παράλληλη καταχώριση jzq-ab με διαφορετική ένδειξη ομιλητή.",
-          "requires_philological_review": true
+          "modern_greek": "Σ: Σ’ αυτόν ο βασιλιάς χάρισε, πίνοντας στην υγειά του, ένα χωριό",
+          "editorial_note": "προπίνω: πίνω στην υγειά κάποιου και, εδώ, προσφέρω δώρο· διατηρείται η ασυμφωνία των σημάνσεων ομιλητών.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
@@ -82,8 +83,8 @@
           "grc": "τινά. Β. καινόν",
           "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
           "modern_greek": "κάποιο. Β: Καινούριο",
-          "editorial_note": "Διατηρείται η συνέχεια.",
-          "requires_philological_review": true
+          "editorial_note": "Η κωμική παρεξήγηση αφορά τη λέξη κώμη.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -91,8 +92,8 @@
           "grc": "τι τοῦτο γέγονε νῦν",
           "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
           "modern_greek": "είδος είναι αυτό τώρα",
-          "editorial_note": "Συνδέεται με το ποτήριον.",
-          "requires_philological_review": true
+          "editorial_note": "Συνέχεια της ερώτησης.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -100,19 +101,20 @@
           "grc": "ποτήριον; Σ. κώμη μὲν οὖν τίς ἐστι",
           "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
           "modern_greek": "ποτηριού; Σ: Μα πρόκειται για ένα χωριό",
-          "editorial_note": "Διατηρείται το λογοπαίγνιο.",
-          "requires_philological_review": true
+          "editorial_note": "Ο ομιλητής διορθώνει την παρεξήγηση.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
           "label": "book 1.5",
           "grc": "περὶ τὴν Θουρίαν. Β. εἰς τὰς Ῥοδιακὰς ὅλος ἀπηνέχθην ἐγὼ[ln_5]καὶ τοὺς ἐφήβους, Σωσία, τοὺς δυσχερεῖς.",
           "source_grc_sha256": "d429673095f3338d6ff0a98d7f6456271907e8af51144a0075ae9478e580ef70",
-          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου πήγε ολόκληρος στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
-          "editorial_note": "Η συμπλήρωση του ουσιαστικού παραμένει ερμηνευτική.",
-          "requires_philological_review": true
+          "modern_greek": "κοντά στη Θουρία. Β: Ο νους μου είχε παρασυρθεί εντελώς στα ροδιακά [ποτήρια] και στους δύστροπους εφήβους, Σωσία.",
+          "editorial_note": "Τα ροδιακά πιθανώς υπονοούν αγγεία πόσης λόγω του συμφραζομένου· η συμπλήρωση δηλώνεται. Δεν εξομοιώνονται οι παράλληλες μαρτυρίες με χωριστά έργα.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-021"
     },
     {
       "work_id": "gcw-ab",

@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 289,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "cgm-ab",
+  "edition_file": "editions/eulogikon-cgm-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "091d2bfc85f7679cc2fa89768e404515fb8f0ef7",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5d812892bf59c9d631f860b8da575620fe9773fa",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "6b4a902e370bc496fa0e268ac68b6fe261e4921a4737ac2ae2845bf45c7190f9",
+      "grc_characters": 98,
+      "modern_greek": "Ας προσπαθήσουμε, αφού γδυθούμε, να πάμε στο δείπνο· είναι για επτά κλίνες, όπως μου είπε, εκτός αν βρεθεί στριμωγμένος",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "021b28437e3790239d4058320e8c268486cb7404bf9866442afbf7dbff71b645",
+      "grc_characters": 11,
+      "modern_greek": "κάπου ο",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "5169c6bcc3c297d649b45ab2d47272c32151fc273fe034b88272779008cdc36e",
+      "grc_characters": 9,
+      "modern_greek": "Χαιρεφών.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 1",
+      "source_grc_sha256": "e46004102a0d92c15325b253fe19eb524b412272bd67bd3bc43911884b5d5a0f",
+      "grc_characters": 96,
+      "modern_greek": "Ο Έρωτας, το φτερωτό ξόβεργο των ματιών, ο Κύπριος κυνηγός, η αιχμή της ψυχής, αυτός που δεν πληρώνει στους θεούς την ποινή για τους όρκους του.",
+      "requires_philological_review": true
+    }
+  ]
+}

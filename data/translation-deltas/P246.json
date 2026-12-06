@@ -289,7 +289,7 @@
       "label": "Ενότητα 1.76.3",
       "grc_characters": 248,
       "source_grc_sha256": "e9968ffc85cc98193af420dd7565709ca4428c616153a38cd23f70caa92bb0c4",
-      "modern_greek": "Προτού όμως ξεκινήσει για να προελάσει με τον στρατό του, έστειλε κήρυκες στους Ίωνες και προσπαθούσε να τους αποσπάσει από τον Κροίσο. Οι Ίωνες δεν πείθονταν. Όταν ο Κύρος έφτασε και στρατοπέδευσε απέναντι από τον Κροίσο, εκεί, στην περιοχή της Πτερίας, δοκίμαζαν ο ένας τη δύναμη του άλλου.",
+      "modern_greek": "Προτού όμως ξεκινήσει για να προελάσει με τον στρατό του, έστειλε κήρυκες στους Ίωνες και προσπαθούσε να τους αποσπάσει από τον Κροίσο. Οι Ίωνες δεν πείθονταν. Όταν ο Κύρος έφτασε και στρατοπέδευσε απέναντι από τον Κροίσο, εκεί, στην περιοχή της Πτερίας, δοκίμαζαν ο ένας τη δύναμη του άλλου με όλες τους τις δυνάμεις.",
       "requires_philological_review": true
     },
     {
@@ -388,11 +388,19 @@
     }
   ],
   "editorial_revision": {
-    "pass": 291,
-    "previous_blob": "7734a67c6146480d964265100ad7e3a472603ac8",
-    "review_path": "data/herodotus-editorial-reviews/P291-book-I-sections-069-079-applied-el.json",
-    "changes": 26,
-    "affected_refs": 24,
-    "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    "pass": 294,
+    "previous_blob": "c211575b6783d6434536a42a0f9f03f74cbcd539",
+    "previous_revision": {
+      "pass": 291,
+      "previous_blob": "7734a67c6146480d964265100ad7e3a472603ac8",
+      "review_path": "data/herodotus-editorial-reviews/P291-book-I-sections-069-079-applied-el.json",
+      "changes": 26,
+      "affected_refs": 24,
+      "scope": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION"
+    },
+    "review_path": "data/herodotus-editorial-reviews/P294-clio-final-consolidation-el.json",
+    "changes": 1,
+    "affected_refs": 1,
+    "scope": "FINAL_CONSOLIDATION_TARGETED_CORRECTIONS_CERTIFICATION_PENDING"
   }
 }

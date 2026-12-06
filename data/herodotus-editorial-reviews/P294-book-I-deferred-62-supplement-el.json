@@ -1,0 +1,337 @@
+{
+  "format": "HELLENIKA Herodotus supplemental editorial review v1",
+  "pass": 294,
+  "work_id": "elu-aa",
+  "book": 1,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_RECHECK_NOT_FINAL_BOOK_CERTIFICATION",
+  "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "previous_review": {
+    "path": "data/herodotus-editorial-reviews/HER-284-clio-sections-deferred-62-el.json",
+    "blob": "c0d60ca02144bdc37a07ca0c4ac98070fb14d5f0",
+    "pass": 285
+  },
+  "delta": {
+    "path": "data/translation-deltas/P256.json",
+    "previous_blob": "9e94d5df27e7fac8a673780cb27cd6d1cf432d8d"
+  },
+  "examined_sections": 62,
+  "reviewed_refs": [
+    {
+      "ref": "1.86.1",
+      "source_grc_sha256": "fab047f6e33e52ba9e935502393bd4112cb9b39d39b1f7779f70fcfbdece57c3"
+    },
+    {
+      "ref": "1.86.2",
+      "source_grc_sha256": "ab288b0fa280591527d0038e20f68f9893f27b96581c4404f1af7cb3306d2beb"
+    },
+    {
+      "ref": "1.86.3",
+      "source_grc_sha256": "ce81f8acf79755d098e2140abdf6fd2e0c657c50e0ffafd20f83cf63ad5c31eb"
+    },
+    {
+      "ref": "1.86.4",
+      "source_grc_sha256": "caf2e54206a66b054ca7d8f6cb5894d7a4350f651e42acb1986ada8cc5659abf"
+    },
+    {
+      "ref": "1.86.5",
+      "source_grc_sha256": "1df7a230e064ee8c40b25686e01635abb4065d2cce2b4a35bcce97792fd9ecd3"
+    },
+    {
+      "ref": "1.86.6",
+      "source_grc_sha256": "067149e97af1e2e22aa133081085dff066e7821f61c5c7385351405681e6846b"
+    },
+    {
+      "ref": "1.87.1",
+      "source_grc_sha256": "58339bb606221315da5832a3ecfaae1af3d54d01dfaa88695ed0e098a14ab9be"
+    },
+    {
+      "ref": "1.87.2",
+      "source_grc_sha256": "b8f385eb57d553842df803f6224e24930ae63e8f1a96c1fe79e35e123c6bfc99"
+    },
+    {
+      "ref": "1.87.3",
+      "source_grc_sha256": "58cf1df7daa98c981614291a8766235d0192a3c4f8d9e6a0bc82a8a41538427a"
+    },
+    {
+      "ref": "1.87.4",
+      "source_grc_sha256": "1688bfca271e8a4a47871d9f2d288200944e6c934786ce12f07eebdb4d2cae61"
+    },
+    {
+      "ref": "1.106.1",
+      "source_grc_sha256": "05ee876b9e1fab2f5f7a1e63ccf0c3ce17e1f0af093eebe8e4f8b62d5485a136"
+    },
+    {
+      "ref": "1.106.2",
+      "source_grc_sha256": "02547dfa541e3a4970e41f327f4ee6dea8fab57d229678a3bf625e91070b4d56"
+    },
+    {
+      "ref": "1.119.1",
+      "source_grc_sha256": "b0217f5f92cd8a581b8e3512dab2e6a12d5a50b6b4d919edca6f39baa2bdd5ca"
+    },
+    {
+      "ref": "1.119.2",
+      "source_grc_sha256": "cacc0c18e27bcf9b403d1038da6cad0d70edef896cf21bfcbb184f103751ae04"
+    },
+    {
+      "ref": "1.119.3",
+      "source_grc_sha256": "fe42fcac550686e52a8de926d274753d3213a15809148c2343bc64015a31b185"
+    },
+    {
+      "ref": "1.119.4",
+      "source_grc_sha256": "ace400010897ff97947ec356afcdf98a7ffd14db0fd38d5db1c1b6d029bfb6fb"
+    },
+    {
+      "ref": "1.119.5",
+      "source_grc_sha256": "0d06adbfa7bed3fe37039c4ef921b253f1db33394d73f73380653bddd99c6785"
+    },
+    {
+      "ref": "1.119.6",
+      "source_grc_sha256": "6fa702f2cbd9e23aa34727d9bdac1b4a8c71f3650aa4ee74b9ba3da61ec0ffd5"
+    },
+    {
+      "ref": "1.119.7",
+      "source_grc_sha256": "e6977f46543f692ceb8a9487d629f0553ef080f532361b6c806deaa2aae3ef48"
+    },
+    {
+      "ref": "1.126.1",
+      "source_grc_sha256": "18b3e7606609faf9d7942cc556ff0dcb22b5f7b1a45c2a81abaa6868fd1f52f5"
+    },
+    {
+      "ref": "1.126.2",
+      "source_grc_sha256": "950773cc57fd0f24cbe1c1652529765a9af1bcf568a22acc3e98806bdc92709b"
+    },
+    {
+      "ref": "1.126.3",
+      "source_grc_sha256": "e317c14958f57aa754501f8f57650d4ebe9a632a1880c31dab5227d94ac59263"
+    },
+    {
+      "ref": "1.126.4",
+      "source_grc_sha256": "54b45d3bdbe10743a7be9b8f9c02e068c8acdade57f3c97cd757b2ec6b2fa2ef"
+    },
+    {
+      "ref": "1.126.5",
+      "source_grc_sha256": "24d8d595d522dcd5a9ade447f1d32326fcc924fed9044316b0af26d3b52e219b"
+    },
+    {
+      "ref": "1.126.6",
+      "source_grc_sha256": "7fba67da446474ac9565be75afee888619c7c2eed61534fa157f9ca4a06a3a53"
+    },
+    {
+      "ref": "1.127.1",
+      "source_grc_sha256": "e7b94b266e9599ca3ae0725a913a4b4c020a295e596f2469c680ff6f4e430df7"
+    },
+    {
+      "ref": "1.127.2",
+      "source_grc_sha256": "46ed479085f4db988844d6695a0748083ae6e7f4ca7f06de9eb2a224312e7e30"
+    },
+    {
+      "ref": "1.127.3",
+      "source_grc_sha256": "3d873f426cca36001097ae233a9a1a2a1fb94c048ea4640a108b68290e3c9a0c"
+    },
+    {
+      "ref": "1.128.1",
+      "source_grc_sha256": "a0169dfc3bf0822ed3f24dace41b8cca4b46989d161fa69be1360748e446560f"
+    },
+    {
+      "ref": "1.128.2",
+      "source_grc_sha256": "030323dfbec7c1dc34e521a6b528226265c9867d14c6d70aa4e73a4361fb2e7d"
+    },
+    {
+      "ref": "1.128.3",
+      "source_grc_sha256": "0abbaeda9c4378f1c527717cd6006da455eb158df91d653fbfd9b86c14f52e9d"
+    },
+    {
+      "ref": "1.129.1",
+      "source_grc_sha256": "5610c673f8c1623a4c9db09464b28581417dff3ed826e1f350319bf56f37f7ec"
+    },
+    {
+      "ref": "1.129.2",
+      "source_grc_sha256": "2a03a8d35e37a4c819effa5528fdecbf57d106ebe9d7ac93e55cb368c2f0ac41"
+    },
+    {
+      "ref": "1.129.3",
+      "source_grc_sha256": "b594f512cc42d7222ea2b197e53feaa875105255819a1f1269db546a5201ac44"
+    },
+    {
+      "ref": "1.129.4",
+      "source_grc_sha256": "dba91c6a7aeaa2d33f70b70227aeb4cd1c90620dabd8999a43cbcce554ff3047"
+    },
+    {
+      "ref": "1.161.1",
+      "source_grc_sha256": "0ccd09d589372b7f828258edf7f2eb32ceb3ae0035dd897defed309d92a26f7b"
+    },
+    {
+      "ref": "1.162.1",
+      "source_grc_sha256": "b4ff77d6e549dd8bbcc06a997777825d0bc9c5d2f3b7bbf20463bc6f2c89480c"
+    },
+    {
+      "ref": "1.162.2",
+      "source_grc_sha256": "11e223488c42a8d191cd2e8431e1a0c3b71ca1ee6f68a15de3f45c89b2387184"
+    },
+    {
+      "ref": "1.163.1",
+      "source_grc_sha256": "52c94ab7976a070b80527008a42a943f1471e75cd727af32aa2478bb274a9e92"
+    },
+    {
+      "ref": "1.163.2",
+      "source_grc_sha256": "d80848d6d69d8dc2cada0c40f07dae5c9686bc1701ff438eb1711eb18e8c3a15"
+    },
+    {
+      "ref": "1.163.3",
+      "source_grc_sha256": "9388503e6eef78f7102184fd57ae54eb854f24b52852cf483f91e0fab26ab801"
+    },
+    {
+      "ref": "1.163.4",
+      "source_grc_sha256": "31cd052b193098c43f25a140e4364bd63cd6ce946d0aafb37f62729b5a879fe0"
+    },
+    {
+      "ref": "1.164.1",
+      "source_grc_sha256": "8783be8d4ed07ad0cd556fe7affab8332504fa1dc91562293d76c45e0cb2f580"
+    },
+    {
+      "ref": "1.164.2",
+      "source_grc_sha256": "e2add1e47287f5c8e9040915ff08fde6b178d211503301d2d68e515cbe4215fa"
+    },
+    {
+      "ref": "1.164.3",
+      "source_grc_sha256": "87731737b3e31db1aecbf6cfe735394203b2daf176fd2aecb3832dde0ba0fbf7"
+    },
+    {
+      "ref": "1.165.1",
+      "source_grc_sha256": "ee880319a19bf3b0e79c1e6cb9422b887037a011d3e80ef464fdb3c65a1254b3"
+    },
+    {
+      "ref": "1.165.2",
+      "source_grc_sha256": "8b292cf2016b88b2550402d9e752c5cca2b3c508ef7d5f82c3ccd883b6e456a0"
+    },
+    {
+      "ref": "1.165.3",
+      "source_grc_sha256": "f0a7e13483ad849efd52c344717d959d3464c9511ed61723ff6725dd39a0d6ff"
+    },
+    {
+      "ref": "1.166.1",
+      "source_grc_sha256": "4d37d6974d763ec15d83b546f1839e2b5b6285d85ecf1b80a371370fd2f72fdf"
+    },
+    {
+      "ref": "1.166.2",
+      "source_grc_sha256": "8473f59c4c2bd52081bbce0a0196b93860d1a7764573f77425cec1c3a145bbd3"
+    },
+    {
+      "ref": "1.166.3",
+      "source_grc_sha256": "3b2bd5031ddb50b176742aff827b8e95e6aa5691b43bcc782c5a1dfa1fdbc46e"
+    },
+    {
+      "ref": "1.167.1",
+      "source_grc_sha256": "d574625ea15884be058d30fb3b23d1b92cd6104e6584a40dd5eb0629de66c7ba"
+    },
+    {
+      "ref": "1.167.2",
+      "source_grc_sha256": "c742dfefc8d9c7238823c754981a9c5a23c1519bf09e090868fc4bd42051eedc"
+    },
+    {
+      "ref": "1.167.3",
+      "source_grc_sha256": "93bab11d7e437cc21d784b01fcdbb691a2c6ef7548d02adc1caf78b033b5365a"
+    },
+    {
+      "ref": "1.167.4",
+      "source_grc_sha256": "71b36d1e3d118016bd25eee0ca40717b65b9396c5e83fe951076210fcaf5907a"
+    },
+    {
+      "ref": "1.168.1",
+      "source_grc_sha256": "b3cdb474cfd8bb963180b64e185e4f033f4e521f099dacec8e43ab55d84f2a69"
+    },
+    {
+      "ref": "1.169.1",
+      "source_grc_sha256": "639fceab97808174c8c881502a95a29642c7f30f4f5c698c6cab45e7ae2c746c"
+    },
+    {
+      "ref": "1.169.2",
+      "source_grc_sha256": "7ed58b8409d56259e41b375fe338b371cba2b5b01d1cdde144fab8c078779355"
+    },
+    {
+      "ref": "1.180.4",
+      "source_grc_sha256": "add6edf31108188b7b4d1d5d0368ecf64df9eee6bda6c4ff5f9bde295c12935e"
+    },
+    {
+      "ref": "1.193.2",
+      "source_grc_sha256": "78cdc9461fa0de6c2b80086250b4961e513b053f3388fdaa2ae98b9f163e3245"
+    },
+    {
+      "ref": "1.196.5",
+      "source_grc_sha256": "32336b5cbc40196179f83603618397b9baa4b463f369750ffb65f3813f24ba7a"
+    },
+    {
+      "ref": "1.199.1",
+      "source_grc_sha256": "1b41ccb0591c3d7cbfd042842233fecab4dc0851daeb5179b813d79573c25e3b"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "1.86.3",
+      "from": "κανένας ζωντανός δεν είναι ευτυχισμένος",
+      "to": "κανένας άνθρωπος όσο ζει δεν μπορεί να ονομαστεί ευδαίμων",
+      "note": "μηδένα εἶναι τῶν ζωόντων ὄλβιον"
+    },
+    {
+      "ref": "1.86.5",
+      "from": "αφού είδε όλη του την ευτυχία, τη θεώρησε ασήμαντη",
+      "to": "αφού είδε όλη την ευημερία του, την έκρινε ασήμαντη",
+      "note": "θεησάμενος πάντα τὸν ἑωυτοῦ ὄλβον"
+    },
+    {
+      "ref": "1.86.5",
+      "from": "για όσους θεωρούνται ευτυχισμένοι κατά τη δική τους κρίση",
+      "to": "για όσους θεωρούν τους εαυτούς τους ευδαίμονες",
+      "note": "τοὺς παρὰ σφίσι αὐτοῖσι ὀλβίους δοκέοντας εἶναι"
+    },
+    {
+      "ref": "1.106.1",
+      "from": "από την αυθάδεια και την περιφρόνησή τους",
+      "to": "από την αλαζονεία και την αδιαφορία τους",
+      "note": "ὕβριος καὶ ὀλιγωρίης"
+    },
+    {
+      "ref": "1.119.6",
+      "from": "δεν έμεινε κατάπληκτος αλλά διατήρησε την αυτοκυριαρχία του",
+      "to": "δεν ταράχθηκε αλλά διατήρησε την αυτοκυριαρχία του",
+      "note": "οὔτε ἐξεπλάγη"
+    },
+    {
+      "ref": "1.126.4",
+      "from": "υπήρχε μεγάλη διαφορά μεταξύ τους",
+      "to": "υπήρχε μεγάλη διαφορά ανάμεσα στις δύο ημέρες",
+      "note": "πολλὸν εἶναι αὐτῶν τὸ μέσον"
+    },
+    {
+      "ref": "1.129.4",
+      "from": "που ήταν αμέτοχοι στην αδικία εκείνη",
+      "to": "που δεν έφταιγαν γι’ αυτό",
+      "note": "ἀναιτίους τούτου ἐόντας"
+    },
+    {
+      "ref": "1.163.2",
+      "from": "στρογγυλά πλοία",
+      "to": "στρογγυλά εμπορικά πλοία",
+      "note": "στρογγύλῃσι νηυσί"
+    },
+    {
+      "ref": "1.164.1",
+      "from": "έναν μόνο έπαλξη",
+      "to": "μία μόνο έπαλξη",
+      "note": "γραμματική συμφωνία"
+    },
+    {
+      "ref": "1.166.1",
+      "from": "έζησαν μαζί με όσους είχαν εγκατασταθεί εκεί προηγουμένως για πέντε χρόνια",
+      "to": "έζησαν για πέντε χρόνια μαζί με όσους είχαν εγκατασταθεί εκεί προηγουμένως",
+      "note": "οἴκεον ... ἐπʼ ἔτεα πέντε"
+    },
+    {
+      "ref": "1.167.3",
+      "from": "απέκτησαν στην Οινωτρία τη συγκεκριμένη πόλη",
+      "to": "απέκτησαν στη χώρα της Οινωτρίας την πόλη",
+      "note": "ἐκτήσαντο πόλιν γῆς τῆς Οἰνωτρίης"
+    }
+  ]
+}
