@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 324,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "vmw-ad",
+  "edition_file": "editions/eulogikon-vmw-ad.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "08750c3fc7ef1dfe5f73c54c88e2750484278a7e",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "576f5313be6635290e404992540ec7cc854f867f",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "230 col10 (18)",
+      "source_grc_sha256": "3366de3ca576a40f4f86f88339e3647388af20b5c5639f204ccca426d362f21a",
+      "grc_characters": 637,
+      "modern_greek": "[Εκάλη:] «Κάποια Αττική γυναίκα κατοικούσε κάποτε στον λόφο του Ερεχθέα». Ο Θησέας, αφού ξέφυγε από την επιβουλή της Μήδειας, βρισκόταν υπό αυστηρή επιτήρηση του πατέρα του Αιγέα, καθώς ήταν νεαρός που είχε επιστρέψει ξαφνικά από την Τροιζήνα, χωρίς να τον περιμένει εκείνος. Θέλοντας να βγει εναντίον του ταύρου που ρήμαζε τα μέρη γύρω από τον Μαραθώνα, για να τον υποτάξει, αλλά καθώς τον εμπόδιζαν, βγήκε κρυφά από το σπίτι προς το βράδυ και έφυγε. Όταν ξαφνικά ξέσπασε καταρρακτώδης βροχή, είδε σε μια απόμερη περιοχή το μικρό σπίτι κάποιας ηλικιωμένης γυναίκας, της Εκάλης, και φιλοξενήθηκε εκεί. Με την αυγή σηκώθηκε και βγήκε στην ύπαιθρο· αφού υπέταξε τον ταύρο, επέστρεφε στην Εκάλη. Βρίσκοντάς την όμως απροσδόκητα νεκρή, αναστέναξε, επειδή είχε διαψευστεί η προσδοκία του· ό,τι […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "230 col11",
+      "source_grc_sha256": "5d52df78c4e5e7cb3a16f2f9396c01b5a47bce4305686d7bffc077a0b7913d2b",
+      "grc_characters": 168,
+      "modern_greek": "[…] να της προσφέρει μετά θάνατον ως ανταπόδοση της φιλοξενίας, αυτό το πραγματοποίησε ιδρύοντας δήμο που ονόμασε από εκείνη, και καθιέρωσε ιερό περίβολο του Εκαλείου Δία.",
+      "requires_philological_review": true
+    }
+  ]
+}

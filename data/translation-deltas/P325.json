@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 325,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "udm-af",
+  "edition_file": "editions/eulogikon-udm-af.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "08750c3fc7ef1dfe5f73c54c88e2750484278a7e",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "27cec74337f7372555dc0d074ddb3d6b3f57224d",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "88.(19)",
+      "source_grc_sha256": "dff2b69d3de275b7e7d88e8d6cc27d64e9c199b06bf139ede7bfc36ed1359c9a",
+      "grc_characters": 339,
+      "modern_greek": "Πρέπει να παρατηρήσουμε ότι, όταν ο ποιητής πρόκειται να εισαγάγει λόγια που εκφέρει κάποιο πρόσωπο, προσημαίνει τι είδους θα είναι ο λόγος. Γιατί όταν λέει «και κοιτάζοντάς τον άγρια τού μίλησε» [ο Αγαμέμνων], πρέπει να περιμένουμε υβριστικά λόγια· και πάλι, όταν λέει «και επιπλήττοντάς τον», πρέπει να εξετάζουμε αν τα λόγια που πρόκειται να ακολουθήσουν περιέχουν μομφές. Όταν όμως λέει «εκείνος, με ευνοϊκή διάθεση απέναντί τους», πρέπει να περιμένουμε συνετά λόγια.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "89.(22)",
+      "source_grc_sha256": "b20aabd9b096ab8686d02245c79cfff3000b41d58e2208382de09249e9aaaad1",
+      "grc_characters": 130,
+      "modern_greek": "Και πάλι, όταν λέει «και τότε μίλησε πιο επιπόλαια στους Φαίακες», πρέπει να ακούμε όσα θα ειπωθούν ως επιπόλαια λόγια, καθώς ο Οδυσσέας μιλά με έπαρση.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "97.(21)",
+      "source_grc_sha256": "48f976f9f965c36373e38d3d3a76184f9faafaa318ca0225649ce679ecf38ed8",
+      "grc_characters": 259,
+      "modern_greek": "Και εδώ λοιπόν προδιέγραψε τα λόγια με το «κακοσσόμενος», όχι, όπως νομίζουν μερικοί, επειδή κοίταξε με κακό βλέμμα, αλλά επειδή τον αποκαλεί κακό μάντη. Γιατί ὄσσα είναι η θεϊκή φωνή, και οι μάντεις ακούν τη φωνή των θεών· γι' αυτό τον κακολογεί ως προς αυτό.",
+      "requires_philological_review": true
+    }
+  ]
+}

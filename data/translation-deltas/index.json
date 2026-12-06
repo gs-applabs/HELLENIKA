@@ -8541,10 +8541,95 @@
       "new_el": 50,
       "words": 2315,
       "pass": 320
+    },
+    {
+      "path": "data/translation-deltas/P321.json",
+      "git_blob": "9f124cc5085614ce671ab77c074c12857a0da00f",
+      "work_id": "hcq-ad",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 121,
+      "pass": 321
+    },
+    {
+      "path": "data/translation-deltas/P322.json",
+      "git_blob": "eed65b0a72a37290b42d74a8540df98055d31883",
+      "work_id": "mmg-ba",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 149,
+      "pass": 322
+    },
+    {
+      "path": "data/translation-deltas/P323.json",
+      "git_blob": "9a1704ad822e06c106e23938a6d8f2783ffad3d3",
+      "work_id": "hxk-ac",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 164,
+      "pass": 323
+    },
+    {
+      "path": "data/translation-deltas/P324.json",
+      "git_blob": "306037bd431fbb0bcff4bbfd817cd5ec313a3475",
+      "work_id": "vmw-ad",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 150,
+      "pass": 324
+    },
+    {
+      "path": "data/translation-deltas/P325.json",
+      "git_blob": "48a503af666e9424c99b21f46ab795fe32e330ea",
+      "work_id": "udm-af",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 142,
+      "pass": 325
+    },
+    {
+      "path": "data/translation-deltas/P326.json",
+      "git_blob": "915ab3d770c0ce5c7ba95623000079bcd52f2507",
+      "work_id": "dra-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 122,
+      "pass": 326
     }
   ],
   "effective_counts": {
-    "el": 47259,
+    "el": 47284,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -8553,8 +8638,8 @@
   "active_batch": {
     "number": 14,
     "target": 500,
-    "completed": 59,
-    "remaining_target": 441
+    "completed": 84,
+    "remaining_target": 416
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -9471,6 +9556,66 @@
       "base_refs": 0,
       "delta_refs": 5,
       "completed_at_pass": 318,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hcq-ad": {
+      "title": "Ἀποσπάσματα περὶ Κωμῳδίας",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 321,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "mmg-ba": {
+      "title": "Ἀναγραφὴ Σικυωνίας",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 322,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hxk-ac": {
+      "title": "Ἀποσπάσματα περὶ Ἡρακλέους",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 323,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "vmw-ad": {
+      "title": "Διηγήσεις Ἑκάλης Ἀρχαῖα Σχόλια",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 324,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "udm-af": {
+      "title": "Βιβλίον Αʹ Ὁμηρικῶν ζητημάτων ἔκδοσις Β",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 325,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "dra-ab": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 326,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
