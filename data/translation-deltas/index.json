@@ -8332,10 +8332,91 @@
       "new_el": 3,
       "words": 135,
       "pass": 312
+    },
+    {
+      "path": "data/translation-deltas/P313.json",
+      "git_blob": "3396b9c6db799b9a1965fd93cff96ce2bb47fad4",
+      "work_id": "klo-ai",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 165,
+      "pass": 313
+    },
+    {
+      "path": "data/translation-deltas/P314.json",
+      "git_blob": "56ee819bbf755493c4a73ac03cef8123e4c59962",
+      "work_id": "udm-aw",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 149,
+      "pass": 314
+    },
+    {
+      "path": "data/translation-deltas/P315.json",
+      "git_blob": "10248465e41e0bcdeb97a2a6f41a47791cbeae55",
+      "work_id": "mia-ac",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 147,
+      "pass": 315
+    },
+    {
+      "path": "data/translation-deltas/P316.json",
+      "git_blob": "614ce12bf3658ba598db2cf0a7b18be503207c2d",
+      "work_id": "mmg-al",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 162,
+      "pass": 316
+    },
+    {
+      "path": "data/translation-deltas/P317.json",
+      "git_blob": "a4e50b86bc7734aaa2011630c30a0db0741a9192",
+      "work_id": "bls-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 165,
+      "pass": 317
+    },
+    {
+      "path": "data/translation-deltas/P318.json",
+      "git_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "work_id": "bdq-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 146,
+      "pass": 318
     }
   ],
   "effective_counts": {
-    "el": 47130,
+    "el": 47151,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -8344,8 +8425,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 430,
-    "remaining_target": 70
+    "completed": 451,
+    "remaining_target": 49
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -9193,6 +9274,66 @@
       "base_refs": 0,
       "delta_refs": 3,
       "completed_at_pass": 312,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "klo-ai": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 313,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "udm-aw": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 314,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "mia-ac": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 315,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "mmg-al": {
+      "title": "Ἀνώνυμος Φιλόσοφος",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 316,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "bls-ab": {
+      "title": "Μαρτυρίαι Β'",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 317,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "bdq-aa": {
+      "title": "Μαρτυρίαι",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 318,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
