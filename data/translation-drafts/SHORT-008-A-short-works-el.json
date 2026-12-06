@@ -84,7 +84,7 @@
       "title": "Ἀποσπάσματα τοῦ Διπλοῦ Ἀπατεῶνος",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-hps-aa-source.json",
       "source_blob_sha": "33f4b443a6d2dba7b71e59c69cffb3e96cb781fb",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
@@ -92,17 +92,17 @@
           "grc": "πρὸς τῶν θεῶν, μειράκιον,",
           "source_grc_sha256": "d7bbe6f5dca26a3edfc571b7cdc766a89e9d67c8be0f4a5eac1010df1b806562",
           "modern_greek": "Για όνομα των θεών, νεαρέ,",
-          "editorial_note": "Πρὸς τῶν θεῶν: επίκληση.",
-          "requires_philological_review": true
+          "editorial_note": "μειράκιον: νεαρός, προσφώνηση.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
           "label": "book 2",
           "grc": "βουληφόρως 〈τὴν〉 ἡμετέραν, 〈ὦ〉 Δημέα, προκατέλαβες ὅρασιν.",
           "source_grc_sha256": "f772c19ad125836235f8da66d5e3c1acb1a863bf75cb05754095214c55d3aca1",
-          "modern_greek": "με σύνεση, Δημέα, πρόλαβες να παρουσιαστείς μπροστά στα μάτια μας.",
-          "editorial_note": "Αβέβαιη σύνταξη του προκατέλαβες ὅρασιν· εκδοτικές συμπληρώσεις.",
-          "requires_philological_review": true
+          "modern_greek": "με σύνεση, Δημέα, πρόλαβες να μας συναντήσεις.",
+          "editorial_note": "προκατέλαβες ὅρασιν: πρόλαβες τη συνάντηση ή τη θέαση· η απόδοση διατηρεί τη χρονική προτεραιότητα.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
@@ -110,8 +110,8 @@
           "grc": "ἐμοὶ παράστα· τὴν θύραν κόψας ἐγὼ καλῶ τιν’ αὐτῶν.",
           "source_grc_sha256": "84c87ab49dfb2f4e2efae3d4197d15387e40aa2b9454f4d797294d49d381c80c",
           "modern_greek": "Στάσου δίπλα μου· θα χτυπήσω την πόρτα και θα φωνάξω κάποιον από αυτούς.",
-          "editorial_note": "Κόψας: χτυπώντας την πόρτα.",
-          "requires_philological_review": true
+          "editorial_note": "παράστα: στάσου δίπλα· η μετοχή κόψας προηγείται χρονικά του καλῶ.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -119,19 +119,20 @@
           "grc": "ὃν οἱ θεοὶ φιλοῦσιν ἀποθνήισκει νέος.",
           "source_grc_sha256": "98ac2bf9776fce8436e1d322cf31ca32e63042b0b8f4abcd4bfb4c403eaa501b",
           "modern_greek": "Όποιον αγαπούν οι θεοί πεθαίνει νέος.",
-          "editorial_note": "Διατηρείται η γνωμική μορφή.",
-          "requires_philological_review": true
+          "editorial_note": "Διατηρείται η γνωμική μορφή και η γενική ισχύς του ενεστώτα.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
           "label": "book 5",
           "grc": "οὐ Μεγάβυζος ἦν ὅστις γένοιτο ζάκορος.",
           "source_grc_sha256": "659ca41effe0aecef440890924079f145127a4404839b213fce3b2395d6a9ef4",
-          "modern_greek": "Δεν ήταν Μεγάβυζος όποιος τυχόν γινόταν νεωκόρος.",
-          "editorial_note": "Μεγάβυζος: ιερατικός τίτλος ή όνομα· ζάκορος: υπηρέτης ναού. Αβέβαιη αναφορά.",
-          "requires_philological_review": true
+          "modern_greek": "Δεν ήταν Μεγάβυζος όποιος γινόταν ζάκορος.",
+          "editorial_note": "Μεγάβυζος: κύριο όνομα ή ιερατικός τίτλος· ζάκορος: λειτουργός/φροντιστής ιερού. Δεν εξομοιώνονται οι ιδιότητες.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-021"
     },
     {
       "work_id": "ebk-ac",
@@ -240,34 +241,34 @@
       "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Εὐσχημοσύνης",
       "source_path": "data/library-audit/P220/0343e7dfd823/short-dac-ac-source.json",
       "source_blob_sha": "fc1a303c3439430cabb0b6c243933860074b3b0b",
-      "review_status": "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED",
+      "review_status": "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED",
       "sections": [
         {
           "ref": "1",
           "label": "book 1",
           "grc": "σὲ δὲ χρὴ σιγᾶν μηδ’ ἀναγρύζειν.",
           "source_grc_sha256": "87a50653dc9883b1b360553ece4e965b615f60fdb6c8268ccf639f94004b4d56",
-          "modern_greek": "Εσύ πρέπει να σωπαίνεις και ούτε να βγάζεις άχνα.",
-          "editorial_note": "ἀναγρύζειν: εκφέρω έστω και ελάχιστο ήχο.",
-          "requires_philological_review": true
+          "modern_greek": "Εσύ πρέπει να σωπαίνεις και να μη βγάζεις άχνα.",
+          "editorial_note": "ἀναγρύζειν: βγάζω τον παραμικρό ήχο.",
+          "requires_philological_review": false
         },
         {
           "ref": "2",
           "label": "book 2",
           "grc": "–– καὶ μάλιστ’ ἀφροδισίοις ἀθύρμασιν· ἡδὺ γὰρ κἀκεῖνο τὸ δρᾶν, λέγε‐[ln_5]σθαι δ’ οὐ καλόν 〈ἐστιν〉.",
           "source_grc_sha256": "c116fdc3457ad5ca140de91ef6c0cf9268c6f7914d7c95d1df5111c917e816df",
-          "modern_greek": "Και μάλιστα στις ερωτικές διασκεδάσεις· γιατί κι εκείνο είναι ευχάριστο να το κάνεις, αλλά δεν είναι πρέπον να το λες.",
-          "editorial_note": "Αντίθεση πράξης και λόγου.",
-          "requires_philological_review": true
+          "modern_greek": "Και μάλιστα στις ερωτικές διασκεδάσεις· γιατί κι αυτό είναι ευχάριστο να το κάνεις, αλλά δεν είναι πρέπον να το λες.",
+          "editorial_note": "ἀφροδίσια ἀθύρματα: ερωτικές διασκεδάσεις· διατηρείται η αντίθεση πράξης και λόγου.",
+          "requires_philological_review": false
         },
         {
           "ref": "3",
           "label": "book 3.1",
           "grc": "ἀνδριστὶ μιμεῖσθαι",
           "source_grc_sha256": "ad563aa29bbf6bb50691e61e8a898d10995ca4b72f0e1ea2fca2fa5b3938a7b8",
-          "modern_greek": "Να μιμείσαι σαν άνδρας",
-          "editorial_note": "Συνδέεται με την επόμενη ενότητα.",
-          "requires_philological_review": true
+          "modern_greek": "Να μιμείσαι με ανδρικό τρόπο",
+          "editorial_note": "ἀνδριστί: κατά τον τρόπο των ανδρών.",
+          "requires_philological_review": false
         },
         {
           "ref": "4",
@@ -275,8 +276,8 @@
           "grc": "φωνήν.",
           "source_grc_sha256": "322cd4e697d8cbf06a60200bef238ef9e190dc3fef634d5f7026f3611b29317a",
           "modern_greek": "τη φωνή.",
-          "editorial_note": "Αντικείμενο του μιμεῖσθαι.",
-          "requires_philological_review": true
+          "editorial_note": "Αντικείμενο του προηγούμενου απαρεμφάτου.",
+          "requires_philological_review": false
         },
         {
           "ref": "5",
@@ -284,8 +285,8 @@
           "grc": "ἀναστῶ.",
           "source_grc_sha256": "85732b59ec388a0d25ac8277ba4f882c07967fb66a9dfd66c043d02a96edf174",
           "modern_greek": "Θα σηκωθώ.",
-          "editorial_note": "Απομονωμένος τύπος.",
-          "requires_philological_review": true
+          "editorial_note": "Απομονωμένος ρηματικός τύπος.",
+          "requires_philological_review": false
         },
         {
           "ref": "6",
@@ -294,18 +295,19 @@
           "source_grc_sha256": "969212f4575479f88e889874b17471fed6618888e027cd1d3e919c1d7f80def2",
           "modern_greek": "Άκου τώρα κι εμένα με τη σειρά σου.",
           "editorial_note": "ἀντάκουε: άκουσε σε ανταπόδοση.",
-          "requires_philological_review": true
+          "requires_philological_review": false
         },
         {
           "ref": "7",
           "label": "book 6",
           "grc": "‚ἄναλτος χύτρα‛.",
           "source_grc_sha256": "35926365303a2113fe32f9b154cfd4fa51ef884bb53739f89941be3315bb4433",
-          "modern_greek": "Ακόρεστη χύτρα.",
-          "editorial_note": "Παροιμιακή ή σκωπτική φράση· αβέβαιη ειδική σημασία.",
-          "requires_philological_review": true
+          "modern_greek": "Χύτρα που δεν χορταίνει.",
+          "editorial_note": "ἄναλτος: ακόρεστος, αχόρταγος· διατηρείται η προσωποποιημένη εικόνα.",
+          "requires_philological_review": false
         }
-      ]
+      ],
+      "review_pass": "SHORT-021"
     },
     {
       "work_id": "equ-ab",
