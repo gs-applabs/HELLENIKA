@@ -6,6 +6,7 @@ on:
       - 'data/translation-checkpoint.json'
       - 'Hellenika.Desktop.Wpf/**'
       - 'Build-Windows.ps1'
+      - 'tools/app-check.ps1'
       - 'tools/apply_translation_deltas.py'
       - '.github/workflows/translation-production-ci.yml'
   workflow_dispatch:
@@ -47,6 +48,7 @@ jobs:
       - name: Install and verify actual integrated reader
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $ErrorActionPreference='Stop'
           $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
           $expected=$index.effective_counts
@@ -59,14 +61,14 @@ jobs:
           try {
             if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne $index.base_corpus_sha256) { throw 'Installed base corpus differs' }
             Remove-Item "$env:TEMP/Hellenika-WPF-verify-*.txt" -Force -ErrorAction SilentlyContinue
-            $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList '--verify-production' -Wait -PassThru
+            $p=Invoke-AppCheck "$target/HELLENIKA.exe" '--verify-production'
             if ($p.ExitCode -ne 0) { Get-Content "$env:TEMP/Hellenika-WPF-verify-error.txt" -ErrorAction SilentlyContinue; throw 'Real reader verification failed' }
             $receipt=Get-Content "$env:TEMP/Hellenika-WPF-verify-success.txt" -Raw
             $required="translationPass=$pass;integratedTranslations=$n;el=$($expected.el);en=$($expected.en)"
             if (!$receipt.Contains($required)) { throw "Runtime translation receipt mismatch: $receipt" }
             $receipt | Set-Content dist/translation-runtime-receipt.txt -Encoding utf8
             foreach($arg in @('--smoke-ui','--smoke-reader','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
-              $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+              $p=Invoke-AppCheck "$target/HELLENIKA.exe" $arg
               if ($p.ExitCode -ne 0) { throw "Installed reader test failed: $arg" }
             }
           } finally {
