@@ -41,8 +41,28 @@ if os.environ.get('HELLENIKA_PRODUCTION')=='1':
 print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
 # Reading-first WPF layout and shared Opsis resources.
 app=(base/'App.xaml').read_text(encoding='utf-8')
-ET.fromstring(app); ET.parse(base/'Resources/OpsisUI.xaml'); ET.parse(base/'Resources/OpsisControls.xaml')
-for fragment in ['Resources/OpsisUI.xaml','OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
+# Opsis.UI 0.6.1 uses assembly pack URIs, not the old generated 0.6.0 token dictionary.
+# Check the actual XAML merge order and pinned DLL, rather than expecting a retired URI.
+import json
+app_xml=ET.fromstring(app)
+ns={'w':'http://schemas.microsoft.com/winfx/2006/xaml/presentation'}
+merged=app_xml.findall('w:Application.Resources/w:ResourceDictionary/w:ResourceDictionary.MergedDictionaries/w:ResourceDictionary',ns)
+sources=[entry.get('Source') for entry in merged]
+required=['/Opsis.UI.Wpf;component/Themes/opsis-ui6-light.xaml',
+          '/Opsis.UI.Wpf;component/Themes/Controls.xaml',
+          'Resources/OpsisControls.xaml']
+assert all(uri in sources for uri in required), f'Missing Opsis WPF 0.6.1 resources: {sources}'
+assert [sources.index(uri) for uri in required]==sorted(sources.index(uri) for uri in required), 'Opsis theme must precede controls and local overrides'
+assert 'Resources/OpsisUI.xaml' not in sources, 'Legacy 0.6.0 dictionary must not replace the certified WPF library'
+ET.parse(base/'Resources/OpsisControls.xaml')
+manifest=json.loads((base/'libs/Opsis.UI.Wpf.manifest.json').read_text(encoding='utf-8-sig'))
+dll=base/'libs/Opsis.UI.Wpf.dll'
+assert manifest['version']=='0.6.1' and manifest['assemblyVersion']=='0.6.1.0' and manifest['targetFramework']=='net11.0-windows', 'Wrong Opsis WPF manifest'
+digest=hashlib.sha256(dll.read_bytes()).hexdigest()
+assert digest==manifest['sha256'].lower()=='12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70', 'Opsis WPF DLL hash mismatch'
+project=(base/'Hellenika.Desktop.Wpf.csproj').read_text(encoding='utf-8')
+assert '<Reference Include="Opsis.UI.Wpf">' in project and 'RequireOpsisWpf061' in project, 'Missing pinned assembly reference'
+for fragment in ['OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
     assert fragment in app,fragment
 for fragment in ['NavigationPanel','LibraryPanel','ReaderPanel','TocPanel','SyncScroll','OpsisCardStyle']:
     assert fragment in main,fragment
