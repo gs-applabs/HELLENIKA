@@ -8266,10 +8266,76 @@
       "new_el": 45,
       "words": 2431,
       "pass": 307
+    },
+    {
+      "path": "data/translation-deltas/P308.json",
+      "git_blob": "23cf97c0f0f17b9f84b6ef5d5003979aced1dd95",
+      "work_id": "qwm-bq",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 67,
+      "pass": 308
+    },
+    {
+      "path": "data/translation-deltas/P309.json",
+      "git_blob": "c6bfea1fb357a0b89f6acedde0cf6e8399f4e985",
+      "work_id": "rhq-ak",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 98,
+      "pass": 309
+    },
+    {
+      "path": "data/translation-deltas/P310.json",
+      "git_blob": "b310cfe33fb211f3a83096573441358296fbc96a",
+      "work_id": "skw-aq",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 129,
+      "pass": 310
+    },
+    {
+      "path": "data/translation-deltas/P311.json",
+      "git_blob": "6017fd1fea796bfe76d41871776f7e80f293f7b6",
+      "work_id": "hcq-ac",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "new_el": 5,
+      "words": 104,
+      "pass": 311
+    },
+    {
+      "path": "data/translation-deltas/P312.json",
+      "git_blob": "98a51885095d7903b41c7516ba916bbc4eb33c53",
+      "work_id": "umi-au",
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ],
+      "new_el": 3,
+      "words": 135,
+      "pass": 312
     }
   ],
   "effective_counts": {
-    "el": 47114,
+    "el": 47130,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -8278,8 +8344,8 @@
   "active_batch": {
     "number": 13,
     "target": 500,
-    "completed": 414,
-    "remaining_target": 86
+    "completed": 430,
+    "remaining_target": 70
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -9077,6 +9143,56 @@
       "base_refs": 0,
       "delta_refs": 3,
       "completed_at_pass": 306,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qwm-bq": {
+      "title": "Ποιητικὰ Ἀποσπάσματα",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 308,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rhq-ak": {
+      "title": "Ἱστορίαι Ῥωμαϊκαί",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 309,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "skw-aq": {
+      "title": "Ἀπόσπασμα",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 310,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "hcq-ac": {
+      "title": "Ἀποσπάσματα περὶ Κωμῳδίας",
+      "language": "el",
+      "total": 5,
+      "covered": 5,
+      "base_refs": 0,
+      "delta_refs": 5,
+      "completed_at_pass": 311,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "umi-au": {
+      "title": "Περὶ Σφυγμῶν",
+      "language": "el",
+      "total": 3,
+      "covered": 3,
+      "base_refs": 0,
+      "delta_refs": 3,
+      "completed_at_pass": 312,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },
