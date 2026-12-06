@@ -8706,10 +8706,92 @@
       "new_el": 32,
       "words": 1490,
       "pass": 328
+    },
+    {
+      "path": "data/translation-deltas/P329.json",
+      "git_blob": "36cfc6059e48d78e49d589e1c095d1503feb9426",
+      "work_id": "dqg-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 157,
+      "pass": 329
+    },
+    {
+      "path": "data/translation-deltas/P330.json",
+      "git_blob": "b0fd844d7a02e43dc650b89d569ae5ba544a1647",
+      "work_id": "qnq-az",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 184,
+      "pass": 330
+    },
+    {
+      "path": "data/translation-deltas/P331.json",
+      "git_blob": "46d38addad3f352a114774381625b649ac1fa509",
+      "work_id": "uxw-ab",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 184,
+      "pass": 331
+    },
+    {
+      "path": "data/translation-deltas/P332.json",
+      "git_blob": "4718a78b9536b13708f7ba213f095b673e993eaf",
+      "work_id": "qnq-bg",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "new_el": 4,
+      "words": 174,
+      "pass": 332
+    },
+    {
+      "path": "data/translation-deltas/P333.json",
+      "git_blob": "b4deebba5c8c9b48799346e6afede460639f3839",
+      "work_id": "aua-ab",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "new_el": 6,
+      "words": 165,
+      "pass": 333
+    },
+    {
+      "path": "data/translation-deltas/P334.json",
+      "git_blob": "aa2be1a6c6338b1d7d000fa1e7f241333f6a9c74",
+      "work_id": "rrg-bh",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 189,
+      "pass": 334
     }
   ],
   "effective_counts": {
-    "el": 47344,
+    "el": 47366,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -8718,8 +8800,8 @@
   "active_batch": {
     "number": 14,
     "target": 500,
-    "completed": 144,
-    "remaining_target": 356
+    "completed": 166,
+    "remaining_target": 334
   },
   "next_work": "dny-aa",
   "next_ref": "4.47.3",
@@ -9696,6 +9778,66 @@
       "base_refs": 0,
       "delta_refs": 8,
       "completed_at_pass": 326,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "dqg-aa": {
+      "title": "Μαρτυρίαι Α'",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 329,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qnq-az": {
+      "title": "Περὶ Ἀττικῆς προσῳδίας",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 330,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "uxw-ab": {
+      "title": "Περὶ τοῦ Κατὰ Ἰωάννην Εὐαγγελίου Δύο Ἐξαίρετα",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 331,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "qnq-bg": {
+      "title": "Περὶ μετοχῶν",
+      "language": "el",
+      "total": 4,
+      "covered": 4,
+      "base_refs": 0,
+      "delta_refs": 4,
+      "completed_at_pass": 332,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "aua-ab": {
+      "title": "Ἀποσπάσματα",
+      "language": "el",
+      "total": 6,
+      "covered": 6,
+      "base_refs": 0,
+      "delta_refs": 6,
+      "completed_at_pass": 333,
+      "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
+    },
+    "rrg-bh": {
+      "title": "Πρὸς Θεόδωρον Ἀφιέρωσις",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 334,
       "status": "DRAFT_COVERAGE_COMPLETE_INTERNAL_REVIEW_RECORDED_WINDOWS_AND_INDEPENDENT_REVIEW_PENDING"
     }
   },

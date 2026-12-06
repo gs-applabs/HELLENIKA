@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 330,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "qnq-az",
+  "edition_file": "editions/eulogikon-qnq-az.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "6a49e72b0765d53686c400f71945bf0ea1476ada",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "e7cfb42bacf5e3cf44a8dcaed2d172b3aace01ec",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "f72dfc2aa767e6d4ca5d7ea57c49dd28c3d50b938a63ab108b1af0b8c863e794",
+      "grc_characters": 24,
+      "modern_greek": "Περί αττικής προσωδίας.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "53f282a502e29dc3b64ef7c9e530e22f584d8ee57f56fb53d37070185f07710b",
+      "grc_characters": 127,
+      "modern_greek": "[Σχόλιο στους Ιππείς του Αριστοφάνη 487:] κραγὸν κεκράξεται: ο Αρίσταρχος τονίζει τη λέξη στη λήγουσα, με τη σημασία «κραυγαλέα». Το ίδιο και ο Ηρωδιανός στην Αττική προσωδία.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "3,2.21",
+      "source_grc_sha256": "67830ff2275acd2dbc05751f56b843b1263259bf4e0de70541626cae0a1cced9",
+      "grc_characters": 564,
+      "modern_greek": "[Μέγα Ετυμολογικό 804.11:] φωριαμός είναι το κιβώτιο· η λέξη προέρχεται είτε από το φῶρες (κλέφτες), επειδή έχει κατασκευαστεί για προφύλαξη από αυτούς, είτε από το ότι περιέχει φάρη (υφάσματα). Αν προέρχεται από το φῶρες, δεν έχει υποστεί μεταβολή· αν όμως από τα φάρη που τοποθετούνται μέσα του, έχει υποστεί τροπή του α σε ω, όπως θᾶκος – θῶκος. Τα τρισύλλαβα σε -αμος που έχουν την παραλήγουσα φύσει μακρά, εφόσον δεν είναι κύρια ονόματα, τονίζονται όλα στη λήγουσα: χηραμός, οὐλαμός. Έτσι και φωραμός, και με προσθήκη του ι φωριαμός, στην Ιλιάδα Ω 228. Ο Ηρωδιανός στο Περί αττικών προσωδιών τοποθετεί την οξεία στην τρίτη συλλαβή από το τέλος, όχι σύμφωνα με την αναλογία αλλά ως αττικό τύπο. Η συνήθης χρήση πάντως το έχει οξύτονο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "3,2.21",
+      "source_grc_sha256": "ec91f65076bd4a416173604e06a7fe12ca6a8e8e47ffe9c652f213b1eb135f87",
+      "grc_characters": 184,
+      "modern_greek": "[Λεξικό Κυρίλλου, Cramer, Anecdota Parisiensia IV 181:] εἰλυός: οξύτονο, η φωλιά του θηρίου. Έτσι και ο Ηρωδιανός στο βιβλίο Περί αττικών τόνων, και επικρίνει εκείνους που κατατάσσουν τη λέξη στο ι.",
+      "requires_philological_review": true
+    }
+  ]
+}
