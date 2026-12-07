@@ -197,8 +197,8 @@
   "words": 6867,
   "next_ref": "2.156.1",
   "earliest_unindexed_ref": "2.156.1",
-  "exact_public_source_matches": 86,
-  "whitespace_only_matches": 0,
+  "exact_public_source_matches": 147,
+  "whitespace_only_matches": 1,
   "changes": [
     {
       "ref": "2.122.3",
@@ -260,5 +260,38 @@
     "run_id": 47765153175,
     "job_id": 146448505166,
     "source_grc_sha256": "f62a0d04a7902e309c2dfc6a767d9693308a5f7b441daf849a9b8b93d0415b68"
-  }
+  },
+  "whitespace_only_refs": [
+    "2.148.4"
+  ],
+  "source_proofs": [
+    {
+      "pass": 361,
+      "run_id": 47764083660,
+      "job_id": 146445115737,
+      "exact": 86,
+      "whitespace_only": 0
+    },
+    {
+      "pass": 370,
+      "run_id": 47764535562,
+      "job_id": 146446538630,
+      "exact": 39,
+      "whitespace_only": 1
+    },
+    {
+      "pass": 371,
+      "run_id": 47764996905,
+      "job_id": 146448011286,
+      "exact": 21,
+      "whitespace_only": 0
+    },
+    {
+      "pass": 372,
+      "run_id": 47765153175,
+      "job_id": 146448505166,
+      "exact": 1,
+      "whitespace_only": 0
+    }
+  ]
 }
