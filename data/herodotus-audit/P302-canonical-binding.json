@@ -1,0 +1,53 @@
+{
+  "format": "HELLENIKA Herodotus binding register v1",
+  "pass": 302,
+  "work_id": "elu-aa",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "canonical_total": 4338,
+  "book_I_total": 711,
+  "book_I_indexed": 711,
+  "book_II_public_total": 615,
+  "book_II_indexed": 615,
+  "work_indexed": 1326,
+  "remaining_work": 3012,
+  "source_proof_run": 47775482162,
+  "source_proof_job": 146481618916,
+  "deltas": [
+    {
+      "pass": 374,
+      "path": "data/translation-deltas/P374.json",
+      "blob": "8c64f93b15ada28052c3fe398a550817e6bee4ca",
+      "refs": [
+        "2.177.1",
+        "2.177.2",
+        "2.178.1",
+        "2.178.2",
+        "2.178.3",
+        "2.179.1",
+        "2.180.1",
+        "2.180.2",
+        "2.181.1",
+        "2.181.2",
+        "2.181.3",
+        "2.181.4",
+        "2.181.5",
+        "2.182.1",
+        "2.182.2"
+      ],
+      "words": 816
+    }
+  ],
+  "added": 15,
+  "words": 816,
+  "next_ref": "3.1.1",
+  "earliest_unindexed_ref": "3.1.1",
+  "exact_public_source_matches": 15,
+  "whitespace_only_matches": 0,
+  "status": "BOOK_II_TRANSLATION_COMPLETE_PUBLIC_REFERENCE_COVERAGE_FINAL_PHILOLOGICAL_REVIEW_PENDING",
+  "program": {
+    "session": 32,
+    "total_sessions": 50,
+    "target": 1302,
+    "remaining_to_target": 0
+  }
+}
