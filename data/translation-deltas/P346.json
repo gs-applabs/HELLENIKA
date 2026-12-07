@@ -1,0 +1,377 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 346,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fim-aa",
+  "edition_file": "editions/eulogikon-fim-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f49259e5e01c53667ac2858b91f3129918331a88",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "e90d8654265501084a0ac1e4dfc532ae375f2d78",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "ed965f6ed89ff740ad5d846789c6f5089e7506079989c1592410bd8f90320067",
+      "grc_characters": 18,
+      "modern_greek": "Να είσαι ανόητος και",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "3cb0f81d9e26daa46a55b0f2b80d0fc18324502e63ded8283880a4c06ae3cdde",
+      "grc_characters": 19,
+      "modern_greek": "να έχεις μυαλό χταποδιού.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 2",
+      "source_grc_sha256": "520b5c064ae74779453f35c40c9daad25f678262f8130b079dd733aa105e7412",
+      "grc_characters": 35,
+      "modern_greek": "Κούτσαινε· πιο γρήγορα θα γίνεις κεραυνόπληκτος [αβέβαιη σύνταξη].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 3",
+      "source_grc_sha256": "427d7e85cb4724617106da0430636acdcb1db3caeb2e3af84a47173452642c4d",
+      "grc_characters": 39,
+      "modern_greek": "Φαίνεται πως ένα πουλί, ο αιγίθαλλος, εμποδίζει την υπόθεση.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 6",
+      "source_grc_sha256": "4434567e993af16b0846feca69fc76a7d1bcf7550539af1ac1054d4c52688a96",
+      "grc_characters": 9,
+      "modern_greek": "Βασίλισσα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 7",
+      "source_grc_sha256": "50accaf4689da3cedf8b92e2e255672f2773a73d0c04afdf1078c019b707a6b0",
+      "grc_characters": 12,
+      "modern_greek": "Μηχανευόμενος δόλους.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "book 8",
+      "source_grc_sha256": "dcf1ac1e0271c8698d24800cc4725253f919ee375742cf4138630922f80e9f7a",
+      "grc_characters": 7,
+      "modern_greek": "Θα κρεμάσω.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "8",
+      "label": "book 9",
+      "source_grc_sha256": "fe6c04138cf9454f52a440968ee11df81517dc688557ce8cf9b6bb8dedfe22d4",
+      "grc_characters": 7,
+      "modern_greek": "Κατάλληλο για πόση / πόσιμο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "9",
+      "label": "book 10.1",
+      "source_grc_sha256": "eb3591ebe5d682501fe2e2d8b3857a351c0b8187ba18386c7d1658237303af18",
+      "grc_characters": 11,
+      "modern_greek": "Επειδή περίπου",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "10",
+      "label": "book 10.2",
+      "source_grc_sha256": "d7fe64b682c452baaaa5758d8c26897b4ebc261476b0bcd36749c41ec381de3b",
+      "grc_characters": 14,
+      "modern_greek": "[…] κοντά στους",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "11",
+      "label": "book 10.3",
+      "source_grc_sha256": "d5456876ae5c20ff41ed19081e5e67d2b933e8edbd54c8279e168c6c7cb03173",
+      "grc_characters": 11,
+      "modern_greek": "τρεις ολόκληρους μήνες",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "12",
+      "label": "book 10.4",
+      "source_grc_sha256": "079439d55b6ba182bdf7816bb559d2be0d39dde55114e755fe22b865ae69847a",
+      "grc_characters": 21,
+      "modern_greek": "φυλάω τον Ενδυμίωνα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "13",
+      "label": "book 12.1",
+      "source_grc_sha256": "e1d00a038af20a123f8ff8541824dbb9d6abd0f89c48cba6851d91b8b3125f7f",
+      "grc_characters": 9,
+      "modern_greek": "Ασθενειών.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "14",
+      "label": "book 12.2",
+      "source_grc_sha256": "e000e725cb5cbd2f94040f00ba0ec3bb575cf6a36c3e1bff8b296c07f43d13f9",
+      "grc_characters": 11,
+      "modern_greek": "Βάρους ή αξίας ενός ταλάντου [πληθυντικός].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "15",
+      "label": "book 13",
+      "source_grc_sha256": "683bcfbaf706eb0506f8ebf7073f33fd4ea4d1df48055029991f066bbaca6a6a",
+      "grc_characters": 10,
+      "modern_greek": "Υπηρετούσα / υπηρετούσαν [αμφίσημος τύπος].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "16",
+      "label": "book 14",
+      "source_grc_sha256": "85fa5232bb5d2790947acf30c3ca532fe93d08e9ca2283303cf159fc101ea254",
+      "grc_characters": 36,
+      "modern_greek": "Πέντε υποδουλωμένοι άνθρωποι, ένα ζευγάρι νεαρών βοδιών.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "17",
+      "label": "book 15",
+      "source_grc_sha256": "317a4e4c738d15f24b05c6569b2d50c9948507fb22e5386dbd84f3b6ab528142",
+      "grc_characters": 26,
+      "modern_greek": "Αναμειγνύουν και εξαφανίζουν.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "18",
+      "label": "book 17.1",
+      "source_grc_sha256": "ad6e691393ddd4677d2be09103908d093496d2b6e1a16ba1820ace8d29a1fb8b",
+      "grc_characters": 38,
+      "modern_greek": "(Β) Για ποιο λόγο λεπτοκομμένο κόλιανδρο; (Β) Για να",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "19",
+      "label": "book 17.2",
+      "source_grc_sha256": "46c6385bae198c0c02adb802ab3ac5156ecd34be1ee17ca268b7e512a873ae14",
+      "grc_characters": 51,
+      "modern_greek": "μπορείς να πασπαλίζεις με αλάτι τους λαγούς που τυχόν πιάσουμε.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "20",
+      "label": "book 18",
+      "source_grc_sha256": "1990ed95ea73f5fe46d48692544564332ccbf44e9dc531ab572caa4c158ddefa",
+      "grc_characters": 8,
+      "modern_greek": "Να ανεβάζει / να βάζει κάποιον να ανέβει.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "21",
+      "label": "book 19.1",
+      "source_grc_sha256": "025ca7aeda7f93866fedefe568431ceeabd79effe537d5357413880a72b40cbf",
+      "grc_characters": 21,
+      "modern_greek": "Έτυχε να βρίσκομαι [ερχόμενος] από την εξοχή",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "22",
+      "label": "book 19.2",
+      "source_grc_sha256": "3d1172f9a897a4547f3306fe59a986a9d8a278d84b3593f9661eba12044959a6",
+      "grc_characters": 86,
+      "modern_greek": "φέρνοντας πάρα πολλούς [απροσδιόριστο αντικείμενο] στη γιορτή, γύρω στους είκοσι· και βλέπω από ψηλά αμέτρητο πλήθος ανθρώπων ολόγυρα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "23",
+      "label": "book 20",
+      "source_grc_sha256": "f43dd2d75f18c74bf47b4de89ee2eb8d93fcd2f5f0c82ba0d95294ec8862d06c",
+      "grc_characters": 44,
+      "modern_greek": "Έπαιζε αυλό, με το στόμα καλυμμένο με χαλκό, κρατώντας και λήκυθο [δυσχερής εικόνα].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "24",
+      "label": "book 21",
+      "source_grc_sha256": "edc768ede87b883dce2eaf590ac256d5e470497b6ce12de76c0c08bcadd8a324",
+      "grc_characters": 9,
+      "modern_greek": "Λαίμαργους.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "25",
+      "label": "book 22.1",
+      "source_grc_sha256": "959b7ba120709288adc7a3b6ed0d5d116b1b0ca33006aaee1a52c7fa73214bb1",
+      "grc_characters": 38,
+      "modern_greek": "Γιατί αυτός εδώ είναι ο ίδιος· αν βγάλω κιχ για κάτι απ’ όσα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "26",
+      "label": "book 22.2",
+      "source_grc_sha256": "e553416cebac727ab05e2666f699351dea72248e3c13565a3ada4a16944fc859",
+      "grc_characters": 8,
+      "modern_greek": "σου λέω,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "27",
+      "label": "book 22.3",
+      "source_grc_sha256": "fe3b5737f9ddea95ce27eecb4e9d1b0d3e9f7601f5c06ba2033ef62c80a71cb0",
+      "grc_characters": 5,
+      "modern_greek": "περισσότερο",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "28",
+      "label": "book 22.4",
+      "source_grc_sha256": "97dfd4d1978fe58769fe1ef49c8ef09f47e2d1a2c0422b1b16ae7686c9938647",
+      "grc_characters": 18,
+      "modern_greek": "από ένα ποντικάκι που ακόμη θηλάζει —",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "29",
+      "label": "book 23.1",
+      "source_grc_sha256": "e5b86424d7aa1a20b5c3a36b651e641c0e8bf5d6297c3606870cb23b583f14dc",
+      "grc_characters": 8,
+      "modern_greek": "Αφού άλειψε με μύρο.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "30",
+      "label": "book 23.2",
+      "source_grc_sha256": "76b93f5bbf73080ff45bc20b818cd69dc6a9d46c962c8fd3b25f43d914426794",
+      "grc_characters": 32,
+      "modern_greek": "Έκλεισε κρυφά μαζί [κάποιον] αντί για τον εαυτό της.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "31",
+      "label": "book 24",
+      "source_grc_sha256": "7efe1cd49c0243737fcf9c93a92730801ee0e1a3db65bb84a0415797aa4e3cb4",
+      "grc_characters": 26,
+      "modern_greek": "Κιόλας έβαλε στη φωτιά μια χύτρα με ραπάνια.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "32",
+      "label": "book 25",
+      "source_grc_sha256": "986b44691b6fcec0ec875066809a430ad9d2f14406ba7e64b201f0e98c4ed0cb",
+      "grc_characters": 7,
+      "modern_greek": "Συκωτάκι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "33",
+      "label": "book 26",
+      "source_grc_sha256": "0c6aaa356ca7617d943ec24d2b3df66f9dcb9059e981f4198d5b2385f0c7c294",
+      "grc_characters": 39,
+      "modern_greek": "Τώρα λοιπόν, ζώντας στην πόλη, θα μπορούσε να γίνει εκλεπτυσμένος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "34",
+      "label": "book 27.1",
+      "source_grc_sha256": "3138774d0d9711827ca9fcdb075b28854cf2f2dad2f39804be7878babcd2ab0e",
+      "grc_characters": 19,
+      "modern_greek": "Και μα τον Δία, κι άλλα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "35",
+      "label": "book 27.2",
+      "source_grc_sha256": "5c77c6c62c33af3a16d16a0f96a6bef702782ef8ad567d4e8ce6929d560e40d3",
+      "grc_characters": 18,
+      "modern_greek": "μικροσκεύη του σπιτιού.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "36",
+      "label": "book 29",
+      "source_grc_sha256": "1158b79e1fcfd875ce81738fa9e733b46b6c0d658487d96e469ace0cd840de9b",
+      "grc_characters": 23,
+      "modern_greek": "Βίασε τη γυναίκα μου [ή: της άσκησε βία].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "37",
+      "label": "book 30",
+      "source_grc_sha256": "0335a4ba6ee3ca70aeb1c49a28053adefc20e9c14440ac3f134b1ceb07031855",
+      "grc_characters": 15,
+      "modern_greek": "Σε πλησιάζει / σε παραβάλλει.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "38",
+      "label": "book 31",
+      "source_grc_sha256": "0272dba999339fc7a618cf1b28afa50055e7f8d2b88e46399aaefa779d8cfa15",
+      "grc_characters": 6,
+      "modern_greek": "Καυχησιάρης.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "39",
+      "label": "book 32",
+      "source_grc_sha256": "fe7e2050076fea9a3cfa1bdc98fe6e14aa792f58659809388d6468d818b54b03",
+      "grc_characters": 6,
+      "modern_greek": "Γυναίκα!",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "40",
+      "label": "book 33",
+      "source_grc_sha256": "1c4771a248702c5cc19836e0480f2179d9858e9321688c416706304f406399ae",
+      "grc_characters": 8,
+      "modern_greek": "Σκυλάκι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "41",
+      "label": "book 34",
+      "source_grc_sha256": "af94b307931d2d39aaf04f691fcc5f52bbc8ad3188062261cb71d65f1ca8174e",
+      "grc_characters": 8,
+      "modern_greek": "Να μετρήσει.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "42",
+      "label": "book 36.1",
+      "source_grc_sha256": "bb0756f27972a008ca09548f740caaca1095565f85b580c657f5e8f93feb994d",
+      "grc_characters": 20,
+      "modern_greek": "Κι έτρωγα τον εαυτό μου, σαν",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "43",
+      "label": "book 36.2",
+      "source_grc_sha256": "646ef4bfe097eb67da0397cd0f10f0ad22422032d5d1a3c096fd939f9d63ecd9",
+      "grc_characters": 10,
+      "modern_greek": "το χταπόδι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "44",
+      "label": "book 38",
+      "source_grc_sha256": "1a2e9f4fd86469eb33168ade16086c31fa2636f587aace8f6896bba7fd2e6a58",
+      "grc_characters": 8,
+      "modern_greek": "Θεράπνες [πιθανό τοπωνύμιο].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "45",
+      "label": "book 39",
+      "source_grc_sha256": "9274b679a471d37e89a216ecd4eefd72e54e92132b06d55a325d02be6d23451a",
+      "grc_characters": 7,
+      "modern_greek": "Κότυλοι [κύπελλα ή μονάδες χωρητικότητας].",
+      "requires_philological_review": true
+    }
+  ]
+}
