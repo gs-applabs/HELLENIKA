@@ -164,8 +164,11 @@ def main():
                     src=actual[ref]
                     if s["grc"]!=src["grc"] or s["label"]!=src.get("label","") or s["source_grc_sha256"]!=hashlib.sha256(src["grc"].encode("utf-8")).hexdigest():
                         raise ValueError("SHORT source mismatch: "+wid+"/"+ref)
-                    if not str(s.get("modern_greek","")).strip() or not str(s.get("editorial_note","")).strip():
-                        raise ValueError("SHORT missing rendering or note: "+wid+"/"+ref)
+                    rendering=s.get("modern_greek")
+                    if (rendering is not None and (not isinstance(rendering,str) or not rendering.strip())) or not str(s.get("editorial_note","")).strip():
+                        raise ValueError("SHORT invalid rendering or missing note: "+wid+"/"+ref)
+                    if rendering is None and s.get("requires_philological_review") is not True:
+                        raise ValueError("SHORT null rendering without review flag: "+wid+"/"+ref)
                 if refs!=set(actual):
                     raise ValueError("SHORT incomplete ref inventory: "+wid)
                 fingerprint=hashlib.sha256("\\n".join(actual[ref]["grc"] for ref in actual).encode("utf-8")).hexdigest()
@@ -173,7 +176,9 @@ def main():
                 status=work.get("review_status","ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED")
                 existing=set(edition.get("directGreek",{}).get("sections",{}))|delta.get(wid,set())
                 internally_reviewed=status=="INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED" and all(s.get("requires_philological_review") is False for s in work["sections"])
-                entry={"work_id":wid,"bundle":work["bundle"],"draft_file":str(draft_path.relative_to(ROOT)),"sections":len(refs),"status":status,"existing_translation_refs":sorted(refs&existing),"source_fingerprint":fingerprint,"internally_reviewed":internally_reviewed}
+                nonempty_renderings=sum(isinstance(s.get("modern_greek"),str) and bool(s["modern_greek"].strip()) for s in work["sections"])
+                partial_or_summary=status in {"PARTIAL_TRANSLATION_NOT_RUNTIME_ELIGIBLE","HISTORICAL_SUMMARY_ONLY","FRAGMENTARY_TRACE_ONLY"}
+                entry={"work_id":wid,"bundle":work["bundle"],"draft_file":str(draft_path.relative_to(ROOT)),"sections":len(refs),"status":status,"nonempty_renderings":nonempty_renderings,"unrendered_sections":len(refs)-nonempty_renderings,"partial_or_summary":partial_or_summary,"existing_translation_refs":sorted(refs&existing),"source_fingerprint":fingerprint,"internally_reviewed":internally_reviewed}
                 short_report.append(entry)
                 if internally_reviewed and not refs&existing:
                     short_reviewed.append(entry)
@@ -186,11 +191,18 @@ def main():
     def cohort_stats(ids):
         records=[short_by_id[wid] for wid in sorted(ids & short_seen)]
         return {"total":len(ids),"processed":len(records),"missing":sorted(ids-short_seen),"internally_reviewed":sum(x["internally_reviewed"] for x in records),"runtime_covered":sum(len(x["existing_translation_refs"])==x["sections"] for x in records),"sections":sum(x["sections"] for x in records),"status_counts":dict(Counter(x["status"] for x in records))}
-    write_json(args.output/"short-cohort-progress.json",{"status":"STRUCTURAL_AUDIT_NOT_INDEPENDENT_PHILOLOGICAL_CERTIFICATION","first":cohort_stats(first_ids),"second":cohort_stats(second_ids),"combined":cohort_stats(first_ids|second_ids)})
+    third_index=json.loads((ROOT/"data/library-audit/P298/cd9b816b0acd/short-next-untranslated-index.json").read_text(encoding="utf-8"))
+    third_ids={w["work_id"] for w in third_index["works"]}
+    if len(third_ids)!=100 or third_ids & (first_ids|second_ids):
+        raise ValueError("Invalid third SHORT cohort")
+    third_stats=cohort_stats(third_ids)
+    third_stats["partial_or_summary_records"]=sum(short_by_id[wid]["partial_or_summary"] for wid in third_ids & short_seen)
+    third_stats["unrendered_sections"]=sum(short_by_id[wid]["unrendered_sections"] for wid in third_ids & short_seen)
+    write_json(args.output/"short-cohort-progress.json",{"status":"STRUCTURAL_AUDIT_NOT_INDEPENDENT_PHILOLOGICAL_CERTIFICATION","first":cohort_stats(first_ids),"second":cohort_stats(second_ids),"third":third_stats,"combined":cohort_stats(first_ids|second_ids|third_ids),"subsequent_processed":len(short_seen-(first_ids|second_ids|third_ids))})
     write_json(args.output/"short-draft-audit.json",{"status":"SOURCE_ALIGNMENT_VERIFIED_NOT_RUNTIME_CERTIFICATION","first_group_total":len(first_ids),"first_group_processed":len(first_done),"first_group_missing":sorted(first_ids-short_seen),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"internally_reviewed_records":sum(x["internally_reviewed"] for x in short_report),"status_counts":dict(Counter(x["status"] for x in short_report)),"exact_parallel_groups":[v for v in short_fingerprints.values() if len(v)>1],"records":short_report})
     write_json(args.output/"short-reviewed-integration-candidates.json",{"status":"CANDIDATES_ONLY_NOT_APPLIED","records":short_reviewed,"note":"Source alignment and absence of an existing translation are structural checks, not independent philological certification."})
     next_index=[]
-    for rank,candidate in enumerate((x for x in short_candidates if x["work_id"] not in short_seen and x["work_id"] not in first_ids and x["work_id"] not in second_ids),1):
+    for rank,candidate in enumerate((x for x in short_candidates if x["work_id"] not in short_seen and x["work_id"] not in first_ids and x["work_id"] not in second_ids and x["work_id"] not in third_ids),1):
         if rank>100: break
         filename=f"short-next-{candidate['work_id']}-source.json"
         write_json(args.output/filename,candidate)
