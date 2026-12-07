@@ -8,15 +8,15 @@
   "book_I_indexed": 711,
   "book_II_public_total": 615,
   "book_II_indexed": 615,
-  "work_indexed": 1326,
-  "remaining_work": 3012,
+  "work_indexed": 1346,
+  "remaining_work": 2992,
   "source_proof_run": 47775482162,
   "source_proof_job": 146481618916,
   "deltas": [
     {
       "pass": 374,
       "path": "data/translation-deltas/P374.json",
-      "blob": "8c64f93b15ada28052c3fe398a550817e6bee4ca",
+      "blob": "9dbc4babc3a24f8d654f78a5dee22fa58db0e9d2",
       "refs": [
         "2.177.1",
         "2.177.2",
@@ -34,20 +34,66 @@
         "2.182.1",
         "2.182.2"
       ],
-      "words": 816
+      "words": 822
+    },
+    {
+      "pass": 392,
+      "path": "data/translation-deltas/P392.json",
+      "blob": "aae85330d6263c065ebaf49531d425639913e2b0",
+      "refs": [
+        "3.1.1",
+        "3.1.2",
+        "3.1.3",
+        "3.1.4",
+        "3.1.5",
+        "3.2.1",
+        "3.2.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.4.1",
+        "3.4.2",
+        "3.4.3",
+        "3.5.1",
+        "3.5.2",
+        "3.5.3",
+        "3.6.1",
+        "3.6.2",
+        "3.7.1",
+        "3.7.2"
+      ],
+      "words": 1083
     }
   ],
-  "added": 15,
-  "words": 816,
-  "next_ref": "3.1.1",
-  "earliest_unindexed_ref": "3.1.1",
-  "exact_public_source_matches": 15,
+  "added": 35,
+  "words": 1905,
+  "next_ref": "3.8.1",
+  "earliest_unindexed_ref": "3.8.1",
+  "exact_public_source_matches": 35,
   "whitespace_only_matches": 0,
-  "status": "BOOK_II_TRANSLATION_COMPLETE_PUBLIC_REFERENCE_COVERAGE_FINAL_PHILOLOGICAL_REVIEW_PENDING",
+  "status": "BOOK_II_TRANSLATION_COMPLETE_CANONICAL_COVERAGE_VERIFIED_FINAL_PHILOLOGICAL_REVIEW_PENDING_BOOK_III_STARTED",
   "program": {
     "session": 32,
     "total_sessions": 50,
     "target": 1302,
     "remaining_to_target": 0
-  }
+  },
+  "book_II_canonical_total": 615,
+  "book_III_canonical_total": 527,
+  "book_III_indexed": 20,
+  "source_proofs": [
+    {
+      "pass": 374,
+      "run_id": 47775482162,
+      "job_id": 146481618916,
+      "exact": 15
+    },
+    {
+      "pass": 392,
+      "run_id": 47776676705,
+      "job_id": 146485485726,
+      "exact": 20
+    }
+  ],
+  "review_path": "data/herodotus-editorial-reviews/P302-euterpe-targeted-review-el.json"
 }
