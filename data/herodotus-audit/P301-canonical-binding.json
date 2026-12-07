@@ -6,9 +6,9 @@
   "canonical_total": 4338,
   "book_I_total": 711,
   "book_I_indexed": 711,
-  "book_II_indexed": 470,
-  "work_indexed": 1181,
-  "remaining_work": 3157,
+  "book_II_indexed": 532,
+  "work_indexed": 1243,
+  "remaining_work": 3095,
   "source_proof_run": 47764083660,
   "source_proof_job": 146445115737,
   "deltas": [
@@ -105,12 +105,98 @@
         "2.139.3"
       ],
       "words": 3965
+    },
+    {
+      "pass": 370,
+      "path": "data/translation-deltas/P370.json",
+      "blob": "8823713c781fbb9b2af05dd11a8f95e82fedb9bb",
+      "refs": [
+        "2.140.1",
+        "2.140.2",
+        "2.141.1",
+        "2.141.2",
+        "2.141.3",
+        "2.141.4",
+        "2.141.5",
+        "2.141.6",
+        "2.142.1",
+        "2.142.2",
+        "2.142.3",
+        "2.142.4",
+        "2.143.1",
+        "2.143.2",
+        "2.143.3",
+        "2.143.4",
+        "2.144.1",
+        "2.144.2",
+        "2.145.1",
+        "2.145.2",
+        "2.145.3",
+        "2.145.4",
+        "2.146.1",
+        "2.146.2",
+        "2.147.1",
+        "2.147.2",
+        "2.147.3",
+        "2.147.4",
+        "2.148.1",
+        "2.148.2",
+        "2.148.3",
+        "2.148.4",
+        "2.148.5",
+        "2.148.6",
+        "2.148.7",
+        "2.149.1",
+        "2.149.2",
+        "2.149.3",
+        "2.149.4",
+        "2.149.5"
+      ],
+      "words": 1811
+    },
+    {
+      "pass": 371,
+      "path": "data/translation-deltas/P371.json",
+      "blob": "a833ad43385bd5985241f50f56697afd5bd51c06",
+      "refs": [
+        "2.150.1",
+        "2.150.2",
+        "2.150.3",
+        "2.150.4",
+        "2.151.1",
+        "2.151.2",
+        "2.151.3",
+        "2.152.1",
+        "2.152.2",
+        "2.152.3",
+        "2.152.4",
+        "2.152.5",
+        "2.153.1",
+        "2.154.1",
+        "2.154.2",
+        "2.154.3",
+        "2.154.4",
+        "2.154.5",
+        "2.155.1",
+        "2.155.2",
+        "2.155.3"
+      ],
+      "words": 1023
+    },
+    {
+      "pass": 372,
+      "path": "data/translation-deltas/P372.json",
+      "blob": "b36227547010102f23e9de8eb86dd7d7eb031cf6",
+      "refs": [
+        "2.121.1"
+      ],
+      "words": 68
     }
   ],
-  "added": 86,
-  "words": 3965,
-  "next_ref": "2.140.1",
-  "earliest_unindexed_ref": "2.140.1",
+  "added": 148,
+  "words": 6867,
+  "next_ref": "2.156.1",
+  "earliest_unindexed_ref": "2.156.1",
   "exact_public_source_matches": 86,
   "whitespace_only_matches": 0,
   "changes": [
@@ -167,6 +253,12 @@
     "minimum": 868,
     "target": 1302,
     "remaining_to_minimum": 0,
-    "remaining_to_target": 121
+    "remaining_to_target": 59
+  },
+  "omitted_intro_recovered": {
+    "ref": "2.121.1",
+    "run_id": 47765153175,
+    "job_id": 146448505166,
+    "source_grc_sha256": "f62a0d04a7902e309c2dfc6a767d9693308a5f7b441daf849a9b8b93d0415b68"
   }
 }

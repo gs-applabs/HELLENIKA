@@ -1,0 +1,39 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 372,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "1_EXACT_SOURCE_MATCH_PINNED_CORPUS; PREVIOUSLY_OMITTED_CHAPTER_121_INTRODUCTION; FINAL_SEMANTIC_REVIEW_PENDING",
+  "staged_draft_blob": "604b593903c60d90b1096d0c394e43c16d5bda4d",
+  "staged_draft_blobs": [
+    {
+      "path": "data/herodotus-editorial-reviews/HER-301-euterpe-sections-121-introduction-el.json",
+      "blob": "604b593903c60d90b1096d0c394e43c16d5bda4d"
+    }
+  ],
+  "source_audit": {
+    "run_id": 47765153175,
+    "job_id": 146448505166,
+    "canonical_hashes_from_pinned_corpus": true,
+    "external_xml_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+    "exact_matches": 1,
+    "whitespace_only_matches": 0,
+    "whitespace_only_refs": []
+  },
+  "entries": [
+    {
+      "ref": "2.121.1",
+      "label": "Ενότητα 2.121.1",
+      "grc_characters": 431,
+      "source_grc_sha256": "f62a0d04a7902e309c2dfc6a767d9693308a5f7b441daf849a9b8b93d0415b68",
+      "modern_greek": "Τον Πρωτέα, έλεγαν, διαδέχτηκε στη βασιλεία ο Ραμψίνιτος, ο οποίος άφησε ως μνημεία τα προπύλαια του ιερού του Ηφαίστου που βλέπουν προς τη δύση. Απέναντι από τα προπύλαια έστησε δύο ανδριάντες ύψους είκοσι πέντε πήχεων. Από αυτούς οι Αιγύπτιοι ονομάζουν εκείνον που στέκεται προς τον βορρά Θέρος και εκείνον προς τον νότο Χειμώνα. Τον ονομαζόμενο Θέρος τον προσκυνούν και τον τιμούν, ενώ στον ονομαζόμενο Χειμώνα κάνουν τα αντίθετα.",
+      "requires_philological_review": true
+    }
+  ]
+}
