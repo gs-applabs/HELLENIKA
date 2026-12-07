@@ -1,0 +1,225 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 386,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hps-ay",
+  "edition_file": "editions/eulogikon-hps-ay.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "3c3548cb9d844abc1ef46282fd9542ebfe6b6ca3",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "c18db929b2d18142e5aa88f65df689b83cbecca1",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "2",
+      "source_grc_sha256": "2e3ccfeb93e91ca1994da11c909fe8dfab92c39a8e728470ea1acb51dd1d0420",
+      "grc_characters": 29,
+      "modern_greek": "Α: Μήπως είναι όνειρο αυτό;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2.1",
+      "source_grc_sha256": "a9696884ddb70e1245214bc893ce8462c84b13cc18f5a5098491e919ae60ea5c",
+      "grc_characters": 18,
+      "modern_greek": "Β: Αν κοιμόμαστε.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "2.2",
+      "source_grc_sha256": "6032f4a162616e9c68920628786e46038eff8c07314fb3816527c52f13488609",
+      "grc_characters": 21,
+      "modern_greek": "[…] πέντε τάλαντα μαζί",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "2.3",
+      "source_grc_sha256": "8c839ae311d1f4b70b1f3a1d93cb4392c835aee46b15ddbd439aa158e80e8305",
+      "grc_characters": 11,
+      "modern_greek": "[…] στολισμό.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "4",
+      "source_grc_sha256": "6758fcd8df593dd07f05c4bba827a0b8f20e0483c1b1e3a2670e90f5cb99fcbe",
+      "grc_characters": 17,
+      "modern_greek": "Α: Δεν είμαι ξύπνιος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "5.1",
+      "source_grc_sha256": "730d0678c7c612a33b8e5b852fbb6386d90752f984247b42de1b12390a7bf635",
+      "grc_characters": 30,
+      "modern_greek": "Β: […] ήδη ετοιμάζει τους γάμους",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "5.2",
+      "source_grc_sha256": "89ad6ca0693e5ab6fb69700b234a0b9cf58a3c00907133d4a48e7d690baf3535",
+      "grc_characters": 10,
+      "modern_greek": "χτυπώντας παλαμάκια [αβέβαιο συμπλήρωμα].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "8",
+      "label": "6",
+      "source_grc_sha256": "4543b7a7f78fedfd266c4857277e9610c3e67cd3c1d5e99e3c3d3ca88ffe952d",
+      "grc_characters": 14,
+      "modern_greek": "Α: Τι λες;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "9",
+      "label": "6.1",
+      "source_grc_sha256": "3ada298c3462c1292cc692457b063c2015e609ce342a13b092e64b8da0e9bcb9",
+      "grc_characters": 15,
+      "modern_greek": "Β: Χτυπώντας παλαμάκια· εγώ",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "10",
+      "label": "6.2",
+      "source_grc_sha256": "8261164e061f580ad54f1e828463956e552490d94db7c9172bb8d1ef0739b462",
+      "grc_characters": 19,
+      "modern_greek": "[…] ήμουν παρών το δειλινό.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "11",
+      "label": "7.1",
+      "source_grc_sha256": "0ded8b46c52bb143ccf48fa24e3a847a9363b4b6ce23dedc9baf831510128ee4",
+      "grc_characters": 11,
+      "modern_greek": "Α: Και λοιπόν;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "12",
+      "label": "7.2",
+      "source_grc_sha256": "ae034ee66872b3a224bc0df0e44527d1ca2b22ee556bec0ed7ce71d11eb7bd76",
+      "grc_characters": 21,
+      "modern_greek": "Β: Καθισμένος μιλά.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "13",
+      "label": "7.3",
+      "source_grc_sha256": "73fcd2f2fdafeda739e06f2c4060e94855df392a8165a00a9c60d9d3e1682575",
+      "grc_characters": 12,
+      "modern_greek": "Α: Με ποιον;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "14",
+      "label": "9",
+      "source_grc_sha256": "ea86b9b44d35d6591b52d869bdc64ae485baf8e43dc010d95487c4ae58fbc667",
+      "grc_characters": 12,
+      "modern_greek": "Β: Με τον Χαιρέα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "15",
+      "label": "9",
+      "source_grc_sha256": "e303413aca6e3f667e3d6a4c69caf8340ec20ff1d87ee0a5bcf50ddfb6583518",
+      "grc_characters": 17,
+      "modern_greek": "Α: Πού; Θέλω",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "17",
+      "label": "10.1",
+      "source_grc_sha256": "4d4a14955123bd3caa4ae970087b8f0b909cac4f15c5aaad3da58b3a79f2dba8",
+      "grc_characters": 29,
+      "modern_greek": "Β: Κάπου κοντά υπάρχει ένα κάθισμα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "18",
+      "label": "10.2",
+      "source_grc_sha256": "9ba80a8dc3c8d3e47c4a3c9f16788a6250c938eac183c1c89bd5637e81d5e0ef",
+      "grc_characters": 23,
+      "modern_greek": "το ξέρεις βέβαια, στα δεξιά·",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "20",
+      "label": "12.1",
+      "source_grc_sha256": "cf287b009365af3a8ac5458efbedf823ecce3dc988b26fa067ba8a959ac67ad3",
+      "grc_characters": 17,
+      "modern_greek": "[Αβέβαιος ομιλητής:] Θα δω μπαίνοντας.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "21",
+      "label": "12.2",
+      "source_grc_sha256": "237467c56e401b4093a6e52a33b637c7a8bc78c4d606a093247ea2bc457186c4",
+      "grc_characters": 38,
+      "modern_greek": "Άδικα λοιπόν έχω κακολογήσει την Τύχη·",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "22",
+      "label": "12.3",
+      "source_grc_sha256": "24ac67b1cc4d38f6a5be12d843d55d86ec13d98a0545a2814e4bd899909af674",
+      "grc_characters": 38,
+      "modern_greek": "γιατί κάπου την είχα κατηγορήσει πως είναι τυφλή,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "23",
+      "label": "15.1",
+      "source_grc_sha256": "24a1fb465d9494baec48f73729e5b9b6b34f998d7d0d113d69929593f8abac6e",
+      "grc_characters": 37,
+      "modern_greek": "τώρα όμως με έσωσε, καθώς φαίνεται, βλέποντας κάτι.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "24",
+      "label": "15.2",
+      "source_grc_sha256": "a1769a8bf523821db7914a8b5a7fa62dd0db35a72cf7ce57c7ef800bf07225b3",
+      "grc_characters": 45,
+      "modern_greek": "Μοχθούσα ο ίδιος, αλλά με τους μόχθους μου",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "25",
+      "label": "15.3",
+      "source_grc_sha256": "58880382ce4d1735d3cbf83c5b50b194e55246bf2a354bfe758a48626f5d8356",
+      "grc_characters": 41,
+      "modern_greek": "δεν κέρδιζα τίποτε περισσότερο· γιατί αυτά δεν θα τα είχα πετύχει",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "26",
+      "label": "15.4",
+      "source_grc_sha256": "378dfcf0ef4aa4b2aa9a210a27d34a5b9e6065c69b8ff7a81196e34b0f5daa06",
+      "grc_characters": 41,
+      "modern_greek": "αν δεν με βοηθούσε. Ώστε κανείς, για όνομα των θεών,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "27",
+      "label": "15.5",
+      "source_grc_sha256": "e4760ba9892352480fb236df96c60d2945e89c59d16aeee4f5e9812390e1c74e",
+      "grc_characters": 33,
+      "modern_greek": "όταν δυστυχεί, να μην αποθαρρύνεται ποτέ υπερβολικά·",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "28",
+      "label": "20",
+      "source_grc_sha256": "1c3c0b05e186fd7d44bf4e538f0904dbf4e7972485cc6b63f3f9392adf18f357",
+      "grc_characters": 39,
+      "modern_greek": "γιατί ίσως αυτό γίνεται αφορμή κάποιου αγαθού.",
+      "requires_philological_review": true
+    }
+  ]
+}
