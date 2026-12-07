@@ -1,0 +1,178 @@
+{
+  "format": "HELLENIKA Herodotus consolidation review v1",
+  "pass": 302,
+  "work_id": "elu-aa",
+  "book": 2,
+  "language": "el",
+  "status": "TARGETED_SEMANTIC_AND_CRITICAL_APPARATUS_REVIEW_APPLIED_FINAL_CERTIFICATION_PENDING",
+  "base_commit": "414ba7f5dc839d9eef98ad26da8139cea36fca53",
+  "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "coverage": {
+    "public_sections": 615,
+    "unique_indexed_sections": 615,
+    "semantic_review_scope": "2.156.1–2.182.2",
+    "semantic_review_sections": 83,
+    "additional_critical_refs": [
+      "2.40.1",
+      "2.86.2",
+      "2.90.2",
+      "2.116.2",
+      "2.143.4",
+      "2.148.4"
+    ],
+    "critical_ref_count": 7
+  },
+  "critical_notes": [
+    {
+      "ref": "2.90.2",
+      "decision": "Use corrected οἱ rather than erroneous αἱ; existing translation already conveys the priests accurately."
+    },
+    {
+      "ref": "2.175.4",
+      "decision": "Preserve source lacuna, do not supply unsupported width."
+    }
+  ],
+  "changes": [
+    {
+      "pass": 319,
+      "path": "data/translation-deltas/P319.json",
+      "previous_blob": "42f05a6bed7a2b721b8fd2f5f11f0d6c6b964880",
+      "revised_blob": "1d2572caeb22bb3cf8fb2878a70f14909532ca23",
+      "changes": [
+        {
+          "ref": "2.40.1",
+          "from": "τελούν τη μεγαλύτερη γιορτή.",
+          "to": "τελούν τη μεγαλύτερη γιορτή. […]",
+          "note": "Preserve TEI ellipsis at end."
+        }
+      ]
+    },
+    {
+      "pass": 341,
+      "path": "data/translation-deltas/P341.json",
+      "previous_blob": "3268558e46130ff0b9a558b3cfc9d1a675fd368a",
+      "revised_blob": "3788e2bb62f256a4709921fe60d5d81993a315ed",
+      "changes": [
+        {
+          "ref": "2.86.2",
+          "from": "ζωγραφισμένα ώστε να τους μοιάζουν.",
+          "to": "ζωγραφισμένα ώστε να τους μοιάζουν […].",
+          "note": "Preserve lacuna after μεμιμημένα."
+        }
+      ]
+    },
+    {
+      "pass": 348,
+      "path": "data/translation-deltas/P348.json",
+      "previous_blob": "1937884e35b1edae3a5ff0bff066bcfb017e8ea6",
+      "revised_blob": "e49d442a3ba53245018356820b587676b70f106b",
+      "changes": [
+        {
+          "ref": "2.116.2",
+          "from": "Γιατί στην Ιλιάδα",
+          "to": "[Γιατί] στην Ιλιάδα",
+          "note": "Mark deleted γὰρ retained in canonical source."
+        }
+      ]
+    },
+    {
+      "pass": 370,
+      "path": "data/translation-deltas/P370.json",
+      "previous_blob": "8823713c781fbb9b2af05dd11a8f95e82fedb9bb",
+      "revised_blob": "d047d56c79607faa0ff496d44d541ca3b04b886c",
+      "changes": [
+        {
+          "ref": "2.143.4",
+          "from": "καθένα με την ονομασία πίρωμις",
+          "to": "[καθένα με την ονομασία πίρωμις]",
+          "note": "Mark editorial deletion πίρωμιν ἐπονομαζόμενον."
+        },
+        {
+          "ref": "2.148.4",
+          "from": "Γιατί έχει",
+          "to": "[Γιατί] έχει",
+          "note": "Mark deleted γὰρ retained by pinned canonical source."
+        }
+      ]
+    },
+    {
+      "pass": 373,
+      "path": "data/translation-deltas/P373.json",
+      "previous_blob": "60d4b40603dcd7853ccf3f0e79d400a1777fd211",
+      "revised_blob": "9881fa9e2aeffb0bb66b16ae0542436fd125f15e",
+      "changes": [
+        {
+          "ref": "2.156.2",
+          "from": "ακούγοντας ότι υπάρχει πράγματι νησί που επιπλέει",
+          "to": "ακούγοντας να λένε πως υπάρχει πράγματι νησί που επιπλέει",
+          "note": "Preserve reported claim, not authorial confirmation."
+        },
+        {
+          "ref": "2.156.5",
+          "from": "τροφός και σωτήρας τους",
+          "to": "τροφός και σωτήριά τους",
+          "note": "Agreement with Λητώ and σώτειραν."
+        },
+        {
+          "ref": "2.161.2",
+          "from": "τον προπάτορά του Ψαμμήτιχο",
+          "to": "τον προπάππου του Ψαμμήτιχο",
+          "note": "προπάτωρ in the dynastic sequence: great-grandfather (2.158, 2.159, 2.161)."
+        },
+        {
+          "ref": "2.162.3",
+          "from": "του είπε να τον μεταφέρει στον Απρίη",
+          "to": "του είπε να μεταφέρει αυτό στον Απρίη",
+          "note": "τοῦτο refers to the insulting act, not Amasis himself."
+        },
+        {
+          "ref": "2.166.2",
+          "from": "Αυτοί είναι οι νομοί των Καλασιρίων, οι οποίοι, όταν έφτασαν στον μεγαλύτερο αριθμό τους, ήταν διακόσιες πενήντα χιλιάδες άνδρες.",
+          "to": "Αυτοί είναι οι νομοί των Καλασιρίων. Οι Καλασίριες, όταν έφτασαν στον μεγαλύτερο αριθμό τους, ήταν διακόσιες πενήντα χιλιάδες άνδρες.",
+          "note": "Remove ambiguity of nominal antecedent."
+        },
+        {
+          "ref": "2.167.1",
+          "from": "Αν και αυτό το έμαθαν οι Έλληνες από τους Αιγυπτίους, δεν μπορώ να το κρίνω με ακρίβεια",
+          "to": "Δεν μπορώ να κρίνω με ακρίβεια αν οι Έλληνες έμαθαν και αυτό από τους Αιγυπτίους",
+          "note": "εἰ introduces an indirect question, not concession."
+        },
+        {
+          "ref": "2.174.1",
+          "from": "δεν ήταν καθόλου σοβαροφανής άνθρωπος",
+          "to": "δεν ήταν καθόλου σοβαρός άνθρωπος",
+          "note": "κατεσπουδασμένος denotes earnestness, not affectation."
+        },
+        {
+          "ref": "2.175.4",
+          "from": "μία πυγόνα, ενώ το ύψος",
+          "to": "μία πυγόνα […], ενώ το ύψος",
+          "note": "Preserve ellipsis between length and height."
+        }
+      ]
+    },
+    {
+      "pass": 374,
+      "path": "data/translation-deltas/P374.json",
+      "previous_blob": "8c64f93b15ada28052c3fe398a550817e6bee4ca",
+      "revised_blob": "9dbc4babc3a24f8d654f78a5dee22fa58db0e9d2",
+      "changes": [
+        {
+          "ref": "2.180.1",
+          "from": "είχε καεί από μόνος του",
+          "to": "είχε καταστραφεί από πυρκαγιά που ξέσπασε από μόνη της",
+          "note": "Render αὐτόματος as accidental/spontaneous burning."
+        },
+        {
+          "ref": "2.181.3",
+          "from": "Γυναίκα, με έχεις μαγέψει και δεν υπάρχει κανένας τρόπος να γλιτώσεις από τον πιο οικτρό θάνατο που γνώρισε ποτέ γυναίκα",
+          "to": "Γυναίκα, με έχεις μαγέψει, και δεν υπάρχει κανένας τρόπος να γλιτώσεις από έναν οικτρό θάνατο, εσύ, η χειρότερη από όλες τις γυναίκες",
+          "note": "κάκιστα γυναικῶν πασέων addresses Ladike; not a claim about comparative manner of death."
+        }
+      ]
+    }
+  ],
+  "change_count": 15,
+  "final_book_review": false,
+  "canonical_integration": true
+}
