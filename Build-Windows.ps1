@@ -35,7 +35,7 @@ try {
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
   }
   Copy-Item "$root/docs/art/xenophon-*-cover.webp" $artStage.FullName
-  foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax')) {
+  foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax','ffk-bm','ffk-bf','ffk-bc')) {
     $faces=@(Get-ChildItem "$root/docs/art" -Filter "$id*cover.webp" -File)
     if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
