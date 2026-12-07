@@ -1,0 +1,155 @@
+{
+  "pass": 369,
+  "status": "VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "index_sha256": "4cc5de63a1bff5bcbba225e28780d924e067a5a6d1907a47811b85f81eebb9d5",
+  "library": {
+    "works": 4067,
+    "original_records": 735090,
+    "source_sections": 735090,
+    "el": {
+      "covered": 47982,
+      "missing": 687108,
+      "draft_marked": 7721,
+      "phases": {
+        "NOT_STARTED": 2570,
+        "COMPLETE_COVERAGE": 1489,
+        "PARTIAL": 8
+      },
+      "percent": 6.5274
+    },
+    "en": {
+      "covered": 51340,
+      "missing": 683750,
+      "draft_marked": 2250,
+      "phases": {
+        "NOT_STARTED": 2793,
+        "COMPLETE_COVERAGE": 1250,
+        "PARTIAL": 24
+      },
+      "percent": 6.9842
+    },
+    "bilingual_complete": 1243,
+    "front_assets_present": 4067,
+    "portraits": {
+      "SERIES_SEAL": 3371,
+      "AUTHOR_PORTRAIT": 696
+    },
+    "illustrations": {
+      "GENRE": 3832,
+      "THEMATIC": 198,
+      "SPECIFIC": 36,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 1323,
+    "missing_two_paragraphs": 2744,
+    "individually_render_certified": 0
+  },
+  "aristotle": {
+    "works": 56,
+    "original_records": 5754,
+    "source_sections": 5754,
+    "el": {
+      "covered": 5754,
+      "missing": 0,
+      "draft_marked": 2203,
+      "phases": {
+        "COMPLETE_COVERAGE": 56
+      },
+      "percent": 100.0
+    },
+    "en": {
+      "covered": 3291,
+      "missing": 2463,
+      "draft_marked": 2185,
+      "phases": {
+        "PARTIAL": 11,
+        "COMPLETE_COVERAGE": 45
+      },
+      "percent": 57.195
+    },
+    "bilingual_complete": 45,
+    "front_assets_present": 56,
+    "portraits": {
+      "AUTHOR_PORTRAIT": 56
+    },
+    "illustrations": {
+      "GENRE": 37,
+      "THEMATIC": 18,
+      "SPECIFIC": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 56,
+    "missing_two_paragraphs": 0,
+    "individually_render_certified": 0
+  },
+  "distinct_asset_files": 94,
+  "scope": "Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation.",
+  "short_untranslated": {
+    "eligible_works": 2570,
+    "exported_works": 100
+  },
+  "short_drafts": {
+    "first_group_total": 100,
+    "first_group_processed": 100,
+    "draft_records": 307,
+    "draft_sections": 2432,
+    "reviewed_integration_candidates": 0,
+    "next_group_exported": 100
+  },
+  "editorial_queue": {
+    "remaining": 2744,
+    "shard_size": 50,
+    "shards": 55
+  },
+  "translated_works": {
+    "works": 1503,
+    "original_records": 56216,
+    "source_sections": 56216,
+    "el": {
+      "covered": 47982,
+      "missing": 8234,
+      "draft_marked": 7721,
+      "phases": {
+        "COMPLETE_COVERAGE": 1489,
+        "PARTIAL": 8,
+        "NOT_STARTED": 6
+      },
+      "percent": 85.3529
+    },
+    "en": {
+      "covered": 51340,
+      "missing": 4876,
+      "draft_marked": 2250,
+      "phases": {
+        "COMPLETE_COVERAGE": 1250,
+        "PARTIAL": 24,
+        "NOT_STARTED": 229
+      },
+      "percent": 91.3263
+    },
+    "bilingual_complete": 1243,
+    "front_assets_present": 1503,
+    "portraits": {
+      "SERIES_SEAL": 1201,
+      "AUTHOR_PORTRAIT": 302
+    },
+    "illustrations": {
+      "GENRE": 1392,
+      "SPECIFIC": 33,
+      "THEMATIC": 77,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 562,
+    "missing_two_paragraphs": 941,
+    "individually_render_certified": 0
+  }
+}

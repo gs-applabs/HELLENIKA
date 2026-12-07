@@ -1,0 +1,64 @@
+{
+  "status": "STRUCTURAL_AUDIT_NOT_INDEPENDENT_PHILOLOGICAL_CERTIFICATION",
+  "first": {
+    "total": 100,
+    "processed": 100,
+    "missing": [],
+    "internally_reviewed": 40,
+    "runtime_covered": 40,
+    "sections": 505,
+    "status_counts": {
+      "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED": 40,
+      "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED": 53,
+      "FRAGMENTARY_TRACE_ONLY": 5,
+      "HISTORICAL_SUMMARY_ONLY": 2
+    }
+  },
+  "second": {
+    "total": 100,
+    "processed": 100,
+    "missing": [],
+    "internally_reviewed": 26,
+    "runtime_covered": 26,
+    "sections": 824,
+    "status_counts": {
+      "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED": 26,
+      "FRAGMENTARY_TRACE_ONLY": 12,
+      "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED": 54,
+      "HISTORICAL_SUMMARY_ONLY": 8
+    }
+  },
+  "third": {
+    "total": 100,
+    "processed": 100,
+    "missing": [],
+    "internally_reviewed": 28,
+    "runtime_covered": 43,
+    "sections": 980,
+    "status_counts": {
+      "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED": 58,
+      "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED": 28,
+      "FRAGMENTARY_TRACE_ONLY": 5,
+      "HISTORICAL_SUMMARY_ONLY": 1,
+      "PARTIAL_TRANSLATION_NOT_RUNTIME_ELIGIBLE": 8
+    },
+    "partial_or_summary_records": 14,
+    "unrendered_sections": 83
+  },
+  "combined": {
+    "total": 300,
+    "processed": 300,
+    "missing": [],
+    "internally_reviewed": 94,
+    "runtime_covered": 109,
+    "sections": 2309,
+    "status_counts": {
+      "ADDITIONAL_PHILOLOGICAL_REVIEW_REQUIRED": 165,
+      "INTERNAL_PHILOLOGICAL_REVIEW_COMPLETE_NOT_RUNTIME_APPLIED": 94,
+      "FRAGMENTARY_TRACE_ONLY": 22,
+      "HISTORICAL_SUMMARY_ONLY": 11,
+      "PARTIAL_TRANSLATION_NOT_RUNTIME_ELIGIBLE": 8
+    }
+  },
+  "subsequent_processed": 7
+}
