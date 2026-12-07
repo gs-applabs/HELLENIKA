@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 409,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fhs-ab",
+  "edition_file": "editions/eulogikon-fhs-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "6e36ea69e640d185e2007f36fd4d9f742407cae3",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "e9d3ce9fd88c943fc7c3d33f550ae70935e1fafe",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "tit",
+      "source_grc_sha256": "83fac26144c051510af04a4883834269f3a20c0adb491fae4d71372bb1168106",
+      "grc_characters": 24,
+      "modern_greek": "Του Αναξάρχου, περί βασιλείας.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "1",
+      "source_grc_sha256": "a30c81bdcbd9a85283ee3243e5fa29c5494d83f2fd5d721575401a47bd73e926",
+      "grc_characters": 771,
+      "modern_greek": "[Κλήμης, Στρωματείς I 36:] Ο Ανάξαρχος ο Ευδαιμονικός γράφει εύστοχα στο Περί βασιλείας: «Πολυμάθεια […] όντας επιδέξιος […] όριο. Όσοι τραγουδούν ακόμη και στις πόρτες, κι αν κάπου τραγουδούν λόγο συνετό, δεν λογαριάζονται στη σοφία, αλλά φέρουν τη φήμη της ανοησίας». [Στοβαίος III 34.19:] Του Αναξάρχου: «Πολυμάθεια […] επιδέξιο άνδρα […] όριο. Όσοι τραγουδούν έξω από την κατάλληλη στιγμή μουσικό λόγο με σύνεση, δεν γίνονται δεκτοί [αβέβαιη σύνταξη], αλλά φέρουν τη μομφή της ανοησίας». Η πολυμάθεια ωφελεί πάρα πολύ, αλλά και βλάπτει πάρα πολύ εκείνον που την έχει· ωφελεί τον επιδέξιο άνδρα, βλάπτει όμως εκείνον που εύκολα εκστομίζει κάθε λόγο μπροστά σε κάθε πλήθος. Πρέπει να γνωρίζει κανείς το μέτρο της κατάλληλης περίστασης· γιατί αυτό είναι το όριο της σοφίας. Όσοι εκφέρουν λόγο έξω από την κατάλληλη στιγμή, ακόμη κι αν τον εκφέρουν με σύνεση, δεν λογαριάζονται στη σοφία αλλά έχουν τη φήμη της ανοησίας.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "2",
+      "source_grc_sha256": "397bd762640d8730d7b01127cc0a79e5fa759214c1cc6167a59ff1e681a7d187",
+      "grc_characters": 134,
+      "modern_greek": "[Αιλιανός, Ποικίλη ιστορία IV 14:] Και ο Ανάξαρχος στο Περί βασιλείας λέει ότι είναι δύσκολο να συγκεντρώσει κανείς χρήματα, αλλά δυσκολότερο να εξασφαλίσει τη φύλαξή τους.",
+      "requires_philological_review": true
+    }
+  ]
+}
