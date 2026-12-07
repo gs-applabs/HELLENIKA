@@ -1,0 +1,40 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 348,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_CANONICAL_MATCH_AFTER_EXPLICIT_TEI_DELETION_RECONCILIATION; FINAL_SEMANTIC_REVIEW_PENDING",
+  "staged_draft_blob": "9c211b925e222319d38d9312f6e56315691a86cf",
+  "staged_draft_blobs": [
+    {
+      "path": "data/herodotus-editorial-reviews/HER-300-euterpe-sections-112-119-el.json",
+      "blob": "9c211b925e222319d38d9312f6e56315691a86cf"
+    }
+  ],
+  "source_audit": {
+    "run_id": 47761330066,
+    "job_id": 146436224346,
+    "canonical_hashes_from_pinned_corpus": true,
+    "external_xml_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+    "exact_matches": 1,
+    "whitespace_only_matches": 0,
+    "whitespace_only_refs": [],
+    "variant_note": "TEI marks γὰρ as deleted; canonical corpus retains it; corrected candidate verified exactly by CI."
+  },
+  "entries": [
+    {
+      "ref": "2.116.2",
+      "label": "Ενότητα 2.116.2",
+      "grc_characters": 182,
+      "source_grc_sha256": "76ce6438bc07e1355034d5337534229bfeae934c975dd9b17721253201c9c173",
+      "modern_greek": "Γιατί στην Ιλιάδα —και πουθενά αλλού δεν ανακάλεσε τα λεγόμενά του— το έκανε φανερό παρουσιάζοντας την περιπλάνηση του Αλεξάνδρου: πώς παρασύρθηκε ενώ έφερνε μαζί του την Ελένη, πώς πλανήθηκε σε διάφορα μέρη και πώς έφτασε στη Σιδώνα της Φοινίκης.",
+      "requires_philological_review": true
+    }
+  ]
+}
