@@ -30,7 +30,7 @@ def audit_section_candidates(source, translated):
     results = []
     seen = set()
     candidate_root = ROOT/"data/herodotus-editorial-reviews"
-    candidate_paths = list(candidate_root.glob("HER-*-clio-sections-*-el.json")) + list(candidate_root.glob("HER-*-euterpe-sections-*-el.json"))
+    candidate_paths = list(candidate_root.glob("HER-*-*-sections-*-el.json"))
     for path in sorted(candidate_paths):
         d = load(path)
         require(d.get("format") == "HELLENIKA Herodotus section candidate v1", "Unexpected candidate format: "+path.name)
