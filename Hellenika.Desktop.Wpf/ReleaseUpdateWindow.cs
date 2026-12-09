@@ -31,6 +31,7 @@ internal sealed class ReleaseUpdateWindow : Window
     private Offer? offer;
     private CancellationTokenSource? active;
     private bool closed;
+    private readonly Func<bool> saveReader;
     private readonly Button check = new() { Content = "Έλεγχος τώρα", MinWidth = 140 };
     private readonly Button install = new() { Content = "Λήψη και εγκατάσταση", MinWidth = 180, Visibility = Visibility.Collapsed };
     private readonly Button notes = new() { Content = "Τι νέο υπάρχει", MinWidth = 140, Visibility = Visibility.Collapsed };
@@ -42,8 +43,9 @@ internal sealed class ReleaseUpdateWindow : Window
         Http.DefaultRequestHeaders.UserAgent.ParseAdd("GSAppLabs-ReaderUpdater");
         Http.DefaultRequestHeaders.Accept.ParseAdd("application/vnd.github+json");
     }
-    internal ReleaseUpdateWindow(Window owner)
+    internal ReleaseUpdateWindow(Window owner, Func<bool> saveReader)
     {
+        this.saveReader = saveReader;
         Owner = owner; Title = "Έκδοση και ενημερώσεις"; Width = 620;
         SizeToContent = SizeToContent.Height; WindowStartupLocation = WindowStartupLocation.CenterOwner;
         Background = owner.Background; Foreground = owner.Foreground; ShowInTaskbar = false;
@@ -90,12 +92,18 @@ internal sealed class ReleaseUpdateWindow : Window
     }
     private static bool IsNewer(string tag, out Version version)
     {
-        version = new Version(0,0,0,0);
-        if (!Regex.IsMatch(tag, @"\Av?\d+\.\d+\.\d+(?:\.\d+)?\z", RegexOptions.CultureInvariant) ||
-            !Version.TryParse(tag.TrimStart('v'), out var parsed)) return false;
-        version = new Version(parsed.Major, parsed.Minor, Math.Max(0,parsed.Build), Math.Max(0,parsed.Revision));
-        var current = new Version(Current.Major, Current.Minor, Math.Max(0,Current.Build), Math.Max(0,Current.Revision));
-        return version > current || (version == current && CurrentLabel.Contains('-'));
+        version = ReadStableVersion(tag);
+        return IsNewer(version, Current, CurrentLabel.Contains('-'));
+    }
+    private static Version Normalize(Version v) => new(v.Major, v.Minor, Math.Max(0,v.Build), Math.Max(0,v.Revision));
+    private static bool IsNewer(Version version, Version installed, bool preview) =>
+        Normalize(version) > Normalize(installed) || (Normalize(version) == Normalize(installed) && preview);
+    private static Version ReadStableVersion(string tag)
+    {
+        if (!Regex.IsMatch(tag, @"\Av?\d{1,5}\.\d{1,5}\.\d{1,5}(?:\.\d{1,5})?\z", RegexOptions.CultureInvariant) ||
+            !Version.TryParse(tag.TrimStart('v'), out var parsed))
+            throw new InvalidDataException("Μη έγκυρη έκδοση.");
+        return Normalize(parsed);
     }
     private static string Page(string tag) => $"https://github.com/gs-applabs/{Repo}/releases/tag/{Uri.EscapeDataString(tag)}";
     private static bool AssetMatches(string name, string tag)
@@ -113,31 +121,73 @@ internal sealed class ReleaseUpdateWindow : Window
         if (response.StatusCode == HttpStatusCode.NotFound) { if (!closed) status.Text = "Δεν υπάρχει προσβάσιμη δημοσιευμένη έκδοση. Τα δοκιμαστικά ή ιδιωτικά πακέτα δεν διανέμονται."; return; }
         response.EnsureSuccessStatusCode();
         var json = await response.Content.ReadAsStringAsync(ct);
+        var candidate = ParseRelease(json, Current, CurrentLabel.Contains('-'));
+        ct.ThrowIfCancellationRequested(); if (closed) return;
+        offer = candidate;
+        status.Text = offer == null ? "Η εφαρμογή είναι ενημερωμένη." : "Νέα έκδοση: " + offer.Tag +
+            (offer.Sha256 == null ? " — Δεν υπάρχει επαληθευμένος installer. Δείτε τις σημειώσεις έκδοσης." : "");
+    }
+    private static Offer? ParseRelease(string json, Version installed, bool preview)
+    {
         using var doc = JsonDocument.Parse(json); var root = doc.RootElement; Unique(root);
         if (root.GetProperty("draft").ValueKind != JsonValueKind.False || root.GetProperty("prerelease").ValueKind != JsonValueKind.False)
             throw new InvalidDataException("Δεν είναι σταθερή δημοσιευμένη έκδοση.");
         string tag = root.GetProperty("tag_name").GetString() ?? "";
-        if (!Regex.IsMatch(tag, @"\Av?\d+\.\d+\.\d+(?:\.\d+)?\z")) throw new InvalidDataException("Μη έγκυρη έκδοση.");
-        if (!IsNewer(tag, out _)) { if (!closed) status.Text = "Η εφαρμογή είναι ενημερωμένη."; return; }
+        if (!IsNewer(ReadStableVersion(tag), installed, preview)) return null;
         var items = root.GetProperty("assets");
         if (items.ValueKind != JsonValueKind.Array || items.GetArrayLength() > 200) throw new InvalidDataException("Μη έγκυρα πακέτα έκδοσης.");
+        var fallback = new Offer(tag,Page(tag),null,null,null,0);
         Offer? candidate = null;
+        bool invalid = false, seen = false;
         foreach (var a in items.EnumerateArray())
         {
             Unique(a); var name = a.GetProperty("name").GetString() ?? "";
             if (!AssetMatches(name,tag)) continue;
-            if (candidate != null) throw new InvalidDataException("Πολλαπλοί installers.");
+            if (seen) invalid = true;
+            seen = true;
             var url = $"https://github.com/gs-applabs/{Repo}/releases/download/{Uri.EscapeDataString(tag)}/{Uri.EscapeDataString(name)}";
             if (a.GetProperty("browser_download_url").GetString() != url ||
-                !a.GetProperty("size").TryGetInt64(out long size) || size <= 0 || size > Maximum) throw new InvalidDataException("Μη έγκυρο πακέτο.");
+                !a.GetProperty("size").TryGetInt64(out long size) || size <= 0 || size > Maximum) { invalid = true; continue; }
             var digest = a.TryGetProperty("digest",out var d) && d.ValueKind == JsonValueKind.String ? d.GetString() : null;
             var hash = digest != null && Regex.IsMatch(digest,@"\Asha256:[0-9a-fA-F]{64}\z") ? digest[7..] : null;
             candidate = new Offer(tag,Page(tag),name,url,hash,size);
         }
-        ct.ThrowIfCancellationRequested(); if (closed) return;
-        offer = candidate ?? new Offer(tag,Page(tag),null,null,null,0);
-        status.Text = "Νέα έκδοση: " + tag + (offer.Sha256 == null ? " — Δεν υπάρχει επαληθευμένος installer. Δείτε τις σημειώσεις έκδοσης." : "");
+        return invalid ? fallback : candidate ?? fallback;
     }
+
+    // Existing Windows UI smoke invokes this deterministic gate. No network,
+    // installer execution, production books or real reader profile is used.
+    internal static void VerifyContract()
+    {
+        const string tag = "v99.1.2";
+        string name = Prefix == "PGK-" ? "PGK-99.1.2-R123-Setup-x64.exe" : "HELLENIKA-99.1.2-Setup.exe";
+        string url = $"https://github.com/gs-applabs/{Repo}/releases/download/{tag}/{name}";
+        string hash = "sha256:" + new string('a',64);
+        string Fixture(string asset, string address, string digest, bool duplicate = false, bool prerelease = false, string version = tag) =>
+            JsonSerializer.Serialize(new { draft = false, prerelease, tag_name = version, assets = Enumerable.Repeat(
+                new { name = asset, browser_download_url = address, size = 1234L, digest }, duplicate ? 2 : 1).ToArray() });
+        var current = new Version(99,1,1);
+        var valid = ParseRelease(Fixture(name,url,hash),current,false);
+        if (valid?.Sha256 != hash[7..] || valid.Url != url) throw new InvalidDataException("Update contract: valid release rejected.");
+        if (ParseRelease(Fixture(name,url,hash),new Version(99,1,2),false) != null ||
+            ParseRelease(Fixture(name,url,hash),new Version(100,0,0),false) != null ||
+            ParseRelease(Fixture(name,url,hash),new Version(99,1,2),true)?.Sha256 == null)
+            throw new InvalidDataException("Update contract: incorrect version comparison.");
+        foreach (var bad in new[] { Fixture(name,url,""), Fixture(name,url+"?x=1",hash), Fixture(name,url,hash,true),
+            Fixture("CI-FIXTURE-"+name,url,hash), Fixture(name,url.Replace(tag,"v98.0.0"),hash) })
+        {
+            var offer = ParseRelease(bad,current,false);
+            if (offer == null || offer.Sha256 != null || offer.Page != Page(tag))
+                throw new InvalidDataException("Update contract: unsafe installer admitted or official release fallback lost.");
+        }
+        foreach (var bad in new[] { Fixture(name,url,hash,prerelease:true), Fixture(name,url,hash,version:"v99999999999.0.1") })
+        {
+            bool refused = false;
+            try { ParseRelease(bad,current,false); } catch (InvalidDataException) { refused = true; }
+            if (!refused) throw new InvalidDataException("Update contract: malformed release accepted.");
+        }
+    }
+
     private static void RejectLinks(string path)
     {
         for (string? p = Path.GetFullPath(path); p != null; p = Path.GetDirectoryName(p))
@@ -197,6 +247,10 @@ internal sealed class ReleaseUpdateWindow : Window
             string actual = Convert.ToHexString(await SHA256.HashDataAsync(locked,deadline.Token));
             if (locked.Length!=chosen.Size || !actual.Equals(chosen.Sha256,StringComparison.OrdinalIgnoreCase))
                 throw new InvalidDataException("Αποτυχία SHA-256. Δεν εκτελέστηκε installer.");
+            deadline.Token.ThrowIfCancellationRequested();
+            // The updater never discards unsaved annotations or reading position.
+            if (closed || !saveReader())
+                throw new IOException("Δεν αποθηκεύτηκαν οι αλλαγές ανάγνωσης. Ο installer δεν ξεκίνησε.");
             deadline.Token.ThrowIfCancellationRequested();
             using var process = Process.Start(new ProcessStartInfo(file) { UseShellExecute=false, WorkingDirectory=folder })
                 ?? throw new IOException("Δεν ξεκίνησε ο installer.");
