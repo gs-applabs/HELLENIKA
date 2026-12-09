@@ -23,6 +23,7 @@
     </Grid>
     <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
      <Button x:Name="NavigationButton" Content="☰" Click="ToggleNavigation_OnClick" ToolTip="Εμφάνιση ή απόκρυψη πλευρικού μενού" AutomationProperties.Name="Πλευρικό μενού"/>
+     <Button Content="Ενημερώσεις" Click="OpenReleaseUpdates" ToolTip="Έλεγχος έκδοσης και ενημερώσεων" AutomationProperties.Name="Ενημερώσεις εφαρμογής"/>
      <Button x:Name="ThemeButton" Click="ThemeButton_OnClick" MinWidth="140" ToolTip="Επιλογή θέματος εμφάνισης" AutomationProperties.Name="Θέμα εμφάνισης"/>
      <Button x:Name="FocusButton" Content="Συνέχεια ανάγνωσης" Click="ExpandReader_OnClick" ToolTip="Εστίαση στο αναγνωστήριο (F11)"/>
      <Button x:Name="ExportMenuButton" Content="⇩  Εξαγωγή ▾" Click="ExportMenu_OnClick" ToolTip="Όλες οι μορφές εξαγωγής, μαζί με PDF/εκτύπωση">
