@@ -206,7 +206,3 @@ internal sealed class ReleaseUpdateWindow : Window
     }
 }
 
-public partial class MainWindow
-{
-    private void OpenReleaseUpdates(object sender,RoutedEventArgs e) => new ReleaseUpdateWindow(this).ShowDialog();
-}

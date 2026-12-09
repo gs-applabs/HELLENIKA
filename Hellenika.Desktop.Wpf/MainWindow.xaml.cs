@@ -15,6 +15,8 @@ namespace Hellenika.Desktop.Wpf;
 
 public partial class MainWindow : Window
 {
+    private void OpenReleaseUpdates(object sender, RoutedEventArgs e) => new ReleaseUpdateWindow(this).ShowDialog();
+
     private readonly LibraryRepository _repository;
     private readonly MainViewModel _viewModel;
     private readonly LocalSpeech _speech=new();
