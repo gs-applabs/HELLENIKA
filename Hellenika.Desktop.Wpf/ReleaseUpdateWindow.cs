@@ -23,7 +23,7 @@ internal sealed class ReleaseUpdateWindow : Window
     private const string Repo = "HELLENIKA";
     private const string Prefix = "HELLENIKA-";
     private const long Maximum = 4L * 1024 * 1024 * 1024;
-    private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(20), MaxResponseContentBufferSize = 2 * 1024 * 1024 };
+    private static readonly HttpClient Http = new(new HttpClientHandler { AllowAutoRedirect = false }) { Timeout = TimeSpan.FromSeconds(20), MaxResponseContentBufferSize = 2 * 1024 * 1024 };
     private static readonly SemaphoreSlim Operation = new(1, 1);
     private static readonly Version Current = typeof(ReleaseUpdateWindow).Assembly.GetName().Version ?? new Version(0,0,0,0);
     private static readonly string CurrentLabel = typeof(ReleaseUpdateWindow).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion.Split('+')[0] ?? Current.ToString();
@@ -163,9 +163,9 @@ internal sealed class ReleaseUpdateWindow : Window
         string name = Prefix == "PGK-" ? "PGK-99.1.2-R123-Setup-x64.exe" : "HELLENIKA-99.1.2-Setup.exe";
         string url = $"https://github.com/gs-applabs/{Repo}/releases/download/{tag}/{name}";
         string hash = "sha256:" + new string('a',64);
-        string Fixture(string asset, string address, string digest, bool duplicate = false, bool prerelease = false, string version = tag) =>
-            JsonSerializer.Serialize(new { draft = false, prerelease, tag_name = version, assets = Enumerable.Repeat(
-                new { name = asset, browser_download_url = address, size = 1234L, digest }, duplicate ? 2 : 1).ToArray() });
+        string Fixture(string asset, string address, string digest, bool duplicate = false, bool prerelease = false, string version = tag, long size = 1234L, bool draft = false) =>
+            JsonSerializer.Serialize(new { draft, prerelease, tag_name = version, assets = Enumerable.Repeat(
+                new { name = asset, browser_download_url = address, size, digest }, duplicate ? 2 : 1).ToArray() });
         var current = new Version(99,1,1);
         var valid = ParseRelease(Fixture(name,url,hash),current,false);
         if (valid?.Sha256 != hash[7..] || valid.Url != url) throw new InvalidDataException("Update contract: valid release rejected.");
@@ -174,13 +174,15 @@ internal sealed class ReleaseUpdateWindow : Window
             ParseRelease(Fixture(name,url,hash),new Version(99,1,2),true)?.Sha256 == null)
             throw new InvalidDataException("Update contract: incorrect version comparison.");
         foreach (var bad in new[] { Fixture(name,url,""), Fixture(name,url+"?x=1",hash), Fixture(name,url,hash,true),
-            Fixture("CI-FIXTURE-"+name,url,hash), Fixture(name,url.Replace(tag,"v98.0.0"),hash) })
+            Fixture("CI-FIXTURE-"+name,url,hash), Fixture(name,url.Replace(tag,"v98.0.0"),hash),
+            Fixture(name,url,hash,size:0), Fixture(name,url,hash,size:Maximum+1) })
         {
             var offer = ParseRelease(bad,current,false);
             if (offer == null || offer.Sha256 != null || offer.Page != Page(tag))
                 throw new InvalidDataException("Update contract: unsafe installer admitted or official release fallback lost.");
         }
-        foreach (var bad in new[] { Fixture(name,url,hash,prerelease:true), Fixture(name,url,hash,version:"v99999999999.0.1") })
+        foreach (var bad in new[] { Fixture(name,url,hash,prerelease:true), Fixture(name,url,hash,draft:true), Fixture(name,url,hash,version:"v99999999999.0.1"),
+            Fixture(name,url,hash).Replace("\"draft\":false", "\"draft\":false,\"draft\":true") })
         {
             bool refused = false;
             try { ParseRelease(bad,current,false); } catch (InvalidDataException) { refused = true; }
