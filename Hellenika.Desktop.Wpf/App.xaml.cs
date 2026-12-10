@@ -353,6 +353,7 @@ public partial class App : Application
                     try
                     {
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
+                        ReleaseUpdateWindow.VerifyContract();
                         var readerHeight=main.ReaderHeightAtMinimumSize();
                         if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
                         UiTrace($"reader height at minimum size: {readerHeight:0}");

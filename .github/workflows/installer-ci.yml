@@ -1,7 +1,7 @@
 name: Hellenika 1.1.2 BETA installer CI
 on:
   push:
-    branches: [main]
+    branches: [main, 'fix/gearwin-release-updater']
     paths:
       - 'Hellenika.Desktop.Wpf/**'
       - 'installer/**'
