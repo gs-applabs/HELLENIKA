@@ -196,6 +196,24 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
+    public void RecoveryCannotRenamePrimaryWhileAnotherWriterOwnsLease()
+    {
+        var path = Path.Combine(_folder, "reader-recovery.json");
+        File.WriteAllText(path, "{broken");
+        using (var lease = new FileStream(path+".lock", FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None))
+        {
+            var reader=ReaderStateStore.Open(path);
+            Assert.NotEmpty(reader.LoadWarning);
+            Assert.False(reader.SaveNote("book","1","unsaved"));
+            Assert.Equal("{broken",File.ReadAllText(path));
+            Assert.Empty(Directory.GetFiles(_folder,"*.damaged-*"));
+        }
+        var recovered=ReaderStateStore.Open(path);
+        Assert.NotEmpty(recovered.LoadWarning);
+        Assert.True(recovered.SaveNote("book","1","new"));
+    }
+
+    [Fact]
     public void OversizeProfileIsNotRenamedOrOverwritten()
     {
         var path = Path.Combine(_folder, "huge.json");

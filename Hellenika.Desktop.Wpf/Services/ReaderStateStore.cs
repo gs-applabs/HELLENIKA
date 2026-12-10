@@ -37,6 +37,20 @@ public sealed class ReaderStateStore
     public static ReaderStateStore Open(string? path=null)
     {
         path??=Path.Combine(ProfilePaths.Root,"reader-state.json");
+        // Recovery can rename a corrupt primary. Take the same cross-process
+        // lease as Save before inspecting or moving it, so a concurrent writer
+        // cannot replace the inspected file before recovery sets it aside.
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(path))!);
+            using var lease=new FileStream(path+".lock",FileMode.OpenOrCreate,FileAccess.ReadWrite,FileShare.None);
+            return OpenUnderLease(path);
+        }
+        catch(IOException){return Blocked(path);}
+        catch(UnauthorizedAccessException){return Blocked(path);}
+    }
+    private static ReaderStateStore OpenUnderLease(string path)
+    {
         var current=TryLoad(path,out var problem,out var hash);
         if(current!=null)return new ReaderStateStore(current,path){_loadedHash=hash};
         if(problem==LoadProblem.Unreadable)return Blocked(path);
