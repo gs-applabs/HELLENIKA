@@ -200,7 +200,7 @@ public static class ReadingExportService
         Entry(zip,"META-INF/container.xml","<?xml version='1.0' encoding='UTF-8'?><container version='1.0' xmlns='urn:oasis:names:tc:opendocument:xmlns:container'><rootfiles><rootfile full-path='OEBPS/content.opf' media-type='application/oebps-package+xml'/></rootfiles></container>");
         BinaryEntry(zip,"OEBPS/cover.png",CoverArtworkExport.Front(work));
         BinaryEntry(zip,"OEBPS/backcover.png",CoverArtworkExport.Back(work,detail));
-        var xhtml="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml'><head><title>"+H(work.Title)+"</title><meta charset='utf-8'/><style type='text/css'>"+
+        var xhtml="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' lang='el' xml:lang='el'><head><title>"+H(work.Title)+"</title><meta charset='utf-8'/><style type='text/css'>"+
             "body{font-family:serif;line-height:1.5}.spread{display:block}"+
             ".verso{break-before:left}.recto{break-before:right}.notes{font-size:.85em}"+
             "h2{break-after:avoid}.cover-face{margin:0;break-after:page}.cover-face img{max-width:100%;height:auto}.backcover{break-before:page}</style></head><body>"+Body(work,detail,mode,"cover.png","backcover.png")+"</body></html>";
@@ -209,7 +209,7 @@ public static class ReadingExportService
         foreach(var (index,section,_) in Entries(detail,mode))
             links.Append("<li><a href='book.xhtml#").Append(Anchor(index)).Append("'>")
                  .Append(H(ChapterLabel(section,index))).Append("</a></li>");
-        var nav="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' xmlns:epub='http://www.idpf.org/2007/ops'><head><title>Περιεχόμενα</title></head><body><nav epub:type='toc' id='toc'><h1>Περιεχόμενα</h1><ol>"+links+"</ol></nav></body></html>";
+        var nav="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' xmlns:epub='http://www.idpf.org/2007/ops' lang='el' xml:lang='el'><head><title>Περιεχόμενα</title></head><body><nav epub:type='toc' id='toc'><h1>Περιεχόμενα</h1><ol>"+links+"</ol></nav></body></html>";
         Entry(zip,"OEBPS/nav.xhtml",nav);
         var id=Guid.NewGuid().ToString("N");
         var opf="<?xml version='1.0' encoding='UTF-8'?><package xmlns='http://www.idpf.org/2007/opf' version='3.0' unique-identifier='bookid'><metadata xmlns:dc='http://purl.org/dc/elements/1.1/'><dc:identifier id='bookid'>urn:uuid:"+id+"</dc:identifier><dc:title>"+H(work.Title)+"</dc:title><dc:creator>"+H(work.AuthorName)+"</dc:creator>"+string.Concat(Languages(mode).Select(l=>"<dc:language>"+l+"</dc:language>"))+"<meta property='dcterms:modified'>"+DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ")+"</meta></metadata><manifest><item id='cover' href='cover.png' media-type='image/png' properties='cover-image'/><item id='backcover' href='backcover.png' media-type='image/png'/><item id='text' href='book.xhtml' media-type='application/xhtml+xml'/><item id='nav' href='nav.xhtml' media-type='application/xhtml+xml' properties='nav'/></manifest><spine><itemref idref='text'/></spine></package>";

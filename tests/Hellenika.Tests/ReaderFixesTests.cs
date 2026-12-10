@@ -104,6 +104,11 @@ public sealed class ReaderFixesTests : IDisposable
         Assert.Equal(languages.Split(','), package.Descendants(dc + "language").Select(e => e.Value));
         var book = XDocument.Parse(ExportPart(mode, "epub", "OEBPS/book.xhtml"));
         Assert.Contains(book.Descendants(), e => (string?)e.Attribute(XNamespace.Xml + "lang") == languages.Split(',')[0]);
+        // The surrounding headings and navigation are Greek even when the
+        // text section uses English or Ancient Greek.
+        Assert.Equal("el",(string?)book.Root!.Attribute(XNamespace.Xml+"lang"));
+        var nav=XDocument.Parse(ExportPart(mode,"epub","OEBPS/nav.xhtml"));
+        Assert.Equal("el",(string?)nav.Root!.Attribute(XNamespace.Xml+"lang"));
     });
 
     [Fact]
