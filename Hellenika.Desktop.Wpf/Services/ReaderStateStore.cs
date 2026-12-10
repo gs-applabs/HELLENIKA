@@ -1,4 +1,5 @@
 using System.IO;
+using System.Security.Cryptography;
 using System.Text.Json;
 
 namespace Hellenika.Desktop.Wpf.Services;
@@ -21,6 +22,8 @@ public sealed class ReaderStateStore
     }
     private readonly State _state;
     private readonly string _path;
+    private const long MaxProfileBytes = 16L * 1024 * 1024;
+    private string? _loadedHash; // exact primary bytes observed at open or last successful save
     private bool _dirty;
     private bool _blocked; // an existing profile that cannot be read or set aside is never overwritten
     /// <summary>Set when the profile on disk was damaged or unreadable at start-up.</summary>
@@ -34,8 +37,8 @@ public sealed class ReaderStateStore
     public static ReaderStateStore Open(string? path=null)
     {
         path??=Path.Combine(ProfilePaths.Root,"reader-state.json");
-        var current=TryLoad(path,out var problem);
-        if(current!=null)return new ReaderStateStore(current,path);
+        var current=TryLoad(path,out var problem,out var hash);
+        if(current!=null)return new ReaderStateStore(current,path){_loadedHash=hash};
         if(problem==LoadProblem.Unreadable)return Blocked(path);
         string warning="";
         if(problem==LoadProblem.Damaged)
@@ -44,7 +47,7 @@ public sealed class ReaderStateStore
             warning=$"Το αρχείο σημειώσεων και ρυθμίσεων ήταν κατεστραμμένο. Διατηρήθηκε ως «{kept}». ";
         }
         string backup=path+".bak";
-        var previous=TryLoad(backup,out var backupProblem);
+        var previous=TryLoad(backup,out var backupProblem,out _);
         if(previous!=null)
             return new ReaderStateStore(previous,path){_dirty=true,
                 LoadWarning=(warning.Length>0?warning:"Έλειπε το αρχείο σημειώσεων. ")+"Επαναφέρθηκε το τελευταίο αντίγραφο ασφαλείας."};
@@ -61,11 +64,20 @@ public sealed class ReaderStateStore
         catch(IOException){return null;}
         catch(UnauthorizedAccessException){return null;}
     }
-    private static State? TryLoad(string path,out LoadProblem problem)
+    private static State? TryLoad(string path,out LoadProblem problem,out string? hash)
     {
         problem=LoadProblem.None;
-        string json;
-        try{json=File.ReadAllText(path);}
+        hash=null;
+        byte[] json;
+        try
+        {
+            using var input=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read);
+            if(input.Length>MaxProfileBytes){problem=LoadProblem.Unreadable;return null;}
+            json=new byte[(int)input.Length];
+            input.ReadExactly(json);
+            if(input.ReadByte()!=-1){problem=LoadProblem.Unreadable;return null;}
+            hash=Convert.ToHexString(SHA256.HashData(json));
+        }
         catch(FileNotFoundException){problem=LoadProblem.Missing;return null;}
         catch(DirectoryNotFoundException){problem=LoadProblem.Missing;return null;}
         catch(IOException){problem=LoadProblem.Unreadable;return null;}
@@ -81,6 +93,7 @@ public sealed class ReaderStateStore
                 parsed.Collections = new Dictionary<string,HashSet<string>>(parsed.Collections ?? new(),StringComparer.OrdinalIgnoreCase);
                 parsed.Bookmarks ??= new(StringComparer.Ordinal);
                 parsed.Notes ??= new(StringComparer.Ordinal);
+                parsed.FontSize = double.IsFinite(parsed.FontSize) ? Math.Clamp(parsed.FontSize,12,48) : 20;
                 if(!string.IsNullOrEmpty(parsed.LastWork) && !string.IsNullOrEmpty(parsed.LastSection))
                     parsed.Positions.TryAdd(parsed.LastWork,parsed.LastSection);
                 return parsed;
@@ -166,16 +179,33 @@ public sealed class ReaderStateStore
         {
             var dir=Path.GetDirectoryName(_path)!;
             Directory.CreateDirectory(dir);
+            // Serialize cooperating instances and compare the exact profile read
+            // at open; never overwrite another reader's newer notes.
+            using var lease=new FileStream(_path+".lock",FileMode.OpenOrCreate,FileAccess.ReadWrite,FileShare.None);
+            string? actual=null;
+            try
+            {
+                using var live=new FileStream(_path,FileMode.Open,FileAccess.Read,FileShare.Read);
+                if(live.Length>MaxProfileBytes)return Report("Το αρχείο σημειώσεων είναι υπερβολικά μεγάλο. Δεν αντικαταστάθηκε.");
+                actual=Convert.ToHexString(SHA256.HashData(live));
+            }
+            catch(FileNotFoundException){}
+            if(!string.Equals(actual,_loadedHash,StringComparison.Ordinal))
+                return Report("Οι σημειώσεις άλλαξαν σε άλλη συνεδρία. Οι αλλαγές παραμένουν στη μνήμη· δεν αντικαταστάθηκε το αρχείο.");
             var tmp=_path+"."+Guid.NewGuid().ToString("N")+".tmp";
             try {
                 using(var stream=new FileStream(tmp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 {
                     JsonSerializer.Serialize(stream,_state,new JsonSerializerOptions{WriteIndented=true});
+                    if(stream.Length>MaxProfileBytes)throw new IOException("Υπερβολικά μεγάλο αρχείο σημειώσεων.");
                     stream.Flush(true);
                 }
+                string nextHash;
+                using(var staged=File.OpenRead(tmp))nextHash=Convert.ToHexString(SHA256.HashData(staged));
                 // Replace keeps the previous good profile as .bak.
                 if(File.Exists(_path))File.Replace(tmp,_path,_path+".bak");
                 else File.Move(tmp,_path);
+                _loadedHash=nextHash;
             } finally { if(File.Exists(tmp))File.Delete(tmp); }
             _dirty=false;
             return Report("");

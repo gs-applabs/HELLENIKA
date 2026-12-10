@@ -180,6 +180,33 @@ public sealed class ReaderFixesTests : IDisposable
         Assert.All(uses, line => Assert.Matches("@[0-9a-f]{40}( |$)", line));
     }
 
+    [Fact]
+    public void StaleReaderCannotOverwriteNewerNotes()
+    {
+        var path = Path.Combine(_folder, "reader.json");
+        var first = ReaderStateStore.Open(path);
+        var second = ReaderStateStore.Open(path);
+        Assert.True(first.SaveNote("book", "1", "first"));
+        Assert.False(second.SaveNote("book", "1", "stale"));
+        Assert.True(second.HasUnsavedChanges);
+        Assert.NotEmpty(second.SaveError);
+        Assert.Equal("first", ReaderStateStore.Open(path).GetNote("book", "1"));
+        Assert.True(first.SaveNote("book", "1", "updated"));
+        Assert.Equal("updated", ReaderStateStore.Open(path).GetNote("book", "1"));
+    }
+
+    [Fact]
+    public void OversizeProfileIsNotRenamedOrOverwritten()
+    {
+        var path = Path.Combine(_folder, "huge.json");
+        using (var stream = File.Create(path)) stream.SetLength(16L * 1024 * 1024 + 1);
+        var reader = ReaderStateStore.Open(path);
+        Assert.NotEmpty(reader.LoadWarning);
+        Assert.False(reader.SaveNote("book", "1", "new"));
+        Assert.Equal(16L * 1024 * 1024 + 1, new FileInfo(path).Length);
+        Assert.Empty(Directory.GetFiles(_folder, "*.damaged-*"));
+    }
+
     private static string Root()
     {
         for (var folder = new DirectoryInfo(AppContext.BaseDirectory); folder != null; folder = folder.Parent)
