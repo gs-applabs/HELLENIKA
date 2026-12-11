@@ -40,6 +40,16 @@ public sealed class MainViewModel : INotifyPropertyChanged
         if(!_state.CreateCollection(name))return false;
         Changed(nameof(CollectionNames));return true;
     }
+    public bool CopyCollection(string source,string destination,bool rename)
+    {
+        destination=destination.Trim();
+        if(!_state.CopyCollection(source,destination,rename))return false;
+        if(rename&&string.Equals(_collectionFilter,source,StringComparison.OrdinalIgnoreCase))
+        {
+            _collectionFilter=destination;RefreshFilter();Changed(nameof(LibraryHeader));
+        }
+        Changed(nameof(CollectionNames));return true;
+    }
     public bool RemoveCollection(string name)
     {
         if(!_state.DeleteCollection(name))return false;

@@ -186,6 +186,25 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
+    public void CollectionCopyAndRenamePreserveIndependentMembershipAndPersist()
+    {
+        var path=Path.Combine(_folder,"collections.json");
+        var state=ReaderStateStore.Open(path);
+        Assert.True(state.CreateCollection("Αρχική"));
+        Assert.True(state.ToggleCollectionWork("Αρχική","book"));
+        Assert.True(state.CopyCollection("Αρχική","Αντίγραφο",false));
+        Assert.False(state.CopyCollection("Αρχική","Αντίγραφο",true));
+        Assert.True(state.ToggleCollectionWork("Αντίγραφο","book"));
+        Assert.True(state.CollectionContains("Αρχική","book"));
+        Assert.False(state.CollectionContains("Αντίγραφο","book"));
+        Assert.True(state.CopyCollection("Αρχική","Μετονομασία",true));
+        var reopened=ReaderStateStore.Open(path);
+        Assert.DoesNotContain("Αρχική",reopened.CollectionNames);
+        Assert.True(reopened.CollectionContains("Μετονομασία","book"));
+        Assert.False(reopened.CollectionContains("Αντίγραφο","book"));
+    }
+
+    [Fact]
     public void StaleReaderCannotOverwriteNewerNotes()
     {
         var path = Path.Combine(_folder, "reader.json");

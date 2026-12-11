@@ -133,6 +133,16 @@ public sealed class ReaderStateStore
         if(name.Length==0||name.Length>80||_state.Collections.ContainsKey(name))return false;
         _state.Collections.Add(name,new(StringComparer.Ordinal));Save();return true;
     }
+    public bool CopyCollection(string source,string destination,bool rename)
+    {
+        destination=destination.Trim();
+        if(destination.Length is <1 or >80 || !_state.Collections.TryGetValue(source,out var items) || items==null ||
+            _state.Collections.ContainsKey(destination))return false;
+        // A copy must have an independent membership set; renaming must keep all IDs.
+        _state.Collections.Add(destination,new HashSet<string>(items,StringComparer.Ordinal));
+        if(rename)_state.Collections.Remove(source);
+        Save();return true;
+    }
     public bool DeleteCollection(string name)
     {
         if(!_state.Collections.Remove(name))return false;

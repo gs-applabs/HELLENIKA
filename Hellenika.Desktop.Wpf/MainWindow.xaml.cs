@@ -353,7 +353,7 @@ public partial class MainWindow : Window
         var layout=new DockPanel{Margin=new Thickness(16)};
         var controls=new StackPanel();
         DockPanel.SetDock(controls,Dock.Bottom);
-        var name=new TextBox{MaxLength=80,Margin=new Thickness(0,8,0,4),ToolTip="Όνομα νέας συλλογής"};
+        var name=new TextBox{MaxLength=80,Margin=new Thickness(0,8,0,4),ToolTip="Όνομα νέας συλλογής, αντιγράφου ή μετονομασίας"};
         var list=new ListBox{ItemsSource=_viewModel.CollectionNames,MinHeight=100,Background=(Brush)FindResource("PanelBrush")};
         var feedback=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
         var buttons=new WrapPanel();
@@ -368,6 +368,15 @@ public partial class MainWindow : Window
             if(_viewModel.CreateCollection(value)){Reload(value);name.Clear();feedback.Text="Η συλλογή δημιουργήθηκε.";}
             else feedback.Text="Χρειάζεται μοναδικό όνομα 1–80 χαρακτήρων.";
         });
+        void CopyOrRename(bool rename)
+        {
+            if(Selected() is not { } source){feedback.Text="Επιλέξτε συλλογή.";return;}
+            string destination=name.Text.Trim();
+            if(!_viewModel.CopyCollection(source,destination,rename)){feedback.Text="Χρειάζεται διαφορετικό, μοναδικό όνομα 1–80 χαρακτήρων.";return;}
+            Reload(destination);name.Clear();feedback.Text=rename?"Η συλλογή μετονομάστηκε.":"Δημιουργήθηκε ανεξάρτητο αντίγραφο της συλλογής.";
+        }
+        ActionButton("Μετονομασία",()=>CopyOrRename(true));
+        ActionButton("Αντιγραφή συλλογής",()=>CopyOrRename(false));
         var membership=ActionButton("Προσθήκη / αφαίρεση βιβλίου",()=>{
             if(Selected() is { } n && _viewModel.ToggleCollectionWork(n))
                 feedback.Text=_viewModel.InCollection(n)?"Το βιβλίο προστέθηκε.":"Το βιβλίο αφαιρέθηκε.";
@@ -384,7 +393,7 @@ public partial class MainWindow : Window
             if(_viewModel.RemoveCollection(n)){Reload(null);feedback.Text="Η συλλογή αφαιρέθηκε.";}
         });
         list.SelectionChanged+=(_,_)=>{if(Selected() is { } n)feedback.Text=_viewModel.InCollection(n)?"Το επιλεγμένο βιβλίο ανήκει στη συλλογή.":"Το επιλεγμένο βιβλίο δεν ανήκει στη συλλογή.";};
-        controls.Children.Add(new TextBlock{Text="Όνομα νέας συλλογής"});controls.Children.Add(name);controls.Children.Add(buttons);controls.Children.Add(feedback);
+        controls.Children.Add(new TextBlock{Text="Νέο όνομα συλλογής"});controls.Children.Add(name);controls.Children.Add(buttons);controls.Children.Add(feedback);
         layout.Children.Add(controls);layout.Children.Add(list);dialog.Content=layout;dialog.ShowDialog();
     }
     private void CloseReaderTab_OnClick(object sender,RoutedEventArgs e)
