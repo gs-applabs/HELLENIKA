@@ -42,16 +42,17 @@ jobs:
       - name: Verify all reader and book modes
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $app=Join-Path (Resolve-Path ci-fixture) 'HELLENIKA.exe'
           foreach ($arg in @('--verify-corpus','--smoke-ui','--smoke-reader','--smoke-print','--smoke-toc','--smoke-a5','--smoke-book-layout')) {
             Remove-Item "$env:TEMP/Hellenika-WPF-*.txt" -Force -ErrorAction SilentlyContinue
-            $p=Start-Process $app -ArgumentList $arg -Wait -PassThru
+            $p=Invoke-AppCheck $app $arg
             Get-ChildItem "$env:TEMP/Hellenika-WPF-*.txt" -ErrorAction SilentlyContinue | Get-Content
             if ($p.ExitCode -ne 0) { throw "Failed: $arg ($($p.ExitCode))" }
           }
-          $p=Start-Process $app -ArgumentList '--verify-production' -Wait -PassThru
+          $p=Invoke-AppCheck $app '--verify-production'
           if ($p.ExitCode -eq 0) { throw 'Production check accepted a fixture' }
-          $p=Start-Process (Join-Path (Resolve-Path shell) 'HELLENIKA.exe') -ArgumentList '--verify-corpus' -Wait -PassThru
+          $p=Invoke-AppCheck (Join-Path (Resolve-Path shell) 'HELLENIKA.exe') '--verify-corpus'
           if ($p.ExitCode -eq 0) { throw 'Production shell accepted missing overlay' }
       - name: Compile Inno Setup installers
         shell: pwsh
@@ -84,6 +85,7 @@ jobs:
       - name: Exercise silent install, run, uninstall
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.2-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
           foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe')) {
@@ -92,7 +94,7 @@ jobs:
             if ($p.ExitCode -ne 0) { throw "Setup failed: $($p.ExitCode)" }
             if ((Get-FileHash "$target/HELLENIKA.exe").Hash -ne (Get-FileHash ci-fixture/HELLENIKA.exe).Hash) { throw 'Installed file mismatch' }
             foreach ($arg in @('--verify-corpus','--smoke-ui','--smoke-reader')) {
-              $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+              $p=Invoke-AppCheck "$target/HELLENIKA.exe" $arg
               if ($p.ExitCode -ne 0) { throw "Installed app failed: $arg" }
             }
             $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
