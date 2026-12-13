@@ -45,6 +45,7 @@ def main():
             and w["work_id"] not in prior_ids and w["work_id"] not in indexed_p569}
     assert len(extra_baseline)==483 and sum(extra_baseline.values())==2474, "SHORT-034 baseline changed"
     extra_ranked = []
+    remaining_short_gaps = []
     def greek_token_count(text):
         # Count Greek-containing source tokens, not reconstructed lexical words.
         # Remove explicit layout/editorial markers; retain Greek within restoration brackets.
@@ -100,6 +101,16 @@ def main():
             elc=enc=eld=end=0
             for s in source:
                 ref=str(s["ref"]); blocks=greek.get(ref,[])
+                if wid in prior_ids and ref not in added and not (isinstance(blocks,list) and any(str(b.get("text","")).strip() for b in blocks)):
+                    raw = s["grc"]
+                    stripped = re.sub(r"\[(?:ln_|spk_|para|Break in Text|Partial Letter|Idiosyncratic Papyrological Character)[^\]]*\]", "", raw)
+                    tokens = greek_token_count(raw)
+                    kind = ("NO_LETTERS_AFTER_MARKER_REMOVAL" if not any(c.isalpha() for c in stripped)
+                            else "NON_GREEK_TEXT_REVIEW" if not tokens else "GREEK_BEARING_REQUIRES_MANUAL_REVIEW")
+                    remaining_short_gaps.append({"work_id":wid,"bundle":w["bundle"],"title":title,
+                        "ref":ref,"label":s.get("label",""),"grc":raw,
+                        "source_grc_sha256":hashlib.sha256(raw.encode("utf-8")).hexdigest(),
+                        "greek_source_tokens":tokens,"source_characters":len(raw),"triage":kind})
                 if ref in added:
                     elc+=1; eld+=1
                 elif isinstance(blocks,list) and any(str(b.get("text","")).strip() for b in blocks):
@@ -276,6 +287,18 @@ def main():
     summary["short_extra_rank"]={"baseline_pass":569,"records":483,"source_sections":2474,
         "nonzero_greek_token_records":sum(w["greek_source_tokens"]>0 for w in extra_ranked),
         "exported_sources":sum("file" in w for w in extra_index)}
+    remaining_short_gaps.sort(key=lambda x:(x["work_id"],x["ref"]))
+    gap_keys = {(w["work_id"],w["ref"]) for w in remaining_short_gaps}
+    assert len(gap_keys)==len(remaining_short_gaps), "Duplicate historical SHORT gaps"
+    assert len(remaining_short_gaps)==sum(w["el_missing"] for w in rows if w["work_id"] in prior_ids), "Residual SHORT reconciliation failed"
+    gap_summary = {"works":len({w["work_id"] for w in remaining_short_gaps}),
+        "records":len(remaining_short_gaps),"triage_counts":dict(Counter(w["triage"] for w in remaining_short_gaps))}
+    write_json(args.output/"short-historical-residual-gaps.json", {
+        "status":"SOURCE_TRIAGE_ONLY_NOT_COVERAGE_OR_PHILOLOGICAL_CERTIFICATION",
+        "audit_pass":proof["pass"],"historical_cohort":len(prior_ids),**gap_summary,
+        "metric_note":"Greek-bearing text may be illegible; Latin text may contain substantive testimonia. No category is automatically translated or certified.",
+        "entries":remaining_short_gaps})
+    summary["short_historical_residual_gaps"]=gap_summary
     summary["editorial_queue"]={"remaining":len(queue),"shard_size":50,"shards":(len(queue)+49)//50}
     summary["translated_works"]=aggregate(translated)
     write_json(args.output/"summary.json",summary)
