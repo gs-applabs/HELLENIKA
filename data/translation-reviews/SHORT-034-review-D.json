@@ -1,0 +1,1150 @@
+{
+  "pass": "SHORT-034-REVIEW-D",
+  "language": "el",
+  "status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+  "parallel_witness_pairs": [
+    [
+      "jsi-aa",
+      "jsi-ab"
+    ],
+    [
+      "iti-aa",
+      "iti-ab"
+    ]
+  ],
+  "works": [
+    {
+      "work_id": "jsi-aa",
+      "bundle": "eulogikon-jsi-aa",
+      "title": "Ἀποσπάσματα Ἑταιρῶν Κωμικῶν",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-jsi-aa-source.json",
+      "source_blob_sha": "fde003a58950d869a5ce33fe9fc01956c74b19d9",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Κωμικός διάλογος: η συντακτική συνέχεια διατηρείται μεταξύ των πολύ μικρών κανονικών ενοτήτων. Το προπύλαια διατηρείται ως αβέβαιος όρος, το δωρεά/δωρεάν διατηρεί το λογοπαίγνιο.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "b7b4c36c1a6c965b0ff3873574933a81144247fde4524ba32b5e0db1205b9be1",
+          "grc_characters": 14,
+          "modern_greek": "Β: Μπορείς",
+          "requires_philological_review": true,
+          "grc": "[spk_β]δύνασαι"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "616133a1a6478c7c8a0f0b7fde2258d9b2e314c34236214f7b764cb50a215eb1",
+          "grc_characters": 15,
+          "modern_greek": "να σωπαίνεις; Β: Έτσι ώστε",
+          "requires_philological_review": true,
+          "grc": "σιωπᾶν; Β. ὥστε"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5ef5f36b48c640501f09862413f75da5cd0dbf4bfa8487554f4f17044c9a7d02",
+          "grc_characters": 18,
+          "modern_greek": "όσοι τις συμφιλιώσεις",
+          "requires_philological_review": true,
+          "grc": "τοὺς τὰς διαλύσεις"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "d7f0da35a326838d7350738997af27e72dc84a078770018ac5efe0ee5dbb94d2",
+          "grc_characters": 32,
+          "modern_greek": "συντάσσουν να φαίνεται πως έχουν βάλει τις φωνές.",
+          "requires_philological_review": true,
+          "grc": "συντιθεμένους κεκραγέναι δοκεῖν."
+        },
+        {
+          "ref": "5",
+          "label": "book 2.1",
+          "source_grc_sha256": "396b5b6b2aec3cfb46b64853482d1306534c95c0b8cd577be6764d9ba41cfec2",
+          "grc_characters": 51,
+          "modern_greek": "Β: Λένε εγκώμια για τα μύρτα και το μέλι, και για τα",
+          "requires_philological_review": true,
+          "grc": "[spk_β]μύρτων λέγουσιν καὶ μέλιτος ἐγκώμια, καὶ τῶν"
+        },
+        {
+          "ref": "6",
+          "label": "book 2.2",
+          "source_grc_sha256": "de662d450f363b7ebbb61dbae4157509765eb1ad2c6ebe2e77f49e941325a9aa",
+          "grc_characters": 80,
+          "modern_greek": "προπύλαια, και τέταρτον για τα ξερά σύκα. Τα γεύτηκα αυτά αμέσως μόλις έφτασα με το πλοίο. — Β: Και τα",
+          "requires_philological_review": true,
+          "grc": "προπυλαίων καὶ τέταρτον ἰσχάδων· τούτων ἐγευσάμην καταπλεύσας εὐθέως— Β. καὶ τῶν"
+        },
+        {
+          "ref": "7",
+          "label": "book 2.3",
+          "source_grc_sha256": "de028eeef24a22d2b16dfddbff7d436eaa9d2f2821dea63ac3e5f02c554ba878",
+          "grc_characters": 24,
+          "modern_greek": "προπύλαια; Α: Και κανένα δεν μπορούσε",
+          "requires_philological_review": true,
+          "grc": "προπυλαίων; Α. κοὐδὲν ἦν"
+        },
+        {
+          "ref": "8",
+          "label": "book 2.4",
+          "source_grc_sha256": "e9f56276be890877fb749b7f7b2860cf19d625510c15696c6795dea3ac1db800",
+          "grc_characters": 30,
+          "modern_greek": "από αυτά καθόλου με τον ατταγήνα",
+          "requires_philological_review": true,
+          "grc": "τούτων ὅλως[ln_5]πρὸς ἀτταγῆνα"
+        },
+        {
+          "ref": "9",
+          "label": "book 2.5",
+          "source_grc_sha256": "50a86c472cc242483f48108611a02b395d680ad24f9fd9c60adc1ee18a60e875",
+          "grc_characters": 23,
+          "modern_greek": "να συγκριθεί, από τα φαγητά.",
+          "requires_philological_review": true,
+          "grc": "συμβαλεῖν τῶν βρωμάτων."
+        },
+        {
+          "ref": "10",
+          "label": "book 3.1",
+          "source_grc_sha256": "6c023295bc5c88047bfd8e96d6312fdb35b42050bc0531941caf4961b52464d4",
+          "grc_characters": 14,
+          "modern_greek": "Τρίτον, μαζί",
+          "requires_philological_review": true,
+          "grc": "τρίτον δὲ πρὸς"
+        },
+        {
+          "ref": "11",
+          "label": "book 3.2",
+          "source_grc_sha256": "3b3e23d9ec600b7ea40e85c36a6a5de7bb5f88f3b0a8738a675995dd53844c27",
+          "grc_characters": 12,
+          "modern_greek": "με αυτούς, τον",
+          "requires_philological_review": true,
+          "grc": "τούτοισι τὸν"
+        },
+        {
+          "ref": "12",
+          "label": "book 3.3",
+          "source_grc_sha256": "cb39899a09846098e66d6b7a97fce07814d1f525fb4d743b1564253f5093dbbb",
+          "grc_characters": 9,
+          "modern_greek": "σοφότατο",
+          "requires_philological_review": true,
+          "grc": "σοφώτατον"
+        },
+        {
+          "ref": "13",
+          "label": "book 3.4",
+          "source_grc_sha256": "930ad7bc9bcd77d506945a69437b84b8cc0e5e65d061e0fa928c8ddb5c7a8594",
+          "grc_characters": 87,
+          "modern_greek": "Χαίριππο. Αυτός, όπως ξέρεις, τρώει όσο του δίνει κανείς ή ώσπου να σκάσει χωρίς να το καταλάβει. Τέτοια έχει",
+          "requires_philological_review": true,
+          "grc": "Χαίριππον. οὗτος, ὥσπερ οἶδας, ἐσθίει μέχρι ἂν διδῷ τις ἢ λάθῃ διαρραγείς. τοιοῦτ’ ἔχει"
+        },
+        {
+          "ref": "14",
+          "label": "book 3.5",
+          "source_grc_sha256": "22cd580f3d0ce0d702c7d99a5f3bf4f477e2f2c34a0721487d997de25237aae4",
+          "grc_characters": 22,
+          "modern_greek": "αποθήκη, σαν αποθήκη σπιτιού.",
+          "requires_philological_review": true,
+          "grc": "ταμιεῖον ὥσπερ οἰκίας."
+        },
+        {
+          "ref": "15",
+          "label": "book 4.1",
+          "source_grc_sha256": "ecaa1639f4037ee0f78f74cfa67ed2a27ee9ebae10453bc4ad636bfa1d4944d4",
+          "grc_characters": 96,
+          "modern_greek": "Μα την Αφροδίτη, δεν θα άντεχα πια, Πυθιάδα, να είμαι εταίρα. Στο καλό να πάει· μη μου λες τίποτε· απέτυχα· τίποτε",
+          "requires_philological_review": true,
+          "grc": "μὰ τὴν Ἀφροδίτην οὐκ ἂν ὑπομείναιμ’ ἔτι, Πυθιάς, ἑταιρεῖν. χαιρέτω· μή μοι λέγε· ἀπέτυχον· οὐδὲν"
+        },
+        {
+          "ref": "16",
+          "label": "book 4.2",
+          "source_grc_sha256": "12829253fa6e236b259f9cad676287a5bcc520b924a4cc84623ea717193a7220",
+          "grc_characters": 56,
+          "modern_greek": "δεν με νοιάζει· θέλω να το σταματήσω. Μόλις άρχισα, απέκτησα έναν εραστή,",
+          "requires_philological_review": true,
+          "grc": "πρὸς ἐμέ· καταλῦσαι θέλω. εὐθὺς ἐπιχειρήσασα φίλον ἔσχον"
+        },
+        {
+          "ref": "17",
+          "label": "book 4.3",
+          "source_grc_sha256": "653e04aab4a390aa18312af6c371eed5fe25df6540c97be85bc39f14a80b0800",
+          "grc_characters": 119,
+          "modern_greek": "κάποιον στρατιωτικό· αυτός συνέχεια μου διηγούνταν τις μάχες, και καθώς μιλούσε μου έδειχνε τις πληγές του, αλλά δεν συνεισέφερε τίποτε. Έλεγε ότι κάποιο δώρο",
+          "requires_philological_review": true,
+          "grc": "τινὰ[ln_5]στρατιωτικόν· διαπαντὸς οὗτος τὰς μάχας ἔλεγεν, ἐδείκνυ’ ἅμα λέγων τὰ τραύματα, εἰσέφερε δ’ οὐδέν. δωρεὰν ἔφη"
+        },
+        {
+          "ref": "18",
+          "label": "book 4.4",
+          "source_grc_sha256": "b8921c37e4473507ff583ba484d5270982f83d08423270370314dab3a6ec94de",
+          "grc_characters": 135,
+          "modern_greek": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+          "requires_philological_review": true,
+          "grc": "τινὰ παρὰ τοῦ βασιλέως λαμβάνειν, καὶ ταῦτ’ ἀεὶ ἔλεγεν· διὰ ταύτην ἣν λέγω τὴν δωρεὰν[ln_10]ἐνιαυτὸν ἔσχε μ’ ὁ κακοδαίμων δωρεάν. ἀφῆκα"
+        },
+        {
+          "ref": "19",
+          "label": "book 4.5",
+          "source_grc_sha256": "3bbed981b1766abf97df4a4028dbba1f5a6eea25f9f4b1a1c35b910924a94095",
+          "grc_characters": 24,
+          "modern_greek": "αυτόν και παίρνω κάποιον άλλον,",
+          "requires_philological_review": true,
+          "grc": "τοῦτον, λαμβάνω δ’ ἄλλον"
+        },
+        {
+          "ref": "20",
+          "label": "book 4.6",
+          "source_grc_sha256": "110c4601f4959f9a7b9bba45234d5772ff5b71f6c095749db3d76a61e2efa6cb",
+          "grc_characters": 27,
+          "modern_greek": "έναν γιατρό. Αυτός, φέρνοντας μέσα",
+          "requires_philological_review": true,
+          "grc": "τινά, ἰατρόν. οὗτος εἰσάγων"
+        },
+        {
+          "ref": "21",
+          "label": "book 4.7",
+          "source_grc_sha256": "402af607b66efe4443a1ba56eee205bf1d22f5926dd31b3990d8443b438582aa",
+          "grc_characters": 7,
+          "modern_greek": "πολλούς",
+          "requires_philological_review": true,
+          "grc": "πολλούς"
+        },
+        {
+          "ref": "22",
+          "label": "book 4.8",
+          "source_grc_sha256": "620872369d6090d9e68542b872f4183e7afafc1bbf9a3d56c5f51ebece2dc8b5",
+          "grc_characters": 80,
+          "modern_greek": "ανθρώπους, τους έκοβε, τους καυτηρίαζε· ήταν φτωχός και δήμιος. Αυτός μου φάνηκε χειρότερος από τον άλλο.",
+          "requires_philological_review": true,
+          "grc": "τινας ἔτεμν’, ἔκαε, πτωχὸς ἦν καὶ δήμιος. δεινότερος οὗτος θατέρου μοι κατεφάνη."
+        },
+        {
+          "ref": "23",
+          "label": "book 4.1",
+          "source_grc_sha256": "20d88e27a4f0a489d9e6564ec30a4bb887f77ded0c934edf48ee8f47e17b4fd3",
+          "grc_characters": 75,
+          "modern_greek": "Ο ένας έλεγε διηγήσεις, ο άλλος δημιουργούσε νεκρούς. Με έναν τρίτο με ένωσε η τύχη,",
+          "requires_philological_review": true,
+          "grc": "[ln_15]ὁ μὲν διήγημ’ ἔλεγεν, ὁ δ’ ἐποίει νεκρούς. τρίτῳ συνέζευξ’ ἡ τύχη με"
+        },
+        {
+          "ref": "24",
+          "label": "book 4.2",
+          "source_grc_sha256": "6187f2e198e81a0e5b12fa2e924f2471e1a133447110b6dfd62a47748c95f8e5",
+          "grc_characters": 50,
+          "modern_greek": "με έναν φιλόσοφο που είχε γενειάδα, ευτελή μανδύα και λόγια. Σε",
+          "requires_philological_review": true,
+          "grc": "φιλοσόφῳ, πώγων’ ἔχοντι καὶ τρίβωνα καὶ λόγον. εἰς"
+        },
+        {
+          "ref": "25",
+          "label": "book 4.3",
+          "source_grc_sha256": "ab5a03d62d24f0f9691d67bbf6de3dd73df44bd8aa88445588b2573d7e644082",
+          "grc_characters": 160,
+          "modern_greek": "φανερό κακό λοιπόν έπεσα· γιατί δεν έδινε τίποτε. Αν ζητούσα κάτι, έλεγε πως τα χρήματα δεν είναι αγαθό. Έστω ότι είναι κακό· γι’ αυτό δώσ’ τα μου, πέταξέ τα. Δεν πειθόταν.",
+          "requires_philological_review": true,
+          "grc": "προὖπτον ἦλθον ἐμπεσοῦσα δὴ κακόν· οὐδὲν ἐδίδου γάρ· εἴ τι δ’ αἰτοίην, ἔφη[ln_20]οὐκ ἀγαθὸν εἶναι τἀργύριον. ἔστω κακόν, διὰ τοῦτο δός μοι, ῥῖψον· οὐκ ἐπείθετο."
+        }
+      ]
+    },
+    {
+      "work_id": "jsi-ab",
+      "bundle": "eulogikon-jsi-ab",
+      "title": "Ἀποσπάσματα περὶ Εὐωχίας",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-jsi-ab-source.json",
+      "source_blob_sha": "0e3cfc590802f31dd06327d11a8bba7479776e95",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Παράλληλη εκδοτική μαρτυρία του jsi-aa, με διαφοροποίηση στα refs 4–7 και άλλες μικρές γραφές. Δεν προσμετράται ως διαφορετικό λογοτεχνικό περιεχόμενο.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "a8d81cb9af16bc373c268f2c863e9dc85274a93d9cfbb7a2fa16ac19c2c52062",
+          "grc_characters": 14,
+          "modern_greek": "Β: Μπορείς",
+          "requires_philological_review": true,
+          "grc": "[spk_β]Δύνασαι"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "616133a1a6478c7c8a0f0b7fde2258d9b2e314c34236214f7b764cb50a215eb1",
+          "grc_characters": 15,
+          "modern_greek": "να σωπαίνεις; Β: Έτσι ώστε",
+          "requires_philological_review": true,
+          "grc": "σιωπᾶν; Β. ὥστε"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5ef5f36b48c640501f09862413f75da5cd0dbf4bfa8487554f4f17044c9a7d02",
+          "grc_characters": 18,
+          "modern_greek": "όσοι τις συμφιλιώσεις",
+          "requires_philological_review": true,
+          "grc": "τοὺς τὰς διαλύσεις"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "0e5a358fdc3c01a9f6df60441c14b3288a0421454bc319bada7730e48799c8fc",
+          "grc_characters": 40,
+          "modern_greek": "συντάσσουν να φαίνεται [σε όλους] πως έχουν βάλει τις φωνές.",
+          "requires_philological_review": true,
+          "grc": "συντιθεμένους κεκραγέναι [πᾶσιν] δοκεῖν."
+        },
+        {
+          "ref": "5",
+          "label": "book 1.1",
+          "source_grc_sha256": "a3f4a90d8e1d9ad2f1f8efb9e1ebe8d513f141869d36ef0eb7a9d7735ffb48ad",
+          "grc_characters": 43,
+          "modern_greek": "Λένε εγκώμια για τα μύρτα και το μέλι, και για τα",
+          "requires_philological_review": true,
+          "grc": "Μύρτων λέγουσι καὶ μέλιτος ἐγκώμια, καὶ τῶν"
+        },
+        {
+          "ref": "6",
+          "label": "book 1.2",
+          "source_grc_sha256": "7d0a860a4baa841222fa712e681f23a3b9372ecbd15adc7cd69f1f81fbc65576",
+          "grc_characters": 76,
+          "modern_greek": "προπύλαια, και τέταρτον για τα ξερά σύκα. Τα γεύτηκα αυτά αμέσως μόλις έφτασα με το πλοίο, και τα",
+          "requires_philological_review": true,
+          "grc": "προπυλαίων καὶ τέταρτον ἰσχάδων. τούτων ἐγευσάμην καταπλεύσας εὐθέως καὶ τῶν"
+        },
+        {
+          "ref": "7",
+          "label": "book 1.3",
+          "source_grc_sha256": "2cfe35cade60ccac1d492a54545fef1f1b33a7d3e2934bdd2f2610b9daa9655a",
+          "grc_characters": 21,
+          "modern_greek": "προπύλαια· και κανένα δεν μπορούσε",
+          "requires_philological_review": true,
+          "grc": "προπυλαίων· κοὐδὲν ἦν"
+        },
+        {
+          "ref": "8",
+          "label": "book 1.4",
+          "source_grc_sha256": "e9f56276be890877fb749b7f7b2860cf19d625510c15696c6795dea3ac1db800",
+          "grc_characters": 30,
+          "modern_greek": "από αυτά καθόλου με τον ατταγήνα",
+          "requires_philological_review": true,
+          "grc": "τούτων ὅλως[ln_5]πρὸς ἀτταγῆνα"
+        },
+        {
+          "ref": "9",
+          "label": "book 1.5",
+          "source_grc_sha256": "50a86c472cc242483f48108611a02b395d680ad24f9fd9c60adc1ee18a60e875",
+          "grc_characters": 23,
+          "modern_greek": "να συγκριθεί, από τα φαγητά.",
+          "requires_philological_review": true,
+          "grc": "συμβαλεῖν τῶν βρωμάτων."
+        },
+        {
+          "ref": "10",
+          "label": "book 1.1",
+          "source_grc_sha256": "ea4d0a5a9ac9f2d75f5a39c314979db3705af633e3932b8e3425b4a72d0daa42",
+          "grc_characters": 14,
+          "modern_greek": "Τρίτον, μαζί",
+          "requires_philological_review": true,
+          "grc": "Τρίτον δὲ πρὸς"
+        },
+        {
+          "ref": "11",
+          "label": "book 1.2",
+          "source_grc_sha256": "3b3e23d9ec600b7ea40e85c36a6a5de7bb5f88f3b0a8738a675995dd53844c27",
+          "grc_characters": 12,
+          "modern_greek": "με αυτούς, τον",
+          "requires_philological_review": true,
+          "grc": "τούτοισι τὸν"
+        },
+        {
+          "ref": "12",
+          "label": "book 1.3",
+          "source_grc_sha256": "cb39899a09846098e66d6b7a97fce07814d1f525fb4d743b1564253f5093dbbb",
+          "grc_characters": 9,
+          "modern_greek": "σοφότατο",
+          "requires_philological_review": true,
+          "grc": "σοφώτατον"
+        },
+        {
+          "ref": "13",
+          "label": "book 1.4",
+          "source_grc_sha256": "930ad7bc9bcd77d506945a69437b84b8cc0e5e65d061e0fa928c8ddb5c7a8594",
+          "grc_characters": 87,
+          "modern_greek": "Χαίριππο. Αυτός, όπως ξέρεις, τρώει όσο του δίνει κανείς ή ώσπου να σκάσει χωρίς να το καταλάβει. Τέτοια έχει",
+          "requires_philological_review": true,
+          "grc": "Χαίριππον. οὗτος, ὥσπερ οἶδας, ἐσθίει μέχρι ἂν διδῷ τις ἢ λάθῃ διαρραγείς. τοιοῦτ’ ἔχει"
+        },
+        {
+          "ref": "14",
+          "label": "book 1.5",
+          "source_grc_sha256": "22cd580f3d0ce0d702c7d99a5f3bf4f477e2f2c34a0721487d997de25237aae4",
+          "grc_characters": 22,
+          "modern_greek": "αποθήκη, σαν αποθήκη σπιτιού.",
+          "requires_philological_review": true,
+          "grc": "ταμιεῖον ὥσπερ οἰκίας."
+        },
+        {
+          "ref": "15",
+          "label": "book 1.1",
+          "source_grc_sha256": "f942f3dcf2c520823e893463cf1f5ee5bd4339cb9b03eba27c76a60634dd970e",
+          "grc_characters": 96,
+          "modern_greek": "Μα την Αφροδίτη, δεν θα άντεχα πια, Πυθιάδα, να είμαι εταίρα. Στο καλό να πάει· μη μου λες τίποτε· απέτυχα· τίποτε",
+          "requires_philological_review": true,
+          "grc": "Μὰ τὴν Ἀφροδίτην οὐκ ἂν ὑπομείναιμ’ ἔτι, Πυθιάς, ἑταιρεῖν. χαιρέτω· μή μοι λέγε· ἀπέτυχον· οὐδὲν"
+        },
+        {
+          "ref": "16",
+          "label": "book 1.2",
+          "source_grc_sha256": "4cc77c9505845e5c65b9ab8c0a2b4056c35051f770584b2258516a14d5c98edf",
+          "grc_characters": 56,
+          "modern_greek": "δεν με νοιάζει· θέλω να το σταματήσω. Μόλις άρχισα, απέκτησα έναν εραστή,",
+          "requires_philological_review": true,
+          "grc": "πρὸς ἐμέ· καταλῦσαι θέλω. εὐθὺς ἐπιχειρήσασα φίλον εἶχόν"
+        },
+        {
+          "ref": "17",
+          "label": "book 1.3",
+          "source_grc_sha256": "fa65c1038431a4b0061c32468ec4ac5c61e7937ac5b570e07a18f2d57c0352e0",
+          "grc_characters": 119,
+          "modern_greek": "κάποιον στρατιωτικό· αυτός συνέχεια μου διηγούνταν τις μάχες, και καθώς μιλούσε μου έδειχνε τις πληγές του, αλλά δεν συνεισέφερε τίποτε. Έλεγε ότι κάποιο δώρο",
+          "requires_philological_review": true,
+          "grc": "τινα[ln_5]στρατιωτικόν· διαπαντὸς οὗτος τὰς μάχας ἔλεγεν, ἐδείκνυ’ ἅμα λέγων τὰ τραύματα, εἰσέφερε δ’ οὐδέν. δωρεὰν ἔφη"
+        },
+        {
+          "ref": "18",
+          "label": "book 1.4",
+          "source_grc_sha256": "37dd97cccd7387bee419ad5d2cf01fb5477df880caa0025b73880f6dba2624fc",
+          "grc_characters": 135,
+          "modern_greek": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+          "requires_philological_review": true,
+          "grc": "τινά παρὰ τοῦ βασιλέως λαμβάνειν, καὶ ταῦτ’ ἀεί ἔλεγεν· διὰ ταύτην ἣν λέγω τὴν δωρεάν[ln_10]ἐνιαυτὸν ἔσχε μ’ ὁ κακοδαίμων δωρεάν. ἀφῆκα"
+        },
+        {
+          "ref": "19",
+          "label": "book 1.5",
+          "source_grc_sha256": "3bbed981b1766abf97df4a4028dbba1f5a6eea25f9f4b1a1c35b910924a94095",
+          "grc_characters": 24,
+          "modern_greek": "αυτόν και παίρνω κάποιον άλλον,",
+          "requires_philological_review": true,
+          "grc": "τοῦτον, λαμβάνω δ’ ἄλλον"
+        },
+        {
+          "ref": "20",
+          "label": "book 1.6",
+          "source_grc_sha256": "110c4601f4959f9a7b9bba45234d5772ff5b71f6c095749db3d76a61e2efa6cb",
+          "grc_characters": 27,
+          "modern_greek": "έναν γιατρό. Αυτός, φέρνοντας μέσα",
+          "requires_philological_review": true,
+          "grc": "τινά, ἰατρόν. οὗτος εἰσάγων"
+        },
+        {
+          "ref": "21",
+          "label": "book 1.7",
+          "source_grc_sha256": "402af607b66efe4443a1ba56eee205bf1d22f5926dd31b3990d8443b438582aa",
+          "grc_characters": 7,
+          "modern_greek": "πολλούς",
+          "requires_philological_review": true,
+          "grc": "πολλούς"
+        },
+        {
+          "ref": "22",
+          "label": "book 1.8",
+          "source_grc_sha256": "620872369d6090d9e68542b872f4183e7afafc1bbf9a3d56c5f51ebece2dc8b5",
+          "grc_characters": 80,
+          "modern_greek": "ανθρώπους, τους έκοβε, τους καυτηρίαζε· ήταν φτωχός και δήμιος. Αυτός μου φάνηκε χειρότερος από τον άλλο.",
+          "requires_philological_review": true,
+          "grc": "τινας ἔτεμν’, ἔκαε, πτωχὸς ἦν καὶ δήμιος. δεινότερος οὗτος θατέρου μοι κατεφάνη."
+        },
+        {
+          "ref": "23",
+          "label": "book 1.1",
+          "source_grc_sha256": "20d88e27a4f0a489d9e6564ec30a4bb887f77ded0c934edf48ee8f47e17b4fd3",
+          "grc_characters": 75,
+          "modern_greek": "Ο ένας έλεγε διηγήσεις, ο άλλος δημιουργούσε νεκρούς. Με έναν τρίτο με ένωσε η τύχη,",
+          "requires_philological_review": true,
+          "grc": "[ln_15]ὁ μὲν διήγημ’ ἔλεγεν, ὁ δ’ ἐποίει νεκρούς. τρίτῳ συνέζευξ’ ἡ τύχη με"
+        },
+        {
+          "ref": "24",
+          "label": "book 1.2",
+          "source_grc_sha256": "6187f2e198e81a0e5b12fa2e924f2471e1a133447110b6dfd62a47748c95f8e5",
+          "grc_characters": 50,
+          "modern_greek": "με έναν φιλόσοφο που είχε γενειάδα, ευτελή μανδύα και λόγια. Σε",
+          "requires_philological_review": true,
+          "grc": "φιλοσόφῳ, πώγων’ ἔχοντι καὶ τρίβωνα καὶ λόγον. εἰς"
+        },
+        {
+          "ref": "25",
+          "label": "book 1.3",
+          "source_grc_sha256": "7fca715eef36639cf6244fd6e175f37120df442f4a84f2f67b113ced31eb2528",
+          "grc_characters": 161,
+          "modern_greek": "φανερό κακό λοιπόν έπεσα· γιατί δεν έδινε τίποτε. Αν ζητούσα κάτι, έλεγε πως τα χρήματα δεν είναι αγαθό. Έστω ότι είναι κακό· γι’ αυτό δώσ’ τα μου, πέταξέ τα. Δεν πειθόταν.",
+          "requires_philological_review": true,
+          "grc": "προὖπτον ἦλθον ἐμπεσοῦσα δὴ κακόν· οὐδὲν ἐδίδου γάρ· εἴ τι δ’ αἰτοίμην, ἔφη[ln_20]οὐκ ἀγαθὸν εἶναι τἀργύριον. ἔστω κακόν, διὰ τοῦτο δός μοι, ῥῖψον· οὐκ ἐπείθετο."
+        }
+      ]
+    },
+    {
+      "work_id": "iti-aa",
+      "bundle": "eulogikon-iti-aa",
+      "title": "Ἀποσπάσματα περὶ Ὀψοποιίας",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-iti-aa-source.json",
+      "source_blob_sha": "15ec91b565e403e1d14e10ebe91109939390184b",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Κωμικό μαγειρικό απόσπασμα: οι όροι γλαύκος, κίχλη, εψητός, αμία χήρα, συκαμίνινος δεν ταυτίζονται αυθαίρετα με σύγχρονα είδη. Τα εκδοτικά κενά διατηρούνται. Η σύνταξη refs 18–21 και 32–33 χρειάζεται επανέλεγχο.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "d387afdd3bafcfae56c96eb752669c04d4982f77d53fbaf6d5ff806c2e5fc92a",
+          "grc_characters": 14,
+          "modern_greek": "Γαρίδες πήρα",
+          "requires_philological_review": true,
+          "grc": "καρῖδας ἔλαβον"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "4f5e428a24aa814fde937e795046dc6ea9ff14f503b4e1bb9b936d8bde1fae5b",
+          "grc_characters": 19,
+          "modern_greek": "πρώτα, και τηγάνισα",
+          "requires_philological_review": true,
+          "grc": "πρῶτον, ἀπεταγήνισα"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "333ad5ce97a77bd6939dabcdcba7d7fbdfd1d059cb2aab7381354c92e245c6c9",
+          "grc_characters": 79,
+          "modern_greek": "όλες αυτές. Πήρα ένα μεγάλο γαλεό· έψησα τα μεσαία κομμάτια και τα υπόλοιπα κομμάτια θα τα βράσω,",
+          "requires_philological_review": true,
+          "grc": "ταύτας ἁπάσας. γαλεὸς εἴληπται μέγας, ὤπτησα τὰ μέσα, τὴν δὲ λοιπὴν γρυμέαν ἕψω"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "b165437a4d223e80345b4bb02fbc5215df4661c46bae059122e07ec8510477f5",
+          "grc_characters": 7,
+          "modern_greek": "αφού φτιάξω",
+          "requires_philological_review": true,
+          "grc": "ποιήσας"
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "1f944e2ae2335943aebe9597802fd658501d6993717ea51c2fa77db15d0e9ff1",
+          "grc_characters": 6,
+          "modern_greek": "μια τριμμένη σάλτσα",
+          "requires_philological_review": true,
+          "grc": "τρῖμμα"
+        },
+        {
+          "ref": "6",
+          "label": "book 1.6",
+          "source_grc_sha256": "742be15f559474e226da45aff0c05333e2cbabab4fc1853f3a79ac4dea70aa1a",
+          "grc_characters": 39,
+          "modern_greek": "από μούρα [συκαμίνινη]. Φέρνω κεφάλια από γλαύκο,",
+          "requires_philological_review": true,
+          "grc": "συκαμίνινον.[ln_5]γλαύκου φέρω κεφάλαια"
+        },
+        {
+          "ref": "7",
+          "label": "book 1.7",
+          "source_grc_sha256": "087963d19cb32e7776199130473ab1649a532fa34c35855694d4124a321081af",
+          "grc_characters": 44,
+          "modern_greek": "δύο τεράστια, σε μεγάλη λοπάδα, αυτά απλά",
+          "requires_philological_review": true,
+          "grc": "παμμεγέθη δύο, ἐν λοπάδι μεγάλῃ ταῦτα, λιτῶς"
+        },
+        {
+          "ref": "8",
+          "label": "book 1.8",
+          "source_grc_sha256": "c8387ac5d85f4539b7bd8e11772bc745b3cc0d2a9cf215af955219f358ec5286",
+          "grc_characters": 10,
+          "modern_greek": "αφού προσθέσω",
+          "requires_philological_review": true,
+          "grc": "προσαγαγὼν"
+        },
+        {
+          "ref": "9",
+          "label": "book 1.9",
+          "source_grc_sha256": "0f1eb1657ce0dd32eb82397c0daa3bb922c0e204d7ef6084f4089a209b1afd60",
+          "grc_characters": 70,
+          "modern_greek": "χλωρό μυρωδικό, κύμινο, αλάτι, νερό, λίγο λάδι. Μετά από αυτά αγόρασα ένα ωραίο λαβράκι,",
+          "requires_philological_review": true,
+          "grc": "χλόην, κύμινον, ἅλας, ὕδωρ, ἐλάδιον. λάβρακα μετὰ ταῦτ’ ἐπριάμην καλὸν"
+        },
+        {
+          "ref": "10",
+          "label": "book 1.10",
+          "source_grc_sha256": "ff86119c9a326fa16e9ecbe32b52bed5d6a3aa3d9881875bfb1d64ca748e581e",
+          "grc_characters": 40,
+          "modern_greek": "πάρα πολύ· θα γίνει λιπαρό, βρασμένο σε άλμη με",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, ἔσται δι’ ἅλμης λιπαρὸς ἑφθὸς ἐν"
+        },
+        {
+          "ref": "11",
+          "label": "book 1.11",
+          "source_grc_sha256": "e2bca54c84cc51a233ef7d1021ac5d3b557b53fc2e9360bb7cb78f832bfb4a2f",
+          "grc_characters": 98,
+          "modern_greek": "χλωρά μυρωδικά, αφού δώσω όσα ψήνονται σε μικρές σούβλες. Αγόρασα ωραία μπαρμπούνια και ωραίες κίχλες [ψάρια], και έριξα",
+          "requires_philological_review": true,
+          "grc": "χλόῃ,[ln_10]ἀποδοὺς ὅς’ ἐστὶν ἀπ’ ὀβελίσκων ὀπτανά. τρίγλας καλὰς ἠγόρασα καὶ κίχλας καλάς, ἔρριψα"
+        },
+        {
+          "ref": "12",
+          "label": "book 1.12",
+          "source_grc_sha256": "885c1552e97b3581ec70df289e94f7858f765a27887f3459efbcf7271422fe94",
+          "grc_characters": 75,
+          "modern_greek": "αυτά στα κάρβουνα όπως ήταν· δίπλα βάζω ρίγανη με λιπαρή άλμη. Μαζί με αυτά",
+          "requires_philological_review": true,
+          "grc": "ταύτας ἐπὶ τὸν ἄνθραχ’ ὡς ἔχει, ἅλμῃ τε λιπαρᾷ παρατίθημ’ ὀρίγανον. ταύταις"
+        },
+        {
+          "ref": "13",
+          "label": "book 1.13",
+          "source_grc_sha256": "b40df38521d2bac4083d558e865514f106221cfea12bf445bf9d655c46ed1d01",
+          "grc_characters": 10,
+          "modern_greek": "πήρα και",
+          "requires_philological_review": true,
+          "grc": "προσέλαβον"
+        },
+        {
+          "ref": "14",
+          "label": "book 1.14",
+          "source_grc_sha256": "bf9b44dbd90bc8413fb4e60df1218f21c6a9502e6cdc2a1c5db18f7ad2b4b8b0",
+          "grc_characters": 20,
+          "modern_greek": "σουπιές και καλαμάρια·",
+          "requires_philological_review": true,
+          "grc": "σηπίας καὶ τευθίδας·"
+        },
+        {
+          "ref": "15",
+          "label": "book 1.1",
+          "source_grc_sha256": "87d2aa3b12a3667d278b255a58a57bc792e2a348e2dd8ff10089663da94bbaa2",
+          "grc_characters": 58,
+          "modern_greek": "θαυμάσιο είναι το βραστό γεμιστό καλαμάρι, και τα πτερύγια, απαλά",
+          "requires_philological_review": true,
+          "grc": "[ln_15]ἀστεῖον ἑφθὴ τευθὶς ὠνθυλευμένη καὶ πτερύγι’ ἁπαλῶς"
+        },
+        {
+          "ref": "16",
+          "label": "book 1.2",
+          "source_grc_sha256": "1bc8085cee25fa85a0ad23dfc3cc407ae050a35318648b6c96bff2bd6cfe024d",
+          "grc_characters": 35,
+          "modern_greek": "ψημένα, της σουπιάς. Ταίριαξα ένα μικρό τριμμένο καρύκευμα",
+          "requires_philological_review": true,
+          "grc": "σηπίας ὠπτημένα. τριμμάτιον ᾠκείωσα"
+        },
+        {
+          "ref": "17",
+          "label": "book 1.3",
+          "source_grc_sha256": "e5632606efd0a503bb060d0e6d2ff64170607dd9310ff3dc8b2b286c92adde10",
+          "grc_characters": 15,
+          "modern_greek": "με αυτά, ανθώδες",
+          "requires_philological_review": true,
+          "grc": "τούτοις ἀνθινὸν"
+        },
+        {
+          "ref": "18",
+          "label": "book 1.4",
+          "source_grc_sha256": "b1a5a3aa0bb2507ec9b26749a9cbe860de94f3d9db520ec0ebeae4ce28188a32",
+          "grc_characters": 33,
+          "modern_greek": "και πολύποικιλο. Μετά από αυτά, στα εψητά [μικρά ψάρια]",
+          "requires_philological_review": true,
+          "grc": "παντοδαπόν. ἑψητὸν δὲ μετὰ ταύτας"
+        },
+        {
+          "ref": "19",
+          "label": "book 1.5",
+          "source_grc_sha256": "23d2ac18d81a5c9161d7a16372288e0c8b330a12ad3d7dd2650a79b90c0e0df9",
+          "grc_characters": 16,
+          "modern_greek": "μερικά, ξινό και λιπαρό",
+          "requires_philological_review": true,
+          "grc": "τινά, ὀξυλίπαρον"
+        },
+        {
+          "ref": "20",
+          "label": "book 1.6",
+          "source_grc_sha256": "6253d386e083331eab9551fd720a337f7ce909b863ec6e272d4573522b669674",
+          "grc_characters": 13,
+          "modern_greek": "τους έδωσα",
+          "requires_philological_review": true,
+          "grc": "τούτοις ἔδωκα"
+        },
+        {
+          "ref": "21",
+          "label": "book 1.7",
+          "source_grc_sha256": "9b84bb7e3cbc5c64351b92d56303220a38162754fb664567976d77fe4105f169",
+          "grc_characters": 42,
+          "modern_greek": "ζουμάκι. Επιπλέον αγόρασα ένα μουγκρί,",
+          "requires_philological_review": true,
+          "grc": "χυμίον.[ln_20]γόγγρον ἐπὶ τούτοις ἐπριάμην"
+        },
+        {
+          "ref": "22",
+          "label": "book 1.8",
+          "source_grc_sha256": "67d1931888bd68722181f1d5591316c612faf2bc73f76453628ff8663b5ede78",
+          "grc_characters": 5,
+          "modern_greek": "παχύ",
+          "requires_philological_review": true,
+          "grc": "παχὺν"
+        },
+        {
+          "ref": "23",
+          "label": "book 1.9",
+          "source_grc_sha256": "a32a27026b1ed712b9497507c2d6f31476393ef482933500b54efeb2c757a044",
+          "grc_characters": 159,
+          "modern_greek": "πάρα πολύ· το έπνιξα σε πιο μυρωδάτη άλμη. Κάτι μικρούς γωβιούς και κάποια πετρόψαρα· αφού έξυσα τα κεφάλια τους, τα αλεύρωσα […] με κάτι τέτοιο· τα στέλνω",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, κατέπνιξ’ ἐν ἅλμῃ τοῦτον εὐανθεστέρᾳ. κωβίδι’ ἄττα καὶ πετραῖα δή τινα ἰχθύδια, τούτων ἀποκνίσας τὰ κρανία ἐμόλυν’ ἀλεύρῳ . . τοιούτῳ τινί,[ln_25]πέμπω"
+        },
+        {
+          "ref": "24",
+          "label": "book 1.10",
+          "source_grc_sha256": "abc0a8b8b0b560ca462469cce21f7f6fd291227f1876894e55d9af8b3a05e9c5",
+          "grc_characters": 36,
+          "modern_greek": "στον ίδιο δρόμο με τις γαρίδες. Και μια αμία,",
+          "requires_philological_review": true,
+          "grc": "τε ταῖς καρῖσι τὴν αὐτὴν ὁδόν. ἀμίαν"
+        },
+        {
+          "ref": "25",
+          "label": "book 1.11",
+          "source_grc_sha256": "2ac906d7b40e84f9053269f05769372a8e180e51f68ed76df5be374a0b240b34",
+          "grc_characters": 22,
+          "modern_greek": "τη λεγόμενη χήρα, ένα ωραίο θηρίο",
+          "requires_philological_review": true,
+          "grc": "τε χήραν, θηρίον καλὸν"
+        },
+        {
+          "ref": "26",
+          "label": "book 1.12",
+          "source_grc_sha256": "a90438dcd580365592f573726bde4cde6364bacd0ab9047e41effeb2be4ca2d3",
+          "grc_characters": 15,
+          "modern_greek": "πάρα πολύ, σε φύλλα συκιάς",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, θρίοισι"
+        },
+        {
+          "ref": "27",
+          "label": "book 1.13",
+          "source_grc_sha256": "b6e7090bf0c16afae4264202fde60bacb48044525380fc7c8d880c5808269158",
+          "grc_characters": 36,
+          "modern_greek": "την τύλιξα σαν σε σπάργανα, αφού την έβρεξα καλά με λαδάκι,",
+          "requires_philological_review": true,
+          "grc": "ταύτην ἅλις ἐλαδίῳ διεὶς ἐσπαργάνωσα"
+        },
+        {
+          "ref": "28",
+          "label": "book 1.14",
+          "source_grc_sha256": "051ff993f3ffd006e8b0c7ac88bc2eac16ab13467b4b59fa8b2fac317a92a64c",
+          "grc_characters": 47,
+          "modern_greek": "πασπαλίζοντας ρίγανη, και την έκρυψα σαν δαυλό μέσα σε",
+          "requires_philological_review": true,
+          "grc": "περιπάσας ὀρίγανον, ἐνέκρυψά θ’ ὥσπερ δαλὸν εἰς"
+        },
+        {
+          "ref": "29",
+          "label": "book 1.15",
+          "source_grc_sha256": "9f4672a67d22c51f8e70daec66bc0deb0fcbbec10ed7116e022430329de9eef4",
+          "grc_characters": 14,
+          "modern_greek": "πολλή στάχτη.",
+          "requires_philological_review": true,
+          "grc": "πολλὴν τέφραν."
+        },
+        {
+          "ref": "30",
+          "label": "book 1.1",
+          "source_grc_sha256": "8836d8316db41c9bf1785dd43eb225da0adde025aeee7baf4ab68ad38bf3de49",
+          "grc_characters": 34,
+          "modern_greek": "Μαζί της πήρα και αφύη",
+          "requires_philological_review": true,
+          "grc": "[ln_30]ἀφύαν θ’ ἅμ’ αὐτῇ παρέλαβον"
+        },
+        {
+          "ref": "31",
+          "label": "book 1.2",
+          "source_grc_sha256": "6c56bd290bd691222d814379a2bc4fe4f006fdb2374ab0d38b100bd2350fe876",
+          "grc_characters": 46,
+          "modern_greek": "φαληρική· εδώ ένας κύαθος νερό, αν χυθεί από πάνω, είναι",
+          "requires_philological_review": true,
+          "grc": "Φαληρικήν, εἷς κύαθος ἐνταῦθ’ ὕδατος ἐπιχυθεὶς"
+        },
+        {
+          "ref": "32",
+          "label": "book 1.3",
+          "source_grc_sha256": "4e7eb4b3fc716208b303f3e6d551b2667b09961530313ab81c9d13c765cdf1c8",
+          "grc_characters": 25,
+          "modern_greek": "πολύ· κόβω λεπτά το χλωρό",
+          "requires_philological_review": true,
+          "grc": "πολύ· τεμὼν δὲ λεπτὴν τῆς"
+        },
+        {
+          "ref": "33",
+          "label": "book 1.4",
+          "source_grc_sha256": "189927572ef1d0ea2fc2cd832be478d6015e9c5eaa05d038b1648b21115c6c86",
+          "grc_characters": 143,
+          "modern_greek": "μυρωδικό και σε μεγαλύτερη ποσότητα, κι αν υπάρχει ληκύθιο δύο κοτυλών, το τελειώνω. Τι μένει; Τίποτε· αλλά αυτή είναι η τέχνη, όχι από καταγραφή ούτε από υπομνήματα.",
+          "requires_philological_review": true,
+          "grc": "χλόης καὶ πλείονα, κἂν ᾖ δικότυλος λήκυθος, καταστρέφω. τί λοιπόν; οὐδέν· ἀλλὰ τοῦτ’ ἔσθ’ ἡ τέχνη,[ln_35]οὐκ ἐξ ἀπογραφῆς οὐδὲ δι’ ὑπομνημάτων."
+        },
+        {
+          "ref": "34",
+          "label": "book 2",
+          "source_grc_sha256": "bd50fee6f47d13fa1bde5e165d0c8c04ffb6269799b47a7e6a488f6638530ed5",
+          "grc_characters": 8,
+          "modern_greek": "Κλέφτρα",
+          "requires_philological_review": true,
+          "grc": "κλέπτρια"
+        },
+        {
+          "ref": "35",
+          "label": "book 3.1",
+          "source_grc_sha256": "cf73098e4a0819f1c57272a0ac03098337b0579001a56a296c2a28ebfc487679",
+          "grc_characters": 13,
+          "modern_greek": "πιατέλα ορεκτικών φαίνεται",
+          "requires_philological_review": true,
+          "grc": "παροψὶς εἶναι"
+        },
+        {
+          "ref": "36",
+          "label": "book 3.2",
+          "source_grc_sha256": "f218faf93fc52e3c5f235229d33b5449ee035d7ad3855bb487d9c540b6356a56",
+          "grc_characters": 58,
+          "modern_greek": "πως είμαι για τον Κρωβύλο· αυτόν μασάει, κι εμένα με κατατρώει μαζί.",
+          "requires_philological_review": true,
+          "grc": "φαίνομαι τῷ Κρωβύλῳ· τοῦτον μασᾶται, παρακατεσθίει δ’ ἐμέ."
+        }
+      ]
+    },
+    {
+      "work_id": "iti-ab",
+      "bundle": "eulogikon-iti-ab",
+      "title": "Ἀποσπάσματα περὶ Ἰχθύων καὶ Εὐωχίας",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-iti-ab-source.json",
+      "source_blob_sha": "9ba678929d64f2d590211ab0fe9c8b8fa39aff99",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Παράλληλη εκδοτική μαρτυρία του iti-aa. Διατηρούνται οι διαφορές στίξης και λέξεων, ιδίως το διαφορετικό τέλος και η έλλειψη του κλέπτρια. Δεν προσμετράται ως διαφορετικό λογοτεχνικό περιεχόμενο.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "8d3690e3b0858ad353a477e989b75994b31006892b64f0dd13489694a57d38b3",
+          "grc_characters": 14,
+          "modern_greek": "Γαρίδες πήρα",
+          "requires_philological_review": true,
+          "grc": "Καρῖδας ἔλαβον"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "4f5e428a24aa814fde937e795046dc6ea9ff14f503b4e1bb9b936d8bde1fae5b",
+          "grc_characters": 19,
+          "modern_greek": "πρώτα, και τηγάνισα",
+          "requires_philological_review": true,
+          "grc": "πρῶτον, ἀπεταγήνισα"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "333ad5ce97a77bd6939dabcdcba7d7fbdfd1d059cb2aab7381354c92e245c6c9",
+          "grc_characters": 79,
+          "modern_greek": "όλες αυτές. Πήρα ένα μεγάλο γαλεό· έψησα τα μεσαία κομμάτια και τα υπόλοιπα κομμάτια θα τα βράσω,",
+          "requires_philological_review": true,
+          "grc": "ταύτας ἁπάσας. γαλεὸς εἴληπται μέγας, ὤπτησα τὰ μέσα, τὴν δὲ λοιπὴν γρυμέαν ἕψω"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "b165437a4d223e80345b4bb02fbc5215df4661c46bae059122e07ec8510477f5",
+          "grc_characters": 7,
+          "modern_greek": "αφού φτιάξω",
+          "requires_philological_review": true,
+          "grc": "ποιήσας"
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "1f944e2ae2335943aebe9597802fd658501d6993717ea51c2fa77db15d0e9ff1",
+          "grc_characters": 6,
+          "modern_greek": "μια τριμμένη σάλτσα",
+          "requires_philological_review": true,
+          "grc": "τρῖμμα"
+        },
+        {
+          "ref": "6",
+          "label": "book 1.6",
+          "source_grc_sha256": "742be15f559474e226da45aff0c05333e2cbabab4fc1853f3a79ac4dea70aa1a",
+          "grc_characters": 39,
+          "modern_greek": "από μούρα [συκαμίνινη]. Φέρνω κεφάλια από γλαύκο,",
+          "requires_philological_review": true,
+          "grc": "συκαμίνινον.[ln_5]γλαύκου φέρω κεφάλαια"
+        },
+        {
+          "ref": "7",
+          "label": "book 1.7",
+          "source_grc_sha256": "087963d19cb32e7776199130473ab1649a532fa34c35855694d4124a321081af",
+          "grc_characters": 44,
+          "modern_greek": "δύο τεράστια, σε μεγάλη λοπάδα, αυτά απλά",
+          "requires_philological_review": true,
+          "grc": "παμμεγέθη δύο, ἐν λοπάδι μεγάλῃ ταῦτα, λιτῶς"
+        },
+        {
+          "ref": "8",
+          "label": "book 1.8",
+          "source_grc_sha256": "c8387ac5d85f4539b7bd8e11772bc745b3cc0d2a9cf215af955219f358ec5286",
+          "grc_characters": 10,
+          "modern_greek": "αφού προσθέσω",
+          "requires_philological_review": true,
+          "grc": "προσαγαγὼν"
+        },
+        {
+          "ref": "9",
+          "label": "book 1.9",
+          "source_grc_sha256": "c54a0fbd3b6ca4be8a2e73f091f0d9e275ba81a1e2877d07ccd6257116f71c98",
+          "grc_characters": 66,
+          "modern_greek": "χλωρό μυρωδικό, κύμινο, αλάτι, νερό, λίγο λάδι. Μετά από αυτά αγόρασα ένα ωραίο λαβράκι,",
+          "requires_philological_review": true,
+          "grc": "χλόην κύμινον ἅλας ὕδωρ ἐλάδιον. λάβρακα μετὰ ταῦτ’ ἐπριάμην καλὸν"
+        },
+        {
+          "ref": "10",
+          "label": "book 1.10",
+          "source_grc_sha256": "ff86119c9a326fa16e9ecbe32b52bed5d6a3aa3d9881875bfb1d64ca748e581e",
+          "grc_characters": 40,
+          "modern_greek": "πάρα πολύ· θα γίνει λιπαρό, βρασμένο σε άλμη με",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, ἔσται δι’ ἅλμης λιπαρὸς ἑφθὸς ἐν"
+        },
+        {
+          "ref": "11",
+          "label": "book 1.11",
+          "source_grc_sha256": "0e1709be2aa39e11ffc4c606590a113f1b74abc7807db7cbbeb25f3434089c61",
+          "grc_characters": 98,
+          "modern_greek": "χλωρά μυρωδικά. Αφού δώσω όσα ψήνονται σε μικρές σούβλες, αγόρασα ωραία μπαρμπούνια και ωραίες κίχλες [ψάρια], και έριξα",
+          "requires_philological_review": true,
+          "grc": "χλόῃ.[ln_10]ἀποδοὺς ὅς’ ἐστὶν ἀπ’ ὀβελίσκων ὀπτανά, τρίγλας καλὰς ἠγόρασα καὶ κίχλας καλάς, ἔρριψα"
+        },
+        {
+          "ref": "12",
+          "label": "book 1.12",
+          "source_grc_sha256": "885c1552e97b3581ec70df289e94f7858f765a27887f3459efbcf7271422fe94",
+          "grc_characters": 75,
+          "modern_greek": "αυτά στα κάρβουνα όπως ήταν· δίπλα βάζω ρίγανη με λιπαρή άλμη. Μαζί με αυτά",
+          "requires_philological_review": true,
+          "grc": "ταύτας ἐπὶ τὸν ἄνθραχ’ ὡς ἔχει, ἅλμῃ τε λιπαρᾷ παρατίθημ’ ὀρίγανον. ταύταις"
+        },
+        {
+          "ref": "13",
+          "label": "book 1.13",
+          "source_grc_sha256": "b40df38521d2bac4083d558e865514f106221cfea12bf445bf9d655c46ed1d01",
+          "grc_characters": 10,
+          "modern_greek": "πήρα και",
+          "requires_philological_review": true,
+          "grc": "προσέλαβον"
+        },
+        {
+          "ref": "14",
+          "label": "book 1.14",
+          "source_grc_sha256": "bf9b44dbd90bc8413fb4e60df1218f21c6a9502e6cdc2a1c5db18f7ad2b4b8b0",
+          "grc_characters": 20,
+          "modern_greek": "σουπιές και καλαμάρια·",
+          "requires_philological_review": true,
+          "grc": "σηπίας καὶ τευθίδας·"
+        },
+        {
+          "ref": "15",
+          "label": "book 1.1",
+          "source_grc_sha256": "87d2aa3b12a3667d278b255a58a57bc792e2a348e2dd8ff10089663da94bbaa2",
+          "grc_characters": 58,
+          "modern_greek": "θαυμάσιο είναι το βραστό γεμιστό καλαμάρι, και τα πτερύγια, απαλά",
+          "requires_philological_review": true,
+          "grc": "[ln_15]ἀστεῖον ἑφθὴ τευθὶς ὠνθυλευμένη καὶ πτερύγι’ ἁπαλῶς"
+        },
+        {
+          "ref": "16",
+          "label": "book 1.2",
+          "source_grc_sha256": "1bc8085cee25fa85a0ad23dfc3cc407ae050a35318648b6c96bff2bd6cfe024d",
+          "grc_characters": 35,
+          "modern_greek": "ψημένα, της σουπιάς. Ταίριαξα ένα μικρό τριμμένο καρύκευμα",
+          "requires_philological_review": true,
+          "grc": "σηπίας ὠπτημένα. τριμμάτιον ᾠκείωσα"
+        },
+        {
+          "ref": "17",
+          "label": "book 1.3",
+          "source_grc_sha256": "8817272a3b60f76965928d06366f622d00cb4c7e056203453f2c41eaee9dd684",
+          "grc_characters": 15,
+          "modern_greek": "με αυτά, ανθώδες",
+          "requires_philological_review": true,
+          "grc": "τούτοις ἀνθινόν"
+        },
+        {
+          "ref": "18",
+          "label": "book 1.4",
+          "source_grc_sha256": "b1a5a3aa0bb2507ec9b26749a9cbe860de94f3d9db520ec0ebeae4ce28188a32",
+          "grc_characters": 33,
+          "modern_greek": "και πολύποικιλο. Μετά από αυτά, στα εψητά [μικρά ψάρια]",
+          "requires_philological_review": true,
+          "grc": "παντοδαπόν. ἑψητὸν δὲ μετὰ ταύτας"
+        },
+        {
+          "ref": "19",
+          "label": "book 1.5",
+          "source_grc_sha256": "23d2ac18d81a5c9161d7a16372288e0c8b330a12ad3d7dd2650a79b90c0e0df9",
+          "grc_characters": 16,
+          "modern_greek": "μερικά, ξινό και λιπαρό",
+          "requires_philological_review": true,
+          "grc": "τινά, ὀξυλίπαρον"
+        },
+        {
+          "ref": "20",
+          "label": "book 1.6",
+          "source_grc_sha256": "6253d386e083331eab9551fd720a337f7ce909b863ec6e272d4573522b669674",
+          "grc_characters": 13,
+          "modern_greek": "τους έδωσα",
+          "requires_philological_review": true,
+          "grc": "τούτοις ἔδωκα"
+        },
+        {
+          "ref": "21",
+          "label": "book 1.7",
+          "source_grc_sha256": "9b84bb7e3cbc5c64351b92d56303220a38162754fb664567976d77fe4105f169",
+          "grc_characters": 42,
+          "modern_greek": "ζουμάκι. Επιπλέον αγόρασα ένα μουγκρί,",
+          "requires_philological_review": true,
+          "grc": "χυμίον.[ln_20]γόγγρον ἐπὶ τούτοις ἐπριάμην"
+        },
+        {
+          "ref": "22",
+          "label": "book 1.8",
+          "source_grc_sha256": "67d1931888bd68722181f1d5591316c612faf2bc73f76453628ff8663b5ede78",
+          "grc_characters": 5,
+          "modern_greek": "παχύ",
+          "requires_philological_review": true,
+          "grc": "παχὺν"
+        },
+        {
+          "ref": "23",
+          "label": "book 1.9",
+          "source_grc_sha256": "3c3487ec07d5773427ba7033aa7800d893690d585605d203b8bd4bd127678871",
+          "grc_characters": 159,
+          "modern_greek": "πάρα πολύ· το έπνιξα σε πιο μυρωδάτη άλμη. Κάτι μικρούς γωβιούς και κάποια πετρόψαρα· αφού έξυσα τα κεφάλια τους, τα αλεύρωσα […] με κάτι τέτοιο· τα στέλνω",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, κατέπνιξ’ ἐν ἅλμῃ τοῦτον εὐανθεστέρᾳ. κωβίδι’ ἄττα καὶ πετραῖα δή τινα ἰχθύδια, τούτων ἀποκνίσας τὰ κρανία ἐμόλυν’ ἀλεύρῳ * * τοιούτῳ τινί,[ln_25]πέμπω"
+        },
+        {
+          "ref": "24",
+          "label": "book 1.10",
+          "source_grc_sha256": "abc0a8b8b0b560ca462469cce21f7f6fd291227f1876894e55d9af8b3a05e9c5",
+          "grc_characters": 36,
+          "modern_greek": "στον ίδιο δρόμο με τις γαρίδες. Και μια αμία,",
+          "requires_philological_review": true,
+          "grc": "τε ταῖς καρῖσι τὴν αὐτὴν ὁδόν. ἀμίαν"
+        },
+        {
+          "ref": "25",
+          "label": "book 1.11",
+          "source_grc_sha256": "2ac906d7b40e84f9053269f05769372a8e180e51f68ed76df5be374a0b240b34",
+          "grc_characters": 22,
+          "modern_greek": "τη λεγόμενη χήρα, ένα ωραίο θηρίο",
+          "requires_philological_review": true,
+          "grc": "τε χήραν, θηρίον καλὸν"
+        },
+        {
+          "ref": "26",
+          "label": "book 1.12",
+          "source_grc_sha256": "a90438dcd580365592f573726bde4cde6364bacd0ab9047e41effeb2be4ca2d3",
+          "grc_characters": 15,
+          "modern_greek": "πάρα πολύ, σε φύλλα συκιάς",
+          "requires_philological_review": true,
+          "grc": "σφόδρα, θρίοισι"
+        },
+        {
+          "ref": "27",
+          "label": "book 1.13",
+          "source_grc_sha256": "6072097cbe7780979312805d9c809bf3be2be31777fcea0a2c2fce25c56255c6",
+          "grc_characters": 36,
+          "modern_greek": "την τύλιξα σαν σε σπάργανα, αφού την έβρεξα καλά με λαδάκι,",
+          "requires_philological_review": true,
+          "grc": "ταύτην ἅλις ἐλαδίῳ διείς ἐσπαργάνωσα"
+        },
+        {
+          "ref": "28",
+          "label": "book 1.14",
+          "source_grc_sha256": "051ff993f3ffd006e8b0c7ac88bc2eac16ab13467b4b59fa8b2fac317a92a64c",
+          "grc_characters": 47,
+          "modern_greek": "πασπαλίζοντας ρίγανη, και την έκρυψα σαν δαυλό μέσα σε",
+          "requires_philological_review": true,
+          "grc": "περιπάσας ὀρίγανον, ἐνέκρυψά θ’ ὥσπερ δαλὸν εἰς"
+        },
+        {
+          "ref": "29",
+          "label": "book 1.15",
+          "source_grc_sha256": "9f4672a67d22c51f8e70daec66bc0deb0fcbbec10ed7116e022430329de9eef4",
+          "grc_characters": 14,
+          "modern_greek": "πολλή στάχτη.",
+          "requires_philological_review": true,
+          "grc": "πολλὴν τέφραν."
+        },
+        {
+          "ref": "30",
+          "label": "book 1.1",
+          "source_grc_sha256": "8836d8316db41c9bf1785dd43eb225da0adde025aeee7baf4ab68ad38bf3de49",
+          "grc_characters": 34,
+          "modern_greek": "Μαζί της πήρα και αφύη",
+          "requires_philological_review": true,
+          "grc": "[ln_30]ἀφύαν θ’ ἅμ’ αὐτῇ παρέλαβον"
+        },
+        {
+          "ref": "31",
+          "label": "book 1.2",
+          "source_grc_sha256": "6c56bd290bd691222d814379a2bc4fe4f006fdb2374ab0d38b100bd2350fe876",
+          "grc_characters": 46,
+          "modern_greek": "φαληρική· εδώ ένας κύαθος νερό, αν χυθεί από πάνω, είναι",
+          "requires_philological_review": true,
+          "grc": "Φαληρικήν, εἷς κύαθος ἐνταῦθ’ ὕδατος ἐπιχυθεὶς"
+        },
+        {
+          "ref": "32",
+          "label": "book 1.3",
+          "source_grc_sha256": "4e7eb4b3fc716208b303f3e6d551b2667b09961530313ab81c9d13c765cdf1c8",
+          "grc_characters": 25,
+          "modern_greek": "πολύ· κόβω λεπτά το χλωρό",
+          "requires_philological_review": true,
+          "grc": "πολύ· τεμὼν δὲ λεπτὴν τῆς"
+        },
+        {
+          "ref": "33",
+          "label": "book 1.4",
+          "source_grc_sha256": "03f8a5bf7cd495a2d85d8cce21e4bd9527e50805b125adcfc89fc19f21a96218",
+          "grc_characters": 143,
+          "modern_greek": "μυρωδικό και σε μεγαλύτερη ποσότητα, κι αν υπάρχει ληκύθιο δύο κοτυλών, το τελειώνω. Τι μένει; Τίποτε άλλο. Αυτή είναι η τέχνη, όχι από καταγραφή ούτε από υπομνήματα.",
+          "requires_philological_review": true,
+          "grc": "χλόης καὶ πλείονα, κἂν ᾖ δικότυλος λήκυθος, καταστρέφω. τί λοιπόν; οὐδὲν ἄλλο. τοῦτ’ ἔσθ’ ἡ τέχνη,[ln_35]οὐκ ἐξ ἀπογραφῆς οὐδὲ δι’ ὑπομνημάτων."
+        },
+        {
+          "ref": "34",
+          "label": "book 1.1",
+          "source_grc_sha256": "8ec0f5d6fb452710d644a1c31dcc7cd32a78c542a656742ed190d2bd252dedb8",
+          "grc_characters": 13,
+          "modern_greek": "Πιατέλα ορεκτικών φαίνεται",
+          "requires_philological_review": true,
+          "grc": "Παροψὶς εἶναι"
+        },
+        {
+          "ref": "35",
+          "label": "book 1.2",
+          "source_grc_sha256": "f218faf93fc52e3c5f235229d33b5449ee035d7ad3855bb487d9c540b6356a56",
+          "grc_characters": 58,
+          "modern_greek": "πως είμαι για τον Κρωβύλο· αυτόν μασάει, κι εμένα με κατατρώει μαζί.",
+          "requires_philological_review": true,
+          "grc": "φαίνομαι τῷ Κρωβύλῳ· τοῦτον μασᾶται, παρακατεσθίει δ’ ἐμέ."
+        }
+      ]
+    }
+  ]
+}
