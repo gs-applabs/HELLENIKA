@@ -1,0 +1,40 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 630,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "lea-af",
+  "edition_file": "editions/eulogikon-lea-af.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "c5b8b0a66a498a5fdf32e79d6266e62ebc8ab639",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "PINNED_EXPORTED_REF_LABEL_HASH_BOUND; SELF_REVIEW_ONLY; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "test1",
+      "source_grc_sha256": "dbbcfe622bd618c31855869ac43fff1a2d590b8d750ee8fc408a86e697fc826c",
+      "grc_characters": 77,
+      "modern_greek": "[Λατινική μαρτυρία] Πλίνιος, ευρετήριο XXVIII, περί φαρμάκων από ζώα: ο Ορφέας, που έγραψε τα Ιδιοφυή.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "fr1",
+      "source_grc_sha256": "39d9fb400ac730030b929807543736b7f5ae722941139f9b312289aad7ce46cb",
+      "grc_characters": 103,
+      "modern_greek": "[Λατινική μαρτυρία] Πλίνιος XXV 12: Πρώτος από όλους όσους γνωρίζει η παράδοση, ο Ορφέας αποκάλυψε ορισμένα πράγματα για τα βότανα με μεγαλύτερη επιμέλεια, κ.ο.κ.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "fr2",
+      "source_grc_sha256": "0b991d996edd106d23867099ad01f2e806de53784a1cadb9a7e6521fde347586",
+      "grc_characters": 59,
+      "modern_greek": "[Λατινική μαρτυρία] Πλίνιος XX 32: Ο Ορφέας είπε ότι στο σταφυλίνο [είδος φυτού] υπάρχει ερωτική δύναμη, κ.ο.κ.",
+      "requires_philological_review": true
+    }
+  ]
+}
