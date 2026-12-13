@@ -1,0 +1,137 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 456,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hps-as",
+  "edition_file": "editions/eulogikon-hps-as.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "aa021f3cc4a1845f8f013b30a696cdde5671ae4a",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "0aaf1044bb5513d06f2e9b0f4ba3a8629c7af426",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1.1",
+      "source_grc_sha256": "a936545e044028a7e043082debdfe417c6a6a7f20d6d0ff01b0f94849ed74b36",
+      "grc_characters": 46,
+      "modern_greek": "[Δεν] γίνεται, μα τον Ήφαιστο· αλλά δεν [πρέπει εγώ]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "1.2",
+      "source_grc_sha256": "c03566c0bb4772f7d3369eefbd3e7acf0e116bb10f9872df39dea91722faeb5e",
+      "grc_characters": 35,
+      "modern_greek": "να εγκαταλείψω εκείνη που αγαπώ από καιρό.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "1.3",
+      "source_grc_sha256": "4a7ada663f524801e0066d3eced72913eaeb0fb2650a8b0bff518eba4b0e595f",
+      "grc_characters": 14,
+      "modern_greek": "Άδικα φοβήθηκα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "3.1",
+      "source_grc_sha256": "38f00ae1ff1104021162f45b0769e07fd0be1e0164f099d2ad83655191b1885c",
+      "grc_characters": 25,
+      "modern_greek": "Β: Αυτή λοιπόν είναι για σένα, Χαιρέα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "3.2",
+      "source_grc_sha256": "fc9c61cecaa2d308064fb1e5099d0b37e446ba8bd976b54be83c0a7ac2e59cd6",
+      "grc_characters": 39,
+      "modern_greek": "Και σε σένα παραδίδω αυτήν, την κόρη μου, ως νόμιμη σύζυγο,",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "5.1",
+      "source_grc_sha256": "a94f7c39bb8a4aaae77853c8252fe127e8193538e6f2ea7e1ae57abadb78b38c",
+      "grc_characters": 38,
+      "modern_greek": "Μοσχίωνα, για την απόκτηση νόμιμων παιδιών [κυριολεκτικά: για τη σπορά γνήσιων τέκνων].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "5.2",
+      "source_grc_sha256": "751d3869a3493a2a08c177edd0926c650ea27876cb77452f862daf7df63678b0",
+      "grc_characters": 26,
+      "modern_greek": "Την προίκα την ξέρεις κι ο ίδιος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "8",
+      "label": "6.1",
+      "source_grc_sha256": "3d43dc2b47fe8e2721956381f6d519c26e083abaec8a9f7640b12b75f9a4dbbd",
+      "grc_characters": 23,
+      "modern_greek": "Μοσχίων: Τώρα [δύο]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "9",
+      "label": "6.2",
+      "source_grc_sha256": "acc053955d1e4a701ded246d29823d9f7aaef9eb45a0bee452ac1b16a47f4dab",
+      "grc_characters": 17,
+      "modern_greek": "τάλαντα προσφέρεις.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "10",
+      "label": "7.1",
+      "source_grc_sha256": "b7c1e0c78a5f53465fd0a0fde209b7be1125b5e08c25a54c569693a37a19198f",
+      "grc_characters": 20,
+      "modern_greek": "Β: Και την υπόλοιπη […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "12",
+      "label": "7.3",
+      "source_grc_sha256": "7d0bc49aa91cfaf64baddca668958557ceea9e0da700475a9d37ec906a46b9bb",
+      "grc_characters": 15,
+      "modern_greek": "[…] τώρα η κατάλληλη στιγμή […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "13",
+      "label": "10.1",
+      "source_grc_sha256": "fc5114010ac9793a8ce91455eddaa4d9a35ba56baee2c8878588b1fb6723e063",
+      "grc_characters": 12,
+      "modern_greek": "[…] Μοσχίων […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "14",
+      "label": "10.2",
+      "source_grc_sha256": "f01b48ad600d06bd5dea9197c51e51ed985fdc65023f25e2c5b1c42463ba336f",
+      "grc_characters": 15,
+      "modern_greek": "[…] τα δύο σε σένα […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "15",
+      "label": "10.3",
+      "source_grc_sha256": "d6425a09066b8b69c9f27a19b7b48614ac94aaa6fb08749b9a6c375423a23885",
+      "grc_characters": 14,
+      "modern_greek": "[…] τον Υμέναιο […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "16",
+      "label": "10.4",
+      "source_grc_sha256": "1483c4625b14b1153ccb96e20d3c441adba8cb5ece9dacedcb1cc925f5a3806a",
+      "grc_characters": 17,
+      "modern_greek": "[…] αφού έγινε […]",
+      "requires_philological_review": true
+    }
+  ]
+}
