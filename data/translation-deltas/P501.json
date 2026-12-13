@@ -1,0 +1,73 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 501,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "gzo-aa",
+  "edition_file": "editions/eulogikon-gzo-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "eb765921d0d567ba068c3cd93827120762ed4430",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "c4419aa7dc3e8d99f0cbb316628536a25830bb9d",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "a7953a1a9865ab4690a4a9408166ec193bc642def4f365ce409eb4b8edda0688",
+      "grc_characters": 3,
+      "modern_greek": "Όπως",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "de8ad9abd671953c890e2c654a97ca15be7de180f932f843c053facdcdafce1c",
+      "grc_characters": 15,
+      "modern_greek": "χορεύουν οι αγαπημένες",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "6803b4f7d1f8cf9f4fa537a8a6521f48837e9bf6aeb06c4b1565828c5c249c35",
+      "grc_characters": 27,
+      "modern_greek": "παρθένες, οι κόρες των Λυδών, ανάλαφρα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 1.4",
+      "source_grc_sha256": "60b980c6b0e16c368867b5f5352aca34f5c60e1da751656af55c04ea4aabf99d",
+      "grc_characters": 28,
+      "modern_greek": "τινάζοντας τα μαλλιά τους και κρούοντας",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 1.5",
+      "source_grc_sha256": "c5f6c8962b92b9d53c54a6106c3efd25c888fa1342eac25d89573568ea46f208",
+      "grc_characters": 20,
+      "modern_greek": "με τα δυο τους χέρια, την Εφέσια",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 1.6",
+      "source_grc_sha256": "bcd95727d174c922e5d46d8b06b79764368d2090ba6281c2f45bcc0a69a34a5e",
+      "grc_characters": 101,
+      "modern_greek": "κοντά στην ομορφότατη Άρτεμη [δυσχερής σύνδεση], κινώντας τον έναν γοφό προς τα κάτω και τον άλλο προς τα πάνω, όπως χοροπηδά η σουσουράδα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "book 3",
+      "source_grc_sha256": "54732b01c219d517aae44964e093d9bc2b784c20866cf800d6bc1399a53eb50b",
+      "grc_characters": 35,
+      "modern_greek": "Και τα αρνιά βελάζουν από την έλλειψη γάλακτος.",
+      "requires_philological_review": true
+    }
+  ]
+}

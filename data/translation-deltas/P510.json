@@ -1,0 +1,41 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 510,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fjq-ac",
+  "edition_file": "editions/eulogikon-fjq-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "eb765921d0d567ba068c3cd93827120762ed4430",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "c4419aa7dc3e8d99f0cbb316628536a25830bb9d",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 382bis.1",
+      "source_grc_sha256": "0a5c5ffc7aae5a8da939cc95a5485926f14f3472843c75772b78ba078afeda0b",
+      "grc_characters": 142,
+      "modern_greek": "[Στράβων 7, πάπυρος Κολωνίας 5861, στήλη 1.] Αυτή λοιπόν η Μεθώνη, όπως ο Θεόπομπος",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 382bis.2",
+      "source_grc_sha256": "a2770ab5828f66dc1d00fea235b19a8759f3c90267a3bc9dd342187a5d44877f",
+      "grc_characters": 156,
+      "modern_greek": "λέει, [είναι κάποια] δασώδης [χώρα], στην οποία όρισαν να γίνει η επισκευή των πλοίων σύμφωνα με τις συμφωνίες οι ναυτολόγοι του Αγαμέμνονα, καλώντας [τους κατοίκους] στην",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 382bis.3",
+      "source_grc_sha256": "310940bab67a9cbfc86eeac7a19c0c60993e9e3c48f14d19b0e97c59bcefe86f",
+      "grc_characters": 116,
+      "modern_greek": "εκστρατεία· κι εκείνοι, μη υπακούοντας, αρνήθηκαν ότι μπορούσαν. Οι άλλοι είπαν: «Μακάρι να μην πάψετε να χτίζετε τείχη».",
+      "requires_philological_review": true
+    }
+  ]
+}
