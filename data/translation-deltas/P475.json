@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 475,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "kgo-aa",
+  "edition_file": "editions/eulogikon-kgo-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "e1e5844556cbcf06ce87f40cd73643853d00a889",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "501bbc6baed892f56598a7faa860b23a6841d8f2",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1bis a.(l1)",
+      "source_grc_sha256": "74051cb72c0b95e7985ef7de699a6d1616b4231cf46f427eceda60491a67fdb3",
+      "grc_characters": 206,
+      "modern_greek": "[Ηρωδιανός, Καθολική προσωδία 7· έκδ. Hunger:] Οι λέξεις που λήγουν σε καθαρό -υος [με προηγούμενο φωνήεν], έχουν περισσότερες από δύο συλλαβές και παραλήγουσα με υ […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "1bis b",
+      "source_grc_sha256": "635ddd4a8f86f7dbf2bf447f63b83dfb2f77efd6f93b36eda7007f9deb2b283e",
+      "grc_characters": 342,
+      "modern_greek": "βραχύ, τονίζονται στην προπαραλήγουσα […] εγώ όμως τη γενική του εθνικού […] μνημονεύει το όνομα Λύκος, στο πρώτο βιβλίο του Περί Αλεξάνδρου. [Θεόγνωστος, Κανόνες 286:] Τα κύρια ονόματα σε καθαρό -υος, με περισσότερες από δύο συλλαβές και τόνο στην προπαραλήγουσα, συνήθως γράφονται με υ, όπως […] Κάνδυος, Ἀλάσυος, Φόγγυος […].",
+      "requires_philological_review": true
+    }
+  ]
+}
