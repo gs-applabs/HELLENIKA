@@ -1,0 +1,32 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 615,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "efq-ac",
+  "edition_file": "editions/eulogikon-efq-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "87008b41acf945c3c3a835b7382637457756a99a",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "PINNED_EXPORTED_REF_LABEL_HASH_BOUND; SELF_REVIEW_ONLY; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "6",
+      "label": "book 5",
+      "source_grc_sha256": "5e517c224474dae569f18aa721ce96c9c2dd1e3e180d39e70f93834c24fb321d",
+      "grc_characters": 32,
+      "modern_greek": "Βγάλε το ένδυμά σου [αβέβαιος τύπος] και μην προδώσεις τον εαυτό σου.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "8",
+      "label": "book 7",
+      "source_grc_sha256": "b97e331c1790cc90469697d7225640c907bf08aa79a1764b767d0cad2e0c8894",
+      "grc_characters": 10,
+      "modern_greek": "Στους ναούς.",
+      "requires_philological_review": true
+    }
+  ]
+}
