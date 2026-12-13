@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 513,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "hps-am",
+  "edition_file": "editions/eulogikon-hps-am.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "6564c381b01ffe1a0950691e8f7b5760fef1b55a",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "be33592bbe4fbc0eb40b26b89ac2bbf762ae7ab0",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "unit_1",
+      "source_grc_sha256": "83a3d2ed3e6711bd3f5b60c75762e7d85fb9ffa39dce05f0b80e080494f3086d",
+      "grc_characters": 424,
+      "modern_greek": "[…] και το χρυσάφι […] τη θάλασσα που χύνει […] το αγαπητό […] στους παρόντες λέω μαζί: όλοι βγάλτε τελετουργική κραυγή. […] μέγιστη βασίλισσα […] και Κορύβαντες που σείουν τα κεφάλια, με γλυκά πρόσωπα. […] ένδοξη θυσία, εκατόμβη […] θεά, Φρυγική βασίλισσα […] τύμπανα, μητέρα των βουνών […] προκαλώντας θόρυβο […] βάλε φωτιά […] γιατί θέλω […] παίξε μου λοιπόν αυλό. […] είθε να είσαι πάντοτε ευμενής […].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "unit_2",
+      "source_grc_sha256": "93c557741beaa604803218f131445e3cbbb8d0dc7ec944d341ffdc34aad5da16",
+      "grc_characters": 137,
+      "modern_greek": "Χαίρε, Άγγδιστι […] με κύμβαλα […] τελετουργικές κραυγές […] μητέρα των θεών […] Άγγδιστι, Φρυγική, Κρησία [αβέβαιη προσωνυμία] […] εδώ, κυρία […] βασίλισσα […] Λυδούς […].",
+      "requires_philological_review": true
+    }
+  ]
+}
