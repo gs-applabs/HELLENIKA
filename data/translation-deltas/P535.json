@@ -1,0 +1,33 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 535,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "tqa-as",
+  "edition_file": "editions/eulogikon-tqa-as.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "0cc16ad7e28e9bf46f49b6b3b52b09f4a182a4b1",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5c091a7e1c770a6eadb2a76c4303a757732b9562",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "78a09b2ceeb4ebcf8d85c6c2110f317ca115a4574b566210e3d172d3cfab895e",
+      "grc_characters": 484,
+      "modern_greek": "[Γιατί το κοινό ουσιαστικό έχει κοινή ποιότητα,] ενώ το κύριο όνομα ιδιαίτερη. [Καταχρηστικά ορισμένοι υπήγαγαν] στο όνομα την προσηγορία [και την ονόμασαν] προσηγορικό όνομα […] [ώστε να είναι] τα μέρη του λόγου [όχι εννέα αλλά οκτώ] […]. [Τα είδη στις προσηγορίες] διαφέρουν από τα είδη στα ονόματα: [σχετικό προς κάτι, κατά κάποιον τρόπο σχετικό], συγκριτικό, [εθνικό, ο]μοιωτικό, κτητικό, επί[θετο, παντοίο, επώνυμο, ερω]τηματικό, αόριστο, πε[…] υποκοριστικό.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "cfeb630cfaa37316c9d1854e7b957b5ac63361f54bbd08ab5b7d66c963e86f23",
+      "grc_characters": 360,
+      "modern_greek": "[…] δεν μπορεί να θεωρηθεί […] πολιτικός [λόγος;] […] μαζί με άλλο το σημαίνον […] [χάσμα άγνωστης έκτασης] εθν[ικό] […] ομο[ιωτικό] […] κτη[τικό] […] επίθ[ετο] […] παν[τοίο] […] επών[υμο] […] [χάσμα άγνωστης έκτασης].",
+      "requires_philological_review": true
+    }
+  ]
+}
