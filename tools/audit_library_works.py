@@ -24,6 +24,33 @@ def main():
     delta={}
     for item in idx["deltas"]:
         delta.setdefault(item["work_id"],set()).update(item["refs"])
+    # Reconstruct the exact additional SHORT cohort discovered at P569.
+    # This fixed baseline is intentionally independent of later coverage changes.
+    prior_roots = (
+        "P223/1b11d7b93cb7", "P243/5432d817e1a4", "P243/e57724c1d715",
+        "P245/e50a5e3af066", "P283/ca39c67e9c8b", "P298/cd9b816b0acd",
+        "P340/db437ff2d348", "P341/640cabc862c6", "P369/c54f1fdd2871",
+    )
+    prior_ids = set()
+    for snapshot in prior_roots:
+        for name in ("short-untranslated-index.json", "short-next-untranslated-index.json"):
+            prior_ids.update(w["work_id"] for w in json.loads(
+                (ROOT/"data/library-audit"/snapshot/name).read_text(encoding="utf-8"))["works"])
+    assert len(prior_ids)==407, "SHORT historic catalogue union changed"
+    indexed_p569 = {d["work_id"] for d in idx["deltas"] if d["pass"] <= 569}
+    with (ROOT/"data/library-audit"/prior_roots[-1]/"works.csv").open(
+        encoding="utf-8-sig", newline="") as f:
+        extra_baseline = {w["work_id"]: int(w["source_sections"]) for w in csv.DictReader(f)
+            if 0 < int(w["source_sections"]) <= 10 and int(w["el_covered"]) == 0
+            and w["work_id"] not in prior_ids and w["work_id"] not in indexed_p569}
+    assert len(extra_baseline)==483 and sum(extra_baseline.values())==2474, "SHORT-034 baseline changed"
+    extra_ranked = []
+    def greek_token_count(text):
+        # Count Greek-containing source tokens, not reconstructed lexical words.
+        # Remove explicit layout/editorial markers; retain Greek within restoration brackets.
+        text = re.sub(r"\[(?:ln_|spk_|para|Break in Text|Partial Letter)[^\]]*\]", "", text)
+        return sum(any("\u0370" <= c <= "\u03ff" or "\u1f00" <= c <= "\u1fff" for c in token)
+            for token in re.findall(r"[^\W\d_]+(?:[’'᾽][^\W\d_]+)*", text, flags=re.UNICODE))
     rows=[]
     with zipfile.ZipFile(corpus) as z:
         names=set(z.namelist())
@@ -92,6 +119,16 @@ def main():
             if wid=="hgw-bt": fragment_source={"work_id":wid,"bundle":w["bundle"],"sections":source}
             if wid in exact_source_ids and (elc or enc):
                 editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest()} for x in source]}
+            if wid in extra_baseline:
+                assert total==extra_baseline[wid], "SHORT source count changed: "+wid
+                extra_ranked.append({
+                    "work_id":wid, "bundle":w["bundle"], "author_id":aid, "title":title,
+                    "source_sections":total, "greek_source_tokens":sum(greek_token_count(x["grc"]) for x in source),
+                    "source_characters":sum(len(x["grc"]) for x in source),
+                    "el_covered":elc, "el_missing":total-elc,
+                    "sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],
+                        "source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest()} for x in source],
+                })
             if total and elc==0:
                 word_count=sum(len(re.findall(r"[^\W\d_]+(?:[’'᾽][^\W\d_]+)*", x["grc"], flags=re.UNICODE)) for x in source)
                 if word_count:
@@ -217,6 +254,28 @@ def main():
         batch=queue[offset:offset+50]
         keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
         write_json(args.output/f"editorial-queue-{offset//50+1:03}.json",[{k:r[k] for k in keys} for r in batch])
+    assert len(extra_ranked)==483 and len({w["work_id"] for w in extra_ranked})==483
+    extra_ranked.sort(key=lambda w:(w["greek_source_tokens"]==0,w["greek_source_tokens"],w["source_characters"],w["source_sections"],w["work_id"]))
+    extra_index = []
+    for rank, candidate in enumerate(extra_ranked, 1):
+        row = {k:v for k,v in candidate.items() if k!="sections"}
+        row["rank"] = rank
+        row["status"] = ("NO_GREEK_TOKENS_REQUIRES_SOURCE_REVIEW" if not row["greek_source_tokens"]
+                         else "SOURCE_ONLY_NOT_TRANSLATED" if not row["el_covered"] else "CURRENT_COVERAGE_CHANGED")
+        if rank <= 100 and row["greek_source_tokens"] and row["el_missing"]:
+            filename = "short-extra-"+candidate["work_id"]+"-source.json"
+            write_json(args.output/filename,candidate)
+            row["file"] = filename
+        extra_index.append(row)
+    write_json(args.output/"short-extra-ranked-index.json", {
+        "status":"CANONICAL_SOURCE_TOKEN_RANKING_NOT_PHILOLOGICAL_CERTIFICATION",
+        "baseline_pass":569,"audit_pass":proof["pass"],"records":483,"source_sections":2474,
+        "ranking":"Greek-containing source tokens (zero last), characters, section count, work ID",
+        "metric_note":"Layout markers excluded; restorations retained; split words/fragments may differ from linguistic counts.",
+        "works":extra_index})
+    summary["short_extra_rank"]={"baseline_pass":569,"records":483,"source_sections":2474,
+        "nonzero_greek_token_records":sum(w["greek_source_tokens"]>0 for w in extra_ranked),
+        "exported_sources":sum("file" in w for w in extra_index)}
     summary["editorial_queue"]={"remaining":len(queue),"shard_size":50,"shards":(len(queue)+49)//50}
     summary["translated_works"]=aggregate(translated)
     write_json(args.output/"summary.json",summary)

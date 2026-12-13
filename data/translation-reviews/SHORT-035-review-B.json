@@ -1,0 +1,1350 @@
+{
+  "pass": "SHORT-035-REVIEW-B",
+  "language": "el",
+  "status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+  "parallel_witness_pairs": [
+    [
+      "fdc-aa",
+      "fdc-ab"
+    ]
+  ],
+  "works": [
+    {
+      "work_id": "fdc-aa",
+      "bundle": "eulogikon-fdc-aa",
+      "title": "Ἀποσπάσματα Συμποσίου Κωμικοῦ",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-fdc-aa-source.json",
+      "source_blob_sha": "949f4fe8311b1b7fcba2933dd0885f172acf5d11",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Παράλληλη μαρτυρία του ήδη μεταφρασμένου fdc-ab (P545). Αξιοποιήθηκαν οι αντίστοιχες αποδόσεις με διόρθωση αποκλινουσών γραφών και προσθήκη μοναδικών λημμάτων. Δεν προσμετράται ως 46 αυτοτελή νέα χωρία.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "source_grc_sha256": "cf21ced77594c4dbe70694d88a7d1a31ee07af0389b4ef9f453e43d897031ca7",
+          "grc_characters": 37,
+          "modern_greek": "Ο παππούς μου ήταν ίσως αστερόστικτος γαλέος.",
+          "requires_philological_review": true,
+          "grc": "ὁ πάππος ἦν μοι γαλεὸς ἀστερίας ἴσως."
+        },
+        {
+          "ref": "2",
+          "label": "book 2",
+          "source_grc_sha256": "97ff03c6ea07123e26cd297d42a9cc85c71868886ae712093c72c36573d1bee7",
+          "grc_characters": 11,
+          "modern_greek": "Αγράμματος.",
+          "requires_philological_review": true,
+          "grc": "ἀναλφάβητος"
+        },
+        {
+          "ref": "3",
+          "label": "book 3.1",
+          "source_grc_sha256": "7220df9d8d2a4ce62fae210346e589e556c8c14c9cccfee6ac8a54b6ff400b55",
+          "grc_characters": 65,
+          "modern_greek": "Και να, οι γυναίκες έχουν πια δειπνήσει· είναι λοιπόν καιρός να απομακρύνουμε τα",
+          "requires_philological_review": true,
+          "grc": "καὶ δὴ δεδειπνήκασιν αἱ γυναῖκες· ἀλλ’ ἀφαιρεῖν ὥρα ’στὶν ἤδη τὰς"
+        },
+        {
+          "ref": "4",
+          "label": "book 3.2",
+          "source_grc_sha256": "715e7cfebaf5ea7550f005fc168068f3dd97e99f79764f18f17f8304a9d763bb",
+          "grc_characters": 14,
+          "modern_greek": "τραπέζια, έπειτα",
+          "requires_philological_review": true,
+          "grc": "τραπέζας, εἶτα"
+        },
+        {
+          "ref": "5",
+          "label": "book 3.3",
+          "source_grc_sha256": "10173e8ea3fb85110e8bc96bfef87b86592e8de08dfe9b4016b8d647ef5c4170",
+          "grc_characters": 48,
+          "modern_greek": "να σκουπίσουμε ολόγυρα, και κατόπιν να προσφέρουμε σε καθεμιά στα χέρια και κάποιο",
+          "requires_philological_review": true,
+          "grc": "παρακορῆσαι, ἔπειτα κατὰ χειρῶν ἑκάστῃ καὶ μύρον"
+        },
+        {
+          "ref": "6",
+          "label": "book 3.4",
+          "source_grc_sha256": "5cb4513bedc126976f5c002bb7183845e2d960c6867e2038ee1d4fd90922b339",
+          "grc_characters": 10,
+          "modern_greek": "μύρο.",
+          "requires_philological_review": true,
+          "grc": "τι δοῦναι."
+        },
+        {
+          "ref": "7",
+          "label": "book 4.1",
+          "source_grc_sha256": "9dd05fbb0ffa1218b610fb7efaa975e6324bbafcc3a2ff990796dc1f6f909a91",
+          "grc_characters": 19,
+          "modern_greek": "Ήρθα ο ίδιος φέρνοντας",
+          "requires_philological_review": true,
+          "grc": "αὐτὸς φέρων πάρειμι"
+        },
+        {
+          "ref": "8",
+          "label": "book 4.2",
+          "source_grc_sha256": "5d620cbdd7360ef651e663cba41987bd9c4a643d869f5f293c38844cfa385001",
+          "grc_characters": 14,
+          "modern_greek": "απογόνους σιταριών",
+          "requires_philological_review": true,
+          "grc": "πυρῶν ἐκγόνους"
+        },
+        {
+          "ref": "9",
+          "label": "book 4.3",
+          "source_grc_sha256": "2421ecbfbe165959872a44f70e75411be5308eaf00c44fd500d9dbfcf1055c19",
+          "grc_characters": 41,
+          "modern_greek": "τριών μηνών, γαλακτόχρωμα ζεστά ψωμάκια.",
+          "requires_philological_review": true,
+          "grc": "τριμήνων γαλακτοχρῶτας κολλάβους θερμούς."
+        },
+        {
+          "ref": "10",
+          "label": "book 5.1",
+          "source_grc_sha256": "d0c1c4021b0322c7bc7107713e78046123ca5673af2a18f9662eb2ee492347a8",
+          "grc_characters": 39,
+          "modern_greek": "Γιατί όλα ήταν γεμάτα άνδρες και νεαρούς",
+          "requires_philological_review": true,
+          "grc": "πάντα γὰρ ἦν μέστ’ ἀνδρῶν καὶ μειρακίων"
+        },
+        {
+          "ref": "11",
+          "label": "book 5.2",
+          "source_grc_sha256": "f21daa313bace666930d978947cafa61cc06cd991930a502e0f27916bf39949c",
+          "grc_characters": 57,
+          "modern_greek": "που έπιναν, και μέσα στον θόρυβο υπήρχαν γριούλες που με μεγάλες κούπες κρασιού",
+          "requires_philological_review": true,
+          "grc": "πινόντων, ὁμοῦ δ’ ὁμάδῳ γρᾴδι’ ἦν μεγάλαισιν οἴ‐[ln_5]νου"
+        },
+        {
+          "ref": "12",
+          "label": "book 5.3",
+          "source_grc_sha256": "2c64c94967c9a8dd9b7079f2f3e46d5c655d24279464d78dde4ab8ea563988c0",
+          "grc_characters": 19,
+          "modern_greek": "χαίρονταν.",
+          "requires_philological_review": true,
+          "grc": "χαίροντα λεπασταῖς."
+        },
+        {
+          "ref": "13",
+          "label": "book 6",
+          "source_grc_sha256": "9819ea38125ce35749363b924d540b8716cf79ca1f6f6543384fa0751945c812",
+          "grc_characters": 48,
+          "modern_greek": "Μαζί με εκείνον που πίνει βαθιές και αλλεπάλληλες γουλιές μονορούφι.",
+          "requires_philological_review": true,
+          "grc": "σὺν τῷ βαθείας καὶ πυκνὰς ἕλκουσι τὰς ἀμύστιδας."
+        },
+        {
+          "ref": "14",
+          "label": "book 7.1",
+          "source_grc_sha256": "93b9b2705455b65a8f089b1775348c5dbf001ce301fe528965fd4ea7940890de",
+          "grc_characters": 34,
+          "modern_greek": "Σ’ εσένα λοιπόν, αμφορέα, αποδίδω αυτήν την",
+          "requires_philological_review": true,
+          "grc": "σοὶ μὲν οὖν τήνδ’, ἀμφορεῦ, δίδωμι"
+        },
+        {
+          "ref": "15",
+          "label": "book 7.2",
+          "source_grc_sha256": "e7cb22f02118920040a137cfa8cf39fefd98dfc3a151479653ea994c5022db1b",
+          "grc_characters": 16,
+          "modern_greek": "τιμή: πρώτα",
+          "requires_philological_review": true,
+          "grc": "τιμήν, πρῶτα μὲν"
+        },
+        {
+          "ref": "16",
+          "label": "book 7.3",
+          "source_grc_sha256": "75a088a1451d51fcc529fbec49798655f8257ea7debe6b275bd8b37e9d9fcc2b",
+          "grc_characters": 51,
+          "modern_greek": "να έχεις αυτό ακριβώς το όνομα, μετρητής, χάρη στη μετριοπάθεια.",
+          "requires_philological_review": true,
+          "grc": "τοῦτ’ αὔτ’ ἔχειν ὄνομα μετρητὴν μετριότητος εἵνεκα."
+        },
+        {
+          "ref": "17",
+          "label": "book 8.1",
+          "source_grc_sha256": "2184c6dbce2cc31cb1c08ba36dce4b9f23647bbb808ef856c0a65e75b38ce725",
+          "grc_characters": 43,
+          "modern_greek": "Θέλετε λοιπόν να σας πω ποια είμαι; Εκείνη που ανάμεσα στις",
+          "requires_philological_review": true,
+          "grc": "βούλεσθε δῆτ’ ἐγὼ φράσω τίς εἴμ’ ἐγώ; ἡ τῶν"
+        },
+        {
+          "ref": "18",
+          "label": "book 8.2",
+          "source_grc_sha256": "2c065a19c7956dadcef367414e51bb62d12568f20851db2f10360de369de5dd9",
+          "grc_characters": 27,
+          "modern_greek": "λαίμαργες για εκλεκτά εδέσματα λέγεται Δορπία.",
+          "requires_philological_review": true,
+          "grc": "προτενθῶν Δορπία καλουμένη."
+        },
+        {
+          "ref": "19",
+          "label": "book 10.1",
+          "source_grc_sha256": "31942fd3bd46040a1ebabcc8f6c13501cd8d0f7065021ac63380d36928d59f64",
+          "grc_characters": 52,
+          "modern_greek": "Για οποιοδήποτε παράπτωμα τύχει να κάνει ο μάγειρας, να δέχεται ο αυλητής",
+          "requires_philological_review": true,
+          "grc": "ὅ τι ἂν τύχῃ ὁ μάγειρος ἀδικήσας, τὸν αὐλητὴν λαβεῖν"
+        },
+        {
+          "ref": "20",
+          "label": "book 10.2",
+          "source_grc_sha256": "9f281e7cd7f9e4476df78f41986b33ab5f9a414390e82c763e6c8873c51d8482",
+          "grc_characters": 7,
+          "modern_greek": "τα χτυπήματα.",
+          "requires_philological_review": true,
+          "grc": "πληγάς."
+        },
+        {
+          "ref": "21",
+          "label": "book 11.1",
+          "source_grc_sha256": "edfe468d9e15e550bbbd58522cf272655af73ede948d6ee2a7ca1d8bba8b153d",
+          "grc_characters": 6,
+          "modern_greek": "Από την",
+          "requires_philological_review": true,
+          "grc": "ἐκ τᾶς"
+        },
+        {
+          "ref": "22",
+          "label": "book 11.2",
+          "source_grc_sha256": "5bc92ab793c38ccc0a2feffc506740f61b008a0719c1cb05c1e04a413a6eb7cf",
+          "grc_characters": 60,
+          "modern_greek": "πινακίδα του αμπελιού, ό,τι κι αν λένε τα γράμματα, εξήγησέ το [αβέβαιη ανάγνωση ἀμπερέως].",
+          "requires_philological_review": true,
+          "grc": "πινακίδος δ’ ἀμπερέως, ὅ τι καὶ λέγει τὰ γράμμαθ’, ἑρμήνευε."
+        },
+        {
+          "ref": "23",
+          "label": "book 12.1",
+          "source_grc_sha256": "2d3376a46caec77d11fed35ce5111098a99f592d6efc7479d64b73db6e1c8703",
+          "grc_characters": 26,
+          "modern_greek": "Για να χτυπά κανείς το υφάδι στον αργαλειό δεν θα υπάρχει",
+          "requires_philological_review": true,
+          "grc": "σπαθᾶν τὸν ἱστὸν οὐκ ἔσται"
+        },
+        {
+          "ref": "24",
+          "label": "book 12.2",
+          "source_grc_sha256": "aad396f8bbfa0a6bf47762c9a35d72b5821837f4fc74ee39f2838274011cce86",
+          "grc_characters": 6,
+          "modern_greek": "σπάθη.",
+          "requires_philological_review": true,
+          "grc": "σπάθη."
+        },
+        {
+          "ref": "25",
+          "label": "book 13",
+          "source_grc_sha256": "b58b01924b898b467ab5b85d21229de280dbc2c4e59560bd5b15d27fb2c77b26",
+          "grc_characters": 175,
+          "modern_greek": "Χταποδάκι, σουπίτσα, καραβίδα, αστακός, στρείδι, αχιβάδες, πεταλίδες, σωλήνες, μύδια, πίνες, χτένια από τη Μυτιλήνη· σηκώστε τα κάρβουνα [ἀνθρακίδας, αβέβαιη ερμηνεία], μπαρμπούνι, σαργός, κέφαλος, πέρκα, κορακίνος.",
+          "requires_philological_review": true,
+          "grc": "πουλυπόδειον, σηπιδάριον, κάραβον, ἀστακόν, ὄστρειον, χήμας, λεπάδας, σωλῆνας, μῦς, πίννας, κτένας ἐκ Μυτιλήνης· αἴρετ’ ἀνθρακίδας, τρίγλη, σαργός, κεστρεύς, πέρκη, κορακῖνος."
+        },
+        {
+          "ref": "26",
+          "label": "book 14",
+          "source_grc_sha256": "2aa7d36d9b411f93a2a37b3b15ac5d1d88ee0bae79d204e3a48148cf1a2e7e06",
+          "grc_characters": 43,
+          "modern_greek": "Καρβουνιάρης, κατασκευαστής κόσκινων, κηπουρός, κουρέας.",
+          "requires_philological_review": true,
+          "grc": "ἀνθρακοπώλης, κοσκινοποιός, κηπεύς, κουρεύς"
+        },
+        {
+          "ref": "27",
+          "label": "book 15",
+          "source_grc_sha256": "2177b3eac6694347e7787ceab4dafe2c4437b7f145f142a40e93ee7f05111104",
+          "grc_characters": 13,
+          "modern_greek": "Κατασκευαστή δαχτυλιδιών.",
+          "requires_philological_review": true,
+          "grc": "δακτυλιουργόν"
+        },
+        {
+          "ref": "28",
+          "label": "book 17",
+          "source_grc_sha256": "3535e50aa269b1a2c4362361b29ee2a283a479205d0da1a3105874040a6af078",
+          "grc_characters": 15,
+          "modern_greek": "Λιχούδης και φιλάργυρος.",
+          "requires_philological_review": true,
+          "grc": "λιχνοφιλάργυρος"
+        },
+        {
+          "ref": "29",
+          "label": "book 18",
+          "source_grc_sha256": "5aac15d983454a16d01c8bafbae7b6b95fbc834f7086b008f479844c2c5214db",
+          "grc_characters": 40,
+          "modern_greek": "Τον πρόδωσε η οπή, γιατί ήταν αδύναμη.",
+          "requires_philological_review": true,
+          "grc": "προὔδωκεν αὐτὸν ὁ τόρος· ἦν γὰρ ἀσθενής."
+        },
+        {
+          "ref": "30",
+          "label": "book 19",
+          "source_grc_sha256": "9d4240dfea315b844a5eaea83f6e8d446c47a262c990cda8fa52fd454e6ea41b",
+          "grc_characters": 31,
+          "modern_greek": "Αμύγδαλα, καρύδια, επιδόρπια.",
+          "requires_philological_review": true,
+          "grc": "ἀμυγδάλια, καρύδι’, ἐπιφορήματα"
+        },
+        {
+          "ref": "31",
+          "label": "book 20.1",
+          "source_grc_sha256": "b7a47131300ed95fbc5bbc9b1113f9e7b43359a00b0cd2cbdf086b43143dda58",
+          "grc_characters": 14,
+          "modern_greek": "Να εισπνέω το βέδυ [αέρας]",
+          "requires_philological_review": true,
+          "grc": "ἕλκειν τὸ βέδυ"
+        },
+        {
+          "ref": "32",
+          "label": "book 20.2",
+          "source_grc_sha256": "a156801481156009f3ff04d0504177f92a229d59a708955303a105571771962a",
+          "grc_characters": 8,
+          "modern_greek": "που σώζει,",
+          "requires_philological_review": true,
+          "grc": "σωτήριον"
+        },
+        {
+          "ref": "33",
+          "label": "book 20.3",
+          "source_grc_sha256": "38a719f6d99e01e07de8db15313ff385e88ac663506077f142064da4f23b9c70",
+          "grc_characters": 91,
+          "modern_greek": "εύχομαι, πράγμα που είναι το σημαντικότερο μέρος της υγείας, να εισπνέει κανείς καθαρό και όχι θολωμένο αέρα.",
+          "requires_philological_review": true,
+          "grc": "προσεύχομαι, ὅπερ μέγιστόν ἐστιν ὑγιείας μέρος, τὸ τὸν ἀέρ’ ἕλκειν καθαρόν, οὐ τεθολωμένον."
+        },
+        {
+          "ref": "34",
+          "label": "book 21",
+          "source_grc_sha256": "d1709ac32e041f5f6442d63ef265391010f095af2acf84a0cbd0ee8f855eda3a",
+          "grc_characters": 38,
+          "modern_greek": "Δεν είμαι τζίτζικας ούτε σαλιγκάρι, γυναίκα.",
+          "requires_philological_review": true,
+          "grc": "οὐκ εἰμὶ τέττιξ οὐδὲ κοχλίας, ὦ γύναι."
+        },
+        {
+          "ref": "35",
+          "label": "book 22",
+          "source_grc_sha256": "3e80ee868d6680fbd1c09e31ba95672ad7cc2d6490e649b5a2928dc3aa36f607",
+          "grc_characters": 41,
+          "modern_greek": "Την έπιασα να ξαίνει το σπασμένο κομμάτι [αβέβαιη σημασία].",
+          "requires_philological_review": true,
+          "grc": "τὸ κάταγμα κροκυδίζουσαν αὐτὴν κατέλαβον."
+        },
+        {
+          "ref": "36",
+          "label": "book 23.1",
+          "source_grc_sha256": "f07e8a1964b4499808c198acf2b3ed3fd94ca049988d41b5ce15d861d20c56ad",
+          "grc_characters": 23,
+          "modern_greek": "Άραγε κάποια καμήλα γέννησε τον",
+          "requires_philological_review": true,
+          "grc": "ἦ τις κάμηλος ἔτεκε τὸν"
+        },
+        {
+          "ref": "37",
+          "label": "book 23.2",
+          "source_grc_sha256": "5d782e0dbcd064a4130c7f4b91167bdadef85d31e36a9ef0e38cb8c8e73c82f3",
+          "grc_characters": 10,
+          "modern_greek": "Φιλωνίδη;",
+          "requires_philological_review": true,
+          "grc": "Φιλωνίδην."
+        },
+        {
+          "ref": "38",
+          "label": "book 25",
+          "source_grc_sha256": "8e7482219bfb318872c7e749c6c1e1be4f205e03b2b1c841a5055a0deb372af7",
+          "grc_characters": 20,
+          "modern_greek": "Αυγά, καρύδια, αμύγδαλα.",
+          "requires_philological_review": true,
+          "grc": "ᾠά, κάρυ’, ἀμυγδάλαι"
+        },
+        {
+          "ref": "39",
+          "label": "book 26",
+          "source_grc_sha256": "47d864a6bd13c23431f1eeb9bf3cac537fcfb98a851bdebfcdb9d5030479da54",
+          "grc_characters": 46,
+          "modern_greek": "Και λυχνάρι με δύο φιτίλια θα φέρω, και ένα φιτίλι, αν χρειαστεί.",
+          "requires_philological_review": true,
+          "grc": "καὶ λύχνον δίμυξον οἴσω καὶ θρυαλλίδ’, ἢν δέῃ."
+        },
+        {
+          "ref": "40",
+          "label": "book 27",
+          "source_grc_sha256": "3c070ff6ca17a3fc7b5f37063dc5e9502f8d4ba7d49e12a9a369a8e20d758145",
+          "grc_characters": 41,
+          "modern_greek": "Μαινίδες […] σκουμπριά, σαλιγκάρια, κορακίνοι.",
+          "requires_philological_review": true,
+          "grc": "μαινίδες ... σκόμβροι, κοχλίαι, κορακῖνοι"
+        },
+        {
+          "ref": "41",
+          "label": "book 28",
+          "source_grc_sha256": "b14800ddda37af4437b59ebc0b59568df1a9c082434c1e1a3e716395780c234b",
+          "grc_characters": 3,
+          "modern_greek": "Αλάτι.",
+          "requires_philological_review": true,
+          "grc": "ἅλα"
+        },
+        {
+          "ref": "42",
+          "label": "book 29",
+          "source_grc_sha256": "6bcac3f9cadfe526aaace88f59f3cacbda0634c96d6977017c5386e3f1af440f",
+          "grc_characters": 5,
+          "modern_greek": "Δαυλούς.",
+          "requires_philological_review": true,
+          "grc": "δᾷδας"
+        },
+        {
+          "ref": "43",
+          "label": "book 30",
+          "source_grc_sha256": "93e73833203e78344c238aea686b025df394a682eba74e8664f8e1c59ccb31e7",
+          "grc_characters": 11,
+          "modern_greek": "Λαχταριστά εδέσματα [ή επιθυμητά πράγματα].",
+          "requires_philological_review": true,
+          "grc": "ἐπιθυμήματα"
+        },
+        {
+          "ref": "44",
+          "label": "book 31",
+          "source_grc_sha256": "bfc3fea34c4b67deaddb6d53130bb6be478ee2798d5da4cc0255d1b5def71de5",
+          "grc_characters": 10,
+          "modern_greek": "Μισοπλεγμένοι.",
+          "requires_philological_review": true,
+          "grc": "ἡμίπλεκτοι"
+        },
+        {
+          "ref": "45",
+          "label": "book 32",
+          "source_grc_sha256": "fbcd56c445a3094809724de547dda89ac91a0337ebb7eacf6dbad059fb7aeecc",
+          "grc_characters": 9,
+          "modern_greek": "Μετάκερα [αβέβαιη σημασία].",
+          "requires_philological_review": true,
+          "grc": "μετάκερας"
+        },
+        {
+          "ref": "46",
+          "label": "book 33",
+          "source_grc_sha256": "3ddfe287261afc900742bee8f4bd3f3c2900d5f5847918b0204a06d85de1f55f",
+          "grc_characters": 10,
+          "modern_greek": "Να τυλίξει το νήμα στο πηνίο.",
+          "requires_philological_review": true,
+          "grc": "πηνίσασθαι"
+        }
+      ],
+      "excluded_refs": []
+    },
+    {
+      "work_id": "dwa-ab",
+      "bundle": "eulogikon-dwa-ab",
+      "title": "Ἀποσπάσματα περὶ Σωκράτους Κωμικά",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-dwa-ab-source.json",
+      "source_blob_sha": "43f3a19a781b1384791ceefaaeba9b584d782b62",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Διατηρούνται η κατάτμηση, τα κενά και η κωμική ειρωνεία για τον Σωκράτη. Αμφίβολες διατυπώσεις refs 5, 6, 27–28, 29–31 σημειωμένες.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "d21c839674e74040e64bc71f18dc25e5ca7db190956836b3ea8b6e297ef96735",
+          "grc_characters": 17,
+          "modern_greek": "Β: Εγώ όμως θα πάω",
+          "requires_philological_review": true,
+          "grc": "[spk_β]Ἐγὼ δ’ ἰὼν"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "caa790ea9cc99e74f8c1537e1eba28748906e3f6c597a7f13acfc500a230bc03",
+          "grc_characters": 99,
+          "modern_greek": "στην αγορά και θα προσπαθήσω να βρω δουλειά. Β: Γιατί έτσι λιγότερο θα με ακολουθείς νηστικός σαν κέφαλος.",
+          "requires_philological_review": true,
+          "grc": "πειράσομαι εἰς τὴν ἀγορὰν ἔργον λαβεῖν. Β. ἧττον γὰρ οὖν νῆστις καθάπερ κεστρεὺς ἀκολουθήσεις ἐμοί."
+        },
+        {
+          "ref": "3",
+          "label": "book 2.1",
+          "source_grc_sha256": "98d82821a573c24c4275a9348ad84f9f6565ddc971f0df8324eefd7b3e72e1e3",
+          "grc_characters": 43,
+          "modern_greek": "Μανία, έλα, φέρε τα οξύβαφα, τα ποτήρια και τη",
+          "requires_philological_review": true,
+          "grc": "Ἡ Μανία, φέρ’ ὀξύβαφα καὶ κανθάρους καὶ τὸν"
+        },
+        {
+          "ref": "4",
+          "label": "book 2.2",
+          "source_grc_sha256": "550876b3fbc514c92675c103b4959828f02a96a9b293108f150c47be4a0733bf",
+          "grc_characters": 28,
+          "modern_greek": "λεκάνη για τα πόδια, αφού βάλεις νερό μέσα.",
+          "requires_philological_review": true,
+          "grc": "ποδανιπτῆρ’ ἐγχέασα θὔδατος."
+        },
+        {
+          "ref": "5",
+          "label": "book 3",
+          "source_grc_sha256": "e06a54dd9cdb763fd2b016e869c7541245438dd4433b117f4c14a4b3fd3f969f",
+          "grc_characters": 32,
+          "modern_greek": "Εγώ όμως για όλους είμαι πέντε και δύο [ασαφής φράση].",
+          "requires_philological_review": true,
+          "grc": "Ἐγὼ δὲ πᾶσίν εἰμι πέντε καὶ δύο."
+        },
+        {
+          "ref": "6",
+          "label": "book 4",
+          "source_grc_sha256": "f74759e7ec56c2ff4cd9d9dd95975440df79df1d60a317dc847b2913b8c62149",
+          "grc_characters": 35,
+          "modern_greek": "Ρίχνοντας αξίας δύο οβολών και ψιμύθιο.",
+          "requires_philological_review": true,
+          "grc": "Δυοῖν ὀβολοῖν ἔγχουσα καὶ ψιμύθιον."
+        },
+        {
+          "ref": "7",
+          "label": "book 1.1",
+          "source_grc_sha256": "29035e1a712d4802ecf5dcdf86c5b7b36518d8592cba3fa848bb2fe0bd900f30",
+          "grc_characters": 111,
+          "modern_greek": "Σωκράτη, άριστε ανάμεσα σε λίγους άνδρες και ματαιότατε ανάμεσα σε πολλούς, ήρθες κι εσύ σ’ εμάς και είσαι καρτερικός; Από πού θα μπορούσε",
+          "requires_philological_review": true,
+          "grc": "Σώκρατες ἀνδρῶν βέλτιστ’ ὀλίγων, πολλῶν δὲ ματαιό‐[ln_1]ταθ’, ἥκεις καὶ σὺ πρὸς ἡμᾶς καρτερικός τ’ εἶ; πόθεν ἄν"
+        },
+        {
+          "ref": "8",
+          "label": "book 1.2",
+          "source_grc_sha256": "4bc85633f752648f87efac4f09afb5679e9475b3148c568aed309ad6c7b148e4",
+          "grc_characters": 3,
+          "modern_greek": "για σένα",
+          "requires_philological_review": true,
+          "grc": "σοι"
+        },
+        {
+          "ref": "9",
+          "label": "book 1.3",
+          "source_grc_sha256": "cdfe74bda75dffa6ec98c0e8591ab53dfc10cea955b878169381d1dabda9f08f",
+          "grc_characters": 6,
+          "modern_greek": "μια χλαίνα",
+          "requires_philological_review": true,
+          "grc": "χλαῖνα"
+        },
+        {
+          "ref": "10",
+          "label": "book 1.1",
+          "source_grc_sha256": "e48b4f567a77f93754b45fef37346cd95985b426d6576a5fa581f5fa942ac62f",
+          "grc_characters": 43,
+          "modern_greek": "να βρεθεί; Β: Αυτό εδώ το κακό από τους",
+          "requires_philological_review": true,
+          "grc": "[ln_2][spk_β]γένοιτο; Β. τουτὶ τὸ κακὸν τῶν"
+        },
+        {
+          "ref": "11",
+          "label": "book 1.2",
+          "source_grc_sha256": "755ec65ed538eb12414d65676ef32fd0c2ede635e4bacb833228a2fdc3ef2b7f",
+          "grc_characters": 55,
+          "modern_greek": "υποδηματοποιούς έγινε για να τον πειράξουν. Αυτός πάντως,",
+          "requires_philological_review": true,
+          "grc": "σκυτοτόμων κατ’ ἐπήρειαν γε‐[ln_3]γένηται. οὗτος μέντοι"
+        },
+        {
+          "ref": "12",
+          "label": "book 1.3",
+          "source_grc_sha256": "a999da04f92f8e5b593f18645c4e32a3f99881b60d74ab2fc3555513e5c40c8a",
+          "grc_characters": 38,
+          "modern_greek": "μολονότι πεινά έτσι, ποτέ δεν δέχτηκε να κολακέψει.",
+          "requires_philological_review": true,
+          "grc": "πεινῶν οὕτως οὐπώποτ’ ἔτλη κολακεῦσαι."
+        },
+        {
+          "ref": "13",
+          "label": "book 2.1",
+          "source_grc_sha256": "59cddf2474f6da93dd3e4b785ecb14a2b206c5c915c008d9f4cc732f975cf87b",
+          "grc_characters": 4,
+          "modern_greek": "Έτσι ώστε",
+          "requires_philological_review": true,
+          "grc": "Ὥστε"
+        },
+        {
+          "ref": "14",
+          "label": "book 2.2",
+          "source_grc_sha256": "3750b9f307d42a10b719078225585eff93e13aa8510146fae75cfeac7e30d50a",
+          "grc_characters": 9,
+          "modern_greek": "συνθέτοντας",
+          "requires_philological_review": true,
+          "grc": "ποιοῦντες"
+        },
+        {
+          "ref": "15",
+          "label": "book 2.3",
+          "source_grc_sha256": "1f849ecc28e25feb7423a7141af1e83d6e6eb79be156ee6a524b2dfa335cf046",
+          "grc_characters": 56,
+          "modern_greek": "οι ίδιοι χρησμούς, τους δίνουν στον Διοπείθη τον παραφρονημένο να τους τραγουδά.",
+          "requires_philological_review": true,
+          "grc": "χρησμοὺς αὐτοὶ διδόας’ ᾄδειν Διοπείθει τῷ παραμαινομένῳ."
+        },
+        {
+          "ref": "16",
+          "label": "book 3",
+          "source_grc_sha256": "e0e28866a5859769b4335440aeb4bd7440e680ed76035b6e1693557efccf7f26",
+          "grc_characters": 63,
+          "modern_greek": "Δίνονται κυρίως ως μερίδια ιερέων ο μηρός, το πλευρό και το αριστερό μισό κεφάλι.",
+          "requires_philological_review": true,
+          "grc": "Δίδοται μάλισθ’ ἱερώσυνα, κωλῆ, τὸ πλευρόν, ἡμίκραιρ’ ἀριστερά."
+        },
+        {
+          "ref": "17",
+          "label": "book 4.1",
+          "source_grc_sha256": "e691032aadf47f01c4af5bdb2060c9a5db7e5228eb86aac93babe3937150bba0",
+          "grc_characters": 7,
+          "modern_greek": "Για ορφούς,",
+          "requires_philological_review": true,
+          "grc": "Ὀρφοῖσι"
+        },
+        {
+          "ref": "18",
+          "label": "book 4.2",
+          "source_grc_sha256": "839474bb1a84451bd43c2da75f9d2f8cf5d040970d2a4b39146a7b41d8447f81",
+          "grc_characters": 9,
+          "modern_greek": "για σελάχια",
+          "requires_philological_review": true,
+          "grc": "σελαχίοις"
+        },
+        {
+          "ref": "19",
+          "label": "book 4.3",
+          "source_grc_sha256": "9870dff2ada523d0b789aef3a38a068e2a03b9517962eb1eb977fa2f0c39a69d",
+          "grc_characters": 20,
+          "modern_greek": "και για φαγκριά, τροφή.",
+          "requires_philological_review": true,
+          "grc": "τε καὶ φάγροις βορά."
+        },
+        {
+          "ref": "20",
+          "label": "book 1.1",
+          "source_grc_sha256": "4874ab5148e2a5448964442e91fd32e5e226b430f4fce71a7f3c64b06ba48482",
+          "grc_characters": 31,
+          "modern_greek": "Κι εσύ […] ήρθες αφού κατέβαλες",
+          "requires_philological_review": true,
+          "grc": "Καὶ σὺ μὲν * * * ἦλθες καββαλὼν"
+        },
+        {
+          "ref": "21",
+          "label": "book 1.2",
+          "source_grc_sha256": "89be780f741b455f1b804fb57bc532afd663ed9901cc332f63a5bdd32040bff3",
+          "grc_characters": 34,
+          "modern_greek": "ένα τριώβολο, και κάπου έδωσες και κάποια",
+          "requires_philological_review": true,
+          "grc": "τριώβολον, καί τί που κἀμαρτύρησας"
+        },
+        {
+          "ref": "22",
+          "label": "book 1.3",
+          "source_grc_sha256": "ec9c7207c4ed4158ceb69e74a063061702072405d34dbda3d9251e032eda0312",
+          "grc_characters": 22,
+          "modern_greek": "ψεύτικη μαρτυρία, κι έτσι ανακουφίστηκες.",
+          "requires_philological_review": true,
+          "grc": "ψεῦδος, ὥστ’ ἀνεψύχης."
+        },
+        {
+          "ref": "23",
+          "label": "book 1.1",
+          "source_grc_sha256": "87ea2adcb794973fa9bc37f031013c93aef3202c967ea4cc4f601b2fb6d90a6d",
+          "grc_characters": 7,
+          "modern_greek": "Και κανένας",
+          "requires_philological_review": true,
+          "grc": "Κοὐδείς"
+        },
+        {
+          "ref": "24",
+          "label": "book 1.2",
+          "source_grc_sha256": "54f5927121ed252190b946be847010376c0eacc77b6cf5eb9e4db7d3244c158a",
+          "grc_characters": 11,
+          "modern_greek": "από τους",
+          "requires_philological_review": true,
+          "grc": "σοὐστὶν τῶν"
+        },
+        {
+          "ref": "25",
+          "label": "book 1.3",
+          "source_grc_sha256": "0625fec675729e62bec40e1fb14be0c5122fa40c2f41a7c927116d29cec2b37f",
+          "grc_characters": 82,
+          "modern_greek": "πλούσιους, μα τον Ήφαιστο, δεν έχει τραπέζι τόσο καλό όσο εσύ ούτε θέλει τόσο να καταπίνει λιπαρή",
+          "requires_philological_review": true,
+          "grc": "πλουτούντων, μὰ τὸν Ἥφαιστον,[ln_1]προσομοίως καλλιτράπεζος καὶ βουλόμενος λιπαρὸν"
+        },
+        {
+          "ref": "26",
+          "label": "book 1.4",
+          "source_grc_sha256": "ed3373ef3724c91a1edd5f097be7b184313754af4983422478057aaddbe25253",
+          "grc_characters": 17,
+          "modern_greek": "μπουκιά.",
+          "requires_philological_review": true,
+          "grc": "ψωμὸν καταπίνειν."
+        },
+        {
+          "ref": "27",
+          "label": "book 2.1",
+          "source_grc_sha256": "7606a44e8c5fcd05d23ecec7613f1102d00a0b79a38d0a6cefcafdcf95348ad7",
+          "grc_characters": 5,
+          "modern_greek": "Αφού ανακατέψεις τον λαγό,",
+          "requires_philological_review": true,
+          "grc": "Λαγὸν"
+        },
+        {
+          "ref": "28",
+          "label": "book 2.2",
+          "source_grc_sha256": "a3da8f471c32bdb1b0f167927fdf94734fa56dbc20d5bc2184853085e4984bd3",
+          "grc_characters": 27,
+          "modern_greek": "τον θαλασσινό, πιες [ασαφές λογοπαίγνιο].",
+          "requires_philological_review": true,
+          "grc": "ταράξας πῖθι τὸν θαλάσσιον."
+        },
+        {
+          "ref": "29",
+          "label": "book 3.1",
+          "source_grc_sha256": "94669058580ab085c0588fe35118ffa40633f9a28b53106a4434d1b0f36680b7",
+          "grc_characters": 30,
+          "modern_greek": "Το δόρυ μαζί με τη χάλκινη [ασπίδα],",
+          "requires_philological_review": true,
+          "grc": "Τὸ μὲν δόρυ μετὰ τῆς ἐπιχάλκου"
+        },
+        {
+          "ref": "30",
+          "label": "book 3.2",
+          "source_grc_sha256": "b8067c9de1391592519a94a7d8d4c81ac86d92fe7385990b754d98d1442c27e1",
+          "grc_characters": 4,
+          "modern_greek": "κοντά",
+          "requires_philological_review": true,
+          "grc": "πρὸς"
+        },
+        {
+          "ref": "31",
+          "label": "book 3.3",
+          "source_grc_sha256": "81dbc791561adc20075848d922c38e331f2c2e1cac90cb4c6f2e1f0c28e09ac7",
+          "grc_characters": 19,
+          "modern_greek": "στις Πλαταιές το πέταξε.",
+          "requires_philological_review": true,
+          "grc": "Πλαταιαῖς ἀπέβαλεν."
+        },
+        {
+          "ref": "32",
+          "label": "book 1.1",
+          "source_grc_sha256": "19d720375d7c32d01cbc867cb1d0d1440294122a5a773b5ecd7b6a09cb906090",
+          "grc_characters": 33,
+          "modern_greek": "Β: Παίξε μου μια μελωδία στον αυλό, κι εσύ τραγούδα",
+          "requires_philological_review": true,
+          "grc": "[spk_β]Αὔλει μοι μέλος, σὺ δ’ ᾆδε"
+        },
+        {
+          "ref": "33",
+          "label": "book 1.2",
+          "source_grc_sha256": "a6756184cc6e08fe411d3a23cb2c466cb2d1e9f7563c496f46e57213c0167c8a",
+          "grc_characters": 155,
+          "modern_greek": "μαζί· εγώ στο μεταξύ θα πιω αυτό εδώ. Β: Εσύ παίξε, κι εσύ πάρε την κούπα για να την πιεις μονορούφι. «Δεν πρέπει ο θνητός άνθρωπος να έχει πολλά, αλλά να αγαπά και να τρώει· εσύ όμως πολύ",
+          "requires_philological_review": true,
+          "grc": "πρός· τήνδ’ ἐκπίομαι δ’ ἐγὼ τέως. Β. αὔλει σύ, καὶ σὺ τὴν ἄμυστιν λάμβανε. „Οὐ χρὴ πόλλ’ ἔχειν θνητὸν ἄνθρωπον,[ln_5]„ἀλλ’ ἐρᾶν καὶ κατεσθίειν· σὺ δὲ κάρτα"
+        },
+        {
+          "ref": "34",
+          "label": "book 1.3",
+          "source_grc_sha256": "a98da44c245580d1b302752720b2c119b6f7569b8984ef4565593e7f632e9624",
+          "grc_characters": 6,
+          "modern_greek": "τσιγκουνεύεσαι».",
+          "requires_philological_review": true,
+          "grc": "φείδῃ."
+        },
+        {
+          "ref": "35",
+          "label": "book 2",
+          "source_grc_sha256": "15863ebe9f979691cde08abe517dabc29189e14ba54bb5497443a9bbf957195f",
+          "grc_characters": 40,
+          "modern_greek": "Άντε στους κόρακες, μοναχοφάη και διαρρήκτη.",
+          "requires_philological_review": true,
+          "grc": "Ἔρρ’ ἐς κόρακας, μονοφάγε καὶ τοιχωρύχε."
+        },
+        {
+          "ref": "36",
+          "label": "book 3",
+          "source_grc_sha256": "5b9268782d7376b4fc280f51734fb39ac5373f1a1d7cfc706f0a722857925478",
+          "grc_characters": 42,
+          "modern_greek": "Ούτε σχίνος ούτε ασπάραγγος ούτε κλαδιά δάφνης.",
+          "requires_philological_review": true,
+          "grc": "Οὐ σχῖνος οὐδ’ ἀσφάραγος οὐ δάφνης κλάδοι."
+        },
+        {
+          "ref": "37",
+          "label": "book 5",
+          "source_grc_sha256": "7110c46d796121c45c34571ea765bd270dbba60d154dd3573001146038806bac",
+          "grc_characters": 37,
+          "modern_greek": "Έφτασες ακριβώς στο κατώφλι της πόρτας.",
+          "requires_philological_review": true,
+          "grc": "Ἐπ’ αὐτὸν ἥκεις τὸν βατῆρα τῆς θύρας."
+        }
+      ],
+      "excluded_refs": []
+    },
+    {
+      "work_id": "umi-al",
+      "bundle": "eulogikon-umi-al",
+      "title": "Κόσμος Μηνῶν",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-umi-al-source.json",
+      "source_blob_sha": "1a45fa3b321928ab7514892e8a7663daff83f5f2",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Ιστορική απόδοση προνεωτερικής θεωρίας των τεσσάρων χυμών και εποχικών οδηγιών· δεν είναι σύγχρονη ιατρική ή διατροφική συμβουλή. Δεν συμπληρώνεται αυθαίρετα η μονάδα του τρίτον.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "3a108780fb657922167468e9372746337c45f1568fe321ca41718378ba6576db",
+          "grc_characters": 31,
+          "modern_greek": "Στίχοι ανωνύμου για το ίδιο θέμα.",
+          "requires_philological_review": true,
+          "grc": "ΑΝΩΝΥΜΟΥ ΠΕΡΙ ΤΟΥ ΑΥΤΟΥ ΣΤΙΧΟΙ."
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "d9bb35c8111969861cb8b17a548fc770fde844bf591ff5d3fd6837c6b24d030c",
+          "grc_characters": 5,
+          "modern_greek": "Σεπτέμβριος.",
+          "requires_philological_review": true,
+          "grc": "ΣΕΠΤ."
+        },
+        {
+          "ref": "3",
+          "label": "3",
+          "source_grc_sha256": "574400c017f66832f208363ea1afceb0ef5ff0112d2d965586f2f0e96b895954",
+          "grc_characters": 106,
+          "modern_greek": "Βιάσου να οργώσεις την καλλιεργήσιμη γη, αγρότη· όλοι να αποφεύγετε τα γλυκά φαγητά και ποτά· γιατί τότε κυριαρχεί περισσότερο η μαύρη χολή.",
+          "requires_philological_review": true,
+          "grc": "Γῆν ἀροσίμην σπεῦδε τέμνειν, ἀγρότα· Βρωτῶν ποτῶν τε γλυκέων πᾶς ἀντέχου· Χολὴ μέλαινα κυριεύει γὰρ πλέον."
+        },
+        {
+          "ref": "4",
+          "label": "4",
+          "source_grc_sha256": "c8f385f0137cb0c8ac3bdc2ea8951aaaa0ab48b0c326b6a07ed7a7dd122d7b6e",
+          "grc_characters": 4,
+          "modern_greek": "Οκτώβριος.",
+          "requires_philological_review": true,
+          "grc": "ΟΚΤ."
+        },
+        {
+          "ref": "5",
+          "label": "5",
+          "source_grc_sha256": "ab63624c427bfde423f9fb9fc0d67138f238980dc5a186d29d3243fd77786281",
+          "grc_characters": 113,
+          "modern_greek": "Είναι ανάγκη να σπέρνεις και να αποφεύγεις τα γλυκά· στα ποτά να χρησιμοποιείς παλιό κρασί. Γιατί και η δριμεία χολή αυξάνεται περισσότερο.",
+          "requires_philological_review": true,
+          "grc": "Σπείρειν ἀνάγκη, γλυκέων τ’ ἀποτρέχειν· Οἴνῳ παλαιῷ χρώμενος ἐν τοῖς ποτοῖς. Δριμεῖα καὶ γὰρ ἡ χολὴ πλεῖον φέρει."
+        },
+        {
+          "ref": "6",
+          "label": "6",
+          "source_grc_sha256": "da9cda4dc7ec6a9f66ce5e15b60941ae9413996336df97f0061e5da498166838",
+          "grc_characters": 6,
+          "modern_greek": "Νοέμβριος.",
+          "requires_philological_review": true,
+          "grc": "ΝΟΕΜΒ."
+        },
+        {
+          "ref": "7",
+          "label": "7",
+          "source_grc_sha256": "f3cf4c9891f6fca51575646aad840aba4aabba6d5e4283e10f81deae9e1d86be",
+          "grc_characters": 105,
+          "modern_greek": "Να απέχεις από τα συχνά λουτρά και τα δριμεία [εδέσματα]. Να τρως περισσότερο ζεστά και γλυκαντικά φαγητά· γιατί τότε κυριαρχεί το ψυχρό φλέγμα.",
+          "requires_philological_review": true,
+          "grc": "Συχνῶν λοετρῶν ἀπέχου καὶ δριμέων. Ἔσθιε θερμὰ καὶ γλυκαίνοντα πλέον. Φλέγμα ψυχρὸν γὰρ κυριεύει τῷ τότε."
+        },
+        {
+          "ref": "8",
+          "label": "8",
+          "source_grc_sha256": "789d4ac8f90217df68e71401a3d7f4b7cd3647bb3d205768a2d352aca5d7a8e7",
+          "grc_characters": 4,
+          "modern_greek": "Δεκέμβριος.",
+          "requires_philological_review": true,
+          "grc": "ΔΕΚ."
+        },
+        {
+          "ref": "9",
+          "label": "9",
+          "source_grc_sha256": "22a8d49c5c175958e7936c9b289c35a0ab8eb070171b43ee728c08d1f7d02c09",
+          "grc_characters": 41,
+          "modern_greek": "Τώρα σταμάτα τη σπορά, κάθε αγρότη.",
+          "requires_philological_review": true,
+          "grc": "Παύθητι νῦν γε τοῦ σπείρειν, πᾶς ἀγρότης."
+        },
+        {
+          "ref": "10",
+          "label": "10",
+          "source_grc_sha256": "036aacf18382a5df1a283c06dcfe6ff1895dcfd58920400802c8eb597c4e7c2f",
+          "grc_characters": 76,
+          "modern_greek": "Να απέχετε από όλα τα κρύα φαγητά· γιατί αυτή η εποχή φέρνει περισσότερο φλέγμα.",
+          "requires_philological_review": true,
+          "grc": "Ψυχρῶν δὲ πάντων ἀπέχεσθ’ ἐδεσμάτων. Καιρὸς γὰρ οὗτος τὸ πλέον φλέγμα φέρει."
+        },
+        {
+          "ref": "11",
+          "label": "11",
+          "source_grc_sha256": "a1cf2f3b1ad2f50b56f37f8bd7c79978cce1dbef61b0585c6932880363dcd67f",
+          "grc_characters": 4,
+          "modern_greek": "Ιανουάριος.",
+          "requires_philological_review": true,
+          "grc": "ΙΑΝ."
+        },
+        {
+          "ref": "12",
+          "label": "12",
+          "source_grc_sha256": "e18d796ca1624d98b7cf1da0e493e568a27e55d12465cdbcac28e4c7bcc5051a",
+          "grc_characters": 71,
+          "modern_greek": "Τώρα, νηστικός, γεύσου ένα τρίτο [αδιευκρίνιστης μονάδας] άκρατου οίνου· γιατί και πάλι κυριαρχεί περισσότερο το φλέγμα.",
+          "requires_philological_review": true,
+          "grc": "Νῦν ἀπογεύου νῆστις ἀκράτου τρίτον. Τὸ φλέγμα πλέον κυριεύει γὰρ πάλιν."
+        },
+        {
+          "ref": "13",
+          "label": "13",
+          "source_grc_sha256": "78b7e1e762d6f5fe95eb47f0de8c787ad893ff1c65980542cf414489020779ce",
+          "grc_characters": 5,
+          "modern_greek": "Φεβρουάριος.",
+          "requires_philological_review": true,
+          "grc": "ΦΕΒΡ."
+        },
+        {
+          "ref": "14",
+          "label": "14",
+          "source_grc_sha256": "43be503656bbec07e0ccb97a88ad6a5a3c844c757cbe01045b6e840804dae0a3",
+          "grc_characters": 78,
+          "modern_greek": "Να χρησιμοποιείς ζεστές τροφές και ποτά από ευωδιαστό κρασί· γιατί πλημμυρίζει και πάλι το ψυχρό φλέγμα.",
+          "requires_philological_review": true,
+          "grc": "Θερμοῖς σιτίοις καὶ ποτοῖς ἀνθοσμίου Κέχρησο· καὶ γὰρ φλέγμα ψυχρὸν πλημμύρει."
+        },
+        {
+          "ref": "15",
+          "label": "15",
+          "source_grc_sha256": "bae566a12368cd4deca936656d05b610fbdc527ab8003bc547d1172db41a81f9",
+          "grc_characters": 5,
+          "modern_greek": "Μάρτιος.",
+          "requires_philological_review": true,
+          "grc": "ΜΑΡΤ."
+        },
+        {
+          "ref": "16",
+          "label": "16",
+          "source_grc_sha256": "ace67a333e5e158623fb9c71a8a06090c54c7a8bd1753f959ebcc9bcd3e95539",
+          "grc_characters": 36,
+          "modern_greek": "Στρέψου στην εκστρατεία και στις γυμναστικές ασκήσεις.",
+          "requires_philological_review": true,
+          "grc": "Πρὸς ἐκστρατείαν γυμνάσιά τε τρέπου."
+        },
+        {
+          "ref": "17",
+          "label": "17",
+          "source_grc_sha256": "8caf2010d3334eed6d9bb457a24afcc5ddaec05241dc7eba82a822013d3cf0ad",
+          "grc_characters": 74,
+          "modern_greek": "Όλοι να αποφεύγετε τα γλυκά φαγητά και ποτά· αύξησε το αίμα, γιατί τότε έχεις καλή ανάμειξη των χυμών.",
+          "requires_philological_review": true,
+          "grc": "Βρωτῶν ποτῶν τε γλυκερῶν πᾶς ἀντέχου. Αἷμα προσαῦξον εὐκραὲς γάρ σοι τότε."
+        },
+        {
+          "ref": "18",
+          "label": "18",
+          "source_grc_sha256": "b4e60d657581cf9e6414adcde443ea0270fe295313bc3e884537fa8821321920",
+          "grc_characters": 4,
+          "modern_greek": "Απρίλιος.",
+          "requires_philological_review": true,
+          "grc": "ΑΠΡ."
+        },
+        {
+          "ref": "19",
+          "label": "19",
+          "source_grc_sha256": "75f76743aaac0e39d76438600d1f2b9e7f3a007d97fa6eb2fd5e932adbb80c12",
+          "grc_characters": 74,
+          "modern_greek": "Πρέπει να απέχει κανείς από όλα τα θερμά και δριμεία· να τρώει τροφές με καλούς χυμούς και να πίνει ευωδιαστό κρασί.",
+          "requires_philological_review": true,
+          "grc": "Θερμῶν ἁπάντων δριμέων τ’ ἀφεκτέον. Εὔχυμα δ’ ἔσθειν καὶ πίνειν ἀνθοσμίου."
+        },
+        {
+          "ref": "20",
+          "label": "20",
+          "source_grc_sha256": "f983183d4c04441095620851339b70248f28c8e609bc84403c78528ccbc7ccfc",
+          "grc_characters": 32,
+          "modern_greek": "Γιατί τότε είναι η κίνηση του αίματος.",
+          "requires_philological_review": true,
+          "grc": "Αἵματος ἡ κίνησίς ἐστι γὰρ τότε."
+        },
+        {
+          "ref": "21",
+          "label": "21",
+          "source_grc_sha256": "8cf31d9fe6b46473884d89cbd524613fe54888df6e3344535ccd76eaa4881fe8",
+          "grc_characters": 6,
+          "modern_greek": "Μάιος.",
+          "requires_philological_review": true,
+          "grc": "ΜΑΙΟΣ."
+        },
+        {
+          "ref": "22",
+          "label": "22",
+          "source_grc_sha256": "eb5f8ea18b9d5c593099fd7ff60195a0b9950fede508c0836e3a6da775c3be5e",
+          "grc_characters": 108,
+          "modern_greek": "Να απέχεις από τα παστά και τα δριμεία· να ευχαριστιέσαι με τα ευωδιαστά και πιο γλυκά· γιατί και πάλι κυριαρχεί το μαύρο αίμα.",
+          "requires_philological_review": true,
+          "grc": "Τῶν ταριχευτῶν ἀπέχου καὶ δριμέων. Τοῖς εὐόσμοις ἥδου τε καὶ γλυκυτέροις. Μέλαν γὰρ αἷμα κυριεύει καὶ πάλιν."
+        },
+        {
+          "ref": "23",
+          "label": "23",
+          "source_grc_sha256": "a2b53d5315f81c69ada61a189052aa5aee9f5718d695e4d239047c968eff02f3",
+          "grc_characters": 5,
+          "modern_greek": "Ιούνιος.",
+          "requires_philological_review": true,
+          "grc": "ΙΟΥΝ."
+        },
+        {
+          "ref": "24",
+          "label": "24",
+          "source_grc_sha256": "1ab32498a74cac94f4aecabef3e1678f4b4e6b99b709b2953e45b4a78a71f236",
+          "grc_characters": 69,
+          "modern_greek": "Τώρα από το πρωί ρούφηξε ένα τρίτο [αδιευκρίνιστης μονάδας] νερό· γιατί και πάλι κυριαρχεί το θερμό αίμα.",
+          "requires_philological_review": true,
+          "grc": "Νῦν ὕδατος πρωΐθεν ἐκρόφα τρίτον. Θερμὸν γὰρ αἷμα κυριεύει καὶ πάλιν."
+        },
+        {
+          "ref": "25",
+          "label": "25",
+          "source_grc_sha256": "f49b11cd6c20143d2b53af46686ebf92b023bc67e1d520ae6ce026761a3d86b6",
+          "grc_characters": 5,
+          "modern_greek": "Ιούλιος.",
+          "requires_philological_review": true,
+          "grc": "ΙΟΥΛ."
+        },
+        {
+          "ref": "26",
+          "label": "26",
+          "source_grc_sha256": "cf7e4bee0f925fa72a88430420e9e27ac7791f397ec585889ae0222890ba2c86",
+          "grc_characters": 41,
+          "modern_greek": "Απόφυγε τους κόπους και κοιμήσου.",
+          "requires_philological_review": true,
+          "grc": "Μόχθους παραιτοῦ καὶ κέχρησο τοῖς ὕπνοις."
+        },
+        {
+          "ref": "27",
+          "label": "27",
+          "source_grc_sha256": "c1849ec6f85f25458f4d3bef2c39335a89d523f3fbda395e61ddbf747f717575",
+          "grc_characters": 33,
+          "modern_greek": "Γιατί κυριαρχεί περισσότερο η ξανθή χολή.",
+          "requires_philological_review": true,
+          "grc": "Ξανθὴ χολὴ γὰρ κυριεύει τὸ πλέον."
+        },
+        {
+          "ref": "28",
+          "label": "28",
+          "source_grc_sha256": "fe1955cba4637f85670af9158a475ce6bb98f777f93873cf898e71ebca80099d",
+          "grc_characters": 4,
+          "modern_greek": "Αύγουστος.",
+          "requires_philological_review": true,
+          "grc": "ΑΥΓ."
+        },
+        {
+          "ref": "29",
+          "label": "29",
+          "source_grc_sha256": "25474d3514243442f7d2662dcb617046d7854f4ccf5b2268d1bb03e61bdde5c0",
+          "grc_characters": 73,
+          "modern_greek": "Προτίμησε περισσότερο τη δίαιτα με ψυχρά φαγητά· μόνο την κατανάλωση των λαχανικών να αποφεύγεις.",
+          "requires_philological_review": true,
+          "grc": "Τὴν τῶν ψυχρῶν δίαιταν ἀσπάζου πλέον. Μόνην ἐδωδὴν φεῦγε τὴν τῶν λαχάνων."
+        },
+        {
+          "ref": "30",
+          "label": "30",
+          "source_grc_sha256": "fc4e1de352af3ed7e09c107b1353d6411dcdc5e3b19254c945e9b8f7635b20a4",
+          "grc_characters": 35,
+          "modern_greek": "Γιατί και πάλι υπερισχύει η χλωρή χολή.",
+          "requires_philological_review": true,
+          "grc": "Χλωρὰ χολὴ γὰρ καὶ πάλιν κατισχύει."
+        }
+      ],
+      "excluded_refs": []
+    },
+    {
+      "work_id": "kfk-aa",
+      "bundle": "eulogikon-kfk-aa",
+      "title": "Ἀποσπάσματα Ἀδήλου Κωμῳδίας",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-kfk-aa-source.json",
+      "source_blob_sha": "0d87d05cad0bd62b4d5d22196bb9ce8260f1048d",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Διατηρούνται τα ασαφή λήμματα και οι παροιμίες. Τα refs 13–14 είναι σοβαρά φθαρμένα και δεν προωθούνται σε πλήρη μετάφραση.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "27",
+          "source_grc_sha256": "259dd396c3fff1f488e8cb52e1e830871a1a5e7f48df750b7c339e8e436cde74",
+          "grc_characters": 39,
+          "modern_greek": "Όποιος πίνει πάρα πολύ, θα ευφρανθεί πάρα πολύ.",
+          "requires_philological_review": true,
+          "grc": "ὁ πλεῖστα πίνων πλεῖστα κεὐφρανθήσεται."
+        },
+        {
+          "ref": "2",
+          "label": "28",
+          "source_grc_sha256": "92d4098ea4e5886dc32c7b8d54f4d7fbe50286fcfd45e7007a1c6771b3503494",
+          "grc_characters": 29,
+          "modern_greek": "Να έχει κατακλυστεί από σφοδρούς λόγους.",
+          "requires_philological_review": true,
+          "grc": "σφοδροῖς κατηντλῆσθαι λόγοις."
+        },
+        {
+          "ref": "3",
+          "label": "29",
+          "source_grc_sha256": "7ad5d533c99c7f7ebf1683978ff61fe811b8f0865a5647d80d671418ea947268",
+          "grc_characters": 45,
+          "modern_greek": "Αφού ποτίστηκα στην ψυχή, έχω γίνει πολύ πεινασμένος.",
+          "requires_philological_review": true,
+          "grc": "ἀρδευθεὶς τὴν ψυχὴν πάνυ πειναλέος γεγένημαι."
+        },
+        {
+          "ref": "4",
+          "label": "30",
+          "source_grc_sha256": "91ba213ce5f2b8ba4cf58aa0c1ea1a5bad65aea2b555dea43705963fd587e6fa",
+          "grc_characters": 24,
+          "modern_greek": "Ω πολυλογάδες των συμποσίων.",
+          "requires_philological_review": true,
+          "grc": "ὦ στωμυλῆθραι δαιταλεῖς."
+        },
+        {
+          "ref": "5",
+          "label": "31",
+          "source_grc_sha256": "82691d14f3acea99e9e1dcdc1973699bdd054a4b39bf0a4f7cb2476d4096d356",
+          "grc_characters": 45,
+          "modern_greek": "Εγώ όμως, που αγαπώ τους πλακούντες, δεν θα άφηνα να χαθεί […]",
+          "requires_philological_review": true,
+          "grc": "ἐγὼ δὲ φιλοπλάκουντος ὢν οὐκ ἂν περιεῖδον ..."
+        },
+        {
+          "ref": "6",
+          "label": "32",
+          "source_grc_sha256": "2ccf2bd8af734f7c1d67030519521a8b5af88d50d79956949e31d0908413c277",
+          "grc_characters": 12,
+          "modern_greek": "Να κατεργάζεται τη γλώσσα [όπως το δέρμα].",
+          "requires_philological_review": true,
+          "grc": "γλωττοδεψεῖν"
+        },
+        {
+          "ref": "7",
+          "label": "33",
+          "source_grc_sha256": "8fea7da482d4c79320cdfcf9170c234b59230ddb583758ebfa469aa37b933cce",
+          "grc_characters": 6,
+          "modern_greek": "Λάγνο.",
+          "requires_philological_review": true,
+          "grc": "μάχλον"
+        },
+        {
+          "ref": "8",
+          "label": "34",
+          "source_grc_sha256": "86c59d9edd2426075693857e36ad270302b2a600bb8d98861e03e4680e497dac",
+          "grc_characters": 22,
+          "modern_greek": "Κηπομάλλη, με κούρεμα σαν σκαφίδι.",
+          "requires_philological_review": true,
+          "grc": "κηποκόμαν σκαφιόκουρον"
+        },
+        {
+          "ref": "9",
+          "label": "35",
+          "source_grc_sha256": "612c70b944d521221f52a30f55298e1b2e0d9f3bfa97e4a6a48b21fc1f355769",
+          "grc_characters": 36,
+          "modern_greek": "Αργά ήρθες, αλλά πήγαινε στον Κολωνό.",
+          "requires_philological_review": true,
+          "grc": "ὄψ’ ἦλθες, ἀλλ’ ἐς τὸν Κολωνὸν ἵεσο."
+        },
+        {
+          "ref": "10",
+          "label": "36",
+          "source_grc_sha256": "127fd2f1d611bdd3f4a77e23892eb73744988b57080f847bbbb16c22a81f51e3",
+          "grc_characters": 14,
+          "modern_greek": "Σκιά είναι τα πράγματα των θνητών.",
+          "requires_philological_review": true,
+          "grc": "σκιὰ τὰ θνητῶν"
+        },
+        {
+          "ref": "11",
+          "label": "37",
+          "source_grc_sha256": "9432114549c3fd275d87687cacdd30b19784e1a1ff84afec80ba2bda86b94448",
+          "grc_characters": 8,
+          "modern_greek": "Αυτό που αυξάνει.",
+          "requires_philological_review": true,
+          "grc": "αὔξιμον."
+        },
+        {
+          "ref": "12",
+          "label": "38",
+          "source_grc_sha256": "233851fa9308ade90b221b3b2e7a6da2de2a49978abedf06775ae3a3567a8923",
+          "grc_characters": 43,
+          "modern_greek": "Όταν βασιλιάς στο σατυρικό δράμα ήταν ο Χοιρίλος.",
+          "requires_philological_review": true,
+          "grc": "ἡνίκα μὲν βασιλεὺς ἦν Χοιρίλος ἐν σατύροις."
+        },
+        {
+          "ref": "15",
+          "label": "41",
+          "source_grc_sha256": "64524850f8572dff3c3a0ee47e78be8185fd68fd61382e1b8f14b58375fda520",
+          "grc_characters": 33,
+          "modern_greek": "Όταν ο ένας χάσκει, ο άλλος χάσκει αμέσως μετά.",
+          "requires_philological_review": true,
+          "grc": "ἑνὸς χανόντος μετακέχηνεν ἅτερος."
+        },
+        {
+          "ref": "16",
+          "label": "42",
+          "source_grc_sha256": "df5500ce10be7f4ec155e910ed2fd42215fcda08f4d1780df84adddfa6c40011",
+          "grc_characters": 36,
+          "modern_greek": "Δεν πρέπει λοιπόν εμείς οι δύο να αγοράσουμε πριν φύγουμε;",
+          "requires_philological_review": true,
+          "grc": "οὐκοῦν ἀγοράσαι χρὴ νὼ πρὶν ἀπιέναι;"
+        },
+        {
+          "ref": "17",
+          "label": "43",
+          "source_grc_sha256": "fd26e35c242daaa92b229a14daaa344a71cdd1298053286cf195e15b3cde573d",
+          "grc_characters": 34,
+          "modern_greek": "Θέλεις να σου φέρω εγώ τη λεκάνη;",
+          "requires_philological_review": true,
+          "grc": "βούλει κομίσω σοι τὴν λεκάνην ἐγώ;"
+        },
+        {
+          "ref": "18",
+          "label": "44",
+          "source_grc_sha256": "ff8fe9f6bae251080cff955fcb6647ebaea1bdabc61fc4388d5e2c2123e5a078",
+          "grc_characters": 30,
+          "modern_greek": "Τους έχεις ξεπεράσει όλους στο δισκοβόλημα της κακίας.",
+          "requires_philological_review": true,
+          "grc": "ὑπερδεδίσκηκας πονηρίᾳ πάντας."
+        },
+        {
+          "ref": "19",
+          "label": "45",
+          "source_grc_sha256": "b24af3e2965db98226b1c28367b9eaa54129f1149b9dea8eff0f3fa80efee8cf",
+          "grc_characters": 16,
+          "modern_greek": "Θόρυβο της Πνύκας.",
+          "requires_philological_review": true,
+          "grc": "θόρυβον πυκνίτην"
+        },
+        {
+          "ref": "20",
+          "label": "46",
+          "source_grc_sha256": "a87f1427048a64ed4bfbda22f8a01ff51dd2dc7c7b9833915c5ca466a6c698e0",
+          "grc_characters": 18,
+          "modern_greek": "Χρειάζεσαι ευρυχωρία.",
+          "requires_philological_review": true,
+          "grc": "εὐρυχωρίας σε δεῖ."
+        },
+        {
+          "ref": "21",
+          "label": "47",
+          "source_grc_sha256": "8df2ec5e56896f7e4c071f5d168817bc258b54aff4a78df0d5700808558c95db",
+          "grc_characters": 38,
+          "modern_greek": "Με τον τρόπο της κατσίκας έσκαψα και βρήκα μαχαίρι για μένα [ασαφής σύνταξη].",
+          "requires_philological_review": true,
+          "grc": "αἰγὸς τρόπον μάχαιραν ἐσκάλευσά 〈μοι〉."
+        },
+        {
+          "ref": "22",
+          "label": "48",
+          "source_grc_sha256": "58c3bbbaf3084574ed85c03d3dacce236f164b0b48814b004ea9e243018c0b54",
+          "grc_characters": 18,
+          "modern_greek": "Αυτή με το ωραίο στεφάνι.",
+          "requires_philological_review": true,
+          "grc": "ἥδε καλλιστέφανος."
+        },
+        {
+          "ref": "23",
+          "label": "49",
+          "source_grc_sha256": "dcc4f244da712871f02d90e2ddba673473da5a5b3b8c70f0bed68d098fbd943e",
+          "grc_characters": 45,
+          "modern_greek": "Αν δεν φτάνει η λεοντή, πρόσθεσε την αλεπουδοπροβιά.",
+          "requires_philological_review": true,
+          "grc": "ἂν μὴ λεοντῆ 〈γ’〉 ἐξίκητ’, ἀλωπεκῆν πρόσαψον."
+        },
+        {
+          "ref": "24",
+          "label": "50",
+          "source_grc_sha256": "15d2a65a2feecfefd02ea83af7807134c53fec708b100ba7aeecfac6260365fc",
+          "grc_characters": 40,
+          "modern_greek": "Μου φαίνεται πως τα πράγματα πάνε αντίθετα στο ρεύμα των ποταμών.",
+          "requires_philological_review": true,
+          "grc": "ἄνω ποταμῶν τὰ πράγματ’ εἶναί μοι δοκεῖ."
+        },
+        {
+          "ref": "25",
+          "label": "51",
+          "source_grc_sha256": "b7c35061209d2ae852fce9a2105efd614494fc31abe8bd3caf5bb55adcf98ca1",
+          "grc_characters": 76,
+          "modern_greek": "Δεν έχει αποδειχθεί κανένας τόπος που να κάνει όλους τους ανθρώπους είτε κακούς είτε αγαθούς.",
+          "requires_philological_review": true,
+          "grc": "οὐκ ἔστιν οὐδεὶς ἀποδεδειγμένος τόπος, ὃς ἢ πονηροὺς πάντας ἢ χρηστοὺς ποεῖ."
+        },
+        {
+          "ref": "26",
+          "label": "52",
+          "source_grc_sha256": "48128c80684de1ab729e4e36dbf0749d6d8a67bc423bddccc5453cb1a777c16c",
+          "grc_characters": 85,
+          "modern_greek": "Ποτέ μη νομίζεις ότι έχεις φίλο όσο ευημερείς· αν όμως έχεις κάποιον όταν πέσεις, τότε να πιστεύεις πως έχεις φίλο.",
+          "requires_philological_review": true,
+          "grc": "μηδέποτε δόξῃς φίλον ἔχειν πράττων καλῶς· πεσὼν δ’ ἐὰν σχῇς, τότε νόμιζ’ ἔχειν φίλον."
+        },
+        {
+          "ref": "27",
+          "label": "53",
+          "source_grc_sha256": "7ff2e255bd0c43d9c78539675b862d62fa9798f9f2e229de1624a60ede6a8931",
+          "grc_characters": 35,
+          "modern_greek": "Με τις τρίχες βαμμένες από τη μούχλα των γηρατειών.",
+          "requires_philological_review": true,
+          "grc": "εὐρῶτι γήρως τὰς τρίχας βεβαμμένος."
+        }
+      ],
+      "excluded_refs": [
+        "13",
+        "14"
+      ]
+    },
+    {
+      "work_id": "tqa-ai",
+      "bundle": "eulogikon-tqa-ai",
+      "title": "Γραμματικὸν Ἀπόσπασμα",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-tqa-ai-source.json",
+      "source_blob_sha": "580a86065be1d4422866ed8e5712c2901f674a54",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Μεταφράζεται η αναγνώσιμη γραμματική πραγματεία με σημειωμένες lacunae και εκδοτικές αποκαταστάσεις. Ref 2 μόνο ασαφή ίχνη, εξαιρείται.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "cd8ea0b950834d13b69b342e7314aae93ac6d0c3e35263626b51c107e94793bc",
+          "grc_characters": 1020,
+          "modern_greek": "[…] [σε καθένα από τα υποκείμενα] απονέμοντας κοινή ή ιδιαίτερη ποιότητα. [Ρήμα είναι] μέρος του λόγου, ικανό να δηλώνει διαφορετικούς χρόνους με μετασχηματισμούς, με ενέργεια ή πάθος, όταν δέχεται [ψυχική;] διάθεση. Μετοχή είναι λέξη που λαμβάνεται αντί ρήματος, από όπου έλαβε και την ονομασία της από τη συμμετοχή, ικανή να δηλώνει χρόνους και διαθέσεις και όσα συνοδεύουν το όνομα. Άρθρο είναι μέρος του λόγου με πτώσεις, από το οποίο εξαρτώνται όλα τα πτωτικά και το οποίο συμφωνεί [με τα πτωτικά] κατά την πτώση και τον αριθμό […] . Αντωνυμία είναι λέξη που λαμβάνεται αντί ονόματος, δηλωτική ορισμένων προσώπων και αριθμών. Από τις αντωνυμίες άλλες είναι ασυνάρθρες και [άλλες συνάρθρες]· συνάρθρες, όπως ἐμός, ασυνάρθρες όπως ἐγώ. Υπάρχουν και αναφορικές και δεικτικές, αναφορικές όπως ἐκεῖνος, δεικτικές όπως οὗτος. [Πρόθεση είναι λέξη] που προτίθεται όλων [των μερών του λόγου κατά] σύνθεση ή παράθεση. […]",
+          "requires_philological_review": true,
+          "grc": "[ κα]θ’ ἕκαστον τῶ[ν ὑποκειμένων] [ ]καινὺν ἢ 〈ἰ〉 δίαν ποιότ[ητα ἀπονέμον.] [ῥῆμα ἐ]στὶ μέρος λόγου [ἐν ἰ]δίης μετασχηματισμ[οῖς διαφόρων] χρόνων ἐπιτεκτικὸν μετ’ ἐνεργείας ἢ πάθους, ὅτε δέχ[εται ψυχικὴν?] διάθεσιν. μετοχύ ἐστι λέξις ἀντὶ ῥήματος παραλαμβαν[ομέν]η, ἐξ οὗ καὶ τὴν μετάληψιν 〈ἐ〉ποιήσατ〈ο〉, ἐπιτικτικὴ χρόνω[ν] κ[αὶ] διαθέσεων ⟦ δηλο ⟧ {ι} καὶ τῶν παρε[πομ]ένων τῷ ὀνόματι. ἄρθρον ἐστὶ μέρος λόγου πτω[τικόν, ἐ]ξ οὗ ἀναρτᾶται πάντα τὰ πτωτικὰ καὶ ὅπερ ἁρμόζει [τοῖς πτωτικοῖς] κατὰ πτῶσιν καὶ κατὰ ἀρϊφθοὺς ἀμφι[ .. ]λους χ[ .. ]εις. ἀντωνυμία ἐστὶ λέξις ἀντ’ ὀνόματος παραλαμβανομένη προσώπων ὡρισμέν〈ων〉 παρατακτικὴ καὶ ἀριθμῶν. τῶν δὲ ἀντ[ω]νυμιῶν αἱ μέν εἰσιν 〈ἀ〉 σύναρθροι, // [αἱ δὲ σύν]αρθροι, σύνερθροι [μ]ὲν οἷον ἐμός, ἀσύν [αρθροι δὲ ο]ἷον ἐγώ· εἰ[σὶν δὲ ἀ]ναφορικαὶ 〈καὶ〉 τι[κτ]ικαί, ἀν[αφορικαὶ μὲν οἷον] ἐκεῖν[ος, δεικτικ]αὶ δὲ οἷον οὗτος. [πρόθεσίς ἐστι λ]έξις πρ[οτιθε]μ[έ]νη ἁπάν[τ]ων [τῶν τοῦ λόγου μερῶν κατὰ] σύν[θεσ]ιν ἢ παράθ[εσιν] [ ]ροκ . [ . ]α .. [ .. ]εντοις [ ]σσυνταις [ ]μηρο ."
+        }
+      ],
+      "excluded_refs": [
+        "2"
+      ]
+    },
+    {
+      "work_id": "tqa-al",
+      "bundle": "eulogikon-tqa-al",
+      "title": "Γραμματικὸν Ἀπόσπασμα",
+      "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-tqa-al-source.json",
+      "source_blob_sha": "b5c2bec53870c1e4c1d7f33636252c7a80dc9f2f",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "editorial_note": "Διατηρούνται οι αρχαίοι γραμματικοί τύποι και οι αβέβαιες αποκαταστάσεις του παπύρου. Απαιτείται έλεγχος ειδικού γραμματικού/παπυρολόγου.",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "[28]",
+          "source_grc_sha256": "015a05e68436ff507d55580da53a9a015b0760e869db9d8efbca69a061fa3c6f",
+          "grc_characters": 1310,
+          "modern_greek": "[…] Αναδιπλασιάζονται όταν αρχίζουν από ένα απλό σύμφωνο και παίρνουν αύξηση [αν αρχίζουν από διπλό, όπως ἐζεύγνυν], με εξαίρεση [τα τέθεικα και δέδωκα]. Γιατί λοιπόν συμβαίνει αυτό; Το τίθημι σχηματίζει τέθεικα, όχι τετίθεικα, ούτε το δίδωμι σχηματίζει δεδίδωκα. Μερικοί όμως λένε ότι αυτά συμβαίνουν [λόγω αναδιπλασιασμού], όπως ο [Δωσίθεος;]. Αν αυτό ήταν αληθινό, το ἵστημι θα σχημάτιζε [ἵστηκα], ή το ἵπταμαι [ἵπταμαι]. Όμως καθόλου: σχηματίζονται ἔπταμαι και ἕστηκα. […] Θα εκθέσω: όσα αρχίζουν από ένα [από τα απλά σύμφωνα] αναδιπλασιάζονται, παίρνοντας είτε το ίδιο σύμφωνο στον διπλασιασμό είτε το αντίστοιχο ψιλό αντί του δασέος. [Ακολουθεί πάντοτε] το ε, όπως πεποίηκα, νενόηκα, δεδαπάνηκα, κεκάληκα, αλλά τεθήλακα, πεφίληκα, κεχειροτόνηκα. Γιατί τα θ, φ, χ πρέπει να μεταβάλλονται για την ευφωνία, όπως στην ιωνική λέξη […] .",
+          "requires_philological_review": true,
+          "grc": "[Break in Text (point at which text breaks off for an unknown length)] [ ] ...... [ ] .... εφη [ ἀναδιπλασιαζόμενα μὲν ἐὰν ἄρ][χωνται ἀπὸ ἑνὸς ἁπλοῦ συμφ]ώνου, αὐξόμενα δ’ [ἐὰν ἀπὸ διπλοῦ, ὡς ἐζε]ύγνυν, ὑπεσταλμένου [τοῦ τέθεικα καὶ δέ]δωκα. διὰ τί οὖν τοῦτο; τί > [θημι τέθεικα π]οιεῖ, οὐκέτι· τετίθεικα· οὐ > [δὲ δίδωμι ποιεῖ δε]δίδωκα· ἀλλά τινές φασιν [διὰ τὸν ἀναδιπλ]ασιασμὸν γενέσθαι τὰ τοι[αῦτα, ὥσπερ ὁ Δως?]ίθ(εο)ς· εἰ τοῦτο ἦν ἀληθές, [ἵστηκα γ’ ἐποίει ἂν] τὸ ἴστημι· ἢ τὸ ἴπταμαι [Partial Letter] [ἵπταμαι. οὐδαμῇ δέ.] ἔπταμαι γὰρ καὶ ἕστηκα· [Partial Letter] [ ±13 ] ..... δας . ν τὸ ϊ κατὰ τοῦ[τον τὸν κανόνα ±22 ] [Break in Text (point at which text breaks off for an unknown length)] [Break in Text (point at which text breaks off for an unknown length)] ...... [ ] θενατι . [ ] .. ϋ[ ... ] ...... [ ἐκ]θήσω· τὰ ἀπὸ ἑνὸς [τῶν ἁπλῶν συμφώνων ἀρχό]μενα ἀναδιπλασ[ιάζεται, ἤτοι τοῦτο τὸ σύμ]φωνον λαμβάνοντα [αὐτὸ εἰς τὸν διπλασιασ]μὸν ἢ ἀντίστοιχον τ[οῦ δασέος τὸ ψιλὸν σύμ]φωνον. παρακολουθεῖ [δ’ ἀεὶ τὸ ε, ὡς πεποίη]κα · νενόηκα · δεδαπάνηκ[α · κεκάληκα · ἀλλὰ τε]θήλακα · πεφίληκα · κεχει[ροτόνηκα . μεταλ]λαχθῆνα[ι γὰρ δεῖ τὰ θφχ δι’ εὐφωνίαν ὡς ἐν ἰω]νικῇ λέξει δυ[ ±21 ] νεται καὶ ενε[ ±8 ]υ[ ±13 ] .... [ ] .. [ ] [Break in Text (point at which text breaks off for an unknown length)] [28]"
+        }
+      ],
+      "excluded_refs": []
+    }
+  ]
+}
