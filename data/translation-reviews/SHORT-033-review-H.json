@@ -1,0 +1,743 @@
+{
+  "pass": "SHORT-033-REVIEW-H",
+  "language": "el",
+  "status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+  "note": "Earlier cohort; direct internal comparison; parallel witnesses preserved.",
+  "works": [
+    {
+      "work_id": "fly-aa",
+      "bundle": "eulogikon-fly-aa",
+      "title": "Ἀποσπάσματα περὶ Θεῶν καὶ Βροτῶν",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-fly-aa-source.json",
+      "source_blob_sha": "d56be4d398fb20277e3a00c70c1c4b803a1453d8",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "πέλανον καλοῦμεν ἡμεῖς οἱ θεοί, ἃ καλεῖτε",
+          "source_grc_sha256": "b012f5e7b16e6e67dd5d01e4f5122a065cdfc0f6aaa80dee7022e00877f6024d",
+          "modern_greek": "Πέλανο ονομάζουμε εμείς οι θεοί όσα εσείς αποκαλείτε",
+          "editorial_note": "Παράλληλη καταχώριση fly-ab· πέλανος: προσφορά από αλεύρι ή πολτό. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "σεμνῶς ἄλφιθ’ ὑμεῖς οἱ βροτοί.",
+          "source_grc_sha256": "63d2dbe2df3ee1676685d7a0069429806bd2badbb64f2873c0188e6773fe07e7",
+          "modern_greek": "με επισημότητα κριθάλευρο, εσείς οι θνητοί.",
+          "editorial_note": "Διατηρείται η κωμική αντιδιαστολή. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2",
+          "grc": "Μέλητον τὸν ἀπὸ Ληναίου νεκρόν",
+          "source_grc_sha256": "3d82b4b7840e887a15e5da6c7355f60ecf6bdebc144fc8763149b71c77234368",
+          "modern_greek": "Τον νεκρό Μέλητο από το Λήναιο.",
+          "editorial_note": "Απομονωμένη αιτιατική· η ακριβής ταυτότητα δεν συμπληρώνεται. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3",
+          "grc": "ὦ βατίδες, ὦ γλαύκων κάρα",
+          "source_grc_sha256": "c8285877ed26de402f8d19fe6c5c9b0619fbbaea4ab38bf0d40132388116668f",
+          "modern_greek": "Ω σαλάχια, ω κεφάλια γλαύκων [ψαριών].",
+          "editorial_note": "Πιθανή ονομασία ψαριών· παράλληλο fly-ab. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4.1",
+          "grc": "κεραμικὴν γαῖαν",
+          "source_grc_sha256": "287b0217cfbe9c6162562df6c41e768ba6d4b588e7db2c651ca09f41bddd5937",
+          "modern_greek": "Τη γη του Κεραμεικού",
+          "editorial_note": "Συνέχεια στην επόμενη ενότητα. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 4.2",
+          "grc": "στρέφων",
+          "source_grc_sha256": "38776acc09d19ae3a6da97a801e81eb329e7d33ed12a2dbec347b355010df4ce",
+          "modern_greek": "αναμοχλεύοντας.",
+          "editorial_note": "στρέφων: περιστρέφοντας, γυρίζοντας. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "ναύκληρος",
+          "source_grc_sha256": "48af25bb7bf84dce348079e3e13d591c40445a928ad725a5341a787d5fd094e4",
+          "modern_greek": "Πλοιοκτήτης ή κυβερνήτης εμπορικού πλοίου.",
+          "editorial_note": "ναύκληρος: ο υπεύθυνος ή ιδιοκτήτης εμπορικού πλοίου. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 7",
+          "grc": "πολιτοκοπεῖν καὶ πολιτοκοπία",
+          "source_grc_sha256": "2585d3fbbcd43ff8306a815906b3eea7d77684d25e589ee8757dc9ca68aeb6dd",
+          "modern_greek": "Να κατασκευάζει κανείς πολίτες· κατασκευή πολιτών [κωμική έκφραση].",
+          "editorial_note": "πολιτοκοπεῖν, πολιτοκοπία: κωμικοί όροι, ενδεχομένως για καταχρηστική πολιτογράφηση. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 8",
+          "grc": "τί οὖν γενόμενος εἰς ὀπὴν ἐνδύσομαι; ζητητέον· φέρ’ εἰ γενοίμην μυγαλῆ. ἀλλ’ Ἡγέλοχος οὗτός με μηνύσειεν ἂν ὁ τραγικὸς ἀνακράγοι τ’ ἂν εἰς ἐχθροὺς μέγα[ln_5]‘ἐκ κυμάτων γὰρ αὖθις αὖ γαλῆν ὁρῶ.‘",
+          "source_grc_sha256": "0d059ed7f13fbbfb90184f5db7a25ba5a382d865613edb9eadf6b2922b104028",
+          "modern_greek": "Τι λοιπόν να γίνω για να χωθώ σε μια τρύπα; Πρέπει να το σκεφτώ. Για να δω, αν γινόμουν μυγαλή. Μα αυτός ο τραγικός ηθοποιός Ηγέλοχος θα με πρόδιδε και θα φώναζε δυνατά στους εχθρούς: «Γιατί πάλι μέσα από τα κύματα βλέπω νυφίτσα» [παρωδία του Ορέστη: γαλῆν αντί γαλήν].",
+          "editorial_note": "Η μυγαλῆ (μυγαλή) διακρίνεται από το γαλῆν (νυφίτσα)· διατηρείται η παρωδία της τραγικής εκφοράς γαλήν/γαλῆν. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 10.1",
+          "grc": "φθείρεσθ’ ἐπίτριπτοι",
+          "source_grc_sha256": "b949ffc50a466844119120ff5d7590eba92d96adb689f17b07fa878dcba65299",
+          "modern_greek": "Χαθείτε, καταραμένοι",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 10.2",
+          "grc": "ψωμοκόλακες.",
+          "source_grc_sha256": "67b2ca47caa0728c8acf17cb39c1ee9eaafaf64bc801a908b9620bbf8ed6b70c",
+          "modern_greek": "κόλακες για ένα κομμάτι ψωμί.",
+          "editorial_note": "ψωμοκόλακες: κωμικό σύνθετο. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 11",
+          "grc": "κεκτημένον",
+          "source_grc_sha256": "6f45788758d33d082520f308f15fca37ce3d807ea87e79a3f8f123335c3dbdd7",
+          "modern_greek": "Αυτόν που έχει αποκτήσει [κάτι].",
+          "editorial_note": "Απομονωμένη μετοχή· το αντικείμενο δεν σώζεται. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "daw-aj",
+      "bundle": "eulogikon-daw-aj",
+      "title": "Ἀποσπάσματα περὶ Ἀναξαγόρου καὶ Κοινωνίας",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-daw-aj-source.json",
+      "source_blob_sha": "6a7177855f7d75a02110fd11290a68aae81e06f7",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 344b",
+          "grc": "ὄκλασμα",
+          "source_grc_sha256": "23fcce20824c539ed36511cff3762eebccff258ba6a4aff47b33bb9d76ed004c",
+          "modern_greek": "Βαθύ κάθισμα ή λύγισμα των γονάτων.",
+          "editorial_note": "ὄκλασμα: στάση οκλαδόν ή βαθύ λύγισμα, πιθανώς χορευτική κίνηση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 644b.1",
+          "grc": "ὅταν φίλοι",
+          "source_grc_sha256": "873058e9976168794b3aaf1b9be183fa1ebf61a45ac45c5aea14409dd41714e0",
+          "modern_greek": "Όταν οι φίλοι",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 644b.2",
+          "grc": "παρῆσαν ἐπὶ τὴν ἐκφοράν",
+          "source_grc_sha256": "9f03ae84ab820146aad0f27b10b012a22762b73ff77334b6f63b0f15cb749137",
+          "modern_greek": "ήταν παρόντες στην εκφορά του νεκρού.",
+          "editorial_note": "ἐκφορά: μεταφορά του νεκρού προς ταφή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 645b",
+          "grc": "εἷς ἐστι δοῦλος οἰκίας ὁ δεσπότης.",
+          "source_grc_sha256": "1e065563362cdb7de3b07a3ef4b1689e27471d8cef47d1e6531812ca8ef06248",
+          "modern_greek": "Ένας είναι ο δούλος του σπιτιού, ο αφέντης.",
+          "editorial_note": "Διατηρείται το παράδοξο γνωμικό. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 676b.1",
+          "grc": "ὁ δ’ Ἀναξαγόρου",
+          "source_grc_sha256": "9a90a6199ede8ee1ecab80061031690082c64bbf69f6b57aa445dc556ab2727b",
+          "modern_greek": "Κι αυτός του Αναξαγόρα",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 676b.2",
+          "grc": "τρόφιμος",
+          "source_grc_sha256": "eea230006796dfbfdd4e7232047e8ae6386343b5ca56e6c071cc5e363b4eed1d",
+          "modern_greek": "ο μαθητής,",
+          "editorial_note": "τρόφιμος: μαθητής, προστατευόμενος· δεν διπλασιάζεται στην απόδοση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 676b.3",
+          "grc": "χαιοῦ στρυφνὸς μὲν ἔμοιγε",
+          "source_grc_sha256": "fe13bbbc38261bc79fc61b17fcd0fe5106a95e16dfed4501eb329c5c8c2348fe",
+          "modern_greek": "[χαιοῦ: αβέβαιη γραφή], δυσάρεστος για μένα",
+          "editorial_note": "Η μορφή χαιοῦ απαιτεί έλεγχο· δεν συμπληρώνεται εικαστικά. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 676b.4",
+          "grc": "προσειπεῖν καὶ μισόγελως καὶ τωθάζειν οὐδὲ παρ’ οἶνον μεμαθηκώς, ἀλλ’ ὅ τι γράψαι, τοῦτ’ ἂν μέλιτος καὶ Σειρήνων ἐτετεύχει.",
+          "source_grc_sha256": "cac88e6fb4c6a2ee67115bba0a8a7b5b71f8cf26765b52402ae73a5ab651d5d4",
+          "modern_greek": "στη συνομιλία, μισούσε το γέλιο και δεν είχε μάθει ούτε στο κρασί να αστειεύεται· ό,τι όμως έγραφε, ήταν καμωμένο από μέλι και Σειρήνες.",
+          "editorial_note": "τωθάζειν: περιπαίζω, αστειεύομαι. Η μεταφορά δηλώνει τη γοητεία της γραφής. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 692b.1",
+          "grc": "διὰ τῆς",
+          "source_grc_sha256": "dfe3183650365cd180974fd903edfb254b41701def4f235721d9fd2d2496b247",
+          "modern_greek": "Μέσα από την",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 692b.2",
+          "grc": "τρήμης",
+          "source_grc_sha256": "161cd4e0ee27189bfb49a08a0120d8cb7020cfcd003761a60b4ba87299a4f34d",
+          "modern_greek": "τρύπα",
+          "editorial_note": "τρήμη: οπή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 692b.3",
+          "grc": "παρακύπτων",
+          "source_grc_sha256": "d9c7b862d28425bccc34562669dba661ca977a72ea39a1787cb99dea049997bd",
+          "modern_greek": "σκύβοντας για να κοιτάξει.",
+          "editorial_note": "παρακύπτω: προβάλλω το κεφάλι και κοιτάζω. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 739b",
+          "grc": "ἀκάτια",
+          "source_grc_sha256": "42bf36b7eb489810e392c88ed976e0135b824e4fd7afadd69cd502e286f6c913",
+          "modern_greek": "Μικρά πλοιάρια.",
+          "editorial_note": "ἀκάτια: υποκοριστικό του ἄκατος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 899b",
+          "grc": "ἀγὼν γὰρ οὐ μέλλοντος ἀθλητοῦ μένει ἀλκήν.",
+          "source_grc_sha256": "e7c451a0b052d384bf68e1c304959dd6edbd0823fc2bb97ef1eede4b34abf395",
+          "modern_greek": "Γιατί ο αγώνας δεν περιμένει τη δύναμη του αθλητή που χρονοτριβεί.",
+          "editorial_note": "μέλλων: αυτός που καθυστερεί· διατηρείται η γνωμική μορφή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 900b",
+          "grc": "κατ’ οἶκον ἐστρωφᾶτο μισητὸς βάβαξ.",
+          "source_grc_sha256": "8e350c5779779aa403f8d0f11dd311e805ec00847160c0adaee01ccca716726a",
+          "modern_greek": "Περιφερόταν μέσα στο σπίτι ένας μισητός φλύαρος.",
+          "editorial_note": "βάβαξ: φλύαρος ή πολυλογάς, πιθανή ερμηνεία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 901b.1",
+          "grc": "ἄγροικός εἰμι· τὴν",
+          "source_grc_sha256": "18cf0f28d15d85c75134c4a584fcd1261ccce6b5a65ab13d0a27090452996656",
+          "modern_greek": "Είμαι χωριάτης· τη",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "16",
+          "label": "book 901b.2",
+          "grc": "σκάφην",
+          "source_grc_sha256": "cadda1a84d494facdc90364258975acf2f00125dac98f0a8639607052ee4add4",
+          "modern_greek": "σκάφη",
+          "editorial_note": "σκάφη: σκαφίδι ή λεκάνη. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "17",
+          "label": "book 901b.3",
+          "grc": "σκάφην λέγω.",
+          "source_grc_sha256": "cde1e7bcb40930dae06214c59a9271dfa44b4a231d1260d013b64f408d240ed5",
+          "modern_greek": "σκάφη τη λέω.",
+          "editorial_note": "Παροιμιακή έκφραση για τον ευθύ λόγο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "18",
+          "label": "book 902b.1",
+          "grc": "σὺ δ’ ἐκ",
+          "source_grc_sha256": "89b90671b2edebbf0f131f2bc6f2fc4b15f3bd2e0190a03fb9900220c40954e9",
+          "modern_greek": "Εσύ όμως από",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "19",
+          "label": "book 902b.2",
+          "grc": "ποίου",
+          "source_grc_sha256": "7900b7a15bb6854ad4211ee83005032149ea339362377d67e00910ad0dc5d376",
+          "modern_greek": "ποιο",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "20",
+          "label": "book 902b.3",
+          "grc": "τελεῖς",
+          "source_grc_sha256": "74c4a5c93e8fdcbd1ebe7c0e029d98afdc798e9655aaf24f77c4dfd14590d0bd",
+          "modern_greek": "ανήκεις [δυσχερής σύνταξη]",
+          "editorial_note": "τελεῖν ἐκ: ανήκω σε ομάδα ή κατηγορία· η συντακτική σχέση είναι δυσχερής. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "21",
+          "label": "book 902b.4",
+          "grc": "τοῦ δαπέδου;",
+          "source_grc_sha256": "76238ba4640c1b30324bd56840376331287e92d2550e3714afa5b061ce6dd7b7",
+          "modern_greek": "δάπεδο;",
+          "editorial_note": "Πιθανή κωμική έκφραση περί καταγωγής· απαιτείται έλεγχος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "hrq-ab",
+      "bundle": "eulogikon-hrq-ab",
+      "title": "Ἀποσπάσματα περὶ Τροφῆς καὶ Ποτοῦ",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-hrq-ab-source.json",
+      "source_blob_sha": "2aaccefae079ece1585ede28961e2dd5957db31a",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "Οἵων δ’ ἐπιθυμεῖ βρωμάτων, ὡς μουσικῶν. ἤνυστρα, μήτρας, χόλικας.",
+          "source_grc_sha256": "c06d06f1a8ad005d9bc653c9be557318a4cd771f764e37fb66dbce969ab501a3",
+          "modern_greek": "Και τι φαγητά λαχταρά, σαν να ήταν μουσικά πράγματα: στομάχια μηρυκαστικών, μήτρες, έντερα.",
+          "editorial_note": "ἤνυστρον: μέρος του στομάχου μηρυκαστικού· παράλληλο hrq-aa. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.1",
+          "grc": "Τὴν",
+          "source_grc_sha256": "256c4da28e6b851db257d1b9f8b9658081adc852a1e2628ae93d847da42f6090",
+          "modern_greek": "Τη",
+          "editorial_note": "Άρθρο του επομένου ουσιαστικού. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.2",
+          "grc": "στοὰν διεξέπαιεν Ἀμφικλῆς μήτρας δύο κρεμαμένας δείξας, ἐκεῖνον πέμπε, φάς, ἐὰν ἴδῃς.",
+          "source_grc_sha256": "2d59352cb0a5c58787a3433f0fd50dbe23edb27e83f19e7c0d9a0ff5fa6ca739",
+          "modern_greek": "στοά διέσχιζε ο Αμφικλής δείχνοντας δυο κρεμασμένες μήτρες· «εκείνον στείλε», λες, «αν τον δεις».",
+          "editorial_note": "Το διεξέπαιεν είναι δυσχερές· απαιτείται έλεγχος της σύνταξης. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1.1",
+          "grc": "[spk_β]Μὴ κατακούσειεν δέ μου ὁ Κωρυκαῖος. Β. ἀλλὰ μὴν κατακήκοα κατακολουθῶν ἔνδοθέν",
+          "source_grc_sha256": "4dfdf91a4d9d9b22834761c6cba8508bd6a6642067ad76304a3160965725c953",
+          "modern_greek": "(Α;) Μακάρι να μη με κρυφακούσει ο Κωρυκαίος. Β: Μα σε έχω κιόλας ακούσει, ακολουθώντας από μέσα",
+          "editorial_note": "Παράλληλη καταχώριση, με διαφορετική θέση του σου. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.2",
+          "grc": "σου.",
+          "source_grc_sha256": "d4027a55fe23cf7a95f2a051eb94f67c34e6e89b3984ebbdd3fbf98c65709529",
+          "modern_greek": "εσένα.",
+          "editorial_note": "Η αντωνυμία έχει ήδη αποδοθεί ως «σε» για φυσική σύνταξη· διατηρείται εδώ ως αντιστοίχιση του αρχαίου λήμματος. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 1.1",
+          "grc": "[spk_β]Τῆς θηρικλείας τῆς μεγάλης",
+          "source_grc_sha256": "7f15a3e3f73172931aa238df49c0081453ba62aa249af42fce19d7ad9d465a4e",
+          "modern_greek": "(Α;) Τη μεγάλη θηρίκλειο κούπα",
+          "editorial_note": "Θηρίκλειος: είδος αγγείου πόσης. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 1.2",
+          "grc": "χρεία ’στί μοι. Β. εὖ οἶδα. Α. καὶ τῶν ῥοδιακῶν· ἥδιστα γάρ ἐκ τῶν",
+          "source_grc_sha256": "a59f3770165f6de9d5343cdc819c7ec895e3af4eba7b3c768a5d2fc1e1d5e33b",
+          "modern_greek": "χρειάζομαι. Β: Το ξέρω καλά. Α: Και τα ροδιακά· γιατί με τη μεγαλύτερη ευχαρίστηση από",
+          "editorial_note": "Η κατανομή των ομιλητών διατηρείται. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 1.3",
+          "grc": "τοιούτων ἐκχέας",
+          "source_grc_sha256": "0b5211418d2c1d5af4055cb8de83eda39f98c314068f6868f66005028271f194",
+          "modern_greek": "τέτοια, αφού χύσω [αβέβαιη σύνδεση],",
+          "editorial_note": "Πιθανή διαφορετική ανάγνωση του αἴσχεα στο παράλληλο· δεν αποσιωπάται. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 1.4",
+          "grc": "ποτηρίων εἴωθα πίνειν.",
+          "source_grc_sha256": "da8469472e40f3f3877c9a1461ffdaa1232d58941c00a53bc7005cd2917e88ad",
+          "modern_greek": "ποτήρια συνηθίζω να πίνω.",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 2.1",
+          "grc": "Παρ’ Ὀλυμπίχου δὲ θηρικλείους ἔλαβεν ἕξ, εἶτα",
+          "source_grc_sha256": "40244afcdc14baba52c3327641a67990e6e271216d01dcc23b58e7e836de125f",
+          "modern_greek": "Από τον Ολύμπιχο πήρε έξι θηρίκλεια αγγεία, έπειτα",
+          "editorial_note": "Η γραφή ἕξ, εἶτα διαφέρει ουσιωδώς από το ἐξιτάτους του παράλληλου. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 2.2",
+          "grc": "τοὺς δύο",
+          "source_grc_sha256": "e9ed42c021a5922ffb8a25084e97e371456df6ea755edc3b55795dcfa9f796eb",
+          "modern_greek": "τους δύο",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 2.3",
+          "grc": "ψυκτῆρας.",
+          "source_grc_sha256": "1e42ee5f93cebd96a6667b216862fe3998be86651ec7039d644cb1588c807c2d",
+          "modern_greek": "ψυκτήρες.",
+          "editorial_note": "Αγγεία ψύξης του οίνου. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "skw-at",
+      "bundle": "eulogikon-skw-at",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-skw-at-source.json",
+      "source_blob_sha": "efd75018941ced0d698163aa82352fae8b8a8c9d",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "grc": "[Break in Text (point at which text breaks off for an unknown length)] [ ]λα[ .... ] [ ]αυτῳ ου[ ... ] [ ] . σας ἀλλο[ .. ] [ ]ἡμέραν [ .. ] [ ]ως τότε ε[ .. ] [ ]ονιως . [] [ ..... ]απ[ . ] . [ἐ]μαυτοῦ [ .. ] [ .. ] τὸ ξίφος. διένευεν [δὲ] κα[ὶ] τὸ εἴδωλον ὠθεῖν κα[ὶ] προτρέποντι ἐῴκει. φα[ι] δρὸς οὖν καὶ γεγηθώς, ὥσπερ πολέμιον κτείνων, ἐμαυτὸν ἀποσφάττω. ἐπεὶ δὲ ἔπεσον καὶ ἀπέ θανον, γνωρίζω τὸ εἴδωλον, Σευῆρις ἦν καὶ παρα [ ] . [] [Break in Text (point at which text breaks off for an unknown length)]",
+          "source_grc_sha256": "1fcdcb64464a4e27ffcc0640b28776c946a17664f56961a3fc3f6f647f0364d8",
+          "modern_greek": "[…] ημέρα […] τότε […] τον εαυτό μου […] το ξίφος. Και το είδωλο έγνεφε να σπρώξω και έμοιαζε να με παρακινεί. Έτσι, χαρούμενος και γεμάτος αγαλλίαση, σαν να σκότωνα εχθρό, σκότωσα τον εαυτό μου. Όταν έπεσα και πέθανα, αναγνωρίζω το είδωλο: ήταν ο Σευήρης […]",
+          "editorial_note": "Αφήγηση σε πρώτο πρόσωπο με ονειρικό ή φανταστικό χαρακτήρα, όπως προκύπτει από το είδωλο και τη μεταθανάτια αναγνώριση· η αρχή και το τέλος παραμένουν φθαρμένα. Δεν αποτελεί προτροπή ή πρακτική οδηγία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "eew-ab",
+      "bundle": "eulogikon-eew-ab",
+      "title": "Ἀποσπάσματα περὶ Θηραμένους καὶ Τυραννίδος",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-eew-ab-source.json",
+      "source_blob_sha": "fff0520f1de126b34b748d060a49bde8918e23fb",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Τριῶν κακῶν γοῦν ἦν ἑλέσθ’ αὐτῷ τι πᾶς’ ἀνάγκη, ἢ ξύλον ἐφέλκειν, ἢ πιεῖν κώνειον, ἢ προδόντα τὴν ναῦν ὅπως τάχιστα τῶν κακῶν ἀπαλλαγῆναι. ταῦτ’ ἔστι",
+          "source_grc_sha256": "920dc12a78c4822ea9801ad2e643b66f6d4bfa28c576fdd7fcef4ff17d362f8c",
+          "modern_greek": "Από τρία κακά λοιπόν ήταν απόλυτη ανάγκη να διαλέξει ένα: ή να σέρνει ξύλο, ή να πιει κώνειο, ή προδίδοντας το πλοίο να απαλλαγεί όσο γίνεται γρηγορότερα από τα κακά. Αυτά είναι",
+          "editorial_note": "Διατηρείται η τριμερής αρχαία αναφορά σε καταναγκασμό· δεν ανακατασκευάζεται το ιστορικό επεισόδιο. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τρία Θηραμένους, ἅ σοι",
+          "source_grc_sha256": "3ec63667d5535262eb6f897dc88301a8a8b0d6de74946e11672d30f5b67fdea2",
+          "modern_greek": "τα τρία του Θηραμένη, από τα οποία",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "φυλακτέ’ ἐστί.",
+          "source_grc_sha256": "d79f985199ab94e8aed96e5d6e2183cdecae00b46a83fbae44193672353a2f83",
+          "modern_greek": "πρέπει να φυλάγεσαι.",
+          "editorial_note": "Ρηματικό επίθετο φυλακτέα. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 1",
+          "grc": "Οὗπερ αἱ χύτραι κρέμανται καὶ τὸ φρύγετρον.",
+          "source_grc_sha256": "179c6c5e2e9b715aa9ed1e343c55283ff02b1a8e236dad2b72fdc6c206c80384",
+          "modern_greek": "Εκεί όπου κρέμονται οι χύτρες και το σκεύος του ψησίματος.",
+          "editorial_note": "φρύγετρον: σκεύος καβουρδίσματος ή ψησίματος. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1.1",
+          "grc": "Ἱερὸν γὰρ ὂν",
+          "source_grc_sha256": "d8caa898a0c71cc050d130d5d6c3c233bbbcc40f88356ff4ee87bb61ec3e1313",
+          "modern_greek": "Γιατί έτυχε, όντας ιερό [ή: ιερός],",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 1.2",
+          "grc": "τετύχηκας Ἐπακρίου Διός.",
+          "source_grc_sha256": "b5188b7bfc3b2136939e6c5c843ae9e43a20c75466f6f6b18f0d08ddb008f567",
+          "modern_greek": "να ανήκεις στον Επάκριο Δία.",
+          "editorial_note": "Επάκριος: λατρευτικό προσωνύμιο συνδεόμενο με ύψωμα. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 2.1",
+          "grc": "Ὑψιπέταλοί τε κράμβαι",
+          "source_grc_sha256": "c4c28d2470ae3e5c01ec039144a188bda45851b9ec1613a01cefef726540835d",
+          "modern_greek": "Και λάχανα με ψηλά φύλλα",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 2.2",
+          "grc": "συχναί.",
+          "source_grc_sha256": "b49d9b5d87ad08ca3d33c4f11bbe2825e52eb1035d983e46f7eb7650f054e16d",
+          "modern_greek": "πολλά.",
+          "editorial_note": "συχναί: πολλές. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 3.1",
+          "grc": "Ὥσπερ",
+          "source_grc_sha256": "810eada75fff2d7f8c0a01c2fbff8c077bd4ab9c60531fcef0388999815800da",
+          "modern_greek": "Όπως",
+          "editorial_note": "Απομονωμένος σύνδεσμος. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 3.2",
+          "grc": "Χαλκιδικὴ τέτοκεν ἡμῖν ἡ γυνή.",
+          "source_grc_sha256": "481e28e56288849efeaa8fc90c4a1978862673b4c73a05892ca2af0f3ad6a35f",
+          "modern_greek": "η γυναίκα μάς γέννησε Χαλκιδική [αβέβαιη αναφορά].",
+          "editorial_note": "Αβέβαιη αναφορά του Χαλκιδική, χωρίς συμπλήρωση εννοούμενου ουσιαστικού. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 1.1",
+          "grc": "Ὁ μαινόμενος ἐκεινοσὶ Διονύσιος",
+          "source_grc_sha256": "2d08f573605f3e599ab5010654f13ba75ecf4d2669473b501e4d18beb90494b0",
+          "modern_greek": "Αυτός εκεί ο μανιασμένος Διονύσιος",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 1.2",
+          "grc": "χρυσοῦν ἔχων",
+          "source_grc_sha256": "4ac063bb1670a8c8a8d51d9ba2a9d4bfc393986b435ed3cdc6dd2ed7e0d79aac",
+          "modern_greek": "έχοντας χρυσό",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 1.3",
+          "grc": "χλίδωνα καὶ τρυφήματα ἐν τῷ μύρῳ παρ’ Ἀθηναίων μακαρίζεται.",
+          "source_grc_sha256": "9f29f64103eb375712e5dc0e366632a25d2eaba3da1f4db05136a3517dd1341b",
+          "modern_greek": "βραχιόλι και πολυτελή στολίδια, μέσα στο μύρο, μακαρίζεται από τους Αθηναίους.",
+          "editorial_note": "χλίδων: κόσμημα καρπού· η κωμική σύνταξη του ἐν τῷ μύρῳ χρειάζεται έλεγχο. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 2",
+          "grc": "Ἀλλ’ οὐ πρᾳότερα τὰ φθέγματα οὐδὲ γλυκίονα.",
+          "source_grc_sha256": "f6342c7c768ff1a96f1942468e0017754641e7df10566d280808b4ed6d589d5f",
+          "modern_greek": "Αλλά οι φωνές δεν είναι ούτε πιο ήπιες ούτε πιο γλυκές.",
+          "editorial_note": "φθέγματα: φωνές ή εκφράσεις. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dam-ab",
+      "bundle": "eulogikon-dam-ab",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-dam-ab-source.json",
+      "source_blob_sha": "bd423d26d2fc0c50f63a264a9bba5fb86650774a",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "Ὑδρία",
+          "source_grc_sha256": "7f55f6c79f9ec31ade1eb8ae3e15481fd5f19d6a80f01fae2a7cb4dd9fa4eea3",
+          "modern_greek": "Υδρία",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τις ἢ χαλκοῦς",
+          "source_grc_sha256": "40044efdee653cdf0b72316a70ae9f4ce71ba3be1333915e25b5481960f9c1f7",
+          "modern_greek": "κάποια ή χάλκινη",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "ποδανιπτὴρ ἢ λέβης.",
+          "source_grc_sha256": "19ca09c204fe1fb52e61691ede225532f0190f3e70c0ef1b5c7dd3c18caa44c9",
+          "modern_greek": "λεκάνη για τα πόδια ή λέβητας.",
+          "editorial_note": "ποδανιπτήρ: σκεύος νίψης ποδιών. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "grc": "Πλυνεῖ τε τὰ κακὰ τῶν κακῶν ὑμᾶς.",
+          "source_grc_sha256": "81a31c2cf7f9deb11654a666ed6b17eca978481a247dbda50b4b8b5fa3a882cf",
+          "modern_greek": "Και τα κακά των κακών θα σας ξεπλύνουν [δυσχερής διατύπωση].",
+          "editorial_note": "Η σύνταξη του αποσπάσματος είναι προβληματική· προσωρινή κατά λέξη απόδοση. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 1",
+          "grc": "Ἅλλεται δ’ ὑφ’ ἡδονῆς κεστρεύς.",
+          "source_grc_sha256": "059c51375daabd3c3f563a314c0b48ab4704717a36d47178c9e7d5818c52fe8e",
+          "modern_greek": "Και πηδά από ευχαρίστηση ο κέφαλος.",
+          "editorial_note": "κεστρεύς: ψάρι της οικογένειας των κεφαλοειδών. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 1",
+          "grc": "Καὶ διὰ τετρημένων ἀθέλδεται τύπων.",
+          "source_grc_sha256": "388b6588bcde40e787f5505827bdeff02340284f1b3e5c47df626bd0834f78a4",
+          "modern_greek": null,
+          "editorial_note": "ἀθέλδεται: αβέβαιος τύπος· η απόδοση χρειάζεται ειδική διασταύρωση. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 2",
+          "grc": "Πῶς δὲ καὶ κεκραμένον",
+          "source_grc_sha256": "764d93f566f1696962433df2b8523a6e262b0b475d83a7ac0679bb69fcf4f5a0",
+          "modern_greek": "Και πώς αναμεμειγμένο",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 2",
+          "grc": "[spk_β]πίνειν τὸν οἶνον δεῖ με; Β. τέτταρα καὶ δύο.",
+          "source_grc_sha256": "71f6e544b962cc5fb2b6d8dfb6fb34b067dd9656ac78943ef06cb186ae8017ca",
+          "modern_greek": "πρέπει να πίνω το κρασί; Β: Τέσσερα και δύο.",
+          "editorial_note": "Η αναλογία αναφέρεται όπως σώζεται, χωρίς εικασία για την αντιστοιχία κρασιού και νερού. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 3",
+          "grc": "Ἀπὸ λασάνων θερμὴν ἀφαιρήσω χύτραν.",
+          "source_grc_sha256": "d25234b35ecb6154fefa7a80a7e97986b80e9bd7b4f3ddea1e61364c2d906015",
+          "modern_greek": "Θα κατεβάσω από τα στηρίγματα μια ζεστή χύτρα.",
+          "editorial_note": "λάσανα: στηρίγματα μαγειρικού σκεύους, ανάλογα με τα συμφραζόμενα. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 4-5",
+          "grc": "Ἡ μίλτος οἶμαι καὶ τὸ τιγγάβαρι. Τιγγάβαρι καὶ μίλτος ἀναμεμιγμένη.",
+          "source_grc_sha256": "2549a634d184dfe87001ef9c21ad34e9f35915e5bc50db1ba1c3e191ee98fdc4",
+          "modern_greek": "Η μίλτος, νομίζω, και το τιγγάβαρι. Τιγγάβαρι και μίλτος αναμεμειγμένα.",
+          "editorial_note": "Ιστορικές ονομασίες χρωστικών, χωρίς ασφαλή ταύτιση του τιγγάβαρι. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 1.1",
+          "grc": "Μηδείς",
+          "source_grc_sha256": "ee472356e2b26718dba86b763b4d22de1fd9dfeb43f9413c51e43efc5c9808d1",
+          "modern_greek": "Κανείς",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 1.2",
+          "grc": "ποθ’ ὑμῶν, ἄνδρες, ἐπιθυμησάτω γέρων γενέσθαι, προνοησάτω δ’ ὅπως νέος ὢν ἀγαθόν",
+          "source_grc_sha256": "f20396c459c4ee540c0b86774e159380f0b58c9095ca766726161d161bf47387",
+          "modern_greek": "ποτέ από σας, άνδρες, ας μην επιθυμήσει να γίνει γέρος. Ας φροντίσει πώς, όσο είναι νέος, κάτι καλό",
+          "editorial_note": "Διατηρείται η προτρεπτική μορφή. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "13",
+          "label": "book 1.3",
+          "grc": "τι τῇ ψυχῇ παθών ὥρᾳ καταλύσει, μηδ’ ἀγόμφιόν",
+          "source_grc_sha256": "d7e13a46160d3d82d1b919b0db1edead1bd73a168fcf805691fe646b2b2bc66f",
+          "modern_greek": "αφού βιώσει στην ψυχή του, θα τελειώσει στον καιρό του, και ποτέ χωρίς δόντια",
+          "editorial_note": "ἀγόμφιος: χωρίς γομφίους, νωδός. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "14",
+          "label": "book 1.4",
+          "grc": "ποτε[ln_5]αἰῶνα",
+          "source_grc_sha256": "ad49114bbcc76f30fe9de4d91fbea33b29de33aba5d66b370d589e426199a442",
+          "modern_greek": "τη ζωή του",
+          "editorial_note": "Συνέχεια. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "15",
+          "label": "book 1.5",
+          "grc": "τρίψει.",
+          "source_grc_sha256": "dcba108a686ce1d0f63fb8901895613c86e9bb5962a40be210a8205395245f84",
+          "modern_greek": "δεν θα την κατατρίψει.",
+          "editorial_note": "τρίβω: καταναλώνω χρόνο ή ζωή. Παράλληλη μαρτυρία με διατήρηση των διαφορών.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
