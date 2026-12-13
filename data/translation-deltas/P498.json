@@ -1,0 +1,57 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 498,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "efg-ac",
+  "edition_file": "editions/eulogikon-efg-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f27b33d596378403b1a6b1e0c581526e298e4486",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5a9026f6f36287c1c17fa0b1257db94a11f45e8b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "ed369c1307af3bfdede7ef7c739f5b159534690171cfc94a8c11da207c97508f",
+      "grc_characters": 59,
+      "modern_greek": "Έπειτα, αφού ζωγραφίστηκε, αφιερώθηκε και στους Δελφούς· πάντοτε γεωργός, για την επόμενη χρονιά",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "9a941f79b345c29c1e552f213a3aafc0c0f1d4c8875781e9bce589eeb189ce8f",
+      "grc_characters": 18,
+      "modern_greek": "ήταν καλός, πρώτα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "35a62be4c3b95626870196ce54564e4e00f1b6008e4042320a87b60837cf49f6",
+      "grc_characters": 25,
+      "modern_greek": "αποφεύγοντας τη μεγάλη πείνα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 2",
+      "source_grc_sha256": "dc32aa3d822ddd89c6f4365be84926df28a6d9e0304a91fcdd03649a860af342",
+      "grc_characters": 39,
+      "modern_greek": "Και ο ταύρος είναι αυτός που οδηγείται κοντά στον ναό.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 3",
+      "source_grc_sha256": "7fca6a698273d8737b4c30afcf4462b9f2c51245fc8203cee47082f1aea972f0",
+      "grc_characters": 14,
+      "modern_greek": "και να έχει προστασία [ή: άμυνα].",
+      "requires_philological_review": true
+    }
+  ]
+}

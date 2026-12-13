@@ -1,0 +1,65 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 495,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "dxo-ab",
+  "edition_file": "editions/eulogikon-dxo-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f27b33d596378403b1a6b1e0c581526e298e4486",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5a9026f6f36287c1c17fa0b1257db94a11f45e8b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "ecf47af9b6d270300081c7b230b3fedde9f76007bbc76b3812949a7b402a4917",
+      "grc_characters": 28,
+      "modern_greek": "Ξεσήκωσε Άραβα κιθαρωδό",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "c80d5012e9e45a89451c2f74e93fe2ff15c722765f786cea0f8e5b62b094fa12",
+      "grc_characters": 6,
+      "modern_greek": "χορό [αβέβαιη σύνδεση].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1.1",
+      "source_grc_sha256": "38318ab9e6be7e3a69141e1c9159c17ae6af478f3c43324f53936c64df9da6c0",
+      "grc_characters": 22,
+      "modern_greek": "Μια όμορφη Αθηναία γυναίκα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 1.2",
+      "source_grc_sha256": "362e8199e6d198d0bc106c916f711845659080006019fa4031fd2f5c11fd4996",
+      "grc_characters": 11,
+      "modern_greek": "και καλή.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 2",
+      "source_grc_sha256": "acea60977ea95fdeccd6b9de13ec0631e9aa4ab299af3e42340a1378f16d3bab",
+      "grc_characters": 33,
+      "modern_greek": "Στα στήθη σαν κυδώνια.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 1",
+      "source_grc_sha256": "be7bb76be41a860caab988ec27d424a678287ecabd511dc587956e505517a371",
+      "grc_characters": 69,
+      "modern_greek": "(Α;) Λοιπόν, να πάρουμε εδώ το πρόγευμά μας; Β: Καθόλου· γιατί θα πάρουμε το άριστον στον Ισθμό.",
+      "requires_philological_review": true
+    }
+  ]
+}

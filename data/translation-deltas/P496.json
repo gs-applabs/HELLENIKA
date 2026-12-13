@@ -1,0 +1,73 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 496,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fvo-ab",
+  "edition_file": "editions/eulogikon-fvo-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f27b33d596378403b1a6b1e0c581526e298e4486",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5a9026f6f36287c1c17fa0b1257db94a11f45e8b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1.1",
+      "source_grc_sha256": "11f80becd13f788f1ba7555a0a7e5c218135274feb36caf75a0f958aec5595ea",
+      "grc_characters": 35,
+      "modern_greek": "Χόρευαν όπως οι γαρίδες πάνω στα κάρβουνα",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "49cb207b5565ea4d99e566104b86c49649cc5c461957a027f4a5cd9ae01f9866",
+      "grc_characters": 14,
+      "modern_greek": "πηδούν κυρτωμένες.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 1",
+      "source_grc_sha256": "2723bb9edc584944ba71a9da37fe8d155954bba2a4f147cb7dba572c25f21c81",
+      "grc_characters": 36,
+      "modern_greek": "Κυρτωμένες γαρίδες όλες μαζί σε στεγνό έδαφος.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 2.1",
+      "source_grc_sha256": "4460bd81417e1291fa723322f892f23ff927e8bdc44171efb5b459cd0b5781ee",
+      "grc_characters": 7,
+      "modern_greek": "Λιβυκό",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 2.2",
+      "source_grc_sha256": "33ec526adb4a1054cfc2451aee26c79fc3ad7afea30146efecfd8d8905def6e5",
+      "grc_characters": 27,
+      "modern_greek": "και πιπέρι, θυμίαμα, ένα βιβλίο",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 2.3",
+      "source_grc_sha256": "f6ca31d403861995742c2a3d23e598d939080385e442e9728a2b8f888fb8d3d5",
+      "grc_characters": 21,
+      "modern_greek": "του Πλάτωνα, αποβλακωμένο [κωμική έκφραση].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "7",
+      "label": "book 3",
+      "source_grc_sha256": "453ae0e2aca0e8dd6fafb06cf2cf66150ce0596b948413dc7a96238d8abcb4ef",
+      "grc_characters": 23,
+      "modern_greek": "Αλείφεται με καρικό λάδι.",
+      "requires_philological_review": true
+    }
+  ]
+}

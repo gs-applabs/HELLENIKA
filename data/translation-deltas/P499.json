@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 499,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "brw-af",
+  "edition_file": "editions/eulogikon-brw-af.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f27b33d596378403b1a6b1e0c581526e298e4486",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5a9026f6f36287c1c17fa0b1257db94a11f45e8b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "e6ca34a59d55bf08c0bfa4fcaaa7ce6e21263553d8f49994f53feb1d743a9094",
+      "grc_characters": 22,
+      "modern_greek": "[…] σήκω [ή: ξεσήκωσε] […] Λοξία […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 2",
+      "source_grc_sha256": "14eec1ed1b7e3ec31ca07de344e79badb5670ae6b3184f0002538cff9aca17e9",
+      "grc_characters": 82,
+      "modern_greek": "Εκάτη [δαδοφόρε], […] κόρη της Νύχτας με τους μεγάλους κόλπους, εσύ […]",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 3",
+      "source_grc_sha256": "3bacd33d0ff8302baad9595147e252c9cf8453a6c41be008b8c2c882f3ee5a1c",
+      "grc_characters": 69,
+      "modern_greek": "Αλίμονο, παιδί μας, φάνηκε συμφορά μεγαλύτερη απ’ όση μπορεί κανείς να θρηνήσει, όμοια με τα ανείπωτα.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 4",
+      "source_grc_sha256": "ce5c5c001859b21d94965dbc8d347d071996a041755ce127267e02c6d1342d23",
+      "grc_characters": 6,
+      "modern_greek": "Κελεός [κύριο όνομα ή ονομασία πτηνού].",
+      "requires_philological_review": true
+    }
+  ]
+}

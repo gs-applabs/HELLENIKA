@@ -1,0 +1,57 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 500,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "fcs-ac",
+  "edition_file": "editions/eulogikon-fcs-ac.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "f27b33d596378403b1a6b1e0c581526e298e4486",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "5a9026f6f36287c1c17fa0b1257db94a11f45e8b",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "2649fa4a81be1c23c98c3342deb43654868da0f66b5d1f6d5f32f2d48864a107",
+      "grc_characters": 8,
+      "modern_greek": "Νηρηίδες.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 2",
+      "source_grc_sha256": "80ba17afb15a19a544db5700603c286295648be44dd83b642774e56253f0f472",
+      "grc_characters": 28,
+      "modern_greek": "τον αγράμματο, αυτόν που δεν κοπιάζει.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 3",
+      "source_grc_sha256": "abab04be962584bc506a37d78286c3031c0f348e089c9dd6bc3675c60c34d7f4",
+      "grc_characters": 29,
+      "modern_greek": "Μα έχουμε πιαστεί σε λαβή από την οποία δεν υπάρχει διαφυγή.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 4",
+      "source_grc_sha256": "c0a87426331eae434bde498eb543c0e0f098ea0efb9fbdc14b5d07e1dbfc3412",
+      "grc_characters": 77,
+      "modern_greek": "Αν μάθω πως κοιμήθηκες έστω και τον αηδονίσιο ύπνο της νύχτας, τον εαυτό σου να κατηγορείς.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 6",
+      "source_grc_sha256": "537d13ab5e0c59153924dc9abead568c572b4d7eade1f8c18c7eee2a64b6e343",
+      "grc_characters": 34,
+      "modern_greek": "σχίζοντας πολλά αντίστροφα ρεύματα των κυμάτων.",
+      "requires_philological_review": true
+    }
+  ]
+}
