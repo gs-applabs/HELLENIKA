@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 439,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "dru-ab",
+  "edition_file": "editions/eulogikon-dru-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "7e2d0c94a75181205827643eb7894d332b6d2938",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "a39e2f81dab1811e00959b3f1cafc19e8a0bf547",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "466e112b683a0282989a1a9a0e1ff4566f78ced5757a9e55914920147afb869c",
+      "grc_characters": 14,
+      "modern_greek": "Υπάρχει άραγε νερό;",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "2",
+      "label": "book 2.1",
+      "source_grc_sha256": "cb60be53d6b0acc722f853dbd66845b9d543512c01809077670691e970e96389",
+      "grc_characters": 96,
+      "modern_greek": "Είτε πετάχτηκες μακριά από αγχόνη είτε ήρθες σε επαφή με λεχώνα [αβέβαιη ερμηνεία] είτε πέρασες ανάμεσα σε νεκρούς",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 2.2",
+      "source_grc_sha256": "dfe5f3e472d30dcd8f48a1fd42c44f8eb8a38c5b8906ec3f4d1342efeb71b456",
+      "grc_characters": 28,
+      "modern_greek": "και μπεις μολυσμένη είτε από",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 2.3",
+      "source_grc_sha256": "f41b311096c85beedcbcb8e1478bb23672ad8b9d64112f2a5dd54dfb628cb2eb",
+      "grc_characters": 66,
+      "modern_greek": "τρίστρατα, σέρνοντας μαζί σου κατάλοιπα καθαρμών, μπλεχτείς με τον μιαρό [παλαμναίο] […]",
+      "requires_philological_review": true
+    }
+  ]
+}
