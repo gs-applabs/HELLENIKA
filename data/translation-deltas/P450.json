@@ -1,0 +1,65 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 450,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "kfk-ab",
+  "edition_file": "editions/eulogikon-kfk-ab.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "c54f2a68118e75d9772055e716275a493dccef72",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "staged_draft_blob": "e3a4eaec996ce4975fe06203291f001ba7a6ac85",
+  "source_alignment": "CANONICAL_REF_LABEL_HASH_BOUND; INTERNAL_REVIEW_RECORDED; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "book 54",
+      "source_grc_sha256": "fde6c5b700528cd970d689090fc4cdc5bfab2118617a2c0f6e416c5a273ebb5e",
+      "grc_characters": 26,
+      "modern_greek": "Άνθρωπο του χρυσού γένους.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "3",
+      "label": "book 56.1",
+      "source_grc_sha256": "a824477c08599e96681a654742c6ae422d7026bef853bc806729d03a09ba9669",
+      "grc_characters": 12,
+      "modern_greek": "Το αμπέλι, νερό",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "4",
+      "label": "book 56.2",
+      "source_grc_sha256": "fe6a352bbec38fa5f4207e571c94621c0bfbcbab4954884662f07ba65e39cf38",
+      "grc_characters": 6,
+      "modern_greek": "αφού πιει",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "5",
+      "label": "book 56.3",
+      "source_grc_sha256": "682f0997c009f6f601b11e719ad94b0bc46853e3fc4bbbb384443f5314550a9b",
+      "grc_characters": 53,
+      "modern_greek": "από τον αφέντη, ανταποδίδει διπλή τη χάρη με ανέρωτο κρασί.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "8",
+      "label": "book 58",
+      "source_grc_sha256": "3e4c52ba9480603b6407075b4dc2bfe7710817830ac314a04bb9765d4dc93d41",
+      "grc_characters": 33,
+      "modern_greek": "Τα παιδιά των εξαδέλφων δεν υπολογίζονται πια.",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "9",
+      "label": "book 59",
+      "source_grc_sha256": "5b60d6ca0f9f3dbecbf276f781644892a84efd0654b8468ed25492e541bd61ec",
+      "grc_characters": 34,
+      "modern_greek": "Η βακτηρία είναι το ραβδί ενός γέροντα.",
+      "requires_philological_review": true
+    }
+  ]
+}
