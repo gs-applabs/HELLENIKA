@@ -1,0 +1,792 @@
+{
+  "pass": "SHORT-033-REVIEW-C",
+  "language": "el",
+  "status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+  "note": "Earlier cohort; uncertain tokens and standalone bibliographic apparatus excluded; direct internal comparison.",
+  "works": [
+    {
+      "work_id": "equ-aa",
+      "bundle": "eulogikon-equ-aa",
+      "title": "Ἀποσπάσματα περὶ Κώμων καὶ Ἑταιρῶν",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-equ-aa-source.json",
+      "source_blob_sha": "3c9b9563d41b85f8754edccbe5f1c2b60b862c71",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "ὥσπερ ἐπειδὰν δειπνῶμέν",
+          "source_grc_sha256": "4fb3217356d569680d8ee1084faa5bbe73af70866644ce08038b23ff762ed6fa",
+          "modern_greek": "Όπως όταν δειπνούμε",
+          "editorial_note": "Συνέχεια στην επόμενη ενότητα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "που, τότε",
+          "source_grc_sha256": "e8225cdd9af91d2857986b1290b9aa0b9d6e8c32f8a90c077759cce5aff98408",
+          "modern_greek": "κάπου, τότε",
+          "editorial_note": "Το που δηλώνει αόριστο τόπο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "πλεῖστα λαλοῦμεν ἅπαντες.",
+          "source_grc_sha256": "fbe589eca7bc3c23b8925066a0c60b507ffaaab3c1da9362b5edccb8e2d6157a",
+          "modern_greek": "όλοι μιλάμε πάρα πολύ.",
+          "editorial_note": "Παράλληλο equ-ab. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2.1",
+          "grc": "ὑμῖν ὀρχηστρίδας εἶπον ἑταίρας ὡραίας",
+          "source_grc_sha256": "af1ee2d9ee8238fc495dcd210376a307b998e40ea678930fecbaf0aad4a7b01e",
+          "modern_greek": "Σας είπα για νεαρές και όμορφες εταίρες χορεύτριες",
+          "editorial_note": "Διατηρείται η αναφορά σε επαγγελματίες χορεύτριες. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 2.2",
+          "grc": "πρότερον· νῦν δ’ οὐχ ὑμῖν ἀγορεύω ἄρτι",
+          "source_grc_sha256": "be99b8daddac653741e96186f6bbf3699abea2abbf6904193f551d93c7944ddc",
+          "modern_greek": "προηγουμένως· τώρα όμως δεν σας μιλώ για",
+          "editorial_note": "Το πρότερον συνδέεται με το προηγούμενο ρήμα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 2.3",
+          "grc": "χνοαζούσας αὐλητρίδας, αἵτε τάχιστα ἀνδρῶν",
+          "source_grc_sha256": "092b426050443cfe497dcc6daa217eea4492633919efc0ef364d6931e39cd2b2",
+          "modern_greek": "αυλητρίδες που μόλις χνουδιάζουν, οι οποίες πολύ γρήγορα ανδρών",
+          "editorial_note": "χνοαζούσας: στην πρώτη νεότητα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 2.4",
+          "grc": "φορτηγῶν ὑπὸ γούνατα μισθοῦ ἔλυσαν.",
+          "source_grc_sha256": "8cc5cecaf39dc7bbd30392443a32053aff81dfc402ba09267f49e8459d62ae8a",
+          "modern_greek": "χοντροκομμένων λύγισαν τα γόνατα έναντι αμοιβής.",
+          "editorial_note": "Πιθανός κωμικός ερωτικός υπαινιγμός. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 3",
+          "grc": "ἀνθέων",
+          "source_grc_sha256": "e42566e4311e8230d55a89d7b85e21db7c0c5924c7a395cdf209f5d31e7b9bf5",
+          "modern_greek": "Λουλουδιών.",
+          "editorial_note": "Απομονωμένη γενική. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 4",
+          "grc": "βασιλεύς",
+          "source_grc_sha256": "cceb686c2f2f4eba380f8d1830a49d96f7fb43a48428b58dd317b82deed63f54",
+          "modern_greek": "Βασιλιάς.",
+          "editorial_note": "Ονομαστική. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 5",
+          "grc": "ἱμάντας",
+          "source_grc_sha256": "3811fb0fa5be8d2de0a9f79248695d169d725d12f410a99dde8deef97abe62d5",
+          "modern_greek": "Λουριά.",
+          "editorial_note": "Ιμάντες, αιτιατική πληθυντικού. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 6",
+          "grc": "λακκόπεδον",
+          "source_grc_sha256": "65970e6fd0d5f100250a5457aac0ecf7e09201b4d591a97969c417d781110289",
+          "modern_greek": null,
+          "editorial_note": "Σπάνιο σύνθετο χωρίς συμφραζόμενα· απαιτείται έλεγχος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 7",
+          "grc": "σπεῖρα",
+          "source_grc_sha256": "e7e854795cd6e5220d19850485018c72a8c27a0374b34d6e05fe23cc5ca5b227",
+          "modern_greek": "Σπείρα / κουλούρα.",
+          "editorial_note": "Πολύσημος απομονωμένος τύπος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "eem-aa",
+      "bundle": "eulogikon-eem-aa",
+      "title": "Ἀποσπάσματα περὶ Εὐωχίας καὶ Εὐφροσύνης",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-eem-aa-source.json",
+      "source_blob_sha": "fae21d9eab5b1a3251ca04ae034cfb13eaacb3bc",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 2",
+          "grc": "κρίνον",
+          "source_grc_sha256": "343eabe3fd7129b6af5f3f693e5c8fd9326865d3af5958d10cf9bd2dd4c8b124",
+          "modern_greek": "Κρίνος.",
+          "editorial_note": "Μεμονωμένο λήμμα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 3.1",
+          "grc": "κύαθον λάβοιμι",
+          "source_grc_sha256": "f16edd61a34e21a9aa808e500dcb6446199bbe4f6b0882b0ec334a889ec809b1",
+          "modern_greek": "Μακάρι να έπαιρνα έναν κύαθο",
+          "editorial_note": "Μικρό αγγείο άντλησης ή μέτρο υγρών. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 3.2",
+          "grc": "τοῖς ὑπωπίοις.",
+          "source_grc_sha256": "b93bcff592a800ebfcb42995381fc61ec0a07340914ea569caa457fd7755741b",
+          "modern_greek": "για τα μαυρισμένα από χτύπημα μάτια [αβέβαιη σύνδεση].",
+          "editorial_note": "Αβέβαιη σύνδεση· παράλληλο eem-ab. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 4",
+          "grc": "ἀδελφίζειν",
+          "source_grc_sha256": "ab28ddbf71874d2fa0bed7a96dbdd8a0bf36cf586e088d8d50a4fb096263ebad",
+          "modern_greek": "Να συμπεριφέρεται σαν αδελφός.",
+          "editorial_note": "ἀδελφίζειν: προσωρινή απόδοση χωρίς συμφραζόμενα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 5.1",
+          "grc": "πρώτιστα δὲ τῶν μυρρινῶν ἐπὶ τὴν",
+          "source_grc_sha256": "c7d552a099ad8020b53d0ff93811d1ba85f58cc3f5efa45c17f1cb983378a41c",
+          "modern_greek": "Πρώτα πρώτα θέλω κλωνάρια μυρτιάς πάνω στο",
+          "editorial_note": "Συνεχίζεται. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5.2",
+          "grc": "τράπεζαν βούλομαι, ἃς διαμασῶμ’ ὅταν",
+          "source_grc_sha256": "f4e4a57f3fef934e71e760a099b4d31a1e8ce25efcbb82c962b6a168e81a6c01",
+          "modern_greek": "τραπέζι, για να τα μασώ όταν",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 5.3",
+          "grc": "τι βουλεύειν δέῃ, τὰς",
+          "source_grc_sha256": "f9ce471b0d51b48b0bc7fb797ada448c3144332a1355203a9bafd80022b41a17",
+          "modern_greek": "χρειάζεται να σκεφτώ κάτι, εκείνα",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 5.4",
+          "grc": "φιβάλεως, τὰς πάνυ καλὰς",
+          "source_grc_sha256": "279dd9ab3bc066faa7a5ec560396ef95504e31e775b93262fc4d06eaa1981b6d",
+          "modern_greek": "του Φιβάλεως [αβέβαιη ανάγνωση], τις πολύ όμορφες",
+          "editorial_note": "Αβέβαιος τύπος φιβάλεως· προσωρινή ερμηνεία ως όνομα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 5.5",
+          "grc": "στεφανωτρίδας.",
+          "source_grc_sha256": "7495e6299cfd554e5a55163e330a47e0c74a08cc73ac70a7099e9cc858134d71",
+          "modern_greek": "στεφανοπλέκτριες.",
+          "editorial_note": "στεφανωτρίδες: επαγγελματικός προσδιορισμός. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 6",
+          "grc": "καὶ λεπαστά μ’ ἁδύοινος εὐφρανεῖ δι’ ἁμέρας.",
+          "source_grc_sha256": "660cecd6999b53680e86feb0b4deba8345b3771f2057cc364b9bb72f87caf4e3",
+          "modern_greek": "Και μια πλατιά κούπα με γλυκό κρασί θα με ευφραίνει όλη την ημέρα.",
+          "editorial_note": "Διατηρείται η αναφορά στο αγγείο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 8",
+          "grc": "Μυσικάρφης",
+          "source_grc_sha256": "aa855efac378f170e78f2b8cdf76de630768397a2f02c3f1b4d64d8d3c137260",
+          "modern_greek": "Μυσικάρφης.",
+          "editorial_note": "Πιθανό κύριο όνομα· δεν αποδίδεται ετυμολογικά χωρίς τεκμηρίωση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "12",
+          "label": "book 10",
+          "grc": "ὑπετέθυπτο",
+          "source_grc_sha256": "2a3eb3fba847d72eaeabe9836b779cfa26b80a45e5f7b6cce4d8eedfb8cc1238",
+          "modern_greek": null,
+          "editorial_note": "Αβέβαιος παρακείμενος/υπερσυντέλικος· απαιτείται διασταύρωση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "eco-ac",
+      "bundle": "eulogikon-eco-ac",
+      "title": "Ἀποσπάσματα περὶ Ἀρετῆς",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-eco-ac-source.json",
+      "source_blob_sha": "36605c56835a801ac15724839277e4855d732447",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "ἀλλ’ εἰ μέλλεις ἀνδρείως φῴζειν ὥσπερ μύστακα σαυτοῦ ...",
+          "source_grc_sha256": "fe5e98ba42c47155a43f64d02df8d6b8451e42aea1af1990ec2a606c7a3c4082",
+          "modern_greek": "Μα αν σκοπεύεις να καψαλίζεις αντρίκια, όπως το δικό σου μουστάκι […]",
+          "editorial_note": "φῴζειν: πιθανή έννοια ψησίματος ή καψαλίσματος· αβέβαιο συμφραζόμενο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2.1",
+          "grc": "δὸς νῦν τὸν ἄμυλον",
+          "source_grc_sha256": "aee6f039b7dd02cb53de182e8ab43c8cfee60d70df3a05f585091d3acd460356",
+          "modern_greek": "Δώσε τώρα το αμυλούχο έδεσμα",
+          "editorial_note": "ἄμυλος: άμυλο ή έδεσμα από άμυλο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2.2",
+          "grc": "πρῶτον αὐτῷ τουτονί.",
+          "source_grc_sha256": "80c07f7b367fba1a91a0f6396adcc82aa3d6ad32bc0afc422bf36367a5333e19",
+          "modern_greek": "πρώτα σ' αυτόν εδώ.",
+          "editorial_note": "Συνεχίζει την προστακτική. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 3",
+          "grc": "παρατραγῳδεῖν.",
+          "source_grc_sha256": "513d612038f0adc94fedce6522989a7f4d7cfa6e873ccd3de2491b3bd4e87c9c",
+          "modern_greek": "Να παρωδεί την τραγωδία.",
+          "editorial_note": "παρατραγῳδεῖν: κωμική μίμηση τραγικού ύφους. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 4",
+          "grc": "αὐτοσχεδιασθείς.",
+          "source_grc_sha256": "64cfdce47294579c669d6df67a5284cf97565e4d1a8c4babceeeb136c8100a15",
+          "modern_greek": "Αφού αυτοσχεδίασε.",
+          "editorial_note": "Απομονωμένη μετοχή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 5",
+          "grc": "αὐτοποδίᾳ.",
+          "source_grc_sha256": "5ebd6ba82f2bca50070b9af7a6cc61ba83ba6206ead9b51c079569938998cd14",
+          "modern_greek": "Αυτοσχέδια, επιτόπου.",
+          "editorial_note": "αὐτοποδίᾳ: χωρίς προετοιμασία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 6",
+          "grc": "Ἀμμὼν ὁ κριοῦ δέρμα καὶ κέρατ’ ἔχων.",
+          "source_grc_sha256": "c328475e6578340fe61d80a4638f7ba21ac1e41a7beffdebbcec7e8efdee95a6",
+          "modern_greek": "Ο Άμμων, που έχει δέρμα και κέρατα κριαριού.",
+          "editorial_note": "Διατηρείται η εικονογραφική περιγραφή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 7",
+          "grc": "ἀμφίβληστρον.",
+          "source_grc_sha256": "99aaa9a77d497051d5d39ef4e2c3c9538421f841fb0ccc939328053891d2b15f",
+          "modern_greek": "Δίχτυ ρίψης.",
+          "editorial_note": "ἀμφίβληστρον: αλιευτικό δίχτυ ή δίχτυ που περιβάλλει. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 8",
+          "grc": "ἀναργυρία.",
+          "source_grc_sha256": "649426e17f42b7c03084a38452f179eeee557a21011bc8d8551ef2956db719af",
+          "modern_greek": "Έλλειψη χρημάτων.",
+          "editorial_note": "ἀναργυρία: αχρηματία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 9",
+          "grc": "ἀνωφέλητος καὶ θεοῖς ἐχθρός.",
+          "source_grc_sha256": "beede11a1b6b4a390ae34dda976f02b61a26e4b8e20429ba5a42433c9cf1ecf3",
+          "modern_greek": "Ανωφελής και μισητός στους θεούς.",
+          "editorial_note": "Διατηρείται η αξιολογική ένταση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 10",
+          "grc": "σαυτὸν δ’ ἀποφαίνεις κενότερον λεβηρίδος.",
+          "source_grc_sha256": "187e24ff1478b6286038718b7015716c84fb9c2981e0a62c5528e81d2489405a",
+          "modern_greek": "Και παρουσιάζεις τον εαυτό σου πιο άδειο από μικρό καζάνι.",
+          "editorial_note": "λεβηρίς: μικρός λέβης· κωμική μεταφορά. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dru-ab",
+      "bundle": "eulogikon-dru-ab",
+      "title": "Ἀποσπάσματα περὶ Καθαρσίων",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-dru-ab-source.json",
+      "source_blob_sha": "6c8095ca16375632ed97a3649ac220ea1f278477",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "grc": "ἦρ’ ἔσθ’ ὕδωρ;",
+          "source_grc_sha256": "466e112b683a0282989a1a9a0e1ff4566f78ced5757a9e55914920147afb869c",
+          "modern_greek": "Υπάρχει άραγε νερό;",
+          "editorial_note": "ἦρα: ερωτηματικό μόριο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 2.1",
+          "grc": "‚αἴτε κα ἀπ’ ἀγχόνας ἀΐξασα αἴτε κα λεχοῦν διακναίσασα αἴτε κ’ ἂν νεκρὸς (= ἀνὰ νεκροὺς) μολοῦσα",
+          "source_grc_sha256": "cb60be53d6b0acc722f853dbd66845b9d543512c01809077670691e970e96389",
+          "modern_greek": "Είτε πετάχτηκες μακριά από αγχόνη είτε ήρθες σε επαφή με λεχώνα [αβέβαιη ερμηνεία] είτε πέρασες ανάμεσα σε νεκρούς",
+          "editorial_note": "Δωρικοί τύποι· το λεχοῦν διακναίσασα χρειάζεται έλεγχο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 2.2",
+          "grc": "πεφυρμένα ἐσέλθῃς αἴτε κα ἐκ",
+          "source_grc_sha256": "dfe5f3e472d30dcd8f48a1fd42c44f8eb8a38c5b8906ec3f4d1342efeb71b456",
+          "modern_greek": "και μπεις μολυσμένη είτε από",
+          "editorial_note": "πεφυρμένα: μολυσμένη, με τελετουργική σημασία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2.3",
+          "grc": "τριόδων καθαρμάτεσσιν ἐπισπωμένα τῷ πα‐[ln_5]λαμναίῳ συμπλεχθῇς—‛.",
+          "source_grc_sha256": "f41b311096c85beedcbcb8e1478bb23672ad8b9d64112f2a5dd54dfb628cb2eb",
+          "modern_greek": "τρίστρατα, σέρνοντας μαζί σου κατάλοιπα καθαρμών, μπλεχτείς με τον μιαρό [παλαμναίο] […]",
+          "editorial_note": "καθάρματα: κατάλοιπα καθαρμού· παλαμναῖος: συνδεόμενος με μίασμα φόνου. Αβέβαιη σύνταξη. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "epq-ab",
+      "bundle": "eulogikon-epq-ab",
+      "title": "Ἀποσπάσματα περὶ Σαμοθρᾴκης",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-epq-ab-source.json",
+      "source_blob_sha": "7f0f3380d8c6d9459c63424c1aa825507f8e526d",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "11.(l1)",
+          "grc": "HERODIANOS Καθολικὴ προσωιδία, Cod. Vindob. Hist. Gr. 10 fol.",
+          "source_grc_sha256": "5e91ff96b850695485cc9540e540bb1cdebc7697e69ff9ca04ecc22b2f81d41d",
+          "modern_greek": null,
+          "editorial_note": "Βιβλιογραφική εγγραφή, όχι αρχαία φράση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "11.(l1)",
+          "grc": "25 r . ed. H. Hunger, Jahrb. Österr. Byz. Gesellsch. 16, 1967, 10: ...",
+          "source_grc_sha256": "a7b160aaafe8d9073f6af6df58336402caddc912d4522ed303a6e3edcbb46d7a",
+          "modern_greek": null,
+          "editorial_note": "Συνέχεια βιβλιογραφικής εγγραφής. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "11.(l1)",
+          "grc": "Δ〈η〉ίοχος δὲ ἐν τῶι Περὶ Σαμοθρά〈ι〉κης φησὶν ...",
+          "source_grc_sha256": "8d69014efdc7ca1b99c9639898fdd81a9e72da176dabb75fea4479e4ce42342d",
+          "modern_greek": "Ο Δηίοχος όμως στο έργο του Περί Σαμοθράκης λέει […]",
+          "editorial_note": "Το η στο όνομα και το ι του τοπωνυμίου είναι εκδοτικές συμπληρώσεις. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "aak-ab",
+      "bundle": "eulogikon-aak-ab",
+      "title": "Ἀποσπάσματα περὶ Ἁλιείας",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-aak-ab-source.json",
+      "source_blob_sha": "9286cc9ce9abfc394e0cc52cf88097f4bb9ec378",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "unit_1",
+          "grc": "Ὡς δ’ ἁλιεὺς ἀκτῇ ἐν ἁλιρράντῳ ἐπὶ πέτρῃ ἀγ(κ)ίστρου δ’ ἕλικος δελεουχίδα μάστακ’ ἀείρας, ὧδ’ ..... οὔ[ρ]αχος (?) ἐγ λο[φιῆς ἁ]παλὴν τρίχα [– ] πῶυ.",
+          "source_grc_sha256": "1b6ba24cc6bc8553e9fc18f8675cb82bb558c774cf6b7ce09eeac7c31b74086c",
+          "modern_greek": "Όπως ο ψαράς σε ακτή που τη ραντίζει η θάλασσα, πάνω σε βράχο, σηκώνοντας το δολωμένο στόμα του κυρτού αγκιστριού, έτσι […] ουρά [αβέβαιη ανάγνωση] […] απαλή τρίχα από τη χαίτη [συμπλήρωση αβέβαιη] […]",
+          "editorial_note": "Η εικόνα του ψαρέματος είναι σαφής· το υπόλοιπο φθαρμένο. Τα αβέβαια γράμματα δεν αποκαθίστανται. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "kfa-ab",
+      "bundle": "eulogikon-kfa-ab",
+      "title": "Ἀποσπάσματα περὶ Βίου Οἰκιακοῦ",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-kfa-ab-source.json",
+      "source_blob_sha": "9f677570d550de308084c68ee1acecdc58b5f9d4",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 352a.1",
+          "grc": "τὰ μὲν γὰρ οἴκοι τίς",
+          "source_grc_sha256": "84b812fdf1ed5d25146effabc22e18817f36bb9dd2cd4acc2b255299302fcc72",
+          "modern_greek": "Γιατί ποιος νοσταλγεί όσα έχει στο σπίτι του",
+          "editorial_note": "Συνεχίζεται στο επόμενο χωρίο. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 352a.2",
+          "grc": "ποθεῖ τούτῳ ξυνὼν ἀναπεπταμένην ἔχοντι",
+          "source_grc_sha256": "be0114242d4840723d3a87d9ba944c039bb54b91b710a318c20bd6a64daecd15",
+          "modern_greek": "όταν βρίσκεται μαζί με αυτόν που έχει ορθάνοιχτο",
+          "editorial_note": "Η μετοχή ἔχοντι προσδιορίζει το τούτῳ. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 352a.3",
+          "grc": "τοῖς αὑτοῦ (vel πᾶσι",
+          "source_grc_sha256": "b4ba0a64a421e5d731c140c87055e8955db9824b94c3868b6fbd715beb0419fe",
+          "modern_greek": "στους δικούς του [ή: σε όλους",
+          "editorial_note": "Το vel εισάγει εκδοτική παραλλαγή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 352a.4",
+          "grc": "τοῖς) φίλοις τὴν οἰκίαν;",
+          "source_grc_sha256": "35546f15769407879d1d89555069db6ba2b38ad4fe038ffdd48a685cb71944a7",
+          "modern_greek": "τους] φίλους το σπίτι του;",
+          "editorial_note": "Οι δύο γραφές διατηρούνται. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 570b",
+          "grc": "ἅπαντα τόλμης δοῦλα κἀναισχυντίας.",
+          "source_grc_sha256": "87bb73f70e1ba313c55d137ba59dcd974fab3319ed1d380a7f8c9f10deaadc69",
+          "modern_greek": "Όλα είναι δούλα της θρασύτητας και της αναισχυντίας.",
+          "editorial_note": "Η τόλμη έχει εδώ αρνητική σημασία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 570c",
+          "grc": "αὐτὸν κέκρουκας τὸν βατῆρα τῆς θύρας.",
+          "source_grc_sha256": "15ad437f72d7ca6dae6eeaa1a0a82cda87ec74182d337080ef29bfe222c23642",
+          "modern_greek": "Χτύπησες το ίδιο το κατώφλι της πόρτας.",
+          "editorial_note": "βατήρ: βαθμίδα ή κατώφλι. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 675b",
+          "grc": "χοιρίδιον εὐάρτυτον",
+          "source_grc_sha256": "121c14ac00f23a500b7eaafc9e2fcadbdb38000edbe45171b1edf68277c85065",
+          "modern_greek": "Γουρουνάκι καλοκαρυκευμένο.",
+          "editorial_note": "εὐάρτυτος: καλά αρτυμένος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 698b",
+          "grc": "Ἱππό(λυτον) μιμήσομαι.",
+          "source_grc_sha256": "05e1c0aab85a98e0a422a8c78c29e9665be5fe135e8c42eb746c933bdc8487fd",
+          "modern_greek": "Θα μιμηθώ τον Ιππόλυτο.",
+          "editorial_note": "Η συμπλήρωση του ονόματος είναι εκδοτική. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 743b",
+          "grc": "ἀπόλογος Ἀλκίνου.",
+          "source_grc_sha256": "beeef90ef0d6735d4912b776c86f3ad0721d6277917facdc2e44881e8249fcf2",
+          "modern_greek": "Διήγηση του Αλκίνοου [υπαινιγμός στις οδυσσειακές διηγήσεις].",
+          "editorial_note": "Αναφορά στην ομηρική παράδοση, χωρίς προσθήκη συμφραζομένων. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 1300b",
+          "grc": ". . ἑορτὴ πόδας ἔχους’ ἐπείγεται.",
+          "source_grc_sha256": "78b3f652059d99c71f6f1146fcc9076c82e2875c6da16ac666bf6a6f1e846c6b",
+          "modern_greek": "[…] η γιορτή, έχοντας πόδια, βιάζεται.",
+          "editorial_note": "Διατηρείται η προσωποποίηση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "dum-ae",
+      "bundle": "eulogikon-dum-ae",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-dum-ae-source.json",
+      "source_blob_sha": "003d032fab5a63c7a29be183b22f79037df9ea4d",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 11",
+          "grc": "Ἀθηναίων εἰ βούλεταί τις ἐγγράφειν",
+          "source_grc_sha256": "85d69f6526a416bb2bb311f880ca9e74f14c04d265870052432d049162c25ea2",
+          "modern_greek": "Αν κάποιος από τους Αθηναίους θέλει να εγγράψει…",
+          "editorial_note": "Ελλιπής πρόταση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 31",
+          "grc": "φροῦδον τὸ χειρόνιπτρον.",
+          "source_grc_sha256": "23e535368d583bcbf57fc655462ecc28436d79402705cc6e55256cd67576f329",
+          "modern_greek": "Χάθηκε η λεκάνη για το πλύσιμο των χεριών.",
+          "editorial_note": "χειρόνιπτρον: σκεύος νίψης χεριών. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 32.1",
+          "grc": "καὶ τὸν Κέκροπα τἄνωθεν ἀνδρός",
+          "source_grc_sha256": "e0e7246d6641c79bbde0757f70e049956731d500a95a1c6d6852df9b9d9d3e65",
+          "modern_greek": "Και τον Κέκροπα λένε πως από πάνω",
+          "editorial_note": "Η πρόταση συνεχίζεται. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 32.2",
+          "grc": "φας’ ἔχειν μέχρι τῶν κοχωνῶν, τὰ δὲ κάτωθεν θυννίδος.",
+          "source_grc_sha256": "51e66cc00baa4f00a52244739d49aad79923655bfa5bcd94aa7edef646d855bd",
+          "modern_greek": "έχει μορφή άνδρα ως τους γλουτούς, ενώ από κάτω μορφή μικρού τόνου.",
+          "editorial_note": "θυννίς: μικρός τόνος· η ασυνήθιστη εικόνα διατηρείται, χρειάζεται έλεγχος του κοχωνῶν. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 28",
+          "grc": "καὶ σκεῦος οὐδὲν εὗρον ἐν τᾠκήματι.",
+          "source_grc_sha256": "3466cfd47737f2e2912a875c5e272e2abc09266d58890281538d9e0a7b10c6ea",
+          "modern_greek": "Και δεν βρήκα κανένα σκεύος στο δωμάτιο.",
+          "editorial_note": "τᾠκήματι: κράση του τῷ οἰκήματι. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 38a.1",
+          "grc": "χήτει",
+          "source_grc_sha256": "6e416a828cd97d361dc57eb159cd6bee97fda4eb1d9c868bb2d40915679c782e",
+          "modern_greek": "Από έλλειψη.",
+          "editorial_note": "χήτει: δοτική του χῆτος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 38a.2",
+          "grc": "τοι",
+          "source_grc_sha256": "e4d3874f0d1a0880508b45df3b01722cf088edaa47e8da4092212f5ce1da7459",
+          "modern_greek": "Βέβαια [εγκλιτικό μόριο· ή αντωνυμία, κατά τα συμφραζόμενα].",
+          "editorial_note": "τοι: μόριο ή αντωνυμικός τύπος, χωρίς συμφραζόμενα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 38a.3",
+          "grc": "πρίνης ἀρίας",
+          "source_grc_sha256": "5c272ddca4043afc68639c85e2fbba0c5a4756815fb8b81e3588b3edf8483b66",
+          "modern_greek": "Από πουρνάρι και αριά [αβέβαιη σύνδεση]",
+          "editorial_note": "Αβέβαιη σύνδεση των δύο γενικών. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 38a.4",
+          "grc": "ποιούμεθα γόμφους.",
+          "source_grc_sha256": "321025d88fb78bddc7e35d95e8ba8eea0fecc3746d6efc8619b916d8bc173d1f",
+          "modern_greek": "φτιάχνουμε ξύλινους συνδέσμους.",
+          "editorial_note": "γόμφοι: πάσσαλοι, πείροι ή σύνδεσμοι. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 42a",
+          "grc": "ἔχω γὰρ ἐπιτήδειον ἄνδρα ἐν αὐτῇ.",
+          "source_grc_sha256": "f8b9983997ade67627d5d9e3d155c9ff89c9e24cf21ffbede9e4e6f9cf8ce263",
+          "modern_greek": "Γιατί έχω εκεί έναν δικό μου άνθρωπο.",
+          "editorial_note": "ἐπιτήδειος: οικείος, φίλος ή κατάλληλος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "cxa-aa",
+      "bundle": "eulogikon-cxa-aa",
+      "title": "Ἀποσπάσματα περὶ Βίου",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-cxa-aa-source.json",
+      "source_blob_sha": "0a8bba8a7083d1521a54a6d099b235e3d2cbd0ef",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "grc": "ταγηνίας ἤδη",
+          "source_grc_sha256": "0a4345dc4f1af9e4ca17d1d3fbc7328d11aa73106b02799186946030bddbbbef",
+          "modern_greek": "Τηγανίτες έχεις κιόλας",
+          "editorial_note": "Παράλληλο cxa-ab. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "grc": "τεθέασαι",
+          "source_grc_sha256": "82223b78b8bef977543a30cba169df6c90bccae33565572481e2888475e62aed",
+          "modern_greek": "δει",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "grc": "χλιαροὺς σίζοντας, ὅταν αὐτοῖσιν ἐπιχέῃς μέλι;",
+          "source_grc_sha256": "51ae801065a53c9c62c1857dee6780439a6727e866019e3a68e180c7e635c126",
+          "modern_greek": "χλιαρές να τσιτσιρίζουν, όταν τους περιχύνεις μέλι;",
+          "editorial_note": "Ίδια απόδοση του παράλληλου. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "4",
+          "label": "book 2.1",
+          "grc": "καὶ ταῦτα μέν μοι τῶν κακῶν",
+          "source_grc_sha256": "b919bef00f6b5a755b5ced2952f31f2e9309e46564b5a34e966ab0a11df9dded",
+          "modern_greek": "Κι αυτά για μένα είναι",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "5",
+          "label": "book 2.2",
+          "grc": "παροψίδες.",
+          "source_grc_sha256": "ccc5aa7fad55b665fed13607111a5640b60e80f61bedb16c1101f27f68f25c09",
+          "modern_greek": "τα συνοδευτικά πιάτα των συμφορών.",
+          "editorial_note": "Κωμική μεταφορά. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "6",
+          "label": "book 3.1",
+          "grc": "λούσαντα",
+          "source_grc_sha256": "6260bceee0edc8b48052a91124707000ec02d5a81263b770cf9106a22b3d0ea3",
+          "modern_greek": "Αφού λουστεί κανείς,",
+          "editorial_note": "Συνέχεια. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "7",
+          "label": "book 3.2",
+          "grc": "χρὴ καὶ βακκάριδι κεχριμένον.",
+          "source_grc_sha256": "063f8e461c2d831d521d6517144ed14a33bde7d1d1136b0f0a2555a80467b473",
+          "modern_greek": "πρέπει να έχει αλειφθεί και με βάκκαρη [αρωματική ουσία].",
+          "editorial_note": "Αρωματική ουσία. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "8",
+          "label": "book 4",
+          "grc": "ὀνειρομάντεσιν ἀναλύταις",
+          "source_grc_sha256": "65c601fcf4c4e2c00394576dae1bcd43009b2a306574b0f32efb56f33cf5a0aa",
+          "modern_greek": "Σε ονειρομάντεις που ερμηνεύουν [τα όνειρα].",
+          "editorial_note": "ἀναλύταις: ερμηνευτές, προσωρινή απόδοση. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "9",
+          "label": "book 5",
+          "grc": "οὐκ ἔστιν οὐδεὶς οὐδ’ ὁ Μυσῶν ἔσχατος.",
+          "source_grc_sha256": "46d27f59818582ed5e5b6de8db9d9db1136dc35f59efd3e880207f76ad812993",
+          "modern_greek": "Δεν υπάρχει κανείς, ούτε κι ο έσχατος των Μυσών [παροιμιώδης έκφραση].",
+          "editorial_note": "Παροιμιακό σχήμα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "10",
+          "label": "book 6",
+          "grc": "εἰπέ μοι, νυνδὴ μὲν ὤμνυς μὴ γεγονέναι, νῦν δὲ φῄς.",
+          "source_grc_sha256": "44f33cf9e8502847cefa51f120fc258400b3ee4cbfb26a4ae1b91c0b7a4b89ce",
+          "modern_greek": "Πες μου: πριν λίγο ορκιζόσουν πως δεν είχε συμβεί, τώρα όμως λες πως συνέβη.",
+          "editorial_note": "Ίδιο χωρίο με cxa-ab. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "11",
+          "label": "book 7",
+          "grc": "ἀπρόστομον (ξίφος)",
+          "source_grc_sha256": "1921bea96ea9bd5d04c2b3e1b24cfc8217e5dc55ab11d47dcc2e1670a216ab96",
+          "modern_greek": "Ξίφος χωρίς στόμιο/κόψη [αβέβαιη σημασία].",
+          "editorial_note": "ἀπρόστομον: αβέβαιη ειδική σημασία· χρειάζεται λεξικογραφικός έλεγχος. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    },
+    {
+      "work_id": "ehy-ac",
+      "bundle": "eulogikon-ehy-ac",
+      "title": "Ἀπόσπασμα",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-ehy-ac-source.json",
+      "source_blob_sha": "5abf3cd5eab2081434b6acf4c052fe5ddb805cdf",
+      "review_status": "INTERNAL_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "66bis.(l1)",
+          "grc": "PAP. OX. 2389 fr. 6 col. 1, 16—19 (s. 1 II p.; vol. 24, 1957, 37f.",
+          "source_grc_sha256": "0113da56c7f4713723ea2e0a5af04d4055ec29257aba16b19ac630f5e56f0eae",
+          "modern_greek": null,
+          "editorial_note": "Βιβλιογραφική εγγραφή. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        },
+        {
+          "ref": "2",
+          "label": "66bis.(l1)",
+          "grc": "[Taf. 5]; Schol. B Alkm. F 1, 59 Page [Lyrica Graeca selecta, 1958, 7]) ... περὶ δὲ τῶ[ν Κολαξαί]ων ˈ [ Κτησί α ]ς ὁ Κν [ ίδ ι ]ος δια[ ]νεαμ[ ]ˈ[ ] .. ιως γρ[ ]δε . [ ]ˈ[ ] τὸν πόντον τοῦτο[ν]",
+          "source_grc_sha256": "d5dd4922a6cdf7c6f74d1ffd768086b0cb1eab1b0a61a0a70374fd59efa04db1",
+          "modern_greek": "[Σχόλιο Β στον Αλκμάνα, έκδ. Page.] […] σχετικά με τους [Κολαξαίους], ο [Κτησίας] ο Κνίδιος […] αυτή τη θάλασσα […]",
+          "editorial_note": "Οι αποκαταστάσεις κύριων ονομάτων είναι εκδοτικές. Δεν συμπληρώνεται το χαμένο ρήμα. Διατηρούνται οι εκδοτικές αβεβαιότητες.",
+          "requires_philological_review": true
+        }
+      ]
+    }
+  ]
+}
