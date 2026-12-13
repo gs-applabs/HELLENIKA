@@ -1,0 +1,162 @@
+{
+  "pass": 592,
+  "status": "VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "index_sha256": "f3f69de9ed388b907c05a4c510ace925290ffe4f9942b11b7c8c2698bf473d84",
+  "library": {
+    "works": 4067,
+    "original_records": 735090,
+    "source_sections": 735090,
+    "el": {
+      "covered": 50595,
+      "missing": 684495,
+      "draft_marked": 10334,
+      "phases": {
+        "NOT_STARTED": 2354,
+        "COMPLETE_COVERAGE": 1663,
+        "PARTIAL": 50
+      },
+      "percent": 6.8828
+    },
+    "en": {
+      "covered": 51340,
+      "missing": 683750,
+      "draft_marked": 2250,
+      "phases": {
+        "NOT_STARTED": 2793,
+        "COMPLETE_COVERAGE": 1250,
+        "PARTIAL": 24
+      },
+      "percent": 6.9842
+    },
+    "bilingual_complete": 1244,
+    "front_assets_present": 4067,
+    "portraits": {
+      "SERIES_SEAL": 3371,
+      "AUTHOR_PORTRAIT": 696
+    },
+    "illustrations": {
+      "GENRE": 3832,
+      "THEMATIC": 198,
+      "SPECIFIC": 36,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 1346,
+    "missing_two_paragraphs": 2721,
+    "individually_render_certified": 0
+  },
+  "aristotle": {
+    "works": 56,
+    "original_records": 5754,
+    "source_sections": 5754,
+    "el": {
+      "covered": 5754,
+      "missing": 0,
+      "draft_marked": 2203,
+      "phases": {
+        "COMPLETE_COVERAGE": 56
+      },
+      "percent": 100.0
+    },
+    "en": {
+      "covered": 3291,
+      "missing": 2463,
+      "draft_marked": 2185,
+      "phases": {
+        "PARTIAL": 11,
+        "COMPLETE_COVERAGE": 45
+      },
+      "percent": 57.195
+    },
+    "bilingual_complete": 45,
+    "front_assets_present": 56,
+    "portraits": {
+      "AUTHOR_PORTRAIT": 56
+    },
+    "illustrations": {
+      "GENRE": 37,
+      "THEMATIC": 18,
+      "SPECIFIC": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 56,
+    "missing_two_paragraphs": 0,
+    "individually_render_certified": 0
+  },
+  "distinct_asset_files": 94,
+  "scope": "Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation.",
+  "short_untranslated": {
+    "eligible_works": 2354,
+    "exported_works": 100
+  },
+  "short_drafts": {
+    "first_group_total": 100,
+    "first_group_processed": 100,
+    "draft_records": 338,
+    "draft_sections": 2745,
+    "reviewed_integration_candidates": 0,
+    "next_group_exported": 100
+  },
+  "short_extra_rank": {
+    "baseline_pass": 569,
+    "records": 483,
+    "source_sections": 2474,
+    "nonzero_greek_token_records": 483,
+    "exported_sources": 95
+  },
+  "editorial_queue": {
+    "remaining": 2721,
+    "shard_size": 50,
+    "shards": 55
+  },
+  "translated_works": {
+    "works": 1719,
+    "original_records": 58726,
+    "source_sections": 58726,
+    "el": {
+      "covered": 50595,
+      "missing": 8131,
+      "draft_marked": 10334,
+      "phases": {
+        "COMPLETE_COVERAGE": 1663,
+        "PARTIAL": 50,
+        "NOT_STARTED": 6
+      },
+      "percent": 86.1543
+    },
+    "en": {
+      "covered": 51340,
+      "missing": 7386,
+      "draft_marked": 2250,
+      "phases": {
+        "COMPLETE_COVERAGE": 1250,
+        "NOT_STARTED": 445,
+        "PARTIAL": 24
+      },
+      "percent": 87.4229
+    },
+    "bilingual_complete": 1244,
+    "front_assets_present": 1719,
+    "portraits": {
+      "SERIES_SEAL": 1401,
+      "AUTHOR_PORTRAIT": 318
+    },
+    "illustrations": {
+      "GENRE": 1587,
+      "SPECIFIC": 33,
+      "THEMATIC": 98,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 618,
+    "missing_two_paragraphs": 1101,
+    "individually_render_certified": 0
+  }
+}
