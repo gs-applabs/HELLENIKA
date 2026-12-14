@@ -1,0 +1,534 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "BIL02",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/BIL02-four-authors-bilingual.json",
+  "expected_new_en": 46,
+  "works": [
+    {
+      "work_id": "gzo-aa",
+      "bundle": "eulogikon-gzo-aa",
+      "expected_base_en": 0,
+      "expected_total": 7,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "a7953a1a9865ab4690a4a9408166ec193bc642def4f365ce409eb4b8edda0688",
+          "source_language": "grc",
+          "english": "Just as",
+          "editorial_note": "οἷα introduces a comparison.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "de8ad9abd671953c890e2c654a97ca15be7de180f932f843c053facdcdafce1c",
+          "source_language": "grc",
+          "english": "the dear",
+          "editorial_note": "παίζουσιν suggests play or dance; the subject follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "6803b4f7d1f8cf9f4fa537a8a6521f48837e9bf6aeb06c4b1565828c5c249c35",
+          "source_language": "grc",
+          "english": "virgin daughters of the Lydians dance, lightly",
+          "editorial_note": "κοῦφα modifies the following participle.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "60b980c6b0e16c368867b5f5352aca34f5c60e1da751656af55c04ea4aabf99d",
+          "source_language": "grc",
+          "english": "tossing their hair and beating time",
+          "editorial_note": "κἀνακρούουσαι contracts καὶ ἀνακρούουσαι.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "c5f6c8962b92b9d53c54a6106c3efd25c888fa1342eac25d89573568ea46f208",
+          "source_language": "grc",
+          "english": "with both hands, beside Ephesian",
+          "editorial_note": "χεροῖν is dual; Ἐφεσίαν qualifies Artemis. The line marker is not text.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "book 1.6",
+          "source_grc_sha256": "bcd95727d174c922e5d46d8b06b79764368d2090ba6281c2f45bcc0a69a34a5e",
+          "source_language": "grc",
+          "english": "Artemis, most beautiful [uncertain reading], and lowering one hip while lifting the other, as a wagtail hops.",
+          "editorial_note": "καλλίσταν may qualify Artemis; the shift to singular remains difficult. κίγκλος is probably a wagtail.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "book 3",
+          "source_grc_sha256": "54732b01c219d517aae44964e093d9bc2b784c20866cf800d6bc1399a53eb50b",
+          "source_language": "grc",
+          "english": "And the lambs bleat for lack of milk.",
+          "editorial_note": "ὑπό with the genitive expresses cause; the reading ἀγαλαξίας is retained.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "gzo-ab",
+      "bundle": "eulogikon-gzo-ab",
+      "expected_base_en": 0,
+      "expected_total": 7,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "394cd9f4afb3c4a8e0c2d1e22385cee3208b7a47420df80e9692995d6ed38822",
+          "source_language": "grc",
+          "english": "Just as",
+          "editorial_note": "οἷα introduces a comparison.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "de8ad9abd671953c890e2c654a97ca15be7de180f932f843c053facdcdafce1c",
+          "source_language": "grc",
+          "english": "the dear",
+          "editorial_note": "παίζουσιν suggests play or dance; the subject follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "6803b4f7d1f8cf9f4fa537a8a6521f48837e9bf6aeb06c4b1565828c5c249c35",
+          "source_language": "grc",
+          "english": "virgin daughters of the Lydians dance, lightly",
+          "editorial_note": "κοῦφα modifies the following participle.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "60b980c6b0e16c368867b5f5352aca34f5c60e1da751656af55c04ea4aabf99d",
+          "source_language": "grc",
+          "english": "tossing their hair and beating time",
+          "editorial_note": "κἀνακρούουσαι contracts καὶ ἀνακρούουσαι.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "c5f6c8962b92b9d53c54a6106c3efd25c888fa1342eac25d89573568ea46f208",
+          "source_language": "grc",
+          "english": "with both hands, beside Ephesian",
+          "editorial_note": "χεροῖν is dual; Ἐφεσίαν qualifies Artemis. The line marker is not text.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "book 1.6",
+          "source_grc_sha256": "d28a4401385749477b23d495ea6753ff78ae82506a3051b0ef1b5059ac7bb743",
+          "source_language": "grc",
+          "english": "Artemis, as beautifully as one might [uncertain syntax], and lowering one hip while lifting the other, as a wagtail hops.",
+          "editorial_note": "κάλλιστ’ ἄν differs from καλλίσταν; an adverbial rendering is offered without silent emendation.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "book 1",
+          "source_grc_sha256": "ca7ede2ee495a690c0cdd65be05c13935f7406b1a91d8ebe3921ef786b687735",
+          "source_language": "grc",
+          "english": "And the lambs bleat for lack of milk.",
+          "editorial_note": "ἀγαλακτίας means lack of milk; the differing label is retained.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "jzq-aa",
+      "bundle": "eulogikon-jzq-aa",
+      "expected_base_en": 0,
+      "expected_total": 5,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "3eb9e36fc076dd175e706b8c87315925a4c6afdd7b21dc57a321b31298789d9c",
+          "source_language": "grc",
+          "english": "S: The king drank to him, presenting him with a village",
+          "editorial_note": "προέπιεν with κώμην conveys a gift at a toast; speaker S is retained.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
+          "source_language": "grc",
+          "english": "of some sort. B: Is this a new",
+          "editorial_note": "τινά modifies κώμην; καινόν begins a question.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
+          "source_language": "grc",
+          "english": "kind of",
+          "editorial_note": "γέγονε νῦν marks recent novelty; the question continues.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
+          "source_language": "grc",
+          "english": "drinking cup that has appeared now? S: Why, it is a village",
+          "editorial_note": "The confusion between village and drinking cup is the comic pivot.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "d429673095f3338d6ff0a98d7f6456271907e8af51144a0075ae9478e580ef70",
+          "source_language": "grc",
+          "english": "near Thuria. B: My mind had wandered entirely to the Rhodian [cups] and the troublesome young men, Sosias.",
+          "editorial_note": "Ῥοδιακάς is feminine, perhaps with κύλικας understood; the supplement is bracketed.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "jzq-ab",
+      "bundle": "eulogikon-jzq-ab",
+      "expected_base_en": 0,
+      "expected_total": 5,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "fea078f1331e580ae5e5d52548cc6c05e5882327ec1fbf80726e2172f1068f44",
+          "source_language": "grc",
+          "english": "[B:] The king drank to him, presenting him with a village",
+          "editorial_note": "The [spk_β] marker differs from S in the parallel record and is not silently corrected.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "9331aa1f5dae9465912e5618c640fef54de011b4745d4035c5a34f4aa119ef4a",
+          "source_language": "grc",
+          "english": "of some sort. B: Is this a new",
+          "editorial_note": "τινά modifies κώμην; καινόν begins a question.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "8c73b8f3b725198d9f1113978e0b1684c4e89aa94b4054c2858ee781634cd594",
+          "source_language": "grc",
+          "english": "kind of",
+          "editorial_note": "γέγονε νῦν marks recent novelty; the question continues.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "0f037cc38a18cf741c2b9201e5eae5b5c6b10580d63338ba13809af4d17c42ed",
+          "source_language": "grc",
+          "english": "drinking cup that has appeared now? S: Why, it is a village",
+          "editorial_note": "The confusion between village and drinking cup is the comic pivot.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.5",
+          "source_grc_sha256": "3c5e2cef8c03a90909651ab37df69d04553f0a0f0c4f041a3be561ba89f7bcda",
+          "source_language": "grc",
+          "english": "near Thuria. B: My mind had wandered entirely to the Rhodian [cups] and the troublesome young men, Sosias.",
+          "editorial_note": "Ῥοδιακάς is feminine, perhaps with κύλικας understood; the supplement is bracketed.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "fqy-aa",
+      "bundle": "eulogikon-fqy-aa",
+      "expected_base_en": 0,
+      "expected_total": 4,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "5e18f099b593c4a06838be8869c7c854f0f6425cc33c011e82f9269b29bfa990",
+          "source_language": "grc",
+          "english": "Alectryon, the man",
+          "editorial_note": "The name Alectryon also means cock; the pun follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "9014c81fb47455d30bfbaa2b3d5d960e20190667fabf6c7c738e95c374097c9b",
+          "source_language": "grc",
+          "english": "of Philip,",
+          "editorial_note": "The genitive links him to Philip without specifying an office.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "24fb122a158f4e716d1d2748d6dc7dc771b1be1686c5f1081d20eb925f17142b",
+          "source_language": "grc",
+          "english": "he caught crowing at an untimely hour and wandering about, and cut him to pieces; for he did not yet have a crest. Having cut up one,",
+          "editorial_note": "Crowing and crest sustain the rooster imagery; Chares, the subject, follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "e68f3919dc57347c52ed18c423ed8d8b2dead3f09df0df4ea577cdf07870c6db",
+          "source_language": "grc",
+          "english": "Chares of the Athenians then fed a great many at dinner — so noble a man he was.",
+          "editorial_note": "γενναῖος allows irony, not a secure historical assessment.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "fqy-ab",
+      "bundle": "eulogikon-fqy-ab",
+      "expected_base_en": 0,
+      "expected_total": 4,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "5e18f099b593c4a06838be8869c7c854f0f6425cc33c011e82f9269b29bfa990",
+          "source_language": "grc",
+          "english": "Alectryon, the man",
+          "editorial_note": "The name Alectryon also means cock; the pun follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "9014c81fb47455d30bfbaa2b3d5d960e20190667fabf6c7c738e95c374097c9b",
+          "source_language": "grc",
+          "english": "of Philip,",
+          "editorial_note": "The genitive links him to Philip without specifying an office.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "24fb122a158f4e716d1d2748d6dc7dc771b1be1686c5f1081d20eb925f17142b",
+          "source_language": "grc",
+          "english": "he caught crowing at an untimely hour and wandering about, and cut him to pieces; for he did not yet have a crest. Having cut up one,",
+          "editorial_note": "Crowing and crest sustain the rooster imagery; Chares, the subject, follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "e68f3919dc57347c52ed18c423ed8d8b2dead3f09df0df4ea577cdf07870c6db",
+          "source_language": "grc",
+          "english": "Chares of the Athenians then fed a great many at dinner — so noble a man he was.",
+          "editorial_note": "γενναῖος allows irony, not a secure historical assessment.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "fvo-aa",
+      "bundle": "eulogikon-fvo-aa",
+      "expected_base_en": 0,
+      "expected_total": 7,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "db65d55a19c9b91e46054c782582fa8c7e36634549fbc4e26d309109ffd40ed5",
+          "source_language": "grc",
+          "english": "And they danced as prawns on hot coals",
+          "editorial_note": "ὠρχοῦντο is imperfect; the comparison continues.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "49cb207b5565ea4d99e566104b86c49649cc5c461957a027f4a5cd9ae01f9866",
+          "source_language": "grc",
+          "english": "leap, curled up.",
+          "editorial_note": "κυρταί agrees with καρῖδες, not the dancers.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 2",
+          "source_grc_sha256": "7ebd740d990ed72d1bf2ed5c7d9595728559e3d39e9512710957f4a7a27849c9",
+          "source_language": "grc",
+          "english": "Curled prawns together on dry ground.",
+          "editorial_note": "πέδον means ground, not a cooking vessel.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 3.1",
+          "source_grc_sha256": "4460bd81417e1291fa723322f892f23ff927e8bdc44171efb5b459cd0b5781ee",
+          "source_language": "grc",
+          "english": "Libyan",
+          "editorial_note": "The adjective qualifies πέπερι in the next record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 3.2",
+          "source_grc_sha256": "f1b1525d0f9d60e442138e192dc4167b9b74c70864620af49d284f7ca32ee1fa",
+          "source_language": "grc",
+          "english": "pepper too, incense, a book",
+          "editorial_note": "τε links items in a list; the genitive Πλάτωνος follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "book 3.3",
+          "source_grc_sha256": "c6f393de2a5ca3478cf64119d261d0c6c05e160bc6aee9bdf0a2e3d0260bce05",
+          "source_language": "grc",
+          "english": "of Plato, a crazy one.",
+          "editorial_note": "Neuter ἐμβρόντητον most likely qualifies βυβλίον, not Plato personally.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "book 5",
+          "source_grc_sha256": "38f0b0541732781bc73af176260383e179585395ed22aea088d43cdd48855228",
+          "source_language": "grc",
+          "english": "He anoints himself with Carian oil.",
+          "editorial_note": "The dative denotes means; the subject is not named.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "fvo-ab",
+      "bundle": "eulogikon-fvo-ab",
+      "expected_base_en": 0,
+      "expected_total": 7,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "11f80becd13f788f1ba7555a0a7e5c218135274feb36caf75a0f958aec5595ea",
+          "source_language": "grc",
+          "english": "They danced as prawns on hot coals",
+          "editorial_note": "ὠρχοῦντο is imperfect; the comparison continues.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "49cb207b5565ea4d99e566104b86c49649cc5c461957a027f4a5cd9ae01f9866",
+          "source_language": "grc",
+          "english": "leap, curled up.",
+          "editorial_note": "κυρταί agrees with καρῖδες, not the dancers.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1",
+          "source_grc_sha256": "2723bb9edc584944ba71a9da37fe8d155954bba2a4f147cb7dba572c25f21c81",
+          "source_language": "grc",
+          "english": "Curled prawns together on dry ground.",
+          "editorial_note": "πέδον means ground, not a cooking vessel.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2.1",
+          "source_grc_sha256": "4460bd81417e1291fa723322f892f23ff927e8bdc44171efb5b459cd0b5781ee",
+          "source_language": "grc",
+          "english": "Libyan",
+          "editorial_note": "The adjective qualifies πέπερι in the next record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 2.2",
+          "source_grc_sha256": "33ec526adb4a1054cfc2451aee26c79fc3ad7afea30146efecfd8d8905def6e5",
+          "source_language": "grc",
+          "english": "pepper too, incense, a book",
+          "editorial_note": "τε links items in a list; the genitive Πλάτωνος follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "book 2.3",
+          "source_grc_sha256": "f6ca31d403861995742c2a3d23e598d939080385e442e9728a2b8f888fb8d3d5",
+          "source_language": "grc",
+          "english": "of Plato, a crazy one.",
+          "editorial_note": "ἐμβρόντητον most likely agrees with βιβλίον, a spelling variant of βυβλίον.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "book 3",
+          "source_grc_sha256": "453ae0e2aca0e8dd6fafb06cf2cf66150ce0596b948413dc7a96238d8abcb4ef",
+          "source_language": "grc",
+          "english": "He anoints himself with Carian oil.",
+          "editorial_note": "The dative denotes means; the subject is not named.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}
