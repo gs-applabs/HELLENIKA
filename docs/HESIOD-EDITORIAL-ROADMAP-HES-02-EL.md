@@ -40,3 +40,5 @@
 - P858: Catalogue ref 29 (13989 source characters), 15 ordered source-matched witness spans including 11 new translated spans and explicit leading letter trace. EL+EN draft integrated; refs 30–31 remain partial. Indexed expected Hesiod 116/123 (94.31% each), Catalogue 25/31. Independent review and new CI pending.
 
 - P859: Catalogue ref 30 (13999 source characters), 11 ordered source-matched witness spans including 9 new translated spans. EL+EN draft integrated; ref 31 remains partial. Indexed expected Hesiod 117/123 (95.12% each), Catalogue 26/31. Independent review and new CI pending.
+
+- P860: Catalogue ref 31 (12753 source characters), 9 ordered source-matched witness spans including 8 new translated spans. EL+EN draft integrated. All five long refs 24,25,29–31 now integrated as bilingual drafts; four nonlexical Catalogue refs and genealogy ref 5 remain explicit exclusions. Indexed expected Hesiod 118/123 (95.93% each), Catalogue 27/31; 118/118 eligible refs have draft coverage, not philological or A5 certification. Independent review and new CI pending.
