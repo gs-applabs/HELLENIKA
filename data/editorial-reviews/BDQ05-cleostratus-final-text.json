@@ -1,0 +1,189 @@
+{
+  "format": "HELLENIKA final bilingual AI text review v1",
+  "pass": "BDQ05",
+  "author_id": "bdq",
+  "status": "AI_TEXT_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+  "scope": "Translations, source comparison, bilingual apparatus and two-paragraph synopses only; artwork excluded by user",
+  "base_commit": "958f764b3da44c7bbbfdd542a6e4dd6935d02d69",
+  "prior_reviews": [
+    {
+      "path": "data/editorial-reviews/BDQ01-cleostratus-el.json",
+      "blob": "aba2b34643850e5889176ee9194b684c6835b9cf"
+    },
+    {
+      "path": "data/english-edition-reviews/EN-BDQ02-cleostratus.json",
+      "blob": "63bb6fe61b9075d059427cc957774f1c110d5a75"
+    }
+  ],
+  "counts": {
+    "works": 2,
+    "sections": 9,
+    "el_complete": 9,
+    "en_complete": 9,
+    "retained": 8,
+    "revised_both": 1,
+    "synopses": 2,
+    "paragraphs": 4
+  },
+  "sections": [
+    {
+      "work_id": "bdq-aa",
+      "ref": "1",
+      "label": "1275 001.1",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "source_grc_sha256": "2fe9e334459e89116599c3a54e644ec9765097a0216c4ad68dc8e1d081226a53",
+      "source_language": "grc",
+      "decision": "RETAIN",
+      "previous_el": "[Θεόφραστος, Περί σημείων 4:] Γι’ αυτό και σε ορισμένους τόπους αναδείχθηκαν μερικοί καλοί αστρονόμοι, όπως ο Ματρικέτας στη Μήθυμνα, παρατηρώντας από τον Λεπέτυμνο, και ο Κλεόστρατος στην Τένεδο, από την Ίδη· και ο Φαεινός στην Αθήνα παρατήρησε από τον Λυκαβηττό όσα αφορούν τις τροπές του ήλιου. Από αυτόν διδάχθηκε ο Μέτων και κατάρτισε τον κύκλο των δεκαεννέα [ετών]. Ο Φαεινός ήταν μέτοικος στην Αθήνα, ενώ ο Μέτων Αθηναίος.",
+      "previous_en": "[Theophrastus, On Signs 4:] This is also why some good astronomers have emerged in particular localities: for instance, Matriketas at Methymna, observing from Lepetymnus, and Cleostratus at Tenedos, from Ida. At Athens, Phaeinus took note of the phenomena connected with the solstices from Lycabettus. Meton learned from him and drew up the cycle of nineteen [years]. Phaeinus was a resident alien at Athens, whereas Meton was an Athenian.",
+      "final_el": "[Θεόφραστος, Περί σημείων 4:] Γι’ αυτό και σε ορισμένους τόπους αναδείχθηκαν μερικοί καλοί αστρονόμοι, όπως ο Ματρικέτας στη Μήθυμνα, παρατηρώντας από τον Λεπέτυμνο, και ο Κλεόστρατος στην Τένεδο, από την Ίδη· και ο Φαεινός στην Αθήνα παρατήρησε από τον Λυκαβηττό όσα αφορούν τις τροπές του ήλιου. Από αυτόν διδάχθηκε ο Μέτων και κατάρτισε τον κύκλο των δεκαεννέα [ετών]. Ο Φαεινός ήταν μέτοικος στην Αθήνα, ενώ ο Μέτων Αθηναίος.",
+      "final_en": "[Theophrastus, On Signs 4:] This is also why some good astronomers have emerged in particular localities: for instance, Matriketas at Methymna, observing from Lepetymnus, and Cleostratus at Tenedos, from Ida. At Athens, Phaeinus took note of the phenomena connected with the solstices from Lycabettus. Meton learned from him and drew up the cycle of nineteen [years]. Phaeinus was a resident alien at Athens, whereas Meton was an Athenian.",
+      "editorial_note": "Η φράση ἀπό + γενική υποδηλώνει τόπο παρατήρησης: Λεπέτυμνος, Ίδη, Λυκαβηττός. Οι τροπαί είναι οι ηλιακές τροπές (ηλιοστάσια). Το παρ’ οὗ αναφέρεται στον Φαεινό· ο δεκαεννεαετής κύκλος αποδίδεται στον Μέτωνα. Τα [έτη] είναι εκδοτικό συμπλήρωμα.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-aa",
+      "ref": "2",
+      "label": "1275 001.2",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "source_grc_sha256": "19b0c34fba42de1701501bf3ef2a0b69ca125fc437a5ed2ab826870cfb9f1e58",
+      "source_language": "grc",
+      "decision": "RETAIN",
+      "previous_el": "[Σκύλαξ 95:] Απέναντι από αυτά βρίσκεται το νησί της Τενέδου, με λιμάνι· από εκεί κατάγεται ο Κλεόστρατος ο αστρονόμος.",
+      "previous_en": "[Scylax 95:] Opposite these places lies the island of Tenedos, with a harbour; Cleostratus the astronomer is from there.",
+      "final_el": "[Σκύλαξ 95:] Απέναντι από αυτά βρίσκεται το νησί της Τενέδου, με λιμάνι· από εκεί κατάγεται ο Κλεόστρατος ο αστρονόμος.",
+      "final_en": "[Scylax 95:] Opposite these places lies the island of Tenedos, with a harbour; Cleostratus the astronomer is from there.",
+      "editorial_note": "Το κατὰ ταῦτα παραπέμπει στην προηγούμενη γεωγραφική περιγραφή, που δεν περιλαμβάνεται στο απόσπασμα. Ο χαρακτηρισμός ἀστρολόγος εδώ αφορά την παρατήρηση και μελέτη των άστρων, όχι κατ’ ανάγκην τη νεότερη έννοια της αστρολογίας.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-aa",
+      "ref": "3",
+      "label": "1275 001.3",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "source_grc_sha256": "82d19c431571d1e56fa1a062f8a9f47ece19253bc9a0dd70f923e917214fe8cc",
+      "source_language": "grc",
+      "decision": "RETAIN",
+      "previous_el": "[Βίος Αράτου V 2.5, σ. 324.10 Maass:] Γιατί πολλοί άλλοι επίσης έγραψαν Φαινόμενα [εκτός από τον Άρατο], και ο Κλεόστρατος και ο Σμίνθης και ο Αλέξανδρος ο Αιτωλός κτλ.",
+      "previous_en": "[Life of Aratus V 2.5, p. 324, line 10, Maass:] For many others also wrote works entitled Phenomena [besides Aratus], including Cleostratus, Sminthes and Alexander of Aetolia, and so forth.",
+      "final_el": "[Βίος Αράτου V 2.5, σ. 324.10 Maass:] Γιατί πολλοί άλλοι επίσης έγραψαν Φαινόμενα [εκτός από τον Άρατο], και ο Κλεόστρατος και ο Σμίνθης και ο Αλέξανδρος ο Αιτωλός κτλ.",
+      "final_en": "[Life of Aratus V 2.5, p. 324, line 10, Maass:] For many others also wrote works entitled Phenomena [besides Aratus], including Cleostratus, Sminthes and Alexander of Aetolia, and so forth.",
+      "editorial_note": "Τα Φαινόμενα είναι τίτλος έργων περί ουράνιων φαινομένων. Η παρένθεση [auber Arat] στο ψηφιακό πρωτότυπο πιθανώς αποδίδει το γερμανικό außer Arat («εκτός από τον Άρατο»). Πρόκειται για πιθανή αστοχία OCR της εκδοτικής σημείωσης, όχι για ελληνική γραφή. Η αποκατάσταση παραμένει υπό αίρεση μέχρι την αντιπαραβολή με την έντυπη έκδοση· το κτλ. σηματοδοτεί περικοπή.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-aa",
+      "ref": "4",
+      "label": "1275 001.3a",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "source_grc_sha256": "7008afd19ef54fca5bc0b2a054bcd41945e88af8028c0ab1479ccf88ed05b930",
+      "source_language": "grc",
+      "decision": "RETAIN",
+      "previous_el": "[Αστρονομικός κατάλογος, έκδ. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Κλεόστρατος ο Τενέδιος.",
+      "previous_en": "[Astronomical catalogue, ed. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Cleostratus of Tenedos.",
+      "final_el": "[Αστρονομικός κατάλογος, έκδ. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Κλεόστρατος ο Τενέδιος.",
+      "final_en": "[Astronomical catalogue, ed. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Cleostratus of Tenedos.",
+      "editorial_note": "Ο κατάλογος μαρτυρεί μόνο το όνομα και το εθνικό επίθετο Τενέδιος. Η παραπομπή Maass / Wilamowitz, Philologische Untersuchungen XII, 121 είναι βιβλιογραφική και δεν προσθέτει στοιχεία για τη ζωή ή την εποχή του συγγραφέα.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-aa",
+      "ref": "5",
+      "label": "1275 001.4",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "source_grc_sha256": "e9fb742f06abc357ded0823961115185a6c510418f43d7d7394871d185a9a598",
+      "source_language": "grc",
+      "decision": "RETAIN",
+      "previous_el": "[Αθήναιος VII 278A:] Ο δεξιοτέχνης στην παρασκευή εδεσμάτων Αρχέστρατος, στη Γαστρολογία (έτσι λέει ο Λυκόφρων στο Περί κωμωδίας ότι τιτλοφορείται, όπως τιτλοφορείται Αστρολογία το έργο του Κλεοστράτου του Τενεδιού), κτλ.",
+      "previous_en": "[Athenaeus VII 278A:] And Archestratus, the skilful deviser of dishes, in his Gastrology (for Lycophron says in On Comedy that this is its title, by analogy with the Astronomy of Cleostratus of Tenedos), and so forth.",
+      "final_el": "[Αθήναιος VII 278A:] Ο δεξιοτέχνης στην παρασκευή εδεσμάτων Αρχέστρατος, στη Γαστρολογία (έτσι λέει ο Λυκόφρων στο Περί κωμωδίας ότι τιτλοφορείται, όπως τιτλοφορείται Αστρολογία το έργο του Κλεοστράτου του Τενεδιού), κτλ.",
+      "final_en": "[Athenaeus VII 278A:] And Archestratus, the skilful deviser of dishes, in his Gastrology (for Lycophron says in On Comedy that this is its title, by analogy with the Astronomy of Cleostratus of Tenedos), and so forth.",
+      "editorial_note": "Ο Αθήναιος παραθέτει τη μαρτυρία του Λυκόφρονα για τον τίτλο Γαστρολογία, σε αναλογία με την Ἀστρολογία του Κλεοστράτου. Ο χαρακτηρισμός ὀψοδαίδαλος αφορά τη μαγειρική επινοητικότητα του Αρχέστρατου. Η παράθεση είναι αποσπασματική· δεν ανασυντίθεται το περιεχόμενο του χαμένου έργου.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-ab",
+      "ref": "1",
+      "label": "1275 002.1",
+      "source_blob": "805134d0e8a759498d8d2c0074201b95ebd10337",
+      "delta_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e",
+      "source_grc_sha256": "a2c65bc64aec945cc64292fe69eea1e1ac835cf1df342c9c0496cbd3b2f7fb34",
+      "source_language": "grc",
+      "decision": "REVISE_EL_AND_EN",
+      "previous_el": "[Σχόλιο στον Ρήσο του Ευριπίδη, 528:] Ο Παρμενίσκος λοιπόν λέει ότι «πρώτα σημεία» ονομάζονται οι πρώτες μοίρες του Σκορπιού, επειδή οι αρχαίοι τις ονόμαζαν έτσι, καθώς μαζί τους αρχίζει να δύει ο Βοώτης. Ο Κλεόστρατος ο Τενέδιος, [αρχαίος αστρονόμος, λέγεται ότι μίλησε] ως εξής: «Αλλά όταν την ογδοηκοστή τρίτη ημέρα εξακολουθεί [να φαίνεται ο Αρκτοφύλακας, τότε τα πρώτα σημεία] του Σκορπιού πέφτουν στη θάλασσα μαζί με την αυγή που προβάλλει».",
+      "previous_en": "[Scholion on Euripides, Rhesus 528:] Parmeniscus says that the first degrees of Scorpio are called the 'first signs' because the ancients called them so, since Boötes begins to set together with them. Thus Cleostratus of Tenedos, [an early astronomer, is said to have spoken] as follows: 'But when on the eighty-third day [Arctophylax remains visible, then the first signs] of Scorpio fall into the sea together with the appearing dawn.'",
+      "final_el": "[Σχόλιο στον Ρήσο του Ευριπίδη, 528:] Ο Παρμενίσκος λοιπόν λέει ότι «πρώτα σημεία» ονομάζονται οι πρώτες μοίρες του Σκορπιού, επειδή οι αρχαίοι τις ονόμαζαν έτσι, καθώς μαζί τους αρχίζει να δύει ο Βοώτης. Ο Κλεόστρατος λοιπόν ο Τενέδιος, αρχαίος [αστρονόμος, λέγεται ότι μίλησε] ως εξής: «Αλλά όταν την ογδοηκοστή τρίτη ημέρα εξακολουθεί [να φαίνεται ο Αρκτοφύλακας, τότε τα πρώτα σημεία] του Σκορπιού πέφτουν στη θάλασσα μαζί με την αυγή που προβάλλει».",
+      "final_en": "[Scholion on Euripides, Rhesus 528:] Parmeniscus says that the first degrees of Scorpio are called the 'first signs' because the ancients called them so, since Boötes begins to set together with them. Thus Cleostratus of Tenedos, an early [astronomer, is said to have spoken] as follows: 'But when on the eighty-third day [Arctophylax] remains [visible, then the first signs] of Scorpio fall into the sea together with the appearing dawn.'",
+      "editorial_note": "Το ἀρχαῖον και το μένηισι ανήκουν στο παραδιδόμενο κείμενο, όχι στα συμπληρώματα 〈 〉. Στα αγγλικά το δεύτερο συμπλήρωμα χωρίζεται σε δύο ομάδες αγκυλών λόγω της φυσικής σειράς των λέξεων: [Arctophylax] remains [visible, then the first signs]. Το γοῦν αποδίδεται και στα νέα ελληνικά.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-ab",
+      "ref": "2",
+      "label": "1275 002.2",
+      "source_blob": "805134d0e8a759498d8d2c0074201b95ebd10337",
+      "delta_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e",
+      "source_grc_sha256": "9057797e88373bc4df56f84cd0f93245f97aa67bc2621d3fa7fb0f4234a0b4c6",
+      "source_language": "la",
+      "decision": "RETAIN",
+      "previous_el": "[Πλίνιος, Φυσική ιστορία II 31:] Έπειτα [παραδίδεται ότι αναγνώρισε] σε αυτό τα ζώδια ο Κλεόστρατος, και πρώτα του Κριού και του Τοξότη.",
+      "previous_en": "[Pliny, Natural History II 31:] Then Cleostratus [is said to have recognised] the signs in it, first those of Aries and Sagittarius.",
+      "final_el": "[Πλίνιος, Φυσική ιστορία II 31:] Έπειτα [παραδίδεται ότι αναγνώρισε] σε αυτό τα ζώδια ο Κλεόστρατος, και πρώτα του Κριού και του Τοξότη.",
+      "final_en": "[Pliny, Natural History II 31:] Then Cleostratus [is said to have recognised] the signs in it, first those of Aries and Sagittarius.",
+      "editorial_note": "Η λατινική φράση signa αφορά τα ζώδια στο συμφραζόμενο. Το in eo έχει αντωνυμική αναφορά έξω από το παρατιθέμενο χωρίο· δεν προστίθεται υποθετικό αντικείμενο. Το traditur δηλώνει μεταδιδόμενη πληροφορία, όχι βέβαιη ανακάλυψη των ζωδίων.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-ab",
+      "ref": "3",
+      "label": "1275 002.3",
+      "source_blob": "805134d0e8a759498d8d2c0074201b95ebd10337",
+      "delta_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e",
+      "source_grc_sha256": "3ac4950921297c443e031758e4911dce4418a818dc6b0ab377708150e2cd5f28",
+      "source_language": "la",
+      "decision": "RETAIN",
+      "previous_el": "[Υγίνος, Αστρονομία II 13:] Λέγεται ότι ο Κλεόστρατος ο Τενέδιος πρώτος υπέδειξε ανάμεσα στα άστρα τους Ερίφους.",
+      "previous_en": "[Hyginus, Astronomy II 13:] Cleostratus of Tenedos is said to have been the first to point out the Kids among the stars.",
+      "final_el": "[Υγίνος, Αστρονομία II 13:] Λέγεται ότι ο Κλεόστρατος ο Τενέδιος πρώτος υπέδειξε ανάμεσα στα άστρα τους Ερίφους.",
+      "final_en": "[Hyginus, Astronomy II 13:] Cleostratus of Tenedos is said to have been the first to point out the Kids among the stars.",
+      "editorial_note": "Οι Haedi (Έριφοι, Kids) είναι αστρική ονομασία· δεν αναφέρονται σε πραγματικά ζώα. Ο Υγίνος χρησιμοποιεί dicitur («λέγεται») και ostendisse («υπέδειξε»), όχι ανεπιφύλακτη δήλωση πρώτης ανακάλυψης.",
+      "publication_ready": false
+    },
+    {
+      "work_id": "bdq-ab",
+      "ref": "4",
+      "label": "1275 002.4",
+      "source_blob": "805134d0e8a759498d8d2c0074201b95ebd10337",
+      "delta_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e",
+      "source_grc_sha256": "33841d94953b8afec569fdeb662c4b94e3068b09513173699113aab225b28d3a",
+      "source_language": "la",
+      "decision": "RETAIN",
+      "previous_el": "[Κηνσωρίνος 18.5:] Είναι κοινή η πεποίθηση ότι αυτή την οκταετηρίδα καθιέρωσε ο Εύδοξος ο Κνίδιος, αλλά λένε ότι πρώτος την κατάρτισε ο Κλεόστρατος ο Τενέδιος και κατόπιν άλλοι με άλλον τρόπο, οι οποίοι, παρεμβάλλοντας εμβόλιμους μήνες με διαφορετικό τρόπο, παρουσίασαν τις δικές τους οκταετηρίδες, όπως ο Άρπαλος, ο Ναυτέλης, ο Μενέστρατος και άλλοι.",
+      "previous_en": "[Censorinus 18.5:] It is generally believed that this eight-year cycle was instituted by Eudoxus of Cnidus; but Cleostratus of Tenedos is said to have been the first to devise it. Later others devised it differently, bringing forward their own eight-year cycles by intercalating months in various ways, as did Harpalus, Nauteles, Menestratus and others.",
+      "final_el": "[Κηνσωρίνος 18.5:] Είναι κοινή η πεποίθηση ότι αυτή την οκταετηρίδα καθιέρωσε ο Εύδοξος ο Κνίδιος, αλλά λένε ότι πρώτος την κατάρτισε ο Κλεόστρατος ο Τενέδιος και κατόπιν άλλοι με άλλον τρόπο, οι οποίοι, παρεμβάλλοντας εμβόλιμους μήνες με διαφορετικό τρόπο, παρουσίασαν τις δικές τους οκταετηρίδες, όπως ο Άρπαλος, ο Ναυτέλης, ο Μενέστρατος και άλλοι.",
+      "final_en": "[Censorinus 18.5:] It is generally believed that this eight-year cycle was instituted by Eudoxus of Cnidus; but Cleostratus of Tenedos is said to have been the first to devise it. Later others devised it differently, bringing forward their own eight-year cycles by intercalating months in various ways, as did Harpalus, Nauteles, Menestratus and others.",
+      "editorial_note": "Η οκταετηρίδα είναι οκταετής ημερολογιακός κύκλος· intercalandis δηλώνει την παρεμβολή εμβόλιμων μηνών. Ο Κηνσωρίνος αντιπαραθέτει την κοινή πεποίθηση για τον Εύδοξο με την παράδοση περί προτεραιότητας του Κλεοστράτου και μνημονεύει άλλες εκδοχές του κύκλου. Η μαρτυρία δεν αποδεικνύει αυτοτελώς την ιστορική προτεραιότητα.",
+      "publication_ready": false
+    }
+  ],
+  "synopses": {
+    "bdq-aa": [
+      "Πέντε σύντομες μαρτυρίες του Θεόφραστου, του Σκύλακα, της βιογραφικής παράδοσης του Αράτου, ενός αστρονομικού καταλόγου και του Αθήναιου φωτίζουν την καταγωγή και την αστρονομική δραστηριότητα του Κλεόστρατου του Τενέδιου. Διασώζουν επίσης αναφορές στα Φαινόμενα και στην Αστρολογία, τίτλους που συνδέονται με το όνομά του.",
+      "Η συλλογή παρουσιάζει τον τρόπο με τον οποίο οι μεταγενέστεροι συγγραφείς διατήρησαν πληροφορίες για την πρώιμη ελληνική αστρονομία. Οι μαρτυρίες δεν αποτελούν ενιαία πραγματεία του Κλεόστρατου: η παρατήρηση των ηλιοστασίων από τον Φαεινό και η κατάρτιση του δεκαεννεαετούς κύκλου από τον Μέτωνα δεν πρέπει να αποδίδονται στον ίδιο."
+    ],
+    "bdq-ab": [
+      "Ένα ελληνικό σχόλιο στον Ρήσο και τρεις λατινικές μαρτυρίες του Πλίνιου, του Υγίνου και του Κηνσωρίνου συγκεντρώνουν παραδόσεις για τις πρώτες μοίρες του Σκορπιού, τη δύση του Βοώτη, τον Κριό και τον Τοξότη και τους αστέρες που ονομάζονται Έριφοι. Το τελευταίο χωρίο αφορά την οκταετηρίδα και την παρεμβολή εμβόλιμων μηνών στον οκταετή ημερολογιακό κύκλο.",
+      "Τα αποσπάσματα φανερώνουν τη σύνδεση της ουράνιας παρατήρησης με την εποχική και ημερολογιακή γνώση. Οι αναφορές στην επιστημονική προτεραιότητα του Κλεόστρατου παρουσιάζονται ως αρχαίες παραδόσεις, όχι ως ιστορικά εξακριβωμένα γεγονότα. Στο έμμετρο χωρίο διακρίνονται τα εκδοτικά συμπληρώματα από το παραδιδόμενο κείμενο."
+    ]
+  },
+  "residuals": [
+    "bdq-aa:3 [auber Arat]: conjectural OCR interpretation, printed edition not independently inspected",
+    "Independent human philological review pending"
+  ],
+  "publication_ready": false
+}
