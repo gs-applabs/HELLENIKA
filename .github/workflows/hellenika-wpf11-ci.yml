@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - integration/opsis-wpf061-net11
   pull_request:
     branches: [main]
   workflow_dispatch:
