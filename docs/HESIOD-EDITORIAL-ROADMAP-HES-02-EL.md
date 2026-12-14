@@ -32,3 +32,5 @@
 - HES-05 base correction integration: 16 source-anchored edits across 11 existing refs, including four paired English boundary changes. Guarded exact original texts and Greek block ranges, independently checked source hashes, no translation coverage increment; runtime and materializer validation pending. Existing source sections and original binary remain untouched.
 
 - P856: Catalogue ref 24 (13,997 source characters) assembled from 13 exact contiguous witness spans, including 4 newly translated spans (6898 source characters). EL+EN draft integrated; no new translation claims for reused spans. Four long refs 25, 29–31 remain partial. Indexed expected Hesiod 114/123 (92.68% each), Catalogue 23/31; independent review and new CI pending.
+
+- P857: Catalogue ref 25 (9857 source characters), 5 exact witness spans, 4 newly translated spans (8413 source characters). EL+EN draft integrated; boundary 24/25 corrected against Eustathius quotation. Three long refs 29–31 remain partial. Indexed expected Hesiod 115/123 (93.50% each), Catalogue 24/31. Independent review and new CI pending.
