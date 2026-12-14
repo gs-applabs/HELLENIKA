@@ -143,6 +143,10 @@ def main():
             if wid=="hgw-bt": fragment_source={"work_id":wid,"bundle":w["bundle"],"sections":source}
             if wid in exact_source_ids and (elc or enc):
                 editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest()} for x in source]}
+            # Separate full bilingual source evidence for the Aeschylus editorial cycle.
+            # Keep the existing source-only exports and their schemas unchanged.
+            if aid=="emo":
+                editorial_sources["series-"+wid]={"work_id":wid,"bundle":w["bundle"],"title":title,"source_sections":total,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
             if wid in hesiod_ids:
                 editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"title":title,"source_sections":total,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
             if wid in extra_baseline:

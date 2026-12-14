@@ -1,0 +1,65 @@
+{
+  "format": "HELLENIKA synopsis editorial review v1",
+  "pass": "AES01",
+  "status": "AI_SYNOPSIS_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_commit": "f87fe1024601b1bc3dbee0d2ddb6fe94f94bf214",
+  "work_id": "emo-ai",
+  "bundle": "eulogikon-emo-ai",
+  "source_path": "data/library-audit/P860/d60be6a6a455/emo-ai-source.json",
+  "source_blob": "014ed7018d3c547a3fcccea0eb7d31c3fc20f740",
+  "source_sections": [
+    {
+      "ref": "1",
+      "label": "book 255.1.1",
+      "source_grc_sha256": "b8f2c025fe188054a1ea9296c2f215d0f653c6400ad046fb41bbf0443e255ceb"
+    },
+    {
+      "ref": "2",
+      "label": "book 255.1.2",
+      "source_grc_sha256": "ac2adf773014151bfe556c3aec747cf7fde9b85ee6db6843663c3bae78340b40"
+    },
+    {
+      "ref": "3",
+      "label": "book 255.1.3",
+      "source_grc_sha256": "914e1419c16421d5d21eb4f781d3e72711d1818674d9f7492071f47ac12ad3fb"
+    },
+    {
+      "ref": "4",
+      "label": "book 255.1.4",
+      "source_grc_sha256": "0b1e0f009f582f82ac145b2100e82cfa16f55b2a741e4133973da44a8892d8e1"
+    },
+    {
+      "ref": "5",
+      "label": "book 110.1.1",
+      "source_grc_sha256": "41d913599d463a47e84acf0a74a13b13410b562dc58a2a1633cec7e66812e48e"
+    },
+    {
+      "ref": "6",
+      "label": "book 110.1.2",
+      "source_grc_sha256": "7e2a181b48165138aa82d0dd336c7378295b75187b5c60328aaf4994001e05ea"
+    },
+    {
+      "ref": "7",
+      "label": "book 110",
+      "source_grc_sha256": "1b4f0519643e8fbe85e5df55c02e90fd8891986d95ca6b24aee9503709cf89e5"
+    }
+  ],
+  "previous_synopsis": [
+    "Το επίγραμμα μνημονεύει άνδρες που χάθηκαν υπερασπίζοντας την πατρίδα τους. Η σκοτεινή Μοίρα και η σκόνη της Όσσας δίνουν τόπο και βάρος στην απώλεια.",
+    "Το ποίημα μεταβαίνει από τον θάνατο στη φήμη που επιζεί. Η εικόνα της σκόνης κρατά στη μνήμη τη σωματική δοκιμασία των νεκρών."
+  ],
+  "revised_synopsis": [
+    "Η καταχώριση των Επιγραμμάτων περιλαμβάνει ένα τετράστιχο επιτάφιο ποίημα για άνδρες που χάθηκαν υπερασπιζόμενοι την πατρίδα τους. Η σκοτεινή Μοίρα και το χώμα της Όσσας συνδέουν τη σωματική απώλεια με τη διαρκή δόξα των νεκρών.",
+    "Ακολουθούν τρεις καταγεγραμμένοι στίχοι γύρω από την πολιτική εικόνα του λιονταριού που ανατρέφεται στην πόλη: οι δύο πρώτοι παρουσιάζουν συγγενείς διατυπώσεις της προειδοποίησης, ενώ ο τρίτος την προεκτείνει στη συμμόρφωση προς τις συνήθειες του ζώου. Η σχέση τους με την κωμική παράδοση των Βατράχων και η απόδοση στον Αισχύλο χρειάζονται κριτικό έλεγχο· δεν αποτελούν ασφαλώς ενιαίο ποίημα με το επιτάφιο τετράστιχο."
+  ],
+  "findings": [
+    "Previous synopsis omitted refs 5–7.",
+    "Refs 1–4 form the commemorative verse; refs 5–7 concern the lion analogy, including parallel wording. Do not treat the whole entry as a single poem.",
+    "Existing SHORT-004 Greek candidates are not duplicated or applied without retrieving canonical Greek blocks."
+  ],
+  "new_translations": 0,
+  "translation_sections_compared": 0,
+  "source_sections_read": 7,
+  "synopses_revised": 1,
+  "publication_ready": false
+}
