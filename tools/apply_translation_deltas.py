@@ -63,6 +63,66 @@ def apply_editorial_corrections(editions, bindings, documents, corpus_hash):
     return len(pending)
 
 
+def apply_base_corrections(editions, originals, works, document, corpus_hash):
+    """Replace only source-bound existing translations, without changing source or coverage."""
+    require(document["format"] == "HELLENIKA base editorial correction v1"
+            and document["status"] == "AI_REVIEWED_DRAFT"
+            and document["base_corpus_sha256"] == corpus_hash, "Invalid base editorial correction")
+    pending = []
+    seen = set()
+    for entry in document["entries"]:
+        wid, ref = entry["work_id"], entry["ref"]
+        key = (wid, ref)
+        require(key not in seen and wid in works, "Duplicate or unknown base correction")
+        seen.add(key)
+        name = "editions/" + works[wid]["bundle"] + ".json"
+        base = originals[name]
+        edition = editions[name]
+        src = [s for s in base["sections"] if str(s["ref"]) == ref]
+        require(len(src) == 1 and src[0]["label"] == entry["label"]
+                and sha(src[0]["grc"].encode("utf-8")) == entry["source_grc_sha256"], "Base editorial source mismatch")
+        require("greek" in entry or "english" in entry, "Empty base correction")
+        if "greek" in entry:
+            g = entry["greek"]
+            old = base["directGreek"]["sections"][ref]
+            current = edition["directGreek"]["sections"][ref]
+            fields = lambda rows: [{k: b[k] for k in ("start", "end", "text")} for b in rows]
+            require(fields(old) == g["original_blocks"] == fields(current)
+                    and len(old) == len(g["revised_blocks"])
+                    and g["original_blocks"] != g["revised_blocks"], "Stale base Greek text")
+            for a, b in zip(g["original_blocks"], g["revised_blocks"]):
+                require(a["start"] == b["start"] and a["end"] == b["end"]
+                        and isinstance(b["text"], str) and b["text"].strip(), "Invalid Greek block replacement")
+            pending.append(("el", current, g["revised_blocks"], entry))
+        if "english" in entry:
+            e = entry["english"]
+            views = [v for v in base.get("views", {}).get("en", []) if str(v["ref"]) == ref]
+            active = [v for v in edition.get("views", {}).get("en", []) if str(v["ref"]) == ref]
+            require(len(views) <= 1 and active == views, "Stale base English view")
+            origin = "view" if views else "section"
+            old = views[0].get("en", "") if views else src[0].get("en", "")
+            require(origin == e["origin"] and old == e["original"] and old.strip()
+                    and isinstance(e["revised"], str) and e["revised"].strip()
+                    and e["revised"] != old, "Stale or invalid base English text")
+            pending.append(("en", edition, (ref, e, views), entry))
+    for language, target, revised, entry in pending:
+        if language == "el":
+            for block, new in zip(target, revised):
+                if block["text"] != new["text"]:
+                    block["text"] = new["text"]
+                    block["requires_philological_review"] = True
+                    block["status"] = "AI_REVIEWED_DRAFT"
+        else:
+            ref, e, views = revised
+            rows = target.setdefault("views", {}).setdefault("en", [])
+            match = next((v for v in rows if str(v["ref"]) == ref), None)
+            if match is None:
+                match = {"ref": ref, "label": entry["label"], "source": "Existing English translation; HELLENIKA editorial revision"}
+                rows.append(match)
+            match.update(en=e["revised"], status="AI_REVIEWED_DRAFT", requires_philological_review=True)
+    return len(pending)
+
+
 def stage(corpus, output, index, verify_only=False):
     require(verify_only or output is not None, "Separate output required")
     require(output is None or (output.resolve() != corpus.resolve() and not output.exists()), "Refusing to overwrite")
@@ -122,7 +182,7 @@ def stage(corpus, output, index, verify_only=False):
             w["directGreekSections"] = el
             last_pass = d["pass"]
         corrected = apply_editorial_corrections(editions, bindings,
-            [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*.json"))], index["base_corpus_sha256"])
+            [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*.json")) if p.name != "HES-05-base.json"], index["base_corpus_sha256"])
         require(added == sum(x["new_el"] for x in index["deltas"]), "Total delta count mismatch")
         totals = {l:sum(w["translationCoverage"][l]["translated"] for w in works.values()) for l in ("el","en")}
         ar = sum(w["translationCoverage"]["el"]["translated"] for w in works.values() if w["author"] == "hgw")
@@ -148,6 +208,18 @@ def stage(corpus, output, index, verify_only=False):
             require(ed["sections"] == original["sections"] and ed.get("views") == expected_views.get("views"), "Original or unrelated views changed")
             require(all(ed["directGreek"]["sections"][k] == v for k,v in original.get("directGreek", {}).get("sections", {}).items()), "Existing Greek changed")
             changes[name] = encode(ed)
+        base_doc = load(ROOT / "data/editorial-corrections/HES-05-base.json")
+        base_names = {"editions/" + works[e["work_id"]]["bundle"] + ".json" for e in base_doc["entries"]}
+        originals = {name: json.loads(z.read(name)) for name in base_names}
+        for name in base_names:
+            if name not in editions:
+                editions[name] = copy.deepcopy(originals[name])
+        prior_coverage = {name: coverage(editions[name]) for name in base_names}
+        base_corrected = apply_base_corrections(editions, originals, works, base_doc, index["base_corpus_sha256"])
+        for name in base_names:
+            require(coverage(editions[name]) == prior_coverage[name] and editions[name]["sections"] == originals[name]["sections"],
+                    "Base editorial correction changed coverage or original")
+            changes[name] = encode(editions[name])
         changes["catalog.json"] = encode(catalog)
         if not verify_only:
             output.parent.mkdir(parents=True, exist_ok=True)
@@ -161,7 +233,7 @@ def stage(corpus, output, index, verify_only=False):
                     for name in names:
                         require(out.read(name) == (changes[name] if name in changes else z.read(name)), "Staged content mismatch: " + name)
                 staged.replace(output)
-    return {"pass":last_pass,"new_el":added,"new_en":new_en,"editorial_corrections":corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
+    return {"pass":last_pass,"new_el":added,"new_en":new_en,"editorial_corrections":corrected,"base_editorial_corrections":base_corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)

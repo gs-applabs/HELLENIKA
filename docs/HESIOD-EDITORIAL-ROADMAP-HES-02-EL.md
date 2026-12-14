@@ -28,3 +28,5 @@
 - P855: aau-af ref 7 readable fragments integrated EL+EN; ref 5 explicitly editorial cross-reference, not counted. Four aau-ae illegible traces formally disposed, not counted.
 - Eight new source-pinned bilingual witness blocks across canonical aau-ae refs 24, 25, 29, 30, 31 (11210 source characters), not counted as complete refs. Previous HES-03/HES-04 drafts retained. Five long refs remain partial; no invented restorations.
 - Indexed expected Hesiod EL 113/123, EN 113/123 (91.87% each), pending new runtime audit; last verified 112/123 each. Catalogue 22/31; genealogy expected 9/10. Independent review and A5 certification pending. HES-04 proposed base-text corrections remain pending guarded integration.
+
+- HES-05 base correction integration: 16 source-anchored edits across 11 existing refs, including four paired English boundary changes. Guarded exact original texts and Greek block ranges, independently checked source hashes, no translation coverage increment; runtime and materializer validation pending. Existing source sections and original binary remain untouched.

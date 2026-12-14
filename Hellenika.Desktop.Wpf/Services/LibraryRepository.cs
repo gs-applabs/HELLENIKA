@@ -234,6 +234,7 @@ public sealed class LibraryRepository : IDisposable
         }
         _translationDeltas.AddTo(work.Id,greek,greekDrafts);
         _translationDeltas.AddEnglishTo(work.Id,english,englishSources,englishDrafts,englishNotes);
+        _translationDeltas.ApplyBaseTo(work.Id,greek,english,greekDrafts,englishDrafts);
         var sections=new List<ReadingSection>();
         foreach(var sec in root.GetProperty("sections").EnumerateArray())
         {

@@ -3,7 +3,7 @@
 import argparse, csv, hashlib, json, re, zipfile
 from collections import Counter
 from pathlib import Path
-from apply_translation_deltas import ROOT, BASE_NAME, stage
+from apply_translation_deltas import ROOT, BASE_NAME, stage, apply_base_corrections
 from english_overlay import active_rows
 
 def draft(row):
@@ -58,6 +58,13 @@ def main():
         names=set(z.namelist())
         catalog=json.loads(z.read("catalog.json"))
         english_overlays=active_rows(z, catalog, idx["base_corpus_sha256"])
+        base_doc=json.loads((ROOT/"data/editorial-corrections/HES-05-base.json").read_text(encoding="utf-8"))
+        base_works={w["id"]:w for w in catalog["works"]}
+        base_names={"editions/"+base_works[e["work_id"]]["bundle"]+".json" for e in base_doc["entries"]}
+        base_originals={name:json.loads(z.read(name)) for name in base_names}
+        import copy
+        base_editions=copy.deepcopy(base_originals)
+        apply_base_corrections(base_editions,base_originals,base_works,base_doc,idx["base_corpus_sha256"])
         covers=json.loads(z.read("cover-designs.json"))
         seal=covers.get("seal",{}).get("file","delphic-epsilon-series.jpg")
         def art(file):
@@ -95,7 +102,8 @@ def main():
         hesiod_ids={'aau-aa','aau-ab','aau-ac','aau-ad','aau-ae','aau-af','aau-ag'}
         for w in catalog["works"]:
             wid=w["id"]; aid=w["author"]; title=w.get("title",""); genre=w.get("genre","")
-            ed=json.loads(z.read("editions/"+w["bundle"]+".json"))
+            edition_name="editions/"+w["bundle"]+".json"
+            ed=base_editions.get(edition_name) or json.loads(z.read(edition_name))
             sections=ed["sections"]
             source=[s for s in sections if str(s.get("grc","")).strip()]
             greek=ed.get("directGreek",{}).get("sections",{})
