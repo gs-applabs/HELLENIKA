@@ -1,0 +1,70 @@
+{
+  "format": "HELLENIKA source-bound editorial review v1",
+  "pass": "HES-02",
+  "work_id": "aau-af",
+  "source_path": "data/library-audit/P853/769916f6ef46/short-extra-aau-af-source.json",
+  "source_git_blob": "22dc0c64e4ef62be3e2b235118accf91e3dfd1e9",
+  "delta_path": "data/translation-deltas/P743.json",
+  "delta_git_blob": "da1aeeaacba56ed3ee8b0982c6c22f715c6f0055",
+  "source_review": "docs/HESIOD-HES-01-EDITORIAL-REVIEW.md",
+  "status": "AI_REVIEWED_DRAFT",
+  "entries": [
+    {
+      "ref": "1",
+      "label": "10(a) (n1)",
+      "source_grc_sha256": "18e87eb462d5f1492ce47cffb86821671497d93139bdd0f468d8ea91d9da2c11",
+      "decision": "REVISE",
+      "editorial_note": "Επική περίφραση βίη + γενική: πρόσωπο και όχι αφηρημένη δύναμη· θεμιστοπόλοι ως απόδοση δικαιοσύνης."
+    },
+    {
+      "ref": "2",
+      "label": "10(a) (50)",
+      "source_grc_sha256": "d80ef5a02800c893719298ef2d5195b5e3721faa84449a9c28fd4f3b61e30296",
+      "decision": "REVISE",
+      "editorial_note": "Επική περίφραση κρατερὸν μένος και κυριολεκτική αναφορά του χαλκοῦ στο όπλο. Διατηρείται η συνέχεια με ref 3."
+    },
+    {
+      "ref": "3",
+      "label": "10(a) (100)",
+      "source_grc_sha256": "f4de87d62c7eabcf7fe2c4464da075675071616188705402701e914bc9fa8399",
+      "decision": "REVISE",
+      "editorial_note": "Διόρθωση συντακτικής στίξης· συνέχεια ref 2."
+    },
+    {
+      "ref": "4",
+      "label": "10(b) (n)",
+      "source_grc_sha256": "abd72edce89894c0e190564b2bdfb3664fc1b1f03bc27e3064db917841fabb68",
+      "decision": "DEFER_TEXTUAL_AMBIGUITY",
+      "editorial_note": "ἑκατέρω καὶ 〈 〉: unresolved syntax; do not silently restore."
+    },
+    {
+      "ref": "6",
+      "label": "10(d) (n1)",
+      "source_grc_sha256": "27573dd496755738f078e2f959bb05495d6eb10152e59ce3f9ba4a449eaa0a09",
+      "decision": "REVISE",
+      "editorial_note": "Διατήρηση της εκδοτικής παραπομπής χωριστά από τη μαρτυρία."
+    },
+    {
+      "ref": "8",
+      "label": "188A (n)",
+      "source_grc_sha256": "377111156db2617d2c8a6d2598d8e5c7613e0cf427018b5bafd4204978a90ed2",
+      "decision": "REVISE",
+      "editorial_note": "Σημείωση του εκδοτικού συμπληρώματος [εἰς κρήνην]."
+    },
+    {
+      "ref": "9",
+      "label": "194 (n)",
+      "source_grc_sha256": "2da95a6fed20f0e60a26a3b5ecab08cc8c7da8594389adebe56e0ad6838fb57c",
+      "decision": "REVISE",
+      "editorial_note": "Το εννοούμενο ρήμα τίθεται σε αγκύλες· η μαρτυρία παραμένει διαζευκτική."
+    },
+    {
+      "ref": "10",
+      "label": "217A (n)",
+      "source_grc_sha256": "e6869a9b8515fc760cb0c89bff78fe81d4220560d45f358c999694768adacb9b",
+      "decision": "REVISE",
+      "editorial_note": "γάμων ἐφιέμενος και εἰς ἐλάφου δόκησιν: ακριβέστερη απόδοση χωρίς εξωκειμενική συμπλήρωση."
+    }
+  ],
+  "independent_review_pending": true
+}
