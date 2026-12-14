@@ -1,0 +1,59 @@
+{
+  "pass": "HES-06",
+  "status": "SOURCE_SPAN_STRUCTURE_VERIFIED_NOT_PHILOLOGICAL_CERTIFICATION",
+  "source_audit": "data/library-audit/P860/72b1801e95fa/aau-ae-source.json",
+  "source_ref": "1b9792b543795a65a8fd6f5be291eb34db83b9de",
+  "checks": [
+    "ordered exact substring offsets",
+    "no gaps containing non-whitespace",
+    "matching source hash and ref binding",
+    "nonempty EL and EN fields"
+  ],
+  "entries": [
+    {
+      "ref": "24",
+      "source_chars": 13997,
+      "spans": 13,
+      "omitted_whitespace_chars": 9,
+      "source_hash": "76b28d5d3fd1677cef677f7aeb9811e37d0ab1cf02bf9b95529e737acc8895a6",
+      "review_blob": "6ac95f2ab276a3b5f7cfde28a642b07bfda6736d",
+      "errors": []
+    },
+    {
+      "ref": "25",
+      "source_chars": 9857,
+      "spans": 5,
+      "omitted_whitespace_chars": 0,
+      "source_hash": "42749281cfbd333c6c6a505849bf389eff5d762a9a04988a3943b309bc336815",
+      "review_blob": "fa5aa3de1786e43154efeeb7d7582942b3c83df9",
+      "errors": []
+    },
+    {
+      "ref": "29",
+      "source_chars": 13989,
+      "spans": 15,
+      "omitted_whitespace_chars": 1,
+      "source_hash": "9c3ed5d982fb8a85ab7621752318016e66749f48d18b5b09658237560d22e835",
+      "review_blob": "d68172a805c4f7a8b1bee4901bf75143fbfd9663",
+      "errors": []
+    },
+    {
+      "ref": "30",
+      "source_chars": 13999,
+      "spans": 11,
+      "omitted_whitespace_chars": 0,
+      "source_hash": "b0cdf26a2573ddd1c57b1bcfe5f692c768f1cf243c246f6975836ce4620f4d55",
+      "review_blob": "8cad75c8a70796a03c0f3154f6f86907da723bd9",
+      "errors": []
+    },
+    {
+      "ref": "31",
+      "source_chars": 12753,
+      "spans": 9,
+      "omitted_whitespace_chars": 0,
+      "source_hash": "ddefc8fa46f6eef3a35db55239e09b242a1832d3d2b99a8e56be272ccd2c0f8a",
+      "review_blob": "e5918a14f548a46f4e2d6e6d746afad5c5bf25f9",
+      "errors": []
+    }
+  ]
+}
