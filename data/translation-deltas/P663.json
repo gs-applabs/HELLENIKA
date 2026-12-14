@@ -1,0 +1,32 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 663,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "apu-aa",
+  "edition_file": "editions/eulogikon-apu-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "c21c372b10f04bd4bc6148acba286de8c6003a8e",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "PINNED_EXPORTED_REF_LABEL_HASH_BOUND; SELF_REVIEW_ONLY; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "4",
+      "label": "book 214(4)",
+      "source_grc_sha256": "03ffb71f20eeabc6f104f022958b5dd48a8eb5a70385b8a9339fc638e782f835",
+      "grc_characters": 87,
+      "modern_greek": "[…] άκουσα […] οι Κρανινάδες […] στις παρθένες […].",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "6",
+      "label": "book 29(25)+24a",
+      "source_grc_sha256": "6ab4f26c8f43955b27ba25f00011565609eee5f553260f1387fcae73ceb3b9ef",
+      "grc_characters": 152,
+      "modern_greek": "[…] θα θυμάστε […] γιατί και εμείς στα νιάτα μας […] αυτά κάναμε· γιατί πολλά και […] πόλη […].",
+      "requires_philological_review": true
+    }
+  ]
+}
