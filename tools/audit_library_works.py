@@ -92,6 +92,7 @@ def main():
         editorial_sources={}
         short_candidates=[]
         exact_source_ids={'emo-ai','cbm-ab','cbm-bc','cbm-ar','dny-ab','ffk-az'}
+        hesiod_ids={'aau-aa','aau-ab','aau-ac','aau-ad','aau-ae','aau-af','aau-ag'}
         for w in catalog["works"]:
             wid=w["id"]; aid=w["author"]; title=w.get("title",""); genre=w.get("genre","")
             ed=json.loads(z.read("editions/"+w["bundle"]+".json"))
@@ -134,6 +135,8 @@ def main():
             if wid=="hgw-bt": fragment_source={"work_id":wid,"bundle":w["bundle"],"sections":source}
             if wid in exact_source_ids and (elc or enc):
                 editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest()} for x in source]}
+            if wid in hesiod_ids:
+                editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"title":title,"source_sections":total,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
             if wid in extra_baseline:
                 assert total==extra_baseline[wid], "SHORT source count changed: "+wid
                 extra_ranked.append({
