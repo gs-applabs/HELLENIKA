@@ -1,0 +1,44 @@
+{
+  "revision": "E-CTE01",
+  "scope": "Andron catalogue entry: textual synopsis and bilingual notes only",
+  "entries": {
+    "cte-aa": {
+      "title": "Ἀποσπάσματα περὶ Γεωγραφίας",
+      "author_id": "cte",
+      "bundle": "eulogikon-cte-aa",
+      "heading": "ΑΝΔΡΩΝ Ο ΑΛΙΚΑΡΝΑΣΣΕΥΣ",
+      "paragraphs": [
+        "Η συλλογή περιλαμβάνει την επικεφαλίδα του Περίπλου και δύο χωρία των σχολίων στον Απολλώνιο Ρόδιο. Το πρώτο συνδέει το Αχερούσιο ακρωτήριο και το ακόνιτο με την ανάσυρση του Κέρβερου από τον Ηρακλή, ενώ μια άλλη παράδοση εξηγεί τα τοπωνύμια Δαρδανίδα και Ποιμένας. Το δεύτερο συγκεντρώνει διαφορετικές αφηγήσεις για τη Σινώπη, τους Σύρους και τους Λευκοσύρους, καθώς και την Αμαζόνα Σανάπη.",
+        "Τα χωρία δείχνουν πώς η αρχαία γεωγραφική γραμματεία συνδύαζε την περιγραφή τόπων με μυθικές διηγήσεις, τοπωνυμικές εξηγήσεις και ετυμολογικές παραδόσεις. Οι αποδόσεις των μαρτυριών στον Άνδρωνα διατηρούνται όπως παραδίδονται· η ρητή μνεία του Άνδρωνα από την Τέω δεν ταυτίζεται αυθαίρετα με την καταχώριση του καταλόγου στον Άνδρωνα τον Αλικαρνασσέα."
+      ],
+      "basis": "data/library-audit/P369/c54f1fdd2871/short-next-cte-aa-source.json",
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "t1-2",
+          "source_grc_sha256": "cdeae6846c908fb08e0a1aec7661f60901983f6dc256a88f7176c502125c310f",
+          "el": "Το ΠΕΡΙΠΛΟΥΣ είναι επικεφαλίδα έργου, όχι αυτοτελές γεωγραφικό χωρίο. Διατηρείται η αυτοτελής καταχώρισή της και στα δύο κείμενα.",
+          "en": "ΠΕΡΙΠΛΟΥΣ is a work heading, not an independent geographical fragment. Periplus denotes a coastal voyage or an account of one; this heading is retained as a distinct source record.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "1",
+          "source_grc_sha256": "6673900b31ccd16066391e922fda5840cb0ab846985d21dab80406cbb5f001aa",
+          "el": "Το ἀνῆχθαι αποδίδεται ως «ανασύρθηκε»· το [από τον Άδη] είναι ερμηνευτική προσθήκη, όχι παραδιδόμενη φράση. Το φάρμακον διατηρεί τη σημασία της δραστικής/δηλητηριώδους ουσίας· δεν αποτελεί σύγχρονη ιατρική πληροφορία. Η ρητή ένδειξη ὁ Τήϊος δεν εξομοιώνεται με το εθνικό επίθετο του καταλόγου (Ἁλικαρνασσεύς). Η καταγωγή του συγγραφέα χρειάζεται ανεξάρτητη βιβλιογραφική επαλήθευση.",
+          "en": "The passive ἀνῆχθαι is preserved; [from the underworld] is an explanatory supplement, not transmitted text. Φάρμακον is retained as drug in the mythic account of aconite. The cited Andron is explicitly ὁ Τήϊος (of Teos); the catalogue's Halicarnassian attribution is not silently reconciled with it.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "2",
+          "source_grc_sha256": "f2f3e7f35da436451d06a16b9023e021560cdc90b3f18fa0b69c9c986b604fc0",
+          "el": "Διακρίνονται οι τρεις αποδόσεις: Φιλοστέφανος, Άνδρων στο Περί Πόντου (χωρίς εθνικό εδώ), Άνδρων ο Τήιος. Η ετυμολογία Σανάπη μεταφέρεται ως ισχυρισμός της αρχαίας πηγής, όχι ως ιστορικογλωσσολογικά εξακριβωμένη ετυμολογία. Η ψηφιακή διαίρεση πί νουσαν δεν διορθώνεται σιωπηρά στο πρωτότυπο. Το Idem παραπέμπει στον ίδιο σχολιαστικό φορέα.",
+          "en": "The three attributions remain distinct: Philostephanus, Andron in On Pontus (without an ethnic in that clause), and Andron of Teos. The explanation of Sanape is reported as an ancient etymology, not as verified historical linguistics. The split ψηφιακό πί νουσαν is preserved in the source; Idem refers back to the same scholia.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    }
+  }
+}

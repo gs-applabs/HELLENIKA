@@ -1,0 +1,48 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "CTE01",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/CTE01-andron-bilingual.json",
+  "expected_new_en": 3,
+  "works": [
+    {
+      "work_id": "cte-aa",
+      "bundle": "eulogikon-cte-aa",
+      "expected_base_en": 0,
+      "expected_total": 3,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "t1-2",
+          "source_grc_sha256": "cdeae6846c908fb08e0a1aec7661f60901983f6dc256a88f7176c502125c310f",
+          "source_language": "grc",
+          "english": "Voyage around the coast (Periplus).",
+          "editorial_note": "ΠΕΡΙΠΛΟΥΣ is a work heading, not an independent geographical fragment. Periplus denotes a coastal voyage or an account of one; this heading is retained as a distinct source record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "1",
+          "source_grc_sha256": "6673900b31ccd16066391e922fda5840cb0ab846985d21dab80406cbb5f001aa",
+          "source_language": "grc",
+          "english": "[Scholion on Apollonius Rhodius II 354:] A headland near Heraclea, which the local people call Acherusium. Herodorus and Euphorion, in the Xenios, say that Cerberus was brought up there [from the underworld] by Heracles and vomited bile, from which the drug called aconite grew. Andron of Teos says in his Periplus that a certain Acheron ruled those places and had a daughter named Dardanis. Heracles, having united with her, had a son called Poimen. When Dardanis and her son Poimen died at the same time, the places near Heraclea were named after them, Dardanis and Poimen.",
+          "editorial_note": "The passive ἀνῆχθαι is preserved; [from the underworld] is an explanatory supplement, not transmitted text. Φάρμακον is retained as drug in the mythic account of aconite. The cited Andron is explicitly ὁ Τήϊος (of Teos); the catalogue's Halicarnassian attribution is not silently reconciled with it.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "2",
+          "source_grc_sha256": "f2f3e7f35da436451d06a16b9023e021560cdc90b3f18fa0b69c9c986b604fc0",
+          "source_language": "grc",
+          "english": "[Same source, II 946:] Sinope, a city of Pontus, is named after Sinope, daughter of Asopus. According to Philostephanus, Apollo carried her off, brought her from Boeotia to Pontus, and, having united with her, had a son, Syros, from whom the Syrians descend. Andron says in On Pontus that the country of the Assyrians is called that of the White Syrians, in contrast to the Syrians in Phoenicia. Andron of Teos says that one of the Amazons, fleeing to Pontus, married the king of those places and, because she drank a great deal of wine, was named Sanape; for this name, when translated, means 'the woman who drinks much.'",
+          "editorial_note": "The three attributions remain distinct: Philostephanus, Andron in On Pontus (without an ethnic in that clause), and Andron of Teos. The explanation of Sanape is reported as an ancient etymology, not as verified historical linguistics. The split ψηφιακό πί νουσαν is preserved in the source; Idem refers back to the same scholia.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}

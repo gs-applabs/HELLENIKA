@@ -1,0 +1,76 @@
+{
+  "format": "HELLENIKA bilingual editorial review v1",
+  "pass": "CTE01",
+  "author_id": "cte",
+  "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_commit": "4dcbdde1e2de4f9a3e9cd765ccc6cd89cf799502",
+  "scope": "Entire Andron catalogue entry: translations, philological comparison, notes and two-paragraph synopsis only",
+  "work_id": "cte-aa",
+  "bundle": "eulogikon-cte-aa",
+  "source_path": "data/library-audit/P369/c54f1fdd2871/short-next-cte-aa-source.json",
+  "source_blob": "b317d86ef28db794d884962e067f4a3fedc12b34",
+  "delta_path": "data/translation-deltas/P411.json",
+  "delta_git_blob": "7b3b3d4683f1c766aae0aeaadc253807d7adb30e",
+  "counts": {
+    "works": 1,
+    "sections": 3,
+    "el_reviewed": 3,
+    "el_changed": 2,
+    "new_en": 3,
+    "synopses": 1,
+    "paragraphs": 2
+  },
+  "sections": [
+    {
+      "ref": "1",
+      "label": "t1-2",
+      "source_grc_sha256": "cdeae6846c908fb08e0a1aec7661f60901983f6dc256a88f7176c502125c310f",
+      "source_language": "grc",
+      "source_text": "ΠΕΡΙΠΛΟΥΣ.",
+      "original_el": "Περίπλους.",
+      "revised_el": "Περίπλους.",
+      "revised_en": "Voyage around the coast (Periplus).",
+      "editorial_note_el": "Το ΠΕΡΙΠΛΟΥΣ είναι επικεφαλίδα έργου, όχι αυτοτελές γεωγραφικό χωρίο. Διατηρείται η αυτοτελής καταχώρισή της και στα δύο κείμενα.",
+      "editorial_note_en": "ΠΕΡΙΠΛΟΥΣ is a work heading, not an independent geographical fragment. Periplus denotes a coastal voyage or an account of one; this heading is retained as a distinct source record.",
+      "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "publication_ready": false
+    },
+    {
+      "ref": "2",
+      "label": "1",
+      "source_grc_sha256": "6673900b31ccd16066391e922fda5840cb0ab846985d21dab80406cbb5f001aa",
+      "source_language": "grc",
+      "source_text": "Schol. Apoll. Rhod. II, 354: Ἄκρα κατὰ τὴν Ἡράκλειαν, ἣν Ἀχερούσιον καλοῦσιν οἱ ἐγχώριοι. Ἡρόδωρος δὲ καὶ Εὐφορίων ἐν τῷ Ξενίῳ ἐκείνῃ φασὶ τὸν Κέρβερον ἀνῆχθαι ὑπὸ τοῦ Ἡρακλέους, καὶ ἐμέσαι χολήν· ἐξ ἧς φυῆναι τὸ καλούμενον ἀκόνιτον φάρμακον. Ἄνδρων δὲ ὁ Τήϊος ἐν τῷ Περίπλῳ φησὶν Ἀχέροντα τινὰ βασιλεῦσαι τῶν τόπων, οὗ θυγατέρα γενέσθαι Δαρδανίδα. Ταύτῃ δὲ Ἡρακλέα πλησιάσαντα ἐσχηκέναι υἱὸν Ποιμένα λεγόμενον. Ἀποθανόντων δὲ κατὰ τὸν αὐτὸν χρόνον τῆς τε Δαρδανίδος καὶ τοῦ υἱοῦ αὐτῆς Ποιμένος, τοὺς τόπους ἀπ’ αὐτῶν κληθῆναι κατὰ τὴν Ἡράκλειαν Δαρδανίδα τε καὶ Ποιμένα.",
+      "original_el": "[Σχόλιο στον Απολλώνιο Ρόδιο II 354:] Ακρωτήριο κοντά στην Ηράκλεια, που οι ντόπιοι ονομάζουν Αχερούσιο. Ο Ηρόδωρος και ο Ευφορίων στον Ξένιο λένε ότι εκεί ο Ηρακλής ανέβασε τον Κέρβερο [από τον Άδη] και ότι εκείνος ξέρασε χολή, από την οποία φύτρωσε το λεγόμενο ακόνιτο. Ο Άνδρων από την Τέω στον Περίπλου λέει ότι κάποιος Αχέρων βασίλευσε στους τόπους αυτούς και απέκτησε κόρη τη Δαρδανίδα. Ο Ηρακλής, αφού ενώθηκε μαζί της, απέκτησε γιο ονομαζόμενο Ποιμένα. Επειδή η Δαρδανίδα και ο γιος της Ποιμένας πέθαναν τον ίδιο καιρό, οι τόποι κοντά στην Ηράκλεια ονομάστηκαν από αυτούς Δαρδανίδα και Ποιμένα.",
+      "revised_el": "[Σχόλιο στον Απολλώνιο Ρόδιο II 354:] Ακρωτήριο κοντά στην Ηράκλεια, το οποίο οι ντόπιοι ονομάζουν Αχερούσιο. Ο Ηρόδωρος και ο Ευφορίων στον Ξένιο λένε ότι εκεί ο Κέρβερος ανασύρθηκε [από τον Άδη] από τον Ηρακλή και ξέρασε χολή, από την οποία φύτρωσε το δηλητηριώδες φυτό που ονομάζεται ακόνιτο. Ο Άνδρων από την Τέω στον Περίπλου λέει ότι κάποιος Αχέρων βασίλεψε στους τόπους αυτούς και απέκτησε κόρη τη Δαρδανίδα. Ο Ηρακλής, αφού ενώθηκε μαζί της, απέκτησε γιο που ονομαζόταν Ποιμένας. Όταν η Δαρδανίδα και ο γιος της Ποιμένας πέθαναν την ίδια εποχή, οι τόποι κοντά στην Ηράκλεια ονομάστηκαν από αυτούς Δαρδανίδα και Ποιμένας.",
+      "revised_en": "[Scholion on Apollonius Rhodius II 354:] A headland near Heraclea, which the local people call Acherusium. Herodorus and Euphorion, in the Xenios, say that Cerberus was brought up there [from the underworld] by Heracles and vomited bile, from which the drug called aconite grew. Andron of Teos says in his Periplus that a certain Acheron ruled those places and had a daughter named Dardanis. Heracles, having united with her, had a son called Poimen. When Dardanis and her son Poimen died at the same time, the places near Heraclea were named after them, Dardanis and Poimen.",
+      "editorial_note_el": "Το ἀνῆχθαι αποδίδεται ως «ανασύρθηκε»· το [από τον Άδη] είναι ερμηνευτική προσθήκη, όχι παραδιδόμενη φράση. Το φάρμακον διατηρεί τη σημασία της δραστικής/δηλητηριώδους ουσίας· δεν αποτελεί σύγχρονη ιατρική πληροφορία. Η ρητή ένδειξη ὁ Τήϊος δεν εξομοιώνεται με το εθνικό επίθετο του καταλόγου (Ἁλικαρνασσεύς). Η καταγωγή του συγγραφέα χρειάζεται ανεξάρτητη βιβλιογραφική επαλήθευση.",
+      "editorial_note_en": "The passive ἀνῆχθαι is preserved; [from the underworld] is an explanatory supplement, not transmitted text. Φάρμακον is retained as drug in the mythic account of aconite. The cited Andron is explicitly ὁ Τήϊος (of Teos); the catalogue's Halicarnassian attribution is not silently reconciled with it.",
+      "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "publication_ready": false
+    },
+    {
+      "ref": "3",
+      "label": "2",
+      "source_grc_sha256": "f2f3e7f35da436451d06a16b9023e021560cdc90b3f18fa0b69c9c986b604fc0",
+      "source_language": "grc",
+      "source_text": "Idem II, 946: Πόλις τοῦ Πόντου ἡ Σινώπη, ὠνομασμένη ἀπὸ τῆς Ἀσωποῦ θυγατρὸς Σινώπης· ἣν ἁρπάσας ὁ Ἀπόλλων, κατὰ Φιλοστέφανον, ἀπὸ Βοιωτίας ἐκόμισεν εἰς τὸν Πόντον, καὶ μιγεὶς αὐτῇ ἔσχε Σύρον, ἀφ’ οὗ οἱ Σύροι. Τὴν δὲ τῶν Ἀσσυρίων χώραν Λευκοσύρων φησὶ καλεῖσθαι Ἄνδρων ἐν τῷ Περὶ Πόντου, κατὰ ἀντίφρασιν τῶν ἐν τῇ Φοινίκῃ Σύρων. Ὁ δὲ Τήϊος Ἄνδρων φησὶ μίαν τῶν Ἀμαζόνων φεύγουσαν εἰς Πόντον γήμασθαι τῷ τῶν τόπων ἐκείνων βασιλεῖ, πίνουσάν τε πλεῖστον οἶνον, ὀνομασθῆναι Σανάπην, ἐπειδὴ μεταφραζόμενον τοῦτο σημαίνει τὴν πολλὰ πί νουσαν.",
+      "original_el": "[Ό.π. II 946:] Η Σινώπη, πόλη του Πόντου, έχει ονομαστεί από τη Σινώπη, κόρη του Ασωπού· ο Απόλλων, αφού την άρπαξε, κατά τον Φιλοστέφανο, τη μετέφερε από τη Βοιωτία στον Πόντο και, αφού ενώθηκε μαζί της, απέκτησε τον Σύρο, από τον οποίο προέρχονται οι Σύροι. Ο Άνδρων στο Περί Πόντου λέει ότι η χώρα των Ασσυρίων ονομάζεται χώρα των Λευκοσύρων, σε αντιδιαστολή προς τους Σύρους της Φοινίκης. Ο Άνδρων από την Τέω λέει ότι μία από τις Αμαζόνες, αφού κατέφυγε στον Πόντο, παντρεύτηκε τον βασιλιά των τόπων εκείνων και, επειδή έπινε πάρα πολύ κρασί, ονομάστηκε Σανάπη· γιατί αυτό, μεταφραζόμενο, σημαίνει εκείνη που πίνει πολύ.",
+      "revised_el": "[Στο ίδιο έργο, II 946:] Η Σινώπη, πόλη του Πόντου, έχει πάρει το όνομά της από τη Σινώπη, κόρη του Ασωπού· ο Απόλλων, αφού την άρπαξε, κατά τον Φιλοστέφανο, τη μετέφερε από τη Βοιωτία στον Πόντο και, αφού ενώθηκε μαζί της, απέκτησε τον Σύρο, από τον οποίο κατάγονται οι Σύροι. Ο Άνδρων στο έργο Περί Πόντου λέει ότι η χώρα των Ασσυρίων ονομάζεται χώρα των Λευκοσύρων, σε αντιδιαστολή προς τους Σύρους της Φοινίκης. Ο Άνδρων από την Τέω λέει ότι μία από τις Αμαζόνες, καθώς κατέφευγε στον Πόντο, παντρεύτηκε τον βασιλιά των τόπων εκείνων και, επειδή έπινε πάρα πολύ κρασί, ονομάστηκε Σανάπη· γιατί το όνομα αυτό, μεταφρασμένο, σημαίνει «αυτή που πίνει πολύ».",
+      "revised_en": "[Same source, II 946:] Sinope, a city of Pontus, is named after Sinope, daughter of Asopus. According to Philostephanus, Apollo carried her off, brought her from Boeotia to Pontus, and, having united with her, had a son, Syros, from whom the Syrians descend. Andron says in On Pontus that the country of the Assyrians is called that of the White Syrians, in contrast to the Syrians in Phoenicia. Andron of Teos says that one of the Amazons, fleeing to Pontus, married the king of those places and, because she drank a great deal of wine, was named Sanape; for this name, when translated, means 'the woman who drinks much.'",
+      "editorial_note_el": "Διακρίνονται οι τρεις αποδόσεις: Φιλοστέφανος, Άνδρων στο Περί Πόντου (χωρίς εθνικό εδώ), Άνδρων ο Τήιος. Η ετυμολογία Σανάπη μεταφέρεται ως ισχυρισμός της αρχαίας πηγής, όχι ως ιστορικογλωσσολογικά εξακριβωμένη ετυμολογία. Η ψηφιακή διαίρεση πί νουσαν δεν διορθώνεται σιωπηρά στο πρωτότυπο. Το Idem παραπέμπει στον ίδιο σχολιαστικό φορέα.",
+      "editorial_note_en": "The three attributions remain distinct: Philostephanus, Andron in On Pontus (without an ethnic in that clause), and Andron of Teos. The explanation of Sanape is reported as an ancient etymology, not as verified historical linguistics. The split ψηφιακό πί νουσαν is preserved in the source; Idem refers back to the same scholia.",
+      "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "publication_ready": false
+    }
+  ],
+  "synopsis": [
+    "Η συλλογή περιλαμβάνει την επικεφαλίδα του Περίπλου και δύο χωρία των σχολίων στον Απολλώνιο Ρόδιο. Το πρώτο συνδέει το Αχερούσιο ακρωτήριο και το ακόνιτο με την ανάσυρση του Κέρβερου από τον Ηρακλή, ενώ μια άλλη παράδοση εξηγεί τα τοπωνύμια Δαρδανίδα και Ποιμένας. Το δεύτερο συγκεντρώνει διαφορετικές αφηγήσεις για τη Σινώπη, τους Σύρους και τους Λευκοσύρους, καθώς και την Αμαζόνα Σανάπη.",
+    "Τα χωρία δείχνουν πώς η αρχαία γεωγραφική γραμματεία συνδύαζε την περιγραφή τόπων με μυθικές διηγήσεις, τοπωνυμικές εξηγήσεις και ετυμολογικές παραδόσεις. Οι αποδόσεις των μαρτυριών στον Άνδρωνα διατηρούνται όπως παραδίδονται· η ρητή μνεία του Άνδρωνα από την Τέω δεν ταυτίζεται αυθαίρετα με την καταχώριση του καταλόγου στον Άνδρωνα τον Αλικαρνασσέα."
+  ],
+  "residuals": [
+    "Catalogue attribution Ἄνδρων ὁ Ἁλικαρνασσεύς versus explicit ὁ Τήϊος in source; preserve both, independent bibliographical adjudication pending",
+    "Independent human philological review pending"
+  ],
+  "publication_ready": false
+}
