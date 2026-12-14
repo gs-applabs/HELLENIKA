@@ -1,7 +1,7 @@
 {
   "format": "HELLENIKA active English overlay index v1",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 116,
+  "expected_new_en": 142,
   "packages": [
     {
       "file": "BDQ02-cleostratus.json",
@@ -32,6 +32,11 @@
       "file": "BIL02-four-authors.json",
       "git_blob": "75de2ab3ae339cd70058e2e9d4403a4e55811aa9",
       "new_en": 46
+    },
+    {
+      "file": "AES02-aeschylus.json",
+      "git_blob": "ca40ebcded231bd40f267e3b16252e078b85db25",
+      "new_en": 26
     }
   ],
   "status": "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"
