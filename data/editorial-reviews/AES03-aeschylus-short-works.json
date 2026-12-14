@@ -1,0 +1,482 @@
+{
+  "format": "HELLENIKA bilingual editorial review v1",
+  "pass": "AES03",
+  "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_commit": "d8d37cdc898394a8692d514851c05029caddf5ee",
+  "works": [
+    {
+      "work_id": "emo-ai",
+      "bundle": "eulogikon-emo-ai",
+      "source_path": "data/library-audit/P860/3adbfb83bc5c/series-emo-ai-source.json",
+      "source_blob": "f90a633f9c7ae82292e575de223d5acf3b2bf595",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 255.1.1",
+          "source_grc_sha256": "b8f2c025fe188054a1ea9296c2f215d0f653c6400ad046fb41bbf0443e255ceb",
+          "source_text": "Κυανέη καὶ τούσδε μενεγχέας ὤλεσεν ἄνδρας",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Κι αυτούς τους άντρες, που κρατούσαν γερά τα δόρατά τους, τούς σκότωσε η μαύρη"
+            }
+          ],
+          "original_en": "Black Fate struck these men down too, men who stood fast with their spears,",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "μενεγχέας: σύνθετο που δηλώνει αντοχή με το δόρυ· η υπάρχουσα απόδοση είναι εύλογη. Η σύνταξη συνεχίζεται στον επόμενο στίχο.",
+          "editorial_note_en": "The spear-bearing epithet and enjambment are retained; Fate is completed by ref 2.",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 255.1.2",
+          "source_grc_sha256": "ac2adf773014151bfe556c3aec747cf7fde9b85ee6db6843663c3bae78340b40",
+          "source_text": "Μοῖρα πολύρρηνον πατρίδα ῥυομένους.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Μοίρα, καθώς υπερασπίζονταν την πατρίδα τους, την πλούσια σε πρόβατα."
+            }
+          ],
+          "original_en": "as they guarded their homeland, rich in sheep.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το πολύρρηνον και το ῥυομένους αποδίδονται με ακρίβεια. Η Μοίρα είναι υποκείμενο του προηγούμενου στίχου.",
+          "editorial_note_en": "The homeland is rich in sheep; the participle modifies the fallen men.",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 255.1.3",
+          "source_grc_sha256": "914e1419c16421d5d21eb4f781d3e72711d1818674d9f7492071f47ac12ad3fb",
+          "source_text": "ζωὸν δὲ φθιμένων πέλεται κλέος, οἵ ποτε γυίοις",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Μα η δόξα των νεκρών μένει ζωντανή. Κάποτε αυτοί"
+            }
+          ],
+          "original_en": "Yet the dead men’s glory lives on. Once those",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Η αντίθεση ζωὸν/φθιμένων διατηρείται. Το οἵ εισάγει αναφορική πρόταση· ο χωρισμός σε δύο προτάσεις είναι αποδεκτός στη μετάφραση.",
+          "editorial_note_en": "The contrast between living fame and dead men is clear; the syntax continues in ref 4.",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 255.1.4",
+          "source_grc_sha256": "0b1e0f009f582f82ac145b2100e82cfa16f55b2a741e4133973da44a8892d8e1",
+          "source_text": "τλήμονες Ὀσσαίαν ἀμφιέσαντο κόνιν.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "οι δύστυχοι έντυσαν τα κορμιά τους με τη σκόνη της Όσσας."
+            }
+          ],
+          "original_en": "ill-fated men covered their limbs with the dust of Ossa.",
+          "revised_el": null,
+          "revised_en": "ill-fated men clothed their limbs in the dust of Ossa.",
+          "editorial_note_el": "Το ἀμφιέσαντο διατηρεί την εικόνα του ενδύματος από τη σκόνη· το τλήμονες αποδίδεται εύλογα ως δύστυχοι.",
+          "editorial_note_en": "The clothing metaphor is stronger than covered; revise the English accordingly.",
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 110.1.1",
+          "source_grc_sha256": "41d913599d463a47e84acf0a74a13b13410b562dc58a2a1633cec7e66812e48e",
+          "source_text": "Οὐ χρὴ λέοντος σκύμνον ἐν πόλει τρέφειν·",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Δεν πρέπει να μεγαλώνει κανείς μέσα στην πόλη ένα μικρό λιοντάρι."
+            }
+          ],
+          "original_en": "No one should raise a lion cub in the city.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το σκύμνον δηλώνει μικρό λιοντάρι. Η απόδοση είναι επαρκής· η συγγραφική ταξινόμηση παραμένει υπό έλεγχο.",
+          "editorial_note_en": "Lion cub is precise; the verse has a parallel in the comic tradition.",
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "book 110.1.2",
+          "source_grc_sha256": "7e2a181b48165138aa82d0dd336c7378295b75187b5c60328aaf4994001e05ea",
+          "source_text": "μάλιστα μὲν λέοντα μὴ πόλει τρέφειν·",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Πάνω απ’ όλα, ας μη μεγαλώνει κανείς λιοντάρι στην πόλη."
+            }
+          ],
+          "original_en": "Above all, one should never raise a lion in the city.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το πόλει χωρίς ἐν επιτρέπει δοτική αναφοράς, «για την πόλη». Διατηρείται ως χωριστή παραλλαγή, όχι ως διπλότυπο προς διαγραφή.",
+          "editorial_note_en": "The dative may mean for the city; keep the variant distinct from ref 5.",
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "book 110",
+          "source_grc_sha256": "1b4f0519643e8fbe85e5df55c02e90fd8891986d95ca6b24aee9503709cf89e5",
+          "source_text": "ἢν δ’ ἐκτραφῇ τις, τοῖς τρόποις ὑπηρετεῖν.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Μα αν κανένα μεγαλώσει εκεί, πρέπει να υποτάσσεται κανείς στις διαθέσεις του."
+            }
+          ],
+          "original_en": "But if one grows up there, you must give in to its ways.",
+          "revised_el": "Αν όμως ανατραφεί κάποιο, πρέπει να συμμορφώνεται κανείς με τους τρόπους του.",
+          "revised_en": "But if one is reared, one must accommodate oneself to its ways.",
+          "editorial_note_el": "Το ὑπηρετεῖν είναι ισχυρότερο από απλή ανοχή και το τρόποις δηλώνει τους τρόπους/τη συμπεριφορά. Διορθώνεται η αδικαιολόγητη ρητή τοπική προσθήκη.",
+          "editorial_note_en": "The passive ἐκτραφῇ means be reared; there is no explicit locative in this record.",
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "emo-ag",
+      "bundle": "aeschylus-proteus-testimonia",
+      "source_path": "data/library-audit/P860/3adbfb83bc5c/series-emo-ag-source.json",
+      "source_blob": "fc9a3d08dcae46fa1bea79b348be00133eb2da9c",
+      "sections": [
+        {
+          "ref": "4–5",
+          "label": "Παράσταση · αρχαία υπόθεση του Αγαμέμνονα",
+          "source_grc_sha256": "8d314c4658c95c0c8c5148f0b57b7e49be27a50171886a7b6552409a5c79836d",
+          "source_text": "Ἐδιδάχθη τὸ δρᾶμα ἐπὶ ἄρχοντος Φιλοκλέους, Ὀλυμπιάδι ὀγδοηκοστῇ ἔτει δευτέρῳ· πρῶτος Αἰσχύλος Ἀγαμέμνονι, Χοηφόροις, Εὐμενίσι, Πρωτεῖ σατυρικῷ. Ἐχορήγει Ξενοκλῆς Ἀφιδνεύς.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Το δράμα παρουσιάστηκε επί άρχοντα Φιλοκλή, στο δεύτερο έτος της ογδοηκοστής Ολυμπιάδας. Ο Αισχύλος πήρε το πρώτο βραβείο με τον «Αγαμέμνονα», τις «Χοηφόρους», τις «Ευμενίδες» και το σατυρικό δράμα «Πρωτέας». Χορηγός ήταν ο Ξενοκλής από τις Αφίδνες."
+            }
+          ],
+          "original_en": "The play was staged when Philocles was archon, in the second year of the eightieth Olympiad. Aeschylus came first with Agamemnon, Libation Bearers, Eumenides and the satyr play Proteus. Xenocles of Aphidna sponsored the chorus.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Η υπόθεση καταγράφει το δεύτερο έτος της 80ής Ολυμπιάδας, τον χορηγό και τα τέσσερα έργα. Οι αποδόσεις διατηρούν όλα τα στοιχεία.",
+          "editorial_note_en": "The production record preserves the date, four titles and choregos.",
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "Παράσταση · επιγραφή IG II² 2318",
+          "source_grc_sha256": "ef5c66836020329c2c4d8356e28bc8a9d3a417e07ce1f7aa209b2551c6e19ac1",
+          "source_text": "[Ἐπὶ Φιλο]κλέους … τραγῳδῶν Ξενοκλῆς Ἀφιδνα ∶ ἐχορή· Αἰσχύλος ἐδίδασκεν.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "[Επί Φιλο]κλή […] Στον αγώνα των τραγικών ποιητών, χορηγός ήταν ο Ξενοκλής από τις Αφίδνες. Την παράσταση ανέλαβε ο Αισχύλος."
+            }
+          ],
+          "original_en": "[In the archonship of Philo]cles […] In the tragic competition Xenocles of Aphidna sponsored the chorus. Aeschylus staged the plays.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Διατηρείται η επιγραφική αποκατάσταση σε αγκύλες και το κενό. Το ἐδίδασκεν αφορά τη διδασκαλία των δραμάτων.",
+          "editorial_note_en": "The restored archon name and gap are preserved; staging is appropriate for ἐδίδασκεν.",
+          "publication_ready": false
+        },
+        {
+          "ref": "7–10",
+          "label": "Αριστοφάνης, Βάτραχοι 1124 και αρχαίο σχόλιο",
+          "source_grc_sha256": "25a6e8bc4494a77534d28416c5a3a82bda4640afe078fd046689138c76c81ac6",
+          "source_text": "«Πρῶτον δέ μοι τὸν ἐξ Ὀρεστείας λέγε».\n\nΤετραλογίαν φέρουσι τὴν Ὀρέστειαν αἱ διδασκαλίαι, Ἀγαμέμνονα, Χοηφόρους, Εὐμενίδας, Πρωτέα σατυρικόν. Ἀρίσταρχος καὶ Ἀπολλώνιος τριλογίαν λέγουσι, χωρὶς τῶν σατυρικῶν.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 3,
+              "text": "Ευριπίδης, στους «Βατράχους»: «Πες μου πρώτα τον πρόλογο από την Ορέστεια».\n\nΟ αρχαίος σχολιαστής: «Οι κατάλογοι των παραστάσεων καταγράφουν την Ορέστεια ως τετραλογία: Αγαμέμνων, Χοηφόροι, Ευμενίδες και το σατυρικό δράμα Πρωτέας. Ο Αρίσταρχος και ο Απολλώνιος τη λένε τριλογία, αφήνοντας έξω τα σατυρικά έργα»."
+            }
+          ],
+          "original_en": "“First recite to me the [prologue] from the Oresteia.”\n\nThe production records list the Oresteia as a tetralogy: Agamemnon, Libation Bearers, Eumenides and the satyr play Proteus. Aristarchus and Apollonius call it a trilogy, excluding the satyr plays.",
+          "revised_el": "Ευριπίδης, στους «Βατράχους»: «Πες μου πρώτα τον [πρόλογο] από την Ορέστεια».\n\nΟ αρχαίος σχολιαστής: «Οι κατάλογοι των παραστάσεων καταγράφουν την Ορέστεια ως τετραλογία: Αγαμέμνων, Χοηφόροι, Ευμενίδες και το σατυρικό δράμα Πρωτέας. Ο Αρίσταρχος και ο Απολλώνιος τη λένε τριλογία, αφήνοντας έξω τα σατυρικά έργα».",
+          "revised_en": null,
+          "editorial_note_el": "Ο πρόλογος είναι συμφραστική συμπλήρωση του ελλειπτικού τὸν· να σημειωθεί και στα ελληνικά. Η διάκριση τετραλογίας και τριλογίας είναι ορθή.",
+          "editorial_note_en": "The supplied word prologue is already bracketed in English; the Greek should likewise identify it as supplied.",
+          "publication_ready": false
+        },
+        {
+          "ref": "11",
+          "label": "Αρχαίος κατάλογος αισχύλειων δραμάτων, 51",
+          "source_grc_sha256": "1632e09526e1d1cdc7bc1dc4bd2fb22876e5d243d38d0d2282dd10fce6bc5270",
+          "source_text": "Πρωτεύς.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Πρωτέας."
+            }
+          ],
+          "original_en": "Proteus.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Απλή καταλογική μαρτυρία του τίτλου· δεν χρειάζεται αλλαγή.",
+          "editorial_note_en": "Title-only catalogue witness; no alteration.",
+          "publication_ready": false
+        },
+        {
+          "ref": "12–19",
+          "label": "Πρωτέας 210 Nauck · το αγριοπερίστερο",
+          "source_grc_sha256": "6826e24aeeacb808854a4ffac154f740e3799bec279f717bf1239948090e8cfd",
+          "source_text": "Ἐν δὲ πέμπτῳ Περὶ ζῴων μορίων τὴν φάβα οὐκ ὀνομάζει, καίτοι Αἰσχύλου ἐν τῷ σατυρικῷ Πρωτεῖ οὕτω μνημονεύοντος τοῦ ὄρνιθος·\n«Σιτουμένην δύστηνον ἀθλίαν φάβα,\nμέσακτα πλευρὰ πρὸς πτύοις πεπλεγμένην».\nΚἀν Φιλοκτήτῃ δὲ κατὰ γενικὴν κλίσιν «φαβῶν» εἴρηκεν.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 4,
+              "text": "Στο πέμπτο βιβλίο του «Περὶ ζῴων μορίων» ο Αριστοτέλης δεν κατονομάζει το αγριοπερίστερο, παρόλο που ο Αισχύλος μνημονεύει το πουλί στον σατυρικό «Πρωτέα»: «Το άμοιρο, το δύστυχο αγριοπερίστερο, την ώρα που έτρωγε, με σπασμένα τα πλευρά, μπλεγμένο στα φτυάρια του λιχνίσματος». Και στον «Φιλοκτήτη» χρησιμοποιεί τη λέξη στη γενική, «φαβῶν»."
+            }
+          ],
+          "original_en": "In the fifth book of Parts of Animals, Aristotle does not name the wood pigeon, although Aeschylus mentions the bird in his satyr play Proteus as follows:\n“A wretched, luckless wood pigeon as it fed,\nits ribs broken, caught against the winnowing shovels.”\nIn Philoctetes he also uses the genitive form phabōn.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το παράθεμα διακρίνεται από την αναφορά στον Αριστοτέλη. Το μέσακτα είναι δυσχερές· η απόδοση με σπασμένα πλευρά διατηρείται προσωρινά. Ο γενικός τύπος φαβῶν παραμένει.",
+          "editorial_note_en": "Preserve the quoted bird name and genitive; the difficult adjective requires critical edition verification.",
+          "publication_ready": false
+        },
+        {
+          "ref": "20–21",
+          "label": "Πρωτέας 211 Nauck · ο γάρος στον Ηρωδιανό",
+          "source_grc_sha256": "b3a01f23d4781d647e3e6931c10b94f0b869b7b27b16902735f3308ef471fe66",
+          "source_text": "Γάρος. Αἰσχύλος Πρωτεῖ σατυρικῷ· «… καὶ τὸν ἰχθύων γάρον».",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "«Γάρος». Ο Αισχύλος στον σατυρικό «Πρωτέα»: «[…] και τον γάρο από ψάρια» [σάλτσα ψαριού]."
+            }
+          ],
+          "original_en": "Garos [fish sauce]. Aeschylus in Proteus, a satyr play: “[…] and the garos made from fish.”",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Ο γάρος είναι αντικείμενο του λεξικογραφικού λήμματος· η επεξήγηση σάλτσα ψαριού είναι διακριτή.",
+          "editorial_note_en": "The term garos and the explanatory gloss are retained.",
+          "publication_ready": false
+        },
+        {
+          "ref": "22–23",
+          "label": "Πρωτέας 211 Nauck · ο γάρος στον Αθήναιο",
+          "source_grc_sha256": "21100cdeeb5b15560a7c43ef76f047060165a16e7a2382e2e9d651018abb6889",
+          "source_text": "Ὅτι δ᾽ ἀρσενικόν ἐστι τοὔνομα, Αἰσχύλος δηλοῖ εἰπών· «… καὶ τὸν ἰχθύων γάρον».",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Ότι η λέξη είναι αρσενικού γένους το δείχνει ο Αισχύλος όταν λέει: «[…] και τον γάρο από ψάρια» [σάλτσα ψαριού]."
+            }
+          ],
+          "original_en": "Aeschylus shows that the noun is masculine when he says, “[…] and the garos made from fish.”",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Η παράλληλη μαρτυρία του Αθήναιου αφορά το γραμματικό γένος, όχι διαφορετικό στίχο.",
+          "editorial_note_en": "A distinct grammatical witness to the same quotation; retain separately.",
+          "publication_ready": false
+        },
+        {
+          "ref": "24–26",
+          "label": "Πρωτέας 212 Nauck · η Ειδοθέα",
+          "source_grc_sha256": "6e8441faaf17d756efd905a527179290c48c94d7dcb3054d9e7c985c9637ee29",
+          "source_text": "«Εἰ μή τίς με θεῶν ὀλοφύρατο καί μ᾽ ἐλέησε,\nΠρωτέος ἰφθίμου θυγάτηρ ἁλίοιο γέροντος,\nΕἰδοθέη …».\n\nΕἰδοθέη, ἀπὸ τῆς εἰδήσεως καὶ ἐπιστήμης τοῦ πατρὸς τὸ ὄνομα· καὶ Αἰσχύλος δὲ ἐν Πρωτεῖ Εἰδοθέαν αὐτὴν καλεῖ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 5,
+              "text": "«Αν μια θεά δεν με συμπονούσε και δεν με λυπόταν, η κόρη του δυνατού Πρωτέα, του γέροντα της θάλασσας, η Ειδοθέα […]».\n\nΟ σχολιαστής: «Ειδοθέα· το όνομα προέρχεται από τη γνώση και τη σοφία του πατέρα της. Ειδοθέα την αποκαλεί και ο Αισχύλος στον Πρωτέα»."
+            }
+          ],
+          "original_en": "“Had one of the gods not grieved for me and taken pity on me,\nthe daughter of mighty Proteus, the Old Man of the Sea,\nEidothea […]”\n\nEidothea: her name comes from her father’s knowledge and understanding. Aeschylus, too, calls her Eidothea in Proteus.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το πρώτο παράθεμα είναι ομηρικό, όχι στίχοι του Πρωτέα. Η απόδοση του σχολίου διατηρεί τη διάκριση.",
+          "editorial_note_en": "The opening verse is Homeric; only the final gloss attests Aeschylus' use of the name.",
+          "publication_ready": false
+        },
+        {
+          "ref": "27–29",
+          "label": "Πρωτέας 212 Nauck · Ειδώ, Υψώ και Κερδώ",
+          "source_grc_sha256": "0fb9124fb4d405b26ec6c3fc7064d6ecff26bcf9256b04f504a78e7f2be64a78",
+          "source_text": "Σελεύκου· Κερδώ· ἡ ἀλώπηξ ὑποκοριστικῶς, ὡς παρ᾽ Αἰσχύλῳ ἡ Εἰδὼ καὶ ἡ Ὑψὼ ἀντὶ τοῦ Εἰδοθέα καὶ Ὑψιπύλη· τὸ κερδὼ δὲ ἀντὶ τοῦ κερδαλέα, ἡ ἀπατηλή. Ἢ ὡς παρὰ τὸ 〈εἶδος καὶ ὕψος〉 Εἰδὼ καὶ Ὑψώ, οὕτω καὶ παρὰ τὸ κέρδος κερδώ, ἡ κερδαλέα καὶ πανοῦργος.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Κατά τον Σέλευκο, «Κερδώ» είναι χαϊδευτικό όνομα της αλεπούς, όπως στον Αισχύλο τα ονόματα Ειδώ και Υψώ είναι οι σύντομοι τύποι των ονομάτων Ειδοθέα και Υψιπύλη. «Κερδώ» σημαίνει «πανούργα», αυτή που ξεγελά. Ή, όπως τα ονόματα Ειδώ και Υψώ βγαίνουν από τις λέξεις «εἶδος» (μορφή) και «ὕψος», έτσι και το «Κερδώ» βγαίνει από τη λέξη «κέρδος» και σημαίνει «πονηρή και πανούργα»."
+            }
+          ],
+          "original_en": "From Seleucus: Kerdō. This is a pet name for the fox, just as Aeschylus uses Eidō and Hypsō for Eidothea and Hypsipyle. Kerdō stands for kerdalea, “the crafty one”, the deceiver. Or, just as Eidō and Hypsō come from <eidos, “form”, and hypsos, “height”>, so Kerdō comes from kerdos, “gain”, and denotes a sly and cunning creature.",
+          "revised_el": "Κατά τον Σέλευκο, «Κερδώ» είναι χαϊδευτικό όνομα της αλεπούς, όπως στον Αισχύλο τα ονόματα Ειδώ και Υψώ είναι οι σύντομοι τύποι των ονομάτων Ειδοθέα και Υψιπύλη. «Κερδώ» σημαίνει «πανούργα», αυτή που ξεγελά. Ή, όπως τα ονόματα Ειδώ και Υψώ βγαίνουν από τις λέξεις 〈«εἶδος» (μορφή) και «ὕψος»〉, έτσι και το «Κερδώ» βγαίνει από τη λέξη «κέρδος» και σημαίνει «πονηρή και πανούργα».",
+          "revised_en": null,
+          "editorial_note_el": "Η εκδοτική συμπλήρωση 〈εἶδος καὶ ὕψος〉 πρέπει να διακρίνεται και στα ελληνικά· δεν είναι βεβαιωμένη ετυμολογία.",
+          "editorial_note_en": "Retain the angle brackets and the alternative etymology as a reported suggestion.",
+          "publication_ready": false
+        },
+        {
+          "ref": "30–31",
+          "label": "Σχόλιο στους Ιππείς 1068 · Ειδώ και Υψώ",
+          "source_grc_sha256": "a06ee197fe16de4a5fd40930c5aa2ba054b3c8142cb982f1f7fe2f9ec9e660a6",
+          "source_text": "Κερδὼ … ὡς Εἰδοθέα Εἰδὼ καὶ Ὑψιπύλη Ὑψώ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Κερδώ […] όπως από την Ειδοθέα ο τύπος Ειδώ και από την Υψιπύλη ο τύπος Υψώ."
+            }
+          ],
+          "original_en": "Kerdō […] as Eidothea gives Eidō and Hypsipyle gives Hypsō.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το κενό του σχολίου και οι συντετμημένοι τύποι διατηρούνται.",
+          "editorial_note_en": "Preserve the gap and the two abbreviated names.",
+          "publication_ready": false
+        },
+        {
+          "ref": "32–33",
+          "label": "Σχόλιο στον Διονύσιο Θράκα · θηλυκά υποκοριστικά",
+          "source_grc_sha256": "5290ae5ea3d99fb3cb3806a4d5476c806a4e394fcc91d50a5cb0ef51736fd6a7",
+          "source_text": "Τῶν δὲ θηλυκῶν τύποι τρεῖς, ὁ εἰς ὤ, οἷον Ὑψὼ ἡ Ὑψιπύλη, Εἰδὼ ἡ Εἰδοθέα, καὶ Ἀφρὼ ἡ Ἀφροδίτη.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Τα θηλυκά υποκοριστικά σχηματίζονται με τρεις τρόπους. Ο ένας έχει κατάληξη σε -ώ, όπως Υψώ για την Υψιπύλη, Ειδώ για την Ειδοθέα και Αφρώ για την Αφροδίτη."
+            }
+          ],
+          "original_en": "There are three forms of feminine diminutives. One ends in -ō, as in Hypsō for Hypsipyle, Eidō for Eidothea and Aphrō for Aphrodite.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το κείμενο δηλώνει τρεις θηλυκούς τύπους και παραθέτει έναν· η μετάφραση δεν πρέπει να αναπλάθει τους άλλους.",
+          "editorial_note_en": "Only one of the three feminine forms is given; no reconstruction.",
+          "publication_ready": false
+        },
+        {
+          "ref": "34–36",
+          "label": "Αισχύλος 375 Nauck · παράθεμα αβέβαιου έργου",
+          "source_grc_sha256": "32d84f592c1dd087e1d027c6d81c7ee982f7826f5f1de9691dc9b1638360c368",
+          "source_text": "«Ἣ πόσιν ἀπείρῳ περιβαλοῦσ᾽ ὑφάσματι ἔκτεινεν». … Αἰσχύλος δὲ φησίν· «ἀμήχανον τέχνημα καὶ δυσέκδυτον».",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "Ευριπίδης: «Αυτή τύλιξε τον άντρα της σ’ ένα ύφασμα δίχως άνοιγμα και τον σκότωσε». […] Ο σχολιαστής παραθέτει και τον Αισχύλο: «Παγίδα αξεπέραστη, απ’ την οποία δύσκολα ξεφεύγεις»."
+            }
+          ],
+          "original_en": "“She killed her husband after wrapping him in a fabric that gave him no way out.” […] Aeschylus says, “a device one cannot escape and can scarcely pull off.”",
+          "revised_el": null,
+          "revised_en": "“She killed her husband after wrapping him in a fabric that gave him no way out.” […] Aeschylus says, “a device against which there is no resource and which is hard to slip out of.”",
+          "editorial_note_el": "Το ἀμήχανον δηλώνει κάτι χωρίς μέσο αντιμετώπισης, ενώ το δυσέκδυτον κυριολεκτικά κάτι που δύσκολα βγαίνει από το σώμα. Το αγγλικό επαναλαμβάνει εν μέρει την ίδια έννοια.",
+          "editorial_note_en": "The first adjective concerns helplessness before the device; the second retains the clothing image.",
+          "publication_ready": false
+        },
+        {
+          "ref": "37–38",
+          "label": "Πρωτέας 213 Nauck · «ἄελπτοι»",
+          "source_grc_sha256": "20b578e85cb7440ad9ae788a99368ea5725502546f6e033ce48ad67547eb4546",
+          "source_text": "Ἄελπτοι· δεινοί, καὶ ἄαπτοι. Αἰσχύλος Πρωτεῖ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "«Ἄελπτοι»: φοβεροί, και ακαταμάχητοι. Ο Αισχύλος χρησιμοποιεί τη λέξη στον «Πρωτέα»."
+            }
+          ],
+          "original_en": "Aelptoi [unexpected]: formidable and unassailable. Aeschylus in Proteus.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το αγγλικό unexpected είναι ετυμολογική επεξήγηση σε αγκύλες, όχι μέρος της μαρτυρίας. Τα δεινοί και ἄαπτοι αποδίδονται χωριστά.",
+          "editorial_note_en": "The bracketed literal sense is separate from the transmitted gloss.",
+          "publication_ready": false
+        },
+        {
+          "ref": "39–40",
+          "label": "Πρωτέας 214 Nauck · η λέξη για το πλοίο",
+          "source_grc_sha256": "d8cb3d20dcb1dea23381b067994c5a1eccee25bed6b9bca112a361b24e887fb7",
+          "source_text": "Ἄμαλα· τὴν ναῦν, ἀπὸ τοῦ ἀμᾶν τὴν ἅλα. Αἰσχύλος Πρωτεῖ σατυρικῷ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "«Ἄμαλα»: το καράβι. Το λεξικό συνδέει τη λέξη με την έκφραση «θερίζει τη θάλασσα». Τη χρησιμοποιεί ο Αισχύλος στον σατυρικό «Πρωτέα»."
+            }
+          ],
+          "original_en": "Amala: a ship, from the expression “to reap the sea”. Aeschylus in Proteus, a satyr play.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Η σύνδεση του ἄμαλα με το ἀμᾶν τὴν ἅλα είναι αρχαία ετυμολογική πρόταση, όχι ασφαλές γλωσσικό συμπέρασμα.",
+          "editorial_note_en": "The ancient derivation is reported rather than asserted.",
+          "publication_ready": false
+        },
+        {
+          "ref": "41–43",
+          "label": "Παράλληλη μαρτυρία για τον Πρωτέα 214 Nauck · ο τύπος «〈ἅ〉μαξα»",
+          "source_grc_sha256": "aa8c8f143b4eb1d495a18659e8d0e383f7ace6a54572bc04c7a47ba8a2c4482b",
+          "source_text": "〈Ἅ〉μαξα· ἡ ναῦς παρὰ τοῖς Ἀττικοῖς, καὶ ἴσως εἰκάζουσιν αὐτὴν ἁμάξῃ ἀπὸ τοῦ ἀμᾶν τὴν θάλασσαν. Ἡ λέξις παρ᾽ Αἰσχύλῳ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "«〈Ἅ〉μαξα»: έτσι έλεγαν στην Αττική το καράβι. Ίσως το παρομοίαζαν με άμαξα, επειδή «θερίζει τη θάλασσα». Η λέξη απαντά στον Αισχύλο."
+            }
+          ],
+          "original_en": "<H>amaxa: the Attic term for a ship. Perhaps they compare the ship to a wagon because it “reaps the sea”. The word occurs in Aeschylus.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Η αποκατάσταση του αρχικού γράμματος και το ἴσως διατηρούνται. Η παράλληλη γραφή δεν εξομοιώνεται με το ἄμαλα.",
+          "editorial_note_en": "The restored initial and tentative comparison remain explicit.",
+          "publication_ready": false
+        },
+        {
+          "ref": "44–45",
+          "label": "Πρωτέας 215 Nauck · «ἐπάσω»",
+          "source_grc_sha256": "0748622e265bb6b36968b48ebd8359a71e90905440b7c8f9b73e7efe5158ae3b",
+          "source_text": "Ἐπάσω· ἐκτήσω. Αἰσχύλος Πρωτεῖ σατυρικῷ.",
+          "original_el_blocks": [
+            {
+              "start": 1,
+              "end": 1,
+              "text": "«Ἐπάσω»: «απέκτησες». Ο Αισχύλος χρησιμοποιεί τον τύπο στον σατυρικό «Πρωτέα»."
+            }
+          ],
+          "original_en": "Epasō: “you acquired”. Aeschylus in Proteus, a satyr play.",
+          "revised_el": null,
+          "revised_en": null,
+          "editorial_note_el": "Το ἐπάσω ερμηνεύεται από το ἐκτήσω· ο δεύτερος ενικός διατηρείται.",
+          "editorial_note_en": "The gloss preserves the second person; no correction.",
+          "publication_ready": false
+        }
+      ]
+    }
+  ],
+  "synopsis": {
+    "work_id": "emo-ag",
+    "previous": [
+      "Η συλλογή συγκεντρώνει αποσπασματικό υλικό και μαρτυρίες που συνδέονται με την Ορέστεια του Αισχύλου. Ιδιαίτερη σημασία έχει ο Πρωτέας, το σατυρικό δράμα που ακολουθούσε τις τρεις σωζόμενες τραγωδίες κατά την αρχική παρουσίαση της τετραλογίας.",
+      "Τα κατάλοιπα επιτρέπουν στον αναγνώστη να προσεγγίσει τη χαμένη τέταρτη σύνθεση και το ευρύτερο εκδοτικό πλαίσιο της Ορέστειας. Η αποσπασματική παράδοση δεν επιτρέπει ασφαλή ανακατασκευή ολόκληρης της πλοκής· γι’ αυτό οι σωζόμενες μαρτυρίες έχουν ιδιαίτερη αξία."
+    ],
+    "revised": [
+      "Οι αρχαίες υποθέσεις, η επιγραφή και το σχόλιο στους Βατράχους τεκμηριώνουν την παράσταση της Ορέστειας ως τετραλογίας: Αγαμέμνων, Χοηφόροι, Ευμενίδες και το σατυρικό δράμα Πρωτέας. Η συλλογή διακρίνει αυτή τη μορφή της παράστασης από την τριλογία που περιλαμβάνει μόνο τις τραγωδίες.",
+      "Τα κατάλοιπα του Πρωτέα διασώζουν αναφορές σε ένα αγριοπερίστερο, στον γάρο, στην Ειδοθέα και σε σπάνιους γλωσσικούς τύπους. Περιλαμβάνονται επίσης παράλληλες λεξικογραφικές μαρτυρίες και ένα αισχύλειο παράθεμα αβέβαιης προέλευσης για ένα δυσκολοαφαίρετο τέχνασμα. Τα χωρία φωτίζουν τη γλώσσα και την παράδοση του χαμένου δράματος, αλλά δεν αποκαθιστούν την πλοκή του."
+    ]
+  },
+  "counts": {
+    "new_unique_comparisons": 23,
+    "el_compared": 23,
+    "en_compared": 23,
+    "deferred_AE02_el_corrections": 3,
+    "correction_records": 8,
+    "el_changes": 6,
+    "en_changes": 3,
+    "synopses_revised": 1
+  }
+}

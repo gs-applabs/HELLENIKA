@@ -1,0 +1,178 @@
+{
+  "format": "HELLENIKA base editorial correction v1",
+  "status": "AI_REVIEWED_DRAFT",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_reviews": [
+    "data/editorial-reviews/AES03-aeschylus-short-works.json",
+    "data/editorial-reviews/AES02-aeschylus-bilingual.json"
+  ],
+  "entries": [
+    {
+      "work_id": "emo-ai",
+      "ref": "4",
+      "label": "book 255.1.4",
+      "source_grc_sha256": "0b1e0f009f582f82ac145b2100e82cfa16f55b2a741e4133973da44a8892d8e1",
+      "editorial_note": "Το ἀμφιέσαντο διατηρεί την εικόνα του ενδύματος από τη σκόνη· το τλήμονες αποδίδεται εύλογα ως δύστυχοι. / The clothing metaphor is stronger than covered; revise the English accordingly.",
+      "english": {
+        "origin": "view",
+        "original": "ill-fated men covered their limbs with the dust of Ossa.",
+        "revised": "ill-fated men clothed their limbs in the dust of Ossa."
+      }
+    },
+    {
+      "work_id": "emo-ai",
+      "ref": "7",
+      "label": "book 110",
+      "source_grc_sha256": "1b4f0519643e8fbe85e5df55c02e90fd8891986d95ca6b24aee9503709cf89e5",
+      "editorial_note": "Το ὑπηρετεῖν είναι ισχυρότερο από απλή ανοχή και το τρόποις δηλώνει τους τρόπους/τη συμπεριφορά. Διορθώνεται η αδικαιολόγητη ρητή τοπική προσθήκη. / The passive ἐκτραφῇ means be reared; there is no explicit locative in this record.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "Μα αν κανένα μεγαλώσει εκεί, πρέπει να υποτάσσεται κανείς στις διαθέσεις του."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "Αν όμως ανατραφεί κάποιο, πρέπει να συμμορφώνεται κανείς με τους τρόπους του."
+          }
+        ]
+      },
+      "english": {
+        "origin": "view",
+        "original": "But if one grows up there, you must give in to its ways.",
+        "revised": "But if one is reared, one must accommodate oneself to its ways."
+      }
+    },
+    {
+      "work_id": "emo-ag",
+      "ref": "7–10",
+      "label": "Αριστοφάνης, Βάτραχοι 1124 και αρχαίο σχόλιο",
+      "source_grc_sha256": "25a6e8bc4494a77534d28416c5a3a82bda4640afe078fd046689138c76c81ac6",
+      "editorial_note": "Ο πρόλογος είναι συμφραστική συμπλήρωση του ελλειπτικού τὸν· να σημειωθεί και στα ελληνικά. Η διάκριση τετραλογίας και τριλογίας είναι ορθή. / The supplied word prologue is already bracketed in English; the Greek should likewise identify it as supplied.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 3,
+            "text": "Ευριπίδης, στους «Βατράχους»: «Πες μου πρώτα τον πρόλογο από την Ορέστεια».\n\nΟ αρχαίος σχολιαστής: «Οι κατάλογοι των παραστάσεων καταγράφουν την Ορέστεια ως τετραλογία: Αγαμέμνων, Χοηφόροι, Ευμενίδες και το σατυρικό δράμα Πρωτέας. Ο Αρίσταρχος και ο Απολλώνιος τη λένε τριλογία, αφήνοντας έξω τα σατυρικά έργα»."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 3,
+            "text": "Ευριπίδης, στους «Βατράχους»: «Πες μου πρώτα τον [πρόλογο] από την Ορέστεια».\n\nΟ αρχαίος σχολιαστής: «Οι κατάλογοι των παραστάσεων καταγράφουν την Ορέστεια ως τετραλογία: Αγαμέμνων, Χοηφόροι, Ευμενίδες και το σατυρικό δράμα Πρωτέας. Ο Αρίσταρχος και ο Απολλώνιος τη λένε τριλογία, αφήνοντας έξω τα σατυρικά έργα»."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ag",
+      "ref": "27–29",
+      "label": "Πρωτέας 212 Nauck · Ειδώ, Υψώ και Κερδώ",
+      "source_grc_sha256": "0fb9124fb4d405b26ec6c3fc7064d6ecff26bcf9256b04f504a78e7f2be64a78",
+      "editorial_note": "Η εκδοτική συμπλήρωση 〈εἶδος καὶ ὕψος〉 πρέπει να διακρίνεται και στα ελληνικά· δεν είναι βεβαιωμένη ετυμολογία. / Retain the angle brackets and the alternative etymology as a reported suggestion.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "Κατά τον Σέλευκο, «Κερδώ» είναι χαϊδευτικό όνομα της αλεπούς, όπως στον Αισχύλο τα ονόματα Ειδώ και Υψώ είναι οι σύντομοι τύποι των ονομάτων Ειδοθέα και Υψιπύλη. «Κερδώ» σημαίνει «πανούργα», αυτή που ξεγελά. Ή, όπως τα ονόματα Ειδώ και Υψώ βγαίνουν από τις λέξεις «εἶδος» (μορφή) και «ὕψος», έτσι και το «Κερδώ» βγαίνει από τη λέξη «κέρδος» και σημαίνει «πονηρή και πανούργα»."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "Κατά τον Σέλευκο, «Κερδώ» είναι χαϊδευτικό όνομα της αλεπούς, όπως στον Αισχύλο τα ονόματα Ειδώ και Υψώ είναι οι σύντομοι τύποι των ονομάτων Ειδοθέα και Υψιπύλη. «Κερδώ» σημαίνει «πανούργα», αυτή που ξεγελά. Ή, όπως τα ονόματα Ειδώ και Υψώ βγαίνουν από τις λέξεις 〈«εἶδος» (μορφή) και «ὕψος»〉, έτσι και το «Κερδώ» βγαίνει από τη λέξη «κέρδος» και σημαίνει «πονηρή και πανούργα»."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ag",
+      "ref": "34–36",
+      "label": "Αισχύλος 375 Nauck · παράθεμα αβέβαιου έργου",
+      "source_grc_sha256": "32d84f592c1dd087e1d027c6d81c7ee982f7826f5f1de9691dc9b1638360c368",
+      "editorial_note": "Το ἀμήχανον δηλώνει κάτι χωρίς μέσο αντιμετώπισης, ενώ το δυσέκδυτον κυριολεκτικά κάτι που δύσκολα βγαίνει από το σώμα. Το αγγλικό επαναλαμβάνει εν μέρει την ίδια έννοια. / The first adjective concerns helplessness before the device; the second retains the clothing image.",
+      "english": {
+        "origin": "view",
+        "original": "“She killed her husband after wrapping him in a fabric that gave him no way out.” […] Aeschylus says, “a device one cannot escape and can scarcely pull off.”",
+        "revised": "“She killed her husband after wrapping him in a fabric that gave him no way out.” […] Aeschylus says, “a device against which there is no resource and which is hard to slip out of.”"
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "95",
+      "label": "Ενότητα 95",
+      "source_grc_sha256": "f81e0eeadcbc7aeeb8facd78dcef8e42725a9ba4a4e8002fa776b3368e662fb5",
+      "editorial_note": "Restore χρόνον and πῇ (manner, not time).",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 7,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nθα υποφέρω. Τέτοιο ατιμωτικό δεσμό βρήκε για μένα ο νέος αρχηγός των μακάριων θεών. Αχ, αχ, στενάζω για το τωρινό βάσανο και γι’ αυτό που έρχεται. Πότε τάχα πρέπει να φανεί το τέλος αυτών των κόπων;"
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 7,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nθα υποφέρω για κάποιο διάστημα. Τέτοιο ατιμωτικό δεσμό επινόησε για μένα ο νέος αρχηγός των μακάριων θεών. Αχ, αχ, στενάζω για το τωρινό βάσανο και γι’ αυτό που έρχεται. Πώς άραγε πρέπει να ανατείλει το τέλος αυτών των κόπων;"
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ah",
+      "ref": "423",
+      "label": "Νιόβη · Ο οίκος του Αμφίονα (F 160)",
+      "source_grc_sha256": "2a22651909d36f547aec2d31a34ed7eb5ba9ecdd79c9ec899147a4b82c40f005",
+      "editorial_note": "καταιθαλώσω denotes blackening by smoke; avoid specifying complete reduction to ash.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 2,
+            "text": "[…] και τον οίκο του Αμφίονα θα τον κάνω στάχτη\nμε αετούς που φέρνουν φωτιά."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 2,
+            "text": "[…] και θα μαυρίσω με καπνό τον οίκο του Αμφίονα\nμε αετούς που φέρνουν φωτιά."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ah",
+      "ref": "aitnaiai.9",
+      "label": "Αἰτναῖαι 9 · αἱμοί",
+      "source_grc_sha256": "bd12afaf2a98b3971b73c0da2ecdfc31292424bba018fcbd55ca07f013d5b4fc",
+      "editorial_note": "δρυμοί does not specify only oaks.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "«Αἱμοί» σημαίνει δρυοδάση. Τη λέξη χρησιμοποιεί ο Αισχύλος στις «Αιτναίες»."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 1,
+            "text": "«Αἱμοί» σημαίνει δάση ή δασώδεις εκτάσεις. Τη λέξη χρησιμοποιεί ο Αισχύλος στις «Αιτναίες»."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -182,7 +182,7 @@ def stage(corpus, output, index, verify_only=False):
             w["directGreekSections"] = el
             last_pass = d["pass"]
         corrected = apply_editorial_corrections(editions, bindings,
-            [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*.json")) if p.name != "HES-05-base.json"], index["base_corpus_sha256"])
+            [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*.json")) if not p.name.endswith("-base.json")], index["base_corpus_sha256"])
         require(added == sum(x["new_el"] for x in index["deltas"]), "Total delta count mismatch")
         totals = {l:sum(w["translationCoverage"][l]["translated"] for w in works.values()) for l in ("el","en")}
         ar = sum(w["translationCoverage"]["el"]["translated"] for w in works.values() if w["author"] == "hgw")
@@ -208,7 +208,14 @@ def stage(corpus, output, index, verify_only=False):
             require(ed["sections"] == original["sections"] and ed.get("views") == expected_views.get("views"), "Original or unrelated views changed")
             require(all(ed["directGreek"]["sections"][k] == v for k,v in original.get("directGreek", {}).get("sections", {}).items()), "Existing Greek changed")
             changes[name] = encode(ed)
-        base_doc = load(ROOT / "data/editorial-corrections/HES-05-base.json")
+        base_docs = [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*-base.json"))]
+        for doc in base_docs:
+            require(doc["format"] == "HELLENIKA base editorial correction v1"
+                    and doc["status"] == "AI_REVIEWED_DRAFT"
+                    and doc["base_corpus_sha256"] == index["base_corpus_sha256"], "Invalid base editorial correction")
+        base_doc = {"format": "HELLENIKA base editorial correction v1", "status": "AI_REVIEWED_DRAFT",
+                    "base_corpus_sha256": index["base_corpus_sha256"],
+                    "entries": [entry for doc in base_docs for entry in doc["entries"]]}
         base_names = {"editions/" + works[e["work_id"]]["bundle"] + ".json" for e in base_doc["entries"]}
         originals = {name: json.loads(z.read(name)) for name in base_names}
         for name in base_names:
