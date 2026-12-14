@@ -38,3 +38,5 @@
 - HES-05 A5 audit extension: seven real Hesiod works × five modes (35 samples), front/back render, synopsis and available-section inventory validation; PDF, DOCX, EPUB, HTML through the existing independent artifact validator. Six works currently use shared/template artwork; aau-af has a bespoke pair. No actual rendered certification claimed until the Windows P0 workflow and artifact validation finish. Source inventory audit triggered for HES-05 witness assemblies.
 
 - P858: Catalogue ref 29 (13989 source characters), 15 ordered source-matched witness spans including 11 new translated spans and explicit leading letter trace. EL+EN draft integrated; refs 30–31 remain partial. Indexed expected Hesiod 116/123 (94.31% each), Catalogue 25/31. Independent review and new CI pending.
+
+- P859: Catalogue ref 30 (13999 source characters), 11 ordered source-matched witness spans including 9 new translated spans. EL+EN draft integrated; ref 31 remains partial. Indexed expected Hesiod 117/123 (95.12% each), Catalogue 26/31. Independent review and new CI pending.
