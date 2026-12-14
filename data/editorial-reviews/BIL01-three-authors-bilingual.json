@@ -1,0 +1,430 @@
+{
+  "format": "HELLENIKA bilingual editorial review v1",
+  "pass": "BIL01",
+  "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_commit": "1b9792b543795a65a8fd6f5be291eb34db83b9de",
+  "scope": "Entire catalogue entries of three authors. Text, notes and two-paragraph synopses only. Preserve parallel witnesses separately.",
+  "counts": {
+    "authors": 3,
+    "works": 6,
+    "sections": 22,
+    "el_reviewed": 22,
+    "el_changed": 6,
+    "new_en": 22,
+    "synopses": 6,
+    "paragraphs": 12
+  },
+  "works": [
+    {
+      "work_id": "coo-aa",
+      "author_id": "coo",
+      "bundle": "eulogikon-coo-aa",
+      "title": "Μαρτυρίαι",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-coo-aa-source.json",
+      "source_blob": "680e1bbfb22c4114a54848033cfa4665f0e84f0a",
+      "delta_path": "data/translation-deltas/P259.json",
+      "delta_git_blob": "7f4d06e65b21dafc99d61b5e04e0a376963e9d61",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "2b5f3610d73707c8da2a87118df036dfacf364015469f895a61fbea66565bdb5",
+          "source_language": "grc",
+          "source_text": "EUS. P. E. XIV 17, 10 Παρμενίδης· τούτου Μέλισσος, οὗ Ζήνων, οὗ Λεύκιππος, οὗ Δημόκριτος, οὗ Πρωταγόρας καὶ Νεσσᾶ ς· τοῦ δὲ Νεσσᾶ Μητρόδωρος, οὗ Διογένης, οὗ Ἀνάξαρχος· Ἀναξάρχου δὲ γνώριμος γέγονε Πύρρων.",
+          "original_el": "[Ευσέβιος, Ευαγγελική προπαρασκευή XIV 17.10:] Ο Παρμενίδης· μαθητής του ο Μέλισσος, του οποίου μαθητής ο Ζήνων, έπειτα ο Λεύκιππος, ο Δημόκριτος, ο Πρωταγόρας και ο Νεσσάς· του Νεσσά μαθητής ο Μητρόδωρος, του οποίου μαθητής ο Διογένης, και του Διογένη ο Ανάξαρχος· του Αναξάρχου γνώριμος έγινε ο Πύρρων.",
+          "revised_el": "[Ευσέβιος, Ευαγγελική προπαρασκευή XIV 17.10:] Ο Παρμενίδης· μαθητής του ο Μέλισσος, του οποίου μαθητής ο Ζήνων, του οποίου ο Λεύκιππος, του οποίου ο Δημόκριτος, του οποίου ο Πρωταγόρας και ο Νεσσάς· του Νεσσά μαθητής ο Μητρόδωρος, του οποίου ο Διογένης, του οποίου ο Ανάξαρχος· του Αναξάρχου γνώριμος έγινε ο Πύρρων.",
+          "revised_en": "[Eusebius, Preparation for the Gospel XIV 17.10:] Parmenides; his pupil Melissus, whose pupil was Zeno, whose pupil was Leucippus, whose pupil was Democritus, whose pupils were Protagoras and Nessas; Nessas' pupil was Metrodorus, whose pupil was Diogenes, whose pupil was Anaxarchus. Pyrrho became an associate of Anaxarchus.",
+          "editorial_note_el": "Τα επαναλαμβανόμενα οὗ δηλώνουν διαδοχικούς δεσμούς μαθητείας στη μαρτυρία. Το Νεσσᾶς διατηρείται ως Νεσσάς, χωρίς εξομάλυνση στο όνομα του καταλόγου. Ο γνώριμος δεν μετατρέπεται αυθαίρετα σε μαθητή.",
+          "editorial_note_en": "The repeated relative pronouns express successive links in the reported succession. The form Nessas follows the witness; γνώριμος is rendered as associate, not necessarily pupil.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "cfb3337482b7df4b83a977fc02b1e0c21ec2fed7a121fdce7ec99bdfa5ee74e8",
+          "source_language": "grc",
+          "source_text": "DIOG. IX 58 (Anaxarchos) ἤκουσε Διογένους τοῦ Σμυρναίου, ὁ δὲ Μητροδώρου τοῦ Χίου, ὃς ἔλεγε μηδ’ αὐτὸ τοῦτ’ εἰδέναι ὅτι οὐδὲν οἶδε. Μητρόδωρον δὲ Νεσσᾶ τοῦ Χίο υ, οἱ δὲ Δημοκρίτου φασὶν ἀκοῦσαι.",
+          "original_el": "[Διογένης Λαέρτιος IX 58:] Ο Ανάξαρχος άκουσε τον Διογένη τον Σμυρναίο, κι εκείνος τον Μητρόδωρο τον Χίο, ο οποίος έλεγε πως δεν γνωρίζει ούτε καν αυτό, ότι δηλαδή δεν γνωρίζει τίποτε. Ο Μητρόδωρος άκουσε τον Νεσσά τον Χίο, ενώ άλλοι λένε ότι άκουσε τον Δημόκριτο.",
+          "revised_el": "[Διογένης Λαέρτιος IX 58:] Ο Ανάξαρχος άκουσε τον Διογένη τον Σμυρναίο, κι εκείνος τον Μητρόδωρο τον Χίο, ο οποίος έλεγε πως δεν γνωρίζει ούτε καν αυτό, ότι δηλαδή δεν γνωρίζει τίποτε. Ο Μητρόδωρος άκουσε τον Νεσσά τον Χίο, ενώ άλλοι λένε ότι άκουσε τον Δημόκριτο.",
+          "revised_en": "[Diogenes Laertius IX 58:] Anaxarchus heard Diogenes of Smyrna, and the latter heard Metrodorus of Chios, who used to say that he did not know even this, that he knew nothing. Metrodorus is said to have heard Nessas of Chios, though others say he heard Democritus.",
+          "editorial_note_el": "Διατηρείται η εναλλακτική παράδοση της μαθητείας στον Δημόκριτο. Η άποψη περί άγνοιας ανήκει στον Μητρόδωρο και δεν αποδίδεται στον Νέσσο.",
+          "editorial_note_en": "The alternative tradition of study under Democritus is preserved. The claim about ignorance belongs to Metrodorus, not Nessas.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Δύο σύντομες μαρτυρίες του Ευσεβίου και του Διογένη Λαερτίου τοποθετούν τον Νέσσο, με τη μορφή του ονόματος Νεσσάς στα χωρία, σε παραδόσεις φιλοσοφικής μαθητείας. Η πρώτη παραθέτει αλυσίδα διαδοχής από τον Παρμενίδη έως τον Ανάξαρχο και τον Πύρρωνα, ενώ η δεύτερη συνδέει τον Νεσσά με τον Μητρόδωρο τον Χίο και αναφέρει εναλλακτική εκδοχή.",
+        "Οι μαρτυρίες έχουν σημασία για την ιστορία της μετάδοσης της αρχαίας φιλοσοφίας. Δεν αποτελούν αυτοτελή διατύπωση της διδασκαλίας του Νέσσου ούτε αποδεικνύουν κάθε αναφερόμενο δεσμό μαθητείας. Η περί άγνοιας άποψη αποδίδεται στον Μητρόδωρο."
+      ]
+    },
+    {
+      "work_id": "coo-ab",
+      "author_id": "coo",
+      "bundle": "eulogikon-coo-ab",
+      "title": "Ἀποσπάσματα περὶ Ὁμηρικῆς Ἑρμηνείας",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-coo-ab-source.json",
+      "source_blob": "4f10607d5e40e10ba6ef41346c41492570adbc1b",
+      "delta_path": "data/translation-deltas/P234.json",
+      "delta_git_blob": "6cfc311ad2b82cbba9b2ab135891120a737bb6b1",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "77450bf3a96720b0ebdef06d636c6a93cc49e51ff0e8ae39780911c1d7d14162",
+          "source_language": "grc",
+          "source_text": "PORPHYR. Quaest. hom. I 137, 14 Schrader Νέσσος δὲ ὁ Χῖος καὶ τὸ α [in I 378 ‘τίω δέ μιν ἐν καρὸς αἴσηι] μηκύνει οὐδὲν φροντίσας τοῦ μέτρου.",
+          "original_el": "[Πορφύριος, Ομηρικά ζητήματα, I 137,14:] Ο Νέσσος ο Χίος μακραίνει ακόμη και το α [στο Ι 378: «τίω δέ μιν ἐν καρὸς αἴσηι»], χωρίς να νοιάζεται καθόλου για το μέτρο.",
+          "revised_el": "[Πορφύριος, Ομηρικά ζητήματα, I 137,14:] Ο Νέσσος ο Χίος μακραίνει ακόμη και το α [στο Ι 378: «τίω δέ μιν ἐν καρὸς αἴσηι»], χωρίς να νοιάζεται καθόλου για το μέτρο.",
+          "revised_en": "[Porphyry, Homeric Questions I 137.14, Schrader:] Nessos of Chios also lengthens the alpha [in Iliad IX 378, τίω δέ μιν ἐν καρὸς αἴσηι], paying no attention to the metre.",
+          "editorial_note_el": "Η κρίση για την αδιαφορία προς το μέτρο ανήκει στον παραδίδοντα συγγραφέα. Διατηρείται το ελληνικό παράθεμα, επειδή το α αποτελεί αντικείμενο προσωδιακής παρατήρησης.",
+          "editorial_note_en": "The criticism of disregard for metre is the transmitting author's. The Greek quotation is retained because vowel quantity is at issue.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "09037a5ff2402ee1093ef2f9c31c1b46b7104e8f5bbb9d450942cc09f8715ecb",
+          "source_language": "grc",
+          "source_text": "PROCL. in Hes. Opp. 84 Νέσσος δὲ ὁ Χῖος 〈διάκτορον λέγει〉 ἀπὸ τοῦ διάγειν τὰς τῶν τελευτώντων ψυχάς.",
+          "original_el": "[Πρόκλος, σχόλιο στα Έργα του Ησιόδου 84:] Ο Νέσσος ο Χίος [ερμηνεύει το «διάκτορον»] από το ότι οδηγεί τις ψυχές των νεκρών.",
+          "revised_el": "[Πρόκλος, σχόλιο στα Έργα του Ησιόδου 84:] Ο Νέσσος ο Χίος [ερμηνεύει το «διάκτορον»] από το ότι οδηγεί τις ψυχές των νεκρών.",
+          "revised_en": "[Proclus, commentary on Hesiod, Works and Days 84:] Nessos of Chios [explains the word διάκτορον] from the conducting of the souls of the dead.",
+          "editorial_note_el": "Η φράση 〈διάκτορον λέγει〉 αποτελεί εκδοτική συμπλήρωση. Η σύνδεση του επιθέτου με το διάγειν αποδίδεται ως αρχαία ερμηνεία, όχι ως αποδεδειγμένη ετυμολογία.",
+          "editorial_note_en": "The words 〈διάκτορον λέγει〉 are an editorial supplement. The connection to διάγειν is a reported ancient explanation, not a verified etymology.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Τα δύο σωζόμενα χωρία αφορούν τη γλωσσική ερμηνεία ποιητικών κειμένων. Ο Πορφύριος αναφέρει την επιμήκυνση του άλφα σε ομηρικό στίχο και επικρίνει τη μεταχείριση του μέτρου, ενώ σχόλιο του Πρόκλου στον Ησίοδο αποδίδει στον Νέσσο ερμηνεία του επιθέτου διάκτορος με αναφορά στην καθοδήγηση των ψυχών των νεκρών.",
+        "Η συλλογή μαρτυρεί δύο όψεις της αρχαίας φιλολογικής συζήτησης: την προσωδία και την εξήγηση των ποιητικών λέξεων. Παρά τον τίτλο της καταχώρισης, το δεύτερο χωρίο προέρχεται από σχολιασμό του Ησιόδου. Οι εκδοτικές συμπληρώσεις και η αποσπασματικότητα παραμένουν διακριτές."
+      ]
+    },
+    {
+      "work_id": "cgm-aa",
+      "author_id": "cgm",
+      "bundle": "eulogikon-cgm-aa",
+      "title": "Ἀποσπάσματα περὶ Συμποσίου",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-cgm-aa-source.json",
+      "source_blob": "7a0875d7058e702feaac9a072abdaed75cdf2d1f",
+      "delta_path": "data/translation-deltas/P290.json",
+      "delta_git_blob": "9539484853a66231056eecd1797f964ec43ae9b6",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "526e71424c43579efc9f79d3dcd34c92fa4f91e3a53b878b663458e4bfdfab05",
+          "source_language": "grc",
+          "source_text": "πειρώμεθ’ ὑποδύντ’ ἐς τὸ δεῖπνον ἀπιέναι· εἰς ἑπτάκλινον δ’ ἐστίν, ὡς ἔφραζέ μοι, ἂν μὴ παράβυστός",
+          "original_el": "Ας προσπαθήσουμε να τρυπώσουμε στο δείπνο· είναι για επτά κλίνες, όπως μου είπε, εκτός αν βρεθεί στριμωγμένος",
+          "revised_el": "Ας προσπαθήσουμε να τρυπώσουμε και να πάμε στο δείπνο· είναι για επτά κλίνες, όπως μου είπε, εκτός αν βρεθεί στριμωγμένος",
+          "revised_en": "Let us try to slip in and go to the dinner; it is arranged for seven couches, as he told me, unless he ends up wedged",
+          "editorial_note_el": "Το ὑποδύντ’ παραπέμπει στην κίνηση του τρυπώματος. Το ἑπτάκλινον αφορά επτά συμποτικές κλίνες, όχι κατ’ ανάγκην επτά πρόσωπα. Η περίοδος συνεχίζεται στις δύο επόμενες καταχωρίσεις.",
+          "editorial_note_en": "Ὑποδύντ’ suggests slipping in; seven couches do not necessarily imply seven diners. The sentence continues in the next two records.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "021b28437e3790239d4058320e8c268486cb7404bf9866442afbf7dbff71b645",
+          "source_language": "grc",
+          "source_text": "που γένηται",
+          "original_el": "κάπου ο",
+          "revised_el": "κάπου ο",
+          "revised_en": "somewhere,",
+          "editorial_note_el": "Η λέξη που είναι αόριστο τοπικό επίρρημα. Το υποκείμενο Χαιρεφών βρίσκεται στην επόμενη ενότητα.",
+          "editorial_note_en": "Που is an indefinite local adverb; the subject Chaerephon appears in the next record.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5169c6bcc3c297d649b45ab2d47272c32151fc273fe034b88272779008cdc36e",
+          "source_language": "grc",
+          "source_text": "Χαιρεφῶν.",
+          "original_el": "Χαιρεφών.",
+          "revised_el": "Χαιρεφών.",
+          "revised_en": "Chaerephon.",
+          "editorial_note_el": "Το όνομα συμπληρώνει το προηγούμενο συντακτικό σύνολο, όχι αυτοτελές επεισόδιο.",
+          "editorial_note_en": "The name completes the preceding syntax; it is not an independent episode.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "source_grc_sha256": "67e7297f5a7495720176d6c5d51cf15c9d0c1e9ead491bbc28a26bee7c7bee24",
+          "source_language": "grc",
+          "source_text": "οὔθ’ ὁ πτερωτὸς ἰξὸς ὀμμάτων Ἔρως, ὁ Κύπριδος κυναγός, ἡ φρενῶν ἀκίς, ὁ μὴ τίνων θεοῖσιν ὁρκίων δίκας.",
+          "original_el": "Ούτε ο Έρωτας, το φτερωτό ξόβεργο των ματιών, ο κυνηγός της Κύπριδας, η αιχμή της ψυχής, αυτός που δεν πληρώνει στους θεούς την ποινή για τους όρκους του.",
+          "revised_el": "Ούτε ο Έρωτας, η φτερωτή ξόκολλα των ματιών, ο κυνηγός της Κύπριδας, η αιχμή του νου, αυτός που δεν πληρώνει στους θεούς την ποινή για τους όρκους του.",
+          "revised_en": "Nor Eros, the winged birdlime for the eyes, Cypris' hunter, the sharp point of the mind, who pays the gods no penalty for his oaths.",
+          "editorial_note_el": "Ἰξός είναι η κολλώδης παγίδα των πουλιών, μεταφορικά παγίδα του βλέμματος. Κύπριδος: γενική του ονόματος της Αφροδίτης. Το οὔθ’ προϋποθέτει συμφραζόμενα που δεν παραδίδονται.",
+          "editorial_note_en": "Ἰξός is birdlime, metaphorically a snare of the gaze. Κύπριδος is the genitive of Cypris, Aphrodite. The opening negative conjunction depends on lost context.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Η συλλογή διασώζει ένα κωμικό χωρίο για την είσοδο σε δείπνο με επτά κλίνες και τον Χαιρεφώντα, κατανεμημένο σε τρεις διαδοχικές ενότητες. Ένα ακόμη απόσπασμα περιγράφει τον Έρωτα ως φτερωτή παγίδα των ματιών, κυνηγό της Κύπριδας και αιχμή του νου.",
+        "Τα χωρία συνδυάζουν τη συμποτική καθημερινότητα με την έντονη μεταφορική γλώσσα της κωμωδίας. Η αρχή του τελευταίου αποσπάσματος διατηρεί την αρνητική σύνδεση με χαμένο συμφραζόμενο. Οι επιμέρους καταχωρίσεις δεν αντιμετωπίζονται ως τέσσερα ανεξάρτητα επεισόδια."
+      ]
+    },
+    {
+      "work_id": "cgm-ab",
+      "author_id": "cgm",
+      "bundle": "eulogikon-cgm-ab",
+      "title": "Ἀποσπάσματα περὶ Ἔρωτος καὶ Εὐωχίας",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-cgm-ab-source.json",
+      "source_blob": "3c616bf1bcbc245b7682ca572561ea5cf006bacd",
+      "delta_path": "data/translation-deltas/P289.json",
+      "delta_git_blob": "dda22558857e44711bc36711972d3a78eaeefff0",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "6b4a902e370bc496fa0e268ac68b6fe261e4921a4737ac2ae2845bf45c7190f9",
+          "source_language": "grc",
+          "source_text": "Πειρώμεθ’ ἀποδύντ’ ἐς τὸ δεῖπνον ἀπιέναι· εἰς ἑπτάκλινον δ’ ἐστίν, ὡς ἔφραζε μοι, ἂν μὴ παράβυστός",
+          "original_el": "Ας προσπαθήσουμε, αφού γδυθούμε, να πάμε στο δείπνο· είναι για επτά κλίνες, όπως μου είπε, εκτός αν βρεθεί στριμωγμένος",
+          "revised_el": "Ας προσπαθήσουμε, αφού γδυθούμε, να πάμε στο δείπνο· είναι για επτά κλίνες, όπως μου είπε, εκτός αν βρεθεί στριμωγμένος",
+          "revised_en": "Let us try, having stripped, to go to the dinner; it is arranged for seven couches, as he told me, unless he ends up wedged",
+          "editorial_note_el": "Η γραφή ἀποδύντ’ διαφέρει από το ὑποδύντ’ της παράλληλης καταχώρισης cgm-aa. Δεν εξομαλύνεται η παραλλαγή· η απόδοση «αφού γδυθούμε» είναι προσωρινή ερμηνεία της παραδιδόμενης γραφής.",
+          "editorial_note_en": "The reading ἀποδύντ’ differs from ὑποδύντ’ in cgm-aa. It is not silently harmonised; 'having stripped' is a provisional rendering of the transmitted reading.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "021b28437e3790239d4058320e8c268486cb7404bf9866442afbf7dbff71b645",
+          "source_language": "grc",
+          "source_text": "που γένηται",
+          "original_el": "κάπου ο",
+          "revised_el": "κάπου ο",
+          "revised_en": "somewhere,",
+          "editorial_note_el": "Συνέχεια της ίδιας περιόδου· το υποκείμενο ακολουθεί.",
+          "editorial_note_en": "Continuation of the same sentence; its subject follows.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5169c6bcc3c297d649b45ab2d47272c32151fc273fe034b88272779008cdc36e",
+          "source_language": "grc",
+          "source_text": "Χαιρεφῶν.",
+          "original_el": "Χαιρεφών.",
+          "revised_el": "Χαιρεφών.",
+          "revised_en": "Chaerephon.",
+          "editorial_note_el": "Διατηρείται ως χωριστό ref χωρίς επινοημένο συμφραζόμενο.",
+          "editorial_note_en": "Kept as a separate source reference without invented context.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1",
+          "source_grc_sha256": "e46004102a0d92c15325b253fe19eb524b412272bd67bd3bc43911884b5d5a0f",
+          "source_language": "grc",
+          "source_text": "Ὁ πτερωτὸς ἰξὸς ὀμμάτων Ἔρως, ὁ Κύπριος κυναγός, ἡ φρενῶν ἀκίς, ὁ μὴ τίνων θεοῖσιν ὁρκίων δίκας.",
+          "original_el": "Ο Έρωτας, το φτερωτό ξόβεργο των ματιών, ο Κύπριος κυνηγός, η αιχμή της ψυχής, αυτός που δεν πληρώνει στους θεούς την ποινή για τους όρκους του.",
+          "revised_el": "Ο Έρωτας, η φτερωτή ξόκολλα των ματιών, ο Κύπριος κυνηγός, η αιχμή του νου, αυτός που δεν πληρώνει στους θεούς την ποινή για τους όρκους του.",
+          "revised_en": "Eros, the winged birdlime for the eyes, the Cyprian hunter, the sharp point of the mind, who pays the gods no penalty for his oaths.",
+          "editorial_note_el": "Η θετική έναρξη και το Κύπριος διακρίνονται από το οὔθ’ και Κύπριδος της άλλης καταχώρισης. Ο όρος Κύπριος διατηρείται ως επίθετο.",
+          "editorial_note_en": "The affirmative opening and the adjective Κύπριος differ from the negative opening and genitive Κύπριδος of the parallel entry.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Τρία διαδοχικά τμήματα αναφέρονται σε δείπνο με επτά κλίνες και στον Χαιρεφώντα. Το τέταρτο χωρίο παρουσιάζει τον Έρωτα μέσα από εικόνες κυνηγιού, παγίδευσης του βλέμματος και αιχμηρής επίδρασης στον νου, μαζί με αναφορά στους όρκους του.",
+        "Το υλικό έχει στενή σχέση με την άλλη καταχώριση των συμποτικών αποσπασμάτων του Τιμοθέου, αλλά περιέχει διαφορετικές γραφές. Η έκδοση διατηρεί το ἀποδύντ’ και τον Κύπριο κυνηγό, αντί να τα αντικαταστήσει από τις αντίστοιχες διατυπώσεις της παράλληλης μαρτυρίας."
+      ]
+    },
+    {
+      "work_id": "gmm-aa",
+      "author_id": "gmm",
+      "bundle": "eulogikon-gmm-aa",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-gmm-aa-source.json",
+      "source_blob": "e50bfd43c113205e4001e243e7e86958c4735679",
+      "delta_path": "data/translation-deltas/P279.json",
+      "delta_git_blob": "4dc48f33a555b8288a3550d0bedb1fbbc3a3c068",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "47b9c363646fa4d16554a224fed648e772dbc28b265eaf562a943b11a59b7d95",
+          "source_language": "grc",
+          "source_text": "τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
+          "original_el": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "revised_el": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "revised_en": "For, always disdaining the portrait and memorials that will remain after me, while alive to have",
+          "editorial_note_el": "Η αντιπαράθεση μεταθανάτιας εικόνας/μνημείων και ζωής ολοκληρώνεται στο επόμενο ref. Η δυσχερής σύνταξη δεν εξομαλύνεται στο πρωτότυπο.",
+          "editorial_note_en": "The contrast between posthumous portrait or memorials and life is completed in the next record. The difficult syntax remains unchanged in the source.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "a45a60ca225d4de7e9cdab9c339e1e27921ca9da8ec7fc32ab3b7b9c099cfa46",
+          "source_language": "grc",
+          "source_text": "τι βούλομαι.",
+          "original_el": "θέλω να έχω κάτι.",
+          "revised_el": "θέλω να έχω κάτι.",
+          "revised_en": "something is what I want.",
+          "editorial_note_el": "Το τι αποτελεί αντικείμενο του ἔχειν της προηγούμενης ενότητας.",
+          "editorial_note_en": "Τι is the object of ἔχειν in the preceding record.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 2.1",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "source_language": "grc",
+          "source_text": "Βοιωτὸν ἄνδρα",
+          "original_el": "Έναν Βοιωτό άνδρα",
+          "revised_el": "Έναν Βοιωτό άνδρα",
+          "revised_en": "A Boeotian man",
+          "editorial_note_el": "Το αντικείμενο συνδέεται με το προστακτικό στέργε της συνέχειας.",
+          "editorial_note_en": "The object belongs with the imperative στέργε in the next record.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2.2",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "source_language": "grc",
+          "source_text": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
+          "original_el": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "revised_el": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "revised_en": "cherish, and do not shun Boeotia; for he",
+          "editorial_note_el": "Τα δύο άρθρα ὁ μέν και ἡ δέ αντιπαραθέτουν τον άνδρα και τη χώρα, όχι δύο πρόσωπα.",
+          "editorial_note_en": "The masculine and feminine articles contrast the man and the region, not two people.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 2.3",
+          "source_grc_sha256": "1095c3455d6d44366ab4b90807c4e2977a19874db21eaedbd75fb20772fb2c5f",
+          "source_language": "grc",
+          "source_text": "χρηστός, ἡ δ’ ἐφίμερος.",
+          "original_el": "είναι καλός, κι εκείνη αξιαγάπητη.",
+          "revised_el": "είναι καλός, κι εκείνη ποθητή.",
+          "revised_en": "is decent, and she is desirable.",
+          "editorial_note_el": "Ἐφίμερος σημαίνει επιθυμητός/ποθητός· το θηλυκό αναφέρεται στη Βοιωτία. Χρηστός: καλός, έντιμος.",
+          "editorial_note_en": "Ἐφίμερος means desirable, referring to Boeotia; χρηστός means good or decent.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Οι πέντε καταχωρίσεις σχηματίζουν δύο σύντομα κωμικά χωρία. Το πρώτο αντιπαραθέτει την αξία των αγαθών όσο διαρκεί η ζωή με τη μεταθανάτια εικόνα και τα μνημεία. Το δεύτερο προτρέπει να αγαπά κανείς έναν Βοιωτό και να μην αποφεύγει τη Βοιωτία.",
+        "Η συλλογή διασώζει γνωμικού χαρακτήρα διατυπώσεις και θετική αναφορά στη Βοιωτία. Η κατανομή των στίχων σε χωριστές καταχωρίσεις διατηρείται χωρίς να διασπάται η συντακτική τους συνέχεια. Δεν σώζονται εδώ η υπόθεση του έργου ή η ταυτότητα των ομιλητών."
+      ]
+    },
+    {
+      "work_id": "gmm-ab",
+      "author_id": "gmm",
+      "bundle": "eulogikon-gmm-ab",
+      "title": "Ἀποσπάσματα",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-gmm-ab-source.json",
+      "source_blob": "929cc6181a2542f6eb58db083763fcdccf050315",
+      "delta_path": "data/translation-deltas/P280.json",
+      "delta_git_blob": "a637d70b3fe0b75c5d1e919c6203a5eefa4f7bdf",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "7e182f17ef4f543f07b3d3cbd1642cd4c3d9a803ffe2136366de7a5e86cacf8c",
+          "source_language": "grc",
+          "source_text": "Τῶν γὰρ μετ’ ἐμαυτὸν εἰκόνος καὶ μνημάτων ἀεὶ καταφρονῶν ζῶν ἔχειν",
+          "original_el": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "revised_el": "Γιατί, περιφρονώντας πάντοτε την εικόνα και τα μνημεία που θα μείνουν μετά από μένα, όσο ζω",
+          "revised_en": "For, always disdaining the portrait and memorials that will remain after me, while alive to have",
+          "editorial_note_el": "Η περίοδος ολοκληρώνεται με το τι βοίλομαι. Διατηρείται η γραφή του συγκεκριμένου μάρτυρα, χωρίς ενοποίηση των παραλλήλων.",
+          "editorial_note_en": "The sentence continues with τι βοίλομαι. The reading of this witness is retained rather than harmonised.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "7880325c55c7e3d5a9ef53110ea7dcd4f10ca5d0fa9b226f7fd9210b2e6f2580",
+          "source_language": "grc",
+          "source_text": "τι βοίλομαι.",
+          "original_el": "θέλω να έχω κάτι.",
+          "revised_el": "θέλω να έχω κάτι.",
+          "revised_en": "something is what I want.",
+          "editorial_note_el": "Το βοίλομαι αποδίδεται κατά το νόημα ως βούλομαι· πιθανή παραλλαγή ή ψηφιακή αστοχία, χωρίς σιωπηρή διόρθωση του πρωτοτύπου.",
+          "editorial_note_en": "Βοίλομαι is rendered according to the sense of βούλομαι; a possible variant or digital error, not silently corrected in the source.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.1",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "source_language": "grc",
+          "source_text": "Βοιωτὸν ἄνδρα",
+          "original_el": "Έναν Βοιωτό άνδρα",
+          "revised_el": "Έναν Βοιωτό άνδρα",
+          "revised_en": "A Boeotian man",
+          "editorial_note_el": "Συντακτικό αντικείμενο του επόμενου στέργε. Η επανάληψη της ετικέτας book 1.1 δεν σημαίνει ταύτιση των refs.",
+          "editorial_note_en": "Object of the following στέργε. The repeated source label book 1.1 does not identify the two distinct references.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.2",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "source_language": "grc",
+          "source_text": "στέργε, τὴν Βοιωτίαν μὴ φεῦγ’· ὁ μὲν γὰρ",
+          "original_el": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "revised_el": "να αγαπάς, και τη Βοιωτία να μην αποφεύγεις· γιατί εκείνος",
+          "revised_en": "cherish, and do not shun Boeotia; for he",
+          "editorial_note_el": "Η αντιπαραβολή άνδρα και Βοιωτίας συνεχίζεται στο επόμενο ref.",
+          "editorial_note_en": "The contrast of the man and Boeotia continues in the next reference.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.3",
+          "source_grc_sha256": "b08f1739e8a468104094ffb54677b3bb1236399428d2b2461e52d241f9f3b46a",
+          "source_language": "grc",
+          "source_text": "χρηστὸς ἡ δ’ ἐφίμερος.",
+          "original_el": "είναι καλός, κι εκείνη αξιαγάπητη.",
+          "revised_el": "είναι καλός, κι εκείνη ποθητή.",
+          "revised_en": "is decent, and she is desirable.",
+          "editorial_note_el": "Αποδίδεται το ἐφίμερος ως ποθητή. Η διαφορετική στίξη από την άλλη καταχώριση διατηρείται στην πηγή.",
+          "editorial_note_en": "Ἐφίμερος is rendered as desirable. The witness's differing punctuation is retained in the source.",
+          "review_status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ],
+      "synopsis": [
+        "Η δεύτερη καταχώριση αποσπασμάτων του Λάωνα περιλαμβάνει δύο χωρία σε πέντε ενότητες: μια προτίμηση για όσα μπορεί να αποκτήσει κανείς όσο ζει, αντί των μεταθανάτιων μνημείων, και μια προτροπή υπέρ ενός Βοιωτού άνδρα και της Βοιωτίας.",
+        "Το υλικό παραδίδεται σε στενά παράλληλη μορφή με την άλλη συλλογή του ίδιου συγγραφέα. Η έκδοση διατηρεί τις ιδιαίτερες γραφές, τις επαναλαμβανόμενες ετικέτες και τη χωριστή αρίθμηση των ενοτήτων. Δεν αυξάνεται τεχνητά το πλήθος των μοναδικών αρχαίων αποσπασμάτων."
+      ]
+    }
+  ],
+  "residuals": [
+    "cgm-aa/cgm-ab: distinct variant readings, retained",
+    "gmm-aa/gmm-ab: possible βοίλομαι OCR/variant, retained",
+    "coo-aa: name form Νεσσᾶς distinct from catalogue Νέσσος, retained",
+    "Independent human philological review pending"
+  ],
+  "publication_ready": false
+}

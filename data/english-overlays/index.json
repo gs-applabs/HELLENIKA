@@ -1,7 +1,7 @@
 {
   "format": "HELLENIKA active English overlay index v1",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 48,
+  "expected_new_en": 70,
   "packages": [
     {
       "file": "BDQ02-cleostratus.json",
@@ -22,6 +22,11 @@
       "file": "CTE01-andron.json",
       "git_blob": "e30a7d445eb06826104c2adc259d9b06fe311155",
       "new_en": 3
+    },
+    {
+      "file": "BIL01-three-authors.json",
+      "git_blob": "ece417699cc9c8baefdf441427264b9019b17184",
+      "new_en": 22
     }
   ],
   "status": "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"

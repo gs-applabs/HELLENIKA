@@ -1,0 +1,278 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "BIL01",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/BIL01-three-authors-bilingual.json",
+  "expected_new_en": 22,
+  "works": [
+    {
+      "work_id": "coo-aa",
+      "bundle": "eulogikon-coo-aa",
+      "expected_base_en": 0,
+      "expected_total": 2,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "2b5f3610d73707c8da2a87118df036dfacf364015469f895a61fbea66565bdb5",
+          "source_language": "grc",
+          "english": "[Eusebius, Preparation for the Gospel XIV 17.10:] Parmenides; his pupil Melissus, whose pupil was Zeno, whose pupil was Leucippus, whose pupil was Democritus, whose pupils were Protagoras and Nessas; Nessas' pupil was Metrodorus, whose pupil was Diogenes, whose pupil was Anaxarchus. Pyrrho became an associate of Anaxarchus.",
+          "editorial_note": "The repeated relative pronouns express successive links in the reported succession. The form Nessas follows the witness; γνώριμος is rendered as associate, not necessarily pupil.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "cfb3337482b7df4b83a977fc02b1e0c21ec2fed7a121fdce7ec99bdfa5ee74e8",
+          "source_language": "grc",
+          "english": "[Diogenes Laertius IX 58:] Anaxarchus heard Diogenes of Smyrna, and the latter heard Metrodorus of Chios, who used to say that he did not know even this, that he knew nothing. Metrodorus is said to have heard Nessas of Chios, though others say he heard Democritus.",
+          "editorial_note": "The alternative tradition of study under Democritus is preserved. The claim about ignorance belongs to Metrodorus, not Nessas.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "coo-ab",
+      "bundle": "eulogikon-coo-ab",
+      "expected_base_en": 0,
+      "expected_total": 2,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "77450bf3a96720b0ebdef06d636c6a93cc49e51ff0e8ae39780911c1d7d14162",
+          "source_language": "grc",
+          "english": "[Porphyry, Homeric Questions I 137.14, Schrader:] Nessos of Chios also lengthens the alpha [in Iliad IX 378, τίω δέ μιν ἐν καρὸς αἴσηι], paying no attention to the metre.",
+          "editorial_note": "The criticism of disregard for metre is the transmitting author's. The Greek quotation is retained because vowel quantity is at issue.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "09037a5ff2402ee1093ef2f9c31c1b46b7104e8f5bbb9d450942cc09f8715ecb",
+          "source_language": "grc",
+          "english": "[Proclus, commentary on Hesiod, Works and Days 84:] Nessos of Chios [explains the word διάκτορον] from the conducting of the souls of the dead.",
+          "editorial_note": "The words 〈διάκτορον λέγει〉 are an editorial supplement. The connection to διάγειν is a reported ancient explanation, not a verified etymology.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "cgm-aa",
+      "bundle": "eulogikon-cgm-aa",
+      "expected_base_en": 0,
+      "expected_total": 4,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "526e71424c43579efc9f79d3dcd34c92fa4f91e3a53b878b663458e4bfdfab05",
+          "source_language": "grc",
+          "english": "Let us try to slip in and go to the dinner; it is arranged for seven couches, as he told me, unless he ends up wedged",
+          "editorial_note": "Ὑποδύντ’ suggests slipping in; seven couches do not necessarily imply seven diners. The sentence continues in the next two records.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "021b28437e3790239d4058320e8c268486cb7404bf9866442afbf7dbff71b645",
+          "source_language": "grc",
+          "english": "somewhere,",
+          "editorial_note": "Που is an indefinite local adverb; the subject Chaerephon appears in the next record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5169c6bcc3c297d649b45ab2d47272c32151fc273fe034b88272779008cdc36e",
+          "source_language": "grc",
+          "english": "Chaerephon.",
+          "editorial_note": "The name completes the preceding syntax; it is not an independent episode.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2",
+          "source_grc_sha256": "67e7297f5a7495720176d6c5d51cf15c9d0c1e9ead491bbc28a26bee7c7bee24",
+          "source_language": "grc",
+          "english": "Nor Eros, the winged birdlime for the eyes, Cypris' hunter, the sharp point of the mind, who pays the gods no penalty for his oaths.",
+          "editorial_note": "Ἰξός is birdlime, metaphorically a snare of the gaze. Κύπριδος is the genitive of Cypris, Aphrodite. The opening negative conjunction depends on lost context.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "cgm-ab",
+      "bundle": "eulogikon-cgm-ab",
+      "expected_base_en": 0,
+      "expected_total": 4,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "6b4a902e370bc496fa0e268ac68b6fe261e4921a4737ac2ae2845bf45c7190f9",
+          "source_language": "grc",
+          "english": "Let us try, having stripped, to go to the dinner; it is arranged for seven couches, as he told me, unless he ends up wedged",
+          "editorial_note": "The reading ἀποδύντ’ differs from ὑποδύντ’ in cgm-aa. It is not silently harmonised; 'having stripped' is a provisional rendering of the transmitted reading.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "021b28437e3790239d4058320e8c268486cb7404bf9866442afbf7dbff71b645",
+          "source_language": "grc",
+          "english": "somewhere,",
+          "editorial_note": "Continuation of the same sentence; its subject follows.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5169c6bcc3c297d649b45ab2d47272c32151fc273fe034b88272779008cdc36e",
+          "source_language": "grc",
+          "english": "Chaerephon.",
+          "editorial_note": "Kept as a separate source reference without invented context.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1",
+          "source_grc_sha256": "e46004102a0d92c15325b253fe19eb524b412272bd67bd3bc43911884b5d5a0f",
+          "source_language": "grc",
+          "english": "Eros, the winged birdlime for the eyes, the Cyprian hunter, the sharp point of the mind, who pays the gods no penalty for his oaths.",
+          "editorial_note": "The affirmative opening and the adjective Κύπριος differ from the negative opening and genitive Κύπριδος of the parallel entry.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "gmm-aa",
+      "bundle": "eulogikon-gmm-aa",
+      "expected_base_en": 0,
+      "expected_total": 5,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "47b9c363646fa4d16554a224fed648e772dbc28b265eaf562a943b11a59b7d95",
+          "source_language": "grc",
+          "english": "For, always disdaining the portrait and memorials that will remain after me, while alive to have",
+          "editorial_note": "The contrast between posthumous portrait or memorials and life is completed in the next record. The difficult syntax remains unchanged in the source.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "a45a60ca225d4de7e9cdab9c339e1e27921ca9da8ec7fc32ab3b7b9c099cfa46",
+          "source_language": "grc",
+          "english": "something is what I want.",
+          "editorial_note": "Τι is the object of ἔχειν in the preceding record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 2.1",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "source_language": "grc",
+          "english": "A Boeotian man",
+          "editorial_note": "The object belongs with the imperative στέργε in the next record.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 2.2",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "source_language": "grc",
+          "english": "cherish, and do not shun Boeotia; for he",
+          "editorial_note": "The masculine and feminine articles contrast the man and the region, not two people.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 2.3",
+          "source_grc_sha256": "1095c3455d6d44366ab4b90807c4e2977a19874db21eaedbd75fb20772fb2c5f",
+          "source_language": "grc",
+          "english": "is decent, and she is desirable.",
+          "editorial_note": "Ἐφίμερος means desirable, referring to Boeotia; χρηστός means good or decent.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "gmm-ab",
+      "bundle": "eulogikon-gmm-ab",
+      "expected_base_en": 0,
+      "expected_total": 5,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "7e182f17ef4f543f07b3d3cbd1642cd4c3d9a803ffe2136366de7a5e86cacf8c",
+          "source_language": "grc",
+          "english": "For, always disdaining the portrait and memorials that will remain after me, while alive to have",
+          "editorial_note": "The sentence continues with τι βοίλομαι. The reading of this witness is retained rather than harmonised.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "7880325c55c7e3d5a9ef53110ea7dcd4f10ca5d0fa9b226f7fd9210b2e6f2580",
+          "source_language": "grc",
+          "english": "something is what I want.",
+          "editorial_note": "Βοίλομαι is rendered according to the sense of βούλομαι; a possible variant or digital error, not silently corrected in the source.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "book 1.1",
+          "source_grc_sha256": "e516e3a831fd7a75e82daf1f8d71eeb213072cb763e2e00a92a20f96dbe95e51",
+          "source_language": "grc",
+          "english": "A Boeotian man",
+          "editorial_note": "Object of the following στέργε. The repeated source label book 1.1 does not identify the two distinct references.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "book 1.2",
+          "source_grc_sha256": "d0ebc00f03ec2973e4161a4203cd4b68f02dee8dc74c48d6d9eddf47f2c9f201",
+          "source_language": "grc",
+          "english": "cherish, and do not shun Boeotia; for he",
+          "editorial_note": "The contrast of the man and Boeotia continues in the next reference.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "book 1.3",
+          "source_grc_sha256": "b08f1739e8a468104094ffb54677b3bb1236399428d2b2461e52d241f9f3b46a",
+          "source_language": "grc",
+          "english": "is decent, and she is desirable.",
+          "editorial_note": "Ἐφίμερος is rendered as desirable. The witness's differing punctuation is retained in the source.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}
