@@ -275,6 +275,36 @@ internal static class EditorialAudit
                 samples.Add(sample);
             }
         }
+        // Hesiod: all seven real works, every reading mode, separate coverage and visual evidence.
+        var hesiodFaces=new List<object>();
+        foreach(var (id,total) in new[]{("aau-aa",8),("aau-ab",13),("aau-ac",26),("aau-ad",3),("aau-ae",31),("aau-af",10),("aau-ag",32)})
+        {
+            var work=repository.Works.Single(candidate=>candidate.Id==id);
+            work.CoverImage=repository.CoverFor(work);
+            var detail=repository.ReadBook(work);
+            int greek=detail.Sections.Count(s=>!string.IsNullOrWhiteSpace(s.Modern));
+            int english=detail.Sections.Count(s=>!string.IsNullOrWhiteSpace(s.English));
+            if(detail.Sections.Count!=total||greek!=work.GreekTranslated||english!=work.EnglishTranslated||
+                detail.BackcoverParagraphs.Count!=2||detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException("Hesiod inventory/synopsis mismatch: "+id);
+            bool bespoke=work.FrontArtwork!=null&&work.BackArtwork!=null;
+            var dynamic=bespoke?Array.Empty<string>():new[]{work.DisplayTitle,work.DisplayAuthor};
+            var front=CheckFace(new BookCoverView{DataContext=work},dynamic);
+            var back=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},
+                bespoke?Array.Empty<string>():dynamic.Concat(detail.BackcoverParagraphs).ToArray());
+            if(front.outsidePage||back.outsidePage||(!bespoke&&(front.minimumDynamicFontPt<=0||back.minimumDynamicFontPt<=0)))
+                throw new InvalidDataException("Hesiod face layout mismatch: "+id);
+            for(int i=0;i<Modes.Length;i++)
+            {
+                var sample=Sample(output,$"hesiod-{id}-{i}",work,detail,Modes[i]);
+                int expected=i==0?total:(i==1||i==3?greek:english);
+                if(sample.tocTargets.Length!=expected)
+                    throw new InvalidDataException("Hesiod export omitted available sections: "+sample.name);
+                samples.Add(sample);
+            }
+            hesiodFaces.Add(new{workId=id,total,greek,english,bespoke,front,back});
+        }
+        File.WriteAllText(Path.Combine(output,"hesiod-faces.json"),JsonSerializer.Serialize(hesiodFaces,new JsonSerializerOptions{WriteIndented=true}));
         var baseWork=repository.Works.First(w=>w.Id=="hgw-bp");
         var stress=new WorkRecord{Id="layout-stress",AuthorId=baseWork.AuthorId,AuthorName=baseWork.AuthorName,
             Title="ΔΟΚΙΜΗ ΜΑΚΡΟΣΚΕΛΟΥΣ ΤΙΤΛΟΥ — "+string.Join(" ",Enumerable.Repeat("ΕΚΔΟΤΙΚΗ ΔΙΑΤΑΞΗ ΚΑΙ ΑΝΤΙΠΑΡΑΒΟΛΗ",5)),

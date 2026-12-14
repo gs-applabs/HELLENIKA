@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/audit_library_works.py'
+      - 'data/editorial-reviews/HES-05-aau-ae-ref*.json'
       - 'Hellenika.Desktop.Wpf/Editorial/backcovers-E*.json'
       - '.github/workflows/library-audit.yml'
   workflow_dispatch:

@@ -145,6 +145,23 @@ def main():
     for wid in ("bdq-aa","bdq-ab"):
         row=next(r for r in faces if r["work_id"]==wid)
         assert row["front_rendered"]==row["back_rendered"]==row["has_two_paragraphs"]=="1"
+    hesiod=json.loads((a.folder/"hesiod-faces.json").read_text(encoding="utf-8"))
+    totals={"aau-aa":8,"aau-ab":13,"aau-ac":26,"aau-ad":3,"aau-ae":31,"aau-af":10,"aau-ag":32}
+    assert len(hesiod)==len(totals)==7
+    assert {v["workId"]:v["total"] for v in hesiod}==totals
+    samples={s["name"]:s for s in audit["samples"] if s["name"].startswith("hesiod-")}
+    assert set(samples)=={f"hesiod-{wid}-{i}" for wid in totals for i in range(5)}
+    for v in hesiod:
+        wid=v["workId"]
+        assert 0<v["greek"]<=v["total"] and 0<v["english"]<=v["total"]
+        for side in ("front","back"):
+            face=v[side]
+            assert face["colors"]>=8 and face["opaqueFraction"]>=0.97 and not face["outsidePage"]
+        row=next(r for r in faces if r["work_id"]==wid)
+        assert row["front_rendered"]==row["back_rendered"]==row["has_two_paragraphs"]=="1"
+        for i,count in enumerate((v["total"],v["greek"],v["english"],v["greek"],v["english"])):
+            sample=samples[f"hesiod-{wid}-{i}"]
+            assert sample["workId"]==wid and len(sample["tocTargets"])==count
     results=[validate(a.folder,s) for s in audit["samples"]]
     result={"status":"PASS","pass":audit["translationPass"],"work_faces":4067,"thucydides_faces":2*len(volumes),"final_samples":results,
             "scope":"Actual PDF parsed and rendered; OOXML and EPUB structural tests; Microsoft Word physical repagination and full individual books not certified."}
