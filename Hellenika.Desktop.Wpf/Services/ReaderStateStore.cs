@@ -194,6 +194,30 @@ public sealed class ReaderStateStore
     }
     /// <summary>Writes pending changes. False when they are still only in memory.</summary>
     public bool Flush() => !_dirty || Save();
+
+    /// <summary>Explicit local snapshot of the current in-memory reader profile,
+    /// including unsaved edits when the live profile cannot be written.</summary>
+    public void ExportSnapshot(string destination)
+    {
+        string target=Path.GetFullPath(destination);
+        string root=Path.TrimEndingDirectorySeparator(Path.GetDirectoryName(Path.GetFullPath(_path))!)+Path.DirectorySeparatorChar;
+        if(target.StartsWith(root,StringComparison.OrdinalIgnoreCase))
+            throw new IOException("Επιλέξτε φάκελο εκτός του ενεργού προφίλ ανάγνωσης.");
+        if(!Path.GetExtension(target).Equals(".json",StringComparison.OrdinalIgnoreCase))
+            throw new IOException("Το αντίγραφο πρέπει να έχει επέκταση .json.");
+        var temp=Path.Combine(Path.GetDirectoryName(target)!,Guid.NewGuid().ToString("N")+".tmp");
+        try
+        {
+            using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
+            {
+                JsonSerializer.Serialize(output,_state,new JsonSerializerOptions{WriteIndented=true});
+                if(output.Length>MaxProfileBytes)throw new IOException("Το αντίγραφο υπερβαίνει το όριο μεγέθους.");
+                output.Flush(true);
+            }
+            File.Move(temp,target,overwrite:true);
+        }
+        finally{if(File.Exists(temp))File.Delete(temp);}
+    }
     private static string Key(string workId, string sectionRef) => workId+"::"+sectionRef;
     private bool Save()
     {

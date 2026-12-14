@@ -387,6 +387,15 @@ public partial class MainWindow : Window
             if(_focused)ToggleReaderFocus();
             _viewModel.ShowCollection(n);dialog.Close();
         });
+        ActionButton("Εξαγωγή προσωπικού αντιγράφου JSON",()=>{
+            if(MessageBox.Show(dialog,"Το τοπικό αντίγραφο περιέχει τις προσωπικές σημειώσεις, συλλογές, σελιδοδείκτες, επισημάνσεις και ρυθμίσεις που βρίσκονται τώρα στη μνήμη. Να συνεχίσει η εξαγωγή;","Προσωπικά δεδομένα",MessageBoxButton.YesNo,MessageBoxImage.Question)!=MessageBoxResult.Yes)return;
+            var target=new SaveFileDialog{Title="Εξαγωγή προσωπικού προφίλ",Filter="JSON (*.json)|*.json",
+                FileName="hellenika-reader-backup.json",DefaultExt=".json",AddExtension=true,OverwritePrompt=true};
+            if(target.ShowDialog(dialog)!=true)return;
+            try{_viewModel.ExportReaderSnapshot(target.FileName);feedback.Text="Το προσωπικό αντίγραφο αποθηκεύτηκε τοπικά.";}
+            catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or ArgumentException or System.Text.Json.JsonException)
+            {feedback.Text="Η εξαγωγή απέτυχε: "+ex.Message;}
+        });
         ActionButton("Διαγραφή συλλογής",()=>{
             if(Selected() is not { } n)return;
             if(MessageBox.Show(dialog,"Να διαγραφεί η συλλογή «"+n+"»; Τα έργα και οι σημειώσεις δεν διαγράφονται.","Επιβεβαίωση",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;
