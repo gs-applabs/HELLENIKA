@@ -1,0 +1,32 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 719,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "gdg-aa",
+  "edition_file": "editions/eulogikon-gdg-aa.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "0303e78abd5fca5f543740a26b03abc2429cbc7a",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "PINNED_EXPORTED_REF_LABEL_HASH_BOUND; SELF_REVIEW_ONLY; INDEPENDENT_REVIEW_PENDING",
+  "entries": [
+    {
+      "ref": "12",
+      "label": "book 11",
+      "source_grc_sha256": "1eca568471bfa0ca42df9d6890f2a5bbd074096773e7c0b30ef7ce0ad501c39a",
+      "grc_characters": 9,
+      "modern_greek": "Αυτόν που χαίρεται (για κάτι).",
+      "requires_philological_review": true
+    },
+    {
+      "ref": "13",
+      "label": "book 12",
+      "source_grc_sha256": "accb084740a91fd42af1692b6cdb7f812e7810516fedb85ffb8e29758c71e128",
+      "grc_characters": 6,
+      "modern_greek": "Οξύ, δριμύ [στο κωμικό συμφραζόμενο: οργή που παρομοιάζεται με οξύ ποτό].",
+      "requires_philological_review": true
+    }
+  ]
+}

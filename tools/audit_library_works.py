@@ -273,7 +273,9 @@ def main():
         row["rank"] = rank
         row["status"] = ("NO_GREEK_TOKENS_REQUIRES_SOURCE_REVIEW" if not row["greek_source_tokens"]
                          else "SOURCE_ONLY_NOT_TRANSLATED" if not row["el_covered"] else "CURRENT_COVERAGE_CHANGED")
-        if rank <= 100 and row["greek_source_tokens"] and row["el_missing"]:
+        # Export every still-incomplete fixed-cohort source, including Latin/marker-only records.
+        # Source export alone must not change coverage or certify translation.
+        if row["el_missing"]:
             filename = "short-extra-"+candidate["work_id"]+"-source.json"
             write_json(args.output/filename,candidate)
             row["file"] = filename
