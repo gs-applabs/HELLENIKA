@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
-from english_overlay import active_rows, git_blob, merge_views
+from english_overlay import active_rows, git_blob, merge_views, apply_section_notes
 
 
 class EnglishOverlayTests(unittest.TestCase):
@@ -43,6 +43,22 @@ class EnglishOverlayTests(unittest.TestCase):
         self.assertTrue(ed["views"]["en"][0]["requires_philological_review"])
         with self.assertRaises(ValueError):
             merge_views(ed,rows["w"])
+
+    def test_bilingual_apparatus(self):
+        self.write()
+        rows = self.load()
+        fingerprint = self.pack["works"][0]["entries"][0]["source_grc_sha256"]
+        bindings = {("w", "1"): ("L", fingerprint)}
+        doc = {"entries": {"w": {"section_notes": [{"ref": "1", "label": "L",
+            "source_grc_sha256": fingerprint, "el": "Σημείωση", "en": "Note",
+            "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"}]}}}
+        apply_section_notes(rows, bindings, [doc])
+        self.assertEqual(rows["w"]["1"]["editorial_note"], "Ελληνικά: Σημείωση\n\nEnglish: Note")
+        with self.assertRaises(ValueError):
+            apply_section_notes(rows, bindings, [doc, doc])
+        doc["entries"]["w"]["section_notes"][0]["source_grc_sha256"] = "bad"
+        with self.assertRaises(ValueError):
+            apply_section_notes(rows, bindings, [doc])
 
     def test_bad_blob(self):
         self.write()

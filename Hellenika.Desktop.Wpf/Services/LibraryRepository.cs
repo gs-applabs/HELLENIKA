@@ -24,6 +24,7 @@ public sealed class LibraryRepository : IDisposable
     private readonly Dictionary<string, string> _scenes = new();
     private readonly Dictionary<string, string> _portraits = new();
     private readonly Dictionary<string, string[]> _backcovers = new();
+    private readonly Dictionary<(string Work,string Ref),string> _sectionEditorialNotes = new();
     private readonly Dictionary<string, string> _editorialScenes = new();
     public IReadOnlyList<WorkRecord> Works { get; }
 
@@ -116,6 +117,26 @@ public sealed class LibraryRepository : IDisposable
                     _backcovers[entry.Name]=paragraphs;
                 else
                     _backcovers.TryAdd(entry.Name,paragraphs);
+                if(entry.Value.TryGetProperty("section_notes",out var sectionNotes))
+                {
+                    using var edition=ReadJson("editions/"+work.Bundle+".json");
+                    var originals=edition.RootElement.GetProperty("sections").EnumerateArray().ToDictionary(s=>GetString(s,"ref")??"",StringComparer.Ordinal);
+                    if(sectionNotes.GetArrayLength()!=originals.Count)
+                        throw new InvalidDataException("Incomplete editorial apparatus: "+work.Id);
+                    foreach(var note in sectionNotes.EnumerateArray())
+                    {
+                        string reference=GetString(note,"ref")??"";
+                        string? el=GetString(note,"el"), en=GetString(note,"en");
+                        if(!originals.TryGetValue(reference,out var original)||GetString(original,"label")!=GetString(note,"label")||
+                           string.IsNullOrWhiteSpace(el)||string.IsNullOrWhiteSpace(en)||
+                           GetString(note,"status")!="AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING")
+                            throw new InvalidDataException("Invalid section note: "+work.Id+":"+reference);
+                        string hash=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(GetString(original,"grc")??""))).ToLowerInvariant();
+                        if(hash!=GetString(note,"source_grc_sha256")||
+                            !_sectionEditorialNotes.TryAdd((work.Id,reference),"Ελληνικά: "+el+"\n\nEnglish: "+en))
+                            throw new InvalidDataException("Section note source mismatch or duplicate: "+work.Id+":"+reference);
+                    }
+                }
                 if(GetString(entry.Value,"thematic_asset") is {} file&&!_specific.ContainsKey(entry.Name)&&!_themes.ContainsKey(entry.Name))
                 {
                     if(Path.GetFileName(file)!=file||!_scenes.Values.Contains(file,StringComparer.OrdinalIgnoreCase)||
@@ -207,6 +228,7 @@ public sealed class LibraryRepository : IDisposable
                 var key=GetString(row,"ref")??"";
                 english[key]=GetString(row,"en")??"";
                 englishSources[key]=GetString(row,"source")??"";
+                if(GetString(row,"editorial_note") is {} note)englishNotes[key]=note;
                 if(IsDraft(row))englishDrafts.Add(key);
             }
         }
@@ -222,7 +244,7 @@ public sealed class LibraryRepository : IDisposable
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=string.Join("\n\n",new[]{NoteText(sec),englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
+                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
                 ModernDraft=greekDrafts.Contains(reference),
                 EnglishDraft=englishDrafts.Contains(reference)
             });

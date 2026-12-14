@@ -138,6 +138,13 @@ def main():
         for side in ("front","back"):
             face=volume[side]
             assert face["colors"]>=8 and face["opaqueFraction"]>=0.97
+    cleostratus={s["name"]:s for s in audit["samples"] if s["workId"] in ("bdq-aa","bdq-ab")}
+    assert set(cleostratus)=={f"{wid}-{i}" for wid in ("bdq-aa","bdq-ab") for i in range(5)}
+    for sample in cleostratus.values():
+        assert len(sample["tocTargets"])==(5 if sample["workId"]=="bdq-aa" else 4)
+    for wid in ("bdq-aa","bdq-ab"):
+        row=next(r for r in faces if r["work_id"]==wid)
+        assert row["front_rendered"]==row["back_rendered"]==row["has_two_paragraphs"]=="1"
     results=[validate(a.folder,s) for s in audit["samples"]]
     result={"status":"PASS","pass":audit["translationPass"],"work_faces":4067,"thucydides_faces":2*len(volumes),"final_samples":results,
             "scope":"Actual PDF parsed and rendered; OOXML and EPUB structural tests; Microsoft Word physical repagination and full individual books not certified."}

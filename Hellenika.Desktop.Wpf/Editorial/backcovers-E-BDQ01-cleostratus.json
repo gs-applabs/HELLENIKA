@@ -1,6 +1,6 @@
 {
-  "revision": "E-BDQ01",
-  "scope": "Complete Cleostratus corpus: two works",
+  "revision": "E-BDQ04",
+  "scope": "Both complete Cleostratus works: source-bound bilingual apparatus and revised synopses",
   "entries": {
     "bdq-aa": {
       "title": "Μαρτυρίαι",
@@ -8,12 +8,54 @@
       "bundle": "eulogikon-bdq-aa",
       "heading": "ΚΛΕΟΣΤΡΑΤΟΣ Ο ΤΕΝΕΔΙΟΣ",
       "paragraphs": [
-        "Πέντε σύντομες μαρτυρίες από τον Θεόφραστο, τον Σκύλακα, τη βιογραφική παράδοση του Αράτου, έναν αστρονομικό κατάλογο και τον Αθήναιο διασώζουν πληροφορίες για τον Κλεόστρατο τον Τενέδιο. Αναφέρονται στην καταγωγή του, στην παράδοση της παρατήρησης του ουρανού και στους τίτλους αστρονομικών έργων που του αποδίδονται.",
-        "Η συλλογή φωτίζει την πρώιμη ελληνική αστρονομία και τη μετάδοση των σχετικών γνώσεων μέσω μεταγενέστερων συγγραφέων. Δεν αποτελεί σωζόμενη αυτοβιογραφία ή ενιαία πραγματεία· οι πληροφορίες για τον Κλεόστρατο πρέπει να διακρίνονται από εκείνες που αφορούν άλλους αστρονόμους, ιδίως τον Φαεινό και τον Μέτωνα."
+        "Πέντε σύντομες μαρτυρίες από τον Θεόφραστο, τον Σκύλακα, τη βιογραφική παράδοση του Αράτου, έναν αστρονομικό κατάλογο και τον Αθήναιο διασώζουν πληροφορίες για τον Κλεόστρατο τον Τενέδιο. Αναφέρονται στην καταγωγή του, στην παρατήρηση του ουρανού και στους τίτλους Φαινόμενα και Αστρολογία που συνδέονται με το όνομά του.",
+        "Η συλλογή φωτίζει την πρώιμη ελληνική αστρονομία και τη μετάδοση των σχετικών γνώσεων από μεταγενέστερους συγγραφείς. Δεν αποτελεί σωζόμενη ενιαία πραγματεία του Κλεοστράτου: η παρατήρηση των ηλιοστασίων από τον Φαεινό και ο δεκαεννεαετής κύκλος του Μέτωνα διακρίνονται από τις πληροφορίες που αφορούν τον ίδιο."
       ],
       "basis": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-aa-source.json",
-      "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "illustration": "Γενική παράσταση"
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "illustration": "Γενική παράσταση",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "1275 001.1",
+          "source_grc_sha256": "2fe9e334459e89116599c3a54e644ec9765097a0216c4ad68dc8e1d081226a53",
+          "el": "Η φράση ἀπό + γενική υποδηλώνει τόπο παρατήρησης: Λεπέτυμνος, Ίδη, Λυκαβηττός. Οι τροπαί είναι οι ηλιακές τροπές (ηλιοστάσια). Το παρ’ οὗ αναφέρεται στον Φαεινό· ο δεκαεννεαετής κύκλος αποδίδεται στον Μέτωνα. Τα [έτη] είναι εκδοτικό συμπλήρωμα.",
+          "en": "The preposition ἀπό with the genitive indicates an observation point: Lepetymnus, Ida and Lycabettus. The τροπαί are the solstices. Meton learned from Phaeinus and devised the nineteen-year cycle; the passage does not attribute that cycle to Cleostratus. [Years] marks an editorial supplement.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "1275 001.2",
+          "source_grc_sha256": "19b0c34fba42de1701501bf3ef2a0b69ca125fc437a5ed2ab826870cfb9f1e58",
+          "el": "Το κατὰ ταῦτα παραπέμπει στην προηγούμενη γεωγραφική περιγραφή, που δεν περιλαμβάνεται στο απόσπασμα. Ο χαρακτηρισμός ἀστρολόγος εδώ αφορά την παρατήρηση και μελέτη των άστρων, όχι κατ’ ανάγκην τη νεότερη έννοια της αστρολογίας.",
+          "en": "Κατὰ ταῦτα refers to the preceding geographical description, not reproduced in this excerpt. Here ἀστρολόγος denotes a student of the stars; it need not imply astrology in its modern sense.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "1275 001.3",
+          "source_grc_sha256": "82d19c431571d1e56fa1a062f8a9f47ece19253bc9a0dd70f923e917214fe8cc",
+          "el": "Τα Φαινόμενα είναι τίτλος έργων περί ουράνιων φαινομένων. Η παρένθεση [auber Arat] στο ψηφιακό πρωτότυπο πιθανώς αποδίδει το γερμανικό außer Arat («εκτός από τον Άρατο»). Πρόκειται για πιθανή αστοχία OCR της εκδοτικής σημείωσης, όχι για ελληνική γραφή. Η αποκατάσταση παραμένει υπό αίρεση μέχρι την αντιπαραβολή με την έντυπη έκδοση· το κτλ. σηματοδοτεί περικοπή.",
+          "en": "Phenomena is a title of works on celestial phenomena. The digital source's [auber Arat] probably represents German außer Arat ('apart from Aratus'). This is a suspected OCR error in an editorial gloss, not a Greek reading; the conjecture awaits comparison with the printed edition. The final 'and so forth' marks an abbreviated citation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "1275 001.3a",
+          "source_grc_sha256": "7008afd19ef54fca5bc0b2a054bcd41945e88af8028c0ab1479ccf88ed05b930",
+          "el": "Ο κατάλογος μαρτυρεί μόνο το όνομα και το εθνικό επίθετο Τενέδιος. Η παραπομπή Maass / Wilamowitz, Philologische Untersuchungen XII, 121 είναι βιβλιογραφική και δεν προσθέτει στοιχεία για τη ζωή ή την εποχή του συγγραφέα.",
+          "en": "The catalogue attests only the name and the ethnic designation 'of Tenedos'. The Maass / Wilamowitz reference, Philologische Untersuchungen XII, 121, is bibliographical; it does not establish a date or other biographical details.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "5",
+          "label": "1275 001.4",
+          "source_grc_sha256": "e9fb742f06abc357ded0823961115185a6c510418f43d7d7394871d185a9a598",
+          "el": "Ο Αθήναιος παραθέτει τη μαρτυρία του Λυκόφρονα για τον τίτλο Γαστρολογία, σε αναλογία με την Ἀστρολογία του Κλεοστράτου. Ο χαρακτηρισμός ὀψοδαίδαλος αφορά τη μαγειρική επινοητικότητα του Αρχέστρατου. Η παράθεση είναι αποσπασματική· δεν ανασυντίθεται το περιεχόμενο του χαμένου έργου.",
+          "en": "Athenaeus cites Lycophron on the title Gastrology by analogy with Cleostratus' Astronomy. The adjective ὀψοδαίδαλος describes Archestratus' culinary ingenuity. The citation is incomplete and does not permit reconstruction of the lost treatise.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "bdq-ab": {
       "title": "Ἀποσπάσματα περὶ Ἀστρονομίας",
@@ -21,12 +63,47 @@
       "bundle": "eulogikon-bdq-ab",
       "heading": "ΚΛΕΟΣΤΡΑΤΟΣ Ο ΤΕΝΕΔΙΟΣ",
       "paragraphs": [
-        "Ένα ελληνικό σχόλιο στον Ρήσο και τρεις λατινικές μαρτυρίες συγκεντρώνουν παραδόσεις για τις πρώτες μοίρες του Σκορπιού, τη δύση του Βοώτη, τα ζώδια του Κριού και του Τοξότη και τους αστέρες που ονομάζονται Έριφοι. Η τελευταία μαρτυρία αφορά την οκταετηρίδα, τον οκταετή ημερολογιακό κύκλο.",
-        "Τα αποσπάσματα δείχνουν πώς η παρατήρηση των άστρων συνδεόταν με την εποχική και ημερολογιακή γνώση. Η απόδοση επιστημονικών προτεραιοτήτων στον Κλεόστρατο μεταφέρεται ως αρχαία παράδοση, όχι ως βεβαιωμένη ιστορική διαπίστωση, ενώ τα εκδοτικά συμπληρώματα του έμμετρου χωρίου παραμένουν διακριτά."
+        "Ένα ελληνικό σχόλιο στον Ρήσο και τρεις λατινικές μαρτυρίες συγκεντρώνουν παραδόσεις για τις πρώτες μοίρες του Σκορπιού, τη δύση του Βοώτη, τον Κριό και τον Τοξότη, καθώς και την αστρική ονομασία Έριφοι. Η τελευταία μαρτυρία αφορά την οκταετηρίδα, τον οκταετή ημερολογιακό κύκλο και τις διαφορετικές παρεμβολές εμβόλιμων μηνών.",
+        "Τα αποσπάσματα φανερώνουν τη σύνδεση της ουράνιας παρατήρησης με την εποχική και ημερολογιακή γνώση. Οι αρχαίες αποδόσεις επιστημονικής προτεραιότητας στον Κλεόστρατο δεν παρουσιάζονται ως βεβαιωμένα ιστορικά γεγονότα. Στο έμμετρο χωρίο διακρίνονται τα εκδοτικά συμπληρώματα από το παραδιδόμενο κείμενο."
       ],
       "basis": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-ab-source.json",
-      "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "illustration": "Θεματική αστρονομική παράσταση"
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "illustration": "Θεματική αστρονομική παράσταση",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "1275 002.1",
+          "source_grc_sha256": "a2c65bc64aec945cc64292fe69eea1e1ac835cf1df342c9c0496cbd3b2f7fb34",
+          "el": "Ο Παρμενίσκος εξηγεί τα πρῶτα σημεῖα ως τις πρώτες μοίρες του Σκορπιού. Βοώτης και Ἀρκτοφύλαξ είναι δύο ονομασίες του ίδιου αστερισμού. Οι δύο συμπληρώσεις του εκδότη διατηρούνται σε αγκύλες· οι διάσπαρτες ψηφιακές αποστάσεις δεν εξομαλύνονται στο πρωτότυπο. Η 83η ημέρα δεν μετατρέπεται σε ημερομηνία χωρίς ασφαλή αφετηρία του υπολογισμού.",
+          "en": "Parmeniscus explains the first signs as the first degrees of Scorpio. Boötes and Arctophylax name the same constellation. Both editorial supplements remain bracketed; the digital original is preserved despite irregular spacing. The eighty-third day cannot be assigned a calendar date without a secure starting point.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "1275 002.2",
+          "source_grc_sha256": "9057797e88373bc4df56f84cd0f93245f97aa67bc2621d3fa7fb0f4234a0b4c6",
+          "el": "Η λατινική φράση signa αφορά τα ζώδια στο συμφραζόμενο. Το in eo έχει αντωνυμική αναφορά έξω από το παρατιθέμενο χωρίο· δεν προστίθεται υποθετικό αντικείμενο. Το traditur δηλώνει μεταδιδόμενη πληροφορία, όχι βέβαιη ανακάλυψη των ζωδίων.",
+          "en": "In this Latin passage signa concerns the zodiacal signs. In eo has an antecedent outside the excerpt, so no conjectural object is supplied. Traditur identifies a transmitted claim, not an established discovery of the zodiac.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "1275 002.3",
+          "source_grc_sha256": "3ac4950921297c443e031758e4911dce4418a818dc6b0ab377708150e2cd5f28",
+          "el": "Οι Haedi (Έριφοι, Kids) είναι αστρική ονομασία· δεν αναφέρονται σε πραγματικά ζώα. Ο Υγίνος χρησιμοποιεί dicitur («λέγεται») και ostendisse («υπέδειξε»), όχι ανεπιφύλακτη δήλωση πρώτης ανακάλυψης.",
+          "en": "Haedi (the Kids) is an astronomical designation, not a reference to actual animals. Hyginus uses dicitur ('is said') and ostendisse ('pointed out'), rather than an unconditional claim of first discovery.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "1275 002.4",
+          "source_grc_sha256": "33841d94953b8afec569fdeb662c4b94e3068b09513173699113aab225b28d3a",
+          "el": "Η οκταετηρίδα είναι οκταετής ημερολογιακός κύκλος· intercalandis δηλώνει την παρεμβολή εμβόλιμων μηνών. Ο Κηνσωρίνος αντιπαραθέτει την κοινή πεποίθηση για τον Εύδοξο με την παράδοση περί προτεραιότητας του Κλεοστράτου και μνημονεύει άλλες εκδοχές του κύκλου. Η μαρτυρία δεν αποδεικνύει αυτοτελώς την ιστορική προτεραιότητα.",
+          "en": "The octaeteris is an eight-year calendrical cycle; intercalandis means inserting intercalary months. Censorinus contrasts common belief about Eudoxus with a report of Cleostratus' priority and mentions alternative cycles. The testimony alone does not establish historical priority.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     }
-  }
+  },
+  "editorial_status": "AI_EDITORIAL_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING"
 }

@@ -55,6 +55,26 @@ def validate_pack(archive, works, pack, base_hash, seen):
     return result
 
 
+def apply_section_notes(rows, bindings, documents):
+    """Attach the same bilingual, source-pinned apparatus used by the reader."""
+    seen = set()
+    for doc in documents:
+        for wid, work in doc.get("entries", {}).items():
+            if wid not in rows or "section_notes" not in work:
+                continue
+            notes = work["section_notes"]
+            require(len(notes) == len(rows[wid]), "incomplete bilingual apparatus: " + wid)
+            for note in notes:
+                ref = note["ref"]
+                key = (wid, ref)
+                require(ref in rows[wid] and key in bindings and key not in seen, "unknown or duplicate apparatus ref")
+                require((note["label"], note["source_grc_sha256"]) == bindings[key]
+                        and note["status"] == "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+                        and note["el"].strip() and note["en"].strip(), "invalid bilingual apparatus")
+                rows[wid][ref]["editorial_note"] = "Ελληνικά: " + note["el"] + "\n\nEnglish: " + note["en"]
+                seen.add(key)
+
+
 def active_rows(archive, catalog, base_hash, index_path=INDEX, packs_dir=PACKS):
     index = json.loads(index_path.read_bytes())
     require(index["format"] == "HELLENIKA active English overlay index v1" and
@@ -63,15 +83,24 @@ def active_rows(archive, catalog, base_hash, index_path=INDEX, packs_dir=PACKS):
     works = {w["id"]: w for w in catalog["works"]}
     require(len(works) == len(catalog["works"]), "duplicate catalog work")
     result = {}
+    bindings = {}
     for item in index["packages"]:
         name = item["file"]
         require(Path(name).name == name and name.endswith(".json"), "invalid package name")
         raw = (packs_dir / name).read_bytes()
         require(git_blob(raw) == item["git_blob"], "package blob mismatch")
-        rows = validate_pack(archive, works, json.loads(raw), base_hash, result)
+        pack = json.loads(raw)
+        rows = validate_pack(archive, works, pack, base_hash, result)
+        for candidate in pack["works"]:
+            for entry in candidate["entries"]:
+                bindings[(candidate["work_id"], entry["ref"])] = (entry["label"], entry["source_grc_sha256"])
         require(sum(map(len, rows.values())) == item["new_en"], "index package count mismatch")
         result.update(rows)
     require(sum(map(len, result.values())) == index["expected_new_en"], "index total mismatch")
+    if index_path == INDEX:
+        supplements = ROOT / "Hellenika.Desktop.Wpf/Editorial"
+        documents = (json.loads(path.read_text(encoding="utf-8")) for path in sorted(supplements.glob("backcovers-E*.json")))
+        apply_section_notes(result, bindings, documents)
     return result
 
 

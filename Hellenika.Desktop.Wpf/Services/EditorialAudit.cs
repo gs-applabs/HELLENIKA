@@ -254,6 +254,27 @@ internal static class EditorialAudit
             var detail=repository.ReadBook(work);
             for(int i=0;i<Modes.Length;i++)samples.Add(Sample(output,id+"-"+i,work,detail,Modes[i]));
         }
+        // Both actual Cleostratus books, every available reading mode, no synthetic text.
+        foreach(var (id,count) in new[]{("bdq-aa",5),("bdq-ab",4)})
+        {
+            var work=repository.Works.Single(w=>w.Id==id);
+            work.CoverImage=repository.CoverFor(work);
+            var detail=repository.ReadBook(work);
+            if(detail.Sections.Count!=count||work.GreekTranslated!=count||work.EnglishTranslated!=count||
+                detail.BackcoverParagraphs.Count!=2||detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace)||
+                detail.Sections.Any(s=>string.IsNullOrWhiteSpace(s.Ancient)||string.IsNullOrWhiteSpace(s.Modern)||
+                    string.IsNullOrWhiteSpace(s.English)||!s.EnglishDraft||string.IsNullOrWhiteSpace(s.Explanation)))
+                throw new InvalidDataException("Incomplete Cleostratus edition: "+id);
+            CheckFace(new BookCoverView{DataContext=work},new[]{work.DisplayTitle,work.DisplayAuthor});
+            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},new[]{work.DisplayTitle,work.DisplayAuthor}.Concat(detail.BackcoverParagraphs).ToArray());
+            for(int i=0;i<Modes.Length;i++)
+            {
+                var sample=Sample(output,id+"-"+i,work,detail,Modes[i]);
+                if(sample.tocTargets.Length!=count)
+                    throw new InvalidDataException("Cleostratus export omitted sections: "+sample.name);
+                samples.Add(sample);
+            }
+        }
         var baseWork=repository.Works.First(w=>w.Id=="hgw-bp");
         var stress=new WorkRecord{Id="layout-stress",AuthorId=baseWork.AuthorId,AuthorName=baseWork.AuthorName,
             Title="ΔΟΚΙΜΗ ΜΑΚΡΟΣΚΕΛΟΥΣ ΤΙΤΛΟΥ — "+string.Join(" ",Enumerable.Repeat("ΕΚΔΟΤΙΚΗ ΔΙΑΤΑΞΗ ΚΑΙ ΑΝΤΙΠΑΡΑΒΟΛΗ",5)),
