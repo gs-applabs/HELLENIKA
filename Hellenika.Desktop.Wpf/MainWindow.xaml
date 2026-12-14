@@ -269,7 +269,7 @@
         </Button.ContextMenu>
        </Button>
        <Button Content="▣ ΠΡΟΕΠΙΣΚΟΠΗΣΗ A5" Click="PreviewA5_OnClick" ToolTip="Περιεχόμενα με αρίθμηση σελίδων· κλικ για μετάβαση"/>
-       <TextBox x:Name="FindBox" Width="150" Height="28" Padding="6,2" VerticalContentAlignment="Center" Margin="8,2,2,2" Text="{Binding FindText,UpdateSourceTrigger=PropertyChanged}" ToolTip="Εύρεση κειμένου μέσα στο ανοιχτό έργο (Enter)" AutomationProperties.Name="Εύρεση στο έργο">
+       <TextBox x:Name="FindBox" Width="150" MinHeight="32" Padding="6,2" VerticalContentAlignment="Center" Margin="8,2,2,2" Text="{Binding FindText,UpdateSourceTrigger=PropertyChanged}" ToolTip="Εύρεση κειμένου μέσα στο ανοιχτό έργο (Enter)" AutomationProperties.Name="Εύρεση στο έργο">
         <TextBox.InputBindings><KeyBinding Key="Enter" Command="{Binding FindNextCommand}"/></TextBox.InputBindings>
        </TextBox>
        <Button Content="Επόμενο εύρημα" Command="{Binding FindNextCommand}"/>
@@ -290,19 +290,19 @@
        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="{Binding RightColumnWidth}"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="{Binding ThirdColumnWidth}"/></Grid.ColumnDefinitions>
        <Grid Grid.Column="0"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <TextBlock Text="{Binding LeftHeader}" TextWrapping="Wrap" FontSize="15" FontWeight="SemiBold" Foreground="{DynamicResource ReaderTextBrush}" Margin="4,0,0,8"/>
-        <TextBox Grid.Row="1" x:Name="LeftReader" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding LeftText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="12,8" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
+        <TextBox Grid.Row="1" x:Name="LeftReader" AutomationProperties.Name="{Binding LeftHeader}" TextOptions.TextFormattingMode="Ideal" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding LeftText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="16,12" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
        </Grid>
        <GridSplitter Grid.Column="1" Width="5" Background="{DynamicResource StrokeBrush}" Margin="7,0" Visibility="{Binding RightVisibility}"/>
        <Grid Grid.Column="2" Visibility="{Binding RightVisibility}">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <TextBlock Text="{Binding RightHeader}" TextWrapping="Wrap" FontSize="15" FontWeight="SemiBold" Foreground="{DynamicResource ReaderTextBrush}" Margin="4,0,0,8"/>
-        <TextBox Grid.Row="1" x:Name="RightReader" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding RightText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="12,8" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
+        <TextBox Grid.Row="1" x:Name="RightReader" AutomationProperties.Name="{Binding RightHeader}" TextOptions.TextFormattingMode="Ideal" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding RightText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="16,12" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
        </Grid>
        <GridSplitter Grid.Column="3" Width="5" Background="{DynamicResource StrokeBrush}" Margin="7,0" Visibility="{Binding ThirdVisibility}"/>
        <Grid Grid.Column="4" Visibility="{Binding ThirdVisibility}">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <TextBlock Text="{Binding ThirdHeader}" TextWrapping="Wrap" FontSize="15" FontWeight="SemiBold" Foreground="{DynamicResource ReaderTextBrush}" Margin="4,0,0,8"/>
-        <TextBox Grid.Row="1" x:Name="ThirdReader" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding ThirdText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="12,8" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
+        <TextBox Grid.Row="1" x:Name="ThirdReader" AutomationProperties.Name="{Binding ThirdHeader}" TextOptions.TextFormattingMode="Ideal" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding ThirdText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="16,12" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
        </Grid>
        </Grid>
        </Grid>
