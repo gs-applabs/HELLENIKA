@@ -1,0 +1,8 @@
+# HELLENIKA — EDITORIAL EP06/10
+
+Verified P853 inventory 28020e6c06e6: 1,470 global and 789/1,962 translated works with two-paragraph synopses. EP05 inventory 49274833319 success, source snapshot 49274833120 success. Windows 49274833485 and installer 49274833360 in progress at initial check; offline 49274833550 and P0 editorial 49274833358 cancelled.
+
+EP06A bc212082f54f9683ed297ca169bebdc52ed126c6: five complete works (rhg-ah 3, iru-ab 5, rjy-ac 3, qsg-by 4, uhs-ax 5), 20 comparisons and six proposed changes.
+EP06B a531b9b93109cf844eb0846263e3e6e0a3b7795f: four complete works (dso-aa 13, eem-aa 12, lea-af 4, umi-as 1), 30 comparisons, two proposed changes. Recovered older full source exports, joined distinct indexed deltas by exact work/ref/label/stored hash, verified all 12 indexed delta blob identities. Historical medical warnings preserved. Nine new two-paragraph synopses. Six changes selected for existing runtime/offline overlay; two deferred (rjy-ac:1 semantic nuance, dso-aa:13 lexicographical evidence). No overlapping keys or new synopsis collisions, no index/base/source/parallel translation changes.
+
+Cumulative EP01–EP06: 45 works, 193 section comparisons, 75 proposed revisions, 59 selected for integration, 16 deferred, 45 new synopses. Common overlay count including parallel work: 72. Draft flags preserved; human editorial and individual rendering certification pending. Snapshot projection excluding subsequent parallel changes: 798/1,962 translated works (40.67%), 1,164 missing; 1,479/4,067 overall (36.37%), 2,588 missing. EP07: prioritize larger full-work packages and genuine CI evidence. Four sessions remain; full closure not realistic at observed pace.
