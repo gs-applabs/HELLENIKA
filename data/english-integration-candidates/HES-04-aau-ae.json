@@ -1,0 +1,238 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "HES-04",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/HES-04-aau-ae-bilingual.json",
+  "expected_new_en": 22,
+  "works": [
+    {
+      "work_id": "aau-ae",
+      "bundle": "eulogikon-aau-ae",
+      "expected_base_en": 0,
+      "expected_total": 31,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "1 (n)",
+          "source_grc_sha256": "2a743a556076445328f7a8a76dfbb5744412d7340944c04e117d5b52dc5ab56c",
+          "source_language": "grc",
+          "english": "[P. Oxy. 2354:] Now sing of the race of women, sweet-speaking Olympian Muses, daughters of aegis-bearing Zeus, those who were then the finest […] and loosened their girdles […] joining with gods. For in those days feasts were shared and seats were shared by immortal gods and mortal human beings. Nor were they equal in length of life […] men and women […] foreseeing old age in their minds […] some for a long time […] unmarried youths, others at once […] immortals […] youth […]. Tell of these women, Muses, with whom far-thundering Olympian Zeus lay, sowing […] and those with whom Poseidon […] and Ares […] Hermes […] mighty Heracles.",
+          "editorial_note": "ἡδυέπειαι means sweet-speaking; ἰσαίωνες concerns length of life; no restoration of the broken age clause.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "5 (n)",
+          "source_grc_sha256": "412d41767610648168201ab8fc3e3c1bd938b2caa8a2bbfa3a4935c1349877ae",
+          "source_language": "grc",
+          "english": "[John Lydus, On the Months 1.13:] [Parallel reference: Theogony 1013, ‘Agrius and Latinus.’] Pandora, daughter of illustrious Deucalion, united in love in the halls with Zeus, father of the gods and ruler of all, and bore Graecus, eager for battle.",
+          "editorial_note": "Pandora is the daughter of Deucalion; keep the Theogony parallel distinct.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "7 (n)",
+          "source_grc_sha256": "67c1401c6b6953eb218239dd704e7a763dd7bb5a450a23e7b4016f4d19027491",
+          "source_language": "grc",
+          "english": "[Constantine Porphyrogenitus, On the Themes 2:] And she, conceiving by Zeus who delights in thunder, bore two sons, Magnes and Macedon, chariot-fighting warrior [epithet], who dwelt in halls around Pieria and Olympus.",
+          "editorial_note": "No invented antecedent for ἣ; ἱππιοχάρμης is a horse-associated martial epithet, the precise mode uncertain.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "8 (n1)",
+          "source_grc_sha256": "6bc1d0112802523959f9a8af51770a73d5cd733141e157ccfb0afe84b17fc05a",
+          "source_language": "grc",
+          "english": "[Grammarian, On Solecism and Barbarism:] And Magnes in turn [begot] Dictys and godlike Polydectes.",
+          "editorial_note": "Verb supplied in brackets; no expansion of the genealogy.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "9 (n1)",
+          "source_grc_sha256": "25d514bd1f111dc02d1ae2185bb1b308a897649100880d0cff332f61c14fef42",
+          "source_language": "grc",
+          "english": "[Witnesses: Plutarch, scholia on Lycophron, Iamblichus, Tzetzes, scholia on Thucydides and Herodian:] From Hellen, the war-loving king, were born Dorus and Xuthus and Aeolus, horse-fighting warrior.",
+          "editorial_note": "Hellen is a proper name; distinguish the several transmitting witnesses.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "6",
+          "label": "10 (n)",
+          "source_grc_sha256": "fd46dcc5f40121758cec7a7735cbc9c94aaf76210f93df67a1ee040a551e29f1",
+          "source_language": "grc",
+          "english": "[Scholion on Pindar, Pythian 4.253c:] The descendants of Aeolus became kings who dispensed justice: Cretheus and Athamas and wily Sisyphus, unjust Salmoneus and high-spirited Perieres.",
+          "editorial_note": "Parallel to genealogy, distinct witness; αἰολομήτης cunning; ὑπέρθυμος high-spirited.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "11 (n)",
+          "source_grc_sha256": "cc8538566668b4b9f3f48f46db0875c77e2dcad653e3b18966c03d2df9c1b50d",
+          "source_language": "grc",
+          "english": "[P. Oxy. 2075 fr. 2:] […]ite with curving eyelids […] Porthaon […] bore […] and Alcathous […] Hippodama[…] […] […]-est Pyl[…] […] of Oeneus […].",
+          "editorial_note": "Only the superlative suffix survives, not the adjective; retain the surviving partial names.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "8",
+          "label": "12 (n)",
+          "source_grc_sha256": "581f391ef113b50f614d26d4f5411b0473f6627c3cf94fada79e3962924511f2",
+          "source_language": "grc",
+          "english": "[Pseudo-Apollodorus, Library 1.8.4:] And her […] Hippostratus, son of Amarynceus, scion of Ares, glorious son of Phycteus [as transmitted], leader of the Epeian men […].",
+          "editorial_note": "Two patronymics retained as transmitted; no supplied verb.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "9",
+          "label": "13 (n)",
+          "source_grc_sha256": "dda928c272664e86f7af5456ade02197f086c2c163932632940bfe56de070cb5",
+          "source_language": "grc",
+          "english": "[Strabo 8.3.11:] He dwelt on the rock of Olenus, beside the banks of the broad river Peirus.",
+          "editorial_note": "No supplied subject; Peirus is the river name.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "10",
+          "label": "14 (n)",
+          "source_grc_sha256": "a58bc53369ee8424ee4430d34fd3c4b6b2c1c34464bd9b917fbf05e2b3ad80dd",
+          "source_language": "grc",
+          "english": "[P. Oxy. 2483 fr. 1 col. i:] […] renowned Tydeus the horseman […] with long-pointed bronze […] stripped divine Oeneus […] […] strength of the godlike […] made his blooming wife […] to the blessed gods […] gave him gifts […] and of old age […] a son was born […] begot a child […].",
+          "editorial_note": "Retain the uncertain μένος construction; do not import aau-af supplements.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "11",
+          "label": "16 (n)",
+          "source_grc_sha256": "ee39f054227c611ee225dda1c643dd8b6b85dad8be00a77f1a748f47316c4b29",
+          "source_language": "grc",
+          "english": "[P. Oxy. 2483 fr. 1 col. ii:] […] of human beings […] dwells and […] sea[…] Ceyx neither […] ceases darting […] longs for Alcyone […]. But the mind of Zeus is hidden, and no man can understand it. Mighty, godlike Myrmidon in turn married Peisidice; she bore a son Antiphus and Actor. And the other, uniting in the arms of Poseidon, Aeoli[…] […].",
+          "editorial_note": "οὔτε is legible; do not omit it or reconstruct the damaged coordination.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "12",
+          "label": "17a (n1)",
+          "source_grc_sha256": "68fae68a8f8622bdafbb1e56282616ef73bf63ebbbf87fdd9dec16aff35b81d5",
+          "source_language": "grc",
+          "english": "[Michigan papyrus 6234 fr. 1:] […] fair-cheeked […] sacred place where once a nymph […] lovely, united in love and bed […] as the years revolved […] of very lovely form. […] the father tended/brought […] [uncertain object] […] sheep and goats […] eating meat […] some mortal could see […] they called her […]. Actor made her his blooming wife […] of the earth-holder who shakes the ground. She bore twin children in the halls, conceiving by Actor and the loud-sounding earth-shaker, irresistible Cteatus and Eurytus, who had four feet, two heads and hands […] from their shoulders […] gods […].",
+          "editorial_note": "ἐκόμισσε has a damaged object; no conjectural number of hands.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "14",
+          "label": "22 (n)",
+          "source_grc_sha256": "95721ebb98dc8ff65eca6f4a19e8288c68a3a640efc353167ce228f0b3624470",
+          "source_language": "grc",
+          "english": "[P.S.I. 1384 fr. 1:] […] like […] Demodice, [daughter] of godlike Agenor, whom very many of the people on earth sought in marriage. Powerful kings promised many splendid gifts for her boundless beauty. But they never persuaded her heart within her breast […] to be called [wife] beside the marriage-bed […].",
+          "editorial_note": "Demodice is the restored name; the ending remains incomplete.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "15",
+          "label": "23a (n1)",
+          "source_grc_sha256": "f2e12309f7fa2c29f03742cb1271b733d523306bac3a51d95dc85735681f8d41",
+          "source_language": "grc",
+          "english": "[Oxyrhynchus and Michigan papyri:] […] or like the three daughters, goddesses in appearance, skilled in lovely works: Leda and Althaea and ox-eyed Hypermnestra […] Aetol[…]. Fair-haired Leda, like the radiance of the moon, entered the blooming marriage-bed of Tyndareus and bore Timandra, ox-eyed Clytaemnestra and Phylonoe, who rivalled the immortals in beauty. Her […] the archer made immortal and ageless forever. For her beauty Agamemnon, lord of men, married Tyndareus' daughter, dark-eyed Clytaemnestra. She bore in the halls fair-ankled Iphimede and Electra, who rivalled the immortals in beauty. The well-greaved Achaeans slaughtered Iphimede on the altar of loud-sounding Artemis of the golden distaff, on the day they sailed in ships toward Ilium to exact vengeance for fair-ankled Argeione: an image [in fact]. The deer-hunting archer easily rescued the woman herself, dripped lovely ambrosia down from her head so that her skin would remain enduring, and made her immortal and ageless forever. The peoples of the earth now call her Artemis of the Ways, attendant of the renowned archer. Last, in the halls, dark-eyed Clytaemnestra, subdued by Agamemnon, bore divine Orestes. On reaching manhood he punished his father's murderer and slew his proud mother with pitiless bronze. Echemus made Timandra his blooming wife; he ruled rich over all Tegea and sheep-rich Arcadia, dear to the blessed gods. Subdued through golden Aphrodite, she bore him great-hearted Laodocus, shepherd of peoples […] ruled […] Olymp[…] […] prize-winning Polydeuces […].",
+          "editorial_note": "εἴδωλον qualifies the sacrifice; keep Iphimede and Argeione as transmitted.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "16",
+          "label": "25 (n1)",
+          "source_grc_sha256": "bc82b5aa30d576b2036d02713adb91cf30791cebc92660df708890cef7c69176",
+          "source_language": "grc",
+          "english": "[Berlin and Oxyrhynchus papyri:] […] him […] to fight with the spear […] a blow of Heracles […] Ares […] fair-haired […] from his eyes fierce […] beast […]. In tearful, man-destroying war, none of the heroic men dared stand when they saw mighty Meleager face to face, whenever he rushed to fight head-on. But at the hands of Apollo […] while fighting the Curetes around lofty Pleuron. Dark-eyed Althaea bore the other children to Oeneus: Pheres the horse-tamer, Agelaus of the good spear, Toxeus and lord Clymenus, peer of Ares, fair-haired Gorge and prudent Deianira. Subdued by mighty Heracles, she bore Hyllus, Glenus, Ctesippus and Oneites. She bore them and wrought terrible deeds when she erred grievously in her heart, when she smeared the tunic with a drug and gave it to Lichas the herald to carry. He gave it to lord Heracles, son of Amphitryon, sacker of cities. When he received it, the appointed end of death at once came upon him. He died and reached the much-lamented house of Hades.",
+          "editorial_note": "Preserve the narrative lacuna in Meleager's death; τέλος θανάτοιο is a death formula.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "17",
+          "label": "25 (n1)",
+          "source_grc_sha256": "db8e88d07f0e39030c2469d1678e1eff33cec53498082ad16b509c7e444cc78c",
+          "source_language": "grc",
+          "english": "But now he is a god and has escaped all sufferings,",
+          "editorial_note": "Continuation of ref 16; no duplicate text.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "18",
+          "label": "25 (n1)",
+          "source_grc_sha256": "f757d79a79b75fe161082c3558cd3c9978714e5b2556c5e12d2448cd513d484f",
+          "source_language": "grc",
+          "english": "and lives where the others dwell who possess the Olympian halls,",
+          "editorial_note": "Continuation of ref 17.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "19",
+          "label": "25 (n1)",
+          "source_grc_sha256": "131c6ba495e22ab6767b23b1aaf5dde971dd7e5d4fc2035eb2d61a2a3479891d",
+          "source_language": "grc",
+          "english": "immortal and ageless, having fair-ankled Hebe [as wife],",
+          "editorial_note": "Supplied marital sense bracketed; continues ref 18.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "20",
+          "label": "25 (n1)",
+          "source_grc_sha256": "c8fb37d683863142ea60bda16120ec79e457a76b72aa78d5a1451733a5bfa21d",
+          "source_language": "grc",
+          "english": "daughter of great Zeus and golden-sandalled Hera.",
+          "editorial_note": "Continuation of ref 19.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "21",
+          "label": "25 (n1)",
+          "source_grc_sha256": "a8d743d5b16704eea052e296c1ef3fbea1eb96b2c47b3af6dbd5e5bd3ce4b889",
+          "source_language": "grc",
+          "english": "Him the white-armed goddess Hera formerly hated,",
+          "editorial_note": "Continuation; Hera's epithet is white-armed.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "22",
+          "label": "25 (n1)",
+          "source_grc_sha256": "34b16e4c664cfe686d09c4af3b8ccdb12c8d861822dd5bd45e2d99c2efabe8d9",
+          "source_language": "grc",
+          "english": "among the blessed gods and mortal human beings,",
+          "editorial_note": "ἐκ τε…ἐκ τε means among; depends on preceding clause.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "23",
+          "label": "25 (n1)",
+          "source_grc_sha256": "91f34e31d70c533841623451a79ea158d445b08e7e87a0ccc4d843efa25bc99f",
+          "source_language": "grc",
+          "english": "but now she loves him and honours him above the others […].",
+          "editorial_note": "Continues into ref 24; translation intentionally ends incomplete.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}
