@@ -1,0 +1,147 @@
+{
+  "format": "HELLENIKA English edition review v1",
+  "pass": "BDQ02",
+  "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+  "counts": {
+    "works": 2,
+    "sections": 9,
+    "revised_sections": 6,
+    "source_hashes_recomputed": 9
+  },
+  "works": [
+    {
+      "work_id": "bdq-aa",
+      "bundle": "eulogikon-bdq-aa",
+      "title": "Μαρτυρίαι",
+      "source_path": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-aa-source.json",
+      "source_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1",
+      "prior_draft_path": "data/english-edition-drafts/EN-BDQ01-bdq-aa.json",
+      "prior_draft_blob": "12be6f429263c89719c9b3d65f9e6e38932d3930",
+      "delta_path": "data/translation-deltas/P318.json",
+      "delta_blob": "9ea323aaa97df772a42444dc767a880e3048e477",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1275 001.1",
+          "source_grc_sha256": "2fe9e334459e89116599c3a54e644ec9765097a0216c4ad68dc8e1d081226a53",
+          "source_language": "grc",
+          "source_text": "THEOPHR. de sign. 4 διὸ καὶ ἀγαθοὶ γεγένηνται κατὰ τόπους τινὰς ἀστρονόμοι ἔνιοι οἶον Ματρικέτας ἐν Μηθύμνηι ἀπὸ τοῦ Λεπετύμνου καὶ Κλεόστρατος ἐν Τενέδωι ἀπὸ τῆς Ἴδης καὶ Φαεινὸς Ἀθήνησιν ἀπὸ τοῦ Λυκαβηττοῦ τὰ περὶ τὰς τροπὰς συνεῖδε, παρ’ οὗ Μέτων ἀκούσας τὸν τῶν ἑνὸς δεόντων εἴκοσιν 〈ἐτῶν〉 ἐνιαυτὸν συνέταξεν· ἦν δὲ ὁ μὲν Φαεινὸς μέτοικος Ἀθήνησιν, ὁ δὲ Μέτων Ἀθηναῖος.",
+          "original_en": "[Theophrastus, On Signs 4:] That is why some good astronomers have arisen in certain places: for example, Matriketas at Methymna, observing from Lepetymnus, and Cleostratus at Tenedos, from Ida. At Athens, Phaeinus observed the phenomena relating to the solstices from Lycabettus. Meton learned from him and drew up the cycle of nineteen [years]. Phaeinus was a resident alien at Athens, whereas Meton was an Athenian.",
+          "revised_en": "[Theophrastus, On Signs 4:] This is also why some good astronomers have emerged in particular localities: for instance, Matriketas at Methymna, observing from Lepetymnus, and Cleostratus at Tenedos, from Ida. At Athens, Phaeinus took note of the phenomena connected with the solstices from Lycabettus. Meton learned from him and drew up the cycle of nineteen [years]. Phaeinus was a resident alien at Athens, whereas Meton was an Athenian.",
+          "editorial_note": "διὸ καί retained; ἐνιαυτός here denotes a cycle, not a single year; the supplemented ἐτῶν remains bracketed. No attribution of the nineteen-year cycle to Cleostratus.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "1275 001.2",
+          "source_grc_sha256": "19b0c34fba42de1701501bf3ef2a0b69ca125fc437a5ed2ab826870cfb9f1e58",
+          "source_language": "grc",
+          "source_text": "SCYLAX 95 νῆσος κατὰ ταῦτα κεῖται Τένεδος καὶ λιμήν, ὅθεν Κλεόστρατος ὁ ἀστρολόγος ἐστί.",
+          "original_en": "[Scylax 95:] Opposite these places lies the island of Tenedos, with a harbour; Cleostratus the astronomer came from there.",
+          "revised_en": "[Scylax 95:] Opposite these places lies the island of Tenedos, with a harbour; Cleostratus the astronomer is from there.",
+          "editorial_note": "Present ἐστί retained; the geographical antecedent of ταῦτα remains unspecified.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "1275 001.3",
+          "source_grc_sha256": "82d19c431571d1e56fa1a062f8a9f47ece19253bc9a0dd70f923e917214fe8cc",
+          "source_language": "grc",
+          "source_text": "ARAT. V. 2, 5 p. 324, 10 Maass πολλοὶ γὰρ καὶ ἄλλοι Φαινόμενα ἔγραψαν [auber Arat] καὶ Κλεόστρατος καὶ Σμίνθης καὶ Ἀλέξανδρος ὁ Αἰτωλὸς κτλ.",
+          "original_en": "[Life of Aratus V 2.5, p. 324, line 10, Maass:] For many others also wrote works entitled Phenomena [besides Aratus], including Cleostratus, Sminthes and Alexander of Aetolia, and so forth.",
+          "revised_en": "[Life of Aratus V 2.5, p. 324, line 10, Maass:] For many others also wrote works entitled Phenomena [besides Aratus], including Cleostratus, Sminthes and Alexander of Aetolia, and so forth.",
+          "editorial_note": "The printed editorial gloss transmitted as [auber Arat] is probably corrupt OCR of German außer Arat. Keep the bracketed interpretation provisional; no silent amendment to the source. Φαινόμενα is a work title, not a generic claim.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "1275 001.3a",
+          "source_grc_sha256": "7008afd19ef54fca5bc0b2a054bcd41945e88af8028c0ab1479ccf88ed05b930",
+          "source_language": "grc",
+          "source_text": "CATALOGUS astron. ed. Maass (Wilamowitz . Philol. Unters. XII 121) Κλεόστρατος Τενέδιος.",
+          "original_en": "[Astronomical catalogue, ed. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Cleostratus of Tenedos.",
+          "revised_en": "[Astronomical catalogue, ed. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Cleostratus of Tenedos.",
+          "editorial_note": "Name and bibliographic locator agree with the source; no conjectural expansion.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "5",
+          "label": "1275 001.4",
+          "source_grc_sha256": "e9fb742f06abc357ded0823961115185a6c510418f43d7d7394871d185a9a598",
+          "source_language": "grc",
+          "source_text": "ATHEN. VII 278 A ὁ δὲ ὀψοδαίδαλος Ἀρχέστρατος ἐν τῆι Γαστρολογίαι (οὕτως γὰρ ἐπιγράφεσθαί φησι Λυκόφρων ἐν τοῖς Περὶ κωμωιδίας, ὡς τὴν Κλεοστράτου τοῦ Τενεδίου Ἀστρολογίαν) κτλ.",
+          "original_en": "[Athenaeus VII 278A:] And Archestratus, the skilful deviser of dishes, in his Gastrology (for Lycophron says in On Comedy that it is so entitled, just as the Astronomy of Cleostratus of Tenedos is so entitled), and so forth.",
+          "revised_en": "[Athenaeus VII 278A:] And Archestratus, the skilful deviser of dishes, in his Gastrology (for Lycophron says in On Comedy that this is its title, by analogy with the Astronomy of Cleostratus of Tenedos), and so forth.",
+          "editorial_note": "ὀψοδαίδαλος conveys culinary ingenuity; ὡς introduces a title analogy, not a claim that the two works are identical. Incomplete syntax and κτλ. preserved.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "bdq-ab",
+      "bundle": "eulogikon-bdq-ab",
+      "title": "Ἀποσπάσματα περὶ Ἀστρονομίας",
+      "source_path": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-ab-source.json",
+      "source_blob": "805134d0e8a759498d8d2c0074201b95ebd10337",
+      "prior_draft_path": "data/english-edition-drafts/EN-BDQ01-bdq-ab.json",
+      "prior_draft_blob": "4c0361d1d5cd927289fdaaccd5957f4dd6ac54a1",
+      "delta_path": "data/translation-deltas/P339.json",
+      "delta_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e",
+      "sections": [
+        {
+          "ref": "1",
+          "label": "1275 002.1",
+          "source_grc_sha256": "a2c65bc64aec945cc64292fe69eea1e1ac835cf1df342c9c0496cbd3b2f7fb34",
+          "source_language": "grc",
+          "source_text": "SCHOL. EURIP. Rhes. 528 ὁ μὲν οὖν Παρμενίσκος ‘ πρῶτα σημεῖα ‘ φησὶ λέγεσθαι τὰς τοῦ σκορπίου πρώτας μοίρας διὰ τὸ ὑπὸ τῶν ἀρχαίων οὕτως αὐτὰς λέγεσθαι, διότι ταύταις ὁ Βοώτης ἅμα ἄρχεται καταδύεσθαι. Κλεόστρατον γοῦν τὸν Τενέδιον ἀρχαῖον 〈ὄντα ἀστρολόγον εἰπεῖν〉 οὕτως· ἀλ λ ’ ὁπόταν τρίτον ἦμαρ ἐ π ’ ὀγδώκοντα μένηισι 〈Ἀρκτοφύλαξ φαίνω ν , τότε δὴ σημήϊα πρῶτα〉 σκορπίου εἰς ἅλα πίπτει ἅ μ ’ ἠοῖ φαινομένηφ ι.",
+          "original_en": "[Scholion on Euripides, Rhesus 528:] Parmeniscus says that the first degrees of Scorpio are called the 'first signs' because the ancients called them so, since Boötes begins to set together with them. Cleostratus of Tenedos, [an early astronomer, is said to have spoken] as follows: 'But when on the eighty-third day [Arctophylax continues to be visible, then the first signs] of Scorpio fall into the sea together with the dawning day.'",
+          "revised_en": "[Scholion on Euripides, Rhesus 528:] Parmeniscus says that the first degrees of Scorpio are called the 'first signs' because the ancients called them so, since Boötes begins to set together with them. Thus Cleostratus of Tenedos, [an early astronomer, is said to have spoken] as follows: 'But when on the eighty-third day [Arctophylax remains visible, then the first signs] of Scorpio fall into the sea together with the appearing dawn.'",
+          "editorial_note": "γοῦν rendered as thus; both supplied Greek passages remain bracketed. Ἀρκτοφύλαξ is the Bear-warden (Boötes); preserve both transmitted names. The day count is not converted into a modern calendar date.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "2",
+          "label": "1275 002.2",
+          "source_grc_sha256": "9057797e88373bc4df56f84cd0f93245f97aa67bc2621d3fa7fb0f4234a0b4c6",
+          "source_language": "la",
+          "source_text": "PLIN. h. nat. II 31 signa deinde (traditur intellexisse) in eo Cl., et prima arietis ac sagittari i .",
+          "original_en": "[Pliny, Natural History II 31:] Then Cleostratus [is said to have recognised] the signs in it, and first those of Aries and Sagittarius.",
+          "revised_en": "[Pliny, Natural History II 31:] Then Cleostratus [is said to have recognised] the signs in it, first those of Aries and Sagittarius.",
+          "editorial_note": "Latin signa interpreted in the zodiacal context; in eo retained without inventing an antecedent. The parenthetical supplementation and reported attribution remain marked.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "3",
+          "label": "1275 002.3",
+          "source_grc_sha256": "3ac4950921297c443e031758e4911dce4418a818dc6b0ab377708150e2cd5f28",
+          "source_language": "la",
+          "source_text": "HYGIN. astron. II 13 haedos Cl. Tenedius dicitur primus inter sidera ostendisse.",
+          "original_en": "[Hyginus, Astronomy II 13:] Cleostratus of Tenedos is said to have been the first to point out the Kids among the stars.",
+          "revised_en": "[Hyginus, Astronomy II 13:] Cleostratus of Tenedos is said to have been the first to point out the Kids among the stars.",
+          "editorial_note": "Latin haedos is the astronomical name the Kids; 'is said' preserves dicitur, and ostendisse means pointed out, not necessarily discovered.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        },
+        {
+          "ref": "4",
+          "label": "1275 002.4",
+          "source_grc_sha256": "33841d94953b8afec569fdeb662c4b94e3068b09513173699113aab225b28d3a",
+          "source_language": "la",
+          "source_text": "CENSOR. 18, 5 hanc octaëteridam vulgo creditum est ab Eudoxo Cnidio institutam, sed hanc Cleostratum Tenedium primum ferunt composuisse et postea alios aliter qui mensibus varie intercalandis suas octaëteridas protulerunt, ut fecit Harpalus, Nauteles, Menestratus, item alii .",
+          "original_en": "[Censorinus 18.5:] It is generally believed that this eight-year cycle was instituted by Eudoxus of Cnidus; but Cleostratus of Tenedos is said to have devised it first, and later others devised it differently, bringing forward their own eight-year cycles by intercalating months in various ways, as did Harpalus, Nauteles, Menestratus and others.",
+          "revised_en": "[Censorinus 18.5:] It is generally believed that this eight-year cycle was instituted by Eudoxus of Cnidus; but Cleostratus of Tenedos is said to have been the first to devise it. Later others devised it differently, bringing forward their own eight-year cycles by intercalating months in various ways, as did Harpalus, Nauteles, Menestratus and others.",
+          "editorial_note": "Vulgo creditum est and ferunt preserve distinct levels of reported belief; intercalandis means inserting intercalary months. The contrast is not a modern historical adjudication.",
+          "status": "AI_SECOND_REVIEW_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}
