@@ -30,3 +30,5 @@
 - Indexed expected Hesiod EL 113/123, EN 113/123 (91.87% each), pending new runtime audit; last verified 112/123 each. Catalogue 22/31; genealogy expected 9/10. Independent review and A5 certification pending. HES-04 proposed base-text corrections remain pending guarded integration.
 
 - HES-05 base correction integration: 16 source-anchored edits across 11 existing refs, including four paired English boundary changes. Guarded exact original texts and Greek block ranges, independently checked source hashes, no translation coverage increment; runtime and materializer validation pending. Existing source sections and original binary remain untouched.
+
+- P856: Catalogue ref 24 (13,997 source characters) assembled from 13 exact contiguous witness spans, including 4 newly translated spans (6898 source characters). EL+EN draft integrated; no new translation claims for reused spans. Four long refs 25, 29–31 remain partial. Indexed expected Hesiod 114/123 (92.68% each), Catalogue 23/31; independent review and new CI pending.
