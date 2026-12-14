@@ -62,6 +62,18 @@ on:
       - 'docs/art/vmw-av-*cover.webp'
       - 'docs/art/qay-aa-*cover.webp'
       - 'docs/art/mmg-ao-*cover.webp'
+      - 'docs/art/oba-ac-*cover.webp'
+      - 'docs/art/skw-am-*cover.webp'
+      - 'docs/art/skw-ar-*cover.webp'
+      - 'docs/art/skw-af-*cover.webp'
+      - 'docs/art/skw-as-*cover.webp'
+      - 'docs/art/skw-au-*cover.webp'
+      - 'docs/art/kjq-aj-*cover.webp'
+      - 'docs/art/kjq-ar-*cover.webp'
+      - 'docs/art/iie-ac-*cover.webp'
+      - 'docs/art/lmm-ab-*cover.webp'
+      - 'docs/art/efq-ac-*cover.webp'
+      - 'docs/art/tyc-ap-*cover.webp'
       - 'Hellenika.Desktop.Wpf/Editorial/xenophon-anabasis-editions.json'
       - 'Hellenika.Desktop.Wpf/Editorial/herodotus-editions.json'
       - 'tests/validate_editorial_artifacts.py'
@@ -115,7 +127,7 @@ jobs:
           $anabasisFaces = Get-ChildItem "$stage/docs/art" -Filter "xenophon-anabasis-book-*-cover.webp"
           if ($anabasisFaces.Count -ne 14) { throw 'Expected seven Anabasis cover pairs in the build stage' }
           Copy-Item "docs/art/xenophon-*-cover.webp" "$stage/docs/art"
-          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax','ffk-bm','ffk-bf','ffk-bc','ffk-as','ojw-af','ojw-ac','jsi-aa','jsi-ab','iti-aa','iti-ab','fim-ab','czs-ac','dkc-aa','bmc-aa','big-ac','qok-ac','ojw-ab','apa-ac','pim-ab','hmg-aa','hmg-ab','eyc-aa','eyc-ab','cxk-aa','cxk-ab','dwa-ab','umi-al','tqa-ai','tqa-al','fdc-aa','kfk-aa','ndy-aa','bmw-ab','rye-bl','oec-ab','vmw-am','iru-ai','ngq-ac','vmw-ai','vmw-av','qay-aa','mmg-ao')) {
+          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax','ffk-bm','ffk-bf','ffk-bc','ffk-as','ojw-af','ojw-ac','jsi-aa','jsi-ab','iti-aa','iti-ab','fim-ab','czs-ac','dkc-aa','bmc-aa','big-ac','qok-ac','ojw-ab','apa-ac','pim-ab','hmg-aa','hmg-ab','eyc-aa','eyc-ab','cxk-aa','cxk-ab','dwa-ab','umi-al','tqa-ai','tqa-al','fdc-aa','kfk-aa','ndy-aa','bmw-ab','rye-bl','oec-ab','vmw-am','iru-ai','ngq-ac','vmw-ai','vmw-av','qay-aa','mmg-ao','oba-ac','skw-am','skw-ar','skw-af','skw-as','skw-au','kjq-aj','kjq-ar','iie-ac','lmm-ab','efq-ac','tyc-ap')) {
             $faces=@(Get-ChildItem 'docs/art' -Filter "$id*cover.webp" -File)
             if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
             Copy-Item -LiteralPath $faces.FullName -Destination "$stage/docs/art"
