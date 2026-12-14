@@ -16,8 +16,9 @@ try {
   }
   python "$root/tools/verify_consolidated.py"
   CheckExit 'Production data verification failed'
-  python "$root/tools/apply_translation_deltas.py" --verify-only
+  python "$root/tools/apply_translation_deltas.py" --output "$stage/validated-offline-corpus.zip"
   CheckExit 'Canonical translation verification failed'
+  Remove-Item "$stage/validated-offline-corpus.zip" -Force
   python "$root/tools/test_stage_english_candidate.py"
   CheckExit 'English staging tests failed'
   python "$root/tools/test_english_overlay.py"
