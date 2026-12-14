@@ -41,8 +41,17 @@ if os.environ.get('HELLENIKA_PRODUCTION')=='1':
 print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
 # Reading-first WPF layout and shared Opsis resources.
 app=(base/'App.xaml').read_text(encoding='utf-8')
-ET.fromstring(app); ET.parse(base/'Resources/OpsisUI.xaml'); ET.parse(base/'Resources/OpsisControls.xaml')
-for fragment in ['Resources/OpsisUI.xaml','OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
+ET.fromstring(app); ET.parse(base/'Resources/OpsisControls.xaml')
+# The shared resources now resolve from the immutable public WPF assembly, not legacy copied XAML.
+import hashlib, json
+manifest = json.loads((base / 'libs/Opsis.UI.Wpf.manifest.json').read_text(encoding='utf-8-sig'))
+assert manifest['source'] == '86e34e326175d818b8e9de756c2bc2a84fe741b6'
+assert manifest['assemblyName'] == 'Opsis.UI.Wpf' and manifest['assemblyVersion'] == '0.6.1.0'
+assert manifest['targetFramework'] == 'net11.0-windows'
+assert manifest['sha256'] == '7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab'
+assert hashlib.sha256((base / 'libs/Opsis.UI.Wpf.dll').read_bytes()).hexdigest() == manifest['sha256']
+# Existing native UI smoke resolves the pack URIs and StaticResource keys in the actual assembly.
+for fragment in ['/Opsis.UI.Wpf;component/Themes/opsis-ui6-light.xaml','/Opsis.UI.Wpf;component/Themes/Controls.xaml','Resources/OpsisControls.xaml','OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:
     assert fragment in app,fragment
 for fragment in ['NavigationPanel','LibraryPanel','ReaderPanel','TocPanel','SyncScroll','OpsisCardStyle']:
     assert fragment in main,fragment
