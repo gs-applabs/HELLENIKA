@@ -1,0 +1,7 @@
+# HELLENIKA — EDITORIAL EP09/10
+
+Baseline EP08 65b4437: 55 works, 318 comparisons, 98 proposed revisions, 77 selected for integration, 21 deferred and 55 synopses. EP08 push CI: Windows 49295616192, installer 49295616099, library audit 49295616403, source snapshot 49295616503 success; offline 49295615971 and P0 49295616228 cancelled. Main reconciled through 54469bd399312b2496b55cf58f6ad83547029e64 including BIL01.
+
+P854 post-EP08 audit at 65b4437: 1,489/4,067 global synopses; 809/1,963 translated works. CSV shows both selected works EL-complete and missing synopses. Excluded four previously summarized works (cto-ac, cto-ae, qmm-cu, kjq-aa). EP09: Aristoxenus hhg-aa (7 sections, P756), Dorotheus oho-ab (7 sections, P786). Fourteen actual source comparisons, 5 targeted Greek corrections, two original two-paragraph synopses. Checked ref/label/stored fingerprints, indexed delta identities, and thirteen existing correction files for conflicts. No changes to source, translation index, English or graphics. All remain AI-reviewed drafts, not human or per-work A5 rendering certification.
+
+Cumulative EP01–EP09: 57 works, 332 comparisons, 103 proposed, 82 selected for integration, 21 deferred, 57 synopses. At constant P854 denominator, EP09-only projection 811/1,963 (41.31%) translated works with synopsis and 1,491/4,067 (36.66%) overall; these are projections, not a fresh audit and do not account for concurrent translations and summaries. Current CI pending. Full closure not achieved.
