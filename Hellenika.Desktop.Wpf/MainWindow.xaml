@@ -111,7 +111,7 @@
       <Border Width="38" Height="46" Margin="0,0,10,0"><Image Source="{Binding SelectedPortrait}" Stretch="Uniform"/></Border>
       <Button DockPanel.Dock="Right" Content="Άνοιγμα βιβλίου" Style="{StaticResource MainActionButtonStyle}" Click="ExpandReader_OnClick" IsEnabled="{Binding CanExport}" Margin="10,0,0,0" VerticalAlignment="Center" ToolTip="Άνοιγμα στο αναγνωστήριο (Enter ή διπλό κλικ)"/>
       <StackPanel VerticalAlignment="Center">
-       <TextBlock Text="{Binding SelectedTitle}" FontSize="17" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource ForegroundBrush}"/>
+       <TextBlock Text="{Binding SelectedTitle}" ToolTip="{Binding SelectedTitle}" FontSize="17" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource ForegroundBrush}"/>
        <TextBlock Foreground="{DynamicResource MutedBrush}" FontSize="12" TextTrimming="CharacterEllipsis"><Run Text="{Binding SelectedAuthor,Mode=OneWay}"/><Run Text="   ·   "/><Run Text="{Binding SectionCaption,Mode=OneWay}"/></TextBlock>
       </StackPanel>
      </DockPanel>
@@ -140,15 +140,16 @@
      <ListBox.ItemsPanel><ItemsPanelTemplate><WrapPanel Orientation="Horizontal"/></ItemsPanelTemplate></ListBox.ItemsPanel>
      <ListBox.ItemTemplate>
       <DataTemplate>
-       <Border Width="158" Height="272" Style="{StaticResource OpsisCardStyle}" Padding="0" Background="{DynamicResource PanelBrush}" Margin="3" ToolTip="{Binding Title}">
+       <Border Width="158" Height="288" Style="{StaticResource OpsisCardStyle}" Padding="0" Background="{DynamicResource PanelBrush}" Margin="3" CornerRadius="10" ToolTip="{Binding Title}">
         <Grid>
          <Grid.RowDefinitions><RowDefinition Height="218"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+         <Border Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1" CornerRadius="9,9,0,0">
          <Viewbox Width="146" Height="207" HorizontalAlignment="Center" VerticalAlignment="Center">
           <views:BookCoverView Width="176" Height="249" ClipToBounds="False"/>
-         </Viewbox>
+         </Viewbox></Border>
          <StackPanel Grid.Row="1" Margin="8,0,8,3" VerticalAlignment="Center">
-          <TextBlock Text="{Binding Title}" FontFamily="Georgia" Foreground="{DynamicResource ForegroundBrush}" FontWeight="SemiBold" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="32" FontSize="11.5"/>
-          <TextBlock Text="{Binding CoverageText}" Foreground="{DynamicResource AccentBrush}" FontSize="10" TextTrimming="CharacterEllipsis"/>
+          <TextBlock Text="{Binding Title}" FontFamily="Georgia" Foreground="{DynamicResource ForegroundBrush}" FontWeight="SemiBold" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="38" FontSize="13"/>
+          <TextBlock Text="{Binding CoverageText}" Foreground="{DynamicResource AccentBrush}" FontSize="11.5" Margin="0,4,0,0" ToolTip="{Binding CoverageText}" TextTrimming="CharacterEllipsis"/>
          </StackPanel>
         </Grid>
        </Border>
