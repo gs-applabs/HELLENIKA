@@ -37,6 +37,31 @@ def coverage(edition):
     require(all(any(b.get("text", "").strip() for b in rows) for rows in el.values()), "Empty Greek block")
     return len(el), len(en)
 
+def apply_editorial_corrections(editions, bindings, documents, corpus_hash):
+    """Apply only exact, indexed draft replacements; validate the entire batch before mutation."""
+    pending = {}
+    for doc in documents:
+        require(doc["format"] == "HELLENIKA editorial correction overlay v1" and
+                doc["status"] == "AI_REVIEWED_DRAFT" and doc["base_corpus_sha256"] == corpus_hash,
+                "Invalid editorial correction base or format")
+        for entry in doc["entries"]:
+            key = (entry["work_id"], entry["ref"])
+            require(key in bindings and key not in pending, "Unknown or overlapping editorial target: " + str(key))
+            name, label, fingerprint, delta_pass, blob = bindings[key]
+            require((label, fingerprint, delta_pass, blob) ==
+                    (entry["label"], entry["source_grc_sha256"], entry["delta_pass"], entry["delta_git_blob"]),
+                    "Editorial source or delta mismatch: " + str(key))
+            rows = editions[name]["directGreek"]["sections"][key[1]]
+            require(len(rows) == 1 and rows[0]["text"] == entry["original_el"] and
+                    rows[0].get("requires_philological_review") is True and
+                    isinstance(entry["revised_el"], str) and entry["revised_el"].strip() and
+                    entry["revised_el"] != entry["original_el"], "Invalid editorial text: " + str(key))
+            pending[key] = (name, entry["revised_el"])
+    for key, (name, text) in pending.items():
+        editions[name]["directGreek"]["sections"][key[1]][0]["text"] = text
+    return len(pending)
+
+
 def stage(corpus, output, index, verify_only=False):
     require(verify_only or output is not None, "Separate output required")
     require(output is None or (output.resolve() != corpus.resolve() and not output.exists()), "Refusing to overwrite")
@@ -45,6 +70,7 @@ def stage(corpus, output, index, verify_only=False):
     require(digest(ROOT / "data/translation-master.zip") == index["base_master_sha256"], "Wrong binary translation MASTER base")
     changes = {}
     seen = set()
+    bindings = {}
     added = 0
     with zipfile.ZipFile(corpus) as z:
         names = z.namelist()
@@ -85,6 +111,7 @@ def stage(corpus, output, index, verify_only=False):
                 require(sha(s["grc"].encode("utf-8")) == e["source_grc_sha256"], "Source hash mismatch: " + str(key))
                 require(e["modern_greek"].strip() and e["requires_philological_review"] is True, "Invalid translation: " + str(key))
                 greek[ref] = [{"start":1,"end":1,"text":e["modern_greek"],"status":"TRANSLATED_DRAFT_UNREVIEWED","requires_philological_review":True}]
+                bindings[key] = (name, s["label"], e["source_grc_sha256"], d["pass"], item["git_blob"])
                 added += 1
             require(len(greek) == before + item["new_el"], "Unexpected coverage change")
             el, en = coverage(ed)
@@ -93,6 +120,8 @@ def stage(corpus, output, index, verify_only=False):
             w["fullTranslation"]["el"] = el == w["translationCoverage"]["el"]["total"]
             w["directGreekSections"] = el
             last_pass = d["pass"]
+        corrected = apply_editorial_corrections(editions, bindings,
+            [load(p) for p in sorted((ROOT / "data/editorial-corrections").glob("*.json"))], index["base_corpus_sha256"])
         require(added == sum(x["new_el"] for x in index["deltas"]), "Total delta count mismatch")
         totals = {l:sum(w["translationCoverage"][l]["translated"] for w in works.values()) for l in ("el","en")}
         ar = sum(w["translationCoverage"]["el"]["translated"] for w in works.values() if w["author"] == "hgw")
@@ -115,7 +144,7 @@ def stage(corpus, output, index, verify_only=False):
                     for name in names:
                         require(out.read(name) == (changes[name] if name in changes else z.read(name)), "Staged content mismatch: " + name)
                 staged.replace(output)
-    return {"pass":last_pass,"new_el":added,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
+    return {"pass":last_pass,"new_el":added,"editorial_corrections":corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)

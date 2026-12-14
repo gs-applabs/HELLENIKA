@@ -16,6 +16,7 @@ internal sealed class TranslationDeltaOverlay
     private readonly Dictionary<string, Dictionary<string, string>> _texts = new(StringComparer.Ordinal);
     public int Pass { get; private set; }
     public int Count { get; private set; }
+    public int CorrectedCount { get; private set; }
     public int CountFor(string work) => _texts.TryGetValue(work, out var rows) ? rows.Count : 0;
 
     private static void Require(bool ok, string error)
@@ -65,6 +66,7 @@ internal sealed class TranslationDeltaOverlay
         var source = new Dictionary<string, (string Label, string Text)>(StringComparer.Ordinal);
         var existing = new HashSet<string>(StringComparer.Ordinal);
         var validated = new Dictionary<(string Work,string Ref), string>();
+        var bindings = new Dictionary<(string Work,string Ref), (string Label, string Hash, int Pass, string Blob)>();
         string loadedWork = "";
         foreach (var item in index.GetProperty("deltas").EnumerateArray())
         {
@@ -128,6 +130,7 @@ internal sealed class TranslationDeltaOverlay
                 }
                 texts.Add(reference,translation);
                 validated.Add((wid,reference),fingerprint);
+                bindings.Add((wid,reference),(original.Label,fingerprint,pass,S(item,"git_blob")));
                 result.Count++;
             }
             last = pass;
@@ -143,8 +146,39 @@ internal sealed class TranslationDeltaOverlay
             && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"en","translated")) == N(expected,"aristotle_en")
             && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"el","total")) == N(expected,"aristotle_total"),
             "catalogue effective totals mismatch");
+        result.ApplyEditorialCorrections(S(index,"base_corpus_sha256"),bindings);
         result.Pass = last;
         return result;
+    }
+
+    private void ApplyEditorialCorrections(string corpusHash,
+        Dictionary<(string Work,string Ref), (string Label,string Hash,int Pass,string Blob)> bindings)
+    {
+        const string prefix = Prefix + "Corrections.";
+        var pending = new Dictionary<(string Work,string Ref),string>();
+        foreach (var name in typeof(TranslationDeltaOverlay).Assembly.GetManifestResourceNames()
+            .Where(n => n.StartsWith(prefix,StringComparison.Ordinal) && n.EndsWith(".json",StringComparison.Ordinal))
+            .OrderBy(n => n,StringComparer.Ordinal))
+        {
+            using var doc = JsonDocument.Parse(Resource(name.Substring(Prefix.Length)));
+            var root = doc.RootElement;
+            Require(S(root,"format") == "HELLENIKA editorial correction overlay v1"
+                && S(root,"status") == "AI_REVIEWED_DRAFT" && S(root,"base_corpus_sha256") == corpusHash,
+                "invalid editorial correction base or format");
+            foreach (var entry in root.GetProperty("entries").EnumerateArray())
+            {
+                var key = (Work:S(entry,"work_id"), Ref:S(entry,"ref"));
+                Require(bindings.TryGetValue(key,out var anchor), "editorial target is not an indexed draft");
+                Require(anchor.Label == S(entry,"label") && anchor.Hash == S(entry,"source_grc_sha256")
+                    && anchor.Pass == N(entry,"delta_pass") && anchor.Blob == S(entry,"delta_git_blob"),
+                    "editorial source or delta mismatch: " + key);
+                string original = S(entry,"original_el"), revised = S(entry,"revised_el");
+                Require(_texts[key.Work][key.Ref] == original && !string.IsNullOrWhiteSpace(revised)
+                    && revised != original && pending.TryAdd(key,revised), "invalid or overlapping editorial correction: " + key);
+            }
+        }
+        foreach (var pair in pending) _texts[pair.Key.Work][pair.Key.Ref] = pair.Value;
+        CorrectedCount = pending.Count;
     }
 
     public void AddTo(string work, Dictionary<string,string> translations, HashSet<string> drafts)
