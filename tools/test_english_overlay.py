@@ -1,0 +1,79 @@
+import copy
+import hashlib
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+from english_overlay import active_rows, git_blob, merge_views
+
+
+class EnglishOverlayTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.base = self.root / "base.zip"
+        self.catalog = {"works":[{"id":"w","bundle":"b","translationCoverage":{"en":{"total":1,"translated":0}}}]}
+        self.ed = {"sections":[{"ref":"1","label":"L","grc":"λόγος"}],"views":{"en":[{"ref":"1","en":"","legacy":"keep"}]},"directGreek":{"sections":{"1":[{"text":"λόγος"}]}}}
+        with zipfile.ZipFile(self.base,"w") as z:
+            z.writestr("editions/b.json",json.dumps(self.ed))
+        self.pack = {"format":"HELLENIKA English integration candidate v1","status":"AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED","base_corpus_sha256":"base","pass":"test","expected_new_en":1,"works":[{"work_id":"w","bundle":"b","expected_total":1,"expected_base_en":0,"entries":[{"ref":"1","label":"L","source_grc_sha256":hashlib.sha256("λόγος".encode()).hexdigest(),"source_language":"grc","english":"word","editorial_note":"note","requires_philological_review":True,"publication_ready":False}]}]}
+        self.index = {"format":"HELLENIKA active English overlay index v1","status":"ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING","base_corpus_sha256":"base","expected_new_en":1,"packages":[{"file":"p.json","git_blob":"","new_en":1}]}
+
+    def write(self):
+        raw = json.dumps(self.pack).encode()
+        (self.root/"p.json").write_bytes(raw)
+        self.index["packages"][0]["git_blob"] = git_blob(raw)
+        (self.root/"index.json").write_text(json.dumps(self.index))
+
+    def load(self):
+        with zipfile.ZipFile(self.base) as z:
+            return active_rows(z,self.catalog,"base",self.root/"index.json",self.root)
+
+    def test_merge_and_draft(self):
+        self.write()
+        rows = self.load()
+        ed = copy.deepcopy(self.ed)
+        merge_views(ed, rows["w"])
+        self.assertEqual(ed["sections"],self.ed["sections"])
+        self.assertEqual(ed["directGreek"],self.ed["directGreek"])
+        self.assertEqual(ed["views"]["en"][0]["legacy"],"keep")
+        self.assertEqual(ed["views"]["en"][0]["en"],"word")
+        self.assertTrue(ed["views"]["en"][0]["requires_philological_review"])
+        with self.assertRaises(ValueError):
+            merge_views(ed,rows["w"])
+
+    def test_bad_blob(self):
+        self.write()
+        (self.root/"p.json").write_bytes(b"tampered")
+        with self.assertRaises(ValueError):
+            self.load()
+
+    def test_wrong_source(self):
+        self.pack["works"][0]["entries"][0]["source_grc_sha256"]="bad"
+        self.write()
+        with self.assertRaises(ValueError):
+            self.load()
+
+    def test_duplicate(self):
+        self.pack["works"].append(copy.deepcopy(self.pack["works"][0]))
+        self.write()
+        with self.assertRaises(ValueError):
+            self.load()
+
+    def test_bad_count(self):
+        self.index["expected_new_en"]=2
+        self.write()
+        with self.assertRaises(ValueError):
+            self.load()
+
+    def test_publication_not_certified(self):
+        self.pack["works"][0]["entries"][0]["publication_ready"]=True
+        self.write()
+        with self.assertRaises(ValueError):
+            self.load()
+
+
+if __name__ == "__main__":
+    unittest.main()

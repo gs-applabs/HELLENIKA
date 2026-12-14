@@ -13,6 +13,7 @@ public sealed class LibraryRepository : IDisposable
     private readonly TranslationDeltaOverlay _translationDeltas;
     public int TranslationPass => _translationDeltas.Pass;
     public int IntegratedTranslationCount => _translationDeltas.Count;
+    public int IntegratedEnglishCount => _translationDeltas.EnglishCount;
     private readonly Dictionary<string, BitmapImage?> _artCache = new(StringComparer.OrdinalIgnoreCase);
     private readonly LinkedList<string> _artLru = new();
     private const int MaxCachedArt = 40;
@@ -61,7 +62,7 @@ public sealed class LibraryRepository : IDisposable
                 AuthorName = authors.GetValueOrDefault(aid, aid), Genre = GetString(work, "genre") ?? "",
                 Bundle = GetString(work, "bundle") ?? "", EnglishTitle = GetString(work,"en"), RelatedWorkId = GetString(work,"relatedWork"),
                 GreekTranslated = translated, GreekTotal = total,
-                EnglishTranslated = GetNestedInt(work, "translationCoverage", "en", "translated"),
+                EnglishTranslated = GetNestedInt(work, "translationCoverage", "en", "translated") + _translationDeltas.EnglishCountFor(GetString(work,"id") ?? ""),
                 EnglishTotal = GetNestedInt(work, "translationCoverage", "en", "total")
             });
         }
@@ -190,6 +191,7 @@ public sealed class LibraryRepository : IDisposable
         using var doc=ReadJson("editions/"+work.Bundle+".json");var root=doc.RootElement;
         var greek=new Dictionary<string,string>();var english=new Dictionary<string,string>();
         var englishSources=new Dictionary<string,string>();
+        var englishNotes=new Dictionary<string,string>();
         var greekDrafts=new HashSet<string>();var englishDrafts=new HashSet<string>();
         if(root.TryGetProperty("directGreek",out var direct) && direct.TryGetProperty("sections",out var elSections))
         {
@@ -209,6 +211,7 @@ public sealed class LibraryRepository : IDisposable
             }
         }
         _translationDeltas.AddTo(work.Id,greek,greekDrafts);
+        _translationDeltas.AddEnglishTo(work.Id,english,englishSources,englishDrafts,englishNotes);
         var sections=new List<ReadingSection>();
         foreach(var sec in root.GetProperty("sections").EnumerateArray())
         {
@@ -219,7 +222,7 @@ public sealed class LibraryRepository : IDisposable
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=NoteText(sec),
+                Explanation=string.Join("\n\n",new[]{NoteText(sec),englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
                 ModernDraft=greekDrafts.Contains(reference),
                 EnglishDraft=englishDrafts.Contains(reference)
             });

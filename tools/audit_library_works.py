@@ -4,6 +4,7 @@ import argparse, csv, hashlib, json, re, zipfile
 from collections import Counter
 from pathlib import Path
 from apply_translation_deltas import ROOT, BASE_NAME, stage
+from english_overlay import active_rows
 
 def draft(row):
     return "DRAFT" in str(row.get("status", "")).upper() or row.get("requires_philological_review") is True
@@ -56,6 +57,7 @@ def main():
     with zipfile.ZipFile(corpus) as z:
         names=set(z.namelist())
         catalog=json.loads(z.read("catalog.json"))
+        english_overlays=active_rows(z, catalog, idx["base_corpus_sha256"])
         covers=json.loads(z.read("cover-designs.json"))
         seal=covers.get("seal",{}).get("file","delphic-epsilon-series.jpg")
         def art(file):
@@ -97,6 +99,8 @@ def main():
             source=[s for s in sections if str(s.get("grc","")).strip()]
             greek=ed.get("directGreek",{}).get("sections",{})
             en={str(s.get("ref","")):s for s in ed.get("views",{}).get("en",[])}
+            new_english=english_overlays.get(wid,{})
+            en.update(new_english)
             added=delta.get(wid,set())
             elc=enc=eld=end=0
             for s in source:
@@ -120,7 +124,7 @@ def main():
                     enc+=1; end+=int(draft(e))
             total=len(source)
             expected=w["translationCoverage"]
-            if (total,elc,enc)!=(expected["el"]["total"],expected["el"]["translated"]+len(added),expected["en"]["translated"]) or total!=expected["en"]["total"]:
+            if (total,elc,enc)!=(expected["el"]["total"],expected["el"]["translated"]+len(added),expected["en"]["translated"]+len(new_english)) or total!=expected["en"]["total"]:
                 raise ValueError("Coverage differs from runtime catalogue: "+wid)
             portrait=covers.get("portraits",{}).get(aid,{}).get("file")
             kind="SPECIFIC" if wid in covers.get("specific",{}) else "THEMATIC" if wid in covers.get("themes",{}) else "GENRE" if genre in covers.get("genres",{}) else "SERIES_FALLBACK"
@@ -150,7 +154,7 @@ def main():
         asset_files=[n for n in names if n.startswith("art/") and not n.endswith("/")]
     assert len(rows)==len({r["work_id"] for r in rows})==4067
     assert sum(r["el_covered"] for r in rows)==idx["effective_counts"]["el"]
-    assert sum(r["en_covered"] for r in rows)==idx["effective_counts"]["en"]
+    assert sum(r["en_covered"] for r in rows)==proof["effective_counts"]["en"]
     rows.sort(key=lambda r:(r["author"].casefold(),r["title"].casefold(),r["work_id"]))
     args.output.mkdir(parents=True,exist_ok=False)
     with (args.output/"works.csv").open("w",encoding="utf-8-sig",newline="") as f:
@@ -164,7 +168,7 @@ def main():
         return out
     ar=[r for r in rows if r["author_id"]=="hgw"]
     assert sum(r["el_covered"] for r in ar)==idx["effective_counts"]["aristotle_el"]
-    assert sum(r["en_covered"] for r in ar)==idx["effective_counts"]["aristotle_en"]
+    assert sum(r["en_covered"] for r in ar)==idx["effective_counts"]["aristotle_en"]+sum(len(v) for k,v in english_overlays.items() if k.startswith("hgw-"))
     summary={"pass":proof["pass"],"status":"VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION","base_corpus_sha256":idx["base_corpus_sha256"],"index_sha256":hashlib.sha256(idxpath.read_bytes()).hexdigest(),"library":aggregate(rows),"aristotle":aggregate(ar),"distinct_asset_files":len(asset_files),"scope":"Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation."}
     write_json(args.output/"summary.json",summary)
     write_json(args.output/"aristotle.json",ar)

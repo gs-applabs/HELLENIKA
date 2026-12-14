@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import tempfile
 import zipfile
+from english_overlay import active_rows, merge_views
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_NAME = "Hellenika.Desktop.Wpf/Data/hellenika-content.zip"
@@ -126,9 +127,25 @@ def stage(corpus, output, index, verify_only=False):
         totals = {l:sum(w["translationCoverage"][l]["translated"] for w in works.values()) for l in ("el","en")}
         ar = sum(w["translationCoverage"]["el"]["translated"] for w in works.values() if w["author"] == "hgw")
         require(totals == {"el":index["effective_counts"]["el"],"en":index["effective_counts"]["en"]} and ar == index["effective_counts"]["aristotle_el"], "Effective count mismatch")
+        english = active_rows(z, catalog, index["base_corpus_sha256"])
+        new_en = sum(map(len, english.values()))
+        for wid, rows in english.items():
+            w = works[wid]
+            name = "editions/" + w["bundle"] + ".json"
+            if name not in editions:
+                editions[name] = json.loads(z.read(name))
+            merge_views(editions[name], rows)
+            w["translationCoverage"]["en"]["translated"] += len(rows)
+            w["fullTranslation"]["en"] = w["translationCoverage"]["en"]["translated"] == w["translationCoverage"]["en"]["total"]
+            require(coverage(editions[name])[1] == w["translationCoverage"]["en"]["translated"], "English materialization count mismatch")
+        totals["en"] += new_en
+        english_editions = {"editions/" + works[wid]["bundle"] + ".json": rows for wid, rows in english.items()}
         for name, ed in editions.items():
             original = json.loads(z.read(name))
-            require(ed["sections"] == original["sections"] and ed.get("views") == original.get("views"), "Original or views changed")
+            expected_views = copy.deepcopy(original)
+            if name in english_editions:
+                merge_views(expected_views, english_editions[name])
+            require(ed["sections"] == original["sections"] and ed.get("views") == expected_views.get("views"), "Original or unrelated views changed")
             require(all(ed["directGreek"]["sections"][k] == v for k,v in original.get("directGreek", {}).get("sections", {}).items()), "Existing Greek changed")
             changes[name] = encode(ed)
         changes["catalog.json"] = encode(catalog)
@@ -144,7 +161,7 @@ def stage(corpus, output, index, verify_only=False):
                     for name in names:
                         require(out.read(name) == (changes[name] if name in changes else z.read(name)), "Staged content mismatch: " + name)
                 staged.replace(output)
-    return {"pass":last_pass,"new_el":added,"editorial_corrections":corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
+    return {"pass":last_pass,"new_el":added,"new_en":new_en,"editorial_corrections":corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)

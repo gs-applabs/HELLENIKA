@@ -14,6 +14,9 @@ internal sealed class TranslationDeltaOverlay
 {
     private const string Prefix = "Hellenika.Translations.";
     private readonly Dictionary<string, Dictionary<string, string>> _texts = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, Dictionary<string, (string Text,string Source,string Note)>> _english = new(StringComparer.Ordinal);
+    public int EnglishCount => _english.Values.Sum(rows => rows.Count);
+    public int EnglishCountFor(string work) => _english.TryGetValue(work, out var rows) ? rows.Count : 0;
     public int Pass { get; private set; }
     public int Count { get; private set; }
     public int CorrectedCount { get; private set; }
@@ -147,6 +150,7 @@ internal sealed class TranslationDeltaOverlay
             && works.Values.Where(w => S(w,"author") == "hgw").Sum(w => Coverage(w,"el","total")) == N(expected,"aristotle_total"),
             "catalogue effective totals mismatch");
         result.ApplyEditorialCorrections(S(index,"base_corpus_sha256"),bindings);
+        result.LoadEnglish(archive,works,S(index,"base_corpus_sha256"));
         result.Pass = last;
         return result;
     }
@@ -179,6 +183,90 @@ internal sealed class TranslationDeltaOverlay
         }
         foreach (var pair in pending) _texts[pair.Key.Work][pair.Key.Ref] = pair.Value;
         CorrectedCount = pending.Count;
+    }
+
+    private void LoadEnglish(ZipArchive archive, Dictionary<string,JsonElement> works, string baseHash)
+    {
+        using var doc = JsonDocument.Parse(Resource("English.index.json"));
+        var index = doc.RootElement;
+        Require(S(index,"format") == "HELLENIKA active English overlay index v1"
+            && S(index,"status") == "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"
+            && S(index,"base_corpus_sha256") == baseHash, "invalid English overlay index");
+        foreach (var item in index.GetProperty("packages").EnumerateArray())
+        {
+            string file = S(item,"file");
+            Require(Path.GetFileName(file) == file && file.EndsWith(".json",StringComparison.Ordinal), "invalid English package name");
+            byte[] raw = Resource("English.Packages." + file);
+            Require(GitBlob(raw) == S(item,"git_blob"), "English package blob mismatch");
+            using var packDoc = JsonDocument.Parse(raw);
+            var pack = packDoc.RootElement;
+            Require(S(pack,"format") == "HELLENIKA English integration candidate v1"
+                && S(pack,"status") == "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED"
+                && S(pack,"base_corpus_sha256") == baseHash, "invalid English package base/status");
+            int count = 0;
+            foreach (var candidate in pack.GetProperty("works").EnumerateArray())
+            {
+                string wid = S(candidate,"work_id");
+                Require(works.ContainsKey(wid) && !_english.ContainsKey(wid), "unknown or overlapping English work: " + wid);
+                var work = works[wid];
+                Require(S(work,"bundle") == S(candidate,"bundle"), "English bundle mismatch");
+                var member = archive.GetEntry("editions/" + S(work,"bundle") + ".json") ?? throw new InvalidDataException("Missing English edition: " + wid);
+                using var stream = member.Open();
+                using var edition = JsonDocument.Parse(stream);
+                var root = edition.RootElement;
+                var source = root.GetProperty("sections").EnumerateArray().ToDictionary(s => S(s,"ref"),StringComparer.Ordinal);
+                int total = Coverage(work,"en","total");
+                Require(source.Count == total && total == N(candidate,"expected_total"), "English source count mismatch");
+                var existing = new HashSet<string>(StringComparer.Ordinal);
+                void Mark(JsonElement row)
+                {
+                    if (row.TryGetProperty("en",out var text) && text.ValueKind == JsonValueKind.String && !string.IsNullOrWhiteSpace(text.GetString()))
+                        existing.Add(S(row,"ref"));
+                }
+                foreach (var row in source.Values) Mark(row);
+                if (root.TryGetProperty("views",out var views) && views.TryGetProperty("en",out var en))
+                {
+                    var viewRefs = new HashSet<string>(StringComparer.Ordinal);
+                    foreach (var row in en.EnumerateArray())
+                    {
+                        string reference = S(row,"ref");
+                        Require(source.ContainsKey(reference) && viewRefs.Add(reference), "invalid base English view");
+                        Mark(row);
+                    }
+                }
+                Require(existing.Count == Coverage(work,"en","translated") && existing.Count == N(candidate,"expected_base_en"), "English base coverage mismatch");
+                var rows = new Dictionary<string,(string Text,string Source,string Note)>(StringComparer.Ordinal);
+                foreach (var entry in candidate.GetProperty("entries").EnumerateArray())
+                {
+                    string reference = S(entry,"ref");
+                    Require(source.ContainsKey(reference) && !existing.Contains(reference) && !rows.ContainsKey(reference), "existing or duplicate English ref");
+                    var original = source[reference];
+                    Require(S(original,"label") == S(entry,"label") && Sha(S(original,"grc")) == S(entry,"source_grc_sha256"), "English source mismatch: " + wid + ":" + reference);
+                    string translation = S(entry,"english");
+                    Require(!string.IsNullOrWhiteSpace(translation) && (S(entry,"source_language") is "grc" or "la")
+                        && entry.GetProperty("requires_philological_review").GetBoolean() && !entry.GetProperty("publication_ready").GetBoolean(), "invalid English draft");
+                    rows.Add(reference,(translation,"HELLENIKA direct source translation " + S(pack,"pass"),S(entry,"editorial_note")));
+                }
+                Require(rows.Count > 0 && rows.Count + existing.Count <= total, "English coverage overflow");
+                _english.Add(wid,rows);
+                count += rows.Count;
+            }
+            Require(count == N(item,"new_en") && count == N(pack,"expected_new_en"), "English package count mismatch");
+        }
+        Require(EnglishCount == N(index,"expected_new_en"), "English overlay total mismatch");
+    }
+
+    public void AddEnglishTo(string work, Dictionary<string,string> translations, Dictionary<string,string> sources, HashSet<string> drafts, Dictionary<string,string> notes)
+    {
+        if (!_english.TryGetValue(work,out var rows)) return;
+        foreach (var row in rows)
+        {
+            Require(!translations.TryGetValue(row.Key,out var old) || string.IsNullOrWhiteSpace(old),"existing English changed");
+            translations[row.Key] = row.Value.Text;
+            sources[row.Key] = row.Value.Source;
+            notes[row.Key] = row.Value.Note;
+            drafts.Add(row.Key);
+        }
     }
 
     public void AddTo(string work, Dictionary<string,string> translations, HashSet<string> drafts)

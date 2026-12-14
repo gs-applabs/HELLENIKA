@@ -83,6 +83,16 @@ public partial class App : Application
                 {
                     if(!OverlayResources.IsAvailable || repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)))
                         throw new InvalidDataException("Production corpus required; fixture rejected.");
+                    if(repository.IntegratedEnglishCount>0)
+                    {
+                        foreach(var id in new[]{"bdq-aa","bdq-ab"})
+                        {
+                            var work=repository.Works.Single(w=>w.Id==id);
+                            var book=repository.ReadBook(work);
+                            if(work.EnglishTranslated!=work.EnglishTotal || book.Sections.Any(s=>string.IsNullOrWhiteSpace(s.English)||!s.EnglishDraft||string.IsNullOrWhiteSpace(s.EnglishSource)))
+                                throw new InvalidDataException("English draft coverage/source flags failed: "+id);
+                        }
+                    }
                     var aristotle=repository.Works.First(w=>w.Id=="hgw-bg");
                     foreach(var sample in new[]{repository.Works[0],aristotle})
                     {
@@ -108,7 +118,7 @@ public partial class App : Application
                     }
                 }
                 File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-success.txt"),
-                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable};translationPass={repository.TranslationPass};integratedTranslations={repository.IntegratedTranslationCount};el={repository.Works.Sum(w=>w.GreekTranslated)};en={repository.Works.Sum(w=>w.EnglishTranslated)}");
+                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable};translationPass={repository.TranslationPass};integratedTranslations={repository.IntegratedTranslationCount};el={repository.Works.Sum(w=>w.GreekTranslated)};en={repository.Works.Sum(w=>w.EnglishTranslated)};integratedEnglish={repository.IntegratedEnglishCount}");
                 Shutdown(0);
             }
             catch(Exception ex)
