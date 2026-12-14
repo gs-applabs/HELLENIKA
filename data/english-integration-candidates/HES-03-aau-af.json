@@ -4,7 +4,7 @@
   "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
   "review_path": "data/english-edition-reviews/EN-HES-03-aau-af.json",
-  "expected_new_en": 8,
+  "expected_new_en": 9,
   "source_audit_path": "data/library-audit/P853/bd87830300de/short-extra-aau-af-source.json",
   "source_audit_blob": "22dc0c64e4ef62be3e2b235118accf91e3dfd1e9",
   "works": [
@@ -61,6 +61,16 @@
           "source_language": "grc",
           "english": "Anonymous, Michigan Papyrus inv. 1447: Ceyx, son of the star Phosphorus, married Alcyone, daughter of Aeolus. Both were arrogant; having fallen in love with each other, she […] called him Zeus, and he addressed her as Hera. Angered at this, Zeus transformed both into birds, as Hesiod says in the Catalogue of Women. [Editorial cross-reference: Julian and others, = fragment 15.]",
           "editorial_note": "ὑπερήφανοι in this context indicates presumptuous pride; Julian is a separate editorial cross-reference.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "7",
+          "label": "71A (n)",
+          "source_grc_sha256": "6089972c9a1a02a63733434246369b5a6299516f84bc62c3ad1253a603618d8d",
+          "source_language": "grc",
+          "english": "[P. Oxy. 2999, ed. Parsons.] […] Ke[y…] Hipp[…] Key[…] her […] Bout[…] they took wives, the Hyllid women [uncertain restoration]; from them were born […] · or such as she, Sch[…]. [The remaining traces are disconnected letters.]",
+          "editorial_note": "Extremely damaged papyrus: only the surviving words are rendered; Hyllid reading and partial names explicitly uncertain. No reconstructed narrative.",
           "requires_philological_review": true,
           "publication_ready": false
         },
