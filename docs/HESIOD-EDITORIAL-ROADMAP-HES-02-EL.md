@@ -58,3 +58,5 @@
 
 ## HES-08 — 15.12.2026 (first editorial batch)
 - HES-07 Windows 49406259956 and source snapshot 49406260016 succeeded; P0 49406260050 cancelled. Eleven full follow-up comparisons against P860, including all eight previously targeted references and three untouched Shield references; 22 exact phrase edits integrated with existing guards, preserving previous original blocks and paired boundaries. Shield 13/13 full comparison (AI review only). Existing works cumulative 48/82 (58.54%), 34 untouched and zero targeted-only remain. Translation coverage unchanged 118/123 EL+EN, 118/118 eligible; 7/7 two-paragraph synopses, 1/7 bespoke pairs, 0/7 individually certified. Catalogue full semantic review still pending. No new art or certification. New CI pending.
+
+- HES-08 second batch: five additional full EL/EN comparisons (Works and Days 448,678,737; Theogony 240,337), 13 guarded phrase edits. Cumulative 53/82 full source comparisons (64.63%); 29 untouched remain. HES-08 total 16 full comparisons and 35 integrated phrase edits; no duplicate translation coverage, no independent certification. New CI pending.
