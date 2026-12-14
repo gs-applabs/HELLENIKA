@@ -1,0 +1,76 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "BDQ01",
+  "work_id": "bdq-aa",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_SOURCE_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct translation from pinned Greek and Latin witnesses; not integrated in reader.",
+  "source_files": [
+    {
+      "path": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-aa-source.json",
+      "git_blob": "44f01189961eeb9d5aab3c9a3e4ba0ee3b95ced1"
+    },
+    {
+      "path": "data/translation-deltas/P318.json",
+      "git_blob": "9ea323aaa97df772a42444dc767a880e3048e477"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1275 001.1",
+      "source_grc_sha256": "2fe9e334459e89116599c3a54e644ec9765097a0216c4ad68dc8e1d081226a53",
+      "source_language": "grc",
+      "modern_greek_source_pass": 318,
+      "english": "[Theophrastus, On Signs 4:] That is why some good astronomers have arisen in certain places: for example, Matriketas at Methymna, observing from Lepetymnus, and Cleostratus at Tenedos, from Ida. At Athens, Phaeinus observed the phenomena relating to the solstices from Lycabettus. Meton learned from him and drew up the cycle of nineteen [years]. Phaeinus was a resident alien at Athens, whereas Meton was an Athenian.",
+      "editorial_note": "Το ἀπό δηλώνει σημείο παρατήρησης· συνεῖδε συνδέεται ρητώς με τον Φαεινό. Οι τροπαί είναι οι ηλιακές τροπές/ηλιοστάσια. Ο δεκαεννεαετής κύκλος αποδίδεται στον Μέτωνα, όχι στον Κλεόστρατο.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "2",
+      "label": "1275 001.2",
+      "source_grc_sha256": "19b0c34fba42de1701501bf3ef2a0b69ca125fc437a5ed2ab826870cfb9f1e58",
+      "source_language": "grc",
+      "modern_greek_source_pass": 318,
+      "english": "[Scylax 95:] Opposite these places lies the island of Tenedos, with a harbour; Cleostratus the astronomer came from there.",
+      "editorial_note": "Το κατὰ ταῦτα είναι τοπική αναφορά σε προηγούμενα συμφραζόμενα, τα οποία δεν σώζονται στην καταχώριση. Διατηρείται η αναφορά στο λιμάνι.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3",
+      "label": "1275 001.3",
+      "source_grc_sha256": "82d19c431571d1e56fa1a062f8a9f47ece19253bc9a0dd70f923e917214fe8cc",
+      "source_language": "grc",
+      "modern_greek_source_pass": 318,
+      "english": "[Life of Aratus V 2.5, p. 324, line 10, Maass:] For many others also wrote works entitled Phenomena [besides Aratus], including Cleostratus, Sminthes and Alexander of Aetolia, and so forth.",
+      "editorial_note": "Το [auber Arat] είναι εκδοτική σημείωση, πιθανό OCR του außer Arat, όχι αρχαίο ελληνικό κείμενο. Η υπάρχουσα απόδοση με αγκύλες διατηρείται· ανεξάρτητος έλεγχος της έντυπης έκδοσης εκκρεμεί.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "4",
+      "label": "1275 001.3a",
+      "source_grc_sha256": "7008afd19ef54fca5bc0b2a054bcd41945e88af8028c0ab1479ccf88ed05b930",
+      "source_language": "grc",
+      "modern_greek_source_pass": 318,
+      "english": "[Astronomical catalogue, ed. Maass (Wilamowitz, Philologische Untersuchungen XII, 121):] Cleostratus of Tenedos.",
+      "editorial_note": "Αποκαταστάθηκε στην απόδοση η πλήρης βιβλιογραφική ένδειξη της πηγής· δεν προστέθηκε βιογραφική πληροφορία.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "5",
+      "label": "1275 001.4",
+      "source_grc_sha256": "e9fb742f06abc357ded0823961115185a6c510418f43d7d7394871d185a9a598",
+      "source_language": "grc",
+      "modern_greek_source_pass": 318,
+      "english": "[Athenaeus VII 278A:] And Archestratus, the skilful deviser of dishes, in his Gastrology (for Lycophron says in On Comedy that it is so entitled, just as the Astronomy of Cleostratus of Tenedos is so entitled), and so forth.",
+      "editorial_note": "Το ὀψοδαίδαλος χαρακτηρίζει τη δεξιοτεχνία στα εδέσματα. Το κτλ. και η αποσπασματικότητα της παραπομπής διατηρούνται.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}

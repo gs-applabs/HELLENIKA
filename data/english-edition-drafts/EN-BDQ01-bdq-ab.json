@@ -1,0 +1,65 @@
+{
+  "format": "HELLENIKA English edition draft v1",
+  "pass": "BDQ01",
+  "work_id": "bdq-ab",
+  "language": "en",
+  "edition": "HELLENIKA new English translation",
+  "status": "ENGLISH_DRAFT_DIRECT_SOURCE_TRANSLATION_REQUIRES_SECOND_REVIEW",
+  "source_basis": "Direct translation from pinned Greek and Latin witnesses; not integrated in reader.",
+  "source_files": [
+    {
+      "path": "data/library-audit/P298/cd9b816b0acd/short-next-bdq-ab-source.json",
+      "git_blob": "805134d0e8a759498d8d2c0074201b95ebd10337"
+    },
+    {
+      "path": "data/translation-deltas/P339.json",
+      "git_blob": "694f69f65c188b883554c0c8bb67c9f8508bf90e"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "1",
+      "label": "1275 002.1",
+      "source_grc_sha256": "a2c65bc64aec945cc64292fe69eea1e1ac835cf1df342c9c0496cbd3b2f7fb34",
+      "source_language": "grc",
+      "modern_greek_source_pass": 339,
+      "english": "[Scholion on Euripides, Rhesus 528:] Parmeniscus says that the first degrees of Scorpio are called the 'first signs' because the ancients called them so, since Boötes begins to set together with them. Cleostratus of Tenedos, [an early astronomer, is said to have spoken] as follows: 'But when on the eighty-third day [Arctophylax continues to be visible, then the first signs] of Scorpio fall into the sea together with the dawning day.'",
+      "editorial_note": "Διατηρούνται τα δύο εκδοτικά συμπληρώματα σε αγκύλες. Ἀρκτοφύλαξ και Βοώτης: ονομασίες του ίδιου αστερισμού. Ἡ 83η ημέρα δεν ερμηνεύεται ως σύγχρονη ημερομηνία.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "2",
+      "label": "1275 002.2",
+      "source_grc_sha256": "9057797e88373bc4df56f84cd0f93245f97aa67bc2621d3fa7fb0f4234a0b4c6",
+      "source_language": "la",
+      "modern_greek_source_pass": 339,
+      "english": "[Pliny, Natural History II 31:] Then Cleostratus [is said to have recognised] the signs in it, and first those of Aries and Sagittarius.",
+      "editorial_note": "Λατινική μαρτυρία με ελλειπτική αντωνυμική αναφορά in eo· δεν προστίθεται ατεκμηρίωτο αντικείμενο. Το traditur δηλώνει επιφύλαξη.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "3",
+      "label": "1275 002.3",
+      "source_grc_sha256": "3ac4950921297c443e031758e4911dce4418a818dc6b0ab377708150e2cd5f28",
+      "source_language": "la",
+      "modern_greek_source_pass": 339,
+      "english": "[Hyginus, Astronomy II 13:] Cleostratus of Tenedos is said to have been the first to point out the Kids among the stars.",
+      "editorial_note": "Λατινική μαρτυρία: Haedi/Έριφοι είναι αστρική ονομασία, όχι κυριολεκτικά ζώα. Η απόδοση διατηρείται.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    },
+    {
+      "ref": "4",
+      "label": "1275 002.4",
+      "source_grc_sha256": "33841d94953b8afec569fdeb662c4b94e3068b09513173699113aab225b28d3a",
+      "source_language": "la",
+      "modern_greek_source_pass": 339,
+      "english": "[Censorinus 18.5:] It is generally believed that this eight-year cycle was instituted by Eudoxus of Cnidus; but Cleostratus of Tenedos is said to have devised it first, and later others devised it differently, bringing forward their own eight-year cycles by intercalating months in various ways, as did Harpalus, Nauteles, Menestratus and others.",
+      "editorial_note": "Λατινική μαρτυρία: intercalandis σημαίνει εμβόλιμη παρεμβολή μηνών. Η προτεραιότητα του Κλεοστράτου είναι παράδοση, όχι ανεξάρτητα εξακριβωμένο γεγονός.",
+      "requires_english_philological_review": true,
+      "publication_ready": false
+    }
+  ]
+}
