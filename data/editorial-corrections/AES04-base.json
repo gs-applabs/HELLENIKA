@@ -1,0 +1,209 @@
+{
+  "format": "HELLENIKA base editorial correction v1",
+  "status": "AI_REVIEWED_DRAFT",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_review": "data/editorial-reviews/AES04-prometheus-bilingual.json",
+  "entries": [
+    {
+      "work_id": "emo-ac",
+      "ref": "88",
+      "label": "Ενότητα 88",
+      "source_grc_sha256": "548723d8e49bf3a7d1f49635a42894452f786a0967fabcdd08df42cf435fe1a3",
+      "editorial_note": "Η επίκληση των στοιχείων και το ἀνήριθμον γέλασμα διατηρούνται. Η αγγλική απόδοση παραλείπει τους τελευταίους δύο στίχους· η σύνταξη του μυριετῆ συνεχίζεται στο ref 95. / The English omits the second imperative and the torment clause. Restore them with a bracketed indication of the continuation.",
+      "english": {
+        "origin": "section",
+        "original": "Prometheus\nO you bright sky of heaven, you swift-winged breezes, you river-waters, and\ninfinite laughter of the waves of ocean, O universal mother Earth , and you, all-seeing orb of the sun, to you I call! See what I, a god, endure from the gods.",
+        "revised": "Prometheus\nO you bright sky of heaven, you swift-winged breezes, you river-waters, and\ninfinite laughter of the waves of ocean, O universal mother Earth , and you, all-seeing orb of the sun, to you I call! See what I, a god, endure from the gods.\nLook upon the outrages that wear me down through the ten-thousand-year [span; the sentence continues in the next section]."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "101",
+      "label": "Ενότητα 101",
+      "source_grc_sha256": "71488309fbaa98998ee2d3ad25687413b0b6f71e6c99e092c83f6533e69aeef7",
+      "editorial_note": "Η αντίφαση της σιωπής και της ομιλίας, η προαίσθηση και η αναγκαιότητα αποδίδονται. Ο νάρθηξ είναι συγκεκριμένος φυτικός βλαστός, όχι οποιοδήποτε καλάμι. / The English fennel stalk correctly identifies the νάρθηξ; restore the specificity in Greek.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 14,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nΜα τι λέω; Ξέρω κιόλας από πριν καθαρά όλα όσα μέλλουν να γίνουν. Κανένα αναπάντεχο κακό δεν θα ’ρθει να με βρει. Πρέπει τη μοίρα που μου έλαχε να τη βαστάζω όσο πιο ήρεμα μπορώ, ξέροντας πως τη δύναμη της ανάγκης τίποτε δεν τη νικά. Κι όμως για την τύχη μου ούτε να σωπάσω μπορώ ούτε να μη σωπάσω. Γιατί έδωσα προνόμια στους θνητούς κι ο δύστυχος ζεύτηκα σ’ αυτές τις συμφορές. Μέσα σ’ ένα κούφιο καλάμι έπιασα και έκλεψα την πηγή της φωτιάς. Αυτή φάνηκε δασκάλα κάθε τέχνης για τους θνητούς και μεγάλο βοήθημα. Αυτά τα σφάλματα πληρώνω, καρφωμένος κάτω απ’ τον ανοιχτό ουρανό με δεσμά."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 14,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nΜα τι λέω; Ξέρω κιόλας από πριν καθαρά όλα όσα μέλλουν να γίνουν. Κανένα αναπάντεχο κακό δεν θα ’ρθει να με βρει. Πρέπει τη μοίρα που μου έλαχε να τη βαστάζω όσο πιο ήρεμα μπορώ, ξέροντας πως τη δύναμη της ανάγκης τίποτε δεν τη νικά. Κι όμως για την τύχη μου ούτε να σωπάσω μπορώ ούτε να μη σωπάσω. Γιατί έδωσα προνόμια στους θνητούς κι ο δύστυχος ζεύτηκα σ’ αυτές τις συμφορές. Μέσα σ’ έναν νάρθηκα (κούφιο βλαστό γιγάντιου μάραθου) έπιασα και έκλεψα την πηγή της φωτιάς. Αυτή φάνηκε δασκάλα κάθε τέχνης για τους θνητούς και μεγάλο βοήθημα. Αυτά τα σφάλματα πληρώνω, καρφωμένος κάτω απ’ τον ανοιχτό ουρανό με δεσμά."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "121",
+      "label": "Ενότητα 121",
+      "source_grc_sha256": "8cf25ab3973d741feb3ff55b860fc7b572e7e82289945b167f3693442dec65d3",
+      "editorial_note": "Το διὰ τὴν λίαν φιλότητα βροτῶν αναφέρεται στον ίδιο τον ομιλητή. Το ελληνικό «του» χρειάζεται πρώτο πρόσωπο. / The English preserves the first-person possessive and has a separate stage direction not present in the Greek verse.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 8,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nμισητός, σ’ όσους συχνάζουν στην αυλή του Δία, από την υπερβολική αγάπη του για τους θνητούς. Αχ, αχ, τι φτερούγισμα ακούω πάλι κοντά, σαν πουλιών; Ο αέρας σφυρίζει σιγανά σε κάθε ανάλαφρο χτύπο φτερού. Με φοβίζει το καθετί που πλησιάζει."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 8,
+            "text": "ΠΡΟΜΗΘΕΑΣ\n\nμισητός, σ’ όσους συχνάζουν στην αυλή του Δία, από την υπερβολική αγάπη μου για τους θνητούς. Αχ, αχ, τι φτερούγισμα ακούω πάλι κοντά, σαν πουλιών; Ο αέρας σφυρίζει σιγανά σε κάθε ανάλαφρο χτύπο φτερού. Με φοβίζει το καθετί που πλησιάζει."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "144",
+      "label": "Ενότητα 144",
+      "source_grc_sha256": "db3127cc57512568ab76435b8cf45d3dba98213b829d5ff7745652efd99a911a",
+      "editorial_note": "Οἰακονόμοι είναι μεταφορικά οι κυβερνήτες του πηδαλίου· Ὀλύμπου και νεοχμοῖς νόμοις χρειάζονται σαφέστερη αγγλική απόδοση. / Restore the image of helmsmen, Olympus, and the newly devised laws.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nI see, Prometheus;\nand over my eyes a mist of tears and fear spread as I saw your body withering ignominiously upon this rock in these bonds of adamant. For there are new rulers in heaven, and Zeus governs with\nlawless customs; that which was mighty before he now brings to nothing.",
+        "revised": "Chorus\nI see, Prometheus;\nand over my eyes a mist of tears and fear spread as I saw your body withering ignominiously upon this rock in these bonds of adamant. For new helmsmen rule Olympus, and Zeus exercises power unlawfully through newly devised laws; that which was mighty before he now brings to nothing."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "332",
+      "label": "Ενότητα 332",
+      "source_grc_sha256": "b6196fc4533e2795c6615b2ec0d1ea1fa5c08a8434a815111c59c7e7e595a536",
+      "editorial_note": "Το πάντως σημαίνει οπωσδήποτε, όχι «κάνε ό,τι θέλεις». Η αντίθεση έργῳ/λόγῳ πρέπει να διατηρείται. / Correct the English expansion of πάντως and restore deeds versus words.",
+      "english": {
+        "origin": "section",
+        "original": "Prometheus\nI envy you because you have escaped blame for having dared to share with me in my troubles.So now leave me alone and let it not concern you.\nDo what you want, you cannot persuade him; for he is not easy to persuade. Beware that you do not do yourself harm by the mission you take.\n\nOceanus\nIn truth, you are far better able to admonish others than yourself. It is by fact, not by hearsay, that I judge.\nSo do not hold back one who is eager to go. For I am confident, yes, confident, that Zeus will grant me this favor, to free you from your sufferings.",
+        "revised": "Prometheus\nI envy you because you have escaped blame for having dared to share with me in my troubles.So now leave me alone and let it not concern you.\nIn any event, you will not persuade him; for he is not easy to persuade. Beware that you do not do yourself harm by the mission you take.\n\nOceanus\nIn truth, you are far better able to admonish others than yourself. I judge by deeds, not by words.\nSo do not hold back one who is eager to go. For I am confident, yes, confident, that Zeus will grant me this favor, to free you from your sufferings."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "399",
+      "label": "Ενότητα 399",
+      "source_grc_sha256": "e3676dca82b6eb2157e0264006d7df13d08b7d676d751e1191e27d9797b395ed",
+      "editorial_note": "Το ὑπερήφανον αἰχμάν διατηρεί τη μεταφορά του δόρατος της εξουσίας. Η αγγλική απόδοση την αντικαθιστά με αφηρημένο χαρακτήρα. / Restore the spear metaphor; it describes Zeus's arrogance towards the older gods.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nI mourn your unfortunate fate, Prometheus.\nShedding from my eyes a coursing flood of tears I wet my tender cheeks with their moist streams. For Zeus, holding this unenviable power by self-appointed laws,\ndisplays towards the gods of old an overweening spirit.",
+        "revised": "Chorus\nI mourn your unfortunate fate, Prometheus.\nShedding from my eyes a coursing flood of tears I wet my tender cheeks with their moist streams. For Zeus, holding this unenviable power by self-appointed laws,\nshows his arrogant spear to the gods of old."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "407",
+      "label": "Ενότητα 407",
+      "source_grc_sha256": "478ca8f3d126532cf7f05d4f6bdead7810dd32b0f9ad1f9309e548f5bdae847c",
+      "editorial_note": "Το ξυνομαιμόνων είναι πληθυντικός συγγενών εξ αίματος· δεν τεκμηριώνει έναν μόνο αδελφό. Το ελληνικό το διατηρεί. / Correct the singular brother; the subject of στένουσι remains unspecified.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nNow the whole earth cries aloud in lamentation; . . . lament the greatness of the glory of your time-hallowed honor,\nthe honor that was yours and your brother’s; and all mortals who make their dwelling place in holy Asia share the anguish of your most lamentable suffering;",
+        "revised": "Chorus\nNow the whole earth cries aloud in lamentation; . . . lament the greatness of the glory of your time-hallowed honor,\nthe honor that was yours and your blood kin’s; and all mortals who make their dwelling place in holy Asia share the anguish of your most lamentable suffering;"
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "420",
+      "label": "Ενότητα 420",
+      "source_grc_sha256": "55406d21ed1bd997819538422d95a517a019f3c43eae8cfa5709b400a7ca5dd8",
+      "editorial_note": "Το ἄνθος είναι μεταφορικός χαρακτηρισμός επίλεκτου πολεμικού πλήθους. Το αγγλικό which έχει ασαφή αναφορά. / The plural relative refers to the warriors; clarify the grammar without changing the transmitted geography.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nAnd the warlike flower of Arabia, which hold the high-cragged citadel near the Caucasus, a hostile host that roars among the sharp-pointed spears.",
+        "revised": "Chorus\nAnd the warlike flower of Arabia, who hold the high-cragged citadel near the Caucasus, a hostile host that roars among the sharp-pointed spears."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "545",
+      "label": "Ενότητα 545",
+      "source_grc_sha256": "514827672ba8b56394e5c6e9fa830d8978dc8befa48f26be26e4c61e4d965d87",
+      "editorial_note": "Το ἄχαρις χάρις είναι παρήχηση/παράδοξο: η χάρη χωρίς ανταπόδοση. Η αγγλική ερώτηση εξασθενεί τη διατύπωση. / Restore the antithesis of favour and lack of gratitude.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nCome, my friend, how mutual was your reciprocity? Tell me, what kind of help is there in creatures of a day? What aid? Did you not see the helpless infirmity, no better than a dream, in which the blind\ngeneration of men is shackled? Never shall the counsels of mortal men transgress the ordering of Zeus.",
+        "revised": "Chorus\nCome, my friend, what thankless favour yours has proved! Tell me, what kind of help is there in creatures of a day? What aid? Did you not see the helpless infirmity, no better than a dream, in which the blind\ngeneration of men is shackled? Never shall the counsels of mortal men transgress the ordering of Zeus."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "552",
+      "label": "Ενότητα 552",
+      "source_grc_sha256": "28b8824b3f721410778ac58fd364d0c32f60edb690570af9343ecb18673ab5d6",
+      "editorial_note": "Η αντίθεση του παρόντος μέλους προς τον υμέναιο και η κοινή πατρική καταγωγή της Ησιόνης είναι σαφείς στο ελληνικό. / The wedding imagery is preserved, but ὁμοπάτριον explicitly means sharing the same father.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nI have learned this lesson from observing the luck, Prometheus, that has brought about your ruin. And the difference in the song stole into my thought\n—this song and that, which, about your bridal bed and bath, I raised to grace your marriage, when you wooed with gifts\nand won my sister Hesione to be your wedded wife.",
+        "revised": "Chorus\nI have learned this lesson from observing the luck, Prometheus, that has brought about your ruin. And the difference in the song stole into my thought\n—this song and that, which, about your bridal bed and bath, I raised to grace your marriage, when you wooed with gifts\nand won Hesione, my sister by the same father, to be your wedded wife."
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "561",
+      "label": "Ενότητα 561",
+      "source_grc_sha256": "48256f6fe0cf14eb670c0b66e832f629503eb640abdce601d2cb2a88f50cf756",
+      "editorial_note": "Το πεπλάνημαι σημαίνει έχω περιπλανηθεί, όχι αναγκαστικά έχω παραπλανηθεί. Η Ιώ ζητεί γεωγραφικό προσανατολισμό. / The English 'wandered' is accurate; revise the Greek verb.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 6,
+            "text": "ΙΩ\n\nΠοια γη; Ποιο γένος; Ποιον να πω πως βλέπω εδώ να δέρνεται από την κακοκαιρία μέσα σ’ αυτά τα πέτρινα χαλινάρια; Για ποιο σφάλμα σε θανατώνει η τιμωρία; Πες μου σε ποιο μέρος της γης έχω παραπλανηθεί εγώ η βασανισμένη."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 6,
+            "text": "ΙΩ\n\nΠοια γη; Ποιο γένος; Ποιον να πω πως βλέπω εδώ να δέρνεται από την κακοκαιρία μέσα σ’ αυτά τα πέτρινα χαλινάρια; Για ποιο σφάλμα σε θανατώνει η τιμωρία; Πες μου σε ποιο μέρος της γης έχω περιπλανηθεί εγώ η βασανισμένη."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "575",
+      "label": "Ενότητα 575",
+      "source_grc_sha256": "59b4dafd49d55bf529dea9d34a616377566a8c53f23ad25a97817ff25e272dfe",
+      "editorial_note": "Η Ιώ ζητεί λύτρωση, και η μουσική του καλαμένιου αυλού περιγράφεται χωριστά. Η γυμνασία των περιπλανήσεων δηλώνει εξάντληση. / The passage expresses Io's anguish; γεγυμνάκασιν indicates being exercised/worn down, rather than a lesson in the narrow sense.",
+      "english": {
+        "origin": "section",
+        "original": "Io\nThe waxen pipe drones forth in accompaniment a clear-sounding slumberous strain. Alas, alas! Where is my far-roaming wandering course taking me? In what, O son of Cronus, in what have you found offence so that you have bound me\nto this yoke of misery—aah! are you harassing a wretched maiden to frenzy by this terror of the pursuing gadfly? Consume me with fire, or hide me in the earth, or give me to the monsters of the deep to devour; but do not grudge, O Lord, the favor that I pray for.\nMy far-roaming wanderings have taught me enough, and I cannot discern how to escape my sufferings. Do you hear the voice of the horned virgin?",
+        "revised": "Io\nThe waxen pipe drones forth in accompaniment a clear-sounding slumberous strain. Alas, alas! Where is my far-roaming wandering course taking me? In what, O son of Cronus, in what have you found offence so that you have bound me\nto this yoke of misery—aah! are you harassing a wretched maiden to frenzy by this terror of the pursuing gadfly? Consume me with fire, or hide me in the earth, or give me to the monsters of the deep to devour; but do not grudge, O Lord, the favor that I pray for.\nMy far-roaming wanderings have worn me down enough, and I cannot discern how to escape my sufferings. Do you hear the voice of the horned virgin?"
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "877",
+      "label": "Ενότητα 877",
+      "source_grc_sha256": "afa6a164dc6d16622f438ee7a97d90afde2b30803365aee5bf1148f97eca30c6",
+      "editorial_note": "Το κραδία φρένα λακτίζει δηλώνει ότι η καρδιά κλοτσά τον νου, όχι τα πλευρά. Η ελληνική εικόνα είναι πιστή. / Restore the mind as the object of λακτίζει; the English ribs are not in the source.",
+      "english": {
+        "origin": "section",
+        "original": "Io\nOh! Oh! Alas! Once again convulsive pain and frenzy, striking my brain, inflame me. I am stung by the gadfly’s barb,\nunforged by fire. My heart knocks at my ribs in terror; my eyeballs roll wildly round and round. I am carried out of my course by a fierce blast of madness; I’ve lost all mastery over my tongue,\nand a stream of turbid words beats recklessly against the billows of dark destruction. Exit",
+        "revised": "Io\nOh! Oh! Alas! Once again convulsive pain and frenzy, striking my brain, inflame me. I am stung by the gadfly’s barb,\nunforged by fire. My heart in terror kicks against my mind; my eyeballs roll wildly round and round. I am carried out of my course by a fierce blast of madness; I’ve lost all mastery over my tongue,\nand a stream of turbid words beats recklessly against the billows of dark destruction. Exit"
+      }
+    },
+    {
+      "work_id": "emo-ac",
+      "ref": "894",
+      "label": "Ενότητα 894",
+      "source_grc_sha256": "c151113fbbffb0cfae742bb36a7e93b4ce63bed191f509b3d8fd1afa23fcac00",
+      "editorial_note": "Το ἀστεργάνορα δηλώνει αποστροφή/απροθυμία προς άνδρα, όχι έλλειψη κάθε αγάπης. Το αγγλικό loveless είναι υπερβολικά γενικό. / Restore the specificity of Io's unwillingness to take a man.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nNever, oh never,\nimmortal Fates, may you see me the partner of the bed of Zeus, and may I be wedded to no bridegroom who descends to me from heaven. For I shudder when I behold the loveless maidenhood of Io, cruelly crushed like this\nby her toilsome wanderings sent by Hera.",
+        "revised": "Chorus\nNever, oh never,\nimmortal Fates, may you see me the partner of the bed of Zeus, and may I be wedded to no bridegroom who descends to me from heaven. For I shudder when I behold the maidenhood of Io, unwilling to take a man,, cruelly crushed like this\nby her toilsome wanderings sent by Hera."
+      }
+    }
+  ]
+}
