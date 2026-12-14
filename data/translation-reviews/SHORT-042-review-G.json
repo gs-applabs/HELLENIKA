@@ -1,0 +1,70 @@
+{
+  "pass": "SHORT-042-REVIEW-G",
+  "language": "el",
+  "status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+  "works": [
+    {
+      "work_id": "czs-ac",
+      "bundle": "eulogikon-czs-ac",
+      "title": "Ἀποσπάσματα περὶ Γλώσσης καὶ Ποίησης",
+      "source_path": "data/library-audit/P604/f376f21d348a/short-historical-residual-gaps.json",
+      "source_blob_sha": "6b8075ec62c7a721a092d7358d3c24fa6e7f3d0c",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "6",
+          "label": "book 5",
+          "source_grc_sha256": "cd51d627f6dc3767f848acbc9ac0d9157f7514427d5ed0a71e240f55a5a660fb",
+          "grc_characters": 12,
+          "modern_greek": "Αυτός που επιστρέφει από τον ίδιο δρόμο.",
+          "requires_philological_review": true,
+          "grc": "ἀμπαλίνωρος.",
+          "editorial_note": "Σούδα α 1646: ἀναστρέφων τὴν αὐτὴν ὁδόν· παράθεμα από τον Μελέαγρο του Φιλεταίρου. Η σημασία είναι επιστροφή, όχι γενική αναστροφή της γνώμης.",
+          "external_reference": "https://www.lagl.org/tools/suda/index.php?what=urn%3Acts%3AgreekLit%3Atlg0489"
+        }
+      ]
+    },
+    {
+      "work_id": "dso-aa",
+      "bundle": "eulogikon-dso-aa",
+      "title": "Ἀποσπάσματα τοῦ Φρέατος καὶ τοῦ Κυνός",
+      "source_path": "data/library-audit/P604/f376f21d348a/short-historical-residual-gaps.json",
+      "source_blob_sha": "6b8075ec62c7a721a092d7358d3c24fa6e7f3d0c",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "13",
+          "label": "book 10",
+          "source_grc_sha256": "62894c32ceecbdda9a56037138e2922d62fac83994a2c3e596bded61a70e48e8",
+          "grc_characters": 6,
+          "modern_greek": "Καλαμένιος βλαστός για βέλος (κατά άλλη αρχαία ερμηνεία, πλεκτό καλάθι).",
+          "requires_philological_review": true,
+          "grc": "σάμακα",
+          "editorial_note": "Φώτιος, λήμμα Σάμακα: ο Ερατοσθένης το ερμηνεύει ως φορμόν, ο λεξικογράφος προτιμά τον τοξικό κάλαμο με παράλληλο στον Λύσιππο. Ο Ησύχιος διασώζει επίσης την ερμηνεία βούτομον. Διατηρείται η σημασιολογική αβεβαιότητα.",
+          "external_reference": "https://ancientlibrary.net/photius-lexicon-epsilonomega/6/"
+        }
+      ]
+    },
+    {
+      "work_id": "eis-aa",
+      "bundle": "eulogikon-eis-aa",
+      "title": "Ἀποσπάσματα περὶ Βρώσεως καὶ Λαιμαργίας",
+      "source_path": "data/library-audit/P604/f376f21d348a/short-historical-residual-gaps.json",
+      "source_blob_sha": "6b8075ec62c7a721a092d7358d3c24fa6e7f3d0c",
+      "review_status": "SELF_REVIEW_INDEPENDENT_REVIEW_PENDING",
+      "sections": [
+        {
+          "ref": "13",
+          "label": "book 10",
+          "source_grc_sha256": "7908cc54824f73bd54f0b7d164577b10dca8388336b757a5e4ec7db3cf16fb39",
+          "grc_characters": 6,
+          "modern_greek": "Τους νέους (τους νεαρούς ανθρώπους).",
+          "requires_philological_review": true,
+          "grc": "νέακας",
+          "editorial_note": "Κριτική έκδοση του Αντιαττικιστή, ν 2: νέας/νέαξ, ὁ νέος, και παράλληλος Φωτίου: νέᾱκας· τοὺς νέους. Η αιτιατική πληθυντικού διατηρείται.",
+          "external_reference": "https://dokumen.pub/the-antiatticist-introduction-and-critical-edition-criticalnbsped-3110401479-9783110401479.html"
+        }
+      ]
+    }
+  ]
+}
