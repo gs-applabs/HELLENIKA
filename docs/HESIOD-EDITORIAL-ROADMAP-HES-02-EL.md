@@ -74,3 +74,5 @@
 
 ## HES-10 — 15.12.2026
 - Ref 24 residual eight spans fully compared, 19 guarded phrase corrections integrated in the existing overlay without duplicating HES-08 or HES-09. Catalogue 22/53 spans (41.51%), 2/5 long refs fully compared; 31 remain. Existing five works 82/82 untouched. HES-09 P0 49412070463 failed at real rendering: missing embedded translation resource English.Packages.AES02-aeschylus.json; corpus reconstruction and Windows publish passed, independent export validation skipped. Source snapshot 49412070537 passed; offline 49412070542 cancelled. No art or independent/A5 credit.
+
+- HES-10 batch 2: ref 29 remaining twelve spans fully compared, 21 guarded phrase corrections integrated in the existing overlay without duplicate coverage. Catalogue 34/53 spans (64.15%), 3/5 long refs fully compared; 19 remain (ref 30:10; ref 31:9). HES-10 cumulative 20 new reviews and 40 edits. Existing 82/82 unchanged. Parallel EP15 resource-fix record retained. No artwork/independent/A5 credit.
