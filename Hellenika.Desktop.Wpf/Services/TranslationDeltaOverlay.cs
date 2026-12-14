@@ -164,7 +164,7 @@ internal sealed class TranslationDeltaOverlay
         const string prefix = Prefix + "Corrections.";
         var pending = new Dictionary<(string Work,string Ref),string>();
         foreach (var name in typeof(TranslationDeltaOverlay).Assembly.GetManifestResourceNames()
-            .Where(n => n.StartsWith(prefix,StringComparison.Ordinal) && n.EndsWith(".json",StringComparison.Ordinal) && n != prefix + "HES-05-base.json")
+            .Where(n => n.StartsWith(prefix,StringComparison.Ordinal) && n.EndsWith(".json",StringComparison.Ordinal) && !n.EndsWith("-base.json",StringComparison.Ordinal))
             .OrderBy(n => n,StringComparer.Ordinal))
         {
             using var doc = JsonDocument.Parse(Resource(name.Substring(Prefix.Length)));
@@ -261,50 +261,56 @@ internal sealed class TranslationDeltaOverlay
 
     private void LoadBaseCorrections(ZipArchive archive, Dictionary<string,JsonElement> works, string corpusHash)
     {
-        using var doc = JsonDocument.Parse(Resource("Corrections.HES-05-base.json"));
-        var root = doc.RootElement;
-        Require(S(root,"format") == "HELLENIKA base editorial correction v1" && S(root,"status") == "AI_REVIEWED_DRAFT"
-            && S(root,"base_corpus_sha256") == corpusHash,"invalid base correction");
+        const string prefix = Prefix + "Corrections.";
         var seen = new HashSet<(string Work,string Ref)>();
-        foreach (var e in root.GetProperty("entries").EnumerateArray())
+        foreach (var name in typeof(TranslationDeltaOverlay).Assembly.GetManifestResourceNames()
+            .Where(n => n.StartsWith(prefix,StringComparison.Ordinal) && n.EndsWith("-base.json",StringComparison.Ordinal))
+            .OrderBy(n => n,StringComparer.Ordinal))
         {
-            var key = (Work:S(e,"work_id"), Ref:S(e,"ref"));
-            Require(seen.Add(key) && works.ContainsKey(key.Work),"duplicate or unknown base correction");
-            var member = archive.GetEntry("editions/" + S(works[key.Work],"bundle") + ".json") ?? throw new InvalidDataException("Missing edition");
-            using var stream = member.Open();
-            using var ed = JsonDocument.Parse(stream);
-            var edition = ed.RootElement;
-            var src = edition.GetProperty("sections").EnumerateArray().Single(s => S(s,"ref") == key.Ref);
-            Require(S(src,"label") == S(e,"label") && Sha(S(src,"grc")) == S(e,"source_grc_sha256"),"base editorial source mismatch");
-            bool hasGreek = e.TryGetProperty("greek",out var g), hasEnglish = e.TryGetProperty("english",out var en);
-            Require(hasGreek || hasEnglish,"empty base correction");
-            if (hasGreek)
+            using var doc = JsonDocument.Parse(Resource(name.Substring(Prefix.Length)));
+            var root = doc.RootElement;
+            Require(S(root,"format") == "HELLENIKA base editorial correction v1" && S(root,"status") == "AI_REVIEWED_DRAFT"
+                && S(root,"base_corpus_sha256") == corpusHash,"invalid base correction");
+            foreach (var e in root.GetProperty("entries").EnumerateArray())
             {
-                Require(!_texts.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"Greek correction overlaps delta");
-                var existing = edition.GetProperty("directGreek").GetProperty("sections").GetProperty(key.Ref).EnumerateArray().ToArray();
-                var original = g.GetProperty("original_blocks").EnumerateArray().ToArray();
-                var revised = g.GetProperty("revised_blocks").EnumerateArray().ToArray();
-                Require(existing.Length > 0 && existing.Length == original.Length && existing.Length == revised.Length,"invalid Greek block count");
-                for (int i=0;i<existing.Length;i++)
+                var key = (Work:S(e,"work_id"), Ref:S(e,"ref"));
+                Require(seen.Add(key) && works.ContainsKey(key.Work),"duplicate or unknown base correction");
+                var member = archive.GetEntry("editions/" + S(works[key.Work],"bundle") + ".json") ?? throw new InvalidDataException("Missing edition");
+                using var stream = member.Open();
+                using var ed = JsonDocument.Parse(stream);
+                var edition = ed.RootElement;
+                var src = edition.GetProperty("sections").EnumerateArray().Single(s => S(s,"ref") == key.Ref);
+                Require(S(src,"label") == S(e,"label") && Sha(S(src,"grc")) == S(e,"source_grc_sha256"),"base editorial source mismatch");
+                bool hasGreek = e.TryGetProperty("greek",out var g), hasEnglish = e.TryGetProperty("english",out var en);
+                Require(hasGreek || hasEnglish,"empty base correction");
+                if (hasGreek)
                 {
-                    Require(N(existing[i],"start")==N(original[i],"start") && N(existing[i],"end")==N(original[i],"end")
-                        && S(existing[i],"text")==S(original[i],"text") && N(original[i],"start")==N(revised[i],"start")
-                        && N(original[i],"end")==N(revised[i],"end") && !string.IsNullOrWhiteSpace(S(revised[i],"text")),"stale base Greek correction");
+                    Require(!_texts.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"Greek correction overlaps delta");
+                    var existing = edition.GetProperty("directGreek").GetProperty("sections").GetProperty(key.Ref).EnumerateArray().ToArray();
+                    var original = g.GetProperty("original_blocks").EnumerateArray().ToArray();
+                    var revised = g.GetProperty("revised_blocks").EnumerateArray().ToArray();
+                    Require(existing.Length > 0 && existing.Length == original.Length && existing.Length == revised.Length,"invalid Greek block count");
+                    for (int i=0;i<existing.Length;i++)
+                    {
+                        Require(N(existing[i],"start")==N(original[i],"start") && N(existing[i],"end")==N(original[i],"end")
+                            && S(existing[i],"text")==S(original[i],"text") && N(original[i],"start")==N(revised[i],"start")
+                            && N(original[i],"end")==N(revised[i],"end") && !string.IsNullOrWhiteSpace(S(revised[i],"text")),"stale base Greek correction");
+                    }
+                    string oldText = string.Join("\n\n",original.Select(b=>S(b,"text")));
+                    string newText = string.Join("\n\n",revised.Select(b=>S(b,"text")));
+                    Require(oldText != newText && _baseGreek.TryAdd(key,(oldText,newText)),"invalid base Greek correction");
                 }
-                string oldText = string.Join("\n\n",original.Select(b=>S(b,"text")));
-                string newText = string.Join("\n\n",revised.Select(b=>S(b,"text")));
-                Require(oldText != newText && _baseGreek.TryAdd(key,(oldText,newText)),"invalid base Greek correction");
-            }
-            if (hasEnglish)
-            {
-                Require(!_english.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"English correction overlaps overlay");
-                var views = edition.TryGetProperty("views",out var v) && v.TryGetProperty("en",out var rows)
-                    ? rows.EnumerateArray().Where(b=>S(b,"ref")==key.Ref).ToArray() : Array.Empty<JsonElement>();
-                Require(views.Length<=1,"duplicate base English view");
-                bool view = views.Length==1;
-                string oldText = S(view ? views[0] : src,"en"), newText = S(en,"revised");
-                Require(S(en,"origin")== (view ? "view" : "section") && oldText==S(en,"original") && !string.IsNullOrWhiteSpace(oldText)
-                    && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view)),"stale base English correction");
+                if (hasEnglish)
+                {
+                    Require(!_english.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"English correction overlaps overlay");
+                    var views = edition.TryGetProperty("views",out var v) && v.TryGetProperty("en",out var rows)
+                        ? rows.EnumerateArray().Where(b=>S(b,"ref")==key.Ref).ToArray() : Array.Empty<JsonElement>();
+                    Require(views.Length<=1,"duplicate base English view");
+                    bool view = views.Length==1;
+                    string oldText = S(view ? views[0] : src,"en"), newText = S(en,"revised");
+                    Require(S(en,"origin")== (view ? "view" : "section") && oldText==S(en,"original") && !string.IsNullOrWhiteSpace(oldText)
+                        && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view)),"stale base English correction");
+                }
             }
         }
     }
