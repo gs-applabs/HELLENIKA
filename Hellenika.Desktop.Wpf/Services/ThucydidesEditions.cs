@@ -204,7 +204,20 @@ internal static class ThucydidesEditions
             ["equ-aa"]="equ-aa",
             ["rrg-be"]="rrg-be",
             ["ccg-aa"]="ccg-aa",
-            ["eni-ab"]="eni-ab"
+            ["eni-ab"]="eni-ab",
+            ["hik-aa"]="hik-aa",
+            ["nhu-aa"]="nhu-aa",
+            ["mmg-bc"]="mmg-bc",
+            ["exs-aa"]="exs-aa",
+            ["klo-ab"]="klo-ab",
+            ["lcm-aa"]="lcm-aa",
+            ["lgi-bc"]="lgi-bc",
+            ["rye-bd"]="rye-bd",
+            ["bta-aa"]="bta-aa",
+            ["kqe-ac"]="kqe-ac",
+            ["bhw-ab"]="bhw-ab",
+            ["ahi-ab"]="ahi-ab",
+            ["aau-af"]="aau-af"
         }.ToDictionary(pair=>pair.Key,pair=>new Lazy<(BitmapImage,BitmapImage)>(()=>
         {
             string stem=pair.Value;
