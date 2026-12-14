@@ -1,0 +1,7 @@
+# HELLENIKA — EDITORIAL EP03/10
+
+Verified P853 audit 44cfd80798f9: 1,441 global and 760/1,962 translated works with two-paragraph synopses. EP02 runtime commit 4a41ea6ebd87017f3f08af4d3fc726d76de57b86: Windows CI 49268666376 success; installer 49268666333 success; real offline translations 49268666311 success; source snapshot 49268666414 success; P0 editorial 49268666439 pending at check.
+
+EP03: 7 complete EL works, 24 section comparisons (24/24 exact source text/ref/label/stored hash and 7/7 source blob identity; 24/24 exact prior delta text and indexed blob identity); 11 proposed revisions, 9 selected for existing safe runtime/offline overlay, 7 new two-paragraph synopses. Two revisions remain candidates: ayq-aa:7 (editorial bracket granularity) and cto-ae:2 (meaning of ἀποθέσεις). No new translation coverage. No source ZIP, delta index or translation checkpoint changes.
+
+Cumulative EP01–EP03: 16 works, 74 section comparisons, 37 proposed revisions, 29 selected for code integration, 8 deferred, 16 new synopses. EP03 source/overlay data committed; new build and individual visual/human certification pending. Snapshot arithmetic: 767/1,962 translated works (39.09%), 1,195 missing; 1,448/4,067 overall (35.60%), 2,619 missing. Prior review flags preserved, not certified human editorial completion. Next EP04: continue source-checked review and synopses, inspect new CI and audits; no repetition.
