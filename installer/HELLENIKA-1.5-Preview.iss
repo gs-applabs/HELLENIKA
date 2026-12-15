@@ -9,6 +9,16 @@
 #if !FileExists(PayloadDir + "\" + PreviewExe)
   #error Preview executable missing
 #endif
+; Explicitly require a clean, self-contained, non-single-file .NET 11 publish.
+#if !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.dll") || !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.deps.json") || !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.runtimeconfig.json") || !FileExists(PayloadDir + "\coreclr.dll") || !FileExists(PayloadDir + "\Opsis.UI.Wpf.dll")
+  #error Preview payload must be a self-contained non-single-file publish with the shared WPF DLL
+#endif
+#if GetFileVersion(PayloadDir + "\Hellenika.Desktop.Wpf.dll") != "1.5.0.0"
+  #error Wrong application file version; preview 1.5 required
+#endif
+#if GetFileVersion(PayloadDir + "\Opsis.UI.Wpf.dll") != "0.6.1.0"
+  #error Wrong shared WPF library version; pinned 0.6.1 required
+#endif
 #define ProductID "GSAppLabs.HELLENIKA.Preview15"
 [Setup]
 AppId={#ProductID}
