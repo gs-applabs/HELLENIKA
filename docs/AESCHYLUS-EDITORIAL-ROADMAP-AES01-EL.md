@@ -59,3 +59,7 @@ User revised allocation to 20 GIGA passes per author, not 20 across four authors
 ## AES14 — Agamemnon complete textual comparison
 
 All 99 Agamemnon catalogue anchors compared against the immutable source; 4 EL and 47 EN targeted revisions staged; synopsis revised. Cumulative 524/631 (83.04%) catalogue anchors compared; 9/10 works fully compared and 9/10 reviewed synopses. Remaining Suppliants 107 records and one synopsis. Translation coverage 631/631 both languages unchanged. User set 250 sections per session as target, not credited as achieved. AES13 WPF 49477438155, audit 49477438054 and snapshot 49477438067 passed; offline 49477438120 queued at check. No independent certification or graphics. Pass 14/20.
+
+### AES14B — Ικέτιδες (μερική ολοκλήρωση)
+
+51/107 νέες αντιπαραβολές, 14 αγγλικές διορθώσεις σε προσχέδιο. Σύνολο συνεδρίας 150/250, σύνολο Αισχύλου 575/631 (91,13%). Απομένουν 56 εγγραφές και η τελική επιμέλεια σύνοψης Ικετίδων. Ανεξάρτητη πιστοποίηση εκκρεμεί.
