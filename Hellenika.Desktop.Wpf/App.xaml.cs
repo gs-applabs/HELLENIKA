@@ -393,8 +393,9 @@ public partial class App : Application
         _instance=new SingleInstance();
         if(!_instance.IsFirst)
         {
-            if(!SingleInstance.ActivateRunning())
-                MessageBox.Show("Η Ελληνική Γραμματεία είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
+            // The stable and preview executables can have the same process name.
+            // Do not activate a possibly unrelated stable window.
+            MessageBox.Show("Η δοκιμαστική έκδοση 1.5 είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία · Preview",MessageBoxButton.OK,MessageBoxImage.Information);
             Shutdown(0);
             return;
         }

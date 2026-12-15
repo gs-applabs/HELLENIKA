@@ -15,7 +15,8 @@ namespace Hellenika.Desktop.Wpf;
 
 public partial class MainWindow : Window
 {
-    private void OpenReleaseUpdates(object sender, RoutedEventArgs e) => new ReleaseUpdateWindow(this, SaveNow).ShowDialog();
+    private void OpenReleaseUpdates(object sender, RoutedEventArgs e) =>
+        MessageBox.Show(this,"Οι ενημερώσεις απενεργοποιούνται στον απομονωμένο κλάδο 1.5 preview. Δεν τροποποιείται η σταθερή εγκατάσταση.","1.5 Preview");
 
     private readonly LibraryRepository _repository;
     private readonly MainViewModel _viewModel;
@@ -376,6 +377,13 @@ public partial class MainWindow : Window
         languageBox.SelectionChanged+=(_,_)=>Render();
         Render();dialog.ShowDialog();
     }
+    private void CopyCitation15_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentSection is not { } section)return;
+        var citation=$"{work.AuthorName}, {work.Title}, {section.Label} (HELLENIKA: {work.Id} / {section.Ref})";
+        try{Clipboard.SetText(citation);MessageBox.Show(this,citation,"Παραπομπή χωρίου");}
+        catch(System.Runtime.InteropServices.ExternalException){MessageBox.Show(this,"Το πρόχειρο δεν είναι διαθέσιμο.","Παραπομπή");}
+    }
     private void Reference_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.CurrentBook is not { } book)return;
@@ -384,7 +392,10 @@ public partial class MainWindow : Window
         header.Children.Add(new TextBlock{Text="Εισαγωγικό αριστοτελικό γλωσσάρι · 20 όροι. Η συμφραστική αναζήτηση χρησιμοποιεί το πραγματικό αρχαίο κείμενο του ανοιχτού έργου, χωρίς λημματοποίηση.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
         var query=new TextBox{Text=_selectedWord,MaxLength=100};
         var button=new Button{Content="Αναζήτηση"};
-        header.Children.Add(query);header.Children.Add(button);
+        System.Windows.Automation.AutomationProperties.SetName(query,"Όρος γλωσσαρίου ή συμφραστικής αναζήτησης");
+        var copyCitation=new Button{Content="Αντιγραφή παραπομπής τρέχοντος χωρίου"};
+        copyCitation.Click+=(_,args)=>CopyCitation15_OnClick(copyCitation,args);
+        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);
         var tabs=new TabControl();
         var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
         var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
@@ -404,7 +415,10 @@ public partial class MainWindow : Window
         }
         button.Click+=(_,_)=>Search();
         query.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Search();args.Handled=true;}};
-        hits.MouseDoubleClick+=(_,_)=>{if(hits.SelectedItem is ConcordanceHit hit){_viewModel.TocSelectedIndex=hit.Index;dialog.Close();}};
+        void OpenHit(){if(hits.SelectedItem is ConcordanceHit hit){_viewModel.TocSelectedIndex=hit.Index;dialog.Close();}}
+        hits.MouseDoubleClick+=(_,_)=>OpenHit();
+        hits.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenHit();args.Handled=true;}};
+        System.Windows.Automation.AutomationProperties.SetName(hits,"Χωρία που περιέχουν τον τύπο λέξης");
         Search();dialog.ShowDialog();
     }
     private void Chronology_OnClick(object sender,RoutedEventArgs e)
@@ -417,6 +431,9 @@ public partial class MainWindow : Window
         {
             Period=p,Name=_viewModel.AllAuthors.FirstOrDefault(a=>a.Id==p.Id)?.Name
         }).Where(x=>x.Name!=null).ToArray();
+        var filter=new TextBox{Margin=new Thickness(0,0,0,8),MaxLength=100,ToolTip="Φίλτρο συγγραφέα ή χρονολόγησης"};
+        System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο χρονολογίου");
+        DockPanel.SetDock(filter,Dock.Top);layout.Children.Add(filter);
         foreach(var item in items)
         {
             var row=new Button{Content=item.Name+" · "+item.Period.Dates+" · "+item.Period.Note,HorizontalContentAlignment=HorizontalAlignment.Left,Tag=item.Period.Id};
@@ -426,6 +443,11 @@ public partial class MainWindow : Window
         var dialog=ReferenceWindow("Χρονολόγιο συγγραφέων",layout);
         foreach(Button row in list.Items)
             row.Click+=(_,_)=>{if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor((string)row.Tag);dialog.Close();};
+        filter.TextChanged+=(_,_)=>{
+            string q=ReferenceTools.Normalize(filter.Text);
+            foreach(Button row in list.Items)
+                row.Visibility=ReferenceTools.Normalize(row.Content?.ToString()??"").Contains(q,StringComparison.Ordinal)?Visibility.Visible:Visibility.Collapsed;
+        };
         dialog.ShowDialog();
     }
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
@@ -638,9 +660,13 @@ public partial class MainWindow : Window
             var document=await BuildBook(work,detail,_viewModel.IsTriple?"Παράλληλα":_viewModel.ReaderMode,p=>viewer.GoToPage(p));
             if(document==null)return;
             viewer.Document=document;
+            System.Windows.Automation.AutomationProperties.SetName(viewer,"Σελίδες έκδοσης Α5");
+            var previewPanel=new DockPanel();
+            var info=new TextBlock{Text=$"Α5 · 148 × 210 mm · {_viewModel.IsTriple switch { true => "Αρχαία / Νέα ελληνικά", false => _viewModel.ReaderMode }} · Δοκιμαστική προεπισκόπηση",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(12)};
+            DockPanel.SetDock(info,Dock.Top);previewPanel.Children.Add(info);previewPanel.Children.Add(viewer);
             new Window {Title="ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),
                Width=1020,Height=870,MinWidth=690,MinHeight=520,Owner=this,
-               WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=viewer}.Show();
+               WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=previewPanel}.Show();
         }
         catch(Exception ex){MessageBox.Show(this,"Αποτυχία προεπισκόπησης: "+ex.Message,
           "Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
