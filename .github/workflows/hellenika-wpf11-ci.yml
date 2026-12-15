@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - chatgpt/app-1.5-uiux
   pull_request:
     branches: [main]
   workflow_dispatch:
