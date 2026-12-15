@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import tempfile
 import zipfile
-from english_overlay import active_rows, merge_views
+from english_overlay import active_rows, merge_views, entry_attribution
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_NAME = "Hellenika.Desktop.Wpf/Data/hellenika-content.zip"
@@ -104,7 +104,8 @@ def apply_base_corrections(editions, originals, works, document, corpus_hash):
             require(origin == e["origin"] and old == e["original"] and old.strip()
                     and isinstance(e["revised"], str) and e["revised"].strip()
                     and e["revised"] != old, "Stale or invalid base English text")
-            pending.append(("en", edition, (ref, e, views), entry))
+            attribution = entry_attribution(entry, "base correction") if entry.get("source_provenance") is not None else {}
+            pending.append(("en", edition, (ref, e, views, attribution), entry))
     for language, target, revised, entry in pending:
         if language == "el":
             for block, new in zip(target, revised):
@@ -113,13 +114,16 @@ def apply_base_corrections(editions, originals, works, document, corpus_hash):
                     block["requires_philological_review"] = True
                     block["status"] = "AI_REVIEWED_DRAFT"
         else:
-            ref, e, views = revised
+            ref, e, views, attribution = revised
             rows = target.setdefault("views", {}).setdefault("en", [])
             match = next((v for v in rows if str(v["ref"]) == ref), None)
             if match is None:
                 match = {"ref": ref, "label": entry["label"], "source": "Existing English translation; HELLENIKA editorial revision"}
                 rows.append(match)
             match.update(en=e["revised"], status="AI_REVIEWED_DRAFT", requires_philological_review=True)
+            match.update(attribution)
+            if entry.get("editorial_note"):
+                match["editorial_note"] = entry["editorial_note"]
     return len(pending)
 
 
