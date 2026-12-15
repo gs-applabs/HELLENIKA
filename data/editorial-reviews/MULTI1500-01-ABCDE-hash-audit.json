@@ -1,0 +1,62 @@
+{
+  "format": "HELLENIKA MULTI1500 editorial integrity audit v1",
+  "pass": "MULTI1500-01",
+  "status": "PARTIAL_AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "head": "f344c1a86911a0da70c7ea74f0cd0740844a650c",
+  "source_reviews": [
+    {
+      "path": "data/editorial-reviews/MULTI1500-01A.json",
+      "git_blob": "8ec37145747aab8a80c29164fd6369bfbe6221df",
+      "sections": 47,
+      "corrections": 13,
+      "sha256": "31dfe4a0982b2a2621c9421ba177ec5cbb80010995607d69d4028fd9eb3c0a4f"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI1500-01B.json",
+      "git_blob": "79fad10287fac0f0fc05bd56b6caf005319203a8",
+      "sections": 22,
+      "corrections": 5,
+      "sha256": "e3b69518a2ca4b67cc2adec382026b4774bc6ee2dd1b791677e875eeed829b7b"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI1500-01C.json",
+      "git_blob": "72f93acf866f0d14b9439187455018f10d16a2f2",
+      "sections": 37,
+      "corrections": 6,
+      "sha256": "7145c03362fb52c00ad20ee7e1dd2a30c24e0ab77bf5f74f6deb8744ae18aa38"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI1500-01D.json",
+      "git_blob": "26d95137b3f865ef3e2ded50f64fad4e067ee305",
+      "sections": 22,
+      "corrections": 6,
+      "sha256": "011a646265558b8ece60d3374cba8bc662af2ce689949b8be08db4dde7aefdfd"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI1500-01E.json",
+      "git_blob": "91cf2e154eb032e2c360c73c1d0eefcf9289a10d",
+      "sections": 36,
+      "corrections": 6,
+      "sha256": "a8e479f60b434b3a82d1924ed1167c44cd8a1dd3bafd8af2d8f6cb296a633c51"
+    }
+  ],
+  "counts": {
+    "target": 1500,
+    "sections": 164,
+    "remaining": 1336,
+    "works": 25,
+    "corrections": 36,
+    "unique_work_refs": 164,
+    "unique_source_hashes": 164,
+    "sha256_exact": 164,
+    "mismatches": 0,
+    "new_en": 0
+  },
+  "limitations": [
+    "Catalogue entries may include headings, fragmented lines and parallel witnesses; not independent literary passages.",
+    "SHA-256 validates P569/P721 exported texts and delta hash fields, not independent immutable-corpus extraction.",
+    "No independent editorial certification, production replacement or runtime replay.",
+    "Previous P584–587 deferred source exports recovered; hfs-aa parallel to hfs-ab excluded; reviewed work IDs found in 77–78 prior MULTI/EP/BIL/SHORT files excluded."
+  ],
+  "overlay_commit": "e40d03665ebcdb3a8afcd19322e06a3edebed79e"
+}
