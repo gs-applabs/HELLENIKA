@@ -17,6 +17,26 @@ def git_blob(raw):
     return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
 
 
+
+def entry_attribution(entry, pass_id):
+    """Distinguish source-recovered translations from direct HELLENIKA drafts."""
+    p = entry.get("source_provenance")
+    if p is None:
+        return {"source": "HELLENIKA direct source translation " + pass_id,
+                "status": "AI_REVIEWED_DRAFT"}
+    require(isinstance(p, dict) and p.get("kind") == "historical_translation",
+            "unknown translation provenance")
+    for key in ("translator", "credit", "source_url", "source_blob", "source_card",
+                "license", "license_url", "alignment"):
+        require(isinstance(p.get(key), str) and p[key].strip(), "missing translation provenance: " + key)
+    require(p["source_url"].startswith("https://") and p["license_url"].startswith("https://"),
+            "invalid provenance URL")
+    require(len(p["source_blob"]) == 40 and all(c in "0123456789abcdef" for c in p["source_blob"]),
+            "invalid historical translation blob")
+    return {"source": p["credit"] + " | " + p["source_url"] + " | " + p["license"] + " | " + p["license_url"],
+            "status": "HISTORICAL_TRANSLATION_REVIEW_PENDING", "source_provenance": p}
+
+
 def validate_pack(archive, works, pack, base_hash, seen):
     require(pack["format"] == "HELLENIKA English integration candidate v1"
             and pack["status"] == "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED"
@@ -46,9 +66,8 @@ def validate_pack(archive, works, pack, base_hash, seen):
             require(original["label"] == e["label"] and hashlib.sha256(original["grc"].encode("utf-8")).hexdigest() == e["source_grc_sha256"], "source mismatch: " + ref)
             require(e["source_language"] in ("grc", "la") and e["english"].strip()
                     and e["requires_philological_review"] is True and e["publication_ready"] is False, "invalid draft")
-            rows[ref] = {"ref": ref, "en": e["english"], "source": "HELLENIKA direct source translation " + pack["pass"],
-                         "status": "AI_REVIEWED_DRAFT", "requires_philological_review": True,
-                         "editorial_note": e["editorial_note"]}
+            rows[ref] = {"ref": ref, "en": e["english"], **entry_attribution(e, pack["pass"]),
+                         "requires_philological_review": True, "editorial_note": e["editorial_note"]}
         require(rows and len(existing) + len(rows) <= cov["total"], "coverage overflow")
         result[wid] = rows
     require(sum(map(len, result.values())) == pack["expected_new_en"], "package total mismatch")

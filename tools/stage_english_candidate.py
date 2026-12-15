@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 import tempfile
 import zipfile
+from english_overlay import entry_attribution
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -68,7 +69,7 @@ def stage(corpus, pack, output=None):
                 original = source[ref]
                 require(original["label"] == e["label"] and hashlib.sha256(original["grc"].encode("utf-8")).hexdigest() == e["source_grc_sha256"], "Source mismatch: " + ref)
                 require(e["source_language"] in {"grc", "la"} and e["english"].strip() and e["requires_philological_review"] is True and e["publication_ready"] is False, "Invalid draft")
-                english.append({"ref": ref, "en": e["english"], "source": "HELLENIKA direct source translation " + pack["pass"], "status": "AI_REVIEWED_DRAFT", "requires_philological_review": True})
+                english.append({"ref": ref, "en": e["english"], **entry_attribution(e, pack["pass"]), "requires_philological_review": True, "editorial_note": e["editorial_note"]})
                 pending.add(ref)
             require(len(existing | pending) <= cover["total"], "English coverage overflow")
             cover["translated"] = len(existing | pending)

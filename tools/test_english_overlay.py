@@ -91,5 +91,23 @@ class EnglishOverlayTests(unittest.TestCase):
             self.load()
 
 
+    def test_historical_source_attribution(self):
+        e = self.pack["works"][0]["entries"][0]
+        e["source_provenance"] = {"kind": "historical_translation", "translator": "Jebb",
+            "credit": "Jebb / Perseus Digital Library", "source_url": "https://example.org/source",
+            "source_blob": "a" * 40, "source_card": "1", "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "alignment": "exact card"}
+        self.write()
+        row = self.load()["w"]["1"]
+        self.assertIn("Jebb / Perseus Digital Library", row["source"])
+        self.assertIn("CC BY-SA 4.0", row["source"])
+        self.assertEqual(row["status"], "HISTORICAL_TRANSLATION_REVIEW_PENDING")
+        self.assertEqual(row["source_provenance"], e["source_provenance"])
+        del e["source_provenance"]["license"]
+        self.write()
+        with self.assertRaises(ValueError):
+            self.load()
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -19,6 +19,14 @@ material below keep their own terms.
 Source, credit and licence of each text come from the library file. The program shows them in the
 reader (side panel, sources) and adds them to every export and printed edition.
 
+
+### Sophocles: Jebb English historical translations (SOPH03)
+
+- Sophocles, *The Trachiniae*, translated by Richard C. Jebb, Cambridge University Press, 1892, vol. 5. Modernized by [Perseus Digital Library, Tufts University](https://www.perseus.tufts.edu/). [Pinned TEI source](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg001/tlg0011.tlg001.perseus-eng3.xml); Git blob `587b18ca1af41f2ebe26cd0d79240876582838c8`.
+- Sophocles, *The Oedipus at Colonus*, translated by Richard C. Jebb, Cambridge University Press, 1889, vol. 2. Modernized by [Perseus Digital Library, Tufts University](https://www.perseus.tufts.edu/). [Pinned TEI source](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml); Git blob `71e862b9346290aed2bdb2ccc3606507d3447381`.
+
+The Perseus digital editions and the extracted/adapted rows in SOPH02 are provided under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not MIT. Adaptations: XML to plain text, whitespace normalization, explicit speaker/stage/gap/deletion markup, local card numbering alignment, and redistribution of the Aphrodite phrase at the Colonus 681/693 boundary. This does not claim independent philological certification. Any corrections to the Perseus texts must be offered back to Perseus; the present changes are local alignment/formatting, not corrections to the source TEI.
+
 ## Artwork
 
 Author portraits, as recorded in the library file (`cover-designs.json`):
