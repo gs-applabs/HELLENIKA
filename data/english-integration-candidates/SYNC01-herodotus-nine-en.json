@@ -1,0 +1,107 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "SYNC01",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "expected_new_en": 9,
+  "works": [
+    {
+      "work_id": "elu-aa",
+      "bundle": "tlg0016.tlg001",
+      "expected_total": 4338,
+      "expected_base_en": 4329,
+      "entries": [
+        {
+          "ref": "1.1.0",
+          "label": "Ενότητα 1.1.0",
+          "source_grc_sha256": "d9dfa368659a02bf582094df17353a1871eef92d5e1de02500870ed4fbadb658",
+          "source_language": "grc",
+          "english": "This is the presentation of the inquiry of Herodotus of Halicarnassus, so that the things brought about by human beings may not fade away with time, nor the great and wondrous deeds accomplished, some by Greeks and others by barbarians, lose their renown; and, among other matters, to show for what cause they went to war with one another.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "The proem's ἱστορίης ἀπόδεξις is a presentation of inquiry; preserve the distinction between human events, great deeds and the cause of the war. The term barbarians retains the Greek historical usage."
+        },
+        {
+          "ref": "6.11.3",
+          "label": "Ενότητα 6.11.3",
+          "source_grc_sha256": "72109202bf6c6de06740e778ac28bc2f425fb5726af7e8b1b27d07f0e2106240",
+          "source_language": "grc",
+          "english": "But obey me and entrust yourselves to me; and, if the gods deal impartially, I undertake on your behalf either that the enemy will not engage us at all or that, if they do engage us, they will come off very much the worse.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "The speaker's conditional promise is not a historical assertion; the gods' impartiality and the two alternatives remain distinct."
+        },
+        {
+          "ref": "6.49.2",
+          "label": "Ενότητα 6.49.2",
+          "source_grc_sha256": "b4931811c26bf9b08d64c9bfeb09bd2a14077444d088d08318cbb54e95453082",
+          "source_language": "grc",
+          "english": "As soon as they had done this, the Athenians pressed their accusations against them, thinking that the Aeginetans had given these things with designs against themselves, in order to campaign against them in company with the Persian. They gladly seized upon this pretext and, going repeatedly to Sparta, accused the Aeginetans of having betrayed Greece by what they had done.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Preserve the Athenians' inference as their own, the iterative visits to Sparta, and the distinction between their accusation and the narrator's report. The demonstrative refers to the previous context."
+        },
+        {
+          "ref": "6.58.3",
+          "label": "Ενότητα 6.58.3",
+          "source_grc_sha256": "e16142c776ad2e5a3a8fe629eb0c8a34ce57d2265820947c9aec6c26db8391ba",
+          "source_language": "grc",
+          "english": "When many thousands of these people, of the helots and of the Spartans themselves, have gathered together in one place, women among them, they eagerly beat their foreheads and give themselves over to unrestrained lamentation, declaring each time that the last of the kings to die was the best. For any king who dies in war, they make an image and carry it out on a well-appointed bier. After the burial, no assembly is held among them for ten days, nor is there a meeting to elect magistrates; instead they mourn throughout those days.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Keep the initial backward reference rather than invent a group name; distinguish the image used for a king who dies in war from the burial, and assembly from elections."
+        },
+        {
+          "ref": "7.19.2",
+          "label": "Ενότητα 7.19.2",
+          "source_grc_sha256": "9e49fc0b055387677daf7a1455f6708947f94fc89c21c25ea02298a246a4b821",
+          "source_language": "grc",
+          "english": "When the Magi had interpreted these things, every man of the assembled Persians immediately rode away to his own province and devoted himself with all eagerness to carrying out what had been ordered, each wishing to win for himself the rewards that had been offered. Thus Xerxes proceeded to muster the army, searching throughout the whole continent.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "The interpretation belongs to the Magi; preserve the incentive of the offered gifts, the respective districts and the narrator's description of the muster."
+        },
+        {
+          "ref": "7.37.3",
+          "label": "Ενότητα 7.37.3",
+          "source_grc_sha256": "cf08dbcbfe8450da398444ec8ab0f3f9959e99224988243fe9b7bade34bf6c7d",
+          "source_language": "grc",
+          "english": "They explained that the god was showing the Greeks beforehand the disappearance of their cities, saying that the sun was the presage of the Greeks and the moon their own. When Xerxes learned this, he was overjoyed and continued his march.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "The eclipse interpretation is attributed to the interpreters, not endorsed by the narrator. προδέκτορα is rendered as a presage, retaining the sun/moon contrast."
+        },
+        {
+          "ref": "7.41.2",
+          "label": "Ενότητα 7.41.2",
+          "source_grc_sha256": "18577b17fe592f63dcdf8e06f9df483fe5506a0ec49efe8dc8623edb177156f4",
+          "source_language": "grc",
+          "english": "Of these, one thousand had golden pomegranates on their spears in place of the butt-spikes, and enclosed the others all around; the nine thousand within their ranks had silver pomegranates. Those who turned their spear-points towards the ground also had golden pomegranates, while those following closest to Xerxes had apples. Ten thousand Persian horsemen were stationed after the ten thousand. After the cavalry there was a gap of two stades, and then the rest of the multitude followed in mingled order.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Preserve the distinction of pomegranates and apples, gold and silver, the ancient distance in stades, and the demonstrative's connection to the preceding section."
+        },
+        {
+          "ref": "7.67.2",
+          "label": "Ενότητα 7.67.2",
+          "source_grc_sha256": "345b1db5698c631dc5d66c84d57fe857690a33017a60e316cc198710db630046",
+          "source_language": "grc",
+          "english": "The Pactyans wore shaggy cloaks and had bows of their own country and daggers. The Pactyans provided Artayntes son of Ithamitres as their commander.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "σισυρνοφόροι denotes wearers of shaggy garments; preserve the ethnonym, native bows and patronymic without modernizing the names."
+        },
+        {
+          "ref": "7.83.2",
+          "label": "Ενότητα 7.83.2",
+          "source_grc_sha256": "8e418e8c5553be08c4597c4ff6834f7acac28e5738ed284a0c1f4fdf96f0da40",
+          "source_language": "grc",
+          "english": "The Persians displayed the greatest splendour of all, and they themselves were the finest. Their equipment was as has been described, but in addition they shone with much gold in abundance. They also took covered wagons along with them, carrying concubines and a numerous, well-equipped retinue of attendants; camels and beasts of burden brought their provisions separately from those of the other soldiers.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "The praise is the narrator's comparative characterization; distinguish equipment, gold, wagons, attendants, and the separate supplies."
+        }
+      ]
+    }
+  ]
+}
