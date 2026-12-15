@@ -1,0 +1,232 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "SOPH01",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/SOPH01-sophocles-bilingual.json",
+  "expected_new_en": 19,
+  "works": [
+    {
+      "work_id": "buo-ad",
+      "bundle": "tlg0011.tlg004",
+      "expected_base_en": 70,
+      "expected_total": 72,
+      "entries": [
+        {
+          "ref": "679",
+          "label": "Ενότητα 679",
+          "source_grc_sha256": "c74d475bd5ec898db3794f28de83913ec984b95e045ebc6c0f43f3c4bd1d096f",
+          "source_language": "grc",
+          "english": "CHORUS: Lady, why do you delay in taking him inside the house?\nJOCASTA: Because I must first learn what has happened.\nCHORUS: An unsubstantiated suspicion arose from words; even what is unjust can sting.\nJOCASTA: From both of them?\nCHORUS: Yes.\nJOCASTA: And what was said?\nCHORUS: Enough, enough for me; with the land already suffering, let the matter rest where it ended.\nOEDIPUS: Do you see where you have come, though a man of good judgment, by disregarding me and blunting my heart?\nCHORUS: My king, I have said it more than once. Know that I would have shown myself deranged and at a loss for judgment if I abandoned you, who set my beloved land on a straight course when it was wandering in distress. May you now, too, become its guide to safety.\nJOCASTA: By the gods, king, tell me also what affair has made you harbour so great a wrath.",
+          "editorial_note": "Ελληνικά: Η δόκησις ἀγνώς είναι ατεκμηρίωτη υποψία· η ναυτική μεταφορά της σωτηρίας της χώρας διατηρείται.\n\nEnglish: Preserve the rapid exchanges and the navigation metaphor; the syntax of the Chorus's complaint remains open to review.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "1000",
+          "label": "Ενότητα 1000",
+          "source_grc_sha256": "4fd3bb27c205817fceec35be779a9a8a666a8172f1f0526b58e9bcd338de66a0",
+          "source_language": "grc",
+          "english": "MESSENGER: Was it indeed fear of this that kept you away from that city?\nOEDIPUS: And the desire not to become my father's murderer, old man.\nMESSENGER: Then why, king, do I not release you from this fear, since I have come in friendship?\nOEDIPUS: You would certainly receive a worthy reward from me.\nMESSENGER: Indeed, that was chiefly why I came: so that I might gain some benefit when you returned home.\nOEDIPUS: But I shall never go where my parents are.\nMESSENGER: Child, it is plain that you do not know what you are doing.\nOEDIPUS: How so, old man? By the gods, teach me.\nMESSENGER: If it is on their account that you refuse to come home.\nOEDIPUS: Yes, because I fear that Phoebus may prove true.\nMESSENGER: That you might incur pollution involving your parents?\nOEDIPUS: That very thing, old man, is what always frightens me.\nMESSENGER: Do you know, then, that your fear is quite without grounds?\nOEDIPUS: How could it be, if I am the child born of those parents?\nMESSENGER: Because Polybus was no kin of yours at all.\nOEDIPUS: What did you say? Was it not Polybus who begot me?\nMESSENGER: No more than this man here did; just as much.\nOEDIPUS: How can the man who begot me be on a level with a stranger?\nMESSENGER: Neither he nor I begot you.\nOEDIPUS: Why then did he call me his child?\nMESSENGER: Know that he once received you as a gift from my hands.\nOEDIPUS: And did he love me so dearly, having received me from another's hands?\nMESSENGER: His previous childlessness persuaded him.\nOEDIPUS: Did you buy me, then, or find me, before giving me to him?",
+          "editorial_note": "Ελληνικά: Διατηρούνται οι διαδοχικές αποκαλύψεις και το μίασμα, χωρίς πρόωρη γνώση της πραγματικής καταγωγής.\n\nEnglish: Preserve the gradual revelation, the oracle's authority and the distinction between fatherhood and adoption.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "buo-ae",
+      "bundle": "tlg0011.tlg006",
+      "expected_base_en": 58,
+      "expected_total": 59,
+      "entries": [
+        {
+          "ref": "1217",
+          "label": "Ενότητα 1217",
+          "source_grc_sha256": "5466b46116f94e99a0e4ceb0b26e6c84ccd50ce5f935e6b2a6166111401f4a12",
+          "source_language": "grc",
+          "english": "CHORUS: I would already, long since, have been going with you towards my ship, had we not seen Odysseus approaching nearby and the son of Achilles coming here towards us.\nODYSSEUS: Will you not tell me what path you are retracing so quickly and with such haste?\nNEOPTOLEMUS: To undo the wrongs I committed before.\nODYSSEUS: A terrible thing to say. What was your error?\nNEOPTOLEMUS: The error I made in obeying you and the whole army—\nODYSSEUS: What deed did you perform that was unworthy of you?\nNEOPTOLEMUS: I captured a man by shameful deceit and guile.\nODYSSEUS: What man? Alas! Are you devising something new?\nNEOPTOLEMUS: Nothing new; but to the son of Poeas—\nODYSSEUS: What will you do? A fear has come over me.\nNEOPTOLEMUS: To the man from whom I took these bows, back again—\nODYSSEUS: Zeus! What are you about to say? Surely you do not mean to give them back?\nNEOPTOLEMUS: For I hold them after taking them shamefully and unjustly.\nODYSSEUS: By the gods, are you saying this to mock me?\nNEOPTOLEMUS: If telling the truth is mockery.\nODYSSEUS: What are you saying, son of Achilles? What words have you spoken?\nNEOPTOLEMUS: Do you want me to repeat the same words twice and three times?\nODYSSEUS: I would not have wished to hear them even once.\nNEOPTOLEMUS: Know well, then, that you have heard the whole of it.\nODYSSEUS: There is someone, there is someone who will prevent you from doing it.\nNEOPTOLEMUS: What do you mean? Who will prevent me?\nODYSSEUS: The whole host of the Achaeans, and I among them.\nNEOPTOLEMUS: Clever though you are, you say nothing clever.\nODYSSEUS: And you neither speak nor act cleverly.\nNEOPTOLEMUS: But if my actions are just, that is better than cleverness.\nODYSSEUS: And how is it just to give back what you acquired on my advice?\nNEOPTOLEMUS: Having committed a shameful error, I shall try to take it back.\nODYSSEUS: Are you not afraid of the Achaean army in doing this?\nNEOPTOLEMUS: With justice on my side I do not fear your threat.\nODYSSEUS: With justice on its side, my hand will compel you.\nNEOPTOLEMUS: But I will not submit to your hand in this matter either.\nODYSSEUS: Then it is you, not the Trojans, whom we shall fight.\nNEOPTOLEMUS: Let what is to come, come.\nODYSSEUS: Do you see my right hand touching the hilt?\nNEOPTOLEMUS: You will see me doing the very same thing, without delaying any longer.",
+          "editorial_note": "Ελληνικά: Διατηρείται η στιχομυθία, οι διακοπές και η αντίθεση σοφά–δίκαια· η απόδοση πείθομαι ως «δίνω δίκιο» χρειάζεται αναθεώρηση.\n\nEnglish: Retain the interruptions and the contrast between cleverness and justice; πείθομαι means obey or submit, not concede that the other is right.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "buo-aj",
+      "bundle": "tlg0011.tlg005",
+      "expected_base_en": 70,
+      "expected_total": 72,
+      "entries": [
+        {
+          "ref": "51",
+          "label": "Ενότητα 51",
+          "source_grc_sha256": "6afc9b2c0269d10b90b61593bcf6d89f3ac90a1c02166d756425efa25f99ea39",
+          "source_language": "grc",
+          "english": "ORESTES\nFirst we shall crown my father's tomb, as the god commanded, with libations and the adornment of shorn hair. Then we shall return, carrying in our hands the bronze-sided vessel which you know is hidden somewhere among the bushes, so that by deceitful words we may bring them the welcome report that my body has perished, already burned and reduced to ashes. For what does it matter to me if I die in words but survive in deeds and win renown? In my judgment no utterance that brings advantage is harmful. Often before now I have seen even wise men die falsely in report and then, on returning home, be honoured all the more. Thus I boast that, as a result of this report, I shall yet shine like a star before my enemies, alive.\n\nBut, land of my fathers and gods of this place, receive me with good fortune on these paths; and you, house of my fathers, receive me too. For I have come, impelled by the gods, to cleanse you in accordance with justice. Do not send me away from this land dishonoured, but let me rule my wealth and restore my house. That is what I have to say. As for you, old man, go now and take care to keep watch over your appointed task. We two shall depart; for this is the opportune moment, which for men presides over every undertaking above all else.",
+          "editorial_note": "Ελληνικά: Οι δυϊκοί τύποι, η αντίθεση λόγῳ–ἔργοις και ο καιρός διατηρούνται.\n\nEnglish: Preserve the dual, the opposition of word and deed, and the ritual and political claims made by Orestes.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "1397",
+          "label": "Ενότητα 1397",
+          "source_grc_sha256": "58aac2ce9982dd94ec1c297cc8f730d21b9de43712a656ce34639941ef2ea5e0",
+          "source_language": "grc",
+          "english": "ELECTRA: Dearest women, the men will soon complete their deed. Wait in silence.\nCHORUS: How so? What are they doing now?\nELECTRA: She is preparing the vessel for the grave, and the two men stand close by her.\nCHORUS: And why have you rushed outside?\nELECTRA: To keep watch lest Aegisthus enter unnoticed by us.\nCLYTAEMNESTRA: Alas! O house, empty of friends but full of those who destroy me!\nELECTRA: Someone is crying out inside. Do you not hear, friends?\nCHORUS: I, unhappy woman, have heard things unbearable to hear, enough to make me shudder.\nCLYTAEMNESTRA: Alas, wretched that I am! Aegisthus, where are you?\nELECTRA: Look, someone is crying out again.\nCLYTAEMNESTRA: Child, child, pity the mother who bore you!\nELECTRA: But you had no pity for him, nor for the father who begot him.\nCHORUS: O city, O wretched race, now the fate allotted to you for this day wastes away, wastes away.\nCLYTAEMNESTRA: Alas, I have been struck!\nELECTRA: Strike a second time, if you have the strength.\nCLYTAEMNESTRA: Alas, yet again!\nELECTRA: If only Aegisthus were with her too!\nCHORUS: The curses are being fulfilled. Those who lie beneath the earth are alive, for the dead of long ago draw back in return the blood of those who killed them.",
+          "editorial_note": "Ελληνικά: Οι κραυγές και η διπλή επανάληψη φθίνει διατηρούνται. Η σύνταξη μοῖρα καθαμερία παραμένει υπό έλεγχο.\n\nEnglish: Preserve speaker changes and the closing image of reciprocal blood; flag the difficult daily-fate phrase.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    },
+    {
+      "work_id": "buo-aa",
+      "bundle": "tlg0011.tlg003",
+      "expected_base_en": 0,
+      "expected_total": 64,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "Στίχοι από 1",
+          "source_grc_sha256": "06c990f2543a802321c3665ff34d2bd69aca5987f86906f48a380d26dee85a06",
+          "source_language": "grc",
+          "english": "ATHENA\nAlways, son of Laertes, I have seen you hunting for some chance to seize an advantage over your enemies. And now I see you at the naval huts of Ajax, where he holds the outermost station, long tracking and measuring his freshly made footprints, to see whether he is within or not. Your course leads you well, like the keen-scented tread of a Spartan hound. For the man happens to be inside just now, his head dripping with sweat and his hands stained by the killing sword. You have no further need to peer within this doorway; tell me why you have undertaken this search, so that you may learn from one who knows.\n\nODYSSEUS\nO voice of Athena, dearest of the gods to me, how clearly I recognize your utterance, unseen though you are, and catch it with my mind like the bronze-mouthed note of a Tyrrhenian trumpet! And now you have rightly recognized me circling an enemy, Ajax the shield-bearer. It is him, and no other, whose tracks I have long pursued. For an inexplicable deed committed this night has us perplexed, if he indeed has done it. We know nothing certain, but wander in doubt, and I have voluntarily yoked myself to this labour. For we have just found all the captured livestock destroyed and slain by hand, together with the keepers of the flocks. Everyone therefore lays the blame on him. An eyewitness, who saw him alone rushing over the plain with a freshly blood-sprinkled sword, told me and made the matter known. Immediately I sped along the track; some signs I can interpret, others leave me bewildered and unable to learn whose they are. You have come at the right moment; for in all things past and future I am steered by your hand.",
+          "editorial_note": "Ελληνικά: Το κυνήγι, τα ίχνη και η κυβερνητική μεταφορά διατηρούνται· ἄσκοπον εδώ είναι δυσεξήγητο.\n\nEnglish: Preserve the hunting and helmsman metaphors, Athena's unseen presence and Odysseus's uncertainty.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "36",
+          "label": "Στίχοι από 36",
+          "source_grc_sha256": "5769fc04be3f87eb0d09f0cef2b7966447e5a79521f08653ad49418cc81ffe2a",
+          "source_language": "grc",
+          "english": "ATHENA: I knew, Odysseus, and long ago came forth willingly as a guardian on the path of your hunt.\nODYSSEUS: Am I then labouring to good purpose, dear mistress?\nATHENA: These deeds are indeed this man's.\nODYSSEUS: And why did he rush to raise his hand so unreasonably?\nATHENA: Weighed down by anger over Achilles' arms.\nODYSSEUS: Why then did he direct his course against the flocks?\nATHENA: Thinking that he was staining his hand with your blood.\nODYSSEUS: Was that plan really directed against the Argives?\nATHENA: And he would have accomplished it, had I neglected the matter.\nODYSSEUS: With what daring and boldness of mind?\nATHENA: At night he rushed against you alone, by stealth.\nODYSSEUS: Did he come near and reach his goal?\nATHENA: He was already at the doors of the two commanders.\nODYSSEUS: And how was his hand, eager for blood, checked?\nATHENA: I held him back, casting upon his eyes grievous delusions to keep him from that irreparable pleasure. I turned him towards the flocks and the mingled, undivided booty guarded by herdsmen. Rushing among them, he laid waste to the many-horned slaughter all around. At one moment he thought he had the two sons of Atreus in his hands and was killing them himself; at another he fell upon this or that commander. And as the man wandered in his maddening sickness I urged him on, driving him into destructive snares. Then when he rested from this labour, he bound the surviving cattle and brought them and the flocks into his dwelling, thinking that he held men and not horned prey. And now he torments them bound within. I shall show you this manifest sickness too, so that you may see and tell all the Argives. Remain confident and do not take the man for a danger; I shall turn away the light of his eyes and prevent him from seeing your face. You there, who are securing the hands of your captives with bonds, I call you to come here. Ajax, I call you; come out before the dwelling.",
+          "editorial_note": "Ελληνικά: Η Αθηνά δηλώνει την παρέμβασή της· η πλάνη και η δραματική ειρωνεία παραμένουν.\n\nEnglish: Distinguish Athena's intervention from Ajax's delusion and preserve all changes of speaker.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "74",
+          "label": "Στίχοι από 74",
+          "source_grc_sha256": "520ff5f09c6c392bcb7f16db5f2dc500a4b0bbefdabbfe7f878742987a16da5a",
+          "source_language": "grc",
+          "english": "ODYSSEUS: What are you doing, Athena? By no means call him out.\nATHENA: Will you not endure this silently instead of displaying cowardice?\nODYSSEUS: No, by the gods! Let it be enough that he stays within.\nATHENA: What are you afraid might happen? Was he not a man before?\nODYSSEUS: An enemy of this man here, and still so now.\nATHENA: Is it not the sweetest laughter to laugh at one's enemies?\nODYSSEUS: It is enough for me that he remain inside.\nATHENA: Do you shrink from seeing a man manifestly mad?\nODYSSEUS: If he were in his right mind, I would not have withdrawn in fear.\nATHENA: Yet even now he shall not see you here, though you stand near.\nODYSSEUS: How, if he sees with the same eyes?\nATHENA: I shall darken his sight, even while his eyes can see.\nODYSSEUS: Anything may happen when a god contrives it.\nATHENA: Stand silent, then, and remain as you are.\nODYSSEUS: I will stay; but I wish I were elsewhere.\nATHENA: You there, Ajax, I call you a second time. Do you show so little regard for your ally?\nAJAX: Greetings, Athena, greetings, child of Zeus! How well you stood beside me! I will crown you with wholly golden spoils in gratitude for this hunt.\nATHENA: Well said. But tell me this: did you thoroughly dye your spear in the Argive army?\nAJAX: I have cause to boast and do not deny it.\nATHENA: Did you also wield your spear against the sons of Atreus?\nAJAX: So that they will never dishonour Ajax again.\nATHENA: The men are dead, as I understand you.\nAJAX: Now that they are dead, let them take my arms away!",
+          "editorial_note": "Ελληνικά: Το τῷδε τἀνδρί αναφέρεται στον ίδιο τον Οδυσσέα· ο Αίας αγνοεί την πλάνη του.\n\nEnglish: Retain Athena's irony and Ajax's falsely triumphant voice; distinguish the arms he claims from the spear.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "101",
+          "label": "Στίχοι από 101",
+          "source_grc_sha256": "79902df8450e2344e3728521f6126d0796d2d25e2d33a84bd7f3f1a46ed97191",
+          "source_language": "grc",
+          "english": "ATHENA: Well then, the son of Laertes: where does he stand in his dealings with you? Has he escaped you?\nAJAX: Are you asking me where that accursed fox is?\nATHENA: Yes; I mean Odysseus, your adversary.\nAJAX: A most welcome prisoner sits bound inside, mistress. I do not yet want him dead.\nATHENA: Not until you do what, or gain what more?\nAJAX: Not until he is bound to a pillar of the enclosure.\nATHENA: What harm will you then do the unhappy man?\nAJAX: Let him die after first having his back reddened by the lash.\nATHENA: Do not maltreat the unhappy man so.\nAJAX: In other matters, Athena, have your way; but he shall pay this penalty and no other.\nATHENA: Since this is your pleasure, then, use your hand and spare nothing of what you intend.\nAJAX: I go to my task; but this I ask of you, that you always stand beside me as such an ally.\nATHENA: Do you see, Odysseus, how great the gods' power is? Whom could you find more prudent than this man, or better at doing what was timely?\nODYSSEUS: I know no one. Yet I pity the unhappy man, although he is my enemy, because he is yoked to an evil calamity. I consider his situation no more than my own: for I see that all of us who live are nothing but phantoms or a weightless shadow.\nATHENA: Seeing such things, then, never utter an arrogant word against the gods, nor raise yourself in pride if you surpass someone in strength of hand or in the depth of great wealth. For a day brings down and raises up again all human things. The gods love the self-restrained and hate the wicked.",
+          "editorial_note": "Ελληνικά: Η ἐποικτίρω και η κούφη σκιά είναι καίριες· η συμπόνια του Οδυσσέα αντιπαρατίθεται στο γέλιο.\n\nEnglish: Retain the abrupt turn from irony to compassion, the shared mortal vulnerability, and Athena's admonition.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "134",
+          "label": "Στίχοι από 134",
+          "source_grc_sha256": "b348db405aa66b7dcdf4c09a05ea04d90394584865755ca784aa725bc6d5405a",
+          "source_language": "grc",
+          "english": "CHORUS\nSon of Telamon, whose seat is sea-girt Salamis beside the shore, I rejoice when you fare well. But when a stroke from Zeus or a fierce and ill-omened report from the Danaans falls upon you, I am filled with dread and fear like the eye of a fluttering dove. For even now, as this night wanes, great rumours trouble us to your discredit: that you went into the horse-maddened meadow and destroyed the Danaans' cattle and the remaining booty won by the spear, killing them with gleaming iron. Odysseus fashions such whispered tales and carries them into every ear; he persuades them exceedingly, for what he says about you is now easy to believe, and every hearer delights even more than the speaker in insulting you in your distress. When you aim at great souls, you cannot miss; but if anyone said such things of me, he would not persuade them, for envy creeps towards the man who possesses much.\n\nAnd yet the small, apart from the great, are an insecure defence for a tower; the small would stand best alongside the great, and the great be upheld by those smaller than themselves. But it is impossible to teach such judgments beforehand to the foolish. It is by men of that kind that the uproar is raised against you, and we have no strength to ward it off without you, lord. Once they have escaped your eye, they clamour like flocks of birds; but if you appeared, in fear of the great vulture they would suddenly cower, silent and voiceless.",
+          "editorial_note": "Ελληνικά: Το αἰγυπιός αποδίδεται ειδικά ως γύπας· οι κατηγορίες κατά του Οδυσσέα ανήκουν στον Χορό.\n\nEnglish: Retain the bird imagery, mutual dependence of great and small, and the Chorus's partisan perspective.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "172",
+          "label": "Στίχοι από 172",
+          "source_grc_sha256": "48c831d55abeffb42d3aba5918e8b59dee99a1195cdbf641f6562ad2ee425d8c",
+          "source_language": "grc",
+          "english": "CHORUS\nWas it Artemis Tauropolos, daughter of Zeus—O great report, mother of my shame—who drove you against the herds of cattle belonging to the whole people? Was it because she received no return of thanks for some victory, or was cheated of glorious spoils, left without gifts, or deprived of the offering from a deer-hunt? Or did bronze-armoured Enyalius, bearing some grievance over the common spear, exact payment for the outrage through nocturnal devices?",
+          "editorial_note": "Ελληνικά: Το Ταυροπόλα διατηρείται ως λατρευτικό επίθετο· οι τρεις αιτίες τίθενται ως ερωτήματα.\n\nEnglish: Preserve the cult epithet and alternatives as questions, not established causes.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "182",
+          "label": "Στίχοι από 182",
+          "source_grc_sha256": "abe06b991d58d403b4bc2f357e4590c4bcb26eb172350191530508b1af08aff7",
+          "source_language": "grc",
+          "english": "CHORUS\nFor never, son of Telamon, would you of your own mind have gone so far astray as to fall upon the flocks. A sickness from the gods might indeed have come upon you; but may Zeus and Phoebus ward off the evil report of the Argives. And if the great kings or the reckless race descended from Sisyphus secretly contrive and spread deceitful tales, no, lord, do not remain with your eyes fixed in the huts beside the sea and allow the evil report to rise any longer.",
+          "editorial_note": "Ελληνικά: Η θεία νόσος προβάλλεται ως υπόθεση· η Σισυφιδῶν γενεά είναι υπαινιγμός.\n\nEnglish: Preserve divine sickness as conjecture and the hostile reference to the lineage of Sisyphus.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "193",
+          "label": "Στίχοι από 193",
+          "source_grc_sha256": "b017967d7d824cea312067c4273aef5e2f2556d6608fdacfd1a8983375e78e86",
+          "source_language": "grc",
+          "english": "CHORUS\nRise from your seat, where you have remained so long in this agonizing idleness, letting a heaven-high calamity blaze. The insolence of your enemies rushes fearlessly through the wind-swept glens; all exult in laughter, their tongues uttering bitterly painful words. But grief remains with me.",
+          "editorial_note": "Ελληνικά: Η φλεγόμενη ἄτη, η ὕβρις και η αντίθεση προς το άχος διατηρούνται.\n\nEnglish: Keep the blaze, wind-swept landscape and contrasting persistent grief.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "201",
+          "label": "Στίχοι από 201",
+          "source_grc_sha256": "5f0e38cf9cf73372addf2ac2b54f4211319909a31af632f91072caef6d8cf517",
+          "source_language": "grc",
+          "english": "TECMESSA\nComrades of Ajax's ship, descendants of the earth-born Erechtheids, we who care for the distant house of Telamon have cause to groan. For the mighty, terrible, fiercely powerful Ajax now lies stricken by a troubled storm of sickness.\nCHORUS\nWhat burden has this night brought different from the day? Child of the Phrygian Teleutas, speak, since impetuous Ajax, loving you, keeps you as the bride won by his spear. You cannot speak without knowledge.\nTECMESSA\nHow can I speak the unspeakable? You will learn of a burden equal to death. For our renowned Ajax, seized by madness in the night, has been grievously dishonoured. You would see inside the hut the blood-dyed victims slain by his hand, evidence of that man's deeds.",
+          "editorial_note": "Ελληνικά: Η καταγωγή των Ερεχθειδών και η αιχμάλωτη θέση της Τέκμησσας δηλώνονται.\n\nEnglish: Retain the ancestry, captive status and storm-of-sickness image; χρηστήρια is contextually evidence.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "221",
+          "label": "Στίχοι από 221",
+          "source_grc_sha256": "c4a7fad2fc540b7f850071eed9be70e4628a6e98b1b7c1d8f0b86b302494ba35",
+          "source_language": "grc",
+          "english": "CHORUS\nWhat an unbearable and inescapable report you have revealed concerning our fiery man, proclaimed by the great among the Danaans, a tale that widespread talk will magnify! Alas, I fear what is approaching: our conspicuous hero will die, having with a deranged hand slain the beasts together with the herdsmen tending the horses, with dark swords.",
+          "editorial_note": "Ελληνικά: Ο Χορός φοβάται μελλοντική τιμωρία· το περίφαντος μπορεί να χαρακτηρίζει τον ήρωα ή τον δημόσιο χαρακτήρα του θανάτου.\n\nEnglish: Keep the Chorus's fear as prediction and flag the attachment of περίφαντος.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "233",
+          "label": "Στίχοι από 233",
+          "source_grc_sha256": "d426acd3eff197b02338eea20170eab22b2656c6e5039ab80a0689efd083ba83",
+          "source_language": "grc",
+          "english": "TECMESSA\nAlas! From there, from there he came to us bringing the flock in captivity. Some he slew upon the ground inside; others he split in two, striking their flanks. Taking two swift-footed rams, he cut off and threw away the head and the tip of the tongue of one; he bound the other upright to a pillar and struck it with a shrill double lash taken from a great horse-tether, hurling evil curses that some divine power, and no man, had taught him.",
+          "editorial_note": "Ελληνικά: Η διπλή επανάληψη κεῖθεν και το υπερφυσικό αίτιο της πλάνης διατηρούνται.\n\nEnglish: Preserve Tecmessa's testimony and her attribution to a divine power, not an asserted narrator's diagnosis.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "245",
+          "label": "Στίχοι από 245",
+          "source_grc_sha256": "b1f0f5588376c4b16948f0f53ff72a601e4da5a2db8227988ad316127bcd73cf",
+          "source_language": "grc",
+          "english": "CHORUS\nIt is time now for someone to cover his head with a veil and steal away on foot, or sit at the swift rowing bench and put out in a seafaring ship. Such threats do the two ruling sons of Atreus row towards us. I fear that I too may be struck by Ares of stoning and suffer alongside this man, whom an unbearable fate holds fast.",
+          "editorial_note": "Ελληνικά: Οι ναυτικές μεταφορές και ο φόβος συλλογικής τιμωρίας διατηρούνται· λιθόλευστος Ἄρης είναι προσωποποίηση.\n\nEnglish: Retain the rowing metaphors and figurative Ares of stoning.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "257",
+          "label": "Στίχοι από 257",
+          "source_grc_sha256": "ae17f0997ce12a5b7ab39a7a39bea507ac2040bb4f82b1e940af8f925660c81c",
+          "source_language": "grc",
+          "english": "TECMESSA\nNo longer; for like a fierce south wind that rushes upon us without bright lightning, his madness subsides, and now, restored to his senses, he has a new pain. For to look upon one's own sufferings, when no other has had a hand in them, brings on great anguish.",
+          "editorial_note": "Ελληνικά: Η αποκατάσταση της φρόνησης συνοδεύεται από νέο πόνο, όχι από ευτυχία.\n\nEnglish: Preserve the storm simile and distinction between recovery of judgment and relief from suffering.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "263",
+          "label": "Στίχοι από 263",
+          "source_grc_sha256": "c501c3f66c218f97e46eef1a746a01a4e3d2bdb4263c8313a35fad62ef4842b5",
+          "source_language": "grc",
+          "english": "CHORUS: But if it has ceased, I think he has indeed had great good fortune. When the evil is gone, there is less account of it.\nTECMESSA: If someone offered you a choice, which would you take: to enjoy pleasure yourself while grieving your friends, or to grieve with them, sharing their common distress?\nCHORUS: The doubled suffering, woman, is the greater evil.\nTECMESSA: Then we, though not sick ourselves, are now afflicted.\nCHORUS: How have you said that? I do not understand your meaning.\nTECMESSA: That man, when he was in the sickness, himself delighted in the evils that possessed him, while his presence grieved us who were in our senses. But now that it has ceased and he has drawn breath from the sickness, he is wholly driven by grievous sorrow, and we likewise suffer no less than before. Are not these evils twice what they were, instead of single?\nCHORUS: I agree with you, and fear that some blow has come from a god. For how is it that, having recovered, he rejoices no more than when sick?\nTECMESSA: You must know that the matter is indeed so.\nCHORUS: What beginning did the evil have when it fell upon him? Tell us, who share his suffering, what happened.",
+          "editorial_note": "Ελληνικά: Το διπλάζον και το δίς τόσα εξηγούν τη διπλή οδύνη· η εναλλαγή ομιλητών διατηρείται.\n\nEnglish: Keep the ethical distinction between personal pleasure and shared pain, and the argument for doubled suffering.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}

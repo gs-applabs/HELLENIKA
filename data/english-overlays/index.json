@@ -1,7 +1,7 @@
 {
   "format": "HELLENIKA active English overlay index v1",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 971,
+  "expected_new_en": 990,
   "packages": [
     {
       "file": "BDQ02-cleostratus.json",
@@ -67,6 +67,11 @@
       "file": "SYNC01-herodotus-nine-en.json",
       "git_blob": "4367ea5aa4e2bf5a631da34877ab5fb92674b02f",
       "new_en": 9
+    },
+    {
+      "file": "SOPH01-sophocles.json",
+      "git_blob": "69716e01ced5bbec0146a90a7cee78abac7cc5be",
+      "new_en": 19
     }
   ],
   "status": "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"
