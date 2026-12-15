@@ -31,3 +31,7 @@ AES05 full library audit 49412159741 and source snapshot 49412159564 passed. Off
 ## AES07 — Seven Against Thebes complete textual comparison
 
 38 remaining records compared in both languages; 3 Greek and 18 English targeted revisions staged; one revised two-paragraph synopsis covering the disputed transmitted ending. Seven Against Thebes 71/71 compared (AES06 + AES07). Cumulative 178/631 (28.21%) distinct records, 5/10 fully compared works and 5/10 reviewed synopses; remaining 453 records and 5 synopses. Bilingual translation coverage remains 631/631 each. AES06 WPF and source snapshot were running at first AES07 check; P0 49412603654 cancelled. New corrections pending runtime CI and independent critical verification. Session 7/20; original author allocation exceeded. No graphics or independent certification.
+
+## AES08 — Persians partial bilingual comparison
+
+AES07 audit 49413185837, installer 49413185832, snapshot 49413185776 and WPF 49413185740 passed; offline 49413185845 and P0 49413185691 cancelled. AES08: 61/91 previously unchecked Persians records compared in both languages; 2 Greek and 35 English targeted revisions staged. 30 records and the synopsis remain. Cumulative 239/631 (37.88%) distinct records, 5/10 fully compared works and 5/10 revised synopses. Remaining 392 records. Full bilingual translation coverage unchanged. Session 8/20; original allocation exceeded. New runtime CI and independent critical verification pending. No graphics or independent certification.
