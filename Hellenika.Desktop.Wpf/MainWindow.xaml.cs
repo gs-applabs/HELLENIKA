@@ -543,7 +543,9 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(query,"Όρος γλωσσαρίου ή συμφραστικής αναζήτησης");
         var copyCitation=new Button{Content="Αντιγραφή παραπομπής τρέχοντος χωρίου"};
         copyCitation.Click+=(_,args)=>CopyCitation15_OnClick(copyCitation,args);
-        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);
+        var resultStatus=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,6)};
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(resultStatus,System.Windows.Automation.AutomationLiveSetting.Polite);
+        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);header.Children.Add(resultStatus);
         var tabs=new TabControl();
         var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
         var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
@@ -558,15 +560,30 @@ public partial class MainWindow : Window
         var dialog=ReferenceWindow("Γλωσσάρι και συμφραστική αναζήτηση",layout);
         void Search()
         {
-            definitions.ItemsSource=ReferenceTools.Lookup(query.Text).ToArray();
-            hits.ItemsSource=ReferenceTools.Find(book,query.Text);
+            var terms=ReferenceTools.Lookup(query.Text).ToArray();
+            var passages=ReferenceTools.Find(book,query.Text);
+            definitions.ItemsSource=terms;hits.ItemsSource=passages;
+            resultStatus.Text=$"{terms.Length:N0} όροι · {passages.Count:N0} χωρία"+(passages.Count>=250?" (όριο 250)":"")+(string.IsNullOrWhiteSpace(query.Text)?" · εισαγάγετε τύπο λέξης για αναζήτηση χωρίων":"");
         }
         button.Click+=(_,_)=>Search();
         query.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Search();args.Handled=true;}};
-        void OpenHit(){if(hits.SelectedItem is ConcordanceHit hit){_viewModel.TocSelectedIndex=hit.Index;dialog.Close();}}
+        void OpenHit()
+        {
+            if(hits.SelectedItem is not ConcordanceHit hit)return;
+            if(hit.Index<0||hit.Index>=book.Sections.Count||!ReferenceEquals(book,_viewModel.CurrentBook))
+            {resultStatus.Text="Το έργο άλλαξε. Ανοίξτε ξανά το γλωσσάρι.";return;}
+            string reference=book.Sections[hit.Index].Ref;
+            var indices=_viewModel.TableOfContents.Select((section,index)=>(section,index))
+                .Where(x=>!string.IsNullOrWhiteSpace(reference)&&x.section.Ref==reference).Take(2).ToArray();
+            if(indices.Length!=1){resultStatus.Text="Μη μοναδική ή ελλιπής αναφορά χωρίου. Δεν άλλαξε η θέση ανάγνωσης.";return;}
+            _viewModel.TocSelectedIndex=indices[0].index;
+            if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();
+            dialog.Close();
+        }
         hits.MouseDoubleClick+=(_,_)=>OpenHit();
         hits.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenHit();args.Handled=true;}};
         System.Windows.Automation.AutomationProperties.SetName(hits,"Χωρία που περιέχουν τον τύπο λέξης");
+        System.Windows.Automation.AutomationProperties.SetName(definitions,"Όροι εισαγωγικού γλωσσαρίου");
         definitions.MouseDoubleClick+=(_,_)=>{if(definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;}};
         definitions.KeyDown+=(_,args)=>{if(args.Key==Key.Enter&&definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;args.Handled=true;}};
         Search();dialog.ShowDialog();
