@@ -6,7 +6,7 @@ using System.Windows.Interop;
 using System.Windows.Media;
 namespace Hellenika.Desktop.Wpf.Services;
 /// <summary>The stored numbers of the first three themes never change; the rest are the named Opsis.UI palettes.</summary>
-public enum ThemeMode { Dark=0, Light=1, Parchment=2, Midnight=3, Forest=4, Dawn=5, Contrast=6 }
+public enum ThemeMode { Dark=0, Light=1, Parchment=2, Midnight=3, Forest=4, Dawn=5, Contrast=6, Marble=7, Aegean=8, Obsidian=9 }
 /// <summary>The brushes of one theme. AccentFill is the palette accent; Accent is that colour made readable as text.</summary>
 public sealed record ThemePalette(bool IsDark,Color Shell,Color Panel,Color PanelAlt,Color Reader,Color ReaderText,
     Color Foreground,Color Muted,Color Accent,Color Stroke,Color AccentFill,Color OnAccent,Color Hover,Color Selection);
@@ -18,9 +18,10 @@ public static class ThemeManager
     public static string NameOf(ThemeMode mode)=>mode switch
     {
         ThemeMode.Dark=>"Σκοτεινό",ThemeMode.Light=>"Φωτεινό",ThemeMode.Midnight=>"Μεσάνυχτα",ThemeMode.Forest=>"Δάσος",
+        ThemeMode.Marble=>"Μάρμαρο",ThemeMode.Aegean=>"Αιγαίο",ThemeMode.Obsidian=>"Οψιδιανός",
         ThemeMode.Dawn=>"Αυγή",ThemeMode.Contrast=>"Υψηλή αντίθεση",_=>"Περγαμηνή"
     };
-    public static string Label=>"◐  "+NameOf(Current)+" ▾";
+    public static string Label=>NameOf(Current)+" ▾";
     public static ThemeMode Load()
     {
         try {if(File.Exists(PreferencesPath))
@@ -39,6 +40,9 @@ public static class ThemeManager
         ThemeMode.Forest=>Opsis(true,"#0D1410","#18261E","#30483A","#E8F5EC","#7A9484","#48D68C"),
         ThemeMode.Dawn=>Opsis(false,"#FBF6F0","#F5ECE2","#E0D0BE","#2C2018","#927C6A","#D66028"),
         ThemeMode.Contrast=>Opsis(true,"#000000","#0E0E0E","#FFFFFF","#FFFFFF","#C8C8C8","#FFDD00"),
+        ThemeMode.Marble=>Build(false,C("#F5F3EF"),C("#E9E5DD"),C("#FFFFFF"),C("#FAF8F3"),C("#333B38"),C("#333B38"),C("#565D58"),C("#685025"),C("#C8C1B5")),
+        ThemeMode.Aegean=>Build(false,C("#E7EFF3"),C("#DCE7ED"),C("#F7FBFD"),C("#F1F7FA"),C("#203D50"),C("#203D50"),C("#405D70"),C("#285B78"),C("#B5C9D4")),
+        ThemeMode.Obsidian=>Build(true,C("#1C2421"),C("#28322E"),C("#303B35"),C("#202923"),C("#F2E9D8"),C("#F2E9D8"),C("#C0C9BB"),C("#D8BC7B"),C("#52665A")),
         // HELLENIKA's own parchment, the default.
         _=>Build(false,C("#F5F2EB"),C("#E9E4D9"),C("#FFFFFF"),C("#F2E8D1"),C("#514330"),C("#263A40"),C("#625B50"),C("#806239"),C("#CFC3A8"))
     };

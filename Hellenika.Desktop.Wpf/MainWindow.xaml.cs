@@ -126,7 +126,11 @@ public partial class MainWindow : Window
         var menu=new ContextMenu{PlacementTarget=ThemeButton,Placement=PlacementMode.Bottom};
         foreach(var mode in Enum.GetValues<Services.ThemeMode>())
         {
-            var item=new MenuItem{Header=ThemeManager.NameOf(mode),IsChecked=mode==ThemeManager.Current};
+            var palette=ThemeManager.Palette(mode);
+            var swatches=new StackPanel{Orientation=Orientation.Horizontal};
+            foreach(var color in new[]{palette.Panel,palette.Reader,palette.AccentFill})
+                swatches.Children.Add(new Border{Width=12,Height=16,CornerRadius=new CornerRadius(2),Margin=new Thickness(1,0,1,0),Background=new SolidColorBrush(color),BorderBrush=SystemColors.ControlDarkBrush,BorderThickness=new Thickness(1)});
+            var item=new MenuItem{Header=ThemeManager.NameOf(mode),IsChecked=mode==ThemeManager.Current,Icon=swatches};
             item.Click+=(_,_)=>SelectTheme(mode);
             menu.Items.Add(item);
         }
@@ -447,7 +451,7 @@ public partial class MainWindow : Window
         LibraryPanel.Visibility=_focused?Visibility.Collapsed:Visibility.Visible;
         NavigationPanel.Visibility=!_focused && NavColumn.Width.Value>0?Visibility.Visible:Visibility.Collapsed;
         NavigationButton.IsEnabled=!_focused;
-        FocusButton.Content=_focused?"↩  Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
+        FocusButton.Content=_focused?"Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
     }
     private void Library_OnDoubleClick(object sender,MouseButtonEventArgs e)
     {
