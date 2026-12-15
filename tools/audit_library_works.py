@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 from apply_translation_deltas import ROOT, BASE_NAME, stage, apply_base_corrections
 from english_overlay import active_rows
+from reconcile_historical_translations import reconcile
 
 def draft(row):
     return "DRAFT" in str(row.get("status", "")).upper() or row.get("requires_philological_review") is True
@@ -58,6 +59,8 @@ def main():
         names=set(z.namelist())
         catalog=json.loads(z.read("catalog.json"))
         english_overlays=active_rows(z, catalog, idx["base_corpus_sha256"])
+        args.output.mkdir(parents=True,exist_ok=True)
+        reconcile(z, catalog, idx["base_corpus_sha256"], args.output, idx, english_overlays)
         base_doc=json.loads((ROOT/"data/editorial-corrections/HES-05-base.json").read_text(encoding="utf-8"))
         base_works={w["id"]:w for w in catalog["works"]}
         base_names={"editions/"+base_works[e["work_id"]]["bundle"]+".json" for e in base_doc["entries"]}
