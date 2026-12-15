@@ -263,6 +263,8 @@ internal sealed class TranslationDeltaOverlay
     {
         const string prefix = Prefix + "Corrections.";
         var seen = new HashSet<(string Work,string Ref)>();
+        // Reuse immutable source/English anchors across bulk recovered editions.
+        var editionCache = new Dictionary<string, (JsonElement Edition, Dictionary<string, JsonElement> Source, Dictionary<string, JsonElement> English)>(StringComparer.Ordinal);
         foreach (var name in typeof(TranslationDeltaOverlay).Assembly.GetManifestResourceNames()
             .Where(n => n.StartsWith(prefix,StringComparison.Ordinal) && n.EndsWith("-base.json",StringComparison.Ordinal))
             .OrderBy(n => n,StringComparer.Ordinal))
@@ -275,11 +277,23 @@ internal sealed class TranslationDeltaOverlay
             {
                 var key = (Work:S(e,"work_id"), Ref:S(e,"ref"));
                 Require(seen.Add(key) && works.ContainsKey(key.Work),"duplicate or unknown base correction");
-                var member = archive.GetEntry("editions/" + S(works[key.Work],"bundle") + ".json") ?? throw new InvalidDataException("Missing edition");
-                using var stream = member.Open();
-                using var ed = JsonDocument.Parse(stream);
-                var edition = ed.RootElement;
-                var src = edition.GetProperty("sections").EnumerateArray().Single(s => S(s,"ref") == key.Ref);
+                if (!editionCache.TryGetValue(key.Work, out var cached))
+                {
+                    var member = archive.GetEntry("editions/" + S(works[key.Work],"bundle") + ".json") ?? throw new InvalidDataException("Missing edition");
+                    using var stream = member.Open();
+                    using var ed = JsonDocument.Parse(stream);
+                    var rootEdition = ed.RootElement.Clone();
+                    var sourceAnchors = rootEdition.GetProperty("sections").EnumerateArray()
+                        .ToDictionary(s => S(s,"ref"), StringComparer.Ordinal);
+                    var englishAnchors = rootEdition.TryGetProperty("views", out var allViews) && allViews.TryGetProperty("en", out var allEnglish)
+                        ? allEnglish.EnumerateArray().ToDictionary(v => S(v,"ref"), StringComparer.Ordinal)
+                        : new Dictionary<string, JsonElement>(StringComparer.Ordinal);
+                    cached = (rootEdition, sourceAnchors, englishAnchors);
+                    editionCache.Add(key.Work, cached);
+                }
+                var edition = cached.Edition;
+                Require(cached.Source.ContainsKey(key.Ref),"missing base editorial source");
+                var src = cached.Source[key.Ref];
                 Require(S(src,"label") == S(e,"label") && Sha(S(src,"grc")) == S(e,"source_grc_sha256"),"base editorial source mismatch");
                 bool hasGreek = e.TryGetProperty("greek",out var g), hasEnglish = e.TryGetProperty("english",out var en);
                 Require(hasGreek || hasEnglish,"empty base correction");
@@ -303,11 +317,8 @@ internal sealed class TranslationDeltaOverlay
                 if (hasEnglish)
                 {
                     Require(!_english.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"English correction overlaps overlay");
-                    var views = edition.TryGetProperty("views",out var v) && v.TryGetProperty("en",out var rows)
-                        ? rows.EnumerateArray().Where(b=>S(b,"ref")==key.Ref).ToArray() : Array.Empty<JsonElement>();
-                    Require(views.Length<=1,"duplicate base English view");
-                    bool view = views.Length==1;
-                    string oldText = S(view ? views[0] : src,"en"), newText = S(en,"revised");
+                    bool view = cached.English.TryGetValue(key.Ref,out var baseEnglish);
+                    string oldText = S(view ? baseEnglish : src,"en"), newText = S(en,"revised");
                     Require(S(en,"origin")== (view ? "view" : "section") && oldText==S(en,"original") && !string.IsNullOrWhiteSpace(oldText)
                         && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view)),"stale base English correction");
                 }
