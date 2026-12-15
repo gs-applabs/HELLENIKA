@@ -743,7 +743,7 @@ public partial class MainWindow : Window
         new("hgw","Αθήνα","Σπουδές στην Ακαδημία","https://plato.stanford.edu/entries/aristotle/",37.98,23.73),
         new("hgw","Άσσος","Περίοδος φιλοσοφικής δραστηριότητας","https://plato.stanford.edu/entries/aristotle/",39.49,26.34),
         new("hgw","Λέσβος","Περίοδος έρευνας και διδασκαλίας","https://plato.stanford.edu/entries/aristotle/",39.2,26.3),
-        new("buo","Κολωνός (Αθήνα)","Τόπος γέννησης Σοφοκλή κατά την παράδοση","https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html",37.99,23.71),
+        new("buo","Κολωνός (Αθήνα)","Τόπος γέννησης Σοφοκλή κατά την παράδοση","https://academic.oup.com/liverpool-scholarship-online/book/38195/chapter-abstract/333106584",37.99,23.71),
         new("elu","Αλικαρνασσός","Παραδοσιακός τόπος γέννησης Ηροδότου","https://www.iranicaonline.org/articles/herodotus/",37.03,27.43)
     ];
     private void AuthorPlaces15_OnClick(object sender,RoutedEventArgs e)
