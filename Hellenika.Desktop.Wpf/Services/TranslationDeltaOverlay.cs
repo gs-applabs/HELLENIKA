@@ -351,7 +351,7 @@ internal sealed class TranslationDeltaOverlay
                     string oldText = S(view ? baseEnglish : src,"en"), newText = S(en,"revised");
                     var credit = HistoricalEnglishCredit(e);
                     Require(S(en,"origin")== (view ? "view" : "section") && oldText==S(en,"original") && !string.IsNullOrWhiteSpace(oldText)
-                        && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view,credit,S(e,"editorial_note"))),"stale base English correction");
+                        && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view,credit,e.TryGetProperty("editorial_note",out var note) && note.ValueKind == JsonValueKind.String ? note.GetString() ?? "" : "")),"stale base English correction");
                     if (credit != null)
                     {
                         if (!_englishCredits.TryGetValue(key.Work,out var credits))

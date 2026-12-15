@@ -59,6 +59,25 @@ class BaseEditorialOverlayTest(unittest.TestCase):
         self.assertEqual(e["directGreek"]["sections"]["1"][0]["text"],"new Greek")
         self.assertTrue(e["directGreek"]["sections"]["1"][0]["requires_philological_review"])
         self.assertEqual(e["views"]["en"][0]["en"],"new English")
+    def test_historical_base_recovery_keeps_credit_and_validates_before_mutation(self):
+        self.entry["source_provenance"] = {"kind": "historical_translation", "translator": "Jebb",
+            "credit": "Jebb / Perseus Digital Library", "source_url": "https://example.org/source",
+            "source_blob": "a" * 40, "source_card": "1", "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "alignment": "exact card"}
+        self.entry["editorial_note"] = "Source recovery"
+        invalid = copy.deepcopy(self.doc)
+        del invalid["entries"][0]["source_provenance"]["license"]
+        with self.assertRaises(ValueError):
+            apply_base_corrections(self.ed,self.base,self.works,invalid,"hash")
+        self.assertEqual(self.ed,self.base)
+        self.assertEqual(apply_base_corrections(self.ed,self.base,self.works,self.doc,"hash"),2)
+        row = self.ed["editions/b.json"]["views"]["en"][0]
+        self.assertEqual(row["en"],"new English")
+        self.assertEqual(row["status"],"HISTORICAL_TRANSLATION_REVIEW_PENDING")
+        self.assertEqual(row["source_provenance"],self.entry["source_provenance"])
+        self.assertIn("Jebb / Perseus Digital Library",row["source"])
+        self.assertEqual(row["editorial_note"],"Source recovery")
+        self.assertTrue(row["requires_philological_review"])
     def test_stale_english_does_not_apply_greek(self):
         self.entry["english"]["original"]="stale"
         before=copy.deepcopy(self.ed)
