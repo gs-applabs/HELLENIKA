@@ -30,6 +30,7 @@ public partial class MainWindow : Window
     private bool _focused;
     private bool _syncing;
     private bool _distractionFree;
+    private bool _readerTypographyReady;
     private Visibility _oldTocVisibility;
     private Visibility _oldSideVisibility;
     private readonly System.Windows.Threading.DispatcherTimer _autosave=new(){Interval=TimeSpan.FromSeconds(2)};
@@ -45,6 +46,9 @@ public partial class MainWindow : Window
         ThemeManager.Apply(ThemeManager.Load());
         ThemeButton.Content=ThemeManager.Label;
         ReaderPaper15.SelectedIndex=ThemeManager.ReaderPaperMode;
+        FontChoice.SelectedIndex=ThemeManager.ReaderFontChoice;
+        MarginChoice.SelectedIndex=ThemeManager.ReaderMarginChoice;
+        _readerTypographyReady=true;
         SizeChanged+=(_,e)=>UpdateHeader15(e.NewSize.Width);
         Loaded+=(_,_)=>UpdateHeader15(ActualWidth);
         SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(this);
@@ -846,6 +850,8 @@ public partial class MainWindow : Window
         string family=(FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString()??"Georgia";
         double padding=MarginChoice.SelectedIndex switch{0=>8,2=>36,_=>18};
         foreach(var box in new[]{LeftReader,RightReader,ThirdReader}){box.FontFamily=new FontFamily(family);box.Padding=new Thickness(padding,12,padding,12);}
+        if(_readerTypographyReady&&FontChoice.SelectedIndex>=0&&MarginChoice.SelectedIndex>=0)
+            ThemeManager.SetReaderTypography(FontChoice.SelectedIndex,MarginChoice.SelectedIndex);
     }
     private void ToggleReaderFocus()
     {
@@ -906,6 +912,11 @@ public partial class MainWindow : Window
         {ToggleReaderFocus();e.Handled=true;}
         else if(Keyboard.Modifiers==ModifierKeys.Alt && (e.Key==Key.Left || e.Key==Key.Right || e.SystemKey==Key.Left || e.SystemKey==Key.Right))
         {var command=(e.Key==Key.Left || e.SystemKey==Key.Left)?_viewModel.PreviousSectionCommand:_viewModel.NextSectionCommand;if(command.CanExecute(null))command.Execute(null);e.Handled=true;}
+        else if(_focused&&Keyboard.Modifiers==ModifierKeys.Control&&(e.Key is Key.Add or Key.OemPlus or Key.Subtract or Key.OemMinus or Key.D0 or Key.NumPad0))
+        {
+            _viewModel.ReaderFontSize=e.Key is Key.D0 or Key.NumPad0?20:_viewModel.ReaderFontSize+(e.Key is Key.Add or Key.OemPlus?2:-2);
+            e.Handled=true;
+        }
         else if(Keyboard.Modifiers==(ModifierKeys.Control|ModifierKeys.Shift) && e.Key==Key.F)
         {if(!_focused)ToggleReaderFocus();if(_distractionFree)ToggleDistractionFree();FindBox.Focus();FindBox.SelectAll();e.Handled=true;}
         else if(Keyboard.Modifiers.HasFlag(ModifierKeys.Control) && e.Key==Key.F)
