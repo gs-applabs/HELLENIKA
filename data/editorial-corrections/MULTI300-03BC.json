@@ -1,0 +1,113 @@
+{
+  "format": "HELLENIKA editorial correction overlay v1",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "status": "AI_REVIEWED_DRAFT",
+  "source_reviews": [
+    "data/editorial-reviews/MULTI300-03B.json",
+    "data/editorial-reviews/MULTI300-03C.json"
+  ],
+  "entries": [
+    {
+      "work_id": "aaa-ab",
+      "ref": "7",
+      "label": "book 3.5",
+      "source_grc_sha256": "503e6d98069cc0c2df466d203cdde9720b4857624f40774a0ec80cf8d6bc257b",
+      "delta_pass": 408,
+      "delta_git_blob": "a27a130c698295d6fdaeeb5aa6967b9ff41476af",
+      "original_el": "για να τη φυλάει, ώσπου να επιστρέψει ο ίδιος ή κάποιος άλλος από τη γενιά του, παιδί ή εγγονός. Εκείνος έφυγε για τη γη της Κολχίδας.",
+      "revised_el": "για να τη φυλάει, ώσπου να επιστρέψει ο ίδιος ή κάποιος άλλος από τη γενιά του, παιδί ή εγγονός. Εκείνος έφτασε στη γη της Κολχίδας.",
+      "editorial_note": "εἰσόκεν: έως ότου· ἵκετο σημαίνει έφτασε, όχι απλώς αναχώρησε."
+    },
+    {
+      "work_id": "hps-ag",
+      "ref": "5",
+      "label": "book 2.4",
+      "source_grc_sha256": "605ebce7a90e5e75f669f5825cb8c400419c1812cd8bd690a6c3624d81c8ebed",
+      "delta_pass": 417,
+      "delta_git_blob": "2c6d241e680691cf1bf30bac1f9c621a835ba45c",
+      "original_el": "έβλαψε εκείνο που ενδέχεται να του τύχει και του ίδιου· γιατί όσο μεγάλη κι αν είναι η ευπορία του, επισφαλώς",
+      "revised_el": "αδίκησε εκείνο που ενδέχεται κάποτε να συμμεριστεί και ο ίδιος· γιατί όσο μεγάλη κι αν είναι η ευπορία του, επισφαλώς",
+      "editorial_note": "μεταλήψεται: ενδέχεται να συμμεριστεί την ίδια φτώχεια, όχι απλώς αόριστο πάθημα."
+    },
+    {
+      "work_id": "hps-be",
+      "ref": "4",
+      "label": "book 12.1",
+      "source_grc_sha256": "4ccebbd437d90b02d85058afb0f91a9580ca5b990e96a4979a22febfd4d057c5",
+      "delta_pass": 420,
+      "delta_git_blob": "0fbb624de784ec08152800992122689a51bb0930",
+      "original_el": "Ω δυστυχισμένε, γιατί δεν κοιμάσαι; Δεν είναι απόκτημα",
+      "revised_el": "Ω δυστυχισμένε, γιατί δεν κοιμάσαι; Δεν είναι κέρδος",
+      "editorial_note": "εὕρεσις: εύρεση/κέρδος, σε αντίθεση με ἀφαίρεσις."
+    },
+    {
+      "work_id": "dam-aa",
+      "ref": "2",
+      "label": "book 1.2",
+      "source_grc_sha256": "40044efdee653cdf0b72316a70ae9f4ce71ba3be1333915e25b5481960f9c1f7",
+      "delta_pass": 423,
+      "delta_git_blob": "ea0eedbacb027b0d6c2e549edd1b969e852df2e7",
+      "original_el": "κάποια ή χάλκινη",
+      "revised_el": "κάποια ή χάλκινος",
+      "editorial_note": "χαλκοῦς: αρσενικό επίθετο που συμφωνεί με ποδανιπτήρ στο επόμενο ref."
+    },
+    {
+      "work_id": "dam-aa",
+      "ref": "3",
+      "label": "book 1.3",
+      "source_grc_sha256": "44f29f9d87f48371d9087fde397c34f1452cf1fcb5921a36a270cd754cf91ccd",
+      "delta_pass": 423,
+      "delta_git_blob": "ea0eedbacb027b0d6c2e549edd1b969e852df2e7",
+      "original_el": "λεκάνη για τα πόδια ή λέβητας.",
+      "revised_el": "ποδονιπτήρας [λεκάνη για τα πόδια] ή λέβητας.",
+      "editorial_note": "ποδανιπτήρ: λεκάνη πλυσίματος ποδιών· λέβης αγγείο."
+    },
+    {
+      "work_id": "dxy-ac",
+      "ref": "13",
+      "label": "book 12.2",
+      "source_grc_sha256": "627db414fcf391ec9354e8bade1b62d00908f2fe0fca98a498a27b07093f2e7d",
+      "delta_pass": 430,
+      "delta_git_blob": "9cf46fb957008093b7819d3261ae380cfece8eee",
+      "original_el": "υμέναιο να τραγουδάτε, γαμήλιο",
+      "revised_el": "υμέναιο να τραγουδάτε,",
+      "editorial_note": "ὑμέναιος: γαμήλιο άσμα· ὑμνεῖτε προστακτική πληθυντικού· το γαμικόν αποδίδεται στο επόμενο ref μαζί με το τε."
+    },
+    {
+      "work_id": "dxy-ac",
+      "ref": "14",
+      "label": "book 12.3",
+      "source_grc_sha256": "328b69d951b3979c6c367f569e930d59f1264fce50630fe549346546f9affd2e",
+      "delta_pass": 430,
+      "delta_git_blob": "9cf46fb957008093b7819d3261ae380cfece8eee",
+      "original_el": "άσμα μάλιστα.",
+      "revised_el": "και γαμήλιο.",
+      "editorial_note": "τε: συμπλεκτικό μόριο, δεν σημαίνει μάλιστα."
+    },
+    {
+      "work_id": "efq-ac",
+      "ref": "4",
+      "label": "book 3.2",
+      "source_grc_sha256": "5f007a0be4ee33dd3f39b1f6afd8eaff3f1a61331ffe37a333cd7570293c9ec3",
+      "delta_pass": 431,
+      "delta_git_blob": "10719feb248e5b875065e260bbc0c73fb7e7654e",
+      "original_el": "παραμελήσεις.",
+      "revised_el": "παραβλέψεις.",
+      "editorial_note": "περιίδῃς: παραβλέψεις/αφήσεις αβοήθητο."
+    },
+    {
+      "work_id": "efq-ac",
+      "ref": "20",
+      "label": "book 18",
+      "source_grc_sha256": "b2ae8d8ed6e00d859c2ceaa418ffd05a6a70cbada5cbff31fd2ca36fd0df2878",
+      "delta_pass": 431,
+      "delta_git_blob": "10719feb248e5b875065e260bbc0c73fb7e7654e",
+      "original_el": "Μανδύας από αγναφισμένο ύφασμα.",
+      "revised_el": "Μανδύας από ύφασμα που δεν έχει υποστεί γνάψιμο.",
+      "editorial_note": "ἄγναπτος: ύφασμα που δεν έχει υποστεί γνάψιμο, όχι αγναφισμένο με καταφατική σημασία."
+    }
+  ],
+  "counts": {
+    "entries": 9
+  }
+}
