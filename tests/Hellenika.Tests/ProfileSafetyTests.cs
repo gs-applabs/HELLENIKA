@@ -76,6 +76,9 @@ public sealed class ProfileSafetyTests : IDisposable
         Assert.Equal(new[]{"ἀρετή","English"},new App15DiskTextIndex(_folder).Read<string[]>("rev1"));
         Assert.Null(index.Read<string[]>("rev2"));
         var path=Assert.Single(Directory.GetFiles(_folder,"*.idx"));
+        File.SetLastWriteTimeUtc(path,DateTime.UtcNow.AddDays(-7));
+        Assert.NotNull(index.Read<string[]>("rev1"));
+        Assert.True(File.GetLastWriteTimeUtc(path)>DateTime.UtcNow.AddDays(-1));
         var bytes=File.ReadAllBytes(path);bytes[^1]^=1;File.WriteAllBytes(path,bytes);
         Assert.Null(index.Read<string[]>("rev1"));
         index.Write("rev1",new[]{"new"});
