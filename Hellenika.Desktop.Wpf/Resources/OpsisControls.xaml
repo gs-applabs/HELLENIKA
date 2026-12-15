@@ -91,7 +91,9 @@
   <Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
   <Setter Property="Background" Value="{DynamicResource PanelAltBrush}"/>
   <Setter Property="BorderBrush" Value="{DynamicResource StrokeBrush}"/>
-  <Setter Property="MinHeight" Value="28"/>
+  <Setter Property="MinHeight" Value="36"/>
+  <Setter Property="UseLayoutRounding" Value="True"/>
+  <Setter Property="SnapsToDevicePixels" Value="True"/>
   <Setter Property="MaxDropDownHeight" Value="360"/>
   <Setter Property="ScrollViewer.CanContentScroll" Value="True"/>
   <Setter Property="ItemsPanel"><Setter.Value><ItemsPanelTemplate><VirtualizingStackPanel/></ItemsPanelTemplate></Setter.Value></Setter>
@@ -112,14 +114,15 @@
       <ContentPresenter Margin="10,2,26,2" VerticalAlignment="Center" HorizontalAlignment="Left" IsHitTestVisible="False"
                         Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" ContentTemplateSelector="{TemplateBinding ItemTemplateSelector}"/>
       <Border x:Name="Ring" BorderBrush="{DynamicResource AccentFillBrush}" BorderThickness="2" CornerRadius="8" Visibility="Collapsed" IsHitTestVisible="False"/>
-      <Popup x:Name="PART_Popup" IsOpen="{TemplateBinding IsDropDownOpen}" Placement="Bottom" AllowsTransparency="True" Focusable="False" PopupAnimation="Fade">
+      <Popup x:Name="PART_Popup" IsOpen="{TemplateBinding IsDropDownOpen}" Placement="Bottom" AllowsTransparency="True" Focusable="False" PopupAnimation="None">
        <Border MinWidth="{TemplateBinding ActualWidth}" MaxHeight="{TemplateBinding MaxDropDownHeight}" Margin="0,3,0,0" Padding="4" CornerRadius="8"
                Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1">
-        <ScrollViewer CanContentScroll="True"><ItemsPresenter KeyboardNavigation.DirectionalNavigation="Contained"/></ScrollViewer>
+        <ScrollViewer CanContentScroll="True" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"><ItemsPresenter KeyboardNavigation.DirectionalNavigation="Contained"/></ScrollViewer>
        </Border>
       </Popup>
      </Grid>
      <ControlTemplate.Triggers>
+      <Trigger Property="IsDropDownOpen" Value="True"><Setter TargetName="Ring" Property="Visibility" Value="Visible"/></Trigger>
       <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="Ring" Property="Visibility" Value="Visible"/></Trigger>
       <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger>
      </ControlTemplate.Triggers>
