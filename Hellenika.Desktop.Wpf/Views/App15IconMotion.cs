@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
@@ -62,6 +63,7 @@ public static class App15IconMotion
         private MenuItem? menuItem;
         private Window? window;
         private bool connected;
+        private readonly Dictionary<(Animatable Target, DependencyProperty Property), AnimationClock> activeClocks = new();
         private bool Idle => mode is "PageIdle" or "GlobeIdle";
         private bool Allowed => connected && element.IsVisible && !UserReduced && SystemParameters.ClientAreaAnimation
             && !SystemParameters.HighContrast && (window == null || (window.IsActive && window.WindowState != WindowState.Minimized))
@@ -191,18 +193,30 @@ public static class App15IconMotion
             Animate(scale, ScaleTransform.ScaleYProperty, 1, peak, 1, ms);
         }
 
-        private static void Animate(Animatable target, DependencyProperty property, double start, double mid, double end, int ms, bool loop = false)
+        private void Animate(Animatable target, DependencyProperty property, double start, double mid, double end, int ms, bool loop = false)
         {
             var a = new DoubleAnimationUsingKeyFrames { Duration = TimeSpan.FromMilliseconds(ms), FillBehavior = FillBehavior.Stop };
             a.KeyFrames.Add(new LinearDoubleKeyFrame(start, KeyTime.FromTimeSpan(TimeSpan.Zero)));
             a.KeyFrames.Add(new EasingDoubleKeyFrame(mid, KeyTime.FromTimeSpan(TimeSpan.FromMilliseconds(ms / 2.0)), new CubicEase { EasingMode = EasingMode.EaseInOut }));
             a.KeyFrames.Add(new EasingDoubleKeyFrame(end, KeyTime.FromTimeSpan(TimeSpan.FromMilliseconds(ms)), new CubicEase { EasingMode = EasingMode.EaseInOut }));
             if (loop) a.RepeatBehavior = RepeatBehavior.Forever;
-            target.BeginAnimation(property, a, HandoffBehavior.SnapshotAndReplace);
+            var key = (target, property);
+            var clock = a.CreateClock();
+            activeClocks[key] = clock;
+            if (!loop)
+                clock.Completed += (_, _) =>
+                {
+                    // Ignore completion from a superseded hover/click or an unloaded element.
+                    if (!activeClocks.TryGetValue(key, out var current) || !ReferenceEquals(current, clock)) return;
+                    activeClocks.Remove(key);
+                    target.ApplyAnimationClock(property, null);
+                };
+            target.ApplyAnimationClock(property, clock, HandoffBehavior.SnapshotAndReplace);
         }
 
         private void Reset()
         {
+            activeClocks.Clear();
             scale.BeginAnimation(ScaleTransform.ScaleXProperty, null);
             scale.BeginAnimation(ScaleTransform.ScaleYProperty, null);
             rotate.BeginAnimation(RotateTransform.AngleProperty, null);
