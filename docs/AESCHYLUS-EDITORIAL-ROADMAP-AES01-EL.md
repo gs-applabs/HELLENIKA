@@ -35,3 +35,7 @@ AES05 full library audit 49412159741 and source snapshot 49412159564 passed. Off
 ## AES08 — Persians partial bilingual comparison
 
 AES07 audit 49413185837, installer 49413185832, snapshot 49413185776 and WPF 49413185740 passed; offline 49413185845 and P0 49413185691 cancelled. AES08: 61/91 previously unchecked Persians records compared in both languages; 2 Greek and 35 English targeted revisions staged. 30 records and the synopsis remain. Cumulative 239/631 (37.88%) distinct records, 5/10 fully compared works and 5/10 revised synopses. Remaining 392 records. Full bilingual translation coverage unchanged. Session 8/20; original allocation exceeded. New runtime CI and independent critical verification pending. No graphics or independent certification.
+
+## AES09 — Persians complete textual comparison
+
+30 remaining records compared in both languages; 1 Greek and 21 English targeted revisions staged; one revised two-paragraph synopsis. Persians 91/91 compared (AES08 + AES09). Cumulative 269/631 (42.63%) distinct records, 6/10 fully compared works and 6/10 revised synopses; remaining 362 records and 4 synopses. Bilingual translation coverage remains 631/631 each. AES08 CI snapshot, WPF and P0 were running at first check; new corrections pending runtime CI and independent critical verification. Session 9/20; original author allocation exceeded. No graphics or independent certification.
