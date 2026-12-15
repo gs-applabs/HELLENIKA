@@ -39,3 +39,7 @@ AES07 audit 49413185837, installer 49413185832, snapshot 49413185776 and WPF 494
 ## AES09 — Persians complete textual comparison
 
 30 remaining records compared in both languages; 1 Greek and 21 English targeted revisions staged; one revised two-paragraph synopsis. Persians 91/91 compared (AES08 + AES09). Cumulative 269/631 (42.63%) distinct records, 6/10 fully compared works and 6/10 revised synopses; remaining 362 records and 4 synopses. Bilingual translation coverage remains 631/631 each. AES08 CI snapshot, WPF and P0 were running at first check; new corrections pending runtime CI and independent critical verification. Session 9/20; original author allocation exceeded. No graphics or independent certification.
+
+## AES10 — Eumenides partial bilingual comparison
+
+AES09 audit 49457590568, installer 49457590587, snapshot 49457590590 and WPF 49457590441 passed; offline 49457590416 and P0 49457590501 cancelled. AES10: 53/72 previously unchecked catalogue records of Eumenides compared in both languages; two records (354a and 372a) repeat corresponding source passages and remain distinct catalogue anchors, not distinct Greek passages. 5 Greek and 26 English targeted revisions staged. 19 records and the synopsis remain. Cumulative 322/631 (51.03%) catalogue records compared, 6/10 fully compared works and 6/10 revised synopses. Remaining 309 records. Full bilingual translation coverage unchanged. Session 10/20; original allocation exceeded. New runtime CI and independent critical verification pending. No graphics or independent certification.
