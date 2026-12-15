@@ -168,6 +168,8 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(HeaderBrand15,"Ελληνική Γραμματεία");
         HeaderSearch15.Margin=compactReader?new Thickness(0,3,0,0):new Thickness(0,8,0,0);
         SearchBox.Height=compactReader?34:42;
+        ReaderToolsScroll15.HorizontalScrollBarVisibility=ReaderActionsScroll15.HorizontalScrollBarVisibility=compactReader?ScrollBarVisibility.Auto:ScrollBarVisibility.Disabled;
+        if(!compactReader){ReaderToolsScroll15.ScrollToHorizontalOffset(0);ReaderActionsScroll15.ScrollToHorizontalOffset(0);}
     }
     private void ReaderPaper15_OnChanged(object sender,SelectionChangedEventArgs e)
     {
@@ -736,7 +738,7 @@ public partial class MainWindow : Window
         _distractionFree=!_distractionFree;
         if(_distractionFree){_oldTocVisibility=TocPanel.Visibility;_oldSideVisibility=SidePanel.Visibility;TocPanel.Visibility=SidePanel.Visibility=Visibility.Collapsed;}
         else{TocPanel.Visibility=_oldTocVisibility;SidePanel.Visibility=_oldSideVisibility;}
-        foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderTools,ReaderActions})
+        foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderToolsScroll15,ReaderActionsScroll15})
             element.Visibility=_distractionFree?Visibility.Collapsed:Visibility.Visible;
         if(_distractionFree)LeftReader.Focus();
     }
