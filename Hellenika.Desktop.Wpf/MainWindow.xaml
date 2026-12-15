@@ -10,12 +10,12 @@
   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
   <!-- Header + toolbar, single theme switch cycling Dark, Light, Parchment. -->
   <Border x:Name="ShellHeader" Grid.Row="0" Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1">
-   <Grid Margin="14,10,14,10">
+   <Grid x:Name="HeaderGrid15" Margin="14,10,14,10">
     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
     <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
     <StackPanel x:Name="HeaderBrand15" Orientation="Horizontal" VerticalAlignment="Center">
      <Viewbox Width="40" Height="40" Margin="0,0,10,0" IsHitTestVisible="False"><Canvas Width="128" Height="128"><Rectangle Canvas.Left="4" Canvas.Top="4" Width="120" Height="120" RadiusX="23" RadiusY="23" Fill="#24483D"/><Path Fill="#E8D4A2" Data="M20,45 L64,19 L108,45 Z M22,49 H106 V55 H22 Z M30,59 H40 V82 H30 Z M48,59 H58 V82 H48 Z M66,59 H76 V82 H66 Z M84,59 H94 V82 H84 Z"/><Path Fill="#E8D4A2" Data="M20,87 L33,84 L46,85 L64,93 L82,85 L95,84 L108,87 V108 L95,105 L82,106 L64,114 L46,106 L33,105 L20,108 Z"/><Path Stroke="#24483D" StrokeThickness="2.6" Data="M64,93 V113 M29,93 L42,92 L54,97 M74,97 L86,92 L99,93"/><Path Fill="#E8D4A2" Stroke="#24483D" StrokeThickness="1.5" Data="M64,93 Q83,77 105,80 L105,94 Q84,90 64,103 Z" motion:App15IconMotion.Mode="PageIdle"/></Canvas></Viewbox>
-     <StackPanel VerticalAlignment="Center">
+     <StackPanel x:Name="HeaderBrandText15" VerticalAlignment="Center">
      <TextBlock FontFamily="Georgia" FontSize="21" Foreground="{DynamicResource AccentBrush}" Text="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ"/>
      <TextBlock FontSize="12" Foreground="{DynamicResource MutedBrush}" Text="Ἡ βιβλιοθήκη τῆς Ἑλληνικῆς Σκέψεως"/>
      </StackPanel>
