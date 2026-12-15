@@ -167,10 +167,13 @@
      </DataTemplate></ListBox.ItemTemplate>
     </ListBox>
     <ListBox Grid.Row="2" Visibility="{Binding AuthorsVisibility}" ItemsSource="{Binding AuthorItems}"
-      MouseLeftButtonUp="Authors_OnMouseUp" KeyDown="Authors_OnKeyDown" AutomationProperties.Name="Συγγραφείς" Background="Transparent" BorderThickness="0"
+      MouseLeftButtonUp="Authors_OnMouseUp" KeyDown="Authors_OnKeyDown" AutomationProperties.Name="Συγγραφείς" HorizontalContentAlignment="Stretch" TextSearch.TextPath="Caption" Background="Transparent" BorderThickness="0"
       ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
-      <ListBox.ItemTemplate><DataTemplate><Border Margin="3" Padding="9" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1">
-       <TextBlock Text="{Binding Caption}" TextWrapping="Wrap" Foreground="{DynamicResource ForegroundBrush}" FontFamily="Georgia" FontSize="15"/>
+      <ListBox.ItemTemplate><DataTemplate><Border Margin="3" Padding="12,10" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" CornerRadius="9">
+       <DockPanel>
+        <Path DockPanel.Dock="Left" Data="M2,7 L13,1 L24,7 Z M4,10 H22 M6,10 V21 M12,10 V21 M19,10 V21 M3,21 H23 M1,24 H25" Stroke="{DynamicResource AccentBrush}" StrokeThickness="1.6" StrokeLineJoin="Round" Margin="0,0,12,0" VerticalAlignment="Center"/>
+        <TextBlock Text="{Binding Caption}" TextWrapping="Wrap" Foreground="{DynamicResource ForegroundBrush}" FontFamily="Georgia" FontSize="16" VerticalAlignment="Center"/>
+       </DockPanel>
       </Border></DataTemplate></ListBox.ItemTemplate>
     </ListBox>
    </Grid>
