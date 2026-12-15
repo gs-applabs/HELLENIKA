@@ -1,0 +1,123 @@
+{
+  "format": "HELLENIKA editorial correction overlay v1",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "status": "AI_REVIEWED_DRAFT",
+  "source_reviews": [
+    "data/editorial-reviews/MULTI300-01A.json",
+    "data/editorial-reviews/MULTI300-01B.json",
+    "data/editorial-reviews/MULTI300-01C.json",
+    "data/editorial-reviews/MULTI300-01D.json"
+  ],
+  "entries": [
+    {
+      "work_id": "fim-aa",
+      "ref": "42",
+      "label": "book 36.1",
+      "source_grc_sha256": "bb0756f27972a008ca09548f740caaca1095565f85b580c657f5e8f93feb994d",
+      "delta_pass": 346,
+      "delta_git_blob": "2240d27c697bf2b7f54eabcacbb30f808c289c18",
+      "original_el": "Κι έτρωγα τον εαυτό μου, σαν",
+      "revised_el": "Και τρώω τον εαυτό μου, σαν",
+      "editorial_note": "Ἔδω: ενεστώτας α΄ ενικού, όχι παρατατικός."
+    },
+    {
+      "work_id": "fim-ab",
+      "ref": "28",
+      "label": "book 1.1",
+      "source_grc_sha256": "8186663d8004016b4deb9ec141519cd68074fb4b8ed62af20828903731410d87",
+      "delta_pass": 402,
+      "delta_git_blob": "6ad3c306075fd2632337479aa29ec561390c51dd",
+      "original_el": "Κι έτρωγα τον εαυτό μου σαν",
+      "revised_el": "Και τρώω τον εαυτό μου σαν",
+      "editorial_note": "Ἔδω: ενεστώτας· συμφιλίωση με την παράλληλη μαρτυρία."
+    },
+    {
+      "work_id": "dkc-aa",
+      "ref": "7",
+      "label": "book 5.1",
+      "source_grc_sha256": "d7ee0d9ab44bb86feba9e088c55509f6a41c3006a27a48772e9ed8fcf33f63ef",
+      "delta_pass": 404,
+      "delta_git_blob": "920f95746fc23276cad3924a49f3570a54511570",
+      "original_el": "Γιατί η τρυφερή Ιωνία με τα ωραία τραπέζια — πες τι",
+      "revised_el": "Γιατί η τρυφηλή Ιωνία με τα ωραία τραπέζια — πες τι",
+      "editorial_note": "Τρυφερά: τρυφηλή, όχι συναισθηματικά τρυφερή· καλλιτράπεζος αφορά την πολυτέλεια της τράπεζας."
+    },
+    {
+      "work_id": "dkc-aa",
+      "ref": "18",
+      "label": "book 16.1",
+      "source_grc_sha256": "ecf72924bdc6f3785a0cc83d31e33b4e845739c51a32fdf5dc22ef6ee1e63294",
+      "delta_pass": 404,
+      "delta_git_blob": "920f95746fc23276cad3924a49f3570a54511570",
+      "original_el": "Της",
+      "revised_el": "Του",
+      "editorial_note": "Το άρθρο εξαρτάται από το επόμενο ref· το νεοελληνικό γένος ακολουθεί το τρυπάνι."
+    },
+    {
+      "work_id": "dkc-aa",
+      "ref": "19",
+      "label": "book 16.2",
+      "source_grc_sha256": "4a41e750aecd260ac9f1c4c61cbc891043f20485390326acd952005fa37bfa1a",
+      "delta_pass": 809,
+      "delta_git_blob": "fb70bfb4c083cc161dc88381b0420bf400e3265b",
+      "original_el": "Του πατρικού τρυπανιού. [Η «ἀρίς» είναι ξυλουργικό εργαλείο· σώζεται μόνο η γενική πτώση της φράσης.]",
+      "revised_el": "πατρικού τρυπανιού. [Η «ἀρίς» είναι ξυλουργικό εργαλείο· σώζεται μόνο η γενική πτώση της φράσης.]",
+      "editorial_note": "Η ἀρίς αποδίδεται ως τρυπάνι· αποφεύγεται επανάληψη του άρθρου του ref 18."
+    },
+    {
+      "work_id": "fcs-ab",
+      "ref": "7",
+      "label": "book 2.2",
+      "source_grc_sha256": "24ccad632d2e6a83dca16a67ef207ec5a4f2bd6d1ddbd52b55d477f194541db6",
+      "delta_pass": 474,
+      "delta_git_blob": "7bc4527d1f82c82637106f84ff4948ab9dec1f7e",
+      "original_el": "τον Μελιτέα.",
+      "revised_el": "από τον δήμο Μελίτης.",
+      "editorial_note": "Μελιτεύς: δημότης Μελίτης· διατηρείται η παραλλαγή τελικής στίξης."
+    },
+    {
+      "work_id": "eis-ab",
+      "ref": "22",
+      "label": "book 5.2",
+      "source_grc_sha256": "79d4dd9f0b566f3457d2e258029b43a86f4d610ed6a405d2351eff8522e934f1",
+      "delta_pass": 419,
+      "delta_git_blob": "c7afad0a804c839748350bc651101431b78fca16",
+      "original_el": "παίξε μας με τον αυλό",
+      "revised_el": "παίξε με τον αυλό για τους δυο μας",
+      "editorial_note": "Νῷν: δυϊκός αριθμός, ο αυλός για τους δύο αποδέκτες."
+    },
+    {
+      "work_id": "fdc-aa",
+      "ref": "39",
+      "label": "book 26",
+      "source_grc_sha256": "47d864a6bd13c23431f1eeb9bf3cac537fcfb98a851bdebfcdb9d5030479da54",
+      "delta_pass": 576,
+      "delta_git_blob": "79fdd11a0cc111a0b5829a0f796d741310872746",
+      "original_el": "Και λυχνάρι με δύο φιτίλια θα φέρω, και ένα φιτίλι, αν χρειαστεί.",
+      "revised_el": "Και λυχνάρι με δύο στόμια για φιτίλια θα φέρω, και ένα φιτίλι, αν χρειαστεί.",
+      "editorial_note": "Δίμυξον: δύο στόμια για φιτίλια· θρυαλλίς είναι χωριστό φιτίλι."
+    },
+    {
+      "work_id": "fdc-ab",
+      "ref": "17",
+      "label": "book 1",
+      "source_grc_sha256": "4b467ef3ceb2e62481bedfed564321037e242b95cdab5807d89c05012dbba65d",
+      "delta_pass": 545,
+      "delta_git_blob": "5db64367d418957abc1f24aae3fe53179d83403a",
+      "original_el": "Χταποδάκι, σουπίτσα, αστακός, καραβίδα, στρείδι, αχιβάδες, πεταλίδες, σωλήνες, μύδια, πίνες, χτένια από τη Μυτιλήνη· σηκώστε τα κάρβουνα, μπαρμπούνι, σαργός, κέφαλος, πέρκα, κορακίνος.",
+      "revised_el": "Χταποδάκι, σουπίτσα, καραβίδα, αστακός, στρείδι, αχιβάδες, πεταλίδες, σωλήνες, μύδια, πίνες, χτένια από τη Μυτιλήνη· σηκώστε τα κάρβουνα [ἀνθρακίδας, αβέβαιη ερμηνεία], μπαρμπούνι, σαργός, κέφαλος, πέρκα, κορακίνος.",
+      "editorial_note": "Η σειρά κάραβον/ἀστακόν συμφωνεί με fdc-aa/25· η ερμηνεία ἀνθρακίδας μένει αβέβαιη."
+    },
+    {
+      "work_id": "fdc-ab",
+      "ref": "21",
+      "label": "book 3.2",
+      "source_grc_sha256": "a98d0e9adc7e58f7414c55e1ad744f654f9cc95ceb213cbac64d3e0c6df3fe88",
+      "delta_pass": 545,
+      "delta_git_blob": "5db64367d418957abc1f24aae3fe53179d83403a",
+      "original_el": "πινακίδα του αμπελιού, ό,τι κι αν λένε τα γράμματα, εξήγησέ το.",
+      "revised_el": "πινακίδα του αμπελιού, ό,τι κι αν λένε τα γράμματα, εξήγησέ το [αβέβαιη ανάγνωση ἀμπερέως].",
+      "editorial_note": "Το ἀμπερέως παραμένει αβέβαιη ανάγνωση και εδώ, όπως στην άλλη μαρτυρία."
+    }
+  ]
+}
