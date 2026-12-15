@@ -689,7 +689,8 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο τόπου ή συγγραφέα");top.Children.Add(filter);
         var status=new TextBlock{TextWrapping=TextWrapping.Wrap};top.Children.Add(status);
         var authors=_viewModel.AllAuthors.ToArray();
-        var rows=AuthorPlaces15.Select(p=>(Place:p,Author:authors.FirstOrDefault(a=>a.Id==p.Id))).Where(x=>x.Author!=null)
+        var uniqueAuthors=authors.GroupBy(a=>a.Id,StringComparer.Ordinal).Where(g=>g.Count()==1).ToDictionary(g=>g.Key,g=>g.Single(),StringComparer.Ordinal);
+        var rows=AuthorPlaces15.Select(p=>(Place:p,Author:uniqueAuthors.GetValueOrDefault(p.Id))).Where(x=>x.Author!=null)
             .Select(x=>new PlaceRow15(x.Place,x.Author!.Name,x.Author.Id)).ToArray();
         var knownIds=rows.Select(x=>x.AuthorId).ToHashSet(StringComparer.Ordinal);
         var all=rows.Concat(authors.Where(a=>!knownIds.Contains(a.Id)).Select(a=>new PlaceRow15(null,a.Name,a.Id))).ToArray();
@@ -697,11 +698,13 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(coverage,"Κάλυψη γεωγραφικού ευρετηρίου");top.Children.Insert(top.Children.IndexOf(status),coverage);
         System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
         var list=new ListBox{DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Συγγραφείς και τεκμηριωμένοι τόποι");
         var source=new TextBox{IsReadOnly=true,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,0)};
         System.Windows.Automation.AutomationProperties.SetName(source,"Βιβλιογραφική πηγή επιλεγμένου τόπου");
         var bottom=new StackPanel();DockPanel.SetDock(bottom,Dock.Bottom);root.Children.Add(bottom);
         bottom.Children.Add(source);
-        var open=new Button{Content="Έργα συγγραφέα",Margin=new Thickness(0,6,0,0)};bottom.Children.Add(open);
+        var open=new Button{Margin=new Thickness(0,6,0,0)};bottom.Children.Add(open);
+        App15IconMotion.SetButtonCaption(open,"Έργα συγγραφέα","Book","M12,6 Q8,3 3,5 V19 Q8,17 12,20 Q16,17 21,19 V5 Q16,3 12,6 V20","AccentBrush");
         var body=new Grid();body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
         var atlas=new App15Atlas<PlaceRow15>();Grid.SetColumn(atlas,1);body.Children.Add(list);body.Children.Add(atlas);root.Children.Add(body);
         var map=new Button{Content="Άνοιγμα επιλεγμένου τόπου σε OpenStreetMap (διαδίκτυο)",IsEnabled=false};
@@ -723,10 +726,10 @@ public partial class MainWindow : Window
             status.Text=$"{shown.Length:N0} εγγραφές · {knownIds.Count:N0}/{authors.Length:N0} συγγραφείς με τεκμηρίωση · {authors.Length-knownIds.Count:N0} χωρίς τόπο";
             source.Clear();
         }
-        void Go(){if(list.SelectedItem is PlaceRow15 row){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.AuthorId);dlg.Close();}}
+        void Go(){if(list.SelectedItem is PlaceRow15 row&&uniqueAuthors.ContainsKey(row.AuthorId)){dlg.Close();if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.AuthorId);}}
         filter.TextChanged+=(_,_)=>Refresh();coverage.SelectionChanged+=(_,_)=>Refresh();open.IsEnabled=false;
         list.SelectionChanged+=(_,_)=>{
-            var row=list.SelectedItem as PlaceRow15;atlas.Select(row);map.IsEnabled=row?.Place!=null;open.IsEnabled=row!=null;
+            var row=list.SelectedItem as PlaceRow15;atlas.Select(row);map.IsEnabled=row?.Place!=null;open.IsEnabled=row!=null&&uniqueAuthors.ContainsKey(row.AuthorId);
             source.Text=row==null?"":row.Place==null?"Δεν έχει καταχωριστεί τεκμηριωμένος τόπος για τον συγγραφέα.":row.Place.Source+" · ενδεικτικές σύγχρονες συντεταγμένες, όχι ακριβής αρχαιολογική θέση.";
         };
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
@@ -883,6 +886,7 @@ public partial class MainWindow : Window
     }
     private void ReaderText_OnChanged(object sender,TextChangedEventArgs e)
     {
+        _speech.Stop(); // Do not continue speaking a passage after the reader changes text.
         _selectedWord="";_selectionReader=null;_selectionQuote="";
         if(sender is TextBox box)box.ScrollToHome();
     }
