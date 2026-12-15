@@ -88,24 +88,35 @@ public static class ReferenceTools
         return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal)||Normalize(e.Meaning).Contains(q,StringComparison.Ordinal))
             .OrderBy(e=>Normalize(e.Term)==q?0:Normalize(e.Term).StartsWith(q,StringComparison.Ordinal)?1:2);
     }
-    public static IReadOnlyList<ConcordanceHit> Find(BookDetail book,string query,int limit=250)
+    public sealed record ConcordanceResult(IReadOnlyList<ConcordanceHit> Hits,int Sections,int Occurrences);
+    private static readonly Regex WordForm=new(@"[\p{L}\p{M}]+",RegexOptions.CultureInvariant);
+    public static ConcordanceResult Scan(BookDetail book,string query,int limit=250,CancellationToken token=default)
     {
+        token.ThrowIfCancellationRequested();
         string q=Normalize(query);
-        if(q.Length==0||q.Length>100)return [];
-        var results=new List<ConcordanceHit>();
-        for(int i=0;i<book.Sections.Count&&results.Count<limit;i++)
+        if(q.Length==0||q.Length>100||!WordForm.IsMatch(q)||WordForm.Match(q).Length!=q.Length)return new([],0,0);
+        limit=Math.Clamp(limit,0,1000);
+        var results=new List<ConcordanceHit>();int sections=0,occurrences=0;
+        for(int i=0;i<book.Sections.Count;i++)
         {
-            var section=book.Sections[i];
-            // Exact normalized word form; no fabricated lemma or paragraph correspondence.
-            foreach(var match in Regex.Matches(section.Ancient,@"[\p{L}\p{M}]+").Cast<Match>())
+            token.ThrowIfCancellationRequested();
+            var section=book.Sections[i];int first=-1;
+            foreach(Match match in WordForm.Matches(section.Ancient))
             {
+                token.ThrowIfCancellationRequested();
                 if(Normalize(match.Value)!=q)continue;
-                int start=Math.Max(0,match.Index-45);
-                int length=Math.Min(section.Ancient.Length-start,100+match.Length);
-                results.Add(new(i,section.Label,section.Ancient.Substring(start,length).Replace('\n',' ')));
-                break;
+                occurrences++;
+                if(first<0)first=match.Index;
             }
+            if(first<0)continue;
+            sections++;
+            if(results.Count>=limit)continue;
+            int start=Math.Max(0,first-45);
+            int length=Math.Min(section.Ancient.Length-start,100+query.Length);
+            results.Add(new(i,section.Label,section.Ancient.Substring(start,length).Replace('\n',' ')));
         }
-        return results;
+        return new(results,sections,occurrences);
     }
+    public static IReadOnlyList<ConcordanceHit> Find(BookDetail book,string query,int limit=250)
+        =>Scan(book,query,limit).Hits;
 }
