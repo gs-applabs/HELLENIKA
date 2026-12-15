@@ -258,7 +258,7 @@ public partial class MainWindow : Window
     }
     private async void SearchLibrary15_OnClick(object sender,RoutedEventArgs e)
     {
-        var query=SearchBox.Text.Trim();if(query.Length==0){SearchBox.Focus();return;}
+        var query=SearchBox.Text.Trim();if(query.Length==0){SearchBox.Focus();return;}if(query.Length>250){MessageBox.Show(this,"Μέγιστο μήκος αναζήτησης: 250 χαρακτήρες.");return;}
         var rows=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
         var panel=new DockPanel{Margin=new Thickness(12)};
         var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
@@ -281,7 +281,7 @@ public partial class MainWindow : Window
                 source.Position=0;
                 using var repo=new LibraryRepository(source);
                 var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
-                var hits=new List<LibraryHit15>();int done=0,failed=0,cached=0;
+                var hits=new App15TopResults<LibraryHit15>(300);int done=0,failed=0,cached=0;
                 foreach(var work in repo.Works.OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))))
                 {
                     stop.Token.ThrowIfCancellationRequested();
@@ -295,24 +295,28 @@ public partial class MainWindow : Window
                             sections=repo.ReadBook(work).Sections.Select(s=>new IndexedSection15(s.Ref,s.Label,s.Ancient,s.Modern,s.English)).ToArray();
                             stop.Token.ThrowIfCancellationRequested();index.Write(key,sections);
                         }
-                        for(int i=0;i<sections.Length&&hits.Count<300;i++)
+                        bool title=TextSearch.Find(work.Title,query,0,out _)>=0,author=TextSearch.Find(work.AuthorName,query,0,out _)>=0;
+                        for(int i=0;i<sections.Length;i++)
                         {
                             stop.Token.ThrowIfCancellationRequested();var s=sections[i];
+                            LibraryHit15? best=null;int bestScore=-1;
                             foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
                             {
-                                int at=TextSearch.Find(pair.Item2,query,0,out int len);if(at<0)continue;
+                                int at=TextSearch.Find(pair.Item2,query,0,out int len);if(at<0||len<=0)continue;
+                                int score=App15SearchRanking.Score(pair.Item2,at,len,title,author,TextSearch.Find(s.Label,query,0,out _)>=0);
+                                if(score<=bestScore)continue;
                                 int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));
-                                hits.Add(new LibraryHit15(work.Id,s.Ref,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}"));break;
+                                best=new LibraryHit15(work.Id,s.Ref,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}");bestScore=score;
                             }
+                            if(best!=null)hits.Add(best,bestScore);
                         }
                     }
                     catch(Exception ex) when(ex is IOException or System.Text.Json.JsonException){failed++;}
                     ((IProgress<(int Done,int Total)>)report).Report((++done,repo.Works.Count));
-                    if(hits.Count>=300)break;
                 }
-                return (Hits:hits,Done:done,Total:repo.Works.Count,Failed:failed,Cached:cached);
+                return (Hits:hits.Ranked(),Matches:hits.Total,Done:done,Total:repo.Works.Count,Failed:failed,Cached:cached);
             },stop.Token);
-            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Count} ευρήματα · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
+            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Length}/{result.Matches} ευρήματα κατά συνάφεια · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
         }
         catch(OperationCanceledException){if(!closed)status.Text="Η αναζήτηση ακυρώθηκε.";}
         catch(Exception ex){if(!closed)status.Text="Αποτυχία αναζήτησης: "+ex.Message;}

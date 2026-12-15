@@ -23,6 +23,15 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void RankedResultsKeepLateHighScoreAndStableTies()
+    {
+        var top=new App15TopResults<string>(2);
+        top.Add("first",1);top.Add("second",1);top.Add("late",10);top.Add("third",1);
+        Assert.Equal(4L,top.Total);Assert.Equal(new[]{"late","first"},top.Ranked());
+        Assert.True(App15SearchRanking.Score("αρετή",0,5,false,false,false)>App15SearchRanking.Score("παρετή",1,5,false,false,false));
+    }
+
+    [Fact]
     public void DiskIndexRejectsCorruptPayloadAndSeparatesRevisions()
     {
         var index=new App15DiskTextIndex(_folder);
