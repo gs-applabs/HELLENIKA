@@ -15,6 +15,15 @@ public static class ThemeManager
     private static readonly string PreferencesPath=Path.Combine(ProfilePaths.Root,"settings.json");
     public static ThemeMode Current {get;private set;}=ThemeMode.Parchment;
     public static bool IsDark {get;private set;}
+    public static int ReaderPaperMode {get;private set;}
+    public static void SetReaderPaper(int mode){ReaderPaperMode=Math.Clamp(mode,0,3);Apply(Current);}
+    public static void SetReducedMotion(bool reduced){Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=reduced;Apply(Current);}
+    public static (Color Paper,Color Ink) ReaderColors(ThemeMode mode,int paper)
+    {
+        var palette=Palette(mode);
+        if(mode==ThemeMode.Contrast||SystemParameters.HighContrast)return(palette.Reader,palette.ReaderText);
+        return paper switch{1=>(C("#FFFCF6"),C("#34322C")),2=>(C("#F2E8D1"),C("#514330")),3=>(C("#20262D"),C("#E8E3D8")),_=>(palette.Reader,palette.ReaderText)};
+    }
     public static string NameOf(ThemeMode mode)=>mode switch
     {
         ThemeMode.Dark=>"Σκοτεινό",ThemeMode.Light=>"Φωτεινό",ThemeMode.Midnight=>"Μεσάνυχτα",ThemeMode.Forest=>"Δάσος",
@@ -27,6 +36,8 @@ public static class ThemeManager
         try {if(File.Exists(PreferencesPath))
         {
             using var json=JsonDocument.Parse(File.ReadAllText(PreferencesPath));
+            if(json.RootElement.TryGetProperty("readerPaper",out var paper)&&paper.TryGetInt32(out int p))ReaderPaperMode=Math.Clamp(p,0,3);
+            if(json.RootElement.TryGetProperty("reduceMotion",out var motion)&&motion.ValueKind is JsonValueKind.True or JsonValueKind.False)Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=motion.GetBoolean();
             int mode=json.RootElement.GetProperty("theme").GetInt32();return Enum.IsDefined(typeof(ThemeMode),mode)?(ThemeMode)mode:ThemeMode.Parchment;
         }}catch{ /* Corrupt preferences should not prevent reading offline books. */ }
         return SystemParameters.HighContrast?ThemeMode.Contrast:ThemeMode.Parchment;
@@ -76,8 +87,9 @@ public static class ThemeManager
         Current=mode;
         var p=Palette(mode);IsDark=p.IsDark;
         void Set(string key,Color color)=>Application.Current.Resources[key]=new SolidColorBrush(color);
-        Set("ShellBrush",p.Shell);Set("PanelBrush",p.Panel);Set("PanelAltBrush",p.PanelAlt);Set("ReaderBrush",p.Reader);
-        Set("ReaderTextBrush",p.ReaderText);Set("ForegroundBrush",p.Foreground);Set("MutedBrush",p.Muted);Set("AccentBrush",p.Accent);
+        var reader=ReaderColors(mode,ReaderPaperMode);
+        Set("ShellBrush",p.Shell);Set("PanelBrush",p.Panel);Set("PanelAltBrush",p.PanelAlt);Set("ReaderBrush",reader.Paper);
+        Set("ReaderTextBrush",reader.Ink);Set("ForegroundBrush",p.Foreground);Set("MutedBrush",p.Muted);Set("AccentBrush",p.Accent);
         Set("StrokeBrush",p.Stroke);Set("AccentFillBrush",p.AccentFill);Set("OnAccentBrush",p.OnAccent);Set("HoverBrush",p.Hover);Set("SelectionBrush",p.Selection);
         Set("OpsisBackgroundBrush",p.Shell);Set("OpsisSurfaceBrush",p.Panel);Set("OpsisBorderBrush",p.Stroke);
         Set("OpsisTextBrush",p.Foreground);Set("OpsisTextMutedBrush",p.Muted);Set("OpsisAccentBrush",p.AccentFill);
@@ -87,7 +99,7 @@ public static class ThemeManager
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PreferencesPath)!);
             var temp=PreferencesPath+"."+Guid.NewGuid().ToString("N")+".tmp";
-            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current}));File.Move(temp,PreferencesPath,true);}
+            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current,readerPaper=ReaderPaperMode,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced}));File.Move(temp,PreferencesPath,true);}
             finally {if(File.Exists(temp))File.Delete(temp);}
         }
         catch { /* Read-only profile: keep the current session's theme. */ }

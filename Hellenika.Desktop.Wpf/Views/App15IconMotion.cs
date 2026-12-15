@@ -12,6 +12,10 @@ namespace Hellenika.Desktop.Wpf.Views;
 /// Only render transforms animate; no layout changes, timers or shared-library patch.</summary>
 public static class App15IconMotion
 {
+    private static bool userReduced;
+    public static bool UserReduced {get=>userReduced;set{if(userReduced==value)return;userReduced=value;PreferenceChanged?.Invoke();}}
+    private static event Action? PreferenceChanged;
+
     public static readonly DependencyProperty ModeProperty = DependencyProperty.RegisterAttached(
         "Mode", typeof(string), typeof(App15IconMotion), new PropertyMetadata("", OnModeChanged));
     public static string GetMode(DependencyObject target) => (string)target.GetValue(ModeProperty);
@@ -42,7 +46,7 @@ public static class App15IconMotion
         private Window? window;
         private bool connected;
         private bool Idle => mode is "PageIdle" or "GlobeIdle";
-        private bool Allowed => connected && element.IsVisible && SystemParameters.ClientAreaAnimation
+        private bool Allowed => connected && element.IsVisible && !UserReduced && SystemParameters.ClientAreaAnimation
             && !SystemParameters.HighContrast && (window == null || (window.IsActive && window.WindowState != WindowState.Minimized))
             && (button == null || button.IsEnabled);
 
@@ -91,6 +95,7 @@ public static class App15IconMotion
             }
             element.IsVisibleChanged += VisibilityChanged;
             SystemParameters.StaticPropertyChanged += SettingsChanged;
+            PreferenceChanged+=Refresh;
             Refresh();
         }
 
@@ -99,6 +104,7 @@ public static class App15IconMotion
             if (!connected) return;
             connected = false;
             SystemParameters.StaticPropertyChanged -= SettingsChanged;
+            PreferenceChanged-=Refresh;
             element.IsVisibleChanged -= VisibilityChanged;
             if (window != null)
             {

@@ -11,22 +11,22 @@
   <!-- Header + toolbar, single theme switch cycling Dark, Light, Parchment. -->
   <Border x:Name="ShellHeader" Grid.Row="0" Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1">
    <Grid Margin="14,10,14,10">
-    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
     <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+    <StackPanel x:Name="HeaderBrand15" Orientation="Horizontal" VerticalAlignment="Center">
      <Viewbox Width="40" Height="40" Margin="0,0,10,0" IsHitTestVisible="False"><Canvas Width="128" Height="128"><Rectangle Canvas.Left="4" Canvas.Top="4" Width="120" Height="120" RadiusX="23" RadiusY="23" Fill="#24483D"/><Path Fill="#E8D4A2" Data="M20,45 L64,19 L108,45 Z M22,49 H106 V55 H22 Z M30,59 H40 V82 H30 Z M48,59 H58 V82 H48 Z M66,59 H76 V82 H66 Z M84,59 H94 V82 H84 Z"/><Path Fill="#E8D4A2" Data="M20,87 L33,84 L46,85 L64,93 L82,85 L95,84 L108,87 V108 L95,105 L82,106 L64,114 L46,106 L33,105 L20,108 Z"/><Path Stroke="#24483D" StrokeThickness="2.6" Data="M64,93 V113 M29,93 L42,92 L54,97 M74,97 L86,92 L99,93"/><Path Fill="#E8D4A2" Stroke="#24483D" StrokeThickness="1.5" Data="M64,93 Q83,77 105,80 L105,94 Q84,90 64,103 Z" motion:App15IconMotion.Mode="PageIdle"/></Canvas></Viewbox>
      <StackPanel VerticalAlignment="Center">
      <TextBlock FontFamily="Georgia" FontSize="21" Foreground="{DynamicResource AccentBrush}" Text="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ"/>
      <TextBlock FontSize="12" Foreground="{DynamicResource MutedBrush}" Text="Ἡ βιβλιοθήκη τῆς Ἑλληνικῆς Σκέψεως"/>
      </StackPanel>
     </StackPanel>
-    <Grid Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Center" Margin="0,8,0,0">
+    <Grid x:Name="HeaderSearch15" Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Center" Margin="0,8,0,0">
      <TextBox x:Name="SearchBox" Height="42" AutomationProperties.Name="Αναζήτηση στη βιβλιοθήκη" VerticalContentAlignment="Center" Text="{Binding SearchText,UpdateSourceTrigger=PropertyChanged,Delay=250}" ToolTip="Αναζήτηση τίτλων, συγγραφέων, λέξεων και ειδών"/>
-     <TextBlock Margin="14,0,0,0" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Text="Αναζήτηση τίτλων, συγγραφέων, θεμάτων…" IsHitTestVisible="False">
+     <TextBlock Margin="14,0,0,0" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Text="Αναζήτηση τίτλων, συγγραφέων, θεμάτων…" IsHitTestVisible="False">
       <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding Text,ElementName=SearchBox}" Value=""><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
      </TextBlock>
     </Grid>
-    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+    <WrapPanel x:Name="HeaderActions15" Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
      <Button x:Name="NavigationButton" Click="ToggleNavigation_OnClick" ToolTip="Εμφάνιση ή απόκρυψη πλευρικού μενού" AutomationProperties.Name="Πλευρικό μενού"><Viewbox Width="16" Height="16" Margin="0" VerticalAlignment="Center" IsHitTestVisible="False" motion:App15IconMotion.Mode="Menu"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon1}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox></Button>
      <Button Click="OpenReleaseUpdates" ToolTip="Έλεγχος έκδοσης και ενημερώσεων" AutomationProperties.Name="Ενημερώσεις εφαρμογής"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" VerticalAlignment="Center" IsHitTestVisible="False" motion:App15IconMotion.Mode="Refresh"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon2}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Ενημερώσεις" VerticalAlignment="Center"/></StackPanel></Button>
      <Button x:Name="ThemeButton" ContentTemplate="{StaticResource App15ThemeContent}" Click="ThemeButton_OnClick" MinWidth="140" ToolTip="Επιλογή θέματος εμφάνισης" AutomationProperties.Name="Θέμα εμφάνισης"/>
@@ -79,7 +79,7 @@
        </ContextMenu>
       </Button.ContextMenu>
      </Button>
-    </StackPanel>
+    </WrapPanel>
    </Grid>
   </Border>
   <Grid Grid.Row="1">
@@ -127,7 +127,7 @@
        <Button Style="{StaticResource MainActionButtonStyle}" Click="ExpandReader_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Άνοιγμα στο αναγνωστήριο (Enter ή διπλό κλικ)" AutomationProperties.Name="Άνοιγμα ή συνέχεια ανάγνωσης">
         <StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Book"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon11}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="{Binding SelectionActionLabel}"/></StackPanel>
        </Button>
-       <Button Click="WorkDetails15_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Στοιχεία έργου και συγγραφέα">Στοιχεία έργου</Button>
+       <Button Content="Στοιχεία έργου" ContentTemplate="{StaticResource App15DocumentContent}" Click="WorkDetails15_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Στοιχεία έργου και συγγραφέα"/>
       </StackPanel>
      </Grid>
     </Border>
@@ -250,19 +250,22 @@
                  ItemsSource="{Binding TableOfContents}" SelectedIndex="{Binding TocSelectedIndex,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
                  DisplayMemberPath="DisplayLabel" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling"
                  ScrollViewer.CanContentScroll="True"/>
-       <Button Content="A−" Command="{Binding DecreaseFontCommand}" AutomationProperties.Name="Μικρότερα γράμματα"/>
-       <Button Content="A+" Command="{Binding IncreaseFontCommand}" AutomationProperties.Name="Μεγαλύτερα γράμματα"/>
-       <Button Content="Γραφή ▾" Click="Typography_OnClick" ToolTip="Γραμματοσειρά, περιθώρια και σύγχρονη κύλιση">
+       <Button Content="A−" ContentTemplate="{StaticResource App15FontMinusContent}" Command="{Binding DecreaseFontCommand}" AutomationProperties.Name="Μικρότερα γράμματα"/>
+       <Button Content="A+" ContentTemplate="{StaticResource App15FontPlusContent}" Command="{Binding IncreaseFontCommand}" AutomationProperties.Name="Μεγαλύτερα γράμματα"/>
+       <Button Content="Γραφή ▾" ContentTemplate="{StaticResource App15SettingsContent}" Click="Typography_OnClick" ToolTip="Γραμματοσειρά, περιθώρια και σύγχρονη κύλιση">
         <Button.Style><Style TargetType="Button" BasedOn="{StaticResource ReaderButtonStyle}">
          <Style.Triggers><DataTrigger Binding="{Binding IsOpen,ElementName=TypographyPopup}" Value="True"><Setter Property="IsHitTestVisible" Value="False"/></DataTrigger></Style.Triggers></Style></Button.Style>
        </Button>
        <Popup x:Name="TypographyPopup" StaysOpen="False" Placement="Mouse">
         <Border Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource AccentBrush}" BorderThickness="1" CornerRadius="6" Padding="10">
-         <StackPanel Width="180">
+         <StackPanel Width="255">
+          <TextBlock Text="ΕΜΦΑΝΙΣΗ ΑΝΑΓΝΩΣΤΗΡΙΟΥ" FontSize="11" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,6"/>
+          <ComboBox x:Name="ReaderPaper15" SelectedIndex="0" SelectionChanged="ReaderPaper15_OnChanged" ToolTip="Χαρτί ανεξάρτητο από το θέμα εφαρμογής" AutomationProperties.Name="Χρώμα χαρτιού"><ComboBoxItem Content="Όπως το θέμα"/><ComboBoxItem Content="Ιβουάρ"/><ComboBoxItem Content="Περγαμηνή"/><ComboBoxItem Content="Νυχτερινό"/></ComboBox>
+          <Border Background="{DynamicResource ReaderBrush}" CornerRadius="5" Padding="9" Margin="0,7"><TextBlock Text="Ἄνδρα μοι ἔννεπε, Μοῦσα. • Αα" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="16" TextWrapping="Wrap"/></Border>
           <ComboBox x:Name="FontChoice" SelectedIndex="0" SelectionChanged="ReaderTypography_OnChanged" ToolTip="Γραμματοσειρά ανάγνωσης" AutomationProperties.Name="Γραμματοσειρά"><ComboBoxItem Content="Georgia"/><ComboBoxItem Content="Cambria"/><ComboBoxItem Content="Segoe UI"/><ComboBoxItem Content="Times New Roman"/><ComboBoxItem Content="Palatino Linotype"/><ComboBoxItem Content="Constantia"/></ComboBox>
           <ComboBox x:Name="MarginChoice" Margin="0,6" SelectedIndex="1" SelectionChanged="ReaderTypography_OnChanged" ToolTip="Περιθώρια ανάγνωσης" AutomationProperties.Name="Περιθώρια"><ComboBoxItem Content="Στενά"/><ComboBoxItem Content="Κανονικά"/><ComboBoxItem Content="Ευρύχωρα"/></ComboBox>
           <CheckBox x:Name="SyncScroll" IsChecked="True" Foreground="{DynamicResource ForegroundBrush}" Content="Σύγχρονη κύλιση"/>
-          <Button Content="Επαναφορά μεγέθους (100%)" Click="ResetFont_OnClick" Margin="0,6,0,0"/>
+          <Button Content="Επαναφορά μεγέθους (100%)" ContentTemplate="{StaticResource App15RefreshContent}" Click="ResetFont_OnClick" Margin="0,6,0,0"/>
          </StackPanel>
         </Border>
        </Popup>
@@ -272,7 +275,7 @@
        <Button ContentTemplate="{StaticResource App15HeartContent}" Content="{Binding FavoriteLabel}" Command="{Binding ToggleFavoriteCommand}"/>
        <Button ContentTemplate="{StaticResource App15BookmarkContent}" Content="{Binding BookmarkButtonLabel}" Command="{Binding ToggleBookmarkCommand}" ToolTip="Τοπικός σελιδοδείκτης στην τρέχουσα ενότητα"/>
        <Button Click="SidePanel_OnClick" ToolTip="Πλαϊνή στήλη: σημειώσεις, πηγές και άδειες, οπισθόφυλλο, εξώφυλλο"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Document"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon10}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Σημειώσεις · Πηγές" VerticalAlignment="Center"/></StackPanel></Button>
-       <Button x:Name="ToolsButton" Content="Εργαλεία ▾" Click="ToolsMenu_OnClick">
+       <Button x:Name="ToolsButton" Content="Εργαλεία ▾" ContentTemplate="{StaticResource App15SettingsContent}" Click="ToolsMenu_OnClick">
         <Button.ContextMenu>
          <ContextMenu>
           <MenuItem Header="Συλλογές…" Click="Collections_OnClick"/>

@@ -42,6 +42,9 @@ public partial class MainWindow : Window
         DataContext=_viewModel;
         ThemeManager.Apply(ThemeManager.Load());
         ThemeButton.Content=ThemeManager.Label;
+        ReaderPaper15.SelectedIndex=ThemeManager.ReaderPaperMode;
+        SizeChanged+=(_,e)=>UpdateHeader15(e.NewSize.Width);
+        Loaded+=(_,_)=>UpdateHeader15(ActualWidth);
         SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(this);
         LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         RightReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
@@ -121,6 +124,18 @@ public partial class MainWindow : Window
         menu.Placement=PlacementMode.Bottom;
         menu.IsOpen=true;
     }
+    private void UpdateHeader15(double width)
+    {
+        bool compact=width<1180;
+        Grid.SetColumnSpan(HeaderBrand15,compact?2:1);
+        Grid.SetRow(HeaderActions15,compact?2:0);Grid.SetColumn(HeaderActions15,compact?0:1);Grid.SetColumnSpan(HeaderActions15,compact?2:1);
+        HeaderActions15.HorizontalAlignment=compact?HorizontalAlignment.Left:HorizontalAlignment.Right;
+        HeaderActions15.Margin=compact?new Thickness(0,5,0,0):new Thickness(0);
+    }
+    private void ReaderPaper15_OnChanged(object sender,SelectionChangedEventArgs e)
+    {
+        if(IsLoaded&&ReaderPaper15.SelectedIndex>=0)ThemeManager.SetReaderPaper(ReaderPaper15.SelectedIndex);
+    }
     private void ThemeButton_OnClick(object sender,RoutedEventArgs e)
     {
         var menu=new ContextMenu{PlacementTarget=ThemeButton,Placement=PlacementMode.Bottom};
@@ -134,6 +149,9 @@ public partial class MainWindow : Window
             item.Click+=(_,_)=>SelectTheme(mode);
             menu.Items.Add(item);
         }
+        menu.Items.Add(new Separator());
+        var reduced=new MenuItem{Header="Μειωμένη κίνηση",IsCheckable=true,IsChecked=App15IconMotion.UserReduced};
+        reduced.Click+=(_,_)=>ThemeManager.SetReducedMotion(reduced.IsChecked);menu.Items.Add(reduced);
         menu.IsOpen=true;
     }
     private void SelectTheme(Services.ThemeMode mode)
