@@ -1,0 +1,145 @@
+{
+  "format": "HELLENIKA editorial correction overlay v1",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "status": "AI_REVIEWED_DRAFT",
+  "source_reviews": [
+    "data/editorial-reviews/MULTI300-02B.json"
+  ],
+  "entries": [
+    {
+      "work_id": "lpe-ad",
+      "ref": "5",
+      "label": "book 206.5",
+      "source_grc_sha256": "31bc7ed69cbdccc8d8b1fef3beff518a49edd74fa683a02724f06360351eeb1c",
+      "delta_pass": 365,
+      "delta_git_blob": "ce0070c844c5caa0edde0eed3d31d59ff5b14234",
+      "original_el": "ότι ένας Χαλκούς",
+      "revised_el": "ότι κάποιος Χαλκούς,",
+      "editorial_note": "Χαλκοῦν: αιτιατική του προσωνυμίου Χαλκοῦς."
+    },
+    {
+      "work_id": "lpe-ad",
+      "ref": "6",
+      "label": "book 206.6",
+      "source_grc_sha256": "62dc4e1d84f44d974fb8e75113d2adccb00982b9d7bfe340739ca7475944bd93",
+      "delta_pass": 365,
+      "delta_git_blob": "ce0070c844c5caa0edde0eed3d31d59ff5b14234",
+      "original_el": "τριγυρνά, κάποιος κλέφτης.",
+      "revised_el": "ένας κλέφτης, τριγυρνά.",
+      "editorial_note": "κλέπτην σε παράθεση με Χαλκοῦν· περιπατεῖν εξαρτάται από ἤκουσα."
+    },
+    {
+      "work_id": "hps-af",
+      "ref": "6",
+      "label": "book 1.6",
+      "source_grc_sha256": "38fb3a663ed0ae16a5ffc5ca4be00436bf2fff47db8eac2c908ccf8a0cc81f91",
+      "delta_pass": 366,
+      "delta_git_blob": "e2aefbd68a95921a4d4056eda78ace6681eb06b5",
+      "original_el": "μόνο. Τώρα όμως βλέπω κι εσάς που σας λένε ευτυχισμένους να υποφέρετε όπως εμείς. Άραγε έχουν κάποια συγγένεια",
+      "revised_el": "Τώρα όμως βλέπω κι εσάς που σας λένε ευτυχισμένους να υποφέρετε όπως εμείς. Άραγε έχουν κάποια συγγένεια",
+      "editorial_note": "τινα: κάποιος, δεν υπάρχει μόνον· πονοῦντας: υποφέρουν."
+    },
+    {
+      "work_id": "hps-af",
+      "ref": "10",
+      "label": "book 2.2",
+      "source_grc_sha256": "9f637996d5336f88139c2e235de8af73952bb8e6507867ecd409e19298008e4e",
+      "delta_pass": 366,
+      "delta_git_blob": "e2aefbd68a95921a4d4056eda78ace6681eb06b5",
+      "original_el": "από όλα τα κακά σε δαγκώνει, η φτώχεια. Γιατί τι",
+      "revised_el": "από όλα τα κακά σε δαγκώνει: η φτώχεια. Γιατί τι",
+      "editorial_note": "πενία σε παράθεση με το ελαφρότερο κακό, όχι προσφώνηση."
+    },
+    {
+      "work_id": "hps-af",
+      "ref": "15",
+      "label": "book 5.2",
+      "source_grc_sha256": "2f4a57e155a42d2b8d2255fb38f15b7f7d82f4b10bca48e10281d1b04f2bc69e",
+      "delta_pass": 366,
+      "delta_git_blob": "e2aefbd68a95921a4d4056eda78ace6681eb06b5",
+      "original_el": "τρυφή",
+      "revised_el": "απόλαυση",
+      "editorial_note": "τρυφήν: απόλαυση ή πολυτέλεια ανά συγκείμενο."
+    },
+    {
+      "work_id": "hps-ai",
+      "ref": "5",
+      "label": "book 3.1",
+      "source_grc_sha256": "6ea90b36a5e8dfe7c2a51a0df61ceb7fc693f0687dd0fd684a874a48b3ee5ad4",
+      "delta_pass": 384,
+      "delta_git_blob": "210776257dea250694a97cd97ae4763106df66aa",
+      "original_el": "Στρατοφάνη, φτωχικό",
+      "revised_el": "Στρατοφάνη, λιτό",
+      "editorial_note": "λιτόν: απλό/λιτό, όχι αναγκαστικά φτωχικό."
+    },
+    {
+      "work_id": "hps-ai",
+      "ref": "11",
+      "label": "book 5.1",
+      "source_grc_sha256": "565184dbc893a9e535d312a80c9a52524a2ce6825ead53d8a7fc9325a55db259",
+      "delta_pass": 384,
+      "delta_git_blob": "210776257dea250694a97cd97ae4763106df66aa",
+      "original_el": "Άσχημη όψη, και μέσα δειλές",
+      "revised_el": "Άσχημη όψη, και μέσα αξιολύπητες",
+      "editorial_note": "δείλαιαι: αξιολύπητες, όχι δειλές με βεβαιότητα."
+    },
+    {
+      "work_id": "hps-ai",
+      "ref": "13",
+      "label": "book 6.1",
+      "source_grc_sha256": "84b08347b4a242a43e8bcf0f564264668b4b89546fa575035eb5da8539a43331",
+      "delta_pass": 384,
+      "delta_git_blob": "210776257dea250694a97cd97ae4763106df66aa",
+      "original_el": "Η επιλογή ομοίων ανθρώπων είναι περίπου εκείνη που περισσότερο",
+      "revised_el": "Η επιλογή ανθρώπων που μοιάζουν μεταξύ τους είναι περίπου εκείνη που περισσότερο",
+      "editorial_note": "αἵρεσις: επιλογή· μάλιστά πως περίπου περισσότερο από κάθε άλλο."
+    },
+    {
+      "work_id": "hps-ai",
+      "ref": "14",
+      "label": "book 6.2",
+      "source_grc_sha256": "6249d1d93c546013c73117dbff0eac166c9afba8e7b0c7575cb4747ebce0febe",
+      "delta_pass": 384,
+      "delta_git_blob": "210776257dea250694a97cd97ae4763106df66aa",
+      "original_el": "τη συνένωση του βίου ομόνοη",
+      "revised_el": "τη συμβίωση ομόνοη",
+      "editorial_note": "σύγκρασις: συνένωση/συμβίωση· ὁμόνοιαν κατηγορούμενο."
+    },
+    {
+      "work_id": "hps-ak",
+      "ref": "7",
+      "label": "book 2.3",
+      "source_grc_sha256": "cbf7ddb6a88eadbe2da3b32c221cd55cdd23c815fb498f9a64bebb132f78fe4b",
+      "delta_pass": 385,
+      "delta_git_blob": "510f99b4f7006b0351d21b63ba3c0fc512c5270f",
+      "original_el": "χρυσό, Στρουθία· ήπια τρεις φορές από αυτό, και μάλιστα γεμάτο.",
+      "revised_el": "χρυσό, Στρουθία· το ήπια γεμάτο τρεις φορές.",
+      "editorial_note": "ἐπέπιον μεστόν: ήπια τρεις φορές γεμάτο το αγγείο· όχι απλώς από αυτό."
+    },
+    {
+      "work_id": "hps-ay",
+      "ref": "17",
+      "label": "10.1",
+      "source_grc_sha256": "4d4a14955123bd3caa4ae970087b8f0b909cac4f15c5aaad3da58b3a79f2dba8",
+      "delta_pass": 386,
+      "delta_git_blob": "ad4d897b333daf46badcce8c1c42f370155f4f65",
+      "original_el": "Β: Κάπου κοντά υπάρχει ένα κάθισμα",
+      "revised_el": "Β: Κάπου κοντά υπάρχει μια εξέδρα [χώρος με καθίσματα]",
+      "editorial_note": "ἐξέδρα: εξέδρα/χώρος με καθίσματα, όχι αναγκαστικά ένα κάθισμα."
+    },
+    {
+      "work_id": "fle-ab",
+      "ref": "12",
+      "label": "book 5.5",
+      "source_grc_sha256": "232ec95f162bb2ee17589da3c8546853e019a5b252d3ba9f5b5ce2ab7f2708ff",
+      "delta_pass": 418,
+      "delta_git_blob": "d40b8f08c2d6f9b3791749d7e4ed166f62cc95e2",
+      "original_el": "ο τετράχορδος [σκίνδαψος] μιας γυναίκας που δεν γνέθει.",
+      "revised_el": "ο τετράχορδος [σκίνδαψος] μιας γυναίκας χωρίς ηλακάτη.",
+      "editorial_note": "τετράχορδος: τέσσερις χορδές· ἀνηλακάτοιο: χωρίς ηλακάτη/μη γνέθουσας."
+    }
+  ],
+  "counts": {
+    "entries": 12
+  }
+}
