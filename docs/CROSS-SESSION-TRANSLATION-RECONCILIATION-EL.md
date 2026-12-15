@@ -19,3 +19,7 @@
 ## Ιστορικά ελληνικά προσχέδια
 
 Η επιτυχής συμφιλίωση 209 αρχείων εντόπισε 80 μοναδικές μη ενεργές εγγραφές, που εξετάστηκαν μία προς μία. {"LACUNA_OR_INSUFFICIENT_READABLE_TEXT":36,"EDITORIAL_OR_BIBLIOGRAPHIC_ONLY":11,"LEXICAL_OR_TECHNICAL_CRUX_REQUIRES_SPECIALIST":7,"PARTIAL_TECHNICAL_TRANSLATION_NOT_COMPLETE":25,"RECOVERED_COMPLETE_ATTRIBUTION_DRAFT":1}. Ενσωματώθηκε στο P861 η αυτοτελής μαρτυρία rrg-cj:3 με ακριβή δέσμευση της πηγής. Οι 79 άλλες εγγραφές δεν χαρακτηρίζονται ολοκληρωμένες μεταφράσεις. Δεν αποδίδεται πίστωση στην ενεργή παρτίδα 22. [Αναλυτικές διαθέσεις](../data/translation-reviews/SYNC01-historical-residual-dispositions.json).
+
+## AES13 — offline resource correction
+
+Offline run 49476104094 failed at --verify-production: `Missing embedded translation resource: English.Packages.SYNC01-herodotus-nine-en.json`. The indexed nine-section package exists and matches the expected Git blob `4367ea5aa4e2bf5a631da34877ab5fb92674b02f`; the WPF project lacked its explicit EmbeddedResource declaration. Added that declaration without widening the resource scope to inactive drafts. New production verification pending; no additional coverage credit beyond the already indexed nine sections.
