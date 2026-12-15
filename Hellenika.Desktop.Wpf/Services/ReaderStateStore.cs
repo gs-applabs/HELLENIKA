@@ -9,6 +9,7 @@ public sealed class ReaderStateStore
 {
     private sealed class State
     {
+        public List<string> RecentWorks {get;set;}=[];
         public string LastWork { get; set; } = "";
         public string LastSection { get; set; } = "";
         public string Mode { get; set; } = "Παράλληλα";
@@ -101,6 +102,7 @@ public sealed class ReaderStateStore
             var parsed = JsonSerializer.Deserialize<State>(json);
             if (parsed != null)
             {
+                parsed.RecentWorks=(parsed.RecentWorks??[]).Where(x=>!string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.Ordinal).Take(50).ToList();
                 parsed.Positions ??= new(StringComparer.Ordinal);
                 parsed.Favorites ??= new(StringComparer.Ordinal);
                 parsed.Highlights ??= [];
@@ -115,6 +117,15 @@ public sealed class ReaderStateStore
         }
         catch (Exception) { /* Any unusable content counts as damaged; the file itself is kept. */ }
         problem=LoadProblem.Damaged;return null;
+    }
+    public IReadOnlyList<string> RecentWorkIds=>_state.RecentWorks.ToArray();
+    public void RecordOpened(string workId)
+    {
+        if(string.IsNullOrWhiteSpace(workId))return;
+        _state.RecentWorks.RemoveAll(x=>x==workId);
+        _state.RecentWorks.Insert(0,workId);
+        if(_state.RecentWorks.Count>50)_state.RecentWorks.RemoveRange(50,_state.RecentWorks.Count-50);
+        _dirty=true;
     }
     public string LastWork => _state.LastWork;
     public string LastSection => _state.LastSection;
@@ -217,6 +228,39 @@ public sealed class ReaderStateStore
             File.Move(temp,target,overwrite:true);
         }
         finally{if(File.Exists(temp))File.Delete(temp);}
+    }
+    // Additive recovery: existing values always win, no deletion or replacement.
+    public (int Added,int Conflicts,bool Saved) MergeSnapshot(string source)
+    {
+        using(var input=new FileStream(source,FileMode.Open,FileAccess.Read,FileShare.Read))
+        {
+            if(input.Length>MaxProfileBytes)throw new IOException("Υπερβολικά μεγάλο αντίγραφο.");
+            using var doc=JsonDocument.Parse(input);
+            if(doc.RootElement.ValueKind!=JsonValueKind.Object||!doc.RootElement.TryGetProperty("LastWork",out _)||!doc.RootElement.TryGetProperty("Notes",out var notes)||notes.ValueKind!=JsonValueKind.Object)
+                throw new InvalidDataException("Δεν αναγνωρίζεται αντίγραφο HELLENIKA.");
+        }
+        var incoming=TryLoad(source,out _,out _)??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
+        int added=0,conflicts=0;
+        void MergeMap(Dictionary<string,string> target,Dictionary<string,string> from)
+        {foreach(var pair in from){if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;if(target.TryAdd(pair.Key,pair.Value))added++;else if(target[pair.Key]!=pair.Value)conflicts++;}}
+        void MergeSet(HashSet<string> target,IEnumerable<string> from)
+        {foreach(var value in from)if(!string.IsNullOrWhiteSpace(value)&&target.Add(value))added++;}
+        MergeMap(_state.Notes,incoming.Notes);MergeMap(_state.Positions,incoming.Positions);
+        MergeSet(_state.Favorites,incoming.Favorites);MergeSet(_state.Bookmarks,incoming.Bookmarks);
+        foreach(var pair in incoming.Collections)
+        {
+            if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;
+            if(!_state.Collections.TryGetValue(pair.Key,out var set)||set==null){_state.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
+            MergeSet(set,pair.Value);
+        }
+        foreach(var mark in incoming.Highlights)
+        {
+            if(mark==null||string.IsNullOrWhiteSpace(mark.Id))continue;
+            var existing=_state.Highlights.FirstOrDefault(x=>x!=null&&x.Id==mark.Id);
+            if(existing==null){_state.Highlights.Add(mark);added++;}
+            else if(!Equals(existing,mark))conflicts++;
+        }
+        return (added,conflicts,added==0||Save());
     }
     private static string Key(string workId, string sectionRef) => workId+"::"+sectionRef;
     private bool Save()

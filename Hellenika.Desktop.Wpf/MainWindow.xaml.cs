@@ -244,6 +244,71 @@ public partial class MainWindow : Window
         panel.Children.Add(related);
         dialog.ShowDialog();
     }
+    private void RecentWorks15_OnClick(object sender,RoutedEventArgs e)
+    {
+        var list=new ListBox{ItemsSource=_viewModel.RecentWorks15,DisplayMemberPath="Title",Margin=new Thickness(10)};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Πρόσφατα ανοιγμένα έργα");
+        var panel=new DockPanel{Margin=new Thickness(12)};
+        var note=new TextBlock{Text=list.Items.Count==0?"Δεν υπάρχουν ακόμη πρόσφατα ανοιγμένα έργα.":"Επιλέξτε έργο για συνέχεια από την αποθηκευμένη ενότητα.",TextWrapping=TextWrapping.Wrap};
+        DockPanel.SetDock(note,Dock.Top);panel.Children.Add(note);panel.Children.Add(list);
+        var dialog=ReferenceWindow("Πρόσφατη ανάγνωση",panel,620,450);
+        void Go(){if(list.SelectedItem is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
+        list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
+        dialog.ShowDialog();
+    }
+    private async void SearchLibrary15_OnClick(object sender,RoutedEventArgs e)
+    {
+        var query=SearchBox.Text.Trim();if(query.Length==0){SearchBox.Focus();return;}
+        var rows=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
+        var panel=new DockPanel{Margin=new Thickness(12)};
+        var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
+        var progress=new ProgressBar{Minimum=0,Maximum=1,Height=7,Margin=new Thickness(4)};
+        var cancel=new Button{Content="Διακοπή αναζήτησης",Margin=new Thickness(4)};
+        var top=new StackPanel();top.Children.Add(status);top.Children.Add(progress);top.Children.Add(cancel);DockPanel.SetDock(top,Dock.Top);panel.Children.Add(top);panel.Children.Add(rows);
+        var dialog=ReferenceWindow("Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
+        var stop=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
+        dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
+        void Go(){if(rows.SelectedItem is LibraryHit15 hit && _repository.Works.FirstOrDefault(w=>w.Id==hit.WorkId) is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;_viewModel.TocSelectedIndex=hit.Index;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
+        rows.MouseDoubleClick+=(_,_)=>Go();rows.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
+        var report=new Progress<(int Done,int Total)>(v=>{if(!closed){progress.Value=v.Total==0?0:(double)v.Done/v.Total;status.Text=$"Ελέγχθηκαν {v.Done:N0}/{v.Total:N0} έργα";}});
+        dialog.Show();
+        try
+        {
+            var result=await Task.Run(()=>{
+                using var repo=new LibraryRepository(OverlayResources.OpenLibrary());
+                var hits=new List<LibraryHit15>();int done=0,failed=0;
+                foreach(var work in repo.Works.OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))))
+                {
+                    stop.Token.ThrowIfCancellationRequested();
+                    try
+                    {
+                        var book=repo.ReadBook(work);
+                        for(int i=0;i<book.Sections.Count&&hits.Count<300;i++)
+                        {
+                            stop.Token.ThrowIfCancellationRequested();var s=book.Sections[i];
+                            foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
+                            {
+                                int at=TextSearch.Find(pair.Item2,query,0,out int len);if(at<0)continue;
+                                int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));
+                                hits.Add(new LibraryHit15(work.Id,i,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}"));break;
+                            }
+                        }
+                    }
+                    catch(Exception ex) when(ex is IOException or System.Text.Json.JsonException){failed++;}
+                    ((IProgress<(int Done,int Total)>)report).Report((++done,repo.Works.Count));
+                    if(hits.Count>=300)break;
+                }
+                return (Hits:hits,Done:done,Total:repo.Works.Count,Failed:failed);
+            },stop.Token);
+            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Count} ευρήματα · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · όριο 300";cancel.IsEnabled=false;}
+        }
+        catch(OperationCanceledException){if(!closed)status.Text="Η αναζήτηση ακυρώθηκε.";}
+        catch(Exception ex){if(!closed)status.Text="Αποτυχία αναζήτησης: "+ex.Message;}
+        finally{if(!closed)cancel.IsEnabled=false;}
+        // Keep the CTS valid until the window closes, even after search completion.
+        if(closed)stop.Dispose();else dialog.Closed+=(_,_)=>stop.Dispose();
+    }
+    private sealed record LibraryHit15(string WorkId,int Index,string Caption);
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
     {
@@ -524,6 +589,13 @@ public partial class MainWindow : Window
             try{_viewModel.ExportReaderSnapshot(target.FileName);feedback.Text="Το προσωπικό αντίγραφο αποθηκεύτηκε τοπικά.";}
             catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or ArgumentException or System.Text.Json.JsonException)
             {feedback.Text="Η εξαγωγή απέτυχε: "+ex.Message;}
+        });
+        ActionButton("Ανάκτηση από αντίγραφο JSON",()=>{
+            var source=new OpenFileDialog{Filter="JSON (*.json)|*.json",CheckFileExists=true};
+            if(source.ShowDialog(dialog)!=true)return;
+            if(MessageBox.Show(dialog,"Θα προστεθούν μόνο μη υπάρχουσες καταχωρίσεις. Οι τρέχουσες σημειώσεις και ρυθμίσεις υπερισχύουν σε σύγκρουση. Συνέχεια;","Ανάκτηση",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;
+            try{var r=_viewModel.MergeReaderSnapshot(source.FileName);Reload(null);feedback.Text=$"{r.Added} προσθήκες · {r.Conflicts} συγκρούσεις διατηρήθηκαν · {(r.Saved?"αποθηκεύτηκαν":"μόνο στη μνήμη")}";}
+            catch(Exception ex){feedback.Text="Η ανάκτηση απέτυχε: "+ex.Message;}
         });
         ActionButton("Διαγραφή συλλογής",()=>{
             if(Selected() is not { } n)return;

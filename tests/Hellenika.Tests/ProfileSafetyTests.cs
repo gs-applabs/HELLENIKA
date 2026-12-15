@@ -23,6 +23,21 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void AdditiveSnapshotRecoveryPreservesCurrentNotes()
+    {
+        var original=Open();original.SaveNote("w","1","old");original.SaveNote("w","2","recover");
+        var outside=Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N")+".json");
+        try
+        {
+            original.ExportSnapshot(outside);original.SaveNote("w","1","new");original.SaveNote("w","2","");
+            var result=original.MergeSnapshot(outside);
+            Assert.True(result.Saved);Assert.Equal(1,result.Conflicts);
+            Assert.Equal("new",Open().GetNote("w","1"));Assert.Equal("recover",Open().GetNote("w","2"));
+        }
+        finally{File.Delete(outside);}
+    }
+
+    [Fact]
     public void ADamagedFileIsKeptAndTheBackupIsRestored()
     {
         var store = Open();

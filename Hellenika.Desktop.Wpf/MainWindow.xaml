@@ -128,6 +128,8 @@
         <StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Book"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon11}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="{Binding SelectionActionLabel}"/></StackPanel>
        </Button>
        <Button Content="Στοιχεία έργου" ContentTemplate="{StaticResource App15DocumentContent}" Click="WorkDetails15_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Στοιχεία έργου και συγγραφέα"/>
+       <Button Content="Πρόσφατα έργα" ContentTemplate="{StaticResource App15DocumentContent}" Click="RecentWorks15_OnClick"/>
+       <Button Content="Πλήρες κείμενο" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick"/>
       </StackPanel>
      </Grid>
     </Border>

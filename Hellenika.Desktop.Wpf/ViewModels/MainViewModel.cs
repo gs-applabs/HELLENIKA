@@ -80,6 +80,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public void OpenCurrentTab()
     {
         if(SelectedWork==null||!CanExport)return;
+        _state.RecordOpened(SelectedWork.Id);
         if(!OpenTabs.Contains(SelectedWork))OpenTabs.Add(SelectedWork);
         Changed(nameof(ActiveTab));
     }
@@ -192,8 +193,16 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Visibility WorksVisibility=>_isAuthorView?Visibility.Collapsed:Visibility.Visible;
     public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
-    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
+    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
+    public IReadOnlyList<WorkRecord> RecentWorks15=>_state.RecentWorkIds.Select(id=>_repository.Works.FirstOrDefault(w=>w.Id==id)).OfType<WorkRecord>().ToArray();
+    public (int Added,int Conflicts,bool Saved) MergeReaderSnapshot(string path)
+    {
+        CommitNote();
+        var result=_state.MergeSnapshot(path);
+        RefreshSection();Changed(nameof(CollectionNames));Changed(nameof(FavoriteLabel));RefreshFilter();
+        return result;
+    }
     public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {AllAuthors.Count:N0} συγγραφείς";
     public string SelectedWorkMeta=>SelectedWork is { } w?$"{w.Genre} · {w.CoverageText}":"";
     public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
@@ -550,7 +559,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         foreach(var old in previous)if(!ReferenceEquals(old,SelectedWork)){old.CoverImage=null;old.AuthorPortrait=null;old.SeriesSeal=null;}
         foreach(var work in _filtered.Skip(_page*PageSize).Take(PageSize))
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            try{work.CoverImage??=_repository.CoverFor(work);}catch(Exception ex) when(ex is System.IO.IOException or NotSupportedException or DllNotFoundException){/* artwork failure must not hide catalogue entry */}
             PageItems.Add(work);
         }
         Changed(nameof(PageCaption));CommandManager.InvalidateRequerySuggested();
