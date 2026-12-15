@@ -4,10 +4,11 @@ using System.Windows.Media;
 using System.Windows.Shapes;
 using System.Windows.Automation;
 using System.Globalization;
+using System.Text.Json;
 
 namespace Hellenika.Desktop.Wpf.Views;
 
-// Offline geographic coordinate plot, not a political boundary map.
+// Offline Natural Earth land basemap with explicit geographic author records; no political boundaries.
 // All pins are from explicit editorial records; unknown coordinates are never invented.
 internal sealed class App15Atlas<T> : Border where T:class
 {
@@ -15,12 +16,31 @@ internal sealed class App15Atlas<T> : Border where T:class
     private readonly Canvas canvas=new(){ClipToBounds=true,MinHeight=200};
     private readonly List<Point> points=[];
     private T? selected;
+    private readonly List<(Button Pin,Point[] Items)> pins=[];
+    private sealed record Land(double[][][] Rings,double MinLat,double MaxLat,double MinLon,double MaxLon);
+    private static readonly Lazy<Land[]> land=new(LoadLand);
+    private static Land[] LoadLand()
+    {
+        try
+        {
+            using var source=typeof(App15Atlas<T>).Assembly.GetManifestResourceStream("App15Atlas.NaturalEarth");
+            if(source==null)return [];
+            using var doc=JsonDocument.Parse(source);
+            var polygons=doc.RootElement.GetProperty("polygons").Deserialize<double[][][][]>()??[];
+            return polygons.Where(p=>p.Length>0&&p[0].Length>=4).Select(p=>{
+                var coordinates=p.SelectMany(r=>r).ToArray();
+                return new Land(p,coordinates.Min(q=>q[1]),coordinates.Max(q=>q[1]),coordinates.Min(q=>q[0]),coordinates.Max(q=>q[0]));
+            }).ToArray();
+        }
+        catch(System.IO.IOException){return [];}
+        catch(JsonException){return [];}
+    }
     internal event Action<T>? Selected;
     internal App15Atlas()
     {
         SetResourceReference(BackgroundProperty,"PanelAltBrush");SetResourceReference(BorderBrushProperty,"StrokeBrush");
         BorderThickness=new Thickness(1);CornerRadius=new CornerRadius(8);Padding=new Thickness(4);
-        Child=canvas;AutomationProperties.SetName(this,"Σχηματική γεωγραφική προβολή · συντεταγμένες, όχι σύνορα");
+        Child=canvas;AutomationProperties.SetName(this,"Γεωγραφικός άτλαντας · Natural Earth 1:50m · ενδεικτικές συντεταγμένες, όχι σύνορα");
         canvas.SizeChanged+=(_,_)=>Draw();
     }
     internal void Update(IEnumerable<Point> values)
@@ -29,10 +49,15 @@ internal sealed class App15Atlas<T> : Border where T:class
         if(selected!=null&&!points.Any(p=>Equals(p.Item,selected)))selected=null;
         Draw();
     }
-    internal void Select(T? item){selected=item;Draw();}
+    internal void Select(T? item)
+    {
+        selected=item;
+        foreach(var p in pins)
+            p.Pin.SetResourceReference(Control.ForegroundProperty,p.Items.Any(x=>Equals(x.Item,selected))?"AccentBrush":"ForegroundBrush");
+    }
     private void Draw()
     {
-        canvas.Children.Clear();
+        canvas.Children.Clear();pins.Clear();
         double width=canvas.ActualWidth,height=canvas.ActualHeight;
         if(width<100||height<100)return;
         if(points.Count==0)
@@ -46,6 +71,22 @@ internal sealed class App15Atlas<T> : Border where T:class
         const double left=44,top=18,right=12,bottom=28;
         double X(double lon)=>left+(width-left-right)*(lon-minLon)/lonSpan;
         double Y(double lat)=>top+(height-top-bottom)*(maxLat-lat)/latSpan;
+        // Draw only polygons whose geographical extent intersects the visible area.
+        var shape=new StreamGeometry{FillRule=FillRule.EvenOdd};
+        using(var context=shape.Open())
+        {
+            foreach(var p in land.Value.Where(p=>p.MaxLat>=minLat&&p.MinLat<=maxLat&&p.MaxLon>=minLon&&p.MinLon<=maxLon))
+                foreach(var ring in p.Rings)
+                {
+                    if(ring.Length<4)continue;
+                    context.BeginFigure(new System.Windows.Point(X(ring[0][0]),Y(ring[0][1])),true,true);
+                    context.PolyLineTo(ring.Skip(1).Select(q=>new System.Windows.Point(X(q[0]),Y(q[1]))).ToArray(),true,false);
+                }
+        }
+        shape.Freeze();
+        var outline=new System.Windows.Shapes.Path{Data=shape,IsHitTestVisible=false,StrokeThickness=.75,Opacity=.30};
+        outline.SetResourceReference(Shape.FillProperty,"AccentBrush");outline.SetResourceReference(Shape.StrokeProperty,"ForegroundBrush");
+        canvas.Children.Add(outline);
         for(int i=0;i<=4;i++)
         {
             double lat=minLat+latSpan*i/4,lon=minLon+lonSpan*i/4;
@@ -69,7 +110,7 @@ internal sealed class App15Atlas<T> : Border where T:class
                 foreach(var item in items){var m=new MenuItem{Header=item.Caption};m.Click+=(_,_)=>Selected?.Invoke(item.Item);menu.Items.Add(m);}
                 menu.IsOpen=true;
             };
-            Canvas.SetLeft(pin,Math.Clamp(X(group.Key.Longitude)-15,0,width-30));Canvas.SetTop(pin,Math.Clamp(Y(group.Key.Latitude)-15,0,height-30));canvas.Children.Add(pin);
+            Canvas.SetLeft(pin,Math.Clamp(X(group.Key.Longitude)-15,0,width-30));Canvas.SetTop(pin,Math.Clamp(Y(group.Key.Latitude)-15,0,height-30));canvas.Children.Add(pin);pins.Add((pin,items));
         }
         void AddLine(double x1,double y1,double x2,double y2)
         {
