@@ -563,7 +563,10 @@ public partial class MainWindow : Window
         header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);
         var lexicon=new Button{Content="Λεξικά Perseus / Scaife ATLAS (διαδίκτυο)",ToolTip="Άνοιγμα εξωτερικής λεξικογραφικής πηγής"};
         lexicon.Click+=(_,_)=>{try{Process.Start(new ProcessStartInfo("https://atlas.perseus.tufts.edu/dictionaries/"){UseShellExecute=true});}catch(Exception ex){resultStatus.Text=ex.Message;}};
-        header.Children.Add(lexicon);header.Children.Add(resultStatus);
+        header.Children.Add(lexicon);
+        var offline=new Button{Content="Ιστορικό λεξικό LSJ · τοπική αναζήτηση"};
+        offline.Click+=(_,_)=>HistoricalLexicon15(query.Text);
+        header.Children.Add(offline);header.Children.Add(resultStatus);
         var tabs=new TabControl();
         var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
         var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
@@ -621,6 +624,67 @@ public partial class MainWindow : Window
         definitions.MouseDoubleClick+=(_,_)=>{if(definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;}};
         definitions.KeyDown+=(_,args)=>{if(args.Key==Key.Enter&&definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;args.Handled=true;}};
         Search();dialog.ShowDialog();
+    }
+    private void HistoricalLexicon15(string initial)
+    {
+        var root=new DockPanel{Margin=new Thickness(16)};
+        var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);root.Children.Add(top);
+        top.Children.Add(new TextBlock{Text=App15HistoricalLexicon.Credit,TextWrapping=TextWrapping.Wrap,FontSize=12});
+        var query=new TextBox{Text=initial,MaxLength=100,Margin=new Thickness(0,8,0,4)};
+        System.Windows.Automation.AutomationProperties.SetName(query,"Λήμμα αρχαίων ελληνικών");top.Children.Add(query);
+        var actions=new WrapPanel();top.Children.Add(actions);
+        var download=new Button{Content="Λήψη LSJ (~43 MB)"};var import=new Button{Content="Εισαγωγή αρχείου TEI"};var search=new Button{Content="Αναζήτηση offline"};var cancel=new Button{Content="Ακύρωση",IsEnabled=false};
+        foreach(var b in new[]{download,import,search,cancel})actions.Children.Add(b);
+        var status=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,8)};
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);top.Children.Add(status);
+        var grid=new Grid();grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
+        var list=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(0,0,6,0)};
+        var detail=new TextBox{IsReadOnly=true,TextWrapping=TextWrapping.Wrap,VerticalScrollBarVisibility=ScrollBarVisibility.Auto};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Λήμματα LSJ");System.Windows.Automation.AutomationProperties.SetName(detail,"Πλήρες επιλεγμένο λήμμα");
+        Grid.SetColumn(detail,1);grid.Children.Add(list);grid.Children.Add(detail);root.Children.Add(grid);
+        var dlg=ReferenceWindow("Ιστορικό λεξικό Liddell–Scott–Jones",root,950,660);
+        CancellationTokenSource? active=null;bool closed=false;
+        void Idle()
+        {
+            download.IsEnabled=import.IsEnabled=true;search.IsEnabled=App15HistoricalLexicon.Available;cancel.IsEnabled=false;
+        }
+        async Task Run(Func<CancellationToken,Task> action)
+        {
+            if(active!=null)return;
+            using var cts=new CancellationTokenSource();active=cts;
+            download.IsEnabled=import.IsEnabled=search.IsEnabled=false;cancel.IsEnabled=true;
+            try{await action(cts.Token);}
+            catch(OperationCanceledException){if(!closed)status.Text="Η εργασία ακυρώθηκε.";}
+            catch(Exception ex){if(!closed)status.Text="Αποτυχία: "+ex.Message;}
+            finally{active=null;if(!closed)Idle();}
+        }
+        async Task Install(string? local)
+        {
+            await Run(async token=>{
+                var progress=new Progress<long>(n=>{if(!closed)status.Text=$"Μεταφορά {n/1048576d:F1} MiB…";});
+                await App15HistoricalLexicon.InstallAsync(local,progress,token);
+                if(!closed)status.Text="Το συγκεκριμένο αρχείο Perseus εγκαταστάθηκε. Η αναζήτηση λειτουργεί χωρίς σύνδεση.";
+            });
+        }
+        async Task Search()
+        {
+            string term=query.Text;
+            await Run(async token=>{
+                status.Text="Αναζήτηση στο τοπικό λεξικό…";list.ItemsSource=null;detail.Clear();
+                var result=await App15HistoricalLexicon.SearchAsync(term,token);
+                if(closed)return;
+                list.ItemsSource=result.Entries;
+                status.Text=$"{result.Total:N0} λήμματα · εμφανίζονται {result.Entries.Length:N0}. Ακριβής μορφή / πρόθεμα, όχι μορφολογική ανάλυση.";
+                if(result.Entries.Length>0)list.SelectedIndex=0;
+            });
+        }
+        download.Click+=async (_,_)=>{if(MessageBox.Show(dlg,"Λήψη του συγκεκριμένου αρχείου LSJ από το PerseusDL/GitHub; Τα δεδομένα μένουν στο τοπικό προφίλ preview.","Λήψη λεξικού",MessageBoxButton.YesNo)==MessageBoxResult.Yes)await Install(null);};
+        import.Click+=async (_,_)=>{var file=new OpenFileDialog{Filter="TEI XML (*.xml)|*.xml",CheckFileExists=true};if(file.ShowDialog(dlg)==true)await Install(file.FileName);};
+        search.Click+=async (_,_)=>await Search();query.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter&&search.IsEnabled){args.Handled=true;await Search();}};
+        cancel.Click+=(_,_)=>active?.Cancel();dlg.Closed+=(_,_)=>{closed=true;active?.Cancel();};
+        list.SelectionChanged+=(_,_)=>detail.Text=(list.SelectedItem as App15HistoricalLexicon.Entry)?.Definition??"";
+        Idle();status.Text=App15HistoricalLexicon.Available?"Τοπικό αρχείο διαθέσιμο.":"Απαιτείται μία αρχική λήψη ή εισαγωγή του ακριβούς αρχείου.";
+        dlg.ShowDialog();
     }
     private void Chronology_OnClick(object sender,RoutedEventArgs e)
     {
