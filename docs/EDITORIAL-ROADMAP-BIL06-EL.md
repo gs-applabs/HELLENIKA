@@ -16,3 +16,7 @@
 - BIL05 Windows 49412967349, audit 49412967438, snapshot 49412967425, installer 49412967482 success. P0 49412967507 και offline 49412967650 cancelled.
 - Απογραφή P860/c1d14d3bfc10: 51.733 EL, 51.893 EN, 1.293 πλήρη δίγλωσσα, 1.561 συνόψεις, 0 ατομικές πιστοποιήσεις. Προβολή μόνο BIL06 επί αυτής της απογραφής, εξαιρουμένης της μεταγενέστερης παράλληλης παραγωγής (όχι νέα απογραφή): 52.042 EN (7.0797%), 1.306 πλήρη δίγλωσσα (32.1121%), 1.574 συνόψεις (38.7017%). EL αμετάβλητο. Νέα CI εκκρεμούν.
 - Σωρευτικά BIL01–BIL06: 628 νέες EN, 628 EL αντιπαραβολές, 1.256 δίγλωσσα σημειώματα, 56 πλήρη κειμενικά πακέτα, 56 συνόψεις. Ανεξάρτητη πιστοποίηση παραμένει ανοικτή.
+
+## Διόρθωση BIL06 — πριν από BIL07
+- Audit 49458286101 failure: English overlay invalid draft, 2 Latin records used `lat` instead of schema `la`. Corrected both candidate and review, updated exact Git blob in index; no change to translation text or counts.
+- Windows 49458286152 failure: EveryWorkflowActionIsPinnedToACommit (48/49 tests passed); pin upload/download artifact actions to existing verified commit and resolved v4 commit respectively. No change to artwork or certification rules. Fresh CI required.
