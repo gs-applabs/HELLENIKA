@@ -403,9 +403,10 @@ public partial class App : Application
         _interactive=true;
         try
         {
-            var window=new MainWindow();
-            MainWindow=window;
-            window.Show();
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            var splash=StartupPresentation15.ShowSplash(StartupPresentation15.Load());
+            try{var window=new MainWindow();MainWindow=window;window.Show();}finally{splash?.Close();}
+            ShutdownMode=ShutdownMode.OnMainWindowClose;
         }
         catch(Exception ex){Fail(true,ex);}
     }

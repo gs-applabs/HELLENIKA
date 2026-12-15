@@ -161,6 +161,7 @@ public partial class MainWindow : Window
     {
         if(IsLoaded&&ReaderPaper15.SelectedIndex>=0)ThemeManager.SetReaderPaper(ReaderPaper15.SelectedIndex);
     }
+    private void StartupSettings15_OnClick(object sender,RoutedEventArgs e)=>StartupPresentation15.ShowSettings(this);
     private void ThemeButton_OnClick(object sender,RoutedEventArgs e)
     {
         var menu=new ContextMenu{PlacementTarget=ThemeButton,Placement=PlacementMode.Bottom};
@@ -511,9 +512,9 @@ public partial class MainWindow : Window
         if(_viewModel.CurrentBook is not { } book)return;
         var layout=new DockPanel{Margin=new Thickness(16)};
         var header=new StackPanel();DockPanel.SetDock(header,Dock.Top);layout.Children.Add(header);
-        header.Children.Add(new TextBlock{Text="Εισαγωγικό αριστοτελικό γλωσσάρι · 20 όροι. Η συμφραστική αναζήτηση χρησιμοποιεί το πραγματικό αρχαίο κείμενο του ανοιχτού έργου, χωρίς λημματοποίηση.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
+        header.Children.Add(new TextBlock{Text=$"Εισαγωγικό γλωσσάρι · {ReferenceTools.Glossary.Length} όροι. Σύντομες επεξηγήσεις, όχι ιστορικό λεξικό. Η συμφραστική αναζήτηση χρησιμοποιεί το πραγματικό αρχαίο κείμενο του ανοιχτού έργου, χωρίς λημματοποίηση.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
         var query=new TextBox{Text=_selectedWord,MaxLength=100};
-        var button=new Button{Content="Αναζήτηση"};
+        var button=new Button();App15IconMotion.SetButtonCaption(button,"Αναζήτηση","Search","M10,10 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M14,14 L21,21","AccentBrush");
         System.Windows.Automation.AutomationProperties.SetName(query,"Όρος γλωσσαρίου ή συμφραστικής αναζήτησης");
         var copyCitation=new Button{Content="Αντιγραφή παραπομπής τρέχοντος χωρίου"};
         copyCitation.Click+=(_,args)=>CopyCitation15_OnClick(copyCitation,args);
@@ -541,6 +542,8 @@ public partial class MainWindow : Window
         hits.MouseDoubleClick+=(_,_)=>OpenHit();
         hits.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenHit();args.Handled=true;}};
         System.Windows.Automation.AutomationProperties.SetName(hits,"Χωρία που περιέχουν τον τύπο λέξης");
+        definitions.MouseDoubleClick+=(_,_)=>{if(definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;}};
+        definitions.KeyDown+=(_,args)=>{if(args.Key==Key.Enter&&definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;args.Handled=true;}};
         Search();dialog.ShowDialog();
     }
     private void Chronology_OnClick(object sender,RoutedEventArgs e)
@@ -561,8 +564,13 @@ public partial class MainWindow : Window
             var row=new Button{Content=item.Name+" · "+item.Period.Dates+" · "+item.Period.Note,HorizontalContentAlignment=HorizontalAlignment.Left,Tag=item.Period.Id};
             list.Items.Add(row);
         }
-        layout.Children.Add(list);
+        var known=items.Select(x=>x.Period.Id).ToHashSet(StringComparer.Ordinal);
+        var unknown=new ListBox{ItemsSource=_viewModel.AllAuthors.Where(a=>!known.Contains(a.Id)).ToArray(),DisplayMemberPath="Name"};
+        var tabs=new TabControl();tabs.Items.Add(new TabItem{Header=$"Καταγεγραμμένες χρονολογήσεις ({items.Length})",Content=list});
+        tabs.Items.Add(new TabItem{Header=$"Χωρίς χρονολόγηση ({unknown.Items.Count})",Content=unknown});layout.Children.Add(tabs);
         var dialog=ReferenceWindow("Χρονολόγιο συγγραφέων",layout);
+        void OpenUnknown(){if(unknown.SelectedItem is Models.AuthorIndexItem author){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(author.Id);dialog.Close();}}
+        unknown.MouseDoubleClick+=(_,_)=>OpenUnknown();unknown.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenUnknown();args.Handled=true;}};
         foreach(Button row in list.Items)
             row.Click+=(_,_)=>{if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor((string)row.Tag);dialog.Close();};
         filter.TextChanged+=(_,_)=>{
