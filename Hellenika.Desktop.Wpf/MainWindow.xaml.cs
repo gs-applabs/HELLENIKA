@@ -1167,7 +1167,7 @@ public partial class MainWindow : Window
         catch(Exception ex)
         {MessageBox.Show(this,"Αποτυχία εκτύπωσης/PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
     }
-    private void ManuscriptsA_OnClick(object sender,RoutedEventArgs e)=>OpenLocalPdf("Manuscripts-Volume-A.pdf");
+    private void ManuscriptsA_OnClick(object sender,RoutedEventArgs e)=>ManuscriptNavigator15();
     private static bool SameContent(string path,Stream embedded)
     {
         using var current=File.OpenRead(path);
@@ -1177,33 +1177,114 @@ public partial class MainWindow : Window
         var second=System.Security.Cryptography.SHA256.HashData(embedded);
         return first.SequenceEqual(second);
     }
-    private static void OpenLocalPdf(string file)
+    private static string ExtractManuscript15(CancellationToken token)
     {
-        using var embedded=OverlayResources.OpenManuscript(file.Contains("Volume-A",StringComparison.Ordinal));
-        if(embedded==null)
+        const string file="Manuscripts-Volume-A.pdf";
+        using var embedded=OverlayResources.OpenManuscript(true)??throw new FileNotFoundException("Δεν βρέθηκε ο ενσωματωμένος τόμος "+file);
+        if(DataIntegrity.Enforced&&!OverlayResources.IsOverlayAvailable&&!DataIntegrity.Matches(embedded,DataIntegrity.ManuscriptASha256))
+            throw new InvalidDataException("Ο τόμος διαφέρει από την ελεγμένη έκδοση.");
+        string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","Manuscripts");
+        Directory.CreateDirectory(directory);
+        string path=Path.Combine(directory,file);
+        token.ThrowIfCancellationRequested();
+        if(!File.Exists(path)||!SameContent(path,embedded))
         {
-            MessageBox.Show("Δεν βρέθηκε ο ενσωματωμένος τόμος: "+file,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Warning);
-            return;
-        }
-        try
-        {
-            if(DataIntegrity.Enforced&&file.Contains("Volume-A",StringComparison.Ordinal)&&!OverlayResources.IsOverlayAvailable
-               &&!DataIntegrity.Matches(embedded,DataIntegrity.ManuscriptASha256))
-                throw new InvalidDataException("Ο τόμος διαφέρει από την ελεγμένη έκδοση. Εγκαταστήστε ξανά την εφαρμογή.");
-            string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","Manuscripts");
-            Directory.CreateDirectory(directory);
-            string path=Path.Combine(directory,file);
-            // Reuse an already extracted identical manuscript; avoid repeated disk writes.
-            if (!File.Exists(path) || !SameContent(path,embedded))
+            embedded.Position=0;
+            string temporary=path+"."+Guid.NewGuid().ToString("N")+".tmp";
+            try
             {
-                embedded.Position=0;
-                string temporary=path+"."+Guid.NewGuid().ToString("N")+".tmp";
-                try { using(var output=File.Create(temporary))embedded.CopyTo(output);File.Move(temporary,path,true); }
-                finally { if(File.Exists(temporary))File.Delete(temporary); }
+                using(var output=File.Create(temporary))
+                {
+                    byte[] buffer=new byte[65536];int n;
+                    while((n=embedded.Read(buffer,0,buffer.Length))!=0){token.ThrowIfCancellationRequested();output.Write(buffer,0,n);}
+                }
+                token.ThrowIfCancellationRequested();File.Move(temporary,path,true);
             }
-            Process.Start(new ProcessStartInfo(path){UseShellExecute=true});
+            finally{if(File.Exists(temporary))File.Delete(temporary);}
         }
-        catch(Exception ex)
-        {MessageBox.Show("Δεν ανοίχτηκε το αρχείο PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Warning);}
+        return path;
+    }
+    private void ManuscriptNavigator15()
+    {
+        var root=new DockPanel{Margin=new Thickness(16)};
+        var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);root.Children.Add(top);
+        top.Children.Add(new TextBlock{Text="Πλοήγηση στον πραγματικό ενσωματωμένο τόμο PDF. Η αναζήτηση χρησιμοποιεί μόνο το υπάρχον στρώμα κειμένου, χωρίς εικασία ή OCR.",TextWrapping=TextWrapping.Wrap});
+        var tools=new WrapPanel{Margin=new Thickness(0,8,0,4)};top.Children.Add(tools);
+        var page=new TextBox{Width=84,MaxLength=7,Text="1",VerticalContentAlignment=VerticalAlignment.Center};
+        System.Windows.Automation.AutomationProperties.SetName(page,"Αριθμός φυσικής σελίδας PDF");
+        var prev=new Button{Content="←"};var next=new Button{Content="→"};var go=new Button{Content="Προβολή κειμένου σελίδας"};var open=new Button{Content="Άνοιγμα σελίδας PDF"};var copy=new Button{Content="Αντιγραφή παραπομπής"};var cancel=new Button{Content="Ακύρωση"};
+        System.Windows.Automation.AutomationProperties.SetName(prev,"Προηγούμενη σελίδα");System.Windows.Automation.AutomationProperties.SetName(next,"Επόμενη σελίδα");
+        foreach(var element in new FrameworkElement[]{prev,page,next,go,open,copy,cancel})tools.Children.Add(element);
+        var find=new DockPanel{Margin=new Thickness(0,4,0,4)};top.Children.Add(find);
+        var search=new Button{Content="Αναζήτηση στον τόμο"};DockPanel.SetDock(search,Dock.Right);find.Children.Add(search);
+        var query=new TextBox{MaxLength=160};System.Windows.Automation.AutomationProperties.SetName(query,"Αναζήτηση στο κείμενο χειρογράφων");find.Children.Add(query);
+        var status=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,8)};top.Children.Add(status);
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
+        var grid=new Grid();grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
+        var list=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(0,0,6,0)};
+        var detail=new TextBox{IsReadOnly=true,TextWrapping=TextWrapping.Wrap,VerticalScrollBarVisibility=ScrollBarVisibility.Auto};Grid.SetColumn(detail,1);
+        System.Windows.Automation.AutomationProperties.SetName(list,"Σελίδες αποτελεσμάτων");System.Windows.Automation.AutomationProperties.SetName(detail,"Κείμενο επιλεγμένης σελίδας PDF");
+        grid.Children.Add(list);grid.Children.Add(detail);root.Children.Add(grid);
+        var dlg=ReferenceWindow("Χειρόγραφα · ευρετήριο και πλοήγηση",root,1040,680);
+        App15ManuscriptIndex.Document? document=null;CancellationTokenSource? active=null;bool closed=false;
+        int CurrentPage()=>document==null?0:int.TryParse(page.Text,out int value)&&value>=1&&value<=document.PageCount?value:0;
+        void Idle()
+        {
+            foreach(var b in new[]{prev,next,go,open,copy,search})b.IsEnabled=document!=null&&active==null;
+            cancel.IsEnabled=active!=null;
+        }
+        async Task Run(Func<CancellationToken,Task> action)
+        {
+            if(active!=null)return;
+            using var cts=new CancellationTokenSource();active=cts;Idle();
+            try{await action(cts.Token);}
+            catch(OperationCanceledException){if(!closed)status.Text="Η εργασία ακυρώθηκε.";}
+            catch(Exception ex){if(!closed)status.Text="Αποτυχία: "+ex.Message;}
+            finally{active=null;if(!closed)Idle();}
+        }
+        async Task Read()
+        {
+            int p=CurrentPage();if(document==null||p==0){status.Text="Εισαγάγετε έγκυρο αριθμό σελίδας.";return;}
+            var doc=document;
+            await Run(async token=>{
+                var result=await Task.Run(()=>App15ManuscriptIndex.ReadPage(doc,p),token);
+                if(closed||token.IsCancellationRequested)return;
+                detail.Text=string.IsNullOrWhiteSpace(result.Text)?"Δεν υπάρχει αναγνώσιμο στρώμα κειμένου. Ανοίξτε την εικόνα της σελίδας στο PDF.":result.Text;
+                status.Text=$"Σελίδα {p:N0}/{doc.PageCount:N0} · SHA-256 {doc.Sha256}";
+            });
+        }
+        async Task Search()
+        {
+            if(document==null||string.IsNullOrWhiteSpace(query.Text))return;
+            var doc=document;string term=query.Text;
+            await Run(async token=>{
+                list.ItemsSource=null;detail.Clear();
+                var progress=new Progress<int>(p=>{if(!closed)status.Text=$"Έλεγχος σελίδων {p:N0}/{doc.PageCount:N0}…";});
+                var result=await Task.Run(()=>App15ManuscriptIndex.Search(doc,term,progress,token),token);
+                if(closed||token.IsCancellationRequested)return;
+                list.ItemsSource=result.Entries;
+                status.Text=$"{result.Total:N0} σελίδες με ευρήματα · {result.Entries.Length:N0} εμφανίζονται · {result.Textless:N0} χωρίς κείμενο · {result.Failed:N0} μη αναγνώσιμες.";
+            });
+        }
+        prev.Click+=async (_,_)=>{if(document!=null){page.Text=Math.Max(1,CurrentPage()-1).ToString();await Read();}};
+        next.Click+=async (_,_)=>{if(document!=null){page.Text=Math.Min(document.PageCount,CurrentPage()+1).ToString();await Read();}};
+        go.Click+=async (_,_)=>await Read();page.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter){args.Handled=true;await Read();}};
+        search.Click+=async (_,_)=>await Search();query.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter){args.Handled=true;await Search();}};
+        list.SelectionChanged+=(_,_)=>{if(list.SelectedItem is App15ManuscriptIndex.PageEntry entry){page.Text=entry.Page.ToString();detail.Text=entry.Text;}};
+        list.MouseDoubleClick+=async (_,_)=>await Read();list.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter){args.Handled=true;await Read();}};
+        open.Click+=(_,_)=>{int p=CurrentPage();if(document==null||p==0)return;try
+        {
+            bool fragment=App15ManuscriptIndex.OpenPage(document,p);
+            status.Text=fragment?$"Ζητήθηκε σελίδα {p} στον τοπικό προβολέα Edge.":$"Ο τόμος ανοίχθηκε. Μεταβείτε χειροκίνητα στη σελίδα {p}.";
+        }catch(Exception ex){status.Text=ex.Message;}};
+        copy.Click+=(_,_)=>{int p=CurrentPage();if(document==null||p==0)return;try{Clipboard.SetText($"Χειρόγραφα — τόμος Α, φυσική σελίδα PDF {p}, SHA-256 {document.Sha256}");status.Text="Η παραπομπή αντιγράφηκε.";}catch(Exception ex){status.Text=ex.Message;}};
+        cancel.Click+=(_,_)=>active?.Cancel();dlg.Closed+=(_,_)=>{closed=true;active?.Cancel();};
+        dlg.Loaded+=async (_,_)=>await Run(async token=>{
+            status.Text="Ανάγνωση πραγματικού τόμου…";
+            var doc=await Task.Run(()=>App15ManuscriptIndex.Inspect(ExtractManuscript15(token),token),token);
+            if(closed||token.IsCancellationRequested)return;
+            document=doc;status.Text=$"{doc.PageCount:N0} φυσικές σελίδες · SHA-256 {doc.Sha256}";
+        });
+        Idle();dlg.ShowDialog();
     }
 }
