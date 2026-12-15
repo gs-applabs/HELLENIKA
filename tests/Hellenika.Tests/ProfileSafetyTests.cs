@@ -23,6 +23,20 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void ReferenceAuditReportsMissingAndChangedWithoutMutatingProfile()
+    {
+        using var repo=Library();var store=Open();
+        store.SaveNote("w0","1","keep");store.SaveNote("w0","missing","orphan");
+        store.ToggleBookmark("missing-work","1");
+        store.AddHighlight(new("h","w0","1","grc",0,1,"α","Gold",AnnotationText.Fingerprint("old")));
+        var before=File.ReadAllBytes(State);
+        var result=App15ReferenceAudit.Check(store.PersonalReferences15(),repo,CancellationToken.None);
+        Assert.Equal(4,result.Checked);Assert.Equal(3,result.Issues);
+        Assert.Equal(before,File.ReadAllBytes(State));
+        Assert.Equal("orphan",store.GetNote("w0","missing"));
+    }
+
+    [Fact]
     public void PolytonicWordIndexKeepsExactTokensNotSubstrings()
     {
         var rows=new[]{new[]{"Ἀρετή",""},new[]{"παρετή",""},new[]{"ἀρετὴ καὶ λόγος",""},new[]{"ΛΟΓΟΣ",""}};

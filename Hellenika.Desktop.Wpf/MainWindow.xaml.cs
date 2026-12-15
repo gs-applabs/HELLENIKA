@@ -105,6 +105,9 @@ public partial class MainWindow : Window
         if(!_focused)ToggleReaderFocus();
         _viewModel.SetTripleCommand.Execute(null);
         UpdateLayout();
+        if(!LeftReader.IsVisible||!RightReader.IsVisible||!ThirdReader.IsVisible||
+            new[]{LeftReader,RightReader,ThirdReader}.Any(r=>r.ActualWidth<45||r.ActualHeight<180))
+            throw new InvalidOperationException("Triple reader pane clipped at minimum window size");
         return LeftReader.ActualHeight;
     }
     private void ShowFindHit(int pane,int start,int length)
@@ -627,6 +630,7 @@ public partial class MainWindow : Window
             try{var r=_viewModel.MergeReaderSnapshot(source.FileName);Reload(null);feedback.Text=$"{r.Added} προσθήκες · {r.Conflicts} συγκρούσεις διατηρήθηκαν · {(r.Saved?"αποθηκεύτηκαν":"μόνο στη μνήμη")}";}
             catch(Exception ex){feedback.Text="Η ανάκτηση απέτυχε: "+ex.Message;}
         });
+        ActionButton("Έλεγχος προσωπικών αναφορών",()=>{dialog.Close();ShowAnnotationAudit15();});
         ActionButton("Διαγραφή συλλογής",()=>{
             if(Selected() is not { } n)return;
             if(MessageBox.Show(dialog,"Να διαγραφεί η συλλογή «"+n+"»; Τα έργα και οι σημειώσεις δεν διαγράφονται.","Επιβεβαίωση",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;
@@ -635,6 +639,29 @@ public partial class MainWindow : Window
         list.SelectionChanged+=(_,_)=>{if(Selected() is { } n)feedback.Text=_viewModel.InCollection(n)?"Το επιλεγμένο βιβλίο ανήκει στη συλλογή.":"Το επιλεγμένο βιβλίο δεν ανήκει στη συλλογή.";};
         controls.Children.Add(new TextBlock{Text="Νέο όνομα συλλογής"});controls.Children.Add(name);controls.Children.Add(buttons);controls.Children.Add(feedback);
         layout.Children.Add(controls);layout.Children.Add(list);dialog.Content=layout;dialog.ShowDialog();
+    }
+    private async void ShowAnnotationAudit15()
+    {
+        var references=_viewModel.PersonalReferences15();
+        var panel=new DockPanel{Margin=new Thickness(12)};
+        var summary=new TextBlock{Text="Έλεγχος αναφορών… Καμία αλλαγή στα προσωπικά δεδομένα.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
+        DockPanel.SetDock(summary,Dock.Top);panel.Children.Add(summary);
+        var cancel=new Button();App15IconMotion.SetButtonCaption(cancel,"Διακοπή","Stop","M5,5 H19 V19 H5 Z","AccentBrush");
+        DockPanel.SetDock(cancel,Dock.Bottom);panel.Children.Add(cancel);
+        var list=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Έλεγχος προσωπικών αναφορών");panel.Children.Add(list);
+        var dialog=ReferenceWindow("Έλεγχος προσωπικών αναφορών",panel,800,480);
+        using var cts=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
+        EventHandler onClosed=(_,_)=>{closed=true;cts.Cancel();};dialog.Closed+=onClosed;
+        cancel.Click+=(_,_)=>cts.Cancel();dialog.Show();
+        try
+        {
+            var audit=await Task.Run(()=>{using var repo=new LibraryRepository(OverlayResources.OpenLibrary());return App15ReferenceAudit.Check(references,repo,cts.Token);},cts.Token);
+            if(!closed){list.ItemsSource=audit.Rows;summary.Text=$"{audit.Checked} αναφορές · {audit.Issues} εκκρεμότητες (έως 500 εμφανίζονται). Καμία καταχώριση δεν διαγράφηκε ή μετακινήθηκε.";}
+        }
+        catch(OperationCanceledException){if(!closed)summary.Text="Ο έλεγχος ακυρώθηκε.";}
+        catch(Exception ex){if(!closed)summary.Text="Αποτυχία ελέγχου: "+ex.Message;}
+        finally{dialog.Closed-=onClosed;cancel.IsEnabled=false;}
     }
     private void CloseReaderTab_OnClick(object sender,RoutedEventArgs e)
     {

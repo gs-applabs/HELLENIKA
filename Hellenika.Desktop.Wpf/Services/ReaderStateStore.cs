@@ -127,6 +127,20 @@ public sealed class ReaderStateStore
         if(_state.RecentWorks.Count>50)_state.RecentWorks.RemoveRange(50,_state.RecentWorks.Count-50);
         _dirty=true;
     }
+    internal PersonalReference15[] PersonalReferences15()
+    {
+        var result=new List<PersonalReference15>();
+        void Add(string key,string kind)
+        {
+            int i=key.IndexOf("::",StringComparison.Ordinal);
+            result.Add(new(i<0?key:key[..i],i<0?"":key[(i+2)..],kind,null));
+        }
+        foreach(var key in _state.Notes.Keys)Add(key,"Σημείωση");
+        foreach(var key in _state.Bookmarks)if(key!=null)Add(key,"Σελιδοδείκτης");
+        foreach(var pair in _state.Positions)result.Add(new(pair.Key,pair.Value??"","Θέση",null));
+        foreach(var mark in _state.Highlights)if(mark!=null)result.Add(new(mark.WorkId??"",mark.SectionRef??"","Επισήμανση",mark));
+        return result.ToArray();
+    }
     public string LastWork => _state.LastWork;
     public string LastSection => _state.LastSection;
     public string PositionFor(string workId)=>_state.Positions.GetValueOrDefault(workId,"");

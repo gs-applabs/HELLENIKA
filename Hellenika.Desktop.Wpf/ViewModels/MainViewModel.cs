@@ -16,6 +16,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private readonly ReaderStateStore _state;
     private (string Work,string Section)? _noteTarget; // the section the note box belongs to
     private bool _noteDirty;
+    internal PersonalReference15[] PersonalReferences15(){CommitNote();return _state.PersonalReferences15();}
     public string StateWarning=>_state.SaveError.Length>0?_state.SaveError:_state.LoadWarning;
     public string LoadWarning=>_state.LoadWarning;
     private IReadOnlyList<WorkRecord> _filtered=[];
