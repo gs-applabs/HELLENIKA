@@ -196,10 +196,12 @@ internal sealed class TranslationDeltaOverlay
     internal static SourceCredit? HistoricalEnglishCredit(JsonElement entry)
     {
         if (!entry.TryGetProperty("source_provenance", out var p)) return null;
-        Require(p.ValueKind == JsonValueKind.Object && S(p,"kind") == "historical_translation",
+        Require(p.ValueKind == JsonValueKind.Object && p.TryGetProperty("kind",out var kind)
+            && kind.ValueKind == JsonValueKind.String && kind.GetString() == "historical_translation",
             "unknown English provenance");
         foreach (var key in new[] {"translator","credit","source_url","source_blob","source_card","license","license_url","alignment"})
-            Require(!string.IsNullOrWhiteSpace(S(p,key)), "missing English provenance: " + key);
+            Require(p.TryGetProperty(key,out var value) && value.ValueKind == JsonValueKind.String
+                && !string.IsNullOrWhiteSpace(value.GetString()), "missing or invalid English provenance: " + key);
         string blob = S(p,"source_blob");
         Require(blob.Length == 40 && blob.All(c => "0123456789abcdef".Contains(c)), "invalid historical English blob");
         string url = S(p,"source_url"), licenseUrl = S(p,"license_url");
