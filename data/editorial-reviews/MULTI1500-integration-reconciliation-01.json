@@ -1,0 +1,177 @@
+{
+  "format": "HELLENIKA editorial reconciliation v1",
+  "status": "RECONCILED_ACTIVE_CORRECTIONS_RUNTIME_CHECK_PENDING",
+  "base_commit": "54153e040d9800f7fc4a990b928b0a2635ba8bdf",
+  "overlapping_keys": 6,
+  "resolutions": [
+    {
+      "key": "jsi-aa:18",
+      "previous": {
+        "file": "data/editorial-corrections/BIL07.json",
+        "work_id": "jsi-aa",
+        "ref": "18",
+        "label": "book 4.4",
+        "source_grc_sha256": "b8921c37e4473507ff583ba484d5270982f83d08423270370314dab3a6ec94de",
+        "delta_pass": 566,
+        "delta_git_blob": "d4a56141916839f0fbc16955abe064ff5986b290",
+        "original_el": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "revised_el": "έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "editorial_note": "Δωρεάν επαναλαμβάνεται με τις σημασίες δώρο και δωρεάν· το λογοπαίγνιο διατηρείται."
+      },
+      "competing": {
+        "work_id": "jsi-aa",
+        "ref": "18",
+        "label": "book 4.4",
+        "source_grc_sha256": "b8921c37e4473507ff583ba484d5270982f83d08423270370314dab3a6ec94de",
+        "delta_pass": 566,
+        "delta_git_blob": "d4a56141916839f0fbc16955abe064ff5986b290",
+        "original_el": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "revised_el": "λάμβανε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτής της δωρεάς που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "editorial_note": "λαμβάνειν: απαρέμφατο ενεστώτα· προτιμάται το λάμβανε. Η δωρεά του βασιλιά αντιπαρατίθεται στο δωρεάν της σχέσης."
+      },
+      "final": "έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτής της δωρεάς, που σας λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+      "active_file": "data/editorial-corrections/MULTI300-05I.json"
+    },
+    {
+      "key": "jsi-ab:18",
+      "previous": {
+        "file": "data/editorial-corrections/BIL07.json",
+        "work_id": "jsi-ab",
+        "ref": "18",
+        "label": "book 1.4",
+        "source_grc_sha256": "37dd97cccd7387bee419ad5d2cf01fb5477df880caa0025b73880f6dba2624fc",
+        "delta_pass": 567,
+        "delta_git_blob": "65ca3d75ebd1752671178f96b9f69305119c1668",
+        "original_el": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "revised_el": "έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "editorial_note": "Δωρεάν επαναλαμβάνεται με τις σημασίες δώρο και δωρεάν· το λογοπαίγνιο διατηρείται."
+      },
+      "competing": {
+        "work_id": "jsi-ab",
+        "ref": "18",
+        "label": "book 1.4",
+        "source_grc_sha256": "37dd97cccd7387bee419ad5d2cf01fb5477df880caa0025b73880f6dba2624fc",
+        "delta_pass": 567,
+        "delta_git_blob": "65ca3d75ebd1752671178f96b9f69305119c1668",
+        "original_el": "θα έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτού του δώρου που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "revised_el": "λάμβανε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτής της δωρεάς που λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+        "editorial_note": "λαμβάνειν: απαρέμφατο ενεστώτα· προτιμάται το λάμβανε. Η δωρεά του βασιλιά αντιπαρατίθεται στο δωρεάν της σχέσης."
+      },
+      "final": "έπαιρνε από τον βασιλιά και το έλεγε διαρκώς· εξαιτίας αυτής της δωρεάς, που σας λέω, με είχε ο κακομοίρης έναν χρόνο δωρεάν. Άφησα",
+      "active_file": "data/editorial-corrections/MULTI300-05I.json"
+    },
+    {
+      "key": "hmg-aa:1",
+      "previous": {
+        "file": "data/editorial-corrections/BIL07.json",
+        "work_id": "hmg-aa",
+        "ref": "1",
+        "label": "book 1.1",
+        "source_grc_sha256": "9578e6ad54a31bd46e94a29adb5e603b5aa4f4702850396a5d281766965affe9",
+        "delta_pass": 570,
+        "delta_git_blob": "604834b863023107b3f7d4e12f1167f768197da4",
+        "original_el": "Σκέψου όμως πόσο γλυκά μυρίζει η γη και πόσο πιο ευωδιαστός καπνός βγαίνει! Φαίνεται πως κατοικεί μέσα στο χάσμα κάποιος λιβανοπώλης ή μάγειρας",
+        "revised_el": "Παρατηρείς πόσο γλυκά μυρίζει η γη και πόσο πιο ευωδιαστός καπνός βγαίνει; Φαίνεται πως κατοικεί μέσα στο χάσμα κάποιος λιβανοπώλης ή μάγειρας",
+        "editorial_note": "Ἐνθυμεῖ είναι δεύτερο ενικό· η σύγκριση της οσμής διατηρείται."
+      },
+      "competing": {
+        "work_id": "hmg-aa",
+        "ref": "1",
+        "label": "book 1.1",
+        "source_grc_sha256": "9578e6ad54a31bd46e94a29adb5e603b5aa4f4702850396a5d281766965affe9",
+        "delta_pass": 570,
+        "delta_git_blob": "604834b863023107b3f7d4e12f1167f768197da4",
+        "original_el": "Σκέψου όμως πόσο γλυκά μυρίζει η γη και πόσο πιο ευωδιαστός καπνός βγαίνει! Φαίνεται πως κατοικεί μέσα στο χάσμα κάποιος λιβανοπώλης ή μάγειρας",
+        "revised_el": "Παρατήρησε όμως πόσο γλυκά μυρίζει η γη και πόσο πιο ευωδιαστός καπνός βγαίνει! Φαίνεται πως κατοικεί μέσα στο χάσμα κάποιος έμπορος λιβανιού ή μάγειρας",
+        "editorial_note": "ἐνθυμεῖ: παρατήρησε· λιβανωτοπώλης: έμπορος λιβανιού."
+      },
+      "final": "Παρατηρείς όμως πόσο γλυκά μυρίζει η γη και πόσο πιο ευωδιαστός καπνός βγαίνει; Φαίνεται πως κατοικεί μέσα στο χάσμα κάποιος έμπορος λιβανιού ή μάγειρας",
+      "active_file": "data/editorial-corrections/MULTI500-01.json"
+    },
+    {
+      "key": "cxk-aa:2",
+      "previous": {
+        "file": "data/editorial-corrections/BIL07.json",
+        "work_id": "cxk-aa",
+        "ref": "2",
+        "label": "book 1.2",
+        "source_grc_sha256": "618ed91e07e2fc0e756abc228531dac78a9bc1b7422cc3474104039c38b29bee",
+        "delta_pass": 574,
+        "delta_git_blob": "a628da0f4e1f456a27b13746ef163fca41fa6153",
+        "original_el": "έχω τύχει της Κολαινίδας.",
+        "revised_el": "τυχαίνει να είμαι της Κολαινίδας.",
+        "editorial_note": "Το τετύχηκα με μετοχή δηλώνει ότι τυχαίνει να είναι ιερέας."
+      },
+      "competing": {
+        "work_id": "cxk-aa",
+        "ref": "2",
+        "label": "book 1.2",
+        "source_grc_sha256": "618ed91e07e2fc0e756abc228531dac78a9bc1b7422cc3474104039c38b29bee",
+        "delta_pass": 574,
+        "delta_git_blob": "a628da0f4e1f456a27b13746ef163fca41fa6153",
+        "original_el": "έχω τύχει της Κολαινίδας.",
+        "revised_el": "της Κολαινίδας έτυχε να είμαι.",
+        "editorial_note": "τετύχηκα: έτυχε να είμαι· η έννοια συμπληρώνεται από το ἱερεύς."
+      },
+      "final": "της Κολαινίδας έτυχε να είμαι.",
+      "active_file": "data/editorial-corrections/MULTI500-01.json"
+    },
+    {
+      "key": "cxk-ab:12",
+      "previous": {
+        "file": "data/editorial-corrections/BIL07.json",
+        "work_id": "cxk-ab",
+        "ref": "12",
+        "label": "book 4.2",
+        "source_grc_sha256": "618ed91e07e2fc0e756abc228531dac78a9bc1b7422cc3474104039c38b29bee",
+        "delta_pass": 575,
+        "delta_git_blob": "325ea2e0c6452c22988b432e6a9b78724c4fb6d7",
+        "original_el": "έχω τύχει της Κολαινίδας.",
+        "revised_el": "τυχαίνει να είμαι της Κολαινίδας.",
+        "editorial_note": "Το τετύχηκα δηλώνει ότι τυχαίνει να είναι ιερέας."
+      },
+      "competing": {
+        "work_id": "cxk-ab",
+        "ref": "12",
+        "label": "book 4.2",
+        "source_grc_sha256": "618ed91e07e2fc0e756abc228531dac78a9bc1b7422cc3474104039c38b29bee",
+        "delta_pass": 575,
+        "delta_git_blob": "325ea2e0c6452c22988b432e6a9b78724c4fb6d7",
+        "original_el": "έχω τύχει της Κολαινίδας.",
+        "revised_el": "της Κολαινίδας έτυχε να είμαι.",
+        "editorial_note": "τετύχηκα: έτυχε να είμαι· η έννοια συμπληρώνεται από το ἱερεύς."
+      },
+      "final": "της Κολαινίδας έτυχε να είμαι.",
+      "active_file": "data/editorial-corrections/MULTI500-01.json"
+    },
+    {
+      "key": "kjq-ac:2",
+      "previous": {
+        "file": "data/editorial-corrections/EP14.json",
+        "work_id": "kjq-ac",
+        "ref": "2",
+        "label": "unit_2",
+        "source_grc_sha256": "4c6348dfb847e23fdc2d0100033d1b6ce862db4a5ebbf6badc2df15f71f4bfb2",
+        "delta_pass": 601,
+        "delta_git_blob": "a2340f7f3a20e7fcc2b010655a467fdc76f2ad77",
+        "original_el": "[…] θα βαδίσω στο επικό μονοπάτι· γιατί είναι λυπηρή αλλά αναγκαία η ανάγκη [να τραγουδήσω] τη μοίρα του αποθανόντος.",
+        "revised_el": "[…] θα βαδίσω στο επικό μονοπάτι· γιατί είναι οδυνηρό αλλά αναπόφευκτο καθήκον [να τραγουδήσω] τη μοίρα του αποθανόντος.",
+        "editorial_note": "Χρειή: ανάγκη ή υποχρέωση· αποφεύγεται η ταυτολογία της προηγούμενης απόδοσης."
+      },
+      "competing": {
+        "work_id": "kjq-ac",
+        "ref": "2",
+        "label": "unit_2",
+        "source_grc_sha256": "4c6348dfb847e23fdc2d0100033d1b6ce862db4a5ebbf6badc2df15f71f4bfb2",
+        "delta_pass": 601,
+        "delta_git_blob": "a2340f7f3a20e7fcc2b010655a467fdc76f2ad77",
+        "original_el": "[…] θα βαδίσω στο επικό μονοπάτι· γιατί είναι λυπηρή αλλά αναγκαία η ανάγκη [να τραγουδήσω] τη μοίρα του αποθανόντος.",
+        "revised_el": "[…] θα βαδίσω στο επικό μονοπάτι· γιατί είναι λυπηρό, αλλά αναγκαίο [να τραγουδήσω] τη μοίρα του αποθανόντος.",
+        "editorial_note": "ἐπικὴ ἀτραπός: επικό μονοπάτι· χρειή: ανάγκη· πότμος: μοίρα. Αποφεύγεται η ταυτολογία αναγκαία ανάγκη."
+      },
+      "final": "[…] θα βαδίσω στο επικό μονοπάτι· γιατί είναι οδυνηρό, αλλά αναγκαίο [να τραγουδήσω] τη μοίρα του αποθανόντος.",
+      "active_file": "data/editorial-corrections/MULTI500-01.json"
+    }
+  ],
+  "policy": "One active replacement per work/ref; preserve earlier versions as superseded metadata, never bypass source/hash checks."
+}
