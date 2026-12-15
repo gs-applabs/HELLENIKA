@@ -63,3 +63,7 @@ All 99 Agamemnon catalogue anchors compared against the immutable source; 4 EL a
 ### AES14B — Ικέτιδες (μερική ολοκλήρωση)
 
 51/107 νέες αντιπαραβολές, 14 αγγλικές διορθώσεις σε προσχέδιο. Σύνολο συνεδρίας 150/250, σύνολο Αισχύλου 575/631 (91,13%). Απομένουν 56 εγγραφές και η τελική επιμέλεια σύνοψης Ικετίδων. Ανεξάρτητη πιστοποίηση εκκρεμεί.
+
+## AES15 — Aeschylus comparison scope completed
+
+56 remaining Suppliants records compared; 3 EL and 19 EN targeted revisions staged; two-paragraph synopsis revised. Cumulative 631/631 catalogue records compared (100%), 10/10 works and 10/10 reviewed synopses. Translation coverage unchanged 631/631 per language. Independent review, correction integration verification and A5 certification remain open; 15/20 numbered passes used. AES14B WPF and source snapshot succeeded. P0 pending. No new graphics. Session target 250, actual 56 at this commit.
