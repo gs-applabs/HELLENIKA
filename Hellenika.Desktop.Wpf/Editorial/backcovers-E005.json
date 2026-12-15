@@ -1434,7 +1434,585 @@
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
       "basis": "HELLENIKA · editions/tlg0011.tlg004.json",
-      "replace_existing_synopsis": true
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "Ενότητα 1",
+          "source_grc_sha256": "33194b90ced4bb26e1c92022444af37ac697dda658579144741b1bc85790b4bd",
+          "el": "Τα ἱκτήρια κλαδιά και η σύμπτωση παιάνων και στεναγμών σημαίνουν δημόσια ικεσία. Το κλεινός διατηρεί τη φήμη του Οιδίποδα· η αγγλική αρχική σκηνική οδηγία δεν αποτελεί αρχαίο στίχο.",
+          "en": "Both versions retain the suppliant branches, simultaneous prayers and lamentations, and Oedipus' decision to appear personally. The opening stage direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "14",
+          "label": "Ενότητα 14",
+          "source_grc_sha256": "18da0d3b25873b192055970eef79284a2e3126d3bf648db786f9e0c0364c4b6d",
+          "el": "Ο λοιμός παρουσιάζεται με ναυτική μεταφορά και τριπλή φθορά καρπών, κοπαδιών και γεννήσεων. Ο ιερέας αποκλείει εξίσωση με θεούς. Η EN γενικεύει τους δύο ναούς και τη μαντική σποδό του Ισμηνού.",
+          "en": "The plague, empty city, previous deliverance from the Sphinx, and city/ship analogy correspond. English omits the explicit dual number of Pallas' shrines and renders Ismenus' ash oracle as an answer by fire.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "58",
+          "label": "Ενότητα 58",
+          "source_grc_sha256": "fe7f216b22f660aa5428f5b6a2bd8033168d6e0c694a1cea800b0a659e79b6b8",
+          "el": "Η νόσος λειτουργεί και κυριολεκτικά και ως κοινό πάθος του άρχοντα. Ο γαμβρός εξειδικεύεται σωστά στην EL ως αδελφός της γυναίκας του, ενώ το EN μένει στο relative. Οι πλάνοι φροντίδας αποδίδονται ως περιπλάνηση της σκέψης.",
+          "en": "Both translations retain Oedipus' collective grief, deliberation, dispatch of Creon and commitment to obey the oracle. English generalizes γαμβρός and contains the typo 'if did not'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "78",
+          "label": "Ενότητα 78",
+          "source_grc_sha256": "d26d73506782625e6dcb2be293c8090411b2af51e77e460eb35e20e50461b924",
+          "el": "Η δάφνη υποδηλώνει ευοίωνη άφιξη, όχι ακόμη γνώση χρησμού. Το μίασμα, ο καθαρμός και η ανταπόδοση φόνου συνιστούν λατρευτική και δικαιική ακολουθία. Διατηρείται η επιλογή δημόσιας ανακοίνωσης.",
+          "en": "Both versions preserve the signs of Creon's arrival, the choice of public disclosure and the oracle's two remedies. The address 'To Creon' is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "102",
+          "label": "Ενότητα 102",
+          "source_grc_sha256": "ab8cb82718d1b4cf8c5ce3775eccbd4bdcc6c0c4f50cc2e2a132c51f40f4fde9",
+          "el": "Η διάκριση πληθυντικού ληστών από τον ένα επιζώντα αποτελεί στοιχείο της έρευνας, όχι επιβεβαιωμένο γεγονός. Ο θεωρός προσδιορίζεται ως ιερή αποστολή· η EN κατονομάζει Δελφούς. Η Σφίγγα αποσπά την προσοχή από το αφανές.",
+          "en": "Both texts preserve the distinction between hearsay, the survivor's report of multiple robbers, and Oedipus' conjecture about bribery. English specifies Delphi for θεωρός.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "132",
+          "label": "Ενότητα 132",
+          "source_grc_sha256": "ae63c8192c849b96fe583898a602436fad4e7be9a3c845af9865486293e434f0",
+          "el": "Το αὐτὸς αὑτοῦ και η φροντίδα για τον Λάιο συγκροτούν δραματική ειρωνεία: ο ήρωας θεωρεί ότι προστατεύει τον εαυτό του. Η τελική ευχή του ιερέα διατηρεί τη διπλή λειτουργία του Φοίβου ως χρησμοδότη και σωτήρα.",
+          "en": "Both versions retain Oedipus' promise to reopen the inquiry, his stated self-interest and the priest's closing prayer. The outcome remains conditional on divine aid.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "151",
+          "label": "Ενότητα 151",
+          "source_grc_sha256": "321ff067f446a815edb8ab3c324af0e29a7a95971b2a6e7b2277745051c7c426",
+          "el": "Η Φάτις προσωποποιείται ως τέκνον Ελπίδος. Το χρέος αφορά νέα ή ανανεούμενη υποχρέωση από θεϊκό λόγο. Η EN σκηνική είσοδος του χορού είναι εκδοτική.",
+          "en": "Both versions preserve the Delphic message, fear of a new or recurrent obligation, and the personification of immortal Voice as Hope's child.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "159",
+          "label": "Ενότητα 159",
+          "source_grc_sha256": "ac7b492f6acfdab5f68638656073b9d9ebaf9385a3eabc520f4bc18fa6ba88fc",
+          "el": "Η τριπλή επίκληση Αθηνάς, Άρτεμης και Φοίβου οργανώνεται γύρω από τη σωτηρία της πόλης. Η γαιάοχος Άρτεμις και ο κυκλοειδής θρόνος της αγοράς διατηρούνται. Η EN αποδίδει τη φλόγα του πήματος ως fiery pest.",
+          "en": "Both versions preserve the three protective divinities, Artemis' civic shrine and the appeal to repeat earlier deliverance. The fiery affliction remains a metaphor for calamity.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "169",
+          "label": "Ενότητα 169",
+          "source_grc_sha256": "0d63ae368f3458004d89eb0325a1ff8685910f857e3d8ae6f27feef9a9cdbef4",
+          "el": "Η λόγχη της φροντίδας είναι μεταφορά αδυναμίας του νου να αποκρούσει τον λοιμό. Η φυγή προς τον δυτικό θεό συνδέεται με τον θάνατο. Η EN διευκρινίζει ότι οι γέννες δεν απαλλάσσουν από τις ωδίνες.",
+          "en": "Both versions retain the thought-as-weapon image, failed crops and childbirth, and the swift flight toward the western god. English makes the loss of lives explicit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "179",
+          "label": "Ενότητα 179",
+          "source_grc_sha256": "ce306666ed736e79abd1cbc2d663ae5629378c8aaaa5a97ff90c687c7fdecabd",
+          "el": "Το νηλέα δεν σημαίνει αναγκαστικά «αγέλαστα»· η απόδοση unpitied συνάδει με το ἀνοίκτως. Το θαναταφόρα δηλώνει φορείς θανάτου. Η σύμπτωση παιάνα και θρήνου διατηρείται.",
+          "en": "Both versions preserve the unburied or unpitied victims, the wives and mothers at the altars, and the simultaneous prayer and lament. The modern Greek 'αγέλαστοι' is a lexical discrepancy to revisit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "190",
+          "label": "Ενότητα 190",
+          "source_grc_sha256": "4673809c5859e47f006cbbd11f5fe73324a45ae454a2d7ad7dbb9bc309853533",
+          "el": "Ο Άρης του λοιμού χαρακτηρίζεται ἄχαλκος ἀσπίδων, δηλαδή πόλεμος δίχως συμβατικά όπλα. Η EN γενικεύει το θεωνύμιο ως god of death. Η θαλάσσια αποπομπή και η εναλλαγή νύχτας–ημέρας διατηρούνται.",
+          "en": "Both texts preserve the personified plague's warlike character, the wish to drive it away and Zeus' intervention. English does not explicitly name Ares.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "203",
+          "label": "Ενότητα 203",
+          "source_grc_sha256": "0682889184b13f63bd77d8f6bf894d12c43fd99fe2dcf7748361583690f68c3a",
+          "el": "Οι επικλήσεις Λύκειου Απόλλωνα, Άρτεμης και Βάκχου κορυφώνονται στην αντίθεση προς τον ἀπότιμον θεόν. Το ὁμόστολον δηλώνει συνοδοιπορία με τις Μαινάδες· η EN μετατοπίζει την εικόνα προς την κραυγή των Βακχών. Τα μετρικά σύμβολα δεν μεταφράζονται ως λέξεις.",
+          "en": "Both versions preserve the divine allies, gold imagery and fiery opposition to the dishonored god. English simplifies Bacchus' companionship with the Maenads. The metrical marks are not lexical content.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "216",
+          "label": "Ενότητα 216",
+          "source_grc_sha256": "6faf48af004d3ac264608e5609cd933d4238cecaebff76e77aa94ff773e6cfe5",
+          "el": "Η προκήρυξη διακρίνει αυτοκαταγγελία με ασφαλή εξορία, αμοιβή πληροφοριοδότη και αποκλεισμό του ενόχου από λατρεία και κοινωνία. Το ἐμοῦ συνειδότος θέτει όρο γνώσης στην αυτοκατάρα. Η χέρνιψ είναι νερό καθαρμού.",
+          "en": "Both texts preserve the reporting incentives, exclusion from communal rites and conditional self-curse. English generalizes the lustral water as the rite; the irony depends on the explicit knowledge condition.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "255",
+          "label": "Ενότητα 255",
+          "source_grc_sha256": "04e249136697308f6e014c248852104a236a6c2297a6abf07158782f940eeb60",
+          "el": "Το ὁμόσπορον αναφέρεται στην κοινή συζυγική σχέση, όχι σε βέβαιη γέννηση παιδιών του Λαΐου όπως υπονοεί η EN φράση wife who bore his children. Η υπόθεση κοινών τέκνων και το ὡσπερεὶ τοὐμοῦ πατρός συγκροτούν ειρωνεία. Η γενεαλογία διατηρείται.",
+          "en": "The conditional shared offspring, genealogical sequence and vow to defend Laius as a father align. English 'wife who bore his children' creates tension with the subsequent counterfactual and should be checked against the edition.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "276",
+          "label": "Ενότητα 276",
+          "source_grc_sha256": "7581ee22fa1d8070b9c052bfb56097836fc976185065c8c8e1b8cd90f2ac2701",
+          "el": "Ο χορός απαντά υπό το βάρος της κατάρας (ἀραῖον), που η EN αποδίδει ως oath. Ο Τειρεσίας παρουσιάζεται ως έχων ανάλογη γνώση με τον Φοίβο. Το οὐδὲ τὸν ἰδόντα ὁρᾷ διατηρεί το λογοπαίγνιο της όρασης.",
+          "en": "Both texts retain the Chorus' denial, proposal to consult Teiresias and uncertain report of travelers. English treats the curse as an oath; the paradox of the unseen eyewitness is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "300",
+          "label": "Ενότητα 300",
+          "source_grc_sha256": "8b932c1492b2648cbfee97f4f9b555d709871cb6bd05eb659720a6aebaf5230e",
+          "el": "Τα διδακτά–ἄρρητα και οὐράνια–χθονοστιβῆ ορίζουν τη γνώση του Τειρεσία. Η αντίθεση όρασης και νόησης προετοιμάζει τη σύγκρουση. Το ἔννομα αποδίδεται ακριβέστερα ως νόμιμα στην EL παρά strange στην EN.",
+          "en": "Both versions preserve the appeal to prophetic knowledge and the seer's reluctance because knowledge harms its possessor. English 'strange' weakens the civic/legal sense of ἔννομα.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "330",
+          "label": "Ενότητα 330",
+          "source_grc_sha256": "770770ab16fb684d666e398eeba42156b5b7a465c62c866b25f1821601056e04",
+          "el": "Η αμοιβαία οργή και η άρνηση του Τειρεσία κορυφώνονται στην κατηγορία συμμετοχής σε φόνο από τον Οιδίποδα. Ο μάντης αντιστρέφει το ίδιο κήρυγμα κατά του εκδότη του. Η τύφλωση χρησιμοποιείται ως επιχείρημα του ήρωα.",
+          "en": "Both texts preserve the escalation, Oedipus' accusation of complicity and Teiresias' reversal of the decree. English has the minor typo 'you own decree'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "354",
+          "label": "Ενότητα 354",
+          "source_grc_sha256": "7f076c4db70ebfcdfba96a8fb2d4d2fc840d47b7bead69ba1c3ba7a653f40670",
+          "el": "Η ρητή αναγνώριση του φονιά συνδυάζεται με την άγνοια της συγγένειας. Το τυφλός ως προς αυτιά, νου και μάτια διατηρεί τη γνωσιολογική ειρωνεία. Το τελικό αὐτὸς σὺ σοί αποκλείει τον Κρέοντα ως αίτιο της συμφοράς.",
+          "en": "Both versions retain the explicit accusation, hidden kinship, blindness imagery and declaration that Oedipus himself is his trouble. English 'maimed' is less literal than blind in the threefold insult.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "380",
+          "label": "Ενότητα 380",
+          "source_grc_sha256": "db851e0c0e75d359c8435b08c3c5fda685a800bc011e624734f1e526c718faeb",
+          "el": "Η τυραννίς παρουσιάζεται ως δωρητή, όχι αιτητή, εξουσία. Η ῥαψῳδὸς κύων αναφέρεται στη Σφίγγα, και ο μηδὲν εἰδὼς Οἰδίπους καυχάται για τη λύση με γνώμη. Οι κατηγορίες συνωμοσίας εκφράζουν την πεποίθησή του.",
+          "en": "Both texts preserve the contrast between unsought power, the seer's alleged venality and Oedipus' own solution of the riddle. The Chorus calls for attention to the oracle rather than the angry accusations.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "408",
+          "label": "Ενότητα 408",
+          "source_grc_sha256": "dd65ba98bb9db55f1216c479316aba80fddabe219ec3d1cf9cf55ad756375bba",
+          "el": "Το ἴσʼ ἀντιλέξαι υποστηρίζει ισότιμο δικαίωμα αντίλογου. Ο Λοξίας διακρίνεται από την πολιτική εξάρτηση. Η διπλή γονική κατάρα, ο Κιθαιρώνας και η ναυτική μεταφορά του γάμου αντιπαραβάλλουν ευπλοΐα και ἄνορμον λιμένα.",
+          "en": "Both versions preserve the seer's independence, paradox of sight, parental curse and marriage-as-fatal-harbor image. The predicted reversal is not yet a narrated event.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "429",
+          "label": "Ενότητα 429",
+          "source_grc_sha256": "4dc2946b58d9470f7f9baea2079f25f908c076b07609a1e9774ace22e9f00d02",
+          "el": "Το φύσει σε καὶ διαφθερεῖ συνδέει γέννηση και καταστροφή την ίδια ημέρα. Το EN ερμηνεύει τη γέννηση ως αποκάλυψή της. Η ικανότητα επίλυσης αινιγμάτων μετατρέπεται ειρωνικά σε αίτιο της συμφοράς.",
+          "en": "Both versions preserve the riddle exchange and the reversal of Oedipus' previous success. English interprets the literal 'will beget you' as revealing his birth.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "447",
+          "label": "Ενότητα 447",
+          "source_grc_sha256": "9f6c1d9b989eed3cb0af6eba173c84d94a3f6984cdf6c45b157b71ce35725ef0",
+          "el": "Ο Τειρεσίας αντιπαραβάλλει την υποτιθέμενη ξενότητα με τη θηβαϊκή καταγωγή, πλούτο με πενία και όραση με τύφλωση. Το σκήπτρο γίνεται οδηγός του τυφλού· το ὁμόσπορος αποδίδεται ως κοινή συζυγική σχέση.",
+          "en": "Both texts retain the successive reversals and paradoxical kinship relations. English 'heir to his father's bed' interprets rather than literally reproduces ὁμόσπορος.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "463",
+          "label": "Ενότητα 463",
+          "source_grc_sha256": "a157a2fb78eddf7c8feb1632a728bc6cfbcccccd93ee3f205c6f0635b5becda9",
+          "el": "Η διπλή ερώτηση και το ἄρρητʼ ἀρρήτων δημιουργούν κλιμάκωση. Οι Κῆρες δεν ταυτίζονται αυστηρά με τις Μοίρες, όπως στις δύο αποδόσεις. Η καταδίωξη παρουσιάζεται στη χορική φαντασία.",
+          "en": "Both versions preserve the unknown man's flight, the Delphic pronouncement and divine pursuit. The translation of Κῆρες as Fates generalizes the death-doom figures.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "473",
+          "label": "Ενότητα 473",
+          "source_grc_sha256": "fd6edfbd00bffbf09e9b2ef97a6f10de2836904576fd417dbb358c90950c4928",
+          "el": "Το ἰσόταυρος και το μέλεος μελέῳ ποδί αποδίδουν αγριότητα και μοναξιά. Το μεσόμφαλα δηλώνει τον ομφαλό της γης· το μαντεῖα είναι πληθυντικός, ενώ η EN μετατρέπει το περιεχόμενο σε singular doom.",
+          "en": "Both texts preserve the animal simile, isolated wanderer and inescapability of the Delphic pronouncements. English compresses the plural oracles into a single doom.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "483",
+          "label": "Ενότητα 483",
+          "source_grc_sha256": "a8157b8c69c3ce516ed6b6be829ff3aa9686f4663ae76370bd4d2e9b0feed0d6",
+          "el": "Ο χορός ούτε αποδέχεται ούτε απορρίπτει τον μάντη. Το βασανίζων βασάνῳ δηλώνει έλεγχο με κριτήριο και όχι αβασάνιστη φήμη. Το οὔτʼ ἐνθάδʼ ... οὔτʼ ὀπίσω έχει διαφορετική χρονική ερμηνεία στην EN.",
+          "en": "Both versions preserve the Chorus' uncertainty and absence of evidence for a quarrel between the two houses. English renders the spatial opposition as present/future; modern Greek keeps the directional image.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "496",
+          "label": "Ενότητα 496",
+          "source_grc_sha256": "e3cdc923cf0a00796096ee0d13774d7b796fae68c78435ab8dae364f5552d692",
+          "el": "Η θεία γνώση διακρίνεται από την αβέβαιη υπεροχή του ανθρώπινου μάντη. Η προηγούμενη δοκιμασία της φτερωτής κόρης τεκμηριώνει τη στάση του χορού, ο οποίος δεν αποδέχεται κατηγορία χωρίς έλεγχο.",
+          "en": "Both texts preserve the distinction between divine knowledge and human expertise, the demand for evidence and the remembered Sphinx test. The final judgment expresses the Chorus' present position.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "513",
+          "label": "Ενότητα 513",
+          "source_grc_sha256": "c0ea470b2369cc0acf3c1e0936271763cd1d0268a124eb68790fb04a22660912",
+          "el": "Η φήμη περί προδοσίας απειλεί την κοινωνική θέση του Κρέοντα. Ο χορός διακρίνει οργή από γνώμη. Η κατηγορία του Οιδίποδα για φόνο και σφετερισμό είναι ισχυρισμός του, όχι επιβεβαιωμένο γεγονός. Η EN προσθέτει σκηνική είσοδο.",
+          "en": "Both versions preserve Creon's concern for reputation, the Chorus' uncertainty about motives and Oedipus' accusations. English 'traitor' narrows κακός in the public-reputation claim.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "543",
+          "label": "Ενότητα 543",
+          "source_grc_sha256": "bb9ec51aec699e09d9c08378d1e48d8deb262eb44d7052216afdcefe0ccfa630",
+          "el": "Το ἴσʼ ἀντάκουσον θεμελιώνει ακρόαση αντίλογου πριν από την κρίση. Η στιχομυθία καταγράφει τη συμφωνία για κλήση του μάντη αλλά όχι απόδειξη συνωμοσίας. Η ισοτιμία του Κρέοντα με το βασιλικό ζεύγος οδηγεί στο επόμενο επιχείρημα.",
+          "en": "Both versions preserve the demand for equal hearing, Creon's limited knowledge of the earlier inquiry and the three-way power relationship. The interrupted question about Laius remains intact.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "583",
+          "label": "Ενότητα 583",
+          "source_grc_sha256": "35a37e5537e782e09a7df54be296a01253ad68b43adac90287e788dfc1dac75f",
+          "el": "Η αντίθεση τύραννος εἶναι–τύραννα δρᾶν διακρίνει τον τίτλο από την πραγματική εξουσία. Ο Κρέων ζητεί δύο ελέγχους, στο μαντείο και στη σύμπραξη με τον μάντη. Η διπλή ψῆφος σημαίνει συναίνεση στην τιμωρία και η γνώμη ἀδήλος ανεξακρίβωτη υπόνοια.",
+          "en": "Both texts preserve the argument from power without fear, the proposed verification of the oracle and the rejection of unsupported inference. English 'sentence of two mouths' interprets the voting metaphor and has a duplication 'all everything'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "616",
+          "label": "Ενότητα 616",
+          "source_grc_sha256": "98ae9c72549cc01061173b4e327687c8d0b17cd4518d96f47981681532d92962",
+          "el": "Στο αρχαίο υπάρχει κενή ατάκα Οιδίποδα, την οποία η EL σημειώνει με […]. Η ιστορική EN περιέχει πλήρη ατάκα, άρα υπάρχει διαφοροποίηση κειμενικής βάσης που απαιτεί έλεγχο έκδοσης. Η αντιπαράθεση ἀρκτέον–κακῶς ἄρχοντος διατηρείται. Το προδείξῃς είναι δεύτερο πρόσωπο, αντίθετα με το EN 'I might show'.",
+          "en": "Both versions preserve the dispute over judgment, death versus exile, and the city's shared ownership. The pinned Greek has an empty Oedipus turn where English includes a reply; this is a source-variant issue, not permission to invent Greek. English also shifts the subject of προδείξῃς.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "634",
+          "label": "Ενότητα 634",
+          "source_grc_sha256": "ac993d00a879471271efc1b2bb6b4e0b9593cc86c97f19d1a4359bf67459dbf0",
+          "el": "Η Ιοκάστη αντιπαραθέτει την ιδιωτική έριδα προς τη νοσούσα πόλη. Ο Κρέων επικαλείται όρκο και η Ιοκάστη ζητεί σεβασμό του. Το ὅμαιμε δηλώνει αδελφική συγγένεια, γενικότερα kinswoman στην EN.",
+          "en": "Both versions retain the civic rebuke, the alternatives of exile and death, and the sworn denial. Iocasta's entry is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "649",
+          "label": "Ενότητα 649",
+          "source_grc_sha256": "9b2673400323a9c952f950f83341543c0964ddf5b7f1bce03a23da857bd3c6fa",
+          "el": "Το ἐναγής συνδέεται εδώ με δέσμευση από όρκο και κατάρα. Ο χορός απορρίπτει την ατίμωση φίλου με ἀφανεῖ λόγῳ, ενώ ο Οιδίποδας εκλαμβάνει την παράκληση ως κίνδυνο για τον ίδιο.",
+          "en": "Both texts preserve the appeal to reason, the sworn friend's protection against unproved accusation, and Oedipus' contrary interpretation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "660",
+          "label": "Ενότητα 660",
+          "source_grc_sha256": "4e70632ca72b1b9d2b3aae0f98e1f494c68106ad869f4cb461bc2466baee17f4",
+          "el": "Ο χορός ορκίζεται στον Ήλιο και φοβάται την προσθήκη νέων συμφορών στον λοιμό. Η υποχώρηση του Οιδίποδα δεν αίρει την έχθρα· το ἀγνῶτος σημαίνει μη αναγνωρισμένος ή μη κατανοημένος.",
+          "en": "Both versions preserve the solar oath, reluctant release of Creon and the latter's criticism of anger. English construes ἴσος as 'just'; modern Greek as unchanged in others' eyes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "679",
+          "label": "Ενότητα 679",
+          "source_grc_sha256": "c74d475bd5ec898db3794f28de83913ec984b95e045ebc6c0f43f3c4bd1d096f",
+          "el": "Η δόκησις ἀγνώς είναι ατεκμηρίωτη υποψία· η ναυτική μεταφορά της σωτηρίας της χώρας διατηρείται.",
+          "en": "Preserve the rapid exchanges and the navigation metaphor; the syntax of the Chorus's complaint remains open to review.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "700",
+          "label": "Ενότητα 700",
+          "source_grc_sha256": "62a3794ff3f2c448db04c2ac93378eaf7fe932e012e1862f91df1dd6df5a985c",
+          "el": "Η Ιοκάστη διακρίνει τον ίδιο τον Φοίβο από τους υπηρέτες του. Η τριπλή αμαξιτός, η ηλικία του βρέφους και η έκθεση αποτελούν στοιχεία του επιχειρήματός της. Η δήθεν διάψευση του χρησμού είναι δικό της συμπέρασμα.",
+          "en": "Both texts retain the mediated oracle, the reported robbers, the three roads and the exposed infant. Iocasta's rejection of divination rests on assumptions not yet verified.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "726",
+          "label": "Ενότητα 726",
+          "source_grc_sha256": "388de82b52955b15237b9348ea7fa6cee1f6a5911e849a1ad6a4a8aae4faa87f",
+          "el": "Οι διαδοχικές ερωτήσεις για Φωκίδα, Δελφούς, Δαυλία, χρόνο και μορφή του Λαΐου συνδέουν τη μαρτυρία με την ανάμνηση του Οιδίποδα. Το βλέπων ὁ μάντις αντιστρέφει την προηγούμενη προσβολή. Η EN έχει ετικέτα Icasta αντί Iocasta.",
+          "en": "Both versions preserve the accumulating recognition clues and the fear that the blind seer sees truly. Flag the English speaker-name typo 'Icasta'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "750",
+          "label": "Ενότητα 750",
+          "source_grc_sha256": "ba7839e870ad12c7070f150bf7cbd2a1265f89c122e9e3f7b72185454ad139f1",
+          "el": "Οι πέντε συνοδοί, ο κήρυκας, η άμαξα και ο μοναδικός επιζών αποτελούν διακριτά στοιχεία. Η απομάκρυνση του δούλου από την πόλη ήταν αίτημά του· η Ιοκάστη αναλαμβάνει την ανάκλησή του.",
+          "en": "Both versions preserve the witness's status, his request to leave town and Oedipus' concern over his earlier words. The total of five includes the herald.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "771",
+          "label": "Ενότητα 771",
+          "source_grc_sha256": "852241a49cc7937a1c1695d6004dd347201c4a4fb477fc8c85ba6063fe323e99",
+          "el": "Ο πλαστός πατρί δηλώνει αμφισβήτηση γνήσιας καταγωγής. Ο χρησμός δεν απαντά στο αρχικό ερώτημα· δίνει άλλες προφητείες. Η φυγή από την Κόρινθο στηρίζεται στη λανθασμένη ακόμη παραδοχή της πατρότητας του Πολύβου.",
+          "en": "Both texts retain the banquet insult, the parents' reaction, the unanswered origin question and the resulting flight. English 'not the true son' avoids narrowing πλαστός to illegitimacy.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "800",
+          "label": "Ενότητα 800",
+          "source_grc_sha256": "7b422cb815eba0596880fb4a61046eb8eae49f151c0e3f812428d05af5414fdc",
+          "el": "Η ανάμνηση του επεισοδίου στο σταυροδρόμι συνδέεται με την αυτοκατάρα και το μίασμα. Ο Οιδίποδας ακόμη θεωρεί τον Πόλυβο γεννήτορα. Η αρχική αγγλική κάρτα δεν φέρει ετικέτα ομιλητή, παρότι η συνέχεια είναι του Οιδίποδα.",
+          "en": "Both versions preserve the account of the confrontation, the self-imposed curse and his mistaken understanding of parentage. The initial English speaker heading is absent; the Greek source explicitly identifies Oedipus.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "834",
+          "label": "Ενότητα 834",
+          "source_grc_sha256": "ca5c2fca60e264c0871fd4e041fe5f18a3f583054661e736aee5e695d5c988b6",
+          "el": "Η αριθμητική αντίθεση ενός–πολλών αποτελεί την τελευταία ελπίδα του Οιδίποδα. Η Ιοκάστη στηρίζεται στη δημόσια μαρτυρία και στον υποτιθέμενο θάνατο του παιδιού. Το EN έχει διπλογραφία withwith.",
+          "en": "Both versions preserve the distinction between one attacker and several, the public report and the request to summon the witness. The English has a minor duplication 'withwith'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "863",
+          "label": "Ενότητα 863",
+          "source_grc_sha256": "cfa686637036db9a90be2c208b17195915e9d46af6463c72bd0c123836dc0d95",
+          "el": "Οι νόμοι ὑψίποδες έχουν ουράνια καταγωγή και αντιδιαστέλλονται προς τη θνητή φύση. Η ευσεβής αγνότητα λόγων και έργων αποτελεί ευχή του χορού. Η λήθη και το γήρας δεν καταλύουν τη θεϊκή ισχύ.",
+          "en": "Both versions retain the purity of words and deeds, divine origin of law and its immunity from oblivion and age.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "873",
+          "label": "Ενότητα 873",
+          "source_grc_sha256": "8e2f596f8da88aee3becb86e94151ec2b33371c7f31e1c456f427e856ecb4ce6",
+          "el": "Το ὕβρις φυτεύει τύραννον και η μεταφορά της πτώσης από την κορυφή συνδέουν υπερβολή και καταστροφή. Το EN προσθέτει wealth στο πολλῶν, που δεν περιορίζεται στον πλούτο. Το πάλαισμα αφορά ωφέλιμο αγώνα για την πόλη.",
+          "en": "Both texts preserve hubris breeding tyranny, the rise and fall, and the prayer for beneficial civic striving. English narrows the unspecified excess to wealth.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "884",
+          "label": "Ενότητα 884",
+          "source_grc_sha256": "664f7cc9cab7fad453a367a648824acdfacf029cb29be7e41936ccc7df66edb3",
+          "el": "Η αντίθεση δίκη–ὑπέροπτα έργα αφορά πράξεις και λόγους. Το ἀθίκτων θίξεται διατηρεί τη λεκτική αντίθεση του ιερού απαραβίαστου. Η τελευταία ερώτηση συνδέει την ηθική τάξη με τη νομιμοποίηση του χορικού χορού.",
+          "en": "Both versions preserve the warning against unjust gain and profanation, and the question about the purpose of sacred dance if such conduct is honored.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "897",
+          "label": "Ενότητα 897",
+          "source_grc_sha256": "0d7ae9701719fed7a6a0ea705b397d85ae85e3200abf5cbe2e5337fa7cb005b3",
+          "el": "Τα τρία λατρευτικά κέντρα και το χειρόδεικτα υπογραμμίζουν την απαίτηση φανερής επαλήθευσης. Η EN αποδίδει το εἴπερ ὄρθʼ ἀκούεις ως ορθότητα του τίτλου του Δία, ενώ η EL ως ορθή ακρόαση. Η απόκλιση σημειώνεται.",
+          "en": "Both versions retain the conditional abandonment of Delphi, Abae and Olympia, the appeal to Zeus and the declining authority of Apollo's oracle.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "911",
+          "label": "Ενότητα 911",
+          "source_grc_sha256": "83e5cf8d308e7d01fe7f18f4386296ee0cd16f13f88131de0bbb27bbe42d1bee",
+          "el": "Η Ιοκάστη παρά την προηγούμενη αμφισβήτηση στρέφεται σε ικεσία στον Απόλλωνα. Η μεταφορά του κυβερνήτη εκφράζει τον φόβο της πόλης. Η διπλή δύναμη της είδησης συνδυάζει θάνατο Πολύβου και προσδοκία βασιλείας.",
+          "en": "Both texts preserve Iocasta's ritual appeal, the ship's helmsman image and the mixed news from Corinth. The messenger's greeting and the Chorus' identification of her as mother have dramatic irony.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "950",
+          "label": "Ενότητα 950",
+          "source_grc_sha256": "a40be2c8c88b1f668dc95be04203faa4817a624a38c326cdd1ba53a25c3eac48",
+          "el": "Η μαρτυρία περί θανάτου του Πολύβου συνδέει νόσο και γήρας. Το εἴ τι μὴ τὠμῷ πόθῳ εκφράζει υποθετική έμμεση αιτιότητα. Η δεύτερη προφητεία παραμένει ανοικτή. Το EN mislead χρειάζεται τυπογραφικό έλεγχο.",
+          "en": "Both versions retain the cause of Polybus' death, Oedipus' apparent relief and his continuing fear concerning his mother. English 'mislead' is a minor grammatical error.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "977",
+          "label": "Ενότητα 977",
+          "source_grc_sha256": "bf45c067b17012d0ba1c37a15fc64c6032651fb7bebdcbc4e38508ac30af2fc0",
+          "el": "Η Ιοκάστη αντιπαραθέτει τύχη και αβέβαιη πρόνοια· η αναφορά στα όνειρα είναι δικό της επιχείρημα. Το μέγας ὀφθαλμός μεταφορικά σημαίνει φως ή παρηγοριά. Ο Οιδίποδας επαναφέρει τον χρησμό στον αγγελιοφόρο.",
+          "en": "Both translations preserve the argument from fortune, the unresolved fear of Merope and the disclosure of the oracle. English renders the eye metaphor as a sign of reassurance.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1000",
+          "label": "Ενότητα 1000",
+          "source_grc_sha256": "4fd3bb27c205817fceec35be779a9a8a666a8172f1f0526b58e9bcd338de66a0",
+          "el": "Διατηρούνται οι διαδοχικές αποκαλύψεις και το μίασμα, χωρίς πρόωρη γνώση της πραγματικής καταγωγής.",
+          "en": "Preserve the gradual revelation, the oracle's authority and the distinction between fatherhood and adoption.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1026",
+          "label": "Ενότητα 1026",
+          "source_grc_sha256": "2278baec3124d3d3051252ea2b8f1f60dcd1150b4179122f6ee552f1fed983be",
+          "el": "Η ανάμνηση του Κιθαιρώνα, τα σημάδια των αστραγάλων και η ετυμολογική αναφορά στο όνομα συνδέουν τον Οιδίποδα με το παιδί. Ο αγγελιοφόρος διακρίνει τη δική του παραλαβή από την προέλευση του παιδιού.",
+          "en": "Both texts preserve the recognition evidence, the naming allusion and the transfer from another shepherd. The messenger does not claim direct knowledge of the biological parents.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1054",
+          "label": "Ενότητα 1054",
+          "source_grc_sha256": "baea013ede9dce20dbc30a51849f019466b00496691b95a2ff8ead1dafab068a",
+          "el": "Η Ιοκάστη ζητεί διακοπή της έρευνας ενώ ο Οιδίποδας ερμηνεύει την αντίδρασή της ως ταξική υπερηφάνεια. Το παῖδα τῆς Τύχης και οι μήνες ως συγγενείς αποτελούν προσωρινή αυτοερμηνεία του. Η έξοδος της Ιοκάστης στην EN είναι εκδοτική.",
+          "en": "Both versions preserve the divergent interpretations, the appeal to stop and Oedipus' declaration of kinship with Fortune. His account of Iocasta's motives is his own conjecture.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1086",
+          "label": "Ενότητα 1086",
+          "source_grc_sha256": "1d6a87071a01508ddf280cad39b29478fb58a612dd95796064b31a2ba6a7735f",
+          "el": "Η προσωποποίηση του Κιθαιρώνα ως πατρίδας, τροφού και μητέρας συνδέεται με την αυριανή πανσέληνο. Η χορική εορταστική προσδοκία αποτελεί ειρωνική υπόθεση, όχι βέβαιη αποκάλυψη.",
+          "en": "Both texts retain the anticipated celebration of Cithaeron and appeal to Phoebus. The Chorus speaks conditionally as a would-be seer.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1098",
+          "label": "Ενότητα 1098",
+          "source_grc_sha256": "89d3d5ee658c9e67548e163b696f0cfd762b9b197167ce99f462acf0d927af64",
+          "el": "Οι διαδοχικές υποθέσεις Πάνα, Λοξία, Ερμή και Διονύσου παραμένουν ερωτηματικές. Το εὕρημα δηλώνει εύρημα, που η EN αποδίδει ως new-born joy. Η EL εξειδικεύει τις μακραιώνους ως Νύμφες.",
+          "en": "Both versions preserve the conjectured divine parentage and the Heliconian nymphs. English 'new-born joy' is interpretive rather than literal for εὕρημα.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1110",
+          "label": "Ενότητα 1110",
+          "source_grc_sha256": "3f2dd5e51b8dfd03cdb378a1a0d3f995fecd58275ded813271a24e9a43fcfd2d",
+          "el": "Η ταύτιση του βοσκού βασίζεται σε ηλικία, υπηρέτες και αναγνώριση από τον χορό και τον Κορίνθιο. Το οὐκ ὠνητός διακρίνει οικότροφο δούλο από αγορασμένο. Η EN παραλείπει τον ρητό αριθμό τριών εξαμήνων.",
+          "en": "Both texts preserve the identification, household status and shared grazing history. English retains six-month periods and Arcturus but omits the explicit three seasons.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1141",
+          "label": "Ενότητα 1141",
+          "source_grc_sha256": "dcfe508f214afc3e10c8c1f1c2d19a329abad9518d38f26992246f7d2f12b549",
+          "el": "Ο υπηρέτης αναγνωρίζει την παράδοση του παιδιού αλλά αντιστέκεται στην αποκάλυψη της προέλευσης. Το τοὔνδικον δηλώνει την απαιτούμενη αλήθεια/δικαιοσύνη. Η EN φέρει διπλογραφία him στην εντολή προς τους υπηρέτες.",
+          "en": "Both versions preserve the reluctant testimony, the threat of punishment and the distinction between the household and biological kinship. The English contains a minor repeated pronoun.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1171",
+          "label": "Ενότητα 1171",
+          "source_grc_sha256": "bfe92bff231241d6e1242ba86104ec9494506e9c7fc2425418beab0857eebd5c",
+          "el": "Το τοὺς τεκόντας είναι πληθυντικός, ενώ η ιστορική EN περιορίζει τον χρησμό σε his father. Η τελική τριπλή αναγνώριση αφορά γέννηση, σχέση και φόνο. Η EN αποδίδει συνοπτικότερα τη συντακτική επανάληψη οὐ χρῆν.",
+          "en": "Both versions preserve the disclosure of the infant's identity, the servant's pity and the recognition scene. English narrows the plural 'parents' to 'father'; this is a source-critical discrepancy.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1186",
+          "label": "Ενότητα 1186",
+          "source_grc_sha256": "4893a8f0c14f3f9b2411ebf05e77832b1f5ac65439575cea6048a33539b7f68f",
+          "el": "Το ἴσα καὶ τὸ μηδέν αποτιμά τη θνητή ζωή ως μηδέν, ενώ το EN εισάγει εικόνα σκιάς. Η αντίθεση πραγματικής και φαινομενικής ευδαιμονίας διατηρείται ως χορικός στοχασμός.",
+          "en": "Both texts retain the distinction between apparent happiness and its reversal, and Oedipus' fate as the Chorus' example. English 'shadow' is interpretive.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1196",
+          "label": "Ενότητα 1196",
+          "source_grc_sha256": "9f5358e05be1f4998e83928a5de6cd16699e2c9c846b3eb4ffd9bd0e21a44467",
+          "el": "Η τοξευτική εικόνα του επιτυχούς άθλου και ο πύργος κατά του θανάτου ανακαλούν τη Σφίγγα και την προηγούμενη σωτηρία. Το ὄλβος περιλαμβάνει ευημερία και ευτυχία. Η μετάβαση από τρίτο σε δεύτερο πρόσωπο διατηρείται.",
+          "en": "Both texts preserve the archery metaphor, the defeat of the clawed maiden and the protective tower image. The former royal honors contrast with the present reversal.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1204",
+          "label": "Ενότητα 1204",
+          "source_grc_sha256": "183a5bf90f159d1156f651b1932fe5a971d314e1d0b7a911e27a523ee98f98c2",
+          "el": "Το λιμήν στέγας και οι πατρῷαι ἄλοκες συνδυάζουν ναυτική και γεωργική μεταφορά της συγγένειας. Η ίδια στέγη αφορά γιο και πατέρα ως συζύγους. Η EN παραφράζει τα αυλάκια ως soil.",
+          "en": "Both versions retain the reversal of fortune, harbor metaphor and the agricultural image of shared parentage. English generalizes furrows as soil.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1212",
+          "label": "Ενότητα 1212",
+          "source_grc_sha256": "29ec2dd82751a098a3167c6e60a1b29995e5dc35d4e86b90d428afcfc788052f",
+          "el": "Ο πανθορῶν χρόνος προσωποποιείται ως κριτής του ἄγαμου γάμου. Το ἀνέπνευσά ... κατεκοίμασα αφορά την παλαιότερη ανακούφιση και ανάπαυση του χορού· η EN το δεύτερο μετατρέπει σε παρούσα σκοτεινιά, ουσιαστική ερμηνευτική απόκλιση.",
+          "en": "Both versions retain involuntary discovery, the paradoxical marriage and the dirge. The last line differs: modern Greek preserves the prior rest, whereas English gives darkness falling upon the eyes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1223",
+          "label": "Ενότητα 1223",
+          "source_grc_sha256": "7b4f3f9f9547bbfad5990aac74f784185297b36c6142c3b02991133c1a99212a",
+          "el": "Οι ποταμοί Ίστρος και Φάσης δηλώνουν αδυναμία καθαρμού του οίκου. Το ἑκόντα κοὐκ ἄκοντα είναι αντίθεση «εκούσια και όχι ακούσια», ενώ η EL γράφει «από θέληση και δίχως θέληση». Σημειώνεται ως συγκεκριμένη διορθωτική εκκρεμότητα.",
+          "en": "Both versions retain the cleansing metaphor, the distinction of self-chosen sorrows and the announcement of Iocasta's death. Modern Greek reverses the force of οὐκ in the voluntary/involuntary contrast.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1237",
+          "label": "Ενότητα 1237",
+          "source_grc_sha256": "bc1fa880485f6b2d69a9eaf236035f09042de5d4f7f0059a516c36ad77b1d7d8",
+          "el": "Ο εξάγγελος διακρίνει όσα είδε από όσα δεν γνωρίζει για την Ιοκάστη. Η μεταφορά διπλῆ ἄρουρα και το κοινό πάθος του ζεύγους αποδίδονται. Η EN κάρτα διακόπτεται στον κατάλογο κακών και η συνέχεια βρίσκεται λανθασμένα στην 1285.",
+          "en": "Both texts preserve the messenger's limits of knowledge, the family tragedy and the reversal from prosperity to disaster. The English card ends mid-sentence; the following card contains its completion rather than its own dialogue.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1285",
+          "label": "Ενότητα 1285",
+          "source_grc_sha256": "f20b46d9012a53c59eeb4de465a01a6e1a9ec0c03880433f51fea95b5649c375",
+          "el": "Η αγγλική κάρτα περιέχει μόνο την τελευταία φράση της 1237 και δεν αποδίδει καθόλου τον παρόντα διάλογο Χορού–Εξαγγέλου. Το αίτημα εξόδου, η αυτοκατάρα και η ανάγκη οδηγού υπάρχουν στην EL και στο αρχαίο. Απαιτείται ανάκτηση του ελλείποντος ιστορικού EN, όχι νέα μετάφραση.",
+          "en": "Critical alignment failure: the English card contains only the preceding section's trailing sentence. The Chorus/Messenger exchange of this section is missing and must be recovered from the credited source before publication.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1297",
+          "label": "Ενότητα 1297",
+          "source_grc_sha256": "f4df66a8fbd760595e4821ef47a3b6be69330f39e4479d9acd366a4821cce992",
+          "el": "Το ἰδεῖν, ἀνερέσθαι, πυθέσθαι και ἀθρῆσαι οργανώνουν την αντίθεση της επιθυμίας γνώσης προς την αδυναμία θέασης. Η φωνή του Οιδίποδα και το άλμα του δαίμονα διατηρούνται. Το οὐδʼ ἀκουστόν οὐδʼ ἐπόψιμον ενισχύει τη φρίκη.",
+          "en": "Both texts preserve the Chorus' horror, the paradox of wishing to see and being unable to look, and Oedipus' disorientation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1313",
+          "label": "Ενότητα 1313",
+          "source_grc_sha256": "88968b22c915189dba616bec8ff990b551785caf8681ad0ce7e13ee428b6294f",
+          "el": "Το νέφος σκότου αποδίδεται ως σκοτεινή μεταφορά. Το δυσούριστον δηλώνει αντίξοο άνεμο ή δυσχερή απομάκρυνση, ενώ η EN δίνει wind too favorable, μετατοπίζοντας τη φορά της μεταφοράς. Ο διπλός πόνος συνδέει σωματικό πάθος και μνήμη.",
+          "en": "Both versions preserve the enveloping darkness and double anguish. Their wind metaphors differ substantially and require review against the pinned wording.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1321",
+          "label": "Ενότητα 1321",
+          "source_grc_sha256": "3704fb3953ad9201d2b6c9a826f78833214e94c7e73c02bd2aca71ec6b7346c3",
+          "el": "Η αναγνώριση του φίλου από τη φωνή υποκαθιστά την οπτική αναγνώριση. Ο χορός ρωτά για τη θεϊκή ή άλλη ώθηση, χωρίς ακόμη να δίνει αιτία. Το μαρᾶναι διατηρείται ως μεταφορά σβησίματος της όρασης.",
+          "en": "Both versions preserve continued care for the blind man, recognition by voice and the Chorus' question about what prompted the act.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1329",
+          "label": "Ενότητα 1329",
+          "source_grc_sha256": "9d1e02036a41ba55adc8dc6a4d192d616cb9db43441cb3735f3441fd85a6e604",
+          "el": "Ο Οιδίποδας διακρίνει την απόδοση των συμφορών στον Απόλλωνα από τη δική του προσωπική πράξη. Η επανάληψη του θεωνυμίου και το αίτημα απομάκρυνσης διατηρούνται. Η EN thrice-accursed εντείνει αριθμητικά τον υπερθετικό.",
+          "en": "Both texts preserve the distinction between divine fulfillment and personal agency, the lament and the request to be led away.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1349",
+          "label": "Ενότητα 1349",
+          "source_grc_sha256": "dd31149db16dfbbff02f450a3119ef1a3bc077f2bd58e805ed2ceca8813efb99",
+          "el": "Η ανάμνηση της διάσωσης αντιστρέφεται σε κατάρα κατά του σωτήρα. Το ἀνοσίων παῖς είναι πληθυντική γενεαλογική διατύπωση, ενώ η EN εξειδικεύει σε defiled mother. Η διαβάθμιση κακόν–πρεσβύτερον κακόν δηλώνει έσχατη συμφορά.",
+          "en": "Both versions preserve the retrospective lament and the paradox of kinship. English narrows the plural description of impious parentage to the mother.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1367",
+          "label": "Ενότητα 1367",
+          "source_grc_sha256": "832b36c26cef59a617a1ae1c0223f8b3206f64a079c59fc6b1817fa986f7e4c3",
+          "el": "Ο Οιδίποδας αιτιολογεί την αδυναμία να αντικρίσει γονείς, παιδιά, πόλη και ιερά. Οι αποστροφές σε Κιθαιρώνα, Κόρινθο και τρεις δρόμους συνδέουν τον βίο με την καταγωγή. Η τελική φέρειν αφορά αποκλειστικά το δικό του βάρος· το EN plague εξειδικεύει τη μεταφορά.",
+          "en": "Both texts retain his argument about shame, remembered places, paradoxical kinship and isolation. The utterance is the character's tragic response, not an external moral recommendation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1416",
+          "label": "Ενότητα 1416",
+          "source_grc_sha256": "df4ec63ad69701057f00dcd1e3a814b965d80cfff15c4a3286524e84998642f2",
+          "el": "Ο Κρέων δηλώνει ότι δεν προσέρχεται για χλευασμό και επικαλείται τον σεβασμό της συγγένειας. Το αίτημα εξορίας δεν εγκρίνεται αμέσως, επειδή απαιτείται νέα θεϊκή οδηγία. Η μεταβολή της στάσης του Οιδίποδα προς τον Κρέοντα διατηρείται.",
+          "en": "Both versions preserve the change of authority, Creon's refusal to mock and the distinction between the requested exile and a decision reserved for the oracle.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1446",
+          "label": "Ενότητα 1446",
+          "source_grc_sha256": "f56bc3e1a83c11b6e228bf6fd26c2e4a944013d3e6a0fb1109064b4a0111213b",
+          "el": "Η ταφή της Ιοκάστης ανατίθεται στον Κρέοντα και ο Κιθαιρώνας ανακαλείται ως προορισμός της αρχικής έκθεσης. Η ανησυχία διαφοροποιείται για γιους και κόρες. Η αναγνώριση των θυγατέρων από τον θρήνο επιβεβαιώνει τη φροντίδα του Κρέοντα.",
+          "en": "Both texts preserve the burial request, Cithaeron, care of the daughters and their recognition by sound. The English stage entrance names the daughters as an editorial cue.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1478",
+          "label": "Ενότητα 1478",
+          "source_grc_sha256": "5423e47691baa5ea954f71d6ae22e28ffe30b30286488063cb90d96e3c177f7b",
+          "el": "Το ἀδελφὰς χεῖρας διατηρεί την παράδοξη ταυτότητα πατέρα και αδελφού. Η αγωνία για τον κοινωνικό αποκλεισμό και τον γάμο των θυγατέρων οργανώνει την ικεσία προς τον Κρέοντα. Στο σῇ ψαύσας χερί η EN εξειδικεύει ως άγγιγμα των κοριτσιών, ενώ η EL του Οιδίποδα.",
+          "en": "Both versions preserve the kinship paradox, anticipated social shame and wish for a better life for the daughters. The intended recipient of the pledge gesture is rendered differently.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1516",
+          "label": "Ενότητα 1516",
+          "source_grc_sha256": "f19cc00b623c57f10fff64757d412882aebbdb920c02d47a67a5b8d4480c3d4d",
+          "el": "Ο Κρέων θέτει όρια στην εξουσία του Οιδίποδα και παραπέμπει την εξορία στη θεϊκή απόφαση. Το τελικό κλύδων συμφορᾶς επαναφέρει τη ναυτική μεταφορά. Η γνωμική κρίση του χορού συνδέει την ευδαιμονία με το πέρας ολόκληρου του βίου.",
+          "en": "Both texts preserve the conditional exile, separation from the daughters and the final maxim against declaring a mortal happy before the end of life.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "buo-ah": {
       "title": "Ἀντιγόνη",
