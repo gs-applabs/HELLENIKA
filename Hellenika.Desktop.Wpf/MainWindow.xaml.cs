@@ -571,12 +571,28 @@ public partial class MainWindow : Window
         tabs.Items.Add(new TabItem{Header="Γλωσσάρι",Content=definitions});
         tabs.Items.Add(new TabItem{Header="Χωρία · διπλό κλικ για μετάβαση",Content=hits});layout.Children.Add(tabs);
         var dialog=ReferenceWindow("Γλωσσάρι και συμφραστική αναζήτηση",layout);
-        void Search()
+        CancellationTokenSource? activeScan=null;
+        dialog.Closed+=(_,_)=>activeScan?.Cancel();
+        async void Search()
         {
-            var terms=ReferenceTools.Lookup(query.Text).ToArray();
-            var passages=ReferenceTools.Find(book,query.Text);
-            definitions.ItemsSource=terms;hits.ItemsSource=passages;
-            resultStatus.Text=$"{terms.Length:N0} όροι · {passages.Count:N0} χωρία"+(passages.Count>=250?" (όριο 250)":"")+(string.IsNullOrWhiteSpace(query.Text)?" · εισαγάγετε τύπο λέξης για αναζήτηση χωρίων":"");
+            activeScan?.Cancel();
+            var scan=new CancellationTokenSource();activeScan=scan;
+            string term=query.Text;
+            var terms=ReferenceTools.Lookup(term).ToArray();
+            definitions.ItemsSource=terms;hits.ItemsSource=null;
+            resultStatus.Text="Αναζήτηση στο αρχαίο κείμενο…";
+            try
+            {
+                var result=await Task.Run(()=>ReferenceTools.Scan(book,term,250,scan.Token),scan.Token);
+                if(scan.IsCancellationRequested||!ReferenceEquals(activeScan,scan))return;
+                hits.ItemsSource=result.Hits;
+                resultStatus.Text=$"{terms.Length:N0} όροι · {result.Sections:N0} χωρία · {result.Occurrences:N0} εμφανίσεις"+
+                    (result.Sections>result.Hits.Count?$" (προβολή {result.Hits.Count:N0})":"")+
+                    (string.IsNullOrWhiteSpace(term)?" · εισαγάγετε τύπο λέξης":"");
+            }
+            catch(OperationCanceledException){}
+            catch(Exception ex){if(!scan.IsCancellationRequested&&ReferenceEquals(activeScan,scan))resultStatus.Text="Η αναζήτηση απέτυχε: "+ex.Message;}
+            finally{if(ReferenceEquals(activeScan,scan))activeScan=null;scan.Dispose();}
         }
         button.Click+=(_,_)=>Search();
         query.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Search();args.Handled=true;}};
