@@ -7,6 +7,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using Microsoft.Win32;
 using Hellenika.Desktop.Wpf.Services;
+using TextSearch = Hellenika.Desktop.Wpf.Services.TextSearch;
 using Hellenika.Desktop.Wpf.ViewModels;
 using Hellenika.Desktop.Wpf.Views;
 using System.Windows.Controls.Primitives;
