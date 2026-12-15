@@ -65,7 +65,8 @@ public static class ReferenceTools
     {
         string q=Normalize(query);
         if(q.Length==0)return Glossary;
-        return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal));
+        return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal)||Normalize(e.Meaning).Contains(q,StringComparison.Ordinal))
+            .OrderBy(e=>Normalize(e.Term)==q?0:Normalize(e.Term).StartsWith(q,StringComparison.Ordinal)?1:2);
     }
     public static IReadOnlyList<ConcordanceHit> Find(BookDetail book,string query,int limit=250)
     {

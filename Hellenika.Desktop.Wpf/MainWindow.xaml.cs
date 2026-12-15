@@ -192,13 +192,29 @@ public partial class MainWindow : Window
         var open=new Button{IsDefault=true,IsEnabled=false};
         App15IconMotion.SetButtonCaption(open,"Μετάβαση στην ενότητα","Next","M9,4 L17,12 L9,20","AccentBrush");
         DockPanel.SetDock(open,Dock.Bottom);panel.Children.Add(open);
+        var toolbar=new WrapPanel{Margin=new Thickness(0,0,0,8)};
+        var language=new ComboBox{MinWidth=150,ItemsSource=new[]{"Όλες οι γλώσσες","Αρχαίο","Νέα ελληνικά","English","Τίτλος"},SelectedIndex=0};
+        var filter=new TextBox{MinWidth=180,MaxLength=150,Margin=new Thickness(8,0,0,0)};
+        System.Windows.Automation.AutomationProperties.SetName(language,"Γλώσσα αποτελεσμάτων");
+        System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο αποτελεσμάτων");
+        toolbar.Children.Add(language);toolbar.Children.Add(filter);
+        DockPanel.SetDock(toolbar,Dock.Top);panel.Children.Add(toolbar);
         var list=new ListBox{ItemsSource=rows,DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        void RefreshResults()
+        {
+            string q=ReferenceTools.Normalize(filter.Text);
+            var filtered=rows.Where(r=>(language.SelectedIndex<=0||Equals(language.SelectedItem,r.Language))&&ReferenceTools.Normalize(r.Caption).Contains(q,StringComparison.Ordinal)).ToArray();
+            list.ItemsSource=filtered;caption.Text=$"{filtered.Length}/{rows.Count} ευρήματα · όριο 300";
+        }
+        language.SelectionChanged+=(_,_)=>RefreshResults();filter.TextChanged+=(_,_)=>RefreshResults();
         System.Windows.Automation.AutomationProperties.SetName(list,"Ευρήματα εντός έργου");panel.Children.Add(list);
         var dialog=new Window{Owner=this,Title="Αποτελέσματα στο έργο",Width=850,Height=510,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
         dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
         void Go(){if(list.SelectedItem is MainViewModel.ReaderSearchResult hit){dialog.Close();_viewModel.TocSelectedIndex=hit.SectionIndex;}}
         list.SelectionChanged+=(_,_)=>open.IsEnabled=list.SelectedItem is MainViewModel.ReaderSearchResult;
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();
+        list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
+        filter.KeyDown+=(_,args)=>{if(args.Key==Key.Down&&list.Items.Count>0){list.SelectedIndex=0;list.Focus();args.Handled=true;}};
         dialog.ShowDialog();
     }
     private void WorkDetails15_OnClick(object sender,RoutedEventArgs e)
@@ -219,6 +235,13 @@ public partial class MainWindow : Window
         dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
         author.Click+=(_,_)=>{dialog.Close();_viewModel.BrowseAuthor(work.AuthorId);};panel.Children.Add(author);
         Add("Σύνοψη",18,true);Add(_viewModel.BackcoverText);Add("Πηγές και άδειες",18,true);Add(_viewModel.SourcesText);
+        var works=_repository.Works.Where(w=>w.AuthorId==work.AuthorId).OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.CurrentCulture).ToArray();
+        Add($"Κατάλογος συγγραφέα · {works.Length} έργα",18,true);
+        var related=new ListBox{ItemsSource=works,DisplayMemberPath="Title",MaxHeight=220,SelectedItem=work};
+        System.Windows.Automation.AutomationProperties.SetName(related,"Έργα συγγραφέα");
+        void OpenRelated(){if(related.SelectedItem is Models.WorkRecord item){dialog.Close();_viewModel.SelectedWork=item;_viewModel.OpenCurrentTab();}}
+        related.MouseDoubleClick+=(_,_)=>OpenRelated();related.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenRelated();args.Handled=true;}};
+        panel.Children.Add(related);
         dialog.ShowDialog();
     }
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
@@ -381,6 +404,7 @@ public partial class MainWindow : Window
     {
         if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentSection is not { } section)return;
         var citation=$"{work.AuthorName}, {work.Title}, {section.Label} (HELLENIKA: {work.Id} / {section.Ref})";
+        if(!string.IsNullOrWhiteSpace(_viewModel.SourcesText))citation+=Environment.NewLine+_viewModel.SourcesText;
         try{Clipboard.SetText(citation);MessageBox.Show(this,citation,"Παραπομπή χωρίου");}
         catch(System.Runtime.InteropServices.ExternalException){MessageBox.Show(this,"Το πρόχειρο δεν είναι διαθέσιμο.","Παραπομπή");}
     }
@@ -787,7 +811,7 @@ public partial class MainWindow : Window
             if(DataIntegrity.Enforced&&file.Contains("Volume-A",StringComparison.Ordinal)&&!OverlayResources.IsOverlayAvailable
                &&!DataIntegrity.Matches(embedded,DataIntegrity.ManuscriptASha256))
                 throw new InvalidDataException("Ο τόμος διαφέρει από την ελεγμένη έκδοση. Εγκαταστήστε ξανά την εφαρμογή.");
-            string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika","Manuscripts");
+            string directory=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","Manuscripts");
             Directory.CreateDirectory(directory);
             string path=Path.Combine(directory,file);
             // Reuse an already extracted identical manuscript; avoid repeated disk writes.
