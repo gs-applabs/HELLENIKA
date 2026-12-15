@@ -65,7 +65,7 @@ internal sealed class App15Atlas<T> : Border where T:class
     }
     private void Draw()
     {
-        object? focusedPin = canvas.IsKeyboardFocusWithin && System.Windows.Input.Keyboard.FocusedElement is Button focused ? focused.Tag : null;
+        T[]? focusedItems = canvas.IsKeyboardFocusWithin && System.Windows.Input.Keyboard.FocusedElement is Button focused ? focused.Tag as T[] : null;
         Button? restoreFocus = null;
         canvas.Children.Clear();pins.Clear();
         double width=canvas.ActualWidth,height=canvas.ActualHeight;
@@ -105,22 +105,33 @@ internal sealed class App15Atlas<T> : Border where T:class
             Label(lat.ToString("F1",CultureInfo.InvariantCulture)+"°",2,Y(lat)-8);
             Label(lon.ToString("F1",CultureInfo.InvariantCulture)+"°",Math.Min(width-38,X(lon)-16),height-bottom+4);
         }
-        // Group coincident locations rather than stacking inaccessible buttons.
-        foreach(var group in points.GroupBy(p=>(p.Latitude,p.Longitude)))
+        // Group screen-space collisions as well as identical coordinates. Keep actual
+        // geographic values untouched; a cluster menu lists every represented record.
+        const double pinWidth=48,pinHeight=34;
+        var clusters=new List<(double X,double Y,List<Point> Items)>();
+        foreach(var point in points.OrderBy(p=>p.Latitude).ThenBy(p=>p.Longitude).ThenBy(p=>p.Caption,StringComparer.Ordinal))
         {
-            var items=group.ToArray();
-            var pin=new Button{Tag=group.Key,MinWidth=30,MinHeight=30,Padding=new Thickness(4,0,4,0),Margin=new Thickness(0),
+            double px=Math.Clamp(X(point.Longitude)-pinWidth/2,0,width-pinWidth);
+            double py=Math.Clamp(Y(point.Latitude)-pinHeight/2,0,height-pinHeight);
+            int collision=clusters.FindIndex(c=>Math.Abs(c.X-px)<pinWidth+2&&Math.Abs(c.Y-py)<pinHeight+2);
+            if(collision>=0)clusters[collision].Items.Add(point);
+            else clusters.Add((px,py,new List<Point>{point}));
+        }
+        foreach(var group in clusters)
+        {
+            var items=group.Items.ToArray();
+            var pin=new Button{Tag=items.Select(p=>p.Item).ToArray(),Width=pinWidth,Height=pinHeight,Padding=new Thickness(2,0,2,0),Margin=new Thickness(0),
                 ToolTip=string.Join("\n",items.Select(p=>p.Caption))};
             pin.SetResourceReference(Control.BorderBrushProperty,"AccentBrush");
             StylePin(pin,items);
-            if(focusedPin!=null&&Equals(focusedPin,group.Key))restoreFocus=pin;
+            if(focusedItems!=null&&items.Any(p=>focusedItems.Contains(p.Item))&&(restoreFocus==null||items.Any(p=>Equals(p.Item,selected))))restoreFocus=pin;
             pin.Click+=(_,_)=>{
                 if(items.Length==1){Selected?.Invoke(items[0].Item);return;}
                 var menu=new ContextMenu{PlacementTarget=pin};
                 foreach(var item in items){var m=new MenuItem{Header=item.Caption};m.Click+=(_,_)=>Selected?.Invoke(item.Item);menu.Items.Add(m);}
                 menu.IsOpen=true;
             };
-            Canvas.SetLeft(pin,Math.Clamp(X(group.Key.Longitude)-15,0,width-30));Canvas.SetTop(pin,Math.Clamp(Y(group.Key.Latitude)-15,0,height-30));canvas.Children.Add(pin);pins.Add((pin,items));
+            Canvas.SetLeft(pin,group.X);Canvas.SetTop(pin,group.Y);canvas.Children.Add(pin);pins.Add((pin,items));
         }
         restoreFocus?.Focus();
         void AddLine(double x1,double y1,double x2,double y2)
