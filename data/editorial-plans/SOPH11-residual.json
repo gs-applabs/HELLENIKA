@@ -18,7 +18,17 @@
       "source_grc_sha256": "98ae9c72549cc01061173b4e327687c8d0b17cd4518d96f47981681532d92962",
       "category": "edition_variant",
       "reason": "Κενή αρχαία ατάκα· σύγκριση εκδόσεων πριν από αποκατάσταση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_EDITION_VARIANT",
+        "el": "Η κενή ατάκα μετά το 625 διατηρείται στην αρχαία/EL εκδοχή. Στον Jebb υπάρχει συμπληρωμένη απάντηση Οιδίποδα ενώ η εκδοχή TLG διατηρεί τη διάκριση. Δεν εισάγεται εικαστικό αρχαίο κείμενο· η αγγλική εκδοτική συμπλήρωση παραμένει δηλωμένη.",
+        "en": "Preserve the Greek/EL empty turn after 625; Jebb's supplied reply belongs to a distinct editorial text. Do not silently add Greek.",
+        "sources": [
+          "https://greekdrama.johnhboyer.com/read/sophocles/oedipus-tyrannus/?trans=jebb",
+          "https://greekdrama.johnhboyer.com/read/sophocles/oedipus-tyrannus/?ed=tlg&view=greek"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ad",
@@ -27,7 +37,17 @@
       "source_grc_sha256": "4fd3bb27c205817fceec35be779a9a8a666a8172f1f0526b58e9bcd338de66a0",
       "category": "historical_variant",
       "reason": "Η κάρτα Jebb 999 περιέχει ρητό κενό· διατηρείται το υπάρχον πλήρες προσχέδιο προς ανεξάρτητη σύγκριση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_COMPLETE_EXISTING_DRAFT",
+        "el": "Το αρχείο Jebb στην κάρτα 999 φέρει <gap reason=\"lost\"/> στο 1015 πριν από την απάντηση Οιδίποδα. Η έκδοση Storr τυπώνει το αντίστοιχο χωρίο και η υφιστάμενη EN απόδοση καλύπτει την ατάκα. Δεν αντικαθίσταται από την ελλιπή ψηφιακή πηγή.",
+        "en": "Jebb card 999 carries an explicit lost marker at line 1015; Storr prints the corresponding speech and the existing draft covers it. Retain the current draft with its original attribution.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-grc2:911-1085/",
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ae",
@@ -36,7 +56,17 @@
       "source_grc_sha256": "5466b46116f94e99a0e4ceb0b26e6c84ccd50ce5f935e6b2a6166111401f4a12",
       "category": "historical_variant",
       "reason": "Η κάρτα Jebb 1218 περιέχει ρητό κενό· διατηρείται το υπάρχον προσχέδιο προς ανεξάρτητη σύγκριση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_COMPLETE_EXISTING_DRAFT",
+        "el": "Η κάρτα Jebb 1218 φέρει κενή ατάκα Οδυσσέα στο 1251a· η αρχαία ενότητα διασώζει την απάντηση περί δικαίου και καταναγκασμού. Η υπάρχουσα EN καλύπτει την ατάκα. Διατήρηση χωρίς νέα μετάφραση.",
+        "en": "Jebb's digital card 1218 has a lost marker at 1251a; the pinned Greek and existing draft include Odysseus' reply. Preserve the existing draft.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg006.perseus-eng2/card:1218/",
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ae",
@@ -45,7 +75,16 @@
       "source_grc_sha256": "b5f2bf4ed1e737493fe6f4a05f4dcf1b3e5a4ff6b0480dcc90ae0dcb43366795",
       "category": "edition_variant",
       "reason": "Η ιστορική EN περιέχει πρόσθετη ρήτρα περί Αίαντα–Οδυσσέα που δεν υπάρχει στο καρφιτσωμένο αρχαίο· έλεγχος έκδοσης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_EDITION_VARIANT",
+        "el": "Το σχόλιο Campbell στους 1365–1367 καταγράφει την επίμαχη αναφορά στον Αίαντα ως παρεμβολή που έχει απορριφθεί από τον Brunck. Η αρχαία έκδοση την παραλείπει, ενώ η ιστορική EN την περιλαμβάνει. Διατήρηση και ρητή σήμανση της εκδοτικής διαφοράς.",
+        "en": "Campbell discusses the Ajax clause at 1365–1367 as a suspected interpolation rejected by Brunck. Preserve the historical English and explicitly identify its extra clause as an edition difference.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg006.perseus-eng2:1218-1470/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ad",
@@ -54,7 +93,16 @@
       "source_grc_sha256": "04e249136697308f6e014c248852104a236a6c2297a6abf07158782f940eeb60",
       "category": "semantic_review",
       "reason": "Συζυγική σχέση/υποθετικά κοινά τέκνα· έλεγχος της ιστορικής διατύπωσης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_WITH_VARIANT_NOTE",
+        "el": "Ο Campbell ερμηνεύει το ὁμόσπορον στον 260 ως κοινή συζυγική σχέση. Η EL διατηρεί τη δυνητική κοινότητα τέκνων μέσω του υποθετικού λόγου· η EN ιστορικά προβάλλει την τεκνογονία. Καμία νέα μετάφραση, επισημαίνεται η διαφορά.",
+        "en": "Campbell on 260 explains the shared marital relation; the Greek conditional about children is preserved in EL. Historical English is retained with the interpretive difference noted.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.campbell1879-grc1:1349/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ad",
@@ -68,6 +116,15 @@
         "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
         "path": "data/editorial-corrections/SOPH12-base.json",
         "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      },
+      "soph13": {
+        "status": "CORRECTED_EL_RETAIN_EN",
+        "el": "Το σχόλιο στον 322 επιβεβαιώνει την κανονιστική σημασία του ἔννομα, όχι απλή παραδοξότητα. Η SOPH12 διόρθωση EL διατηρείται· η EN διαφορά καταγράφεται ως ιστορική απόδοση.",
+        "en": "The commentary on 322 supports the normative force of ἔννομα. Retain SOPH12 Greek correction and document the historical English choice.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.francklin1758-eng1:300cont2/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -77,7 +134,16 @@
       "source_grc_sha256": "88968b22c915189dba616bec8ff990b551785caf8681ad0ce7e13ee428b6294f",
       "category": "semantic_review",
       "reason": "Διαφορετική ερμηνεία του δυσούριστον και της ναυτικής μεταφοράς.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "CORRECTED_EL_RETAIN_EN",
+        "el": "Το σχόλιο Campbell συνδέει το δυσούριστον με τη δυσμενή ναυτική μοίρα. Η νέα EL αποσαφηνίζει τον ολέθριο άνεμο προς τον ήρωα. Η ιστορική EN παραμένει.",
+        "en": "Campbell reads the sailing image as adversity for Oedipus. SOPH13 clarifies the Greek rendering; retain historical English.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-eng2/card:1313/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ad",
@@ -91,6 +157,16 @@
         "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
         "path": "data/editorial-corrections/SOPH12-base.json",
         "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      },
+      "soph13": {
+        "status": "RETAIN_WITH_VARIANT_NOTE",
+        "el": "Το σῇ ψαύσας χερί στον 1510 δεν κατονομάζει ρητά το αντικείμενο του αγγίγματος. Διατηρείται η ήδη διορθωμένη EL· καταγράφεται ότι η χειραψία με τον Οιδίποδα και το άγγιγμα των θυγατέρων είναι διαφορετικές ερμηνείες της σκηνής.",
+        "en": "Line 1510 does not explicitly identify the object of touch. Retain the corrected EL and historic EN, documenting both staging interpretations.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg004.perseus-grc2:1367-1530/",
+          "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=38&text_id=152"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -100,7 +176,16 @@
       "source_grc_sha256": "f27ffd199f4cbdbd09e58c03404e3c2efcbddef9052c113d6842bc2fc4148c5e",
       "category": "semantic_review",
       "reason": "Έλεγχος του τρέχων μὲν ἕτερα και της ιστορικής αρίθμησης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "RETAIN_WITH_VARIANT_NOTE",
+        "el": "Η έκδοση Storr διατηρεί τρέχων μὲν ἕτερα, με αντίθεση προς αὔξων. Το κείμενο είναι εκδοτικά δυσχερές· η EL εικόνα του χρόνου και η ιστορική EN δεν εξομοιώνονται με εικαστική τροποποίηση.",
+        "en": "Storr retains τρέχων μὲν ἕτερα; the difficult contrast with αὔξων is an interpretive question. Preserve both versions and identify the edition reading.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg007.perseus-grc2:1447-1496/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-aj",
@@ -114,6 +199,15 @@
         "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
         "path": "data/editorial-corrections/SOPH12-base.json",
         "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      },
+      "soph13": {
+        "status": "RETAIN_WITH_VARIANT_NOTE",
+        "el": "Στους 1413–1414 ο Campbell εξετάζει την πιθανή μεταβατική χρήση του φθίνει και την επιρρηματική λειτουργία του καθαμερία. Η παλαιότερη EL διόρθωση του λέβητα διατηρείται· η σύνταξη του χορικού καταγράφεται ως αμφίσημη, όχι βέβαιη αποκατάσταση.",
+        "en": "Campbell discusses a possible transitive φθίνει and adverbial καθαμερία. Preserve the SOPH12 urn correction and document the uncertain lyric syntax.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg005.perseus-eng2:1384-1440/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -128,6 +222,15 @@
         "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
         "path": "data/editorial-corrections/SOPH12-base.json",
         "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      },
+      "soph13": {
+        "status": "RETAIN_WITH_VARIANT_NOTE",
+        "el": "Το σχόλιο στον 864 επιτρέπει είτε υπερβολή του ανείπωτου κακού είτε απρόβλεπτη συμφορά, με αρχαίο σχόλιο υπέρ της δεύτερης. Η EL επιλογή είναι θεμιτή· διατηρείται η EN και η προηγούμενη διόρθωση των νεκρικών τιμών.",
+        "en": "The commentary on 864 allows both inconceivable and unforeseen ruin. The Greek choice is defensible; preserve it and the historical English.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg005.perseus-eng2:823-870/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -137,7 +240,16 @@
       "source_grc_sha256": "df7a1dc0fce684ffeef60aa233362bbddaffb152b5d010667b93b3ac6c69c85f",
       "category": "semantic_review",
       "reason": "ἐσχάτης πυρᾶς και ἀκλαύστῳ: έλεγχος σημασιολογικής απόδοσης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "CORRECTED_EL_RETAIN_EN",
+        "el": "Το σχόλιο Campbell στο χωρίο εξηγεί την πυρά ως τόπο της ταφικής πυράς. Η EL αποσαφηνίστηκε, διατηρείται η έκφραση των δακρύων στο ἀκλαύστῳ και η ιστορική EN.",
+        "en": "Campbell understands πυρά in the context of the burial site. The Greek is clarified; retain the tear imagery and historical English.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg005.potter1788-eng1:1090/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ac",
@@ -146,7 +258,16 @@
       "source_grc_sha256": "48917af342928e17bda0d0031a0d032d9cd9bc74d482681e435d926c93acc333",
       "category": "semantic_review",
       "reason": "Έλεγχος χορικής εικόνας των χεριών και του κουπιού.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "CORRECTED_EL_RETAIN_EN",
+        "el": "Ο Campbell στους 716–719 συνδέει τη φράση με την πτήση του κουπιού ως εικόνα του πλοίου, σημειώνοντας τη μετρική αβεβαιότητα. Η EL κίνηση του κουπιού αποκαταστάθηκε· δεν εξομαλύνεται η ιστορική EN.",
+        "en": "Campbell interprets the oar as a flying image of the ship while noting metrical uncertainty. The Greek is clarified without replacing historical English.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg007.potter1788-eng1:1500/"
+        ],
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-aa",
@@ -155,7 +276,19 @@
       "source_grc_sha256": "0275a9787a236d782f333c97b2b460ff4ef5e7bc69552b5363293e71148cd6e6",
       "category": "independent_review",
       "reason": "Η πλήρης ιστορική κάρτα περιλαμβάνει ρητή εκδοτική διαγραφή· ανεξάρτητος έλεγχος της νέας αντιστοίχισης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "HISTORICAL_CARD_CONTENT_VERIFIED",
+        "el": "Πλήρης ταύτιση του κανονικοποιημένου κειμένου της ενεργής EN κάρτας με το πρωτότυπο XML, συμπεριλαμβανομένων ομιλητών και σκηνικών οδηγιών· διατηρούνται οι επισημασμένες διαγραφές. Δεν ισοδυναμεί με ανεξάρτητη φιλολογική πιστοποίηση.",
+        "en": "Normalized full card content matches the original XML, including speaker and stage text; deletion markers are retained. Independent philological certification is still required.",
+        "sources": [
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg003/tlg0011.tlg003.perseus-eng2.xml"
+        ],
+        "source_blob": "a290b08693b24c78cf92059355f266a8f649fe86",
+        "normalized_alphanumeric_length": 1988,
+        "deleted_passages": 1,
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-aa",
@@ -164,7 +297,19 @@
       "source_grc_sha256": "c74ba19ff8c1b6ed2c7a8fe35d1ae67894470726516fa652decb3b2491ec41c4",
       "category": "independent_review",
       "reason": "Η πλήρης ιστορική κάρτα περιλαμβάνει ρητή εκδοτική διαγραφή· ανεξάρτητος έλεγχος.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "HISTORICAL_CARD_CONTENT_VERIFIED",
+        "el": "Πλήρης ταύτιση του κανονικοποιημένου κειμένου της ενεργής EN κάρτας με το πρωτότυπο XML, συμπεριλαμβανομένων ομιλητών και σκηνικών οδηγιών· διατηρούνται οι επισημασμένες διαγραφές. Δεν ισοδυναμεί με ανεξάρτητη φιλολογική πιστοποίηση.",
+        "en": "Normalized full card content matches the original XML, including speaker and stage text; deletion markers are retained. Independent philological certification is still required.",
+        "sources": [
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg003/tlg0011.tlg003.perseus-eng2.xml"
+        ],
+        "source_blob": "a290b08693b24c78cf92059355f266a8f649fe86",
+        "normalized_alphanumeric_length": 1830,
+        "deleted_passages": 1,
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ab",
@@ -173,7 +318,19 @@
       "source_grc_sha256": "ba7666bc13a71c5ed94e411545fbed5f63700d72075fda40b31f8ecff508c464",
       "category": "independent_review",
       "reason": "Επανέλεγχος ανακτημένης ιστορικής μετάφρασης έναντι της καρφιτσωμένης έκδοσης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "HISTORICAL_CARD_CONTENT_VERIFIED",
+        "el": "Πλήρης ταύτιση του κανονικοποιημένου κειμένου της ενεργής EN κάρτας με το πρωτότυπο XML, συμπεριλαμβανομένων ομιλητών και σκηνικών οδηγιών· διατηρούνται οι επισημασμένες διαγραφές. Δεν ισοδυναμεί με ανεξάρτητη φιλολογική πιστοποίηση.",
+        "en": "Normalized full card content matches the original XML, including speaker and stage text; deletion markers are retained. Independent philological certification is still required.",
+        "sources": [
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg001/tlg0011.tlg001.perseus-eng3.xml"
+        ],
+        "source_blob": "587b18ca1af41f2ebe26cd0d79240876582838c8",
+        "normalized_alphanumeric_length": 2233,
+        "deleted_passages": 0,
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-ab",
@@ -182,7 +339,19 @@
       "source_grc_sha256": "2c722fa180b02c6616d88b9235605c8f29ca43d2519c3d0be4459704e77f4389",
       "category": "independent_review",
       "reason": "Επανέλεγχος ανακτημένης ιστορικής μετάφρασης έναντι της καρφιτσωμένης έκδοσης.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph13": {
+        "status": "HISTORICAL_CARD_CONTENT_VERIFIED",
+        "el": "Πλήρης ταύτιση του κανονικοποιημένου κειμένου της ενεργής EN κάρτας με το πρωτότυπο XML, συμπεριλαμβανομένων ομιλητών και σκηνικών οδηγιών· διατηρούνται οι επισημασμένες διαγραφές. Δεν ισοδυναμεί με ανεξάρτητη φιλολογική πιστοποίηση.",
+        "en": "Normalized full card content matches the original XML, including speaker and stage text; deletion markers are retained. Independent philological certification is still required.",
+        "sources": [
+          "https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg001/tlg0011.tlg001.perseus-eng3.xml"
+        ],
+        "source_blob": "587b18ca1af41f2ebe26cd0d79240876582838c8",
+        "normalized_alphanumeric_length": 783,
+        "deleted_passages": 0,
+        "independent_certification_pending": true
+      }
     },
     {
       "work_id": "buo-aa",
@@ -198,6 +367,15 @@
         "example": "[…] ὅπλων ἔκειτʼ ἀγὼν πέρι.",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-aa-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η εξωτερική έκδοση χρησιμοποιείται ως παράλληλη μαρτυρία, όχι ως αυτόματη αποκατάσταση.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg003.1st1K-grc2:879-960/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -214,6 +392,15 @@
         "example": "[…]",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ac-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η εξωτερική έκδοση χρησιμοποιείται ως παράλληλη μαρτυρία, όχι ως αυτόματη αποκατάσταση.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg007.perseus-grc2:117-253b/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -230,6 +417,15 @@
         "example": "[…]",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ac-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η εξωτερική έκδοση χρησιμοποιείται ως παράλληλη μαρτυρία, όχι ως αυτόματη αποκατάσταση.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg007.perseus-grc2:1670-1750/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -246,6 +442,13 @@
         "example": "περιώνυμε μᾶτερ ἀλεξιπό[ν]ο[ιο] θεοῦ ₍.₎....].ς ἀκειρεκόμας.[.]ενάρξομαι [ὕμ]νον ἐγερσιβόαν ₍.₎.....]νεσι[.]ευεπ.[....].[...].[.]αν[...]οβοα [ ]συρίγμασι μιγνύ[μεν]ον[ln_5][]σι Κεκροπιδῶν [ἐπ]ιτάρροθον []. μόλοις",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ag-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Δεν βρέθηκε επαρκής ανεξάρτητη έκδοση της συγκεκριμένης επιγραφικής ανάγνωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [],
+        "independent_certification_pending": true
       }
     },
     {
@@ -262,6 +465,15 @@
         "example": "]κιο[",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -278,6 +490,15 @@
         "example": "ἴθʼ ἄγε δ[… ]",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -294,6 +515,15 @@
         "example": "θεὸς Τύχη [κ]αὶ δαῖμον ἰθυντήριε,",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -310,6 +540,15 @@
         "example": "θεὸς θεὸς θεὸς θεός· ἔα [ἔα·",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -326,6 +565,15 @@
         "example": "ἐν πρώτῳ τίς ὅδε τροπ[ῳ;",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -342,6 +590,15 @@
         "example": "πάτερ, τί σιγᾷς; μῶν ἀληθ[ὲς εἴπομεν;",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -358,6 +615,15 @@
         "example": "θῆρες, τί [τό]νδε χλοερὸν ὑλώδη πάγον",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -374,6 +640,15 @@
         "example": "ταῦτʼ ἔστʼ ἐκείνων νῦν [ τρόπων πεπαίτερα,",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -390,6 +665,15 @@
         "example": "ἄφραστ[ο …] παῖς βοῆς",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -406,6 +690,15 @@
         "example": "ποῖός τις ἦν εἶδος; πρ[ο]μήκης, ἢ ʼπίκυρτος, ἢ βραχύς;",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -422,6 +715,15 @@
         "example": "[τίς ἔχει πλά]νη σε; τίνα κλοπὴν ὠνείδις[ας;",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -438,6 +740,15 @@
         "example": "που δοράς [ ἢ] ʼπὸ τῶν Λοξίου.",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     },
     {
@@ -454,6 +765,15 @@
         "example": "[ὁ Ζ]εὺς γὰρ ]",
         "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
         "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      },
+      "soph13": {
+        "status": "PRESERVE_SOURCE_CRITICAL_MARK",
+        "el": "Διατηρείται η κριτική σήμανση της δεσμευμένης αρχαίας πηγής· δεν ανακατασκευάζεται υποθετικό κείμενο ούτε καταμετράται μεταφραστικό κενό. Η έκδοση Hunt τεκμηριώνει τον αποσπασματικό χαρακτήρα του παπύρου· δεν ισχυριζόμαστε ανεξάρτητη αντιπαραβολή κάθε συμπλήρωσης.",
+        "en": "Preserve source-critical notation. No conjectural reconstruction or missing-translation credit; independent critical-edition verification remains pending.",
+        "sources": [
+          "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0011.tlg008.perseus-grc2:1-419/"
+        ],
+        "independent_certification_pending": true
       }
     }
   ],
@@ -469,5 +789,17 @@
     "independent_certifications": 0,
     "provenance_fix_commit": "26cbc1c023ce94ebf406e817b1ba1602306759ec",
     "note": "34 priority records remain open pending edition comparison or independent review; source-mark verification is not external edition certification."
+  },
+  "soph13": {
+    "reviewed_priority_records": 34,
+    "semantic_and_edition_decisions": 13,
+    "historical_card_content_checks": 4,
+    "source_mark_retention_decisions": 17,
+    "new_EL_corrections": 3,
+    "new_EN_translations": 0,
+    "new_comparison_records": 0,
+    "independent_certifications": 0,
+    "scope": "All known priority records have an editorial disposition; source-critical and interpretive questions and independent certification are not thereby removed.",
+    "correction_commit": "91ec27e2cd3cb07b6c3bd0e97928acc82deaf832"
   }
 }
