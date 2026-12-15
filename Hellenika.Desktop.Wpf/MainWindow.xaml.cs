@@ -903,6 +903,26 @@ public partial class MainWindow : Window
         if(e.Key!=Key.Enter||((ListBox)sender).SelectedItem is not Models.AuthorIndexItem author)return;
         _viewModel.BrowseAuthor(author.Id);e.Handled=true;
     }
+    private void JumpReader15_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.CurrentBook is not { } book||_viewModel.TableOfContents.Count==0)return;
+        int count=_viewModel.TableOfContents.Count;
+        var panel=new StackPanel{Margin=new Thickness(16)};
+        panel.Children.Add(new TextBlock{Text=$"Ενότητα 1–{count:N0} · τρέχουσα {_viewModel.TocSelectedIndex+1:N0}",TextWrapping=TextWrapping.Wrap});
+        var input=new TextBox{Text=Math.Max(1,_viewModel.TocSelectedIndex+1).ToString(System.Globalization.CultureInfo.InvariantCulture),MaxLength=10,Margin=new Thickness(0,8,0,6)};
+        System.Windows.Automation.AutomationProperties.SetName(input,"Αριθμός ενότητας ανάγνωσης");panel.Children.Add(input);
+        var status=new TextBlock{TextWrapping=TextWrapping.Wrap};System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);panel.Children.Add(status);
+        var row=new StackPanel{Orientation=Orientation.Horizontal,HorizontalAlignment=HorizontalAlignment.Right};
+        var cancel=new Button{Content="Ακύρωση",IsCancel=true};var go=new Button{IsDefault=true};
+        App15IconMotion.SetButtonCaption(go,"Μετάβαση","Next","M9,4 L17,12 L9,20","AccentBrush");
+        row.Children.Add(cancel);row.Children.Add(go);panel.Children.Add(row);
+        var dialog=ReferenceWindow("Μετάβαση σε θέση ανάγνωσης",panel,400,240);
+        int target=0;
+        go.Click+=(_,_)=>{if(!int.TryParse(input.Text,out int n)||n<1||n>count){status.Text="Εισαγάγετε αριθμό εντός του διαθέσιμου εύρους.";return;}target=n-1;dialog.DialogResult=true;};
+        dialog.Loaded+=(_,_)=>{input.Focus();input.SelectAll();};
+        if(dialog.ShowDialog()==true&&ReferenceEquals(book,_viewModel.CurrentBook)&&target<_viewModel.TableOfContents.Count)
+        {_viewModel.TocSelectedIndex=target;if(!_focused)ToggleReaderFocus();}
+    }
     private void ResetFont_OnClick(object sender,RoutedEventArgs e)=>_viewModel.ReaderFontSize=20;
     private void Window_OnKeyDown(object sender,KeyEventArgs e)
     {
@@ -912,6 +932,8 @@ public partial class MainWindow : Window
         {ToggleReaderFocus();e.Handled=true;}
         else if(Keyboard.Modifiers==ModifierKeys.Alt && (e.Key==Key.Left || e.Key==Key.Right || e.SystemKey==Key.Left || e.SystemKey==Key.Right))
         {var command=(e.Key==Key.Left || e.SystemKey==Key.Left)?_viewModel.PreviousSectionCommand:_viewModel.NextSectionCommand;if(command.CanExecute(null))command.Execute(null);e.Handled=true;}
+        else if(Keyboard.Modifiers==ModifierKeys.Control&&e.Key==Key.G)
+        {JumpReader15_OnClick(sender,e);e.Handled=true;}
         else if(_focused&&Keyboard.Modifiers==ModifierKeys.Control&&(e.Key is Key.Add or Key.OemPlus or Key.Subtract or Key.OemMinus or Key.D0 or Key.NumPad0))
         {
             _viewModel.ReaderFontSize=e.Key is Key.D0 or Key.NumPad0?20:_viewModel.ReaderFontSize+(e.Key is Key.Add or Key.OemPlus?2:-2);
