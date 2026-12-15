@@ -1,0 +1,1844 @@
+{
+  "format": "HELLENIKA cross-session reconciliation v1",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "status": "SOURCE_BOUND_RECOVERY_CANDIDATES_NOT_ACTIVE",
+  "thucydides": {
+    "reviewed_refs": 1509,
+    "eligible_corrections": 1507,
+    "already_active_or_same": [],
+    "excluded": [
+      {
+        "ref": "3.104.4",
+        "reason": "open_or_conflicting_review",
+        "source_review": "data/english-edition-reviews/EN033-consolidated-thucydides-book-III.json"
+      },
+      {
+        "ref": "3.104.5",
+        "reason": "open_or_conflicting_review",
+        "source_review": "data/english-edition-reviews/EN033-consolidated-thucydides-book-III.json"
+      },
+      {
+        "ref": "3.111.2",
+        "reason": "open_review_not_eligible"
+      },
+      {
+        "ref": "3.44.2",
+        "reason": "open_review_not_eligible"
+      },
+      {
+        "ref": "3.84.1",
+        "reason": "open_review_not_eligible"
+      },
+      {
+        "ref": "3.84.2",
+        "reason": "open_review_not_eligible"
+      }
+    ],
+    "packs": [
+      {
+        "file": "recovery-thucydides-en-001-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-002-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-003-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-004-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-005-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-006-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-007-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-008-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-009-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-010-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-011-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-012-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-013-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-014-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-015-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-016-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-017-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-018-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-019-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-020-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-021-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-022-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-023-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-024-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-025-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-026-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-027-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-028-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-029-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-030-base.json",
+        "entries": 50
+      },
+      {
+        "file": "recovery-thucydides-en-031-base.json",
+        "entries": 7
+      }
+    ]
+  },
+  "herodotus_missing_en": 9,
+  "historical_greek_files": [
+    {
+      "file": "data/translation-drafts/HES-02-aau-ae-bilingual.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/HES-03-aau-ae-residual-notes.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/HES-04-aau-ae-witnesses-01.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/HES-05-aau-ae-witnesses-02.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P187-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 58,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P188-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 59,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P189-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 84,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P190-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 86,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P191-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 85,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P192-thucydides-book-III.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 98,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P193-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 84,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P194-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 78,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P195-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 85,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P196-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 90,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P197-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 91,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P198-thucydides-book-IV.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 103,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P199-thucydides-book-V.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 128,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P200-thucydides-book-V.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 58,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P201-thucydides-book-V.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 73,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P202-thucydides-book-V.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 78,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P203-thucydides-book-V.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 54,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P204-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 56,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P205-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 97,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P206-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 73,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P207-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 59,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P208-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 61,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P209-thucydides-book-VI.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 45,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P210-thucydides-book-VII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 80,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P211-thucydides-book-VII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 88,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P212-thucydides-book-VII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 62,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P213-thucydides-book-VII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 61,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P214-thucydides-book-VII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 72,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P215-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 70,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P216-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 61,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P217-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 73,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P218-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 63,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P219-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 50,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P220-thucydides-book-VIII.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 81,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P242-thucydides-book-IV-abridged-supplement.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 6,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P263-thucydides-8.108.4.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/P264-thucydides-book-VII-restorations.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 10,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-007-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 38,
+      "unresolved": [
+        {
+          "work_id": "brw-ab",
+          "ref": "5",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-007-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 28,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-008-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 34,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-008-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 23,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-009-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 26,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-009-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 28,
+      "unresolved": [
+        {
+          "work_id": "kqy-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-010-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 37,
+      "unresolved": [
+        {
+          "work_id": "ccg-ae",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-010-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 41,
+      "unresolved": [
+        {
+          "work_id": "epq-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "epq-ab",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "mmg-at",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-011-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 56,
+      "unresolved": [
+        {
+          "work_id": "ehy-ac",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-011-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 31,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-012-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 58,
+      "unresolved": [
+        {
+          "work_id": "kfk-ab",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "kfk-ab",
+          "ref": "6",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "kfk-ab",
+          "ref": "7",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "ree-ab",
+          "ref": "7",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-012-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 25,
+      "unresolved": [
+        {
+          "work_id": "siy-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-013-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 54,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-013-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 10,
+      "unresolved": [
+        {
+          "work_id": "rrg-ao",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qhc-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-br",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-014-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 20,
+      "unresolved": [
+        {
+          "work_id": "apu-aa",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "apu-aa",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "apu-aa",
+          "ref": "3",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "apu-aa",
+          "ref": "5",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-014-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 46,
+      "unresolved": [
+        {
+          "work_id": "lgi-ax",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "lgi-ax",
+          "ref": "4",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "lgi-ax",
+          "ref": "5",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-015-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 22,
+      "unresolved": [
+        {
+          "work_id": "qhw-ac",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-015-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 35,
+      "unresolved": [
+        {
+          "work_id": "qsg-bp",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qsg-bp",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qsg-bp",
+          "ref": "4",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qsg-bp",
+          "ref": "5",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qsg-bp",
+          "ref": "6",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "qsg-bp",
+          "ref": "7",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-016-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 53,
+      "unresolved": [
+        {
+          "work_id": "dam-ab",
+          "ref": "6",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-017-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 15,
+      "unresolved": [
+        {
+          "work_id": "nhu-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-018-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 112,
+      "unresolved": [
+        {
+          "work_id": "hps-as",
+          "ref": "11",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-018-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 35,
+      "unresolved": [
+        {
+          "work_id": "kjq-ar",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-019-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 94,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-019-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 26,
+      "unresolved": [
+        {
+          "work_id": "skw-ak",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-020-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 12,
+      "unresolved": [
+        {
+          "work_id": "tyc-bh",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-bh",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-bs",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-ap",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-ch",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-020-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 98,
+      "unresolved": [
+        {
+          "work_id": "dam-aa",
+          "ref": "8",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "eym-ae",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "eym-ae",
+          "ref": "4",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "eym-ae",
+          "ref": "6",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "eym-ae",
+          "ref": "9",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "eym-ae",
+          "ref": "11",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-020-C-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 34,
+      "unresolved": [
+        {
+          "work_id": "rrg-az",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-bx",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "vmw-ar",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "vmw-ar",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "vmw-ar",
+          "ref": "4",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "vmw-ar",
+          "ref": "5",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "vmw-ar",
+          "ref": "12",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-020-D-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 102,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-020-E-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 82,
+      "unresolved": [
+        {
+          "work_id": "fgo-aa",
+          "ref": "10",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-022-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-023-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 84,
+      "unresolved": [
+        {
+          "work_id": "hps-ai",
+          "ref": "21",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-023-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 28,
+      "unresolved": [
+        {
+          "work_id": "gcw-ac",
+          "ref": "10",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-024-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 73,
+      "unresolved": [
+        {
+          "work_id": "hps-ay",
+          "ref": "16",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "hps-ay",
+          "ref": "19",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-024-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 31,
+      "unresolved": [
+        {
+          "work_id": "kfu-af",
+          "ref": "3",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "kfu-af",
+          "ref": "7",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-025-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 30,
+      "unresolved": [
+        {
+          "work_id": "fri-aa",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-025-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 48,
+      "unresolved": [
+        {
+          "work_id": "pnc-aa",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-026-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 22,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-026-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 57,
+      "unresolved": [
+        {
+          "work_id": "vmw-ab",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-026-C-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 56,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-027-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 118,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-027-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 88,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-028-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 166,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-029-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 43,
+      "unresolved": [
+        {
+          "work_id": "rrg-bv",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-030-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 3,
+      "unresolved": [
+        {
+          "work_id": "rrg-bt",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-az",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-az",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-az",
+          "ref": "3",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-be",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-be",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-cj",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-cj",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-cj",
+          "ref": "3",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-av",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-av",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-av",
+          "ref": "3",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-ch",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "rrg-ch",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-bl",
+          "ref": "1",
+          "reason": "source_hash_matches_missing"
+        },
+        {
+          "work_id": "tyc-bl",
+          "ref": "2",
+          "reason": "source_hash_matches_missing"
+        }
+      ]
+    },
+    {
+      "file": "data/translation-drafts/SHORT-030-B-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 121,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-031-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 92,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-032-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 92,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-032-C-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-drafts/SHORT-033-A-short-works-el.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 97,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-028-review.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-029-A-review.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 43,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-029-review.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 158,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-030-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 44,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-030-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 123,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-031-review-A1.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 77,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-031-review-A2.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 15,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-031-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 177,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-032-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 92,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-032-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 177,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-032-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-032-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 91,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 94,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 161,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 71,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 68,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 111,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-F.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 81,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-G.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 85,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-H.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 74,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-I.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 52,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-J.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 44,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-K.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 52,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-L.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 33,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-M.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 44,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-N.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 15,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-033-review-O.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 97,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-034-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 31,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-034-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-034-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 22,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-034-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 121,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-035-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 168,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-035-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 140,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-036-phrixus-gap-disposition.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-036-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 83,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-036-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 96,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-036-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 25,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-036-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 14,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-037-residual-disposition.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-037-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 27,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-037-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 34,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-037-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 23,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-residual-disposition.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 36,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 61,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 31,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 46,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-038-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-039-residual-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-039-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 13,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-039-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 6,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-040-residual-review.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-040-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 16,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-040-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 23,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-040-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 16,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-040-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 3,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-residual-resolution.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 9,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 20,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-041-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 30,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-residual-resolution.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 27,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 25,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 38,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 24,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-F.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 17,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-042-review-G.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 3,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-043-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 23,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-044-residual-resolution.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-044-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 23,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-residual-resolution.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 17,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 13,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 10,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 28,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-F.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 21,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-045-review-G.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 17,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-046-residual-resolution.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 0,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-046-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 19,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-046-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-046-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-046-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 18,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-047-recovery-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 16,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-047-recovery-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 20,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-047-recovery-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 17,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-047-recovery-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 25,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-047-recovery-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 11,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 5,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-D.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-E.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 8,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-F.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 7,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-G.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 7,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-H.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 9,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-I.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 4,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-J.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 9,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-K.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 10,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-L.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 7,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-M.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 10,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-N.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 5,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-O.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 5,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-P.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 3,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-048-review-Q.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 1,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-049-review-A.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 5,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-049-review-B.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 2,
+      "unresolved": []
+    },
+    {
+      "file": "data/translation-reviews/SHORT-049-review-C.json",
+      "kind": "section_draft_or_review",
+      "covered_records": 6,
+      "unresolved": []
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-002-book-I-chapters-001-030-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 31
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-003-book-I-chapters-031-060-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 30
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-004-book-I-chapters-061-090-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 30
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-005-book-I-chapters-091-120-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 30
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-006-B-book-I-chapters-151-164-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 14
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-006-book-I-chapters-121-150-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 30
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-007-A-book-I-chapters-165-190-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 26
+    },
+    {
+      "file": "data/herodotus-edition-drafts/HER-007-B-book-I-chapters-191-216-el.json",
+      "kind": "chapter_level_requires_alignment",
+      "entries": 26
+    }
+  ],
+  "scope": "Canonical coverage and exact source bindings only; no independent editorial or runtime certification."
+}
