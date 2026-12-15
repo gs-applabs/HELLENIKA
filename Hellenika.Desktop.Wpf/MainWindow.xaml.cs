@@ -499,13 +499,19 @@ public partial class MainWindow : Window
         tools.Children.Add(note);
         var chooser=new ComboBox{ItemsSource=new[]{"Κίτρινο","Πράσινο","Γαλάζιο","Μωβ"},SelectedIndex=0,Width=130,Margin=new Thickness(3)};
         var save=new Button{Content="Αποθήκευση επιλογής",IsEnabled=_selectionReader!=null&&!string.IsNullOrWhiteSpace(_selectionQuote)};
-        var remove=new Button{Content="Διαγραφή επιλεγμένης επισήμανσης"};
+        var remove=new Button{IsEnabled=false};
+        App15IconMotion.SetButtonCaption(remove,"Διαγραφή επιλεγμένης επισήμανσης","Delete","M5,7 H19 M9,7 V4 H15 V7 M7,7 L8,21 H16 L17,7","AccentBrush");
+        System.Windows.Automation.AutomationProperties.SetName(chooser,"Χρώμα επισήμανσης");
         var bar=new WrapPanel();bar.Children.Add(chooser);bar.Children.Add(save);bar.Children.Add(remove);tools.Children.Add(bar);
         var list=new ListBox{MaxHeight=150,DisplayMemberPath="Caption",Margin=new Thickness(0,8,0,8)};
         tools.Children.Add(list);
+        System.Windows.Automation.AutomationProperties.SetName(list,"Αποθηκευμένες επισημάνσεις");
+        list.SelectionChanged+=(_,_)=>remove.IsEnabled=list.SelectedItem is ReadingHighlight;
         var languageBox=new ComboBox{ItemsSource=new[]{"Αρχαία","Νέα ελληνικά","English"},SelectedIndex=0,Width=180,HorizontalAlignment=HorizontalAlignment.Left,Margin=new Thickness(3)};
         if(_selectionReader!=null)languageBox.SelectedIndex=Array.IndexOf(languages,ReaderLanguage(_selectionReader));
         tools.Children.Add(languageBox);
+        System.Windows.Automation.AutomationProperties.SetName(languageBox,"Γλώσσα προεπισκόπησης επισήμανσης");
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(note,System.Windows.Automation.AutomationLiveSetting.Polite);
         var document=new FlowDocumentScrollViewer{VerticalScrollBarVisibility=ScrollBarVisibility.Auto,IsToolBarVisible=false};
         layout.Children.Add(document);
         var dialog=ReferenceWindow("Χρωματικές επισημάνσεις",layout,820,650);
@@ -522,12 +528,12 @@ public partial class MainWindow : Window
                 if(mark.Start<cursor)continue; // overlapping marks remain in list; first visible range wins
                 if(mark.Start>cursor)para.Inlines.Add(new Run(content.Substring(cursor,mark.Start-cursor)));
                 var brush=new SolidColorBrush((Color)ColorConverter.ConvertFromString(colors.Contains(mark.Color)?mark.Color:colors[0]));
-                para.Inlines.Add(new Run(mark.Quote){Background=brush,Foreground=Brushes.Black});
+                para.Inlines.Add(new Run(mark.Quote){Background=SystemParameters.HighContrast?SystemColors.HighlightBrush:brush,Foreground=SystemParameters.HighContrast?SystemColors.HighlightTextBrush:Brushes.Black});
                 cursor=mark.Start+mark.Length;
             }
             if(cursor<content.Length)para.Inlines.Add(new Run(content[cursor..]));
             document.Document=new FlowDocument(para){PagePadding=new Thickness(12),Foreground=(Brush)FindResource("ForegroundBrush")};
-            list.ItemsSource=all;
+            list.ItemsSource=all;remove.IsEnabled=list.SelectedItem is ReadingHighlight;
             note.Text=all.Any(h=>h.Language==language&&!AnnotationText.Valid(h,content))?
                 "Ορισμένες επισημάνσεις αφορούν παλαιότερη έκδοση κειμένου. Διατηρούνται στη λίστα χωρίς λανθασμένη χρωματική εφαρμογή.":
                 "Οι επισημάνσεις αποθηκεύονται τοπικά και εμφανίζονται στο παρακάτω κείμενο.";
@@ -751,10 +757,13 @@ public partial class MainWindow : Window
         var name=new TextBox{MaxLength=80,Margin=new Thickness(0,8,0,4),ToolTip="Όνομα νέας συλλογής, αντιγράφου ή μετονομασίας"};
         var list=new ListBox{ItemsSource=_viewModel.CollectionNames,MinHeight=100,Background=(Brush)FindResource("PanelBrush")};
         var feedback=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
+        System.Windows.Automation.AutomationProperties.SetName(name,"Όνομα συλλογής");
+        System.Windows.Automation.AutomationProperties.SetName(list,"Προσωπικές συλλογές");
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(feedback,System.Windows.Automation.AutomationLiveSetting.Polite);
         var buttons=new WrapPanel();
         Button ActionButton(string caption,Action action)
         {
-            var button=new Button{Content=caption};button.Click+=(_,_)=>action();buttons.Children.Add(button);return button;
+            var button=new Button();App15IconMotion.SetButtonCaption(button,caption,"Collection","M4,5 H8 V20 H4 Z M10,5 H14 V20 H10 Z M16,5 L20,4 L23,19 L19,20 Z","AccentBrush");button.Click+=(_,_)=>action();buttons.Children.Add(button);return button;
         }
         string? Selected()=>list.SelectedItem as string;
         void Reload(string? selected){list.ItemsSource=_viewModel.CollectionNames;list.SelectedItem=selected;}
