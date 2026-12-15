@@ -7,22 +7,428 @@
       "bundle": "eulogikon-jsi-aa",
       "author_id": "jsi",
       "paragraphs": [
-        "Στα σωζόμενα αποσπάσματα του Φοινικίδη ο διάλογος περνά από τις συμφιλιώσεις και τις φωνές στις γεύσεις που δοκιμάζει ένας ταξιδιώτης μόλις αποβιβαστεί. Μύρτα, μέλι και ξερά σύκα δίνουν αφορμή για πειράγματα ανάμεσα στους συνομιλητές.",
-        "Ο Χαίριππος, που τρώει ό,τι του προσφέρουν, γίνεται στόχος της υπερβολής. Οι εναλλαγές των ομιλητών και τα λογοπαίγνια διατηρούν κάτι από τον ρυθμό της σκηνής στα σημεία όπου σώζεται ο διάλογος."
+        "Ο Φοινικίδης περιγράφει τις γεύσεις ενός ταξιδιώτη, τα εγκώμια των εδεσμάτων και την υπερβολική όρεξη του Χαίριππου. Τα γαστρονομικά πειράγματα συνδυάζονται με διαλογικές αντιθέσεις και ειρωνικές προσφωνήσεις.",
+        "Σε χωριστό εκτενές απόσπασμα μια εταίρα αφηγείται τις απογοητεύσεις της από έναν στρατιωτικό, έναν γιατρό και έναν φιλόσοφο. Το λογοπαίγνιο του δώρου και του δωρεάν και η φιλοσοφική αντιστροφή αγαθού και κακού αποτελούν κεντρικές κωμικές τεχνικές."
       ],
       "basis": "data/library-audit/P369/c54f1fdd2871/short-next-jsi-aa-source.json",
-      "status": "EDITORIAL_DRAFT_REVIEW_PENDING"
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "heading": "ΦΟΙΝΙΚΙΔΗΣ Ο ΚΩΜΩΔΙΟΠΟΙΟΣ",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "b7b4c36c1a6c965b0ff3873574933a81144247fde4524ba32b5e0db1205b9be1",
+          "el": "Διατηρείται η ένδειξη ομιλητή της πηγής.",
+          "en": "The source speaker marker is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "616133a1a6478c7c8a0f0b7fde2258d9b2e314c34236214f7b764cb50a215eb1",
+          "el": "Το ὥστε εισάγει συμπερασματική συνέχεια.",
+          "en": "ὥστε introduces a consecutive clause.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5ef5f36b48c640501f09862413f75da5cd0dbf4bfa8487554f4f17044c9a7d02",
+          "el": "Το διαλύσεις δηλώνει διευθέτηση διαφορών.",
+          "en": "διαλύσεις denotes settlements of disputes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "d7f0da35a326838d7350738997af27e72dc84a078770018ac5efe0ee5dbb94d2",
+          "el": "Ο παρακείμενος κεκραγέναι δηλώνει προηγούμενη κραυγή· η σύνταξη μένει δυσχερής.",
+          "en": "Perfect κεκραγέναι denotes previous shouting; the syntax remains difficult.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "5",
+          "label": "book 2.1",
+          "source_grc_sha256": "396b5b6b2aec3cfb46b64853482d1306534c95c0b8cd577be6764d9ba41cfec2",
+          "el": "Το ἐγκώμια εισάγει κατάλογο εδεσμάτων.",
+          "en": "ἐγκώμια introduces a list of delicacies.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6",
+          "label": "book 2.2",
+          "source_grc_sha256": "de662d450f363b7ebbb61dbae4157509765eb1ad2c6ebe2e77f49e941325a9aa",
+          "el": "Τα προπύλαια μπορεί να δηλώνουν ειδικό έδεσμα· ο όρος μένει αμετάφραστος.",
+          "en": "προπύλαια may denote a particular delicacy; the term is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7",
+          "label": "book 2.3",
+          "source_grc_sha256": "de028eeef24a22d2b16dfddbff7d436eaa9d2f2821dea63ac3e5f02c554ba878",
+          "el": "Η ερωταπόκριση διατηρείται όπως παραδίδεται.",
+          "en": "The exchange is kept as transmitted.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "8",
+          "label": "book 2.4",
+          "source_grc_sha256": "e9f56276be890877fb749b7f7b2860cf19d625510c15696c6795dea3ac1db800",
+          "el": "Ο ἀτταγήν είναι είδος πτηνού, πιθανώς φραγκολίνος· η ταύτιση είναι συμβατική.",
+          "en": "ἀτταγήν is a game bird, conventionally a francolin.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9",
+          "label": "book 2.5",
+          "source_grc_sha256": "50a86c472cc242483f48108611a02b395d680ad24f9fd9c60adc1ee18a60e875",
+          "el": "Το συμβαλεῖν εδώ δηλώνει σύγκριση.",
+          "en": "συμβαλεῖν here means compare.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "10",
+          "label": "book 3.1",
+          "source_grc_sha256": "6c023295bc5c88047bfd8e96d6312fdb35b42050bc0531941caf4961b52464d4",
+          "el": "Το τρίτον εισάγει απαρίθμηση χωρίς πλήρη συμφραζόμενα.",
+          "en": "τρίτον introduces an enumeration whose full context is missing.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "11",
+          "label": "book 3.2",
+          "source_grc_sha256": "3b3e23d9ec600b7ea40e85c36a6a5de7bb5f88f3b0a8738a675995dd53844c27",
+          "el": "Το άρθρο προετοιμάζει το κύριο όνομα.",
+          "en": "The article prepares the personal name.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "12",
+          "label": "book 3.3",
+          "source_grc_sha256": "cb39899a09846098e66d6b7a97fce07814d1f525fb4d743b1564253f5093dbbb",
+          "el": "Ο υπερθετικός διατηρεί την πιθανή ειρωνεία.",
+          "en": "The superlative retains possible irony.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "13",
+          "label": "book 3.4",
+          "source_grc_sha256": "930ad7bc9bcd77d506945a69437b84b8cc0e5e65d061e0fa928c8ddb5c7a8594",
+          "el": "Η υπερβολή διατηρείται ως κωμικός χαρακτηρισμός.",
+          "en": "The hyperbole is retained as comic characterization.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "14",
+          "label": "book 3.5",
+          "source_grc_sha256": "22cd580f3d0ce0d702c7d99a5f3bf4f477e2f2c34a0721487d997de25237aae4",
+          "el": "Το ταμιεῖον δηλώνει αποθήκη, μεταφορά της χωρητικότητας.",
+          "en": "ταμιεῖον means storeroom, a metaphor for capacity.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "15",
+          "label": "book 4.1",
+          "source_grc_sha256": "ecaa1639f4037ee0f78f74cfa67ed2a27ee9ebae10453bc4ad636bfa1d4944d4",
+          "el": "Το ἑταιρεῖν δηλώνει το επάγγελμα της εταίρας· η προσφώνηση διατηρείται.",
+          "en": "ἑταιρεῖν denotes the courtesan's occupation; the address is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "16",
+          "label": "book 4.2",
+          "source_grc_sha256": "12829253fa6e236b259f9cad676287a5bcc520b924a4cc84623ea717193a7220",
+          "el": "Το καταλῦσαι δηλώνει διακοπή της δραστηριότητας.",
+          "en": "καταλῦσαι denotes giving up the occupation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "17",
+          "label": "book 4.3",
+          "source_grc_sha256": "653e04aab4a390aa18312af6c371eed5fe25df6540c97be85bc39f14a80b0800",
+          "el": "Το λαμβάνειν εξαρτάται από το ἔφη· δεν απαιτεί μέλλοντα.",
+          "en": "λαμβάνειν depends on ἔφη; a future is not required.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "18",
+          "label": "book 4.4",
+          "source_grc_sha256": "b8921c37e4473507ff583ba484d5270982f83d08423270370314dab3a6ec94de",
+          "el": "Δωρεάν επαναλαμβάνεται με τις σημασίες δώρο και δωρεάν· το λογοπαίγνιο διατηρείται.",
+          "en": "δωρεάν is repeated with the senses gift and free of charge; the pun is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "19",
+          "label": "book 4.5",
+          "source_grc_sha256": "3bbed981b1766abf97df4a4028dbba1f5a6eea25f9f4b1a1c35b910924a94095",
+          "el": "Η εναλλαγή αορίστου και ιστορικού ενεστώτα διατηρείται.",
+          "en": "The shift from aorist to historic present is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "20",
+          "label": "book 4.6",
+          "source_grc_sha256": "110c4601f4959f9a7b9bba45234d5772ff5b71f6c095749db3d76a61e2efa6cb",
+          "el": "Το ἰατρόν προσδιορίζει τον νέο εραστή.",
+          "en": "ἰατρόν identifies the new lover.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "21",
+          "label": "book 4.7",
+          "source_grc_sha256": "402af607b66efe4443a1ba56eee205bf1d22f5926dd31b3990d8443b438582aa",
+          "el": "Το πολλούς συνδέεται με το τινας της συνέχειας.",
+          "en": "πολλούς combines with the following τινας.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "22",
+          "label": "book 4.8",
+          "source_grc_sha256": "620872369d6090d9e68542b872f4183e7afafc1bbf9a3d56c5f51ebece2dc8b5",
+          "el": "Το δήμιος λειτουργεί ως σατιρικός χαρακτηρισμός, όχι κυριολεκτική ιατρική αξιολόγηση.",
+          "en": "δήμιος is a satirical epithet rather than literal medical assessment.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "23",
+          "label": "book 4.1",
+          "source_grc_sha256": "20d88e27a4f0a489d9e6564ec30a4bb887f77ded0c934edf48ee8f47e17b4fd3",
+          "el": "Το συνέζευξε χρησιμοποιεί μεταφορά ζεύξης.",
+          "en": "συνέζευξε uses a metaphor of yoking.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "24",
+          "label": "book 4.2",
+          "source_grc_sha256": "6187f2e198e81a0e5b12fa2e924f2471e1a133447110b6dfd62a47748c95f8e5",
+          "el": "Ο τρίβων είναι λιτός ή φθαρμένος μανδύας· το λόγον διατηρείται ως στοιχείο σάτιρας.",
+          "en": "τρίβων is a plain or worn cloak; λόγον remains a satirical element.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "25",
+          "label": "book 4.3",
+          "source_grc_sha256": "ab5a03d62d24f0f9691d67bbf6de3dd73df44bd8aa88445588b2573d7e644082",
+          "el": "Η αντίθεση αγαθού και κακού οργανώνει την κωμική ανατροπή του φιλοσοφικού επιχειρήματος.",
+          "en": "The good/evil contrast structures the comic reversal of the philosophical argument.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "jsi-ab": {
       "title": "Ἀποσπάσματα περὶ Εὐωχίας",
       "bundle": "eulogikon-jsi-ab",
       "author_id": "jsi",
       "paragraphs": [
-        "Ο Φοινικίδης βάζει τους συνομιλητές του να απαριθμήσουν όσα γεύτηκαν ύστερα από ένα θαλασσινό ταξίδι. Στα εγκώμια των εδεσμάτων παρεμβάλλονται ερωτήσεις και απαντήσεις που αλλάζουν διαρκώς τον τόνο της συζήτησης.",
-        "Το γλέντι προσφέρει στον ποιητή την ευκαιρία να σατιρίσει την απληστία του Χαίριππου. Η εγγραφή διασώζει παράλληλη μορφή του κωμικού διαλόγου που περιλαμβάνεται και στα Ἀποσπάσματα Ἑταιρῶν Κωμικῶν."
+        "Στην παράλληλη καταχώριση του Φοινικίδη οι συνομιλητές αναφέρονται στα εδέσματα που γεύτηκαν μετά το ταξίδι και σατιρίζουν τον αχόρταγο Χαίριππο. Οι διαφοροποιήσεις των ενδείξεων ομιλητών και των συμπληρώσεων διατηρούνται.",
+        "Η διήγηση της εταίρας για τους τρεις εραστές — στρατιωτικό, γιατρό και φιλόσοφο — διευρύνει την κωμική κριτική από την κατανάλωση στην οικονομική συμπεριφορά. Η αντίθεση ανάμεσα στα λόγια και τις υλικές πράξεις οργανώνει τη σάτιρα."
       ],
       "basis": "data/library-audit/P369/c54f1fdd2871/short-next-jsi-ab-source.json",
-      "status": "EDITORIAL_DRAFT_REVIEW_PENDING"
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "heading": "ΦΟΙΝΙΚΙΔΗΣ Ο ΚΩΜΩΔΙΟΠΟΙΟΣ",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "a8d81cb9af16bc373c268f2c863e9dc85274a93d9cfbb7a2fa16ac19c2c52062",
+          "el": "Διατηρείται η ένδειξη ομιλητή της πηγής.",
+          "en": "The source speaker marker is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "616133a1a6478c7c8a0f0b7fde2258d9b2e314c34236214f7b764cb50a215eb1",
+          "el": "Το ὥστε εισάγει συμπερασματική συνέχεια.",
+          "en": "ὥστε introduces a consecutive clause.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "5ef5f36b48c640501f09862413f75da5cd0dbf4bfa8487554f4f17044c9a7d02",
+          "el": "Το διαλύσεις δηλώνει διευθέτηση διαφορών.",
+          "en": "διαλύσεις denotes settlements of disputes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "0e5a358fdc3c01a9f6df60441c14b3288a0421454bc319bada7730e48799c8fc",
+          "el": "Το πᾶσιν βρίσκεται σε αγκύλες· δεν αποσιωπάται η εκδοτική επιφύλαξη.",
+          "en": "πᾶσιν is bracketed; the editorial qualification is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "5",
+          "label": "book 1.1",
+          "source_grc_sha256": "a3f4a90d8e1d9ad2f1f8efb9e1ebe8d513f141869d36ef0eb7a9d7735ffb48ad",
+          "el": "Η καταχώριση δεν φέρει αρχική ένδειξη Β.",
+          "en": "This record has no initial B marker.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6",
+          "label": "book 1.2",
+          "source_grc_sha256": "7d0a860a4baa841222fa712e681f23a3b9372ecbd15adc7cd69f1f81fbc65576",
+          "el": "Η δεύτερη καταχώριση συνεχίζει χωρίς χωριστή ερώτηση του Β.",
+          "en": "The second record continues without B's separate question.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7",
+          "label": "book 1.3",
+          "source_grc_sha256": "2cfe35cade60ccac1d492a54545fef1f1b33a7d3e2934bdd2f2610b9daa9655a",
+          "el": "Η απουσία των δεικτών ομιλητών διατηρείται.",
+          "en": "The absence of speaker markers is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "8",
+          "label": "book 1.4",
+          "source_grc_sha256": "e9f56276be890877fb749b7f7b2860cf19d625510c15696c6795dea3ac1db800",
+          "el": "Ο ἀτταγήν είναι είδος πτηνού, πιθανώς φραγκολίνος· η ταύτιση είναι συμβατική.",
+          "en": "ἀτταγήν is a game bird, conventionally a francolin.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9",
+          "label": "book 1.5",
+          "source_grc_sha256": "50a86c472cc242483f48108611a02b395d680ad24f9fd9c60adc1ee18a60e875",
+          "el": "Το συμβαλεῖν εδώ δηλώνει σύγκριση.",
+          "en": "συμβαλεῖν here means compare.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "10",
+          "label": "book 1.1",
+          "source_grc_sha256": "ea4d0a5a9ac9f2d75f5a39c314979db3705af633e3932b8e3425b4a72d0daa42",
+          "el": "Το τρίτον εισάγει απαρίθμηση χωρίς πλήρη συμφραζόμενα.",
+          "en": "τρίτον introduces an enumeration whose full context is missing.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "11",
+          "label": "book 1.2",
+          "source_grc_sha256": "3b3e23d9ec600b7ea40e85c36a6a5de7bb5f88f3b0a8738a675995dd53844c27",
+          "el": "Το άρθρο προετοιμάζει το κύριο όνομα.",
+          "en": "The article prepares the personal name.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "12",
+          "label": "book 1.3",
+          "source_grc_sha256": "cb39899a09846098e66d6b7a97fce07814d1f525fb4d743b1564253f5093dbbb",
+          "el": "Ο υπερθετικός διατηρεί την πιθανή ειρωνεία.",
+          "en": "The superlative retains possible irony.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "13",
+          "label": "book 1.4",
+          "source_grc_sha256": "930ad7bc9bcd77d506945a69437b84b8cc0e5e65d061e0fa928c8ddb5c7a8594",
+          "el": "Η υπερβολή διατηρείται ως κωμικός χαρακτηρισμός.",
+          "en": "The hyperbole is retained as comic characterization.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "14",
+          "label": "book 1.5",
+          "source_grc_sha256": "22cd580f3d0ce0d702c7d99a5f3bf4f477e2f2c34a0721487d997de25237aae4",
+          "el": "Το ταμιεῖον δηλώνει αποθήκη, μεταφορά της χωρητικότητας.",
+          "en": "ταμιεῖον means storeroom, a metaphor for capacity.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "15",
+          "label": "book 1.1",
+          "source_grc_sha256": "f942f3dcf2c520823e893463cf1f5ee5bd4339cb9b03eba27c76a60634dd970e",
+          "el": "Το ἑταιρεῖν δηλώνει το επάγγελμα της εταίρας· η προσφώνηση διατηρείται.",
+          "en": "ἑταιρεῖν denotes the courtesan's occupation; the address is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "16",
+          "label": "book 1.2",
+          "source_grc_sha256": "4cc77c9505845e5c65b9ab8c0a2b4056c35051f770584b2258516a14d5c98edf",
+          "el": "Το εἶχον είναι παρατατικός, αντί του αορίστου ἔσχον.",
+          "en": "εἶχον is imperfect, unlike the parallel aorist ἔσχον.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "17",
+          "label": "book 1.3",
+          "source_grc_sha256": "fa65c1038431a4b0061c32468ec4ac5c61e7937ac5b570e07a18f2d57c0352e0",
+          "el": "Το λαμβάνειν εξαρτάται από το ἔφη· δεν απαιτεί μέλλοντα.",
+          "en": "λαμβάνειν depends on ἔφη; a future is not required.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "18",
+          "label": "book 1.4",
+          "source_grc_sha256": "37dd97cccd7387bee419ad5d2cf01fb5477df880caa0025b73880f6dba2624fc",
+          "el": "Δωρεάν επαναλαμβάνεται με τις σημασίες δώρο και δωρεάν· το λογοπαίγνιο διατηρείται.",
+          "en": "δωρεάν is repeated with the senses gift and free of charge; the pun is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "19",
+          "label": "book 1.5",
+          "source_grc_sha256": "3bbed981b1766abf97df4a4028dbba1f5a6eea25f9f4b1a1c35b910924a94095",
+          "el": "Η εναλλαγή αορίστου και ιστορικού ενεστώτα διατηρείται.",
+          "en": "The shift from aorist to historic present is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "20",
+          "label": "book 1.6",
+          "source_grc_sha256": "110c4601f4959f9a7b9bba45234d5772ff5b71f6c095749db3d76a61e2efa6cb",
+          "el": "Το ἰατρόν προσδιορίζει τον νέο εραστή.",
+          "en": "ἰατρόν identifies the new lover.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "21",
+          "label": "book 1.7",
+          "source_grc_sha256": "402af607b66efe4443a1ba56eee205bf1d22f5926dd31b3990d8443b438582aa",
+          "el": "Το πολλούς συνδέεται με το τινας της συνέχειας.",
+          "en": "πολλούς combines with the following τινας.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "22",
+          "label": "book 1.8",
+          "source_grc_sha256": "620872369d6090d9e68542b872f4183e7afafc1bbf9a3d56c5f51ebece2dc8b5",
+          "el": "Το δήμιος λειτουργεί ως σατιρικός χαρακτηρισμός, όχι κυριολεκτική ιατρική αξιολόγηση.",
+          "en": "δήμιος is a satirical epithet rather than literal medical assessment.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "23",
+          "label": "book 1.1",
+          "source_grc_sha256": "20d88e27a4f0a489d9e6564ec30a4bb887f77ded0c934edf48ee8f47e17b4fd3",
+          "el": "Το συνέζευξε χρησιμοποιεί μεταφορά ζεύξης.",
+          "en": "συνέζευξε uses a metaphor of yoking.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "24",
+          "label": "book 1.2",
+          "source_grc_sha256": "6187f2e198e81a0e5b12fa2e924f2471e1a133447110b6dfd62a47748c95f8e5",
+          "el": "Ο τρίβων είναι λιτός ή φθαρμένος μανδύας· το λόγον διατηρείται ως στοιχείο σάτιρας.",
+          "en": "τρίβων is a plain or worn cloak; λόγον remains a satirical element.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "25",
+          "label": "book 1.3",
+          "source_grc_sha256": "7fca715eef36639cf6244fd6e175f37120df442f4a84f2f67b113ced31eb2528",
+          "el": "Το αἰτοίμην είναι μέση ευκτική, αντί του αἰτοίην· η σημασιολογική απόδοση παραμένει.",
+          "en": "αἰτοίμην is middle optative, unlike αἰτοίην; the sense is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "iti-aa": {
       "title": "Ἀποσπάσματα περὶ Ὀψοποιίας",
@@ -84,11 +490,174 @@
       "bundle": "eulogikon-bmc-aa",
       "author_id": "bmc",
       "paragraphs": [
-        "Στο εκτενέστερο από τα σωζόμενα αποσπάσματα του Πρατίνα, ο χορός διεκδικεί το τραγούδι του Διονύσου και διαμαρτύρεται για τον θόρυβο γύρω από τον βωμό. Επικαλείται τις Ναϊάδες και την Πιερίδα μούσα για να περιγράψει τη δύναμη του άσματός του.",
-        "Ο χορός ζητά από τον αυλό να συνοδεύει το μέλος και τον κατηγορεί όταν παραβιάζει τον ρυθμό του. Η διαμαρτυρία δίνει μορφή σε μια σκηνική διαμάχη γύρω από τη σχέση της φωνής, του χορού και του οργάνου."
+        "Στον Πρατίνα ο χορός διεκδικεί το τραγούδι του Διονύσου και διαμαρτύρεται για τον θόρυβο γύρω από τον βωμό. Επικαλείται τις Ναϊάδες και την Πιερίδα, παρουσιάζοντας τον αυλό ως υπηρέτη του χορού και του άσματος.",
+        "Η επίπληξη του οργάνου, η εικόνα του λακωνικού τέττιγα και η αντιπαράθεση των μουσικών τρόπων αναδεικνύουν τη σχέση φωνής, χορού και μουσικής. Οι δωρικές γραφές, τα ιδιότυπα σύνθετα και τα χάσματα διατηρούνται με επιφυλάξεις."
       ],
       "basis": "data/library-audit/P298/cd9b816b0acd/short-next-bmc-aa-source.json",
-      "status": "EDITORIAL_DRAFT_REVIEW_PENDING"
+      "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+      "heading": "ΠΡΑΤΙΝΑΣ Ο ΦΛΙΑΣΙΟΣ",
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "source_grc_sha256": "b0efe2959d408a27a2f9acb41138b4d6eab5e737f56619b6b36ab3d76697f0f6",
+          "el": "Το ἁδύφωνος είναι δωρικός τύπος· η μεμονωμένη εικόνα δεν συνδέεται αυθαίρετα με τη συνέχεια.",
+          "en": "ἁδύφωνος is Doric; the isolated image is not arbitrarily linked to what follows.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "book 3.1",
+          "source_grc_sha256": "82f1e518b139aa6aef0dda4b4627ae465127d395b0ebbdfa276c9e08e6e6c379",
+          "el": "Η ένδειξη ΧΟ διατηρείται ως χορική· η σειρά των ερωτήσεων παραμένει.",
+          "en": "The chorus marker and the sequence of questions are retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "book 3.2",
+          "source_grc_sha256": "763b139deefa01a92d08b312364ae2f7166b0b402dafa6fd5ca009c9bfd3931b",
+          "el": "Το Βρόμιος είναι επίθετο του Διονύσου· ο δωρικός τύπος τάν και η επανάληψη διατηρούνται. Το ρήμα κατέστασε συνεχίζεται.",
+          "en": "Bromius is an epithet of Dionysus; the Doric form and repetitions are retained. The construction of κατέστασε continues.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "book 3.3",
+          "source_grc_sha256": "90458fd31d6f95c3318625e43d015937053ec2d19315c721cef196933126e44a",
+          "el": "Το βασίλειαν είναι κατηγορούμενο της ἀοιδᾶς· ο αυλός προσωποποιείται.",
+          "en": "βασίλειαν is predicative of song; the aulos is personified.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "5",
+          "label": "book 3.4",
+          "source_grc_sha256": "784608bb06e7d658647a0871e7c15b0626e731d91772fe7241ea01527eac261a",
+          "el": "Το ὑπηρέτας είναι δωρικός τύπος· αντιπαραβάλλεται η υπηρετική θέση του αυλού με την πρωτοκαθεδρία της φωνής.",
+          "en": "ὑπηρέτας is Doric; the servant role of the instrument contrasts with the primacy of song.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6",
+          "label": "book 3.5",
+          "source_grc_sha256": "d2c116f760e1e9e3b0cc003d1f9ba71834d6e7899f252f61ae2e60dc611657d7",
+          "el": "Το θέλοι είναι ευκτική ευχής ή παραχώρησης.",
+          "en": "θέλοι is an optative of wish or concession.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7",
+          "label": "book 3.6",
+          "source_grc_sha256": "52afaf19b90ef78501ebc125180f7190fb4b59ada8d1968957130c2f5aee88fd",
+          "el": "Το ἔμμεναι είναι ποιητικός τύπος απαρεμφάτου του εἰμί.",
+          "en": "ἔμμεναι is a poetic infinitive of εἰμί.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "8",
+          "label": "book 3.7",
+          "source_grc_sha256": "58cfc3703438eb3b1ea8f8453657cedd591170261f95d00b79bbe3a3b3957446",
+          "el": "Το στρατηλάτας είναι δωρικός τύπος και προσωποποιεί τον αυλό.",
+          "en": "στρατηλάτας is Doric and personifies the instrument.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9",
+          "label": "book 3.1",
+          "source_grc_sha256": "4476ce7c6ee13f0af318eba6a60329238119f4cb4366cfebe4c74430f2f77d3e",
+          "el": "Η προστακτική ανήκει στη δραματική επίπληξη του οργάνου.",
+          "en": "The imperative belongs to the dramatic denunciation of the instrument.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "10",
+          "label": "book 3.2",
+          "source_grc_sha256": "714b8f56625ed4d96a3cc888614623a3cc28a08e04df81c7c7e68795859ca20a",
+          "el": "Το φρυνεός αποδίδεται επιφυλακτικά ως φρύνος· η ζωική εικόνα αφορά τον ήχο.",
+          "en": "φρυνεός is tentatively rendered as toad; the animal image concerns sound.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "11",
+          "label": "book 3.3",
+          "source_grc_sha256": "2f5530f5cd20b7c43cfe5e097b315bf5120fdd4ef7e04bbf022583d34b3dabe6",
+          "el": "Τα κωμικά σύνθετα και η προβληματική γραφή θυπα διατηρούνται· δεν αποκαθίσταται αυθαίρετα το κείμενο.",
+          "en": "The coinages and difficult θυπα are retained without invented emendation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "12",
+          "label": "book 3.4",
+          "source_grc_sha256": "9333862ce2cc66081da0a901464e4fa14182e655a94a57c9fa409502183085b7",
+          "el": "Το τρυπάνῳ αναφέρεται στην κατασκευή του αυλού· η σύνταξη ολοκληρώνεται ακολούθως.",
+          "en": "τρυπάνῳ refers to manufacture of the aulos; the syntax continues.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "13",
+          "label": "book 3.5",
+          "source_grc_sha256": "598d776a7a71027b2327fe2fc0ce01d4dd53a9c87f11b0cc3474835b0e5f4f47",
+          "el": "Το ἢν ἰδού είναι δεικτική προτροπή· η πράξη περιγράφεται ακολούθως.",
+          "en": "ἢν ἰδού is a deictic invitation; the gesture follows.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "14",
+          "label": "book 3.6",
+          "source_grc_sha256": "ed07685566f502844e8f2445ff780964b3d07bc6e2f41c17acb842fa44d2b7a2",
+          "el": "Το σύνθετο θριαμβοδιθύραμβε διατηρείται· η πρώτη προστακτική βρίσκεται σε εκδοτικές αγκύλες.",
+          "en": "The compound θριαμβοδιθύραμβε is retained; the first imperative is an editorial supplement.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "15",
+          "label": "book 3.7",
+          "source_grc_sha256": "96d145088b10ebcf3fc114c5f2ea778fd899a0b901bcfca1ead62f534c3e1c03",
+          "el": "Το χορεία δηλώνει χορική πράξη και όχι απλώς τραγούδι.",
+          "en": "χορεία denotes choral dance, not merely song.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "16",
+          "label": "book 4.1",
+          "source_grc_sha256": "0e4624bcd0245a12145ac061d70d0ffe651ea669a5724fa3a22db601ffd48b2f",
+          "el": "Το τέττιξ είναι τζίτζικας· η λακωνική αναφορά διατηρείται χωρίς εικασία για την ταυτότητα του ομιλητή.",
+          "en": "τέττιξ is a cicada; the Laconian reference is retained without guessing the speaker.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "17",
+          "label": "book 4.2",
+          "source_grc_sha256": "3b00791e6fc6d1c264ab8ebad89d8f2707a77a2b50a4a809f7362f7f4df40670",
+          "el": "Το χορόν συνδέεται με το προηγούμενο ἐς.",
+          "en": "χορόν depends on the preceding ἐς.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "18",
+          "label": "book 5",
+          "source_grc_sha256": "098325fa8c4f00efa1f5cc7ceca178e54dbd80399ea2ddb2e8997e1c5eeb7663",
+          "el": "Τα ἀρῶν και ματεύων δηλώνουν αντιτιθέμενες γεωργικές εικόνες.",
+          "en": "ἀρῶν and ματεύων express contrasting agricultural images.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "19",
+          "label": "book 6.1",
+          "source_grc_sha256": "abf6b49de5323fe3af4c8ac5f730c1a4e042762fed322077a0aacb35e3735902",
+          "el": "Οι μουσικοί προσδιορισμοί διατηρούνται ως τεχνικές μεταφορές· το {Ἰαστί} και το χάσμα δεν αποκρύπτονται.",
+          "en": "Musical qualifiers remain technical metaphors; {Ἰαστί} and the gap remain visible.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "20",
+          "label": "book 6.2",
+          "source_grc_sha256": "e65182be630ecfebd30b2e0e4c30e78e440232a4bf6a49e7616d9b5d9b5d2746",
+          "el": "Το σύνθετο ἀοιδολαβράκταις αποδίδεται επιφυλακτικά· η αιολική αρμονία είναι το υποκείμενο του πρέπει.",
+          "en": "ἀοιδολαβράκταις is rendered tentatively; Aeolian harmony is the subject of πρέπει.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     }
   }
 }

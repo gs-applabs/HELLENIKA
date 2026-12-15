@@ -20,3 +20,5 @@
 ## Διόρθωση BIL06 — πριν από BIL07
 - Audit 49458286101 failure: English overlay invalid draft, 2 Latin records used `lat` instead of schema `la`. Corrected both candidate and review, updated exact Git blob in index; no change to translation text or counts.
 - Windows 49458286152 failure: EveryWorkflowActionIsPinnedToACommit (48/49 tests passed); pin upload/download artifact actions to existing verified commit and resolved v4 commit respectively. No change to artwork or certification rules. Fresh CI required.
+
+Συνέχεια MASTER ROADMAP: [BIL07](EDITORIAL-ROADMAP-BIL07-EL.md).
