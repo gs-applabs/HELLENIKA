@@ -1,0 +1,68 @@
+{
+  "format": "HELLENIKA editorial correction overlay v1",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "status": "AI_REVIEWED_DRAFT",
+  "source_reviews": [
+    "data/editorial-reviews/MULTI300-03A.json"
+  ],
+  "entries": [
+    {
+      "work_id": "ifw-ab",
+      "ref": "4",
+      "label": "book 2.4",
+      "source_grc_sha256": "167b0be8f7f156a94297009d347e5d184fc6b63a20e2aa2e63bdd28130d41ffe",
+      "delta_pass": 387,
+      "delta_git_blob": "aa35f5693589ebed8f39d28d4bc71ddf6fa16afe",
+      "original_el": "των πέντε οβολών, λίγο",
+      "revised_el": "των πέντε οβολών, σιγά",
+      "editorial_note": "πεντώβολον: τιμή πέντε οβολών· ἀτρέμα ήρεμα/σιγά, όχι ποσότητα."
+    },
+    {
+      "work_id": "ifw-ab",
+      "ref": "6",
+      "label": "book 2.6",
+      "source_grc_sha256": "2031552e259c61ea812a451a4bea59c466ae7511f25514d72c9037c2ac44ec2b",
+      "delta_pass": 387,
+      "delta_git_blob": "aa35f5693589ebed8f39d28d4bc71ddf6fa16afe",
+      "original_el": "συνδαιτυμόνας.",
+      "revised_el": "συμποσιαστής.",
+      "editorial_note": "συμπότης: σύντροφος στο συμπόσιο, όχι απλώς στο γεύμα."
+    },
+    {
+      "work_id": "emy-ab",
+      "ref": "12",
+      "label": "book 319.3",
+      "source_grc_sha256": "5d204814a9ce2aa7b5f4452f4f67a7c225493126a9764fc3fd6684a8d7d2c961",
+      "delta_pass": 390,
+      "delta_git_blob": "7725efc99f1434f0f0b33d2bf8a9398d045007ad",
+      "original_el": "που παράγει σιτάρι· ήταν απόγονοι νομάδων, ανθρώπων που τηρούν νόμους.",
+      "revised_el": "που παράγει σιτάρι· ήταν άποικοι νομάδων, ανθρώπων που τηρούν νόμους.",
+      "editorial_note": "ἄποικοι: άποικοι, όχι απλώς απόγονοι· νόμιμοι: τηρούν έθιμα/νόμους."
+    },
+    {
+      "work_id": "czs-ac",
+      "ref": "10",
+      "label": "book 9",
+      "source_grc_sha256": "ffc52c7fdcadc00dc750fd08db5c12676407cfd35ddd4b4d0e984811fc0c8cb7",
+      "delta_pass": 403,
+      "delta_git_blob": "60e68c050e939a287e24ae13b89cf892941f5735",
+      "original_el": "Να καίει το λυχνάρι.",
+      "revised_el": "Να καίει κανείς λυχνάρι.",
+      "editorial_note": "λυχνοκαυτεῖν: καίω λυχνάρι, ενεργητικό απαρέμφατο· ορθογραφικό ίχνος."
+    },
+    {
+      "work_id": "czs-ac",
+      "ref": "18",
+      "label": "book 17.1",
+      "source_grc_sha256": "5bd3ffd72a672f709159e52da831a3f2bc19c0428561a6896d11caa30c063cc2",
+      "delta_pass": 403,
+      "delta_git_blob": "60e68c050e939a287e24ae13b89cf892941f5735",
+      "original_el": "Καθώς είμαι φίλος από την εποχή του πατέρα σου, αυτά",
+      "revised_el": "Καθώς συνδέομαι μαζί σου με πατροπαράδοτη φιλία και φιλοξενία, αυτά",
+      "editorial_note": "πατρικὸς ξένος: κληρονομημένος δεσμός φιλοξενίας, όχι απλός φίλος."
+    }
+  ],
+  "counts": {
+    "entries": 5
+  }
+}
