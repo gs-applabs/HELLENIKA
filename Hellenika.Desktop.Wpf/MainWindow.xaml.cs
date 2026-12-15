@@ -141,6 +141,25 @@ public partial class MainWindow : Window
         ThemeManager.Apply(mode);ThemeButton.Content=ThemeManager.Label;
         foreach(Window window in Application.Current.Windows)ThemeManager.ApplyTitleBar(window);
     }
+    private void WorkDetails15_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_viewModel.SelectedWork is not { } work)return;
+        var panel=new StackPanel{Margin=new Thickness(22)};
+        void Add(string text,double size=14,bool heading=false)
+        {
+            if(string.IsNullOrWhiteSpace(text))return;
+            var line=new TextBlock{Text=text,TextWrapping=TextWrapping.Wrap,FontSize=size,Margin=new Thickness(0,0,0,10)};
+            if(heading){line.FontFamily=new FontFamily("Georgia");line.FontWeight=FontWeights.SemiBold;}
+            line.SetResourceReference(TextBlock.ForegroundProperty,"ForegroundBrush");panel.Children.Add(line);
+        }
+        Add(work.Title,26,true);Add(work.AuthorName,19,true);Add(_viewModel.SelectedAuthorMeta);Add(_viewModel.SelectedWorkMeta);
+        var author=new Button{Content="Όλα τα έργα του συγγραφέα",HorizontalAlignment=HorizontalAlignment.Left};
+        var dialog=new Window{Owner=this,Title="Στοιχεία έργου",Width=640,Height=580,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto}};
+        dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
+        author.Click+=(_,_)=>{dialog.Close();_viewModel.BrowseAuthor(work.AuthorId);};panel.Children.Add(author);
+        Add("Σύνοψη",18,true);Add(_viewModel.BackcoverText);Add("Πηγές και άδειες",18,true);Add(_viewModel.SourcesText);
+        dialog.ShowDialog();
+    }
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
     {

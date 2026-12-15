@@ -194,6 +194,10 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
     public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
+    public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {AllAuthors.Count:N0} συγγραφείς";
+    public string SelectedWorkMeta=>SelectedWork is { } w?$"{w.Genre} · {w.CoverageText}":"";
+    public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
+    public string SelectionActionLabel=>SelectedWork is { } w&&!string.IsNullOrEmpty(_state.PositionFor(w.Id))?"Συνέχεια ανάγνωσης":"Άνοιγμα βιβλίου";
     public IReadOnlyList<ProgressMetric> LibraryProgress { get; }
 
     public sealed record ProgressMetric(string Label,int Completed,int Total)
@@ -234,7 +238,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 try{value.CoverImage=_repository.CoverFor(value);}
                 catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
             }
-            Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
+            Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));Changed(nameof(SelectedWorkMeta));Changed(nameof(SelectedAuthorMeta));Changed(nameof(SelectionActionLabel));
             _detail=null;_sectionIndex=0;ReadError="";
             _editionIndex=0;
             if(value!=null)
