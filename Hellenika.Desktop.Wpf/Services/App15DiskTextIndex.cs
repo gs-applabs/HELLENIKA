@@ -53,7 +53,7 @@ internal sealed class App15DiskTextIndex
                 using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 {output.Write(SHA256.HashData(payload));output.Write(payload);output.Flush(true);}
                 File.Move(temp,path,true);temp=null;
-                var files=new DirectoryInfo(root).EnumerateFiles("*.idx").OrderBy(f=>f.LastWriteTimeUtc).ToArray();
+                var files=new DirectoryInfo(root).EnumerateFiles("*.idx").Where(f=>IsOwnedIndex(f.Name)&&(f.Attributes&FileAttributes.ReparsePoint)==0).OrderBy(f=>f.LastWriteTimeUtc).ToArray();
                 long bytes=files.Sum(f=>f.Length);int count=files.Length;
                 foreach(var file in files)
                 {
@@ -65,6 +65,9 @@ internal sealed class App15DiskTextIndex
             finally{if(temp!=null)try{File.Delete(temp);}catch(IOException){}catch(UnauthorizedAccessException){}}
         }
     }
+    // Do not remove unrelated files or follow links during cache eviction.
+    private static bool IsOwnedIndex(string name)=>name.Length==68&&name.EndsWith(".idx",StringComparison.OrdinalIgnoreCase)&&
+        name.Take(64).All(c=>c is >= '0' and <= '9' or >= 'A' and <= 'F');
     internal static string Fingerprint(Stream input,CancellationToken token)
     {
         using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
