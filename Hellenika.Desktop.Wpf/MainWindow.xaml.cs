@@ -620,37 +620,50 @@ public partial class MainWindow : Window
     private void Chronology_OnClick(object sender,RoutedEventArgs e)
     {
         var layout=new DockPanel{Margin=new Thickness(16)};
-        var note=new TextBlock{Text="Αρχικό χρονολόγιο 12 συγγραφέων. Οι χρονολογήσεις κατά προσέγγιση δεν αποτελούν ακριβή έτη γέννησης και θανάτου.\n"+AuthorPeriod.Source,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,12)};
-        DockPanel.SetDock(note,Dock.Top);layout.Children.Add(note);
-        var list=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
-        var items=ReferenceTools.Chronology.OrderBy(p=>p.Start).Select(p=>new
-        {
-            Period=p,Name=_viewModel.AllAuthors.FirstOrDefault(a=>a.Id==p.Id)?.Name
-        }).Where(x=>x.Name!=null).ToArray();
-        var filter=new TextBox{Margin=new Thickness(0,0,0,8),MaxLength=100,ToolTip="Φίλτρο συγγραφέα ή χρονολόγησης"};
-        System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο χρονολογίου");
-        DockPanel.SetDock(filter,Dock.Top);layout.Children.Add(filter);
-        foreach(var item in items)
-        {
-            var row=new Button{Content=item.Name+" · "+item.Period.Dates+" · "+item.Period.Note,HorizontalContentAlignment=HorizontalAlignment.Left,Tag=item.Period.Id};
-            list.Items.Add(row);
-        }
+        var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);layout.Children.Add(top);
+        top.Children.Add(new TextBlock{Text="Χρονολόγιο τεκμηριωμένων καταχωρίσεων συγγραφέων. Η κατά προσέγγιση περίοδος δεν είναι ακριβής βιογραφική χρονολογία. "+AuthorPeriod.Source,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
+        var filter=new TextBox{Margin=new Thickness(0,0,0,8),MaxLength=100,ToolTip="Συγγραφέας, χρονολόγηση ή σημείωση"};
+        System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο χρονολογίου");top.Children.Add(filter);
+        var period=new ComboBox{Margin=new Thickness(0,0,0,8)};
+        System.Windows.Automation.AutomationProperties.SetName(period,"Περίοδος χρονολογίου");top.Children.Add(period);
+        var status=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)};
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);top.Children.Add(status);
+        var authors=_viewModel.AllAuthors.ToArray();
+        var items=ReferenceTools.Chronology.OrderBy(p=>p.Start)
+            .Select(p=>(Period:p,Author:authors.FirstOrDefault(a=>a.Id==p.Id)))
+            .Where(x=>x.Author!=null).ToArray();
+        static string Century(int year)=>year<0?$"{(-year-1)/100+1}ος αι. π.Χ.":year>0?$"{(year-1)/100+1}ος αι. μ.Χ.":"Άγνωστη περίοδος";
+        period.ItemsSource=new[]{"Όλες οι περίοδοι"}.Concat(items.Select(x=>Century(x.Period.Start)).Distinct()).ToArray();period.SelectedIndex=0;
         var known=items.Select(x=>x.Period.Id).ToHashSet(StringComparer.Ordinal);
-        var unknown=new ListBox{ItemsSource=_viewModel.AllAuthors.Where(a=>!known.Contains(a.Id)).ToArray(),DisplayMemberPath="Name"};
-        var tabs=new TabControl();tabs.Items.Add(new TabItem{Header=$"Καταγεγραμμένες χρονολογήσεις ({items.Length})",Content=list});
-        tabs.Items.Add(new TabItem{Header=$"Χωρίς χρονολόγηση ({unknown.Items.Count})",Content=unknown});layout.Children.Add(tabs);
+        var missing=authors.Where(a=>!known.Contains(a.Id)).ToArray();
+        var list=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
+        var unknown=new ListBox{DisplayMemberPath="Caption"};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Συγγραφείς με καταγεγραμμένη χρονολόγηση");
+        System.Windows.Automation.AutomationProperties.SetName(unknown,"Συγγραφείς χωρίς καταγεγραμμένη χρονολόγηση");
+        var tabs=new TabControl();var datedTab=new TabItem{Content=list};var unknownTab=new TabItem{Content=unknown};
+        tabs.Items.Add(datedTab);tabs.Items.Add(unknownTab);layout.Children.Add(tabs);
         var dialog=ReferenceWindow("Χρονολόγιο συγγραφέων",layout);
-        void OpenUnknown(){if(unknown.SelectedItem is Models.AuthorIndexItem author){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(author.Id);dialog.Close();}}
+        bool Matches(string value,string[] words){var normalized=ReferenceTools.Normalize(value);return words.All(word=>normalized.Contains(word,StringComparison.Ordinal));}
+        void Refresh()
+        {
+            var words=ReferenceTools.Normalize(filter.Text).Split((char[]?)null,StringSplitOptions.RemoveEmptyEntries);
+            var chosen=period.SelectedItem as string;
+            var dated=items.Where(x=>(period.SelectedIndex<=0||Century(x.Period.Start)==chosen)&&Matches(x.Author!.Name+" "+x.Period.Dates+" "+x.Period.Note,words))
+                .Select(x=>new ChronologyRow15(x.Author!.Id,$"{x.Author.Name} · {x.Period.Dates} · {x.Author.WorkCount:N0} έργα · {x.Period.Note}")).ToArray();
+            var undated=missing.Where(x=>Matches(x.Name,words)).ToArray();
+            list.ItemsSource=dated;unknown.ItemsSource=undated;
+            datedTab.Header=$"Χρονολογημένοι ({dated.Length}/{items.Length})";
+            unknownTab.Header=$"Χωρίς χρονολόγηση ({undated.Length}/{missing.Length})";
+            status.Text=$"{items.Length:N0}/{authors.Length:N0} συγγραφείς με τεκμηριωμένη καταχώριση · {dated.Length:N0} χρονολογημένοι στα αποτελέσματα";
+        }
+        void Go(string id){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(id);dialog.Close();}
+        void OpenDated(){if(list.SelectedItem is ChronologyRow15 row)Go(row.Id);}
+        void OpenUnknown(){if(unknown.SelectedItem is Models.AuthorIndexItem author)Go(author.Id);}
+        list.MouseDoubleClick+=(_,_)=>OpenDated();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenDated();args.Handled=true;}};
         unknown.MouseDoubleClick+=(_,_)=>OpenUnknown();unknown.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenUnknown();args.Handled=true;}};
-        foreach(Button row in list.Items)
-            row.Click+=(_,_)=>{if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor((string)row.Tag);dialog.Close();};
-        filter.TextChanged+=(_,_)=>{
-            string q=ReferenceTools.Normalize(filter.Text);
-            foreach(Button row in list.Items)
-                row.Visibility=ReferenceTools.Normalize(row.Content?.ToString()??"").Contains(q,StringComparison.Ordinal)?Visibility.Visible:Visibility.Collapsed;
-        };
-        dialog.ShowDialog();
+        filter.TextChanged+=(_,_)=>Refresh();period.SelectionChanged+=(_,_)=>Refresh();Refresh();dialog.ShowDialog();
     }
+    private sealed record ChronologyRow15(string Id,string Caption);
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
     private void Collections_OnClick(object sender,RoutedEventArgs e)
     {
