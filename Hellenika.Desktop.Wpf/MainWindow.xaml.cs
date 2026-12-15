@@ -756,7 +756,12 @@ public partial class MainWindow : Window
         var status=new TextBlock{TextWrapping=TextWrapping.Wrap};top.Children.Add(status);
         var authors=_viewModel.AllAuthors.ToArray();
         var rows=AuthorPlaces15.Select(p=>(Place:p,Author:authors.FirstOrDefault(a=>a.Id==p.Id))).Where(x=>x.Author!=null)
-            .Select(x=>new PlaceRow15(x.Place,x.Author!.Name)).ToArray();
+            .Select(x=>new PlaceRow15(x.Place,x.Author!.Name,x.Author.Id)).ToArray();
+        var knownIds=rows.Select(x=>x.AuthorId).ToHashSet(StringComparer.Ordinal);
+        var all=rows.Concat(authors.Where(a=>!knownIds.Contains(a.Id)).Select(a=>new PlaceRow15(null,a.Name,a.Id))).ToArray();
+        var coverage=new ComboBox{ItemsSource=new[]{"Τεκμηριωμένοι τόποι","Όλοι οι συγγραφείς","Χωρίς τεκμηριωμένο τόπο"},SelectedIndex=0,Margin=new Thickness(0,0,0,6)};
+        System.Windows.Automation.AutomationProperties.SetName(coverage,"Κάλυψη γεωγραφικού ευρετηρίου");top.Children.Insert(top.Children.IndexOf(status),coverage);
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
         var list=new ListBox{DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
         var source=new TextBox{IsReadOnly=true,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,0)};
         System.Windows.Automation.AutomationProperties.SetName(source,"Βιβλιογραφική πηγή επιλεγμένου τόπου");
@@ -768,7 +773,7 @@ public partial class MainWindow : Window
         var map=new Button{Content="Άνοιγμα επιλεγμένου τόπου σε OpenStreetMap (διαδίκτυο)",IsEnabled=false};
         App15IconMotion.SetButtonCaption(map,"Άνοιγμα τόπου στο OpenStreetMap (διαδίκτυο)","Document","M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 M2,12 H22 M12,2 V22","AccentBrush");
         bottom.Children.Add(map);
-        map.Click+=(_,_)=>{if(list.SelectedItem is PlaceRow15 row)try
+        map.Click+=(_,_)=>{if(list.SelectedItem is PlaceRow15 row&&row.Place!=null)try
         {
             string lat=row.Place.Latitude.ToString(System.Globalization.CultureInfo.InvariantCulture),lon=row.Place.Longitude.ToString(System.Globalization.CultureInfo.InvariantCulture);
             Process.Start(new ProcessStartInfo($"https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=10/{lat}/{lon}"){UseShellExecute=true});
@@ -778,24 +783,24 @@ public partial class MainWindow : Window
         void Refresh()
         {
             var words=ReferenceTools.Normalize(filter.Text).Split((char[]?)null,StringSplitOptions.RemoveEmptyEntries);
-            var shown=rows.Where(x=>words.All(w=>ReferenceTools.Normalize(x.Caption).Contains(w,StringComparison.Ordinal))).ToArray();
+            var shown=all.Where(x=>(coverage.SelectedIndex==1||(coverage.SelectedIndex==2?x.Place==null:x.Place!=null))&&words.All(w=>ReferenceTools.Normalize(x.Caption).Contains(w,StringComparison.Ordinal))).ToArray();
             list.ItemsSource=shown;
-            atlas.Update(shown.Select(row=>new App15Atlas<PlaceRow15>.Point(row,row.Caption,row.Place.Latitude,row.Place.Longitude)));
-            status.Text=$"{shown.Length:N0}/{rows.Length:N0} συσχετίσεις · {rows.Select(x=>x.Place.Id).Distinct().Count():N0}/{authors.Length:N0} συγγραφείς με τεκμηρίωση";
+            atlas.Update(shown.Where(row=>row.Place!=null).Select(row=>new App15Atlas<PlaceRow15>.Point(row,row.Caption,row.Place!.Latitude,row.Place.Longitude)));
+            status.Text=$"{shown.Length:N0} εγγραφές · {knownIds.Count:N0}/{authors.Length:N0} συγγραφείς με τεκμηρίωση · {authors.Length-knownIds.Count:N0} χωρίς τόπο";
             source.Clear();
         }
-        void Go(){if(list.SelectedItem is PlaceRow15 row){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.Place.Id);dlg.Close();}}
-        filter.TextChanged+=(_,_)=>Refresh();
+        void Go(){if(list.SelectedItem is PlaceRow15 row){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.AuthorId);dlg.Close();}}
+        filter.TextChanged+=(_,_)=>Refresh();coverage.SelectionChanged+=(_,_)=>Refresh();open.IsEnabled=false;
         list.SelectionChanged+=(_,_)=>{
-            var row=list.SelectedItem as PlaceRow15;atlas.Select(row);map.IsEnabled=row!=null;
-            source.Text=row==null?"":row.Place.Source+" · ενδεικτικές σύγχρονες συντεταγμένες, όχι ακριβής αρχαιολογική θέση.";
+            var row=list.SelectedItem as PlaceRow15;atlas.Select(row);map.IsEnabled=row?.Place!=null;open.IsEnabled=row!=null;
+            source.Text=row==null?"":row.Place==null?"Δεν έχει καταχωριστεί τεκμηριωμένος τόπος για τον συγγραφέα.":row.Place.Source+" · ενδεικτικές σύγχρονες συντεταγμένες, όχι ακριβής αρχαιολογική θέση.";
         };
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         Refresh();dlg.ShowDialog();
     }
-    private sealed record PlaceRow15(AuthorPlace15 Place,string Author)
+    private sealed record PlaceRow15(AuthorPlace15? Place,string Author,string AuthorId)
     {
-        public string Caption=>$"{Place.Place} · {Author} · {Place.Association}";
+        public string Caption=>Place==null?$"{Author} · Χωρίς τεκμηριωμένο τόπο":$"{Place.Place} · {Author} · {Place.Association}";
     }
 
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
