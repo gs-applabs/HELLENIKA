@@ -222,7 +222,13 @@ internal static class ThucydidesEditions
             ["kjq-aa"]="kjq-aa",
             ["ixo-am"]="ixo-am",
             ["afu-aa"]="afu-aa",
-            ["skw-ax"]="skw-ax"
+            ["skw-ax"]="skw-ax",
+            ["emo-aa"]="emo-aa",
+            ["emo-ab"]="emo-ab",
+            ["emo-ac"]="emo-ac",
+            ["emo-ae"]="emo-ae",
+            ["emo-af"]="emo-af",
+            ["emo-aj"]="emo-aj"
         }.ToDictionary(pair=>pair.Key,pair=>new Lazy<(BitmapImage,BitmapImage)>(()=>
         {
             string stem=pair.Value;

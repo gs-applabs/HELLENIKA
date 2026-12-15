@@ -111,3 +111,7 @@
 
 - Run 49458193823 SUCCESS (job 152248405793): 153 επιλεγμένες καταχωρίσεις, 19 παραγόμενα ζεύγη/38 WebP, 0 ατομικές πιστοποιήσεις. Artifact [16841601136](https://github.com/gs-applabs/HELLENIKA/actions/runs/49458193823/artifacts/16841601136), 10.581.132 bytes, sha256 d36b346324af2e9878628abc5a8fcd364f6a32d0758489bf1c2e625b1948a87a. Πρόοδος παραγωγής: 19/152 (12,50%), 133 υπολειπόμενα ζεύγη. Δεν έχει γίνει παραγωγική ενσωμάτωση αυτών των 19 ούτε τελική οπτική πιστοποίηση.
 - Ανεξάρτητο στάδιο ελέγχου hash και μεταφοράς σε review branch: [49458393001](https://github.com/gs-applabs/HELLENIKA/actions/runs/49458393001), queued κατά τον έλεγχο. Δεν γίνεται αυτόματη αντικατάσταση παραγωγικών εικόνων.
+
+
+### ART-01 — first production integration (15 December 2026)
+Six visually inspected specific-scene Aeschylus pairs (12 WebP) promoted from the hash-verified staging branch: emo-aa, emo-ab, emo-ac, emo-ae, emo-af, emo-aj. Registered in WPF standalone artwork mapping, embedded resources and editorial CI staging. Windows/A5 verification pending. The other 13 generated pairs remain thematic review candidates; 133 original pairs remain ungenerated (132 need specific imagery, gmw-ab duplicate face rejected). No independent certification claimed.

@@ -157,6 +157,12 @@ on:
       - 'docs/art/ixo-am-*cover.webp'
       - 'docs/art/afu-aa-*cover.webp'
       - 'docs/art/skw-ax-*cover.webp'
+      - 'docs/art/emo-aa-*cover.webp'
+      - 'docs/art/emo-ab-*cover.webp'
+      - 'docs/art/emo-ac-*cover.webp'
+      - 'docs/art/emo-ae-*cover.webp'
+      - 'docs/art/emo-af-*cover.webp'
+      - 'docs/art/emo-aj-*cover.webp'
       - 'Hellenika.Desktop.Wpf/Editorial/xenophon-anabasis-editions.json'
       - 'Hellenika.Desktop.Wpf/Editorial/herodotus-editions.json'
       - 'data/english-overlays/index.json'
@@ -219,7 +225,7 @@ jobs:
           $anabasisFaces = Get-ChildItem "$stage/docs/art" -Filter "xenophon-anabasis-book-*-cover.webp"
           if ($anabasisFaces.Count -ne 14) { throw 'Expected seven Anabasis cover pairs in the build stage' }
           Copy-Item "docs/art/xenophon-*-cover.webp" "$stage/docs/art"
-          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax','ffk-bm','ffk-bf','ffk-bc','ffk-as','ojw-af','ojw-ac','jsi-aa','jsi-ab','iti-aa','iti-ab','fim-ab','czs-ac','dkc-aa','bmc-aa','big-ac','qok-ac','ojw-ab','apa-ac','pim-ab','hmg-aa','hmg-ab','eyc-aa','eyc-ab','cxk-aa','cxk-ab','dwa-ab','umi-al','tqa-ai','tqa-al','fdc-aa','kfk-aa','ndy-aa','bmw-ab','rye-bl','oec-ab','vmw-am','iru-ai','ngq-ac','vmw-ai','vmw-av','qay-aa','mmg-ao','oba-ac','skw-am','skw-ar','skw-af','skw-as','skw-au','kjq-aj','kjq-ar','iie-ac','lmm-ab','efq-ac','tyc-ap','ola-aa','kzk-ad','qhw-ab','lke-aa','tqa-ar','tqa-ad','apa-ab','iru-af','hfs-ab','hfs-aa','dmk-ab','ccg-ad','uws-ab','cqw-ab','iru-al','rye-bk','kms-aa','ccg-ag','tba-aa','kge-ab','eoc-ab','ojw-ad','epq-aa','tqa-ah','jre-ad','uhs-ap','skw-aa','tqa-an','qvi-ab','rda-ac','skw-aj','mmg-bk','kzk-ae','bcm-ab','cqw-aa','oqa-aa','aqo-aa','rhq-ad','kfu-ae','umi-ag','qvi-ac','pqy-ac','udm-an','otc-aa','cui-ab','mmg-bg','jre-af','vmw-ak','pmi-ac','jho-ae','uws-ac','eyw-aa','mlw-ac','fcs-ac','hps-ad','hps-af','hps-aq','gdg-aa','equ-aa','rrg-be','ccg-aa','eni-ab','hik-aa','nhu-aa','mmg-bc','exs-aa','klo-ab','lcm-aa','lgi-bc','rye-bd','bta-aa','kqe-ac','bhw-ab','ahi-ab','aau-af','iso-ah','kjq-aa','ixo-am','afu-aa','skw-ax')) {
+          foreach ($id in @('qtk-aa','hzi-aa','ubo-aa','lcw-aa','lcw-ab','qta-aa','ezq-ag','ezq-ak','ffk-ap','ffk-am','ffk-at','ffk-ak','ffk-ar','ffk-bd','ffk-bb','ffk-ai','ffk-bg','ffk-bk','ffk-bn','ffk-al','ffk-ay','ffk-bo','ffk-ao','ffk-ba','ffk-an','ffk-aq','ffk-ac','ffk-ad','ffk-ae','ffk-af','ffk-aw','ffk-bl','ffk-be','ffk-aj','ffk-bh','ffk-ah','ffk-aa','ffk-ag','ffk-bj','ffk-bi','ffk-ax','ffk-bm','ffk-bf','ffk-bc','ffk-as','ojw-af','ojw-ac','jsi-aa','jsi-ab','iti-aa','iti-ab','fim-ab','czs-ac','dkc-aa','bmc-aa','big-ac','qok-ac','ojw-ab','apa-ac','pim-ab','hmg-aa','hmg-ab','eyc-aa','eyc-ab','cxk-aa','cxk-ab','dwa-ab','umi-al','tqa-ai','tqa-al','fdc-aa','kfk-aa','ndy-aa','bmw-ab','rye-bl','oec-ab','vmw-am','iru-ai','ngq-ac','vmw-ai','vmw-av','qay-aa','mmg-ao','oba-ac','skw-am','skw-ar','skw-af','skw-as','skw-au','kjq-aj','kjq-ar','iie-ac','lmm-ab','efq-ac','tyc-ap','ola-aa','kzk-ad','qhw-ab','lke-aa','tqa-ar','tqa-ad','apa-ab','iru-af','hfs-ab','hfs-aa','dmk-ab','ccg-ad','uws-ab','cqw-ab','iru-al','rye-bk','kms-aa','ccg-ag','tba-aa','kge-ab','eoc-ab','ojw-ad','epq-aa','tqa-ah','jre-ad','uhs-ap','skw-aa','tqa-an','qvi-ab','rda-ac','skw-aj','mmg-bk','kzk-ae','bcm-ab','cqw-aa','oqa-aa','aqo-aa','rhq-ad','kfu-ae','umi-ag','qvi-ac','pqy-ac','udm-an','otc-aa','cui-ab','mmg-bg','jre-af','vmw-ak','pmi-ac','jho-ae','uws-ac','eyw-aa','mlw-ac','fcs-ac','hps-ad','hps-af','hps-aq','gdg-aa','equ-aa','rrg-be','ccg-aa','eni-ab','hik-aa','nhu-aa','mmg-bc','exs-aa','klo-ab','lcm-aa','lgi-bc','rye-bd','bta-aa','kqe-ac','bhw-ab','ahi-ab','aau-af','iso-ah','kjq-aa','ixo-am','afu-aa','skw-ax','emo-aa','emo-ab','emo-ac','emo-ae','emo-af','emo-aj')) {
             $faces=@(Get-ChildItem 'docs/art' -Filter "$id*cover.webp" -File)
             if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
             Copy-Item -LiteralPath $faces.FullName -Destination "$stage/docs/art"
