@@ -178,7 +178,585 @@
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
       "basis": "HELLENIKA · editions/tlg0011.tlg005.json",
-      "replace_existing_synopsis": true
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "Ενότητα 1",
+          "source_grc_sha256": "0185666d82112c3c69082244e2c50480131ecdca77410fc1cda9855a2a458d3e",
+          "el": "Ο παιδαγωγός συσχετίζει την τοπογραφία του Άργους και των Μυκηνών με τη διάσωση του Ορέστη. Το ἄλσος δηλώνει ιερό άλσος· η EN το γενικεύει σε consecrated land και προσθέτει την απομάκρυνση της Ιούς. Η αντίθεση καιροῦ και πράξεως διατηρείται.",
+          "en": "The Argive landmarks, rescue by the tutor and urgency at dawn align. English generalizes ἄλσος and elaborates the Io allusion. The agency of the sister in handing over Orestes should remain explicit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "23",
+          "label": "Ενότητα 23",
+          "source_grc_sha256": "1a54ac999c1c850be5e54c7773e853624bc726087e3e7fa0e12a7723765e6dca",
+          "el": "Η παρομοίωση με το γέρικο ευγενές άλογο και ο χρησμός περί δόλου διατηρούνται. Το δορύξενος έχει ειδική σημασία συμμαχικής ξενίας. Η EN μετά το Let that be the substance of your message περιλαμβάνει ολόκληρη την επόμενη ενότητα 51: πραγματικό σφάλμα οριοθέτησης.",
+          "en": "The horse simile, Delphic instruction and invented Pythian death align. English continues beyond the Greek boundary into all of ref 51; split the existing historical text rather than translate it anew.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "51",
+          "label": "Ενότητα 51",
+          "source_grc_sha256": "6afc9b2c0269d10b90b61593bcf6d89f3ac90a1c02166d756425efa25f99ea39",
+          "el": "Οι δυϊκοί τύποι, η αντίθεση λόγῳ–ἔργοις και ο καιρός διατηρούνται.",
+          "en": "Preserve the dual, the opposition of word and deed, and the ritual and political claims made by Orestes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "77",
+          "label": "Ενότητα 77",
+          "source_grc_sha256": "2ff71d4904da099f34194d285ece344f2785301413b92d692ada55878d323707",
+          "el": "Η φωνή της Ηλέκτρας ακούγεται πριν αναγνωριστεί. Ο παιδαγωγός προτάσσει τις εντολές του Λοξία και τις χοές έναντι της επιθυμίας του Ορέστη να ακούσει τη θρηνούσα. Οι EN οδηγίες εξόδου είναι εκδοτικές.",
+          "en": "Both versions retain the uncertainty about the lamenting voice and priority of the oracle and libations. The exit directions are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "86",
+          "label": "Ενότητα 86",
+          "source_grc_sha256": "adde80a3e76e02ddf5d2f6bb9c2300b3eb980fa344260fccf4d19a08c586cdc2",
+          "el": "Οι προσφωνήσεις στο φως και στον αέρα εισάγουν τον καθημερινό θρήνο. Το ἰσόμοιρος γῆς αποδίδεται στην EL ως μερισμός με τη γη, στην EN ως ισότιμη σχέση με το φως πάνω στη γη. Η δρυς, η ευθύνη του ζεύγους και η αποκλειστικότητα του θρήνου διατηρούνται.",
+          "en": "The day/night lament, oak simile and accusation of the two killers align. English and modern Greek interpret the equal-share construction differently; the entrance cue is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "103",
+          "label": "Ενότητα 103",
+          "source_grc_sha256": "7567ecaf15a883b6eb774e5afa34c32dd31921567d1ad26ebf839615a3476af8",
+          "el": "Η τεκνολέτειρα ἀηδών συνδέει τον θρήνο με το μυθικό αηδόνι. Οι χθόνιες επικλήσεις και το διπλό αίτημα ανταπόδοσης και επιστροφής του αδελφού διατηρούνται. Το ἀντίρροπον ἄχθος εκφράζει την ανάγκη συμπαραστάτη.",
+          "en": "Both retain the nightingale allusion, chthonic powers and twofold prayer for vengeance and her brother. English compresses the counterbalancing weight image.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "121",
+          "label": "Ενότητα 121",
+          "source_grc_sha256": "d1cd429da448fd3f090d82bbb30895e24942dd2363385fb0a7c85da48bd209af",
+          "el": "Ο χορός καταδικάζει τον φόνο αλλά επιφυλάσσεται για τη θεμιτότητα της κατάρας. Η Ηλέκτρα αναγνωρίζει την παραμυθία χωρίς να εγκαταλείπει τον θρήνο. Το γενναίων γενέθλα αναφέρεται και στην καταγωγή, όχι μόνο στον χαρακτήρα.",
+          "en": "The conditional curse, consolation and refusal to cease grieving align. Noble-hearted girls emphasizes disposition rather than descent.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "137",
+          "label": "Ενότητα 137",
+          "source_grc_sha256": "d061d3078668bf76c11e710d52d1b5d357704b60d81e907946831d52064a5cc5",
+          "el": "Ο χορός αντιπαραθέτει το μέτρο στην αθεράπευτη θλίψη. Η Ηλέκτρα επικαλείται τον Ίτυ και τη Νιόβη ως πρότυπα διαρκούς μνήμης. Η επανάληψη του ονόματος Ίτυ διατηρείται.",
+          "en": "Both versions retain the limits of lamentation, Hades' common pool, Itys and Niobe. English specifies a child where the Greek uses a general relative pronoun.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "154",
+          "label": "Ενότητα 154",
+          "source_grc_sha256": "cb6ac0aa8b794c99d2af74119fc6ce82f7ddcddec4bbaf3c1eff05f7561b6e71",
+          "el": "Η EL εισάγει ερωτηματική σύνταξη στο οὔτοι σοὶ μούνᾳ, ενώ ο χορός ρητά αρνείται την αποκλειστικότητα της συμφοράς. Η σύγκριση με τις αδελφές και η προσδοκία επιστροφής του Ορέστη διατηρούνται.",
+          "en": "The opening is a negative assertion, not a rhetorical question implying exclusivity. English preserves it. Both retain Iphianassa, Chrysothemis and the tension between hope and delay.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "174",
+          "label": "Ενότητα 174",
+          "source_grc_sha256": "3ddfaa92b5dd97c867491f21db74ae2035b279f6e7bf7332c4c9a99936cbff86",
+          "el": "Ο χρόνος προσωποποιείται ως εὐμαρὴς θεός. Η Ηλέκτρα αντιπαραθέτει τη μακρά αναμονή στην κοινωνική υποβάθμιση. Το ἔποικος δηλώνει ξένη κάτοικο· το EN slave προσθέτει νομικοκοινωνικό χαρακτηρισμό.",
+          "en": "The appeal to Zeus, Crisa and Acheron, and Electra's childlessness and deprivation align. Foreign slave is stronger than ἔποικος.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "193",
+          "label": "Ενότητα 193",
+          "source_grc_sha256": "e64ed30c04af1853a9b8d95b1659bb8020b80d5a5654bfcbd435e57bb03ab04b",
+          "el": "Ο δόλος και ο έρως προσωποποιούνται ως αίτια του φόνου. Η κοίτη αποδίδεται στην EN ως ανακλινόμενο συμπόσιο. Οι δύο δράστες και η κατάρα ανταπόδοσης διατηρούνται ως λόγος της Ηλέκτρας.",
+          "en": "The return, murderous outrage and personified Deceit and Lust align. The Greek father's bed is interpreted as a reclining banquet in English; the curse belongs to the speaker.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "213",
+          "label": "Ενότητα 213",
+          "source_grc_sha256": "b7e21e7bf11f5f46e29f08010c372ed34a98ed2c5b8bb9a18458e070b6d42f95",
+          "el": "Η προειδοποίηση του χορού αφορά την αυτοεπιβάρυνση και την αναμέτρηση με ισχυρότερους. Η Ηλέκτρα επικαλείται τον εξαναγκασμό και τη συνείδηση της οργής της. Οι επαναλήψεις ενισχύουν την άρνησή της.",
+          "en": "The two perspectives on responsibility, compulsion and restraint are preserved. Hardhearted is more accusatory than δυσθύμῳ, which can denote distressed spirit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "233",
+          "label": "Ενότητα 233",
+          "source_grc_sha256": "880ee88ebb41a89ea2b4847ab8c2c7d8b4351e2fb56829ad91189c6a6bd0edf7",
+          "el": "Η παρομοίωση του χορού με μητέρα αντιστρέφεται στην απαίτηση τιμής των νεκρών. Η EL «μέτρο της κακίας» αποκλίνει από την EN ερμηνεία του μέτρου της δυστυχίας· απαιτείται έλεγχος του δύσκολου κακότατος. Η αἰδώς και η ευσέβεια διατηρούνται.",
+          "en": "Both retain the maternal advice, obligation to the dead and consequences of unpunished murder. The opening question differs substantially between the renderings; verify its textual reading.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "251",
+          "label": "Ενότητα 251",
+          "source_grc_sha256": "2dd70f58cc5ec0aa9e40d21b878c0398b016006dfa4020eb26cd0ba1f20a12f9",
+          "el": "Η Ηλέκτρα αιτιολογεί τον θρήνο με την εξουσία των φονέων στον οίκο. Ο θρόνος, τα ενδύματα, η εστία και η μηνιαία θυσία αποτελούν διαδοχικά σύμβολα σφετερισμού. Η Ερινύα διατηρείται.",
+          "en": "The dependence on the killers, appropriation of royal symbols and monthly celebration align. The claims are Electra's testimony, not a neutral narrator's report.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "282",
+          "label": "Ενότητα 282",
+          "source_grc_sha256": "bb26acc38e78fc4f63a06ca4948c075179b3bd3ced80794cf1e6f30b9f4bd37c",
+          "el": "Οι δύο ενσωματωμένοι λόγοι της Κλυταιμνήστρας διακρίνονται από την αφήγηση της Ηλέκτρας. Η διάσωση του Ορέστη και η προσδοκία παύσης των δεινών διατηρούνται. Η EN συμπτύσσει την αντίθεση υπαρκτών και μελλοντικών ελπίδων.",
+          "en": "Both retain the quoted insults and threats, Aegisthus' complicity and Electra's ethical impasse. English generalizes the two kinds of hope.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "310",
+          "label": "Ενότητα 310",
+          "source_grc_sha256": "0761f8a0a2fd76c50f3c0052cd4f33de9ef2b867993355cc8d0d2b87e2263c49",
+          "el": "Η απουσία του Αιγίσθου επιτρέπει τη συνομιλία και η Χρυσόθεμη εισάγεται με νεκρικές προσφορές. Η ναυτική μεταφορά πλεῖν ὑφειμένῃ αποδίδεται με μαζεμένα πανιά. Διατηρείται η διάκριση δικαίου και πρακτικής επιβίωσης.",
+          "en": "The absent ruler, uncertain return of Orestes, burial offerings and shortened-sail metaphor align. Chrysothemis acknowledges the justice of Electra's position while advocating submission.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "341",
+          "label": "Ενότητα 341",
+          "source_grc_sha256": "9b458da1e66ba56f9b3c469fa887a55970eaa08c1fcaada11935c45cb89fd6d5",
+          "el": "Η αντίθεση λόγῳ–ἔργῳ οργανώνει τη μομφή κατά της Χρυσοθέμιδος. Η τιμή του νεκρού και η άρνηση ανταλλαγής της με υλικές απολαύσεις διατηρούνται. Η EN έχει τυπογραφική αναστροφή if could you.",
+          "en": "Both preserve the charge of inconsistency, ritual honor and rejection of material privilege. Correct the English word-order typo only after checking provenance.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "369",
+          "label": "Ενότητα 369",
+          "source_grc_sha256": "667fe9e3c5f7931e77aa3c6fc61076030428b00178d38cf6b4433db9d700463a",
+          "el": "Ο χορός αναγνωρίζει όφελος και στις δύο γνώμες. Η απειλή εγκλεισμού εκτός της χώρας παρουσιάζεται ως πληροφορία της Χρυσοθέμιδος, όχι ήδη εκτελεσμένη πράξη. Η υμνητική μεταφορά των κακών διατηρείται.",
+          "en": "The mediation and reported threat of confinement without sunlight outside the land align. Neither version presents the threatened punishment as already enacted.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "385",
+          "label": "Ενότητα 385",
+          "source_grc_sha256": "9a93072106786f2ac39512412c1ac7fe0965d411b3d0d10f92cdf1719522afd0",
+          "el": "Η στιχομυθία διακρίνει την εκδίκηση/τιμωρία υπέρ πατρός από την υποχώρηση στους κρατούντες. Η EN honoring my father αποδυναμώνει το τιμωρούμενοι. Οι χοές προέρχονται από φόβο νυχτερινού οράματος κατά την εκτίμηση της Χρυσοθέμιδος.",
+          "en": "The contrasting ethics, threat, funeral gifts and tentative explanation of the dream align. Honoring is less specific than avenging in the relevant reply.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "415",
+          "label": "Ενότητα 415",
+          "source_grc_sha256": "637ecdaf342730e9f1e0ac606ea495a85ce796e23c280475be955c21f023e0ed",
+          "el": "Το όνειρο μεταδίδεται εμμέσως από τρίτο μάρτυρα. Το σκήπτρο του Αγαμέμνονα και το κλαδί που σκιάζει τις Μυκήνες διατηρούνται. Δεν παρουσιάζεται ως επιβεβαιωμένο υπερφυσικό γεγονός.",
+          "en": "Both preserve the reported dream, transfer of the scepter, flourishing branch and ritual narration to the Sun. The speaker explicitly limits her knowledge.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "431",
+          "label": "Ενότητα 431",
+          "source_grc_sha256": "a0104db8ffb2b41a77153d035f1f1ab222edfcbb0f86f516182faef999043e4d",
+          "el": "Η αντίθεση εχθρικών χοών και προσωπικών ταπεινών προσφορών στηρίζεται στη θέμιδα και την ευσέβεια. Το ἐμασχαλίσθη δηλώνει ειδικό τελετουργικό ακρωτηριασμό, γενικευμένο και στις δύο μεταφράσεις. Η αποστολή του ονείρου από τον νεκρό είναι υπόθεση.",
+          "en": "The rejected offerings, locks and girdle, prayer for Orestes and conjecture about the dream align. Both generalize the specific ritual term ἐμασχαλίσθη.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "464",
+          "label": "Ενότητα 464",
+          "source_grc_sha256": "b73ea0bd2f571e6c1c57b12a88d81343fa9d6201fc3e7c5d79530f92e8cc0d4d",
+          "el": "Η Χρυσόθεμη αποδέχεται τη δίκαιη πράξη αλλά ζητεί μυστικότητα. Το δυοῖν ἐρίζειν αφορά έριδα δύο προσώπων. Η EN οδηγία εξόδου είναι εκδοτική.",
+          "en": "Both preserve the assent, urgency of action and request for silence because of anticipated consequences. The exit cue is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "472",
+          "label": "Ενότητα 472",
+          "source_grc_sha256": "86985dda2654b5477db6f8a81a39ffafc60da6123253762aef76b3b456593d46",
+          "el": "Η Δίκη προσωποποιείται ως πρόμαντις· η EN την παρουσιάζει ως αποστολέα του οιωνού και η EL ως φανερωμένη στο όνειρο. Η προσδοκία εκδίκησης είναι υπό όρο της ορθής μαντικής κρίσης του χορού.",
+          "en": "Both retain the conditional prophecy, dream and remembered outrage. The function of πρόμαντις is interpreted differently; the English producer is stylistically awkward.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "488",
+          "label": "Ενότητα 488",
+          "source_grc_sha256": "1ae08467a64537a17f9260134ae1f35487d0689728650b0cd10ac8b2ae831b08",
+          "el": "Η πολυπόδη και πολύχειρη Ερινύα και το παράδοξο ἄλεκτρα ἄνυμφα διατηρούνται. Η πίστη στον οιωνό εξαρτάται από την εκπλήρωσή του. Το ἀψεγές ερμηνεύεται διαφορετικά στις δύο αποδόσεις.",
+          "en": "The Erinys, illicit union and conditional confidence in prophetic dreams align. The English wonder which I will never blame is an interpretive rendering of ἀψεγές.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "504",
+          "label": "Ενότητα 504",
+          "source_grc_sha256": "63657ee267c99143ca2e1cb60eec63f850158d65d8d0fc8150bca3e20516804a",
+          "el": "Η αρματοδρομία του Πέλοπα και η καταβύθιση του Μυρτίλου συνδέονται με τη διαρκή συμφορά του οίκου. Το EN golden chariot συμπτύσσει το παγχρύσων. Η αἰκία επαναλαμβάνεται.",
+          "en": "Both preserve the ancestral myth, Myrtilus' death and persistence of outrage in the house. The song establishes a genealogy of calamity.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "516",
+          "label": "Ενότητα 516",
+          "source_grc_sha256": "fc7c2cfb905767817d248402d620d62b4b6d4eb8dd12f8841f770035c4ec2be0",
+          "el": "Η Κλυταιμνήστρα ομολογεί την πράξη και επικαλείται τη Δίκη ως συναίτια. Η θυσία της αδελφής και οι ερωτήσεις για τα παιδιά του Μενελάου αποτελούν δική της απολογία. Η EN none of the pains είναι ισχυρότερο από το οὐκ ἴσον καμών.",
+          "en": "The admission, appeal to justice, childbirth comparison and counterfactual questions align. English makes the disparity of parental suffering absolute; Greek states inequality. The entrance cue is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "552",
+          "label": "Ενότητα 552",
+          "source_grc_sha256": "e7478821ef5ea682626fec4846d2e80a4eaa95b5e121d38fde46f1e6ae753981",
+          "el": "Η Ηλέκτρα ζητεί άδεια να μιλήσει για πατέρα και αδελφή. Το ὀρθῶς αφορά τον τρόπο και το δίκαιο του λόγου. Η EN τελευταία φράση αντιστρέφει το νόημα: «you would not be difficult to listen to» αντί «δεν θα άκουγες δυσάρεστα λόγια».",
+          "en": "Electra's request and Clytaemnestra's permission align. The final English reply shifts the direction of hearing; Greek says Electra would not hear painful things, not that she would be easier to listen to.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "558",
+          "label": "Ενότητα 558",
+          "source_grc_sha256": "eb0d325a80f3691913834298bee269e32b002e896b5d737dbf26e15258462e68",
+          "el": "Η απολογία της Ηλέκτρας αντιπαραθέτει την οργή της Αρτέμιδος στην εκδοχή περί Μενελάου. Η ιστορία του ελαφιού μεταδίδεται ως άκουσμα. Η EN hunting και shot εξειδικεύουν τα παίζων και σφαγάς. Ο νόμος ανταπόδοσης ελέγχεται με το ίδιο του το αποτέλεσμα.",
+          "en": "The competing accounts of Aulis, hypothetical retaliation argument and accusation against the new union are preserved. English specifies hunting and shooting where the Greek is less explicit; the account is Electra's argument.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "610",
+          "label": "Ενότητα 610",
+          "source_grc_sha256": "ce493aad7b51ffc5d0090cc97261b63df3fcf9da2c7c688e7be9fe03afec8772",
+          "el": "Η Ηλέκτρα αναγνωρίζει την αἰσχύνη των λόγων της και αποδίδει τη συμπεριφορά στα έργα της μητέρας. Η EL «παιδί ακόμα» και η EN mature age δίνουν αντίθετη χροιά στο τηλικοῦτος· χρειάζεται έλεγχος. Ο διάλογος περί εὐφημίας πριν τη θυσία διατηρείται.",
+          "en": "The admission of shame, learned conduct and threat upon Aegisthus' return align. The renderings of τηλικοῦτος differ in age emphasis; ritual silence is preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "634",
+          "label": "Ενότητα 634",
+          "source_grc_sha256": "096eb02a72e66cebadaad04004e280323f7ff117f1eee221f128e9b4c3f4175f",
+          "el": "Η προσευχή διακρίνει ευμενή και δυσμενή έκβαση του ονείρου. Η απόκρυψη του πλήρους αιτήματος συνδέεται με την παρουσία της Ηλέκτρας. Η EN προσθέτει image για τον άνακτα, εκδοτική εξειδίκευση.",
+          "en": "The offering of fruits, guarded prayer, conditional interpretation of the dream and desire to retain rule align. The reference to an image is an interpretive addition.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "660",
+          "label": "Ενότητα 660",
+          "source_grc_sha256": "d8506c58463a5d2c407c85c2ea6d699f08c870b2e43325c06b6c752b8513ec09",
+          "el": "Η προσποιητή ξενία και η ταυτότητα του Φανοτέα προετοιμάζουν την ψευδή είδηση. Η διπλή αναγγελία και οι αντίθετες αντιδράσεις των γυναικών διατηρούνται. Το ξέναι γυναῖκες δεν συνεπάγεται αναγκαστικά ξένη εθνικότητα.",
+          "en": "The tutor's assumed role, Phanoteus' name and repeated false announcement align. Foreign ladies may overstate the sense of strangers; stage cues are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "680",
+          "label": "Ενότητα 680",
+          "source_grc_sha256": "25bfba997227426efcf180328fc4e85ba831aacc42920e7ae17c9b96a24234b0",
+          "el": "Η αφήγηση των Δελφικών αγώνων αποτελεί μέρος του δόλου. Η EN γενικεύει την απαρίθμηση δρόμων, διαύλων και πεντάθλου ως all contests. Διατηρείται ο κατάλογος δέκα αρμάτων, η κατανομή με κλήρο και η μεταφορά ναυαγίων.",
+          "en": "The fabricated report retains the athletes, ten chariots, lot and shipwreck imagery. The explicit running events and pentathlon are compressed in English.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "731",
+          "label": "Ενότητα 731",
+          "source_grc_sha256": "2128765fc8640ebb392fdd8d5ab3d9cb578e9f5d50e80ee40986105d3e3544d3",
+          "el": "Η συνέχεια της πλαστής αγγελίας διατηρεί την αντίθεση προηγούμενων επιτυχιών και συμφοράς, καθώς και την αδυναμία αναγνώρισης. Η μικρή χάλκινη τεφροδόχος αντιδιαστέλλεται προς το μέγιστον σῶμα. Η EN έχει reigned αντί reined.",
+          "en": "The fabricated narrative's contrast of achievement and catastrophe, unrecognizable body and small urn containing the great man's remains align. English reigned is a typographic error for reined.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "764",
+          "label": "Ενότητα 764",
+          "source_grc_sha256": "a308df3b91aa3050da27a766e0325ce35e5b908f2e06b9211a902b4cd2b73797",
+          "el": "Η Κλυταιμνήστρα εκφράζει συγχρόνως μητρική οδύνη και ανακούφιση από τον φόβο. Το δεινὸν τὸ τίκτειν διατηρεί τη δύναμη της μητρότητας, ενώ η μεταφορά του αἵματος τῆς ψυχῆς αποδίδεται και στις δύο.",
+          "en": "Both retain the ambivalence, claim about motherhood, exile and perceived release from threats. The contrast is essential to Clytaemnestra's characterization.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "788",
+          "label": "Ενότητα 788",
+          "source_grc_sha256": "99a504b82210754196ae0824797e142439c923f2fe47f0de88afc1b6155f7550",
+          "el": "Η Νέμεση του υποτιθέμενου νεκρού γίνεται αντικείμενο αντίθετων επικλήσεων. Το παύσετον είναι δυϊκός τύπος· η EL ερώτηση έχει αμφίσημη άρνηση. Η φιλοξενία του παιδαγωγού ολοκληρώνει τη σκηνή.",
+          "en": "The exchange over Nemesis, ironic reversal of stopping and the tutor's invitation align. The dual form refers to both siblings; the entrance cue is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "804",
+          "label": "Ενότητα 804",
+          "source_grc_sha256": "cfa02dbf8f6dd5673bc129cd710cc6e39842c94d4a254ebe994240a0f3e06dea",
+          "el": "Η Ηλέκτρα ερμηνεύει την αποχώρηση της μητέρας ως χλεύη. Η απώλεια της ελπίδας συνδέεται με την επαναφορά της δουλείας στον οίκο. Η αντίθεση ζωής και θανάτου εκφράζει την τραγική απόγνωσή της.",
+          "en": "The speaker's perception of her mother's response, lost hope, isolation and refusal to re-enter the house align. The final despair is dramatic character speech.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "823",
+          "label": "Ενότητα 823",
+          "source_grc_sha256": "7ffd01ba13788cc7ce2f1bc31067ff7107ba63886fa9ccee48306cfe3cdb5df7",
+          "el": "Ο χορός επικαλείται Δία και Ήλιο για την φαινομενική αδράνεια των θεών. Η Ηλέκτρα απορρίπτει την παρηγορητική ελπίδα ως επιπλέον βάρος. Το ἀΰσῃς αφορά κραυγή· η EN προσδίδει δυσοίωνη σημασία.",
+          "en": "The divine appeal and Electra's rejection of renewed hope align. The English bad omen interprets the request not to cry aloud.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "836",
+          "label": "Ενότητα 836",
+          "source_grc_sha256": "37087398cd30921eee6a705d2c90f981cb48e877c524aeeeddc7be58ce7f0294",
+          "el": "Η αναφορά στον Αμφιάραο και το χρυσό κόσμημα προετοιμάζει παράδειγμα ανταπόδοσης. Η EL αποδίδει το ὀλοὰ γὰρ ως τρόπο ή συμφορά του Αμφιαράου, ενώ η EN ως τη φονεύτρια που τιμωρήθηκε. Η διαφορά του υποκειμένου χρειάζεται εκδοτικό έλεγχο.",
+          "en": "The Amphiaraus allusion and existence of an avenger align, but the fragmented exchange assigns the slain figure differently in the two versions; verify the feminine ὀλοὰ and the interruption.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "849",
+          "label": "Ενότητα 849",
+          "source_grc_sha256": "c362e695f736e3263390c677477c4f95b661424d38772d585372024163c5d98b",
+          "el": "Οι επαναλήψεις δειλαία και ἴστωρ ενισχύουν τη συνείδηση της μακρόχρονης οδύνης. Η διακοπτόμενη σύνταξη του διαλόγου διατηρείται. Το κοινοτόκων αφορά κοινή γέννηση.",
+          "en": "The intensification of grief and interrupted utterance are retained. The final hope concerns aid from the brother of shared noble descent.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "860",
+          "label": "Ενότητα 860",
+          "source_grc_sha256": "6ff9fd5506c5301a6fca5901f96f9dfcb987c905714327a3298eb32027ec6037",
+          "el": "Η κοινή θνητή μοίρα αντιπαρατίθεται στην ειδική συμφορά της έλλειψης οικογενειακής ταφικής φροντίδας. Η EN το ἄσκοπος ἁ λώβα αποδίδει ως αδιανόητο ακρωτηριασμό, ενώ η EL ως απροσδόκητο χτύπημα.",
+          "en": "The contrast between universal mortality and the lack of family burial rites aligns. The translations differ in interpreting ἄσκοπος ἁ λώβα.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "871",
+          "label": "Ενότητα 871",
+          "source_grc_sha256": "9b58fef6ec81a3376cef6f43ce60b362beb727308786c4c9c32bebb58e36362e",
+          "el": "Η Χρυσόθεμη δηλώνει βεβαιότητα από προσωπική παρατήρηση σημείων, όχι ότι έχει δει τον Ορέστη. Η EN plainly visible κινδυνεύει να υπονοήσει άμεση αυτοψία. Η επίκληση της πατρικής εστίας διατηρείται.",
+          "en": "The joy, oath and insistence on personally observed evidence align. The claim of Orestes' presence is an inference from signs, not a witnessed encounter.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "892",
+          "label": "Ενότητα 892",
+          "source_grc_sha256": "df7a1dc0fce684ffeef60aa233362bbddaffb152b5d010667b93b3ac6c69c85f",
+          "el": "Οι χοές γάλακτος, τα άνθη και ο βόστρυχος διακρίνονται ως σημεία. Η ταύτιση βασίζεται στον αποκλεισμό άλλων προσώπων. Η EN mound's edge εξομαλύνει το ἐσχάτης πυρᾶς και το ἀκλαύστῳ αποδίδεται ως μεταγενέστερη μεταμέλεια αντί δακρύων.",
+          "en": "Milk, flowers and hair, together with the inferential reasoning, align. English smooths the pyre reference and renders ἀκλαύστῳ as subsequent regret.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "920",
+          "label": "Ενότητα 920",
+          "source_grc_sha256": "1f537ea7a7d91d72f61bc03ec8c6c9776dfce9c305f07e100159a3a71ecad6b4",
+          "el": "Η ψευδής μαρτυρία οδηγεί την Ηλέκτρα να ερμηνεύσει εσφαλμένα τις προσφορές ως μνημόσυνο. Η Χρυσόθεμη μεταβαίνει από χαρά σε θλίψη. Η EN nows αποτελεί τυπογραφική εκκρεμότητα.",
+          "en": "The false death report, alternative explanation of the offerings and conditional agreement to help align. English joyous nows is a likely typo for news.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "947",
+          "label": "Ενότητα 947",
+          "source_grc_sha256": "ad50edf84114d831dcf32157283642d8bdf1bb153e33938d96428c6237564f8d",
+          "el": "Η Ηλέκτρα προβάλλει την απώλεια πατρικής περιουσίας, τον αποκλεισμό του γάμου και τη μελλοντική τιμή ως επιχειρήματα προς τη Χρυσόθεμη. Ο εγκωμιαστικός λόγος είναι υποθετικός. Το ἀνδρεία δηλώνει ανδρεία, με την EN manly courage να διατηρεί την έμφυλη χροιά.",
+          "en": "The proposed vengeance, property and marriage arguments, hypothetical public praise and appeal to noble conduct align. The envisioned acclaim is not a narrated outcome.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "990",
+          "label": "Ενότητα 990",
+          "source_grc_sha256": "dd06de37655ce8fb131b515927742b43bdb5402dc6207340c3c3810e74696e09",
+          "el": "Η Χρυσόθεμη αντιπαραθέτει την προνοητικότητα στη βιασύνη, την άνιση ισχύ και τη διατήρηση του γένους στη δημόσια δόξα. Το ἄρρητα κἀτελῆ διακρίνει μυστικότητα και μη πραγματοποίηση· η EN harmless εξομαλύνει το δεύτερο.",
+          "en": "The cautionary argument and contrast of reputation with disaster align. English 'harmless' weakens the explicit commitment that the proposal remain unfulfilled.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1015",
+          "label": "Ενότητα 1015",
+          "source_grc_sha256": "fe534253a08d7a8a14e2dac31c1f6d465e5a072295fd4c21b193556da03cde4b",
+          "el": "Η στιχομυθία αντιπαραθέτει προμήθεια, δειλία και δίκη. Η φράση χἠ δίκη βλάβην φέρει διατηρεί τη διάκριση δικαίου και πρακτικής συνέπειας. Η απόφαση της Ηλέκτρας προϋπάρχει της συνομιλίας.",
+          "en": "The conflicting ethical positions and Electra's determination to act alone are retained. The final statement explicitly places her decision in the past.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1050",
+          "label": "Ενότητα 1050",
+          "source_grc_sha256": "eec64bf72c5516fc509cb2b703c06c8527983470a11395ed6da8153f6aef2f2e",
+          "el": "Η αμοιβαία αδυναμία αποδοχής λόγων και τρόπων κλείνει τη συνομιλία. Το θηρᾶσθαι κενά διατηρεί την εικόνα μάταιης επιδίωξης. Η πρόβλεψη συμφοράς ανήκει στη Χρυσόθεμη.",
+          "en": "The mutual refusal, fruitless pursuit and conditional future vindication of the advice align. The exit direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1058",
+          "label": "Ενότητα 1058",
+          "source_grc_sha256": "542771fe1680e90a9e189284d1d97b3a39c84aa156341f872209b4355aafd5e2",
+          "el": "Η φροντίδα των γεννητόρων από τα πουλιά αντιπαραβάλλεται προς τη συμπεριφορά των ανθρώπων. Η κατεύθυνση της χθόνιας φήμης αντιστρέφεται στην EN: reaches to mortals αντί της πορείας από τους θνητούς προς τους κάτω Ατρείδες. Το υποκείμενο του ἀπόνητοι αποδίδεται διαφορετικά.",
+          "en": "The filial-care comparison, oath by Zeus and Themis, and appeal to report shame below align. English reverses the direction of the underworld message and shifts the subject of punishment.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1070",
+          "label": "Ενότητα 1070",
+          "source_grc_sha256": "59cb6af19423efa02e81a80099e802a78489b2ea4b4308c2ab8433e530495ffe",
+          "el": "Η νόσος του οίκου και η διπλή φύλοπις αντιπαρατίθενται προς την αδελφική σχέση. Η παρομοίωση του αηδονιού και η διπλή Ερινύα διατηρούνται. Το μὴ βλέπειν σημαίνει εδώ απώλεια του φωτός της ζωής· eternal blindness είναι μεταφορική ερμηνεία.",
+          "en": "The diseased house, sisters' discord and nightingale image are preserved. English 'eternal blindness' interprets the euphemism for death rather than a literal loss of sight.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1082",
+          "label": "Ενότητα 1082",
+          "source_grc_sha256": "7daa99092f1d7d7be8d8bf19d07ee857659c7b22f7956642ea2f53d6cb808249",
+          "el": "Η εὔκλεια συνδέεται με την ηθική στάση και όχι απλώς με την καλή τύχη. Ο διπλός έπαινος σοφά και ἀρίστα διατηρείται. Το καθοπλίσασα αποδίδεται σαφέστερα με τη μεταφορά του οπλισμού στην EN.",
+          "en": "Both retain honorable reputation, chosen suffering and twofold praise. English preserves the arming metaphor more explicitly.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1090",
+          "label": "Ενότητα 1090",
+          "source_grc_sha256": "3bc043e66ed4ad44b3e42acd3d832d0460d5b32e0171bd1a89f2e331aee2282f",
+          "el": "Η αντιστοιχία καθύπερθεν–ὑπόχειρ εκφράζει την ευχή αντιστροφής της εξάρτησης. Τα νόμιμα αποδίδονται στην EN ως nature's highest laws, όπου η φύση εισάγεται ερμηνευτικά.",
+          "en": "The desired reversal of power and wealth and praise of reverence toward Zeus align. 'Nature's' specifies a source of the laws not expressly named in the Greek.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1098",
+          "label": "Ενότητα 1098",
+          "source_grc_sha256": "b05f06ad438bb75a825640e343ed0afe29c4ee5b36f70f690e32cea130f93cc9",
+          "el": "Η άφιξη του Ορέστη και η προσποιητή αποστολή από τον Στρόφιο συνδέονται με την τεφροδόχο. Η Ηλέκτρα δεν έχει ακόμη αναγνωρίσει τον αδελφό της. Η συγγένεια ή φιλία συμπεραίνεται από την ικεσία της. Οι σκηνικές οδηγίες της EN είναι εκδοτικές.",
+          "en": "The assumed mission, urn and request to hold it align. Recognition has not yet occurred; kinship is conjectured from Electra's grief.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1126",
+          "label": "Ενότητα 1126",
+          "source_grc_sha256": "7254e69371f6cc41b55de6fe3fb345729b902b7058bb923ff8289b9b1d6cd9ee",
+          "el": "Η θρηνητική προσφώνηση στην τεφροδόχο αντιπαραθέτει τη διάσωση του παιδιού με την υποτιθέμενη επιστροφή της στάχτης. Η αντίθεση σμικρός–μέγας, η τροφός και το μήτηρ ἀμήτωρ διατηρούνται. Η EN δίνει I am dead because of you αντί της συναισθηματικής συναπόλλυσης της EL.",
+          "en": "The lament retains the rescue, lost funeral rites, nursing, whirlwind simile and mother/non-mother paradox. Both render the speaker's mistaken belief, not an actual death of Orestes.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1160",
+          "label": "Ενότητα 1160",
+          "source_grc_sha256": "dfe9cb0f5267f81b30da689e1355cf70545e6244afccf60c5936d20b554279db",
+          "el": "Το μηδὲν εἰς τὸ μηδέν συνδέει την αυτοεκμηδένιση της θρηνούσας με την υποτιθέμενη στάχτη. Το στέγος είναι μεταφορικά η τεφροδόχος. Η καταληκτική απουσία λύπης στους νεκρούς αποτελεί λόγο της Ηλέκτρας.",
+          "en": "The nothingness paradox, shared life and longing for shared burial align. The final statement expresses the character's grief.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1171",
+          "label": "Ενότητα 1171",
+          "source_grc_sha256": "6a2316c50fb8dd243411ba76f4e5d180f8dfdb9732799e21bd1559010bd35490",
+          "el": "Η παρηγορία του χορού περί θνητότητας ακολουθείται από τη συγκίνηση και την αδυναμία του Ορέστη να κρατήσει τη γλώσσα του. Η Ηλέκτρα αποκαλύπτει την καθημερινή καταπίεση χωρίς να αναγνωρίζει ακόμη τον συνομιλητή.",
+          "en": "The transition from conventional consolation to Orestes' pity, questions about her condition and the mother's contradictory role align. Dramatic irony remains intact.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1200",
+          "label": "Ενότητα 1200",
+          "source_grc_sha256": "5cd3da8207f6b5b0a4433b1b1266d254ae89b7b7a84eb4eee7de59a8f9988e8d",
+          "el": "Η αναγνώριση προχωρεί από τη διαβεβαίωση εμπιστοσύνης στη διάκριση λόγῳ και ἔργῳ και στη σφραγίδα του πατέρα. Η EL διατηρεί το φῶς, ενώ η EN δίνει blissful day. Οι διπλές μηχαναί και το δάκρυ χαράς διατηρούνται.",
+          "en": "The disclosure, signet as proof, embrace and paradox of death and rescue by design align. English changes 'dearest light' into 'blissful day'; the urn-removal direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1232",
+          "label": "Ενότητα 1232",
+          "source_grc_sha256": "f4d50f02b72733af364ac518a0d4d14852c11e06e8eb5ca21e412442b4a52c77",
+          "el": "Η χαρά της αναγνώρισης αντιπαρατίθεται στην απαίτηση σιωπής. Η επίκληση της Άρτεμης και η υπενθύμιση του Άρη στις γυναίκες διατηρούνται. Το περισσὸν ἄχθος αποδίδεται με πρόσθετη αναφορά στο ground στην EN.",
+          "en": "The conflict between joy and caution, Artemis oath and Ares metaphor align. The English adds 'on the ground' to the burdensome-presence image.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1253",
+          "label": "Ενότητα 1253",
+          "source_grc_sha256": "d8aed713c9c5a0589d2f0258fe8c1f52b6e6c6beb3fd6901bc8f4b70903cfa2a",
+          "el": "Ο ελεύθερος λόγος και ο κατάλληλος καιρός αντιπαρατίθενται. Η EL προσθέτει «δεύτερη φορά» χωρίς σαφή αντίστοιχο στο ἀφράστως ἀέλπτως. Η EN exchange due silence for speech αντιστρέφει την κατεύθυνση της ανταλλαγής που υπαγορεύει το συμφραζόμενο.",
+          "en": "The joy versus timely restraint and attribution to divine agency align. Modern Greek adds 'second time'; English reverses the exchange of speech for silence in Electra's question.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1273",
+          "label": "Ενότητα 1273",
+          "source_grc_sha256": "66f9074d1904e4f150ea269733580abd59992c807339502c85becffc330394b3",
+          "el": "Η διακοπτόμενη ικεσία να μη στερηθεί την παρουσία του αδελφού αποδίδεται και στις δύο. Η φωνή και η όψη λειτουργούν ως σημεία αναγνώρισης. Το ἁδονὰν μεθέσθαι αφορά παραίτηση από τη χαρά.",
+          "en": "The interrupted plea, reassurance and contrast between long-imagined voice and present face align. The emotional immediacy is retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1288",
+          "label": "Ενότητα 1288",
+          "source_grc_sha256": "ac90d26e2224a523ccd6d678aa35763f09b9aee2c78c695f26e0c982c7bf0ab8",
+          "el": "Η καιρική συνείδηση του Ορέστη αντιτίθεται στη μακρά διήγηση. Η Ηλέκτρα δηλώνει ότι τα δάκρυα χαράς επιτρέπουν την απόκρυψη της αναγνώρισης. Το ἐντέτηκε εκφράζει εδραιωμένο μίσος, όχι αποδυνάμωσή του· η EN welded διατηρεί το νόημα.",
+          "en": "The urgency, feigned grief, joy expressed through tears and alternatives of honorable salvation or death align. Modern Greek 'έχει λιώσει' may misleadingly suggest that the old hatred has dissolved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1322",
+          "label": "Ενότητα 1322",
+          "source_grc_sha256": "14733fcf6ec349cbc9d59e90a71205a62264053655b960deeef5890ca7f53b84",
+          "el": "Η εμφάνιση του παιδαγωγού επαναφέρει την αντίθεση κινδύνου και καθυστέρησης. Η προσποιητή προσφώνηση ξένων έχει δραματική λειτουργία. Οι παρατηρήσεις του παιδαγωγού αφορούν τη φροντίδα που ήδη επέδειξε.",
+          "en": "The change in register, tutor's rebuke and danger of premature disclosure align. The explicit speaker directions in English are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1339",
+          "label": "Ενότητα 1339",
+          "source_grc_sha256": "6473c90c24eb4b382501d4e44596a62a170134fffbfd4fb5c99ef234c6cb3a1d",
+          "el": "Η είδηση του θανάτου αξιολογείται από τον παιδαγωγό ως ευνοϊκή για το σχέδιο, ακόμη και όταν οι αντιδράσεις φαίνονται αντίθετες. Η αναγνώρισή του στηρίζεται στη διάσωση του Ορέστη με την πρόνοια της Ηλέκτρας.",
+          "en": "The report's irony and recognition of the tutor as the former trusted ally align. The speaker explicitly postpones a fuller account.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1354",
+          "label": "Ενότητα 1354",
+          "source_grc_sha256": "85be22ea39fddc6bf0d7196bc487ee4b1c612c39f8b48bdf0cc41631bedb0622",
+          "el": "Η προσφώνηση του παιδαγωγού ως πατέρα αναδεικνύει τη σωτήρια υπηρεσία του. Η αντίθεση λόγων και έργων και η συνύπαρξη μίσους και αγάπης μέσα στην ίδια μέρα διατηρούνται. Η EN joyous day μετατρέπει το φίλτατον φῶς.",
+          "en": "The paternal address, contrast of words and deeds and reversal of feeling align. English renders the opening light image as a joyous day.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1372",
+          "label": "Ενότητα 1372",
+          "source_grc_sha256": "99e7aa2c8cf245bff179b79f103ac35952b6dcfaabe86b252c0a7d1b433be15e",
+          "el": "Η προσκύνηση των πατρώων θεών προηγείται της πράξης. Η προσευχή της Ηλέκτρας συνδέει τις περιορισμένες προσφορές της με την προσδοκία θεϊκής ανταπόδοσης. Η EN rewards αποδίδει ειρωνικά τα ἐπιτίμια ως ποινή.",
+          "en": "The ancestral worship, appeal to Lycean Apollo and prayer for punishment of impiety align. Entrance and exit cues are editorial additions.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1384",
+          "label": "Ενότητα 1384",
+          "source_grc_sha256": "7414976ce110ed0b4b50c8e8c13ce9a4fb976895d12a901663a109fc2de44874",
+          "el": "Ο Άρης και οι αφεύκτοι κύνες προσωποποιούν την εκδίκηση. Ο χορός παρουσιάζει την προσδοκία εκπλήρωσης, όχι ήδη ολοκληρωμένο αποτέλεσμα. Το όνειρο μετέωρο διατηρείται.",
+          "en": "The personifications of Ares and the hounds of vengeance align. The suspended vision expresses expectation rather than a completed event.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1391",
+          "label": "Ενότητα 1391",
+          "source_grc_sha256": "f61b0427a29097fc5824aeefea0d23fcc5c87bc3be04d5ec7d8b8aa45157524d",
+          "el": "Ο δολιόπους βοηθός των νεκρών και ο Ερμής ως οδηγός συνδέουν τη χθόνια δικαιοσύνη με τον δόλο. Το νεακόνητον αἷμα μεταφέρεται στην EN ως keen-edged death αντί της αιματικής εικόνας.",
+          "en": "The ancestral setting, chthonic avenger and Hermes as guide align. The difficult blood imagery is interpreted as keen-edged death in English.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1397",
+          "label": "Ενότητα 1397",
+          "source_grc_sha256": "58aac2ce9982dd94ec1c297cc8f730d21b9de43712a656ce34639941ef2ea5e0",
+          "el": "Οι κραυγές και η διπλή επανάληψη φθίνει διατηρούνται. Η σύνταξη μοῖρα καθαμερία παραμένει υπό έλεγχο.",
+          "en": "Preserve speaker changes and the closing image of reciprocal blood; flag the difficult daily-fate phrase.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1422",
+          "label": "Ενότητα 1422",
+          "source_grc_sha256": "abf7bd331ba8f0ffec4abbf4ae4c0c9575338f06bbd0aa94d63f5fbd4bd3e340",
+          "el": "Ο Ορέστης θέτει την αξιολόγηση της πράξης υπό τον όρο της ορθότητας του χρησμού. Η θυσιαστική εικόνα του Άρη και η προσωποποιημένη Δίκη διατηρούνται. Η EN at our mercy εξειδικεύει ερμηνευτικά το ἐφʼ ἡμῖν.",
+          "en": "The oracle qualification and choral justice imagery align. English adds the interpretive 'at our mercy'; stage directions remain editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1442",
+          "label": "Ενότητα 1442",
+          "source_grc_sha256": "835262d1d6e70fbc53734410a134d3c656e6edc5fd37e8547efa2eaafa1572b3",
+          "el": "Η στιχομυθία στηρίζεται στη δισημία της είδησης και της ορατής απόδειξης. Το χαλινάρι δηλώνει την επιθυμία υποταγής των πολιτών από τον Αίγισθο. Η φαινομενική υποχώρηση της Ηλέκτρας είναι ειρωνική.",
+          "en": "The equivocal report, demand for public proof and bit metaphor align. Electra's professed submission is dramatic irony rather than a change of allegiance.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1466",
+          "label": "Ενότητα 1466",
+          "source_grc_sha256": "ca25266f7cb633354930028f95f0d864cc7a50c569f0034002a4643f415e6fc1",
+          "el": "Η αναγνώριση του Αιγίσθου προκύπτει από την αντίθεση ζωντανών και νεκρών. Ο φθόνος και η Νέμεση διατηρούνται. Η EN εξειδικεύει τους ταφεῖς σε creatures, ενώ η EL κρατά τη μεταφορική αναφορά σε νεκροθάφτες.",
+          "en": "The disclosure, riddle and reversal of roles align. The English interpretation of the burial agents is more explicit than the modern Greek; stage cues are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1491",
+          "label": "Ενότητα 1491",
+          "source_grc_sha256": "1850d6a034ddef748f0f9ee92efb026bcf3b6d340b09953a9d0a33d75987dfa6",
+          "el": "Η αντιπαράθεση λόγου και πράξης, η επαναφορά του πατρικού φόνου και η αμφισβήτηση της δικαιοσύνης οργανώνουν την τελική σκηνή. Ο καθολικός κανόνας τιμωρίας διατυπώνεται από τον Ορέστη, όχι ως ανεξάρτητο ηθικό δίδαγμα.",
+          "en": "The debate over justice and the final generalized claim of Orestes align. The latter is a character's stated view, not a normative editorial conclusion.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1508",
+          "label": "Ενότητα 1508",
+          "source_grc_sha256": "fae16138bb2b51a6a0142b5fd0f7f513c3fa07b26d977bad6cfe5c05e1115c5c",
+          "el": "Η σύντομη κατακλείδα συνδέει τα παθήματα του γένους των Ατρειδών με την ελευθερία. Το τελεωθέν αποδίδεται ως ολοκλήρωση της παρούσας ορμής. Η EN sprouted up αναπτύσσει την εικόνα του σπέρματος.",
+          "en": "The closing choral declaration retains suffering, liberation and fulfillment by the present undertaking. English develops the seed metaphor.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "buo-ac": {
       "title": "Οἰδίπους ἐπὶ Κολωνῷ",
