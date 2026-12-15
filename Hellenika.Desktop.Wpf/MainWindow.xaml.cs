@@ -635,6 +635,10 @@ public partial class MainWindow : Window
         var actions=new WrapPanel();top.Children.Add(actions);
         var download=new Button{Content="Λήψη LSJ (~43 MB)"};var import=new Button{Content="Εισαγωγή αρχείου TEI"};var search=new Button{Content="Αναζήτηση offline"};var cancel=new Button{Content="Ακύρωση",IsEnabled=false};
         foreach(var b in new[]{download,import,search,cancel})actions.Children.Add(b);
+        App15IconMotion.SetButtonCaption(download,"Λήψη LSJ (~43 MB)","Download","M12,3 V15 M7,10 L12,15 L17,10 M4,17 V21 H20 V17","AccentBrush");
+        App15IconMotion.SetButtonCaption(import,"Εισαγωγή αρχείου TEI","Document","M5,3 H15 L19,7 V21 H5 Z M15,3 V8 H19","AccentBrush");
+        App15IconMotion.SetButtonCaption(search,"Αναζήτηση offline","Search","M10,3 A7,7 0 1 0 10,17 A7,7 0 1 0 10,3 M15,15 L21,21","AccentBrush");
+        App15IconMotion.SetButtonCaption(cancel,"Ακύρωση","Close","M5,5 L19,19 M19,5 L5,19","AccentBrush");
         var status=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,8)};
         System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);top.Children.Add(status);
         var grid=new Grid();grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});grid.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
@@ -762,6 +766,7 @@ public partial class MainWindow : Window
         var body=new Grid();body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
         var atlas=new App15Atlas<PlaceRow15>();Grid.SetColumn(atlas,1);body.Children.Add(list);body.Children.Add(atlas);root.Children.Add(body);
         var map=new Button{Content="Άνοιγμα επιλεγμένου τόπου σε OpenStreetMap (διαδίκτυο)",IsEnabled=false};
+        App15IconMotion.SetButtonCaption(map,"Άνοιγμα τόπου στο OpenStreetMap (διαδίκτυο)","Document","M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 M2,12 H22 M12,2 V22","AccentBrush");
         bottom.Children.Add(map);
         map.Click+=(_,_)=>{if(list.SelectedItem is PlaceRow15 row)try
         {
@@ -1215,6 +1220,12 @@ public partial class MainWindow : Window
         var prev=new Button{Content="←"};var next=new Button{Content="→"};var go=new Button{Content="Προβολή κειμένου σελίδας"};var open=new Button{Content="Άνοιγμα σελίδας PDF"};var copy=new Button{Content="Αντιγραφή παραπομπής"};var cancel=new Button{Content="Ακύρωση"};
         System.Windows.Automation.AutomationProperties.SetName(prev,"Προηγούμενη σελίδα");System.Windows.Automation.AutomationProperties.SetName(next,"Επόμενη σελίδα");
         foreach(var element in new FrameworkElement[]{prev,page,next,go,open,copy,cancel})tools.Children.Add(element);
+        App15IconMotion.SetButtonCaption(prev,"Πίσω","Previous","M15,4 L7,12 L15,20","AccentBrush");
+        App15IconMotion.SetButtonCaption(next,"Επόμενη","Next","M9,4 L17,12 L9,20","AccentBrush");
+        App15IconMotion.SetButtonCaption(go,"Κείμενο σελίδας","Document","M5,3 H15 L19,7 V21 H5 Z M15,3 V8 H19","AccentBrush");
+        App15IconMotion.SetButtonCaption(open,"Άνοιγμα PDF","Book","M12,6 Q8,3 3,5 V19 Q8,17 12,20 Q16,17 21,19 V5 Q16,3 12,6 V20","AccentBrush");
+        App15IconMotion.SetButtonCaption(copy,"Παραπομπή","Document","M8,3 H20 V16 H8 Z M4,7 V21 H16","AccentBrush");
+        App15IconMotion.SetButtonCaption(cancel,"Ακύρωση","Close","M5,5 L19,19 M19,5 L5,19","AccentBrush");
         var find=new DockPanel{Margin=new Thickness(0,4,0,4)};top.Children.Add(find);
         var search=new Button{Content="Αναζήτηση στον τόμο"};DockPanel.SetDock(search,Dock.Right);find.Children.Add(search);
         var query=new TextBox{MaxLength=160};System.Windows.Automation.AutomationProperties.SetName(query,"Αναζήτηση στο κείμενο χειρογράφων");find.Children.Add(query);
