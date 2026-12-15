@@ -23,11 +23,23 @@ internal static class App15ManuscriptIndex
         using var pdf=PdfDocument.Open(path);
         return new(path,sha,pdf.NumberOfPages);
     }
+    private static FileStream OpenVerified(Document info)
+    {
+        var stream=File.OpenRead(info.Path);
+        try
+        {
+            if(!Convert.ToHexString(SHA256.HashData(stream)).Equals(info.Sha256,StringComparison.Ordinal))
+                throw new InvalidDataException("Ο τόμος έχει αλλάξει. Ανοίξτε ξανά το ευρετήριο.");
+            stream.Position=0;return stream;
+        }
+        catch{stream.Dispose();throw;}
+    }
     internal static Result Search(Document info,string query,IProgress<int>? progress,CancellationToken token)
     {
         var words=ReferenceTools.Normalize(query).Split((char[]?)null,StringSplitOptions.RemoveEmptyEntries);
         if(words.Length==0)return new([],0,0,0,0);
-        using var pdf=PdfDocument.Open(info.Path);
+        using var verified=OpenVerified(info);
+        using var pdf=PdfDocument.Open(verified);
         if(pdf.NumberOfPages!=info.PageCount)throw new InvalidDataException("Ο τόμος άλλαξε. Ανοίξτε ξανά το ευρετήριο.");
         var entries=new List<PageEntry>();int total=0,textless=0,failed=0;
         for(int p=1;p<=pdf.NumberOfPages;p++)
@@ -55,7 +67,8 @@ internal static class App15ManuscriptIndex
     internal static PageEntry ReadPage(Document info,int page)
     {
         if(page<1||page>info.PageCount)throw new ArgumentOutOfRangeException(nameof(page));
-        using var pdf=PdfDocument.Open(info.Path);
+        using var verified=OpenVerified(info);
+        using var pdf=PdfDocument.Open(verified);
         if(pdf.NumberOfPages!=info.PageCount)throw new InvalidDataException("Ο τόμος άλλαξε.");
         string text=ContentOrderTextExtractor.GetText(pdf.GetPage(page));
         return new(page,text.Length>100000?text[..100000]+"…":text);
@@ -65,6 +78,7 @@ internal static class App15ManuscriptIndex
     internal static bool OpenPage(Document info,int page)
     {
         if(page<1||page>info.PageCount)throw new ArgumentOutOfRangeException(nameof(page));
+        using var verified=OpenVerified(info);
         foreach(string root in new[]{Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86),Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles)})
         {
             if(string.IsNullOrWhiteSpace(root))continue;
