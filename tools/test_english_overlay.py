@@ -60,6 +60,21 @@ class EnglishOverlayTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             apply_section_notes(rows, bindings, [doc])
 
+    def test_mixed_base_and_overlay_apparatus(self):
+        rows = {"w": {"2": {"editorial_note": "old"}}}
+        bindings = {("w", "1"): ("L1", "hash1"), ("w", "2"): ("L2", "hash2")}
+        def note(ref):
+            return {"ref": ref, "label": "L" + ref, "source_grc_sha256": "hash" + ref,
+                    "el": "Σημείωση", "en": "Note", "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"}
+        doc = {"entries": {"w": {"section_notes": [note("1"), note("2")]}}}
+        apply_section_notes(rows, bindings, [doc])
+        self.assertEqual(set(rows["w"]), {"2"})
+        self.assertEqual(rows["w"]["2"]["editorial_note"], "Ελληνικά: Σημείωση\n\nEnglish: Note")
+        for invalid in ([note("1")], [note("1"), note("2"), note("3")],
+                        [note("2"), note("2")]):
+            with self.assertRaises(ValueError):
+                apply_section_notes(rows, bindings, [{"entries": {"w": {"section_notes": invalid}}}])
+
     def test_bad_blob(self):
         self.write()
         (self.root/"p.json").write_bytes(b"tampered")
