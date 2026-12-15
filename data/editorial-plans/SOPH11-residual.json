@@ -63,7 +63,12 @@
       "source_grc_sha256": "8b932c1492b2648cbfee97f4f9b555d709871cb6bd05eb659720a6aebaf5230e",
       "category": "semantic_review",
       "reason": "ἔννομα έναντι strange· επιβεβαίωση από κριτική έκδοση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_partial_resolution": {
+        "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
+        "path": "data/editorial-corrections/SOPH12-base.json",
+        "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      }
     },
     {
       "work_id": "buo-ad",
@@ -81,7 +86,12 @@
       "source_grc_sha256": "5423e47691baa5ea954f71d6ae22e28ffe30b30286488063cb90d96e3c177f7b",
       "category": "semantic_review",
       "reason": "Διαφορετικός αποδέκτης της χειρονομίας στο σῇ ψαύσας χερί.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_partial_resolution": {
+        "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
+        "path": "data/editorial-corrections/SOPH12-base.json",
+        "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      }
     },
     {
       "work_id": "buo-ac",
@@ -99,7 +109,12 @@
       "source_grc_sha256": "58aac2ce9982dd94ec1c297cc8f730d21b9de43712a656ce34639941ef2ea5e0",
       "category": "semantic_review",
       "reason": "Η ιστορική κάρτα ανακτήθηκε, αλλά το δύσκολο μοῖρα καθαμερία παραμένει προς εκδοτικό έλεγχο.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_partial_resolution": {
+        "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
+        "path": "data/editorial-corrections/SOPH12-base.json",
+        "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      }
     },
     {
       "work_id": "buo-aj",
@@ -108,7 +123,12 @@
       "source_grc_sha256": "6ff9fd5506c5301a6fca5901f96f9dfcb987c905714327a3298eb32027ec6037",
       "category": "semantic_review",
       "reason": "Διαφορετικές ερμηνείες του ἄσκοπος ἁ λώβα.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_partial_resolution": {
+        "status": "GREEK_CORRECTION_APPLIED_EDITION_QUESTION_OPEN",
+        "path": "data/editorial-corrections/SOPH12-base.json",
+        "commit": "25be874b35786801c6fc4dcd367b4da5ba64c426"
+      }
     },
     {
       "work_id": "buo-aj",
@@ -171,7 +191,14 @@
       "source_grc_sha256": "10dcf4d2c0cecf523ca85cdb2750d38b6c93604d93c648d88329516e7da38acd",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 1,
+        "example": "[…] ὅπλων ἔκειτʼ ἀγὼν πέρι.",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-aa-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ac",
@@ -180,7 +207,14 @@
       "source_grc_sha256": "5e55ea9a3e1652b9c29572b21a568b9b80a06f89e6e0565792d7debf88417c06",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 4,
+        "example": "[…]",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ac-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ac",
@@ -189,7 +223,14 @@
       "source_grc_sha256": "551851db02d10799746e9874dbd369d2f378fa4980c3ea371ae7b2caafd49168",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 2,
+        "example": "[…]",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ac-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ag",
@@ -198,7 +239,14 @@
       "source_grc_sha256": "9708837ff03b5851fe7630e37d553049508ece35921c63d9a7f4200012e280e3",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 1,
+        "example": "περιώνυμε μᾶτερ ἀλεξιπό[ν]ο[ιο] θεοῦ ₍.₎....].ς ἀκειρεκόμας.[.]ενάρξομαι [ὕμ]νον ἐγερσιβόαν ₍.₎.....]νεσι[.]ευεπ.[....].[...].[.]αν[...]οβοα [ ]συρίγμασι μιγνύ[μεν]ον[ln_5][]σι Κεκροπιδῶν [ἐπ]ιτάρροθον []. μόλοις",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ag-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -207,7 +255,14 @@
       "source_grc_sha256": "21a67053e2d55370cc2abee551f2ab20f9315e4ffd73b9433bc8ecd97a48207d",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 60,
+        "example": "]κιο[",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -216,7 +271,14 @@
       "source_grc_sha256": "1e3be8f74775398327de8554326742e64880e6515f30b379ffa0c1dd857e2177",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 12,
+        "example": "ἴθʼ ἄγε δ[… ]",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -225,7 +287,14 @@
       "source_grc_sha256": "50f79dca5d69b17627b8c3dcda1bfe1adb0470a078bffe9288ea683e203f9986",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 20,
+        "example": "θεὸς Τύχη [κ]αὶ δαῖμον ἰθυντήριε,",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -234,7 +303,14 @@
       "source_grc_sha256": "12911b0486a0885ad02e05a91b1fa838a2486f8f71fef32ef47d23cf9d48ec84",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 18,
+        "example": "θεὸς θεὸς θεὸς θεός· ἔα [ἔα·",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -243,7 +319,14 @@
       "source_grc_sha256": "c7ce35a1ffc66fff19d82edf7835e6db98cc868a8c87deee35f0d6b5acf63e0f",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 23,
+        "example": "ἐν πρώτῳ τίς ὅδε τροπ[ῳ;",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -252,7 +335,14 @@
       "source_grc_sha256": "2c7d738732e9b201c2d25728868a5125162ec7ee6a32e59e0c55c5e25931ef2f",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 19,
+        "example": "πάτερ, τί σιγᾷς; μῶν ἀληθ[ὲς εἴπομεν;",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -261,7 +351,14 @@
       "source_grc_sha256": "9c078cb25b16b4b4254baa62d6f7fcb2d672b082a93cfff775f172d07318c07a",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 17,
+        "example": "θῆρες, τί [τό]νδε χλοερὸν ὑλώδη πάγον",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -270,7 +367,14 @@
       "source_grc_sha256": "27e34374ad204cf4ad45f8786f95a3ef26d47445925e90eb9a1c7a263151f581",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 36,
+        "example": "ταῦτʼ ἔστʼ ἐκείνων νῦν [ τρόπων πεπαίτερα,",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -279,7 +383,14 @@
       "source_grc_sha256": "5876e1fb0de75462da4ae82478464f5a32b44f7f2272b9418055b2cf84d642b1",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 7,
+        "example": "ἄφραστ[ο …] παῖς βοῆς",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -288,7 +399,14 @@
       "source_grc_sha256": "f000a0e6b9e334f75fea6456404f6dc01945867dab260f1e5074440483e8fe76",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 24,
+        "example": "ποῖός τις ἦν εἶδος; πρ[ο]μήκης, ἢ ʼπίκυρτος, ἢ βραχύς;",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -297,7 +415,14 @@
       "source_grc_sha256": "d700ea23b2f11e2ec42cfe793694be012ebcef2a63c0986026b2421dbab73ab8",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 12,
+        "example": "[τίς ἔχει πλά]νη σε; τίνα κλοπὴν ὠνείδις[ας;",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -306,7 +431,14 @@
       "source_grc_sha256": "01b967fdd0057d2e3d97d5c0104d17edf7d6a12901ea562b1b21b31d43aeea8f",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 3,
+        "example": "που δοράς [ ἢ] ʼπὸ τῶν Λοξίου.",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     },
     {
       "work_id": "buo-ai",
@@ -315,11 +447,27 @@
       "source_grc_sha256": "293c070d5fd755d685a970f7738d4559949051cebc0fa72f84b6636093eade5c",
       "category": "source_lacuna_or_critical_mark",
       "reason": "Ρητό σημείο κενού ή κριτικής σήμανσης στο αρχαίο κείμενο· διατήρηση, έλεγχος της κριτικής έκδοσης χωρίς αυθαίρετη συμπλήρωση.",
-      "publication_ready": false
+      "publication_ready": false,
+      "soph12_source_check": {
+        "status": "SOURCE_MARK_CONFIRMED_EXTERNAL_EDITION_PENDING",
+        "marked_lines": 32,
+        "example": "[ὁ Ζ]εὺς γὰρ ]",
+        "source_path": "data/library-audit/P861/fe8f3f690ac3/series-buo-ai-source.json",
+        "decision": "Preserve source-critical marks; do not reconstruct or count as a translation gap."
+      }
     }
   ],
   "counts": {
     "priority_records": 34,
     "source_lacuna_or_critical_mark": 17
+  },
+  "soph12": {
+    "source_marks_checked": 17,
+    "greek_corrections": 4,
+    "fully_closed_priority_records": 0,
+    "new_comparison_records": 0,
+    "independent_certifications": 0,
+    "provenance_fix_commit": "26cbc1c023ce94ebf406e817b1ba1602306759ec",
+    "note": "34 priority records remain open pending edition comparison or independent review; source-mark verification is not external edition certification."
   }
 }
