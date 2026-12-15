@@ -270,12 +270,36 @@ public partial class MainWindow : Window
         var panel=new DockPanel{Margin=new Thickness(12)};
         var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
         var progress=new ProgressBar{Minimum=0,Maximum=1,Height=7,Margin=new Thickness(4)};
+        System.Windows.Automation.AutomationProperties.SetName(rows,"Αποτελέσματα αναζήτησης πλήρους κειμένου");
+        System.Windows.Automation.AutomationProperties.SetName(progress,"Πρόοδος αναζήτησης βιβλιοθήκης");
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
         var cancel=new Button{Content="Διακοπή αναζήτησης",Margin=new Thickness(4)};
         var top=new StackPanel();top.Children.Add(status);top.Children.Add(progress);top.Children.Add(cancel);DockPanel.SetDock(top,Dock.Top);panel.Children.Add(top);panel.Children.Add(rows);
         var dialog=ReferenceWindow(wordMode?"Ακριβής λέξη · όλη η βιβλιοθήκη":"Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
         var stop=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
         dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
-        void Go(){if(rows.SelectedItem is LibraryHit15 hit && _repository.Works.FirstOrDefault(w=>w.Id==hit.WorkId) is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;int i=_viewModel.TableOfContents.ToList().FindIndex(s=>s.Ref==hit.SectionRef);if(i<0){MessageBox.Show(this,"Το χωρίο δεν βρέθηκε στην τρέχουσα έκδοση.");return;}_viewModel.TocSelectedIndex=i;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
+        void Go()
+        {
+            if(rows.SelectedItem is not LibraryHit15 hit)return;
+            try
+            {
+                var works=_repository.Works.Where(w=>w.Id==hit.WorkId).Take(2).ToArray();
+                if(works.Length!=1){status.Text="Το έργο λείπει ή έχει διπλό αναγνωριστικό. Δεν άλλαξε η ανάγνωση.";return;}
+                var w=works[0];
+                // Resolve against the live book before changing the current reading session.
+                var book=ReferenceEquals(w,_viewModel.SelectedWork)?_viewModel.CurrentBook:_repository.ReadBook(w);
+                var matches=book?.Sections.Select((s,i)=>(s,i)).Where(x=>!string.IsNullOrWhiteSpace(hit.SectionRef)&&x.s.Ref==hit.SectionRef).Take(2).ToArray();
+                if(matches==null||matches.Length!=1){status.Text="Το χωρίο λείπει ή έχει διπλή αναφορά. Δεν άλλαξε η ανάγνωση.";return;}
+                _viewModel.SelectedWork=w;
+                int index=matches[0].i;
+                if(index>=_viewModel.TableOfContents.Count||_viewModel.TableOfContents[index].Ref!=hit.SectionRef)
+                {status.Text="Η έκδοση άλλαξε. Επαναλάβετε την αναζήτηση.";return;}
+                _viewModel.TocSelectedIndex=index;
+                if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();
+                dialog.Close();
+            }
+            catch(Exception ex){status.Text="Αδυναμία μετάβασης στο χωρίο: "+ex.Message;}
+        }
         rows.MouseDoubleClick+=(_,_)=>Go();rows.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         var report=new Progress<(int Done,int Total)>(v=>{if(!closed){progress.Value=v.Total==0?0:(double)v.Done/v.Total;status.Text=$"Ελέγχθηκαν {v.Done:N0}/{v.Total:N0} έργα";}});
         dialog.Show();
