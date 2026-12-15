@@ -93,7 +93,7 @@ public partial class MainWindow : Window
         try
         {
             UpdateHeader15(1600);if(Grid.GetRow(HeaderActions15)!=0||Grid.GetColumn(HeaderActions15)!=1)throw new InvalidOperationException("Wide header");
-            UpdateHeader15(960);if(Grid.GetRow(HeaderActions15)!=2||Grid.GetColumnSpan(HeaderActions15)!=2)throw new InvalidOperationException("Compact header");
+            UpdateHeader15(960);if(Grid.GetRow(HeaderActions15)!=(_focused?0:2)||Grid.GetColumnSpan(HeaderActions15)!=(_focused?1:2))throw new InvalidOperationException("Compact header");
             ThemeManager.SetReaderPaper(3);if(ThemeManager.ReaderPaperMode!=3)throw new InvalidOperationException("Independent reader paper");
             var colors=ThemeManager.ReaderColors(ThemeManager.Current,3);if(ThemeManager.Contrast(colors.Paper,colors.Ink)<4.5)throw new InvalidOperationException("Reader contrast");
             ThemeManager.SetReducedMotion(true);if(!App15IconMotion.UserReduced)throw new InvalidOperationException("Reduced motion");
@@ -105,10 +105,15 @@ public partial class MainWindow : Window
         Width=MinWidth;Height=MinHeight;
         if(!_focused)ToggleReaderFocus();
         _viewModel.SetTripleCommand.Execute(null);
+        UpdateHeader15(MinWidth);
+        UpdateLayout();
+        var frame=new System.Windows.Threading.DispatcherFrame();
+        Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle,new Action(()=>frame.Continue=false));
+        System.Windows.Threading.Dispatcher.PushFrame(frame);
         UpdateLayout();
         if(!LeftReader.IsVisible||!RightReader.IsVisible||!ThirdReader.IsVisible||
             new[]{LeftReader,RightReader,ThirdReader}.Any(r=>r.ActualWidth<45||r.ActualHeight<180))
-            throw new InvalidOperationException("Triple reader pane clipped at minimum window size");
+            throw new InvalidOperationException($"Triple reader pane clipped at minimum window size; window={ActualWidth:F1}x{ActualHeight:F1}; header={ShellHeader.ActualHeight:F1}; panes={string.Join(", ",new[]{LeftReader,RightReader,ThirdReader}.Select(r=>$"{r.ActualWidth:F1}x{r.ActualHeight:F1}"))}");
         return LeftReader.ActualHeight;
     }
     private void ShowFindHit(int pane,int start,int length)
@@ -152,11 +157,17 @@ public partial class MainWindow : Window
     }
     private void UpdateHeader15(double width)
     {
-        bool compact=width<1180;
-        Grid.SetColumnSpan(HeaderBrand15,compact?2:1);
-        Grid.SetRow(HeaderActions15,compact?2:0);Grid.SetColumn(HeaderActions15,compact?0:1);Grid.SetColumnSpan(HeaderActions15,compact?2:1);
-        HeaderActions15.HorizontalAlignment=compact?HorizontalAlignment.Left:HorizontalAlignment.Right;
-        HeaderActions15.Margin=compact?new Thickness(0,5,0,0):new Thickness(0);
+        bool compact=width<1180, compactReader=compact&&_focused;
+        bool stacked=compact&&!_focused;
+        Grid.SetColumnSpan(HeaderBrand15,stacked?2:1);
+        Grid.SetRow(HeaderActions15,stacked?2:0);Grid.SetColumn(HeaderActions15,stacked?0:1);Grid.SetColumnSpan(HeaderActions15,stacked?2:1);
+        HeaderActions15.HorizontalAlignment=stacked?HorizontalAlignment.Left:HorizontalAlignment.Right;
+        HeaderActions15.Margin=stacked?new Thickness(0,5,0,0):new Thickness(0);
+        HeaderGrid15.Margin=compactReader?new Thickness(14,4,14,4):new Thickness(14,10,14,10);
+        HeaderBrandText15.Visibility=compactReader?Visibility.Collapsed:Visibility.Visible;
+        System.Windows.Automation.AutomationProperties.SetName(HeaderBrand15,"Ελληνική Γραμματεία");
+        HeaderSearch15.Margin=compactReader?new Thickness(0,3,0,0):new Thickness(0,8,0,0);
+        SearchBox.Height=compactReader?34:42;
     }
     private void ReaderPaper15_OnChanged(object sender,SelectionChangedEventArgs e)
     {
@@ -756,6 +767,7 @@ public partial class MainWindow : Window
         NavigationPanel.Visibility=!_focused && NavColumn.Width.Value>0?Visibility.Visible:Visibility.Collapsed;
         NavigationButton.IsEnabled=!_focused;
         FocusButton.Content=_focused?"Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
+        UpdateHeader15(ActualWidth);
     }
     private void Library_OnDoubleClick(object sender,MouseButtonEventArgs e)
     {
