@@ -1,0 +1,421 @@
+{
+  "format": "HELLENIKA source-bound Greek editorial review v1",
+  "pass": "MULTI300-04D1",
+  "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "reconciled_head": "d3804f4946f3d94f8b2952d5421a97407295dc2f",
+  "scope": "Greek comparison against source exports and translation deltas; 54 prior EP/BIL/BDQ/CTE/MULTI/SHORT review and audit files screened. fcs-ac 5, kqy-ab 1 and ccg-ae 1 excluded because no translation delta. brw-ad 8–9 repeat 6–7 within witness. No independent certification or unique literary-content claim.",
+  "counts": {
+    "works": 6,
+    "sections": 27,
+    "el_changed": 6,
+    "new_en": 0
+  },
+  "works": [
+    {
+      "work_id": "efg-ac",
+      "title": "Ἀποσπάσματα περὶ Δελφῶν καὶ Γεωργίας",
+      "bundle": "eulogikon-efg-ac",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-efg-ac-source.json",
+      "source_blob": "9e73b6a077e84c0aab77750ce87b3311b014ebfc",
+      "sections": [
+        {
+          "work_id": "efg-ac",
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "ed369c1307af3bfdede7ef7c739f5b159534690171cfc94a8c11da207c97508f",
+          "delta_pass": 498,
+          "delta_git_blob": "b5e4ae7d2726a75b7d4b4c03b95d59b3f4b036ba",
+          "original_el": "Έπειτα, αφού ζωγραφίστηκε, αφιερώθηκε και στους Δελφούς· πάντοτε γεωργός, για την επόμενη χρονιά",
+          "revised_el": "Έπειτα, αφού ζωγραφίστηκε, αφιερώθηκε και στους Δελφούς· πάντοτε γεωργός, για την επόμενη χρονιά",
+          "editorial_note": "γραφείς: μετοχή παθητικού αορίστου, πιθανώς εικονισμένος· εἰς νέωτα το επόμενο έτος.",
+          "source_text": "ἔπειτα κἀν Δελφοῖσιν ἀνετέθη γραφείς· ἀεὶ γεωργὸς εἰς νέωτα",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "efg-ac",
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "9a941f79b345c29c1e552f213a3aafc0c0f1d4c8875781e9bce589eeb189ce8f",
+          "delta_pass": 498,
+          "delta_git_blob": "b5e4ae7d2726a75b7d4b4c03b95d59b3f4b036ba",
+          "original_el": "ήταν καλός, πρώτα",
+          "revised_el": "ήταν καλός, πρώτα",
+          "editorial_note": "χρηστός: καλός/ικανός· πρῶτον συνδέεται με την επόμενη ενέργεια.",
+          "source_text": "χρηστὸς ἦν, πρῶτον",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "efg-ac",
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "35a62be4c3b95626870196ce54564e4e00f1b6008e4042320a87b60837cf49f6",
+          "delta_pass": 498,
+          "delta_git_blob": "b5e4ae7d2726a75b7d4b4c03b95d59b3f4b036ba",
+          "original_el": "αποφεύγοντας τη μεγάλη πείνα.",
+          "revised_el": "αποφεύγοντας τη μεγάλη πείνα.",
+          "editorial_note": "ἀποφεύγων: αποφεύγει/ξεφεύγει· πολύς προσδιορίζει τον λιμό.",
+          "source_text": "πολὺ τὸν λιμὸν ἀποφεύγων.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "efg-ac",
+          "ref": "4",
+          "label": "book 2",
+          "source_grc_sha256": "dc32aa3d822ddd89c6f4365be84926df28a6d9e0304a91fcdd03649a860af342",
+          "delta_pass": 498,
+          "delta_git_blob": "b5e4ae7d2726a75b7d4b4c03b95d59b3f4b036ba",
+          "original_el": "Και ο ταύρος είναι αυτός που οδηγείται κοντά στον ναό.",
+          "revised_el": "Και ο ταύρος είναι αυτός που οδηγείται κοντά στον ναό.",
+          "editorial_note": "πρὸς τῷ νεῴ: κοντά στον ναό, όχι κατ’ ανάγκην προς τον ναό.",
+          "source_text": "ὁ δὲ ταῦρός ἐστιν ἀγόμενος πρὸς τῷ νεῴ.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "efg-ac",
+          "ref": "5",
+          "label": "book 3",
+          "source_grc_sha256": "7fca6a698273d8737b4c30afcf4462b9f2c51245fc8203cee47082f1aea972f0",
+          "delta_pass": 498,
+          "delta_git_blob": "b5e4ae7d2726a75b7d4b4c03b95d59b3f4b036ba",
+          "original_el": "και να έχει προστασία [ή: άμυνα].",
+          "revised_el": "και να έχει προστασία [ή: άμυνα].",
+          "editorial_note": "κἄχειν: συμπτυγμένη ανάγνωση, ἄμυνα προστασία/άμυνα, συμφραζόμενα ελλιπή.",
+          "source_text": "κἄχειν ἄμυναν.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "brw-af",
+      "title": "Ἀποσπάσματα Ὕμνων",
+      "bundle": "eulogikon-brw-af",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-brw-af-source.json",
+      "source_blob": "24b1cb71ac6ffd6b9622c68da7ed0a0340e5ce13",
+      "sections": [
+        {
+          "work_id": "brw-af",
+          "ref": "1",
+          "label": "book 1",
+          "source_grc_sha256": "e6ca34a59d55bf08c0bfa4fcaaa7ce6e21263553d8f49994f53feb1d743a9094",
+          "delta_pass": 499,
+          "delta_git_blob": "c1e0678af7fcec82194f3462a3579c122dcf8a85",
+          "original_el": "[…] σήκω [ή: ξεσήκωσε] […] Λοξία […]",
+          "revised_el": "[…] σήκω [ή: ξεσήκωσε] […] Λοξία […]",
+          "editorial_note": "ὀρνυ-: φθαρμένη ρηματική ρίζα· Λοξίας προσωνύμιο Απόλλωνα, δεν συμπληρώνεται η πτώση.",
+          "source_text": "[ln_1]ὀρνυ[ ] Λοξίᾱ[ ]",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-af",
+          "ref": "2",
+          "label": "book 2",
+          "source_grc_sha256": "14eec1ed1b7e3ec31ca07de344e79badb5670ae6b3184f0002538cff9aca17e9",
+          "delta_pass": 499,
+          "delta_git_blob": "c1e0678af7fcec82194f3462a3579c122dcf8a85",
+          "original_el": "Εκάτη [δαδοφόρε], […] κόρη της Νύχτας με τους μεγάλους κόλπους, εσύ […]",
+          "revised_el": "Εκάτη [δαδοφόρε], […] κόρη της Νύχτας με τους μεγάλους κόλπους, εσύ […]",
+          "editorial_note": "μεγαλοκόλπου: επίθετο Νυκτός· θύγατερ κλητική· τα κενά παραμένουν.",
+          "source_text": "[ln_1]Ἑκάτα[ δαϊδοφόρε] ταν ἱε[ρ] Νυκτὸς μεγαλοκόλπου θύγατερ σὺ κα[ ][ln_5]βα.[ ]",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-af",
+          "ref": "3",
+          "label": "book 3",
+          "source_grc_sha256": "3bacd33d0ff8302baad9595147e252c9cf8453a6c41be008b8c2c882f3ee5a1c",
+          "delta_pass": 499,
+          "delta_git_blob": "c1e0678af7fcec82194f3462a3579c122dcf8a85",
+          "original_el": "Αλίμονο, παιδί μας, φάνηκε συμφορά μεγαλύτερη απ’ όση μπορεί κανείς να θρηνήσει, όμοια με τα ανείπωτα.",
+          "revised_el": "Αλίμονο, παιδί μας, φάνηκε συμφορά μεγαλύτερη απ’ όση μπορεί κανείς να θρηνήσει, όμοια με τα ανείπωτα.",
+          "editorial_note": "μεῖζον ἢ πενθεῖν: υπερβαίνει τη δυνατότητα πένθους· ἀφθέγκτοισιν όσα δεν εκφέρονται.",
+          "source_text": "Αἰαῖ τέκος ἁμέτερον, μεῖζον ἢ πενθεῖν ἐφάνη κακόν, ἀφθέγκτοισιν ἶσον.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-af",
+          "ref": "4",
+          "label": "book 4",
+          "source_grc_sha256": "ce5c5c001859b21d94965dbc8d347d071996a041755ce127267e02c6d1342d23",
+          "delta_pass": 499,
+          "delta_git_blob": "c1e0678af7fcec82194f3462a3579c122dcf8a85",
+          "original_el": "Κελεός [κύριο όνομα ή ονομασία πτηνού].",
+          "revised_el": "Κελεός [κύριο όνομα ή ονομασία πτηνού].",
+          "editorial_note": "Κελεός: αμφίσημο μεταξύ κυρίου ονόματος και πτηνού, χωρίς συμφραζόμενα.",
+          "source_text": "Κελεός",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "fcs-ac",
+      "title": "Ἀποσπάσματα τῶν Νηρηίδων",
+      "bundle": "eulogikon-fcs-ac",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-fcs-ac-source.json",
+      "source_blob": "fdbf1a0274100c978a02ddc2049d504468ee94fc",
+      "sections": [
+        {
+          "work_id": "fcs-ac",
+          "ref": "1",
+          "label": "book 1",
+          "source_grc_sha256": "2649fa4a81be1c23c98c3342deb43654868da0f66b5d1f6d5f32f2d48864a107",
+          "delta_pass": 500,
+          "delta_git_blob": "d2de67adc0467b15aecfa8e8b57ce61bf7016f62",
+          "original_el": "Νηρηίδες.",
+          "revised_el": "Νηρηίδες.",
+          "editorial_note": "Νηρῇδες: τίτλος ή ονομαστική πληθυντικού· διατηρείται.",
+          "source_text": "Νηρῇδες.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "fcs-ac",
+          "ref": "2",
+          "label": "book 2",
+          "source_grc_sha256": "80ba17afb15a19a544db5700603c286295648be44dd83b642774e56253f0f472",
+          "delta_pass": 500,
+          "delta_git_blob": "d2de67adc0467b15aecfa8e8b57ce61bf7016f62",
+          "original_el": "τον αγράμματο, αυτόν που δεν κοπιάζει.",
+          "revised_el": "τον αγράμματο, αυτόν που δεν κοπιάζει [ή: που δεν υποφέρει από κόπο].",
+          "editorial_note": "ἀναλφάβητος: αγράμματος· ἄπονος: που δεν καταβάλλει κόπο ή είναι απαλλαγμένος από κόπο.",
+          "source_text": "τὸν ἀναλφάβητον, τὸν ἄπονον.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "fcs-ac",
+          "ref": "3",
+          "label": "book 3",
+          "source_grc_sha256": "abab04be962584bc506a37d78286c3031c0f348e089c9dd6bc3675c60c34d7f4",
+          "delta_pass": 500,
+          "delta_git_blob": "d2de67adc0467b15aecfa8e8b57ce61bf7016f62",
+          "original_el": "Μα έχουμε πιαστεί σε λαβή από την οποία δεν υπάρχει διαφυγή.",
+          "revised_el": "Μα έχουμε πιαστεί σε λαβή από την οποία δεν υπάρχει διαφυγή.",
+          "editorial_note": "εἰλήμμεθα: παρακείμενος παθητικής φωνής· λαβή ἄφυκτος αναπόδραστη λαβή.",
+          "source_text": "ἀλλ’ εἰλήμμεθα λαβὴν ἄφυκτον.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "fcs-ac",
+          "ref": "4",
+          "label": "book 4",
+          "source_grc_sha256": "c0a87426331eae434bde498eb543c0e0f098ea0efb9fbdc14b5d07e1dbfc3412",
+          "delta_pass": 500,
+          "delta_git_blob": "d2de67adc0467b15aecfa8e8b57ce61bf7016f62",
+          "original_el": "Αν μάθω πως κοιμήθηκες έστω και τον αηδονίσιο ύπνο της νύχτας, τον εαυτό σου να κατηγορείς.",
+          "revised_el": "Αν μάθω πως κοιμήθηκες έστω και τον αηδονίσιο ύπνο της νύχτας, τον εαυτό σου να κατηγορείς.",
+          "editorial_note": "ἀποδαρθόντα: μετοχή αορίστου του ἀποδαρθάνω, αποκοιμιέμαι· σαυτὸν αἰτιῶ προστακτική.",
+          "source_text": "εἰ πεύσομαί 〈σε κἂν〉 τὸν ἀηδόνιον ὕπνον τῆς νυκτὸς ἀποδαρθόντα, σαυτὸν αἰτιῶ.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "fcs-ac",
+          "ref": "6",
+          "label": "book 6",
+          "source_grc_sha256": "537d13ab5e0c59153924dc9abead568c572b4d7eade1f8c18c7eee2a64b6e343",
+          "delta_pass": 500,
+          "delta_git_blob": "d2de67adc0467b15aecfa8e8b57ce61bf7016f62",
+          "original_el": "σχίζοντας πολλά αντίστροφα ρεύματα των κυμάτων.",
+          "revised_el": "σχίζοντας πολλά αντίστροφα ρεύματα των κυμάτων.",
+          "editorial_note": "ἀναρρόας: αντίρροα ρεύματα/αναρροές, ῥηγνύς διασπώντας.",
+          "source_text": "ῥηγνὺς δὲ πολλὰς κυμάτων ἀναρρόας.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "kqy-ab",
+      "title": "Ἀπόσπασμα",
+      "bundle": "eulogikon-kqy-ab",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-kqy-ab-source.json",
+      "source_blob": "70b8172003644ac7cbe7089d1769c87df6faae76",
+      "sections": [
+        {
+          "work_id": "kqy-ab",
+          "ref": "2",
+          "label": "6bis.(l1)",
+          "source_grc_sha256": "2124b45259161ee68e2e0819d168a5419d47282f2248160d217bedb83251d583",
+          "delta_pass": 504,
+          "delta_git_blob": "d9e403849ea685c76e30ceccddd993fe64c47f9e",
+          "original_el": "[Σχόλιο Β στον Αλκμάνα, έκδ. Page.] […] Ο Σωσίβιος δηλώνει ότι το έθνος των [Ιβήρων] […] βρίσκεται […] προσάγοντας […] μάρτυρα […]",
+          "revised_el": "[Σχόλιο Β στον Αλκμάνα, έκδ. Page.] […] Ο Σωσίβιος δηλώνει ότι το έθνος των [Ιβήρων] […] βρίσκεται […] προσάγοντας […] μάρτυρα […]",
+          "editorial_note": "Σωσίβιος αποκατεστημένο κύριο όνομα· Ἰβηνῶν αποκατάσταση, όχι βέβαιη ανάγνωση· η βιβλιογραφική ένδειξη δεν θεωρείται αρχαία φράση.",
+          "source_text": "[Taf. 5]; Schol. B Alkm. F 1, 59 Page [Lyrica Graeca selecta, 1958, 7]): ... Σω [ σίβιος δὲ τὸ τ]ῶν ˈ [Ἰβηνῶ]ν ἔθνος ἀποφ[αίνει .... ] . ριˈ[ ] κεῖσθαι προσα[γόμενος .. ] . δοˈ[ μ]άρτυν ...",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "ccg-ae",
+      "title": "Ἀποσπάσματα περὶ Διονύσου καὶ Ἔρωτος",
+      "bundle": "eulogikon-ccg-ae",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-ccg-ae-source.json",
+      "source_blob": "6e17733bca631da4bceff9f026dc06642bbd1368",
+      "sections": [
+        {
+          "work_id": "ccg-ae",
+          "ref": "2",
+          "label": "5",
+          "source_grc_sha256": "42dc6f63c66bcd3336834eb1dc2cf5334c9064b0a3c9c7c0adbe856359471009",
+          "delta_pass": 505,
+          "delta_git_blob": "19c8254d3bba2efb790bd610b6c947848c5a218c",
+          "original_el": "Το αδάμαστο παιδί με όψη ταύρου, νέο και όχι νέο, τον γλυκύτατο υπηρέτη των βροντερών ερώτων, το κρασί που ξεσηκώνει τον νου, άρχοντα των ανθρώπων.",
+          "revised_el": "Το αδάμαστο παιδί με όψη ταύρου, νέο και όχι νέο, τον γλυκύτατο υπηρέτη των βροντερών ερώτων, το κρασί που ξεσηκώνει τον νου, άρχοντα των ανθρώπων.",
+          "editorial_note": "ἄδαμον: αδάμαστο· ταυρωπόν με όψη ταύρου· ἀερσίνοον διεγείρει τον νου.",
+          "source_text": "ἄδαμον παῖδα ταυρωπόν, νέον οὐ νέον, ἥδιστον πρόπολον βαρυγδούπων ἐρώτων, οἶνον ἀερσίνοον ἀνθρώπων πρύτανιν.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "ccg-ae",
+          "ref": "3",
+          "label": "6",
+          "source_grc_sha256": "64e9f78cef6ebdf01e2a1757e849d7ed76f2c8a8e418ffe918c668c9f4b74cd4",
+          "delta_pass": 505,
+          "delta_git_blob": "19c8254d3bba2efb790bd610b6c947848c5a218c",
+          "original_el": "Περιμέναμε το πρωινό αστέρι που διασχίζει τον αέρα, πρόδρομο του ήλιου με λευκή φτερούγα.",
+          "revised_el": "Περιμέναμε το πρωινό αστέρι που διασχίζει τον αέρα, πρόδρομο του ήλιου με λευκή φτερούγα.",
+          "editorial_note": "ἀοῖον: πρωινό· ἀεροφοίταν που κινείται στον αέρα· πρόδρομον αιτιατική προς ἀστέρα.",
+          "source_text": "ἀοῖον ἀεροφοίταν ἀστέρα μείναμεν, ἀελίου λευκᾶι πτέρυγι πρόδρομον.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "ccg-ae",
+          "ref": "4",
+          "label": "7",
+          "source_grc_sha256": "9ffe1b85b97b9da1d604b85bc3f823720257327254d52f34852ed4415f798182",
+          "delta_pass": 505,
+          "delta_git_blob": "19c8254d3bba2efb790bd610b6c947848c5a218c",
+          "original_el": "Ούτε αυτός, χτυπημένος στο σώμα και στις διφυείς κόρες [αβέβαιη αναφορά], ξεχνά την ανδρεία του, αλλά μιλά με λιγοστή δύναμη· προτίμησε τον θάνατο από τη δουλεία.",
+          "revised_el": "Ούτε αυτός, χτυπημένος στο σώμα και στις διφυείς κόρες [αβέβαιη αναφορά], ξεχνά την ανδρεία του, αλλά μιλά με λιγοστή δύναμη· προτίμησε τον θάνατο από τη δουλεία.",
+          "editorial_note": "προβέβουλε: παρακείμενος του προτιμώ· διφυεῖς κόρας αμφίβολη σημασία, δεν επιβάλλεται ταύτιση.",
+          "source_text": "οὐδ’ ὅ γε σῶμα τυπεὶς διφυεῖς τε κόρας ἐπιλάθεται ἀλκᾶς, ἀλλ’ ὀλιγοδρανέων φθογγάζεται· θάνατον δ’ ὅ γε δουλοσύνας προβέβουλε.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "brw-ad",
+      "title": "Ἐρωτικὰ Ἀποσπάσματα",
+      "bundle": "eulogikon-brw-ad",
+      "source_path": "data/library-audit/P220/0343e7dfd823/short-brw-ad-source.json",
+      "source_blob": "f98207f79d5b2434c6552574ff175d21c2f176d3",
+      "sections": [
+        {
+          "work_id": "brw-ad",
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "64d7139d70d66c80afa736e6621bfc030b91dfe9cf5deb5ee6b23e5db328b3e8",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "[…] όταν εκτοξεύει από την αγκύλη [του κοττάβου κάτι]",
+          "revised_el": "[…] όταν εκτοξεύει από την αγκύλη [του κοττάβου κάτι]",
+          "editorial_note": "ἀγκύλη: εδώ πιθανώς λαβή/κίνηση κοττάβου, ελλιπές αντικείμενο του ἵησι.",
+          "source_text": "... εὖτε τὴν ἀπ’ ἀγκύλης ἵησι",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "6ad708df809a3fb5f1578f8200a5c175d5df1d9d03dbca9ac800120c0d4b7cc1",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "σ' αυτούς",
+          "revised_el": "σ' αυτούς",
+          "editorial_note": "τοῖσδε δεικτική δοτική που συνεχίζεται στον επόμενο στίχο.",
+          "source_text": "τοῖσδε",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "0fac8f4413d25e9b5646a3a394d372473d398a6486d8e676c38c2e7ff3c3889f",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "τους νεαρούς, τεντώνοντας απέναντί τους τον λευκό βραχίονα.",
+          "revised_el": "τους νεαρούς, τεντώνοντας απέναντί τους τον λευκό βραχίονα.",
+          "editorial_note": "τοῖς νεανίαις επεξήγηση του τοῖσδε· ἀντείνασα μετοχή θηλυκού, τέντωσε προς αυτούς.",
+          "source_text": "τοῖς νεανίαις λευκὸν ἀντείνασα πῆχυν",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "4",
+          "label": "book 2",
+          "source_grc_sha256": "c5095b4273b74a0fcab9f925e1ff307432cfa901376cff8ac4d275cecf293de0",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "Πράγματι, όμορφος είναι ο Θεόκριτος· δεν βλέπεις μόνο έναν από τους ανθρώπους [αμφίβολη σύνταξη].",
+          "revised_el": "Πράγματι, όμορφος είναι ο Θεόκριτος· δεν είσαι ο μόνος άνθρωπος που το βλέπει.",
+          "editorial_note": "μοῦνος ονομαστική υποκειμένου του ὁρᾷς, όχι αιτιατική αντικειμένου.",
+          "source_text": "Ἦ καλὸς Θεόκριτος· οὐ μοῦνος ἀνθρώπων ὁρᾷς.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "5",
+          "label": "book 3.1",
+          "source_grc_sha256": "c8fc24903076f0f3c826c99cdde6f64a1e2454de1c02d80e75822492775f0184",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "[Κι εσύ] με",
+          "revised_el": "[Κι εσύ] με",
+          "editorial_note": "σύν: πρόθεση της δοτικής του επόμενου στίχου.",
+          "source_text": "[Σὺ δὲ σ]ὺν",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "6",
+          "label": "book 3.2",
+          "source_grc_sha256": "b4312c969907625481034a1ce7df6de27f7dc56d4902d1094fb3d4a2f8dd4cdc",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "μόνο έναν χιτώνα, μακριά από την αγαπημένη γυναίκα σου",
+          "revised_el": "μόνο έναν χιτώνα, στην αγαπημένη γυναίκα σου",
+          "editorial_note": "παρά με αιτιατική κατεύθυνσης και φεύγεις δηλώνει καταφυγή προς την αγαπημένη γυναίκα.",
+          "source_text": "χιτῶνι μούνῳ παρὰ τὴν φίλην γυναῖκα",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "7",
+          "label": "book 3.3",
+          "source_grc_sha256": "fc6bd7b4eacf1bea47b8863506510a0f892bd0c24a620cb331f8d81547d1a1fc",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "φεύγεις. […] μάχες […] απάτη […] και ψίθυρος […] επίορκος. [Κι εσύ] με",
+          "revised_el": "καταφεύγεις. […] μάχες […] απάτη […] και ψίθυρος […] επίορκος. [Κι εσύ] με",
+          "editorial_note": "φεύγεις: εδώ καταφεύγεις· οι φθαρμένες λέξεις παραμένουν χωριστές· επαναλαμβάνεται ο προηγούμενος στίχος.",
+          "source_text": "φεύγεις. [ ].μάχαις [][ln_5][ ]ο..[.].[ ]ς [.....]απατ[η]ς καὶ ψίθυ[ρος] [....ἐπ]ίορκος. [Σὺ δὲ σὺ]ν",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "8",
+          "label": "book 3.4",
+          "source_grc_sha256": "b4312c969907625481034a1ce7df6de27f7dc56d4902d1094fb3d4a2f8dd4cdc",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "μόνο έναν χιτώνα, μακριά από την αγαπημένη γυναίκα σου",
+          "revised_el": "μόνο έναν χιτώνα, στην αγαπημένη γυναίκα σου",
+          "editorial_note": "Επανάληψη του ref 6 μέσα στον μάρτυρα· ίδια απόδοση της κατεύθυνσης.",
+          "source_text": "χιτῶνι μούνῳ παρὰ τὴν φίλην γυναῖκα",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "brw-ad",
+          "ref": "9",
+          "label": "book 3.5",
+          "source_grc_sha256": "0ddf8e4bb5f758250acc69f23820aa1151b13141ef731d70a432c0f357210a75",
+          "delta_pass": 506,
+          "delta_git_blob": "cc429cf9b74711859a09ab8d43432b807f9a2561",
+          "original_el": "φεύγεις.",
+          "revised_el": "καταφεύγεις.",
+          "editorial_note": "Επανάληψη του φεύγεις· ίδια ερμηνεία.",
+          "source_text": "φεύγεις.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    }
+  ]
+}
