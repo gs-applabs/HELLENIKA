@@ -223,7 +223,7 @@
       <TextBlock Text="{Binding ReadError}" Foreground="OrangeRed" TextWrapping="Wrap" FontSize="11">
        <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding ReadError}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
       </TextBlock>
-      <ProgressBar Height="3" Maximum="100" Value="{Binding ReadingProgress,Mode=OneWay}" Margin="0,3,0,0" Foreground="{DynamicResource AccentBrush}" ToolTip="Θέση στο επιλεγμένο έργο"/>
+      <DockPanel Margin="0,5,0,0"><TextBlock DockPanel.Dock="Right" Text="{Binding ReadingPositionLabel}" Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="10,0,0,0"/><ProgressBar Height="6" Maximum="100" Value="{Binding ReadingProgress,Mode=OneWay}" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="Θέση στο έργο" VerticalAlignment="Center"/></DockPanel>
      </StackPanel>
      <StackPanel Grid.Row="1" Margin="0,0,0,4">
       <WrapPanel x:Name="ReaderTools" Orientation="Horizontal">
@@ -269,8 +269,8 @@
       </WrapPanel>
       <WrapPanel x:Name="ReaderActions" Orientation="Horizontal">
        <Button Click="DistractionFree_OnClick" ToolTip="Απόκρυψη εργαλείων· Esc για επιστροφή"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Focus"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon16}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Εστίαση (F10)" VerticalAlignment="Center"/></StackPanel></Button>
-       <Button Content="{Binding FavoriteLabel}" Command="{Binding ToggleFavoriteCommand}"/>
-       <Button Content="{Binding BookmarkButtonLabel}" Command="{Binding ToggleBookmarkCommand}" ToolTip="Τοπικός σελιδοδείκτης στην τρέχουσα ενότητα"/>
+       <Button ContentTemplate="{StaticResource App15HeartContent}" Content="{Binding FavoriteLabel}" Command="{Binding ToggleFavoriteCommand}"/>
+       <Button ContentTemplate="{StaticResource App15BookmarkContent}" Content="{Binding BookmarkButtonLabel}" Command="{Binding ToggleBookmarkCommand}" ToolTip="Τοπικός σελιδοδείκτης στην τρέχουσα ενότητα"/>
        <Button Click="SidePanel_OnClick" ToolTip="Πλαϊνή στήλη: σημειώσεις, πηγές και άδειες, οπισθόφυλλο, εξώφυλλο"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Document"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon10}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Σημειώσεις · Πηγές" VerticalAlignment="Center"/></StackPanel></Button>
        <Button x:Name="ToolsButton" Content="Εργαλεία ▾" Click="ToolsMenu_OnClick">
         <Button.ContextMenu>
@@ -292,7 +292,7 @@
         <TextBox.InputBindings><KeyBinding Key="Enter" Command="{Binding FindNextCommand}"/></TextBox.InputBindings>
        </TextBox>
        <Button Command="{Binding FindNextCommand}"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Search"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon17}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Επόμενο εύρημα" VerticalAlignment="Center"/></StackPanel></Button>
-       <TextBlock Text="{Binding FindStatus}" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Margin="8,0,0,0" FontSize="11"/>
+       <Button Content="Όλα τα ευρήματα" ContentTemplate="{StaticResource App15SearchContent}" Click="FindAll15_OnClick" AutomationProperties.Name="Όλα τα ευρήματα στο έργο"/><TextBlock Text="{Binding FindStatus}" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Margin="8,0,0,0" FontSize="11"/>
       </WrapPanel>
      </StackPanel>
      <Grid Grid.Row="2">
@@ -346,6 +346,7 @@
         <StackPanel>
          <Expander x:Name="NotesPanel" Header="Σημειώσεις και επεξηγήσεις" Foreground="{DynamicResource AccentBrush}" IsExpanded="True">
           <StackPanel Margin="4,8">
+           <TextBlock Text="{Binding AnnotationCaption}" TextWrapping="Wrap" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,8" FontSize="12"/>
            <TextBlock Text="{Binding SectionExplanation}" Foreground="{DynamicResource ForegroundBrush}" TextWrapping="Wrap" FontSize="12"/>
            <TextBlock Text="Προσωπικές σημειώσεις · αποθηκεύονται αυτόματα" Foreground="{DynamicResource MutedBrush}" Margin="0,8,0,3" TextWrapping="Wrap"/>
            <TextBox MinHeight="120" MaxHeight="260" Text="{Binding NoteText,UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Προσωπική σημείωση"/>

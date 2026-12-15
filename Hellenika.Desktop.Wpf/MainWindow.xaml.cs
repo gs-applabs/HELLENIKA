@@ -141,6 +141,25 @@ public partial class MainWindow : Window
         ThemeManager.Apply(mode);ThemeButton.Content=ThemeManager.Label;
         foreach(Window window in Application.Current.Windows)ThemeManager.ApplyTitleBar(window);
     }
+    private void FindAll15_OnClick(object sender,RoutedEventArgs e)
+    {
+        var query=_viewModel.FindText.Trim();
+        if(query.Length==0){FindBox.Focus();return;}
+        var rows=_viewModel.FindAllInWork(query);
+        var panel=new DockPanel{Margin=new Thickness(16)};
+        var caption=new TextBlock{Text=$"{rows.Count} ευρήματα ανά ενότητα και γλώσσα · όριο 300",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)};
+        DockPanel.SetDock(caption,Dock.Top);panel.Children.Add(caption);
+        var open=new Button{Content="Μετάβαση στην ενότητα",IsDefault=true,IsEnabled=false};
+        DockPanel.SetDock(open,Dock.Bottom);panel.Children.Add(open);
+        var list=new ListBox{ItemsSource=rows,DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        System.Windows.Automation.AutomationProperties.SetName(list,"Ευρήματα εντός έργου");panel.Children.Add(list);
+        var dialog=new Window{Owner=this,Title="Αποτελέσματα στο έργο",Width=850,Height=510,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
+        dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
+        void Go(){if(list.SelectedItem is MainViewModel.ReaderSearchResult hit){dialog.Close();_viewModel.TocSelectedIndex=hit.SectionIndex;}}
+        list.SelectionChanged+=(_,_)=>open.IsEnabled=list.SelectedItem is MainViewModel.ReaderSearchResult;
+        open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();
+        dialog.ShowDialog();
+    }
     private void WorkDetails15_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.SelectedWork is not { } work)return;
