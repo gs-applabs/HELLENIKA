@@ -55,3 +55,7 @@ User revised allocation to 20 GIGA passes per author, not 20 across four authors
 ## AES13 — Choephori complete textual comparison
 
 44 remaining catalogue anchors compared against the immutable source export, including two duplicated Greek source anchors (942a and 972); 2 Greek and 19 English targeted revisions staged; synopsis revised. Choephori 87/87 catalogue anchors (AES02 + AES12 + AES13). Cumulative 425/631 (67.35%) catalogue anchors compared, 8/10 fully compared works and 8/10 reviewed synopses; 206 records and two synopses remain. Both translation languages remain 631/631; no new coverage or independent certification. AES12 WPF 49475280495 and snapshot 49475280470 passed; P0 49475280682 cancelled. SYNC01 offline 49476104094 failed on missing embedded Herodotus English resource; source fix explicitly embeds the hash-matched indexed package. New runtime CI pending. Session 13/20; no graphics.
+
+## AES14 — Agamemnon complete textual comparison
+
+All 99 Agamemnon catalogue anchors compared against the immutable source; 4 EL and 47 EN targeted revisions staged; synopsis revised. Cumulative 524/631 (83.04%) catalogue anchors compared; 9/10 works fully compared and 9/10 reviewed synopses. Remaining Suppliants 107 records and one synopsis. Translation coverage 631/631 both languages unchanged. User set 250 sections per session as target, not credited as achieved. AES13 WPF 49477438155, audit 49477438054 and snapshot 49477438067 passed; offline 49477438120 queued at check. No independent certification or graphics. Pass 14/20.
