@@ -1,0 +1,178 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "SOPH02",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "review_path": "data/editorial-reviews/SOPH02-sophocles-bilingual.json",
+  "expected_new_en": 16,
+  "works": [
+    {
+      "work_id": "buo-ab",
+      "bundle": "tlg0011.tlg001",
+      "expected_base_en": 0,
+      "expected_total": 65,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "Στίχοι από 1",
+          "source_grc_sha256": "f6bdf7f8b9ee56f50667af8419445fd0cca7ff77683aafa9c501e9b44dd11e38",
+          "source_language": "grc",
+          "english": "DEIANIRA\nThere is an ancient saying current among mankind: you cannot know a mortal's life, whether it has been good or evil, until that person dies. But I know well, even before going to Hades, that my own life is unhappy and burdensome. While I still lived at Pleuron in the house of my father Oeneus, I suffered the most painful dread of marriage that any Aetolian woman ever felt. For my suitor was a river, Achelous, who sought me from my father in three shapes: coming visibly as a bull, then as a writhing, glistening serpent, then with a man's body and a bull's forepart; from his shaggy beard streams of spring water spurted. Awaiting such a bridegroom, wretched as I was, I continually prayed to die before ever approaching that bed.\n\nAfter a time, to my joy, the renowned son of Zeus and Alcmene came, engaged him in a contest of strength, and delivered me. I could not describe the manner of their struggle, for I do not know it; whoever sat watching without fear could tell it. I sat there thunderstruck with terror lest my beauty should bring me pain. Zeus who presides over contests brought the matter to a happy end—if indeed it was happy. For since becoming the wife won by Heracles, I have continually nourished one fear after another, anxious for him: night brings in a trouble and the succeeding night drives it out. We have had children, whom he has seen only as a farmer who has acquired a distant field sees it once at sowing and once at harvest. Such a life continually sent my husband to and from his home in service to someone else.\n\nNow that he has surmounted those labours, I am more afraid than ever. Since he killed mighty Iphitus, we have been uprooted and live here in Trachis in the house of a host; but no one knows where he has gone. He departed leaving me bitter pangs of anxiety for him. I am almost certain that some calamity has overtaken him: for no short time, but fifteen months now, he has remained unheard of. It must be some terrible calamity; such was the tablet he left me when he went away, which I often pray to the gods to receive free of disaster.",
+          "editorial_note": "Ελληνικά: Το αἰών δηλώνει τη συνολική ζωή, ενώ η γεωργική παρομοίωση αποδίδει τη σπάνια παρουσία του Ηρακλή. Το βούπρῳρος δηλώνει βοϊνή πρόσθια μορφή, όχι αναγκαστικά μόνο κεφάλι.\n\nEnglish: Retain the proverbial opening, the three shapes of Achelous, the agricultural simile and the conditional irony of Zeus's supposedly happy outcome.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "49",
+          "label": "Στίχοι από 49",
+          "source_grc_sha256": "5d9a4fd3d87fd24c6fd12a84f29ae49ee1e67fc97e45da9361c7f5f9c7b89693",
+          "source_language": "grc",
+          "english": "SERVANT\nLady Deianira, many times have I seen you already lamenting Heracles' departure with cries full of tears. But now, if it is right to advise free people with the counsels of slaves, I too must speak for your interests. How is it that you have so many children, yet send none in search of your husband, above all Hyllus, as would be fitting if he cares at all to know that his father is faring well? And here he comes himself, springing towards the house with nimble feet. So if I seem to you to speak to the point, you can make use both of the man and of my words.",
+          "editorial_note": "Ελληνικά: Η αντίθεση ἐλεύθεροι–δοῦλοι και το πρὸς καιρόν διατηρούνται.\n\nEnglish: Preserve the servant's qualified right to advise and the practical double object of χρῆσθαι.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "61",
+          "label": "Στίχοι από 61",
+          "source_grc_sha256": "60d1b5ebd4fe90d83b978ae24b813021e844d5a33c3b777905ecefc4aa479bcf",
+          "source_language": "grc",
+          "english": "DEIANIRA: Child, my son, even from people of low birth, it seems, words may fall aptly; this woman is a slave, but she has spoken a free person's words.\nHYLLUS: What words? Tell me, mother, if they are fit for me to learn.\nDEIANIRA: That when your father has been abroad so long, it brings you shame not to have learned where he is.\nHYLLUS: But I know, if one ought to trust reports.\nDEIANIRA: And where on earth do you hear he is staying, child?\nHYLLUS: They say that throughout the past year he laboured in servitude to a Lydian woman.\nDEIANIRA: Then, if he endured even that, one might hear of anything.\nHYLLUS: But he is released from that, at least, as I hear.\nDEIANIRA: Where, then, is he now reported to be, alive or dead?\nHYLLUS: They say he is campaigning, or is still about to campaign, against Eurytus' city in the land of Euboea.\nDEIANIRA: Do you know, then, child, that he left me trustworthy oracles concerning that land?\nHYLLUS: What oracles, mother? I do not know the story.",
+          "editorial_note": "Ελληνικά: Το ἄροτος χρησιμοποιείται μεταφορικά για ετήσιο κύκλο· διακρίνεται η φήμη από τη βεβαιότητα του χρησμού.\n\nEnglish: Maintain the alternating speakers and the contrast between low birth and free speech; render the agricultural time expression as a year.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "79",
+          "label": "Στίχοι από 79",
+          "source_grc_sha256": "63b4f91cfce0a220a1118e6e781b524535b048752b293b0a46a5e84869fa2817",
+          "source_language": "grc",
+          "english": "DEIANIRA: That he is either destined to reach the end of his life, or, having accomplished this labour, to enjoy a happy life for all his remaining years. So, child, when he lies at such a turning point, will you not go to help him, now that we too are either saved or fall—if your father's life is saved, or if he perishes, we perish with him?\nHYLLUS: I shall go, mother. Had I known the report of these oracles, I would have been there long ago. But my father's accustomed fortune did not allow us to fear beforehand or be excessively alarmed. Now that I understand, I shall leave nothing undone to discover the whole truth about these matters.\nDEIANIRA: Go then, child; even for one who learns late, doing what is right brings a gain once he has learned it.",
+          "editorial_note": "Ελληνικά: Η ῥοπή δηλώνει κρίσιμη καμπή και η τελική γνώμη συνδέει γνώση και πράξη.\n\nEnglish: Preserve the shared family fate and Hyllus' contrast between habitual confidence and newly acquired knowledge.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "94",
+          "label": "Στίχοι από 94",
+          "source_grc_sha256": "9c79c7e55d842f8c3f36dcd0368d9818e0f6a552bc065119aee638145ea17772",
+          "source_language": "grc",
+          "english": "CHORUS\nThe blazing Sun, whom changeful Night, as she loses her spoils, gives birth to and lays to rest, the Sun I ask to proclaim this: where, where does the son of Alcmene dwell? You who blaze with brilliant lightning, say whether he has come to rest in a strait of the sea or on either of the two continents, you whose sight is supreme.",
+          "editorial_note": "Ελληνικά: Το ἐναριζομένα είναι δυσχερές· η απόδοση της νύχτας και των λαφύρων παραμένει υπό ειδικό έλεγχο. Διατηρείται η διπλή επίκληση.\n\nEnglish: Preserve the repeated invocation of the Sun and the alternatives of sea and continents; the difficult participle ἐναριζομένα remains provisional.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "103",
+          "label": "Στίχοι από 103",
+          "source_grc_sha256": "8719ddc9a68ca75317d9eded8448a1459e0e65fb0b328430783dafe84d473c77",
+          "source_language": "grc",
+          "english": "CHORUS\nFor I learn that Deianira, fought over by rivals, with a heart full of longing, like some miserable bird, never lays her longing to rest with tearless eyes; instead, nourishing an ever-remembered fear for her husband's journey, she wastes away in anxious, husbandless beds, wretched woman, expecting an evil fate.",
+          "editorial_note": "Ελληνικά: Το ἀμφινεικῆ παραπέμπει στην παλαιά διαμάχη των μνηστήρων· διατηρούνται η εικόνα του πτηνού και η συζυγική απουσία.\n\nEnglish: Retain the bird simile, the longing that cannot sleep and the reference to the former rivalry for Deianira.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "112",
+          "label": "Στίχοι από 112",
+          "source_grc_sha256": "b648765448da345c6d3a6e37ec20a41f6e465402d23f9611f7ee6338f3cea321",
+          "source_language": "grc",
+          "english": "CHORUS\nFor as one might see many waves driven by the tireless south or north wind passing away and coming on across the broad sea, so the troubled sea of life, like the Cretan deep, now tosses the Cadmean hero about, now raises him up. Yet some god always keeps him from the house of Hades, without letting him stumble.",
+          "editorial_note": "Ελληνικά: Ο Καδμογενής δηλώνει τον Θηβαίο ήρωα· η μεταφορά του πελάγους συνδέει διακυμάνσεις βίου και θεϊκή προστασία.\n\nEnglish: Maintain the paired wave motions and the Cadmean designation; the precise force of ἀναμπλάκητον merits further review.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "122",
+          "label": "Στίχοι από 122",
+          "source_grc_sha256": "9b810cb79a5cdd50047cc42c3aff27b481d4c2e2df30ec202ab0cc194f0d1112",
+          "source_language": "grc",
+          "english": "CHORUS\nFinding fault with you for these things, I shall offer words respectful yet opposed to yours. For I say you ought not to wear away your good hope: not even the son of Cronus, king who brings all things to fulfilment, has allotted mortals a life without pain. Rather, sorrow and joy come round in turn to everyone, like the revolving courses of the Bear. For neither changeful—",
+          "editorial_note": "Ελληνικά: Το χωρίο λήγει στη λέξη αἰόλα πριν από το νύξ της επόμενης ενότητας· η αγγλική σύνταξη διατηρεί τη συνέχεια.\n\nEnglish: Keep the respectful disagreement, the celestial image and the source boundary before νύξ, rather than silently dropping the unfinished phrase.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "132",
+          "label": "Στίχοι από 132",
+          "source_grc_sha256": "a1774c5565e2dc53e85fddd5575754536042f0f31a7837325abd9f879042e5dd",
+          "source_language": "grc",
+          "english": "CHORUS\n—night, nor calamities, nor wealth remain with mortals; all have swiftly gone, and to another in turn come rejoicing and deprivation. And so I tell you too, my queen, always to hold fast to these hopes: for who has ever seen Zeus thus careless of his children?",
+          "editorial_note": "Ελληνικά: Το νύξ συνεχίζει το προηγούμενο χωρίο· ἄβουλον δηλώνει έλλειψη μέριμνας ή πρόνοιας για τα τέκνα.\n\nEnglish: Complete the preceding syntactic unit and preserve the alternation of prosperity and deprivation and the appeal to Zeus's care.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "141",
+          "label": "Στίχοι από 141",
+          "source_grc_sha256": "4feb4edd36d5de501d7b21701213364a36cca99631f05bea5380047688ca3973",
+          "source_language": "grc",
+          "english": "DEIANIRA\nYou have come, I suppose, because you have learned of my suffering; but how I consume my heart with grief, may you never learn by suffering it, and now you have no experience of it. For youth grows in sheltered places of its own: neither heaven's heat nor rain nor any wind disturbs it. It raises a life free of labour amid pleasures until the girl is called a wife instead of a maiden and receives her share of anxieties in the night, fearing for husband or children. Then, looking at her own experience, she might understand the troubles that burden me.\n\nMany indeed are the sorrows I have wept over; one unlike any before I will tell you now. When my lord Heracles set out from home on his latest journey, he left in the house an old tablet inscribed with instructions which, although going out to many contests, he had never before brought himself to tell me. Rather, he went as one who would accomplish something, not die. Now, as though he were no longer alive, he told me what portion of his property I should take for my marriage and what share of his ancestral land he assigned separately to each of his children. He set a term: when he had been away from the country for a year and three months, he must either die at that time or, having escaped the end of that period, live thereafter a life without sorrow. Such, he said, was the fate ordained by the gods for the ending of Heracles' labours, as the ancient oak at Dodona had once spoken through the two Peleiades. The fulfilment of these words falls at this very present time, when they must come to pass. So, friends, I leap up in fear from pleasant sleep, terrified that I must remain bereft of the best of all men.\nCHORUS: Hush now, keep words of good omen; for I see a man approaching, crowned, bringing joyful news.",
+          "editorial_note": "Ελληνικά: Οι Πελειάδες διατηρούνται ως ονομασία των μαντικών φορέων της Δωδώνης, χωρίς αυθαίρετη ταύτιση· σαφής η προθεσμία δεκαπέντε μηνών.\n\nEnglish: Preserve the sheltered-youth imagery, testamentary distributions, deadline and Dodona oracle; retain Peleiades as a name pending specialist review.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "180",
+          "label": "Στίχοι από 180",
+          "source_grc_sha256": "d69b95af0467c34507fc852679858a5546d58c2e7ef4ed2c7c919fb9c0f10e7d",
+          "source_language": "grc",
+          "english": "MESSENGER: Lady Deianira, I shall be the first messenger to release you from anxiety. Know that Alcmene's son is alive and victorious and is bringing the first fruits of battle to the gods of the land.\nDEIANIRA: What is this report you have told me, old man?\nMESSENGER: That your much-envied husband will soon appear at your house in victorious strength.\nDEIANIRA: And from which of our citizens or strangers have you learned this?\nMESSENGER: Lichas the herald is proclaiming it to a crowd in the meadow where cattle graze. Hearing it from him I rushed off, in order to be the first to report it to you and so win something from you and earn your gratitude.\nDEIANIRA: And why is he absent himself, if all has gone well?\nMESSENGER: He has little freedom to move, woman. The entire Malian people stand round him questioning him, and he cannot advance; each, wishing to learn what he longs for, would not let him go until he heard to his satisfaction. Thus he unwillingly remains with people who are willing enough; you will see him appear at any moment.\nDEIANIRA: Zeus, who holds the uncut meadow of Oeta, at last, after so long, you have given us joy. Raise your voices, women, those inside the house and those outside in the courtyard, for we now reap the unexpectedly dawning light of this report.",
+          "editorial_note": "Ελληνικά: Οι ἀπαρχαί είναι αφιερώματα από τα πρώτα λάφυρα· το ἄτομον δηλώνει το άκοπο/αδιαίρετο λιβάδι, όχι εύκολη ενέργεια.\n\nEnglish: Retain the messenger's desire for reward, the willing/unwilling antithesis and the mixed harvest and light image at the close.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "205",
+          "label": "Στίχοι από 205",
+          "source_grc_sha256": "7273c25b026ac42d0bc2952687232635b6e490fc7a3b5cc9018070a8ea2634a8",
+          "source_language": "grc",
+          "english": "CHORUS\nLet the bride-to-be raise the ritual cry of joy beside the household hearth; let the common shout of men rise to Apollo the protector, of the goodly quiver. Together raise the paean, the paean, maidens, cry aloud to his sister Artemis of Ortygia, deer-shooter, bearer of two torches, and to the neighbouring Nymphs. I rise up and will not reject the flute, O ruler of my heart! See how it stirs me, euoi! The ivy already whirls me into the Bacchic dance. Io, io, Paean! Look, dear woman, here before your eyes you can now see these things clearly.",
+          "editorial_note": "Ελληνικά: Διατηρούνται η ὀλολυγή, ο παιάνας, το εὐοῖ και η εναλλαγή απολλώνιας και βακχικής γλώσσας.\n\nEnglish: Preserve the ritual cries and the shift from Apollo and Artemis to Bacchic excitement; do not normalize the Greek exclamations into ordinary prose.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "225",
+          "label": "Στίχοι από 225",
+          "source_grc_sha256": "a62e5c5994a9459c3270794aa46c79da3e8af1defca76c5d4948f565c69e69b9",
+          "source_language": "grc",
+          "english": "DEIANIRA: I see, dear women; nor has this company escaped the watch of my eyes. I first greet the herald who has appeared after so long—if indeed you bring something to rejoice in.\nLICHAS: We have arrived well, woman, and are well greeted, in accordance with what has been achieved; for a man who fares well must necessarily win favourable words.\nDEIANIRA: Dearest of men, teach me first what I first desire to know: shall I welcome Heracles alive?\nLICHAS: I certainly left him strong and alive, flourishing and unburdened by disease.\nDEIANIRA: Where on earth? In his homeland or a foreign land? Tell me.\nLICHAS: There is a headland in Euboea, where he is marking out altars and offerings of fruits to Cenaean Zeus.\nDEIANIRA: In fulfilment of vows, or in response to some oracle?\nLICHAS: In fulfilment of vows made when he took by the spear and devastated the land of these women whom you see before you.\nDEIANIRA: And these women, by the gods, whose are they and who are they? They are pitiable, unless their misfortunes deceive me.\nLICHAS: When he sacked Eurytus' city he selected them as the allotted spoil for himself and the gods.\nDEIANIRA: Was it against that city, then, that he had been gone for this unaccountable time of countless days?",
+          "editorial_note": "Ελληνικά: Η δεικτική παρουσία των αιχμαλώτων και η θρησκευτική σημασία του κριτόν διατηρούνται· το ἔγκαρπα αφορά καρπούς.\n\nEnglish: Preserve the interrogative sequence, the ritual vows and the distinction between Heracles' apparent good fortune and the captive women's plight.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "248",
+          "label": "Στίχοι από 248",
+          "source_grc_sha256": "2e6ab20e64c07b9046a86ce7f6387786432ae12d978fdd8dd5bb81f617d0dd58",
+          "source_language": "grc",
+          "english": "LICHAS\nNo; for the greater part of the time he was held among the Lydians, not free but sold, as he himself says. Do not let indignation attach to the account, woman, when Zeus is shown to have brought it about. Sold to the foreign Omphale, he completed a year there, as he himself relates. So bitterly did this reproach sting him that he bound himself by a solemn oath that he would yet enslave the man chiefly responsible for this suffering, together with his child and wife. Nor did he make his words vain: when he had been purified, he collected an army from abroad and came to Eurytus' city. For he declared that this man alone among mortals was jointly responsible for his suffering.\n\nWhen Heracles came to his house and hearth as an old guest-friend, Eurytus assailed him repeatedly with words and a ruinous spirit, saying that though he held in his hands arrows none could escape, he was inferior to Eurytus' children in the contest of archery, and that he, a slave, would be beaten by a free man. At dinner, when drunk, Eurytus threw him out. Bearing anger for these things—",
+          "editorial_note": "Ελληνικά: Η ξενία και η κάθαρση αποτελούν ουσιώδεις όρους· το καταληκτικό ὧν ἔχων χόλον συνδέεται με την επόμενη ενότητα.\n\nEnglish: Keep Lichas' attribution of the story to Heracles, the oath of revenge and the guest-friend relationship; retain the open syntax across the section boundary.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "270",
+          "label": "Στίχοι από 270",
+          "source_grc_sha256": "7c067425055477d9016a5ff147ba58bc4a5b33cd877e8225314bbd5dacf13227",
+          "source_language": "grc",
+          "english": "LICHAS\n—when Iphitus later came to the slopes of Tiryns tracing his wandering horses, Heracles, while Iphitus' eyes were turned one way and his thoughts another, hurled him from the top of a tower-like crag. For this deed lord Zeus, the Olympian father of all, was angry and sent him away to be sold, and did not tolerate what he had done, because of all men this one alone he killed by treachery. Had he avenged himself openly, Zeus would have pardoned him for using force with justice on his side; for not even the gods tolerate insolence. Those men, however, who were wanton in their evil speech, all now inhabit Hades, and their city is enslaved. These women whom you see, having found an unenviable life in place of prosperity, are coming to you: for your husband commanded these things and I, faithful to him, fulfil them. As for Heracles himself, know that he will come once he has offered pure sacrifices to his father Zeus for the capture of the city; for of all the many good words spoken, this is the sweetest to hear.",
+          "editorial_note": "Ελληνικά: Η διάκριση δόλῳ–ἐμφανῶς και η ὕβρις ανήκουν στην επιχειρηματολογία του Λίχα, όχι σε ουδέτερη αφηγηματική κρίση.\n\nEnglish: Complete the prior sentence, preserve the contrast between treachery and open vengeance, and keep the speech explicitly attributable to Lichas.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "291",
+          "label": "Στίχοι από 291",
+          "source_grc_sha256": "ca24c6ab351bb739e52ae6c2b272b8118a1677e0f51424b68272f4d57ebdd3d0",
+          "source_language": "grc",
+          "english": "CHORUS: Queen, joy is now plainly yours, both from what is present and from what you have learned by report.\nDEIANIRA: How could I not rejoice wholeheartedly and with full justice at hearing of this fortunate achievement of my husband? Necessarily joy accompanies it. Yet those who consider things well may fear even for the prosperous, lest they stumble one day. For a terrible pity has entered me, friends, as I see these ill-fated women wandering in a foreign land, homeless and fatherless. Once, perhaps, they were daughters of free men; now they have a life of slavery. Zeus who grants victory, may I never see you advance thus against my own offspring; or if you are to do so, at least not while I am alive! So greatly do I fear at seeing them. O unhappy girl, who among young women are you? Unmarried or a mother? To judge by your appearance, you have no experience of these things, but you are of noble birth. Lichas, to which mortal does this foreign girl belong? Who bore her, and who was the father who begot her? Tell me; for of them all I have felt the greatest pity for her as I look upon her, inasmuch as she alone knows how to understand her situation.",
+          "editorial_note": "Ελληνικά: Το ἀπάτορας δηλώνει απώλεια πατέρα· το ἀνάνδρος εδώ αφορά την κατάσταση γάμου. Η τελευταία παρατήρηση για τη φρόνηση της Ιόλης είναι της Δηιάνειρας.\n\nEnglish: Maintain the movement from joy to pity and fear for her own offspring; preserve Deianira's questions without anticipating the captive's identification.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        }
+      ]
+    }
+  ]
+}
