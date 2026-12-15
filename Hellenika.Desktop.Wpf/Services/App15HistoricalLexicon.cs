@@ -24,9 +24,9 @@ internal static class App15HistoricalLexicon
         public string Caption=>Headword+" · "+(Definition.Length>180?Definition[..180]+"…":Definition);
     }
     internal sealed record Result(Entry[] Entries,int Total);
-    private static async Task Validate(string path,CancellationToken token)
+    private static async Task Validate(Stream stream,CancellationToken token)
     {
-        using var stream=File.OpenRead(path);
+        stream.Position=0;
         if(stream.Length!=Bytes)throw new InvalidDataException("Μη αναμενόμενο μέγεθος λεξικού.");
         using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA1);
         // Git blob identity, not a standalone security signature.
@@ -35,6 +35,7 @@ internal static class App15HistoricalLexicon
         while((read=await stream.ReadAsync(buffer.AsMemory(),token))!=0)hash.AppendData(buffer,0,read);
         if(!Convert.ToHexString(hash.GetHashAndReset()).Equals(Blob,StringComparison.OrdinalIgnoreCase))
             throw new InvalidDataException("Το αρχείο δεν αντιστοιχεί στο συγκεκριμένο Git blob του Perseus.");
+        stream.Position=0;
     }
     internal static async Task InstallAsync(string? localFile,IProgress<long>? progress,CancellationToken token)
     {
@@ -59,7 +60,8 @@ internal static class App15HistoricalLexicon
                     await output.WriteAsync(buffer.AsMemory(0,n),ct);progress?.Report(total);
                 }
             }
-            await Validate(temporary,ct);File.Move(temporary,FilePath,true);
+            using(var candidate=File.OpenRead(temporary))await Validate(candidate,ct);
+            ct.ThrowIfCancellationRequested();File.Move(temporary,FilePath,true);
         }
         finally{try{if(temporary!=null&&File.Exists(temporary))File.Delete(temporary);}finally{Gate.Release();}}
     }
@@ -71,15 +73,17 @@ internal static class App15HistoricalLexicon
         await Gate.WaitAsync(token);
         try
         {
-            await Validate(FilePath,token);
-            return await Task.Run(()=>SearchFile(FilePath,normalized,token),token);
+            // Validate and parse the same read-only handle; do not reopen by path.
+            using var stream=new FileStream(FilePath,FileMode.Open,FileAccess.Read,FileShare.Read);
+            await Validate(stream,token);
+            return await Task.Run(()=>SearchFile(stream,normalized,token),token);
         }
         finally{Gate.Release();}
     }
-    private static Result SearchFile(string path,string query,CancellationToken token)
+    private static Result SearchFile(Stream stream,string query,CancellationToken token)
     {
         var settings=new XmlReaderSettings{DtdProcessing=DtdProcessing.Ignore,XmlResolver=null,MaxCharactersInDocument=100_000_000,IgnoreComments=true,IgnoreProcessingInstructions=true};
-        using var reader=XmlReader.Create(path,settings);
+        using var reader=XmlReader.Create(stream,settings);
         var exact=new List<Entry>();var prefix=new List<Entry>();int count=0;
         while(reader.Read())
         {
