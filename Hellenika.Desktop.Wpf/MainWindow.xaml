@@ -129,7 +129,8 @@
        </Button>
        <Button Content="Στοιχεία έργου" ContentTemplate="{StaticResource App15DocumentContent}" Click="WorkDetails15_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Στοιχεία έργου και συγγραφέα"/>
        <Button Content="Πρόσφατα έργα" ContentTemplate="{StaticResource App15DocumentContent}" Click="RecentWorks15_OnClick"/>
-       <Button Content="Πλήρες κείμενο" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick"/>
+       <Button Content="Πλήρες κείμενο" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick" ToolTip="Αναζήτηση φράσης ή τμήματος λέξης"/>
+       <Button Content="Ακριβής λέξη" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick" Tag="word" ToolTip="Πολυτονική αναζήτηση ολόκληρης λέξης με ανεστραμμένο ευρετήριο"/>
       </StackPanel>
      </Grid>
     </Border>

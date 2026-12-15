@@ -259,13 +259,15 @@ public partial class MainWindow : Window
     private async void SearchLibrary15_OnClick(object sender,RoutedEventArgs e)
     {
         var query=SearchBox.Text.Trim();if(query.Length==0){SearchBox.Focus();return;}if(query.Length>250){MessageBox.Show(this,"Μέγιστο μήκος αναζήτησης: 250 χαρακτήρες.");return;}
+        bool wordMode=Equals((sender as FrameworkElement)?.Tag,"word");
+        if(wordMode&&!App15WordIndex.IsWord(query)){MessageBox.Show(this,"Για ακριβή λέξη εισαγάγετε μία μόνο λέξη. Για φράσεις χρησιμοποιήστε το πλήρες κείμενο.");return;}
         var rows=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
         var panel=new DockPanel{Margin=new Thickness(12)};
         var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
         var progress=new ProgressBar{Minimum=0,Maximum=1,Height=7,Margin=new Thickness(4)};
         var cancel=new Button{Content="Διακοπή αναζήτησης",Margin=new Thickness(4)};
         var top=new StackPanel();top.Children.Add(status);top.Children.Add(progress);top.Children.Add(cancel);DockPanel.SetDock(top,Dock.Top);panel.Children.Add(top);panel.Children.Add(rows);
-        var dialog=ReferenceWindow("Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
+        var dialog=ReferenceWindow(wordMode?"Ακριβής λέξη · όλη η βιβλιοθήκη":"Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
         var stop=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
         dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
         void Go(){if(rows.SelectedItem is LibraryHit15 hit && _repository.Works.FirstOrDefault(w=>w.Id==hit.WorkId) is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;int i=_viewModel.TableOfContents.ToList().FindIndex(s=>s.Ref==hit.SectionRef);if(i<0){MessageBox.Show(this,"Το χωρίο δεν βρέθηκε στην τρέχουσα έκδοση.");return;}_viewModel.TocSelectedIndex=i;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
@@ -296,13 +298,24 @@ public partial class MainWindow : Window
                             stop.Token.ThrowIfCancellationRequested();index.Write(key,sections);
                         }
                         bool title=TextSearch.Find(work.Title,query,0,out _)>=0,author=TextSearch.Find(work.AuthorName,query,0,out _)>=0;
-                        for(int i=0;i<sections.Length;i++)
+                        Dictionary<string,int[]>? postings=null;
+                        if(wordMode)
+                        {
+                            string wordKey="word-v1:"+App15WordIndex.Revision+":"+key;
+                            postings=index.Read<Dictionary<string,int[]>>(wordKey);
+                            if(postings==null||!App15WordIndex.Valid(postings,sections.Length))
+                            {
+                                postings=App15WordIndex.Build(sections.Select(s=>new[]{s.Ancient,s.Modern,s.English}),stop.Token);
+                                if(postings!=null){stop.Token.ThrowIfCancellationRequested();index.Write(wordKey,postings);}
+                            }
+                        }
+                        foreach(int i in wordMode?App15WordIndex.Candidates(postings,query,sections.Length):Enumerable.Range(0,sections.Length))
                         {
                             stop.Token.ThrowIfCancellationRequested();var s=sections[i];
                             LibraryHit15? best=null;int bestScore=-1;
                             foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
                             {
-                                int at=TextSearch.Find(pair.Item2,query,0,out int len);if(at<0||len<=0)continue;
+                                int len;int at=wordMode?App15WordIndex.Find(pair.Item2,query,out len):TextSearch.Find(pair.Item2,query,0,out len);if(at<0||len<=0)continue;
                                 int score=App15SearchRanking.Score(pair.Item2,at,len,title,author,TextSearch.Find(s.Label,query,0,out _)>=0);
                                 if(score<=bestScore)continue;
                                 int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));

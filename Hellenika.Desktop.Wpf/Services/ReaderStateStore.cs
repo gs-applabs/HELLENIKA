@@ -232,14 +232,18 @@ public sealed class ReaderStateStore
     // Additive recovery: existing values always win, no deletion or replacement.
     public (int Added,int Conflicts,bool Saved) MergeSnapshot(string source)
     {
+        State incoming;
         using(var input=new FileStream(source,FileMode.Open,FileAccess.Read,FileShare.Read))
         {
             if(input.Length>MaxProfileBytes)throw new IOException("Υπερβολικά μεγάλο αντίγραφο.");
-            using var doc=JsonDocument.Parse(input);
+            var bytes=new byte[(int)input.Length];input.ReadExactly(bytes);if(input.ReadByte()!=-1)throw new IOException("Το αντίγραφο άλλαξε κατά την ανάγνωση.");
+            using var doc=JsonDocument.Parse(bytes);
+            RejectDuplicateProperties(doc.RootElement);
             if(doc.RootElement.ValueKind!=JsonValueKind.Object||!doc.RootElement.TryGetProperty("LastWork",out _)||!doc.RootElement.TryGetProperty("Notes",out var notes)||notes.ValueKind!=JsonValueKind.Object)
                 throw new InvalidDataException("Δεν αναγνωρίζεται αντίγραφο HELLENIKA.");
+            incoming=doc.RootElement.Deserialize<State>()??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
         }
-        var incoming=TryLoad(source,out _,out _)??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
+        incoming.Notes??=new();incoming.Positions??=new();incoming.Favorites??=new();incoming.Bookmarks??=new();incoming.Collections??=new();incoming.Highlights??=[];
         int added=0,conflicts=0;
         void MergeMap(Dictionary<string,string> target,Dictionary<string,string> from)
         {foreach(var pair in from){if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;if(target.TryAdd(pair.Key,pair.Value))added++;else if(target[pair.Key]!=pair.Value)conflicts++;}}
@@ -261,6 +265,15 @@ public sealed class ReaderStateStore
             else if(!Equals(existing,mark))conflicts++;
         }
         return (added,conflicts,added==0||Save());
+    }
+    private static void RejectDuplicateProperties(JsonElement element)
+    {
+        if(element.ValueKind==JsonValueKind.Object)
+        {
+            var names=new HashSet<string>(StringComparer.Ordinal);
+            foreach(var p in element.EnumerateObject()){if(!names.Add(p.Name))throw new JsonException("Διπλό κλειδί στο αντίγραφο.");RejectDuplicateProperties(p.Value);}
+        }
+        else if(element.ValueKind==JsonValueKind.Array)foreach(var child in element.EnumerateArray())RejectDuplicateProperties(child);
     }
     private static string Key(string workId, string sectionRef) => workId+"::"+sectionRef;
     private bool Save()

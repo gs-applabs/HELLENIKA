@@ -23,6 +23,29 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void PolytonicWordIndexKeepsExactTokensNotSubstrings()
+    {
+        var rows=new[]{new[]{"Ἀρετή",""},new[]{"παρετή",""},new[]{"ἀρετὴ καὶ λόγος",""},new[]{"ΛΟΓΟΣ",""}};
+        var index=App15WordIndex.Build(rows,CancellationToken.None);
+        Assert.NotNull(index);Assert.True(App15WordIndex.Valid(index!,rows.Length));
+        Assert.Equal(new[]{0,2},App15WordIndex.Candidates(index,"αρετη",rows.Length).ToArray());
+        Assert.Equal(new[]{2,3},App15WordIndex.Candidates(index,"λόγος",rows.Length).ToArray());
+        Assert.Equal(-1,App15WordIndex.Find("παρετή","αρετη",out _));
+        Assert.Equal(0,App15WordIndex.Find("Ἀρετή","αρετη",out int length));Assert.Equal(5,length);
+        Assert.False(App15WordIndex.IsWord("δύο λέξεις"));
+    }
+
+    [Fact]
+    public void DuplicateSnapshotKeysAreRejectedWithoutChangingNotes()
+    {
+        var store=Open();store.SaveNote("w","1","keep");
+        var source=Path.Combine(_folder,"invalid.json");
+        File.WriteAllText(source,"{\"LastWork\":\"w\",\"Notes\":{\"w::1\":\"a\",\"w::1\":\"b\"}}");
+        Assert.Throws<System.Text.Json.JsonException>(()=>store.MergeSnapshot(source));
+        Assert.Equal("keep",store.GetNote("w","1"));
+    }
+
+    [Fact]
     public void RankedResultsKeepLateHighScoreAndStableTies()
     {
         var top=new App15TopResults<string>(2);
