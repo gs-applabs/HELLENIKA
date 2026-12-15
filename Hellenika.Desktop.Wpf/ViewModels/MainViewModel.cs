@@ -82,6 +82,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         if(SelectedWork==null||!CanExport)return;
         _state.RecordOpened(SelectedWork.Id);
         if(!OpenTabs.Contains(SelectedWork))OpenTabs.Add(SelectedWork);
+        SavePosition();
         Changed(nameof(ActiveTab));
     }
     private void CloseTab()
@@ -178,7 +179,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>Current!=null);
         FindNextCommand=new RelayCommand(_=>FindNext(),_=>Current!=null&&!string.IsNullOrWhiteSpace(_findText));
         RefreshFilter();
-        var last=_repository.Works.FirstOrDefault(w=>w.Id==_state.LastWork);
+        var last=_repository.Works.FirstOrDefault(w=>w.Id==(_state.RecentWorkIds.FirstOrDefault()??_state.LastWork));
         if(last!=null)
         {
             if(!PageItems.Contains(last)) { _authorFilter=null;RefreshFilter(); }

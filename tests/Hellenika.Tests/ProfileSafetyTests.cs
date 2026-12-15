@@ -23,6 +23,20 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void DiskIndexRejectsCorruptPayloadAndSeparatesRevisions()
+    {
+        var index=new App15DiskTextIndex(_folder);
+        index.Write("rev1",new[]{"ἀρετή","English"});
+        Assert.Equal(new[]{"ἀρετή","English"},new App15DiskTextIndex(_folder).Read<string[]>("rev1"));
+        Assert.Null(index.Read<string[]>("rev2"));
+        var path=Assert.Single(Directory.GetFiles(_folder,"*.idx"));
+        var bytes=File.ReadAllBytes(path);bytes[^1]^=1;File.WriteAllBytes(path,bytes);
+        Assert.Null(index.Read<string[]>("rev1"));
+        index.Write("rev1",new[]{"new"});
+        Assert.Equal(new[]{"new"},index.Read<string[]>("rev1"));
+    }
+
+    [Fact]
     public void AdditiveSnapshotRecoveryPreservesCurrentNotes()
     {
         var original=Open();original.SaveNote("w","1","old");original.SaveNote("w","2","recover");

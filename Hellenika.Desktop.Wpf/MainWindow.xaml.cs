@@ -268,29 +268,41 @@ public partial class MainWindow : Window
         var dialog=ReferenceWindow("Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
         var stop=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
         dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
-        void Go(){if(rows.SelectedItem is LibraryHit15 hit && _repository.Works.FirstOrDefault(w=>w.Id==hit.WorkId) is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;_viewModel.TocSelectedIndex=hit.Index;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
+        void Go(){if(rows.SelectedItem is LibraryHit15 hit && _repository.Works.FirstOrDefault(w=>w.Id==hit.WorkId) is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;int i=_viewModel.TableOfContents.ToList().FindIndex(s=>s.Ref==hit.SectionRef);if(i<0){MessageBox.Show(this,"Το χωρίο δεν βρέθηκε στην τρέχουσα έκδοση.");return;}_viewModel.TocSelectedIndex=i;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
         rows.MouseDoubleClick+=(_,_)=>Go();rows.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         var report=new Progress<(int Done,int Total)>(v=>{if(!closed){progress.Value=v.Total==0?0:(double)v.Done/v.Total;status.Text=$"Ελέγχθηκαν {v.Done:N0}/{v.Total:N0} έργα";}});
         dialog.Show();
         try
         {
             var result=await Task.Run(()=>{
-                using var repo=new LibraryRepository(OverlayResources.OpenLibrary());
-                var hits=new List<LibraryHit15>();int done=0,failed=0;
+                using var source=OverlayResources.OpenLibrary();
+                // Exact archive plus compiled resource identity covers the embedded translation overlay.
+                string revision=App15DiskTextIndex.Fingerprint(source,stop.Token)+":"+typeof(LibraryRepository).Module.ModuleVersionId;
+                source.Position=0;
+                using var repo=new LibraryRepository(source);
+                var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
+                var hits=new List<LibraryHit15>();int done=0,failed=0,cached=0;
                 foreach(var work in repo.Works.OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))))
                 {
                     stop.Token.ThrowIfCancellationRequested();
                     try
                     {
-                        var book=repo.ReadBook(work);
-                        for(int i=0;i<book.Sections.Count&&hits.Count<300;i++)
+                        string key=revision+":"+work.Id+":"+work.Bundle;
+                        var sections=index.Read<IndexedSection15[]>(key);
+                        if(sections!=null&&sections.All(s=>s!=null&&s.Ref!=null&&s.Label!=null&&s.Ancient!=null&&s.Modern!=null&&s.English!=null))cached++;
+                        else
                         {
-                            stop.Token.ThrowIfCancellationRequested();var s=book.Sections[i];
+                            sections=repo.ReadBook(work).Sections.Select(s=>new IndexedSection15(s.Ref,s.Label,s.Ancient,s.Modern,s.English)).ToArray();
+                            stop.Token.ThrowIfCancellationRequested();index.Write(key,sections);
+                        }
+                        for(int i=0;i<sections.Length&&hits.Count<300;i++)
+                        {
+                            stop.Token.ThrowIfCancellationRequested();var s=sections[i];
                             foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
                             {
                                 int at=TextSearch.Find(pair.Item2,query,0,out int len);if(at<0)continue;
                                 int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));
-                                hits.Add(new LibraryHit15(work.Id,i,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}"));break;
+                                hits.Add(new LibraryHit15(work.Id,s.Ref,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}"));break;
                             }
                         }
                     }
@@ -298,9 +310,9 @@ public partial class MainWindow : Window
                     ((IProgress<(int Done,int Total)>)report).Report((++done,repo.Works.Count));
                     if(hits.Count>=300)break;
                 }
-                return (Hits:hits,Done:done,Total:repo.Works.Count,Failed:failed);
+                return (Hits:hits,Done:done,Total:repo.Works.Count,Failed:failed,Cached:cached);
             },stop.Token);
-            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Count} ευρήματα · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · όριο 300";cancel.IsEnabled=false;}
+            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Count} ευρήματα · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
         }
         catch(OperationCanceledException){if(!closed)status.Text="Η αναζήτηση ακυρώθηκε.";}
         catch(Exception ex){if(!closed)status.Text="Αποτυχία αναζήτησης: "+ex.Message;}
@@ -308,7 +320,8 @@ public partial class MainWindow : Window
         // Keep the CTS valid until the window closes, even after search completion.
         if(closed)stop.Dispose();else dialog.Closed+=(_,_)=>stop.Dispose();
     }
-    private sealed record LibraryHit15(string WorkId,int Index,string Caption);
+    internal sealed record IndexedSection15(string Ref,string Label,string Ancient,string Modern,string English);
+    private sealed record LibraryHit15(string WorkId,string SectionRef,string Caption);
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
     {
