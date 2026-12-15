@@ -51,44 +51,432 @@
       "author_id": "izc",
       "bundle": "tlg0005.tlg003",
       "paragraphs": [
-        "Η Σύριγξ είναι ποίημα σε σχήμα αυλού, με στίχους που μεταβάλλονται σε μήκος. Οι αινιγματικές περιφράσεις οδηγούν στον κόσμο του Πάνα και του οργάνου του.",
-        "Η ανάγνωση απαιτεί προσοχή τόσο στις λέξεις όσο και στη μορφή του ποιήματος στη σελίδα. Το σχήμα αποτελεί μέρος της λύσης του ποιητικού αινίγματος."
+        "Η Σύριγξ, σχηματικό ποίημα που παραδίδεται υπό το όνομα του Θεοκρίτου, οργανώνει τους είκοσι στίχους της με σταδιακά φθίνον μήκος, παραπέμποντας οπτικά στους σωλήνες του ποιμενικού αυλού. Η μορφή της συνδέεται με την αινιγματική αναφορά στον Πάνα, την κατασκευή του μουσικού οργάνου και την αφιέρωσή του.",
+        "Μυθολογικές περιφράσεις, σύνθετα επίθετα και λεκτικοί γρίφοι απαιτούν ανάγνωση πέρα από την κυριολεκτική σημασία των λέξεων. Το σχήμα, ο ήχος και η παραλλαγή των ονομάτων αποτελούν οργανικά στοιχεία του ποιήματος. Η παράδοση του κειμένου και οι αβέβαιες ερμηνείες δεν επιτρέπουν την παρουσίαση κάθε αινίγματος ως οριστικά λυμένου."
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "basis": "HELLENIKA · editions/tlg0005.tlg003.json"
+      "basis": "HELLENIKA · editions/tlg0005.tlg003.json",
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "Ποίημα · στίχοι 1–20",
+          "source_grc_sha256": "4bd42959080f94b9c4fa935c078984536802c362719a86de521f778660db3967",
+          "el": "Το ποίημα οργανώνεται σε φθίνοντα μήκη στίχων και αινιγματικές περιφράσεις του Πάνα. Η σήμανση ἐ〈ξήλασεν〉 διατηρείται· τα λογοπαίγνια και οι μυθολογικές ταυτίσεις απαιτούν ειδικό έλεγχο, χωρίς αυθαίρετη εξομάλυνση.",
+          "en": "Preserve decreasing line lengths, the marked supplement and the opaque riddling names; detailed mythographic identification remains pending.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "izc-ac": {
       "title": "Ἀπόσπασμα",
       "author_id": "izc",
       "bundle": "eulogikon-izc-ac",
       "paragraphs": [
-        "Το απόσπασμα παρουσιάζει έναν άνθρωπο που ζητά καλή ψαριά και ευημερία. Για εκείνον η θάλασσα είναι πηγή βιοπορισμού και τα δίχτυα αντιστοιχούν στα εργαλεία της γεωργίας.",
-        "Η σύγκριση ενώνει το λεξιλόγιο της στεριάς με τη θαλάσσια εργασία. Η δέηση αποκτά συγκεκριμένο νόημα από την ανάγκη του ψαρά."
+        "Το σύντομο απόσπασμα παρουσιάζει τη δέηση ενός ανθρώπου που αντλεί τον βιοπορισμό του από τη θάλασσα. Για τον ψαρά τα δίχτυα είναι ό,τι τα αλέτρια για τον γεωργό· η μεταφορά συνδέει δύο διαφορετικές μορφές εργασίας και εκφράζει την εξάρτηση του ανθρώπου από τη φύση.",
+        "Η προσφορά του ιερού ψαριού που ονομάζεται λευκό στη θεά εντάσσεται σε αίτημα για καλή ψαριά και ευημερία. Η ευχή καταλήγει στην εικόνα των γεμάτων διχτυών που ανασύρονται από τη θάλασσα. Επειδή το κείμενο σώζεται ως απόσπασμα, δεν αποδίδεται αυθαίρετα σε αυτό ευρύτερη αφήγηση ή βέβαιη ταυτότητα της θεότητας."
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "basis": "HELLENIKA · editions/eulogikon-izc-ac.json"
+      "basis": "HELLENIKA · editions/eulogikon-izc-ac.json",
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "3",
+          "label": "Απόσπασμα 3 · Το ιερό ψάρι",
+          "source_grc_sha256": "10fdd7163e6de340d74f5ac260323cb551b02fbd7dc93d5de30fe0d8e95108dd",
+          "el": "Τα δίχτυα ως αλέτρια είναι η κεντρική μεταφορά. Η ἀκρόνυχος δηλώνει νυχτερινή χρονική στιγμή, ενώ το λευκό ψάρι παρουσιάζεται ως ιερό ανάθημα· διατηρείται η ευκτική πιθανότητα της γεμάτης ψαριάς.",
+          "en": "Preserve the nets-as-ploughs metaphor, night-time sacrifice, sacred white fish and conditional successful catch.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "izc-aa": {
       "title": "Ἐπιγράμματα",
       "author_id": "izc",
       "bundle": "eulogikon-izc-aa",
       "paragraphs": [
-        "Η συλλογή αρχίζει με προσφορές ρόδων και θυμαριού στις Μούσες και δάφνης στον Απόλλωνα.",
-        "Ο διαχωρισμός των φυτών ανά αποδέκτη δίνει μορφή στην πράξη της αφιέρωσης. Στα επιγράμματα, μικρά αντικείμενα και συγκεκριμένοι τόποι μπορούν να διατηρήσουν τη μνήμη μιας περίστασης."
+        "Στη συλλογή των 27 επιγραμματικών ενοτήτων που αποδίδονται στον Θεόκριτο συνυπάρχουν αναθηματικά και επιτύμβια ποιήματα, βουκολικές σκηνές και επιγραφές για αγάλματα ποιητών. Οι αφιερώσεις προς τις Μούσες, τον Απόλλωνα, τον Πάνα και άλλες θεότητες συνδέουν τη φύση, τα μουσικά όργανα, τη λατρεία και την καθημερινή εργασία. Οι επιτύμβιες φωνές μνημονεύουν ανθρώπους και ζώα, όπως τον Ευρυμέδοντα, την Περιστερή και τη γίδα του Θύρση.",
+        "Η λιτή μορφή του επιγράμματος άλλοτε συμπυκνώνει το πένθος, άλλοτε τον έπαινο ή τη σκωπτική παρατήρηση. Η εικόνα του τραπεζίτη Κάικου, τα μνημεία του Ανακρέοντα, του Επιχάρμου και του Πεισάνδρου, καθώς και η προειδοποίηση προς τον θαλασσοπόρο Κλεόνικο, διευρύνουν το θεματικό φάσμα. Η καταληκτική αυτοπαρουσίαση του Συρακούσιου Θεοκρίτου και η εικόνα της συγκεντρωμένης βουκολικής ποίησης συνδέουν τα επιγράμματα με την ποιητική ταυτότητα του δημιουργού."
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "basis": "HELLENIKA · editions/eulogikon-izc-aa.json"
+      "basis": "HELLENIKA · editions/eulogikon-izc-aa.json",
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "1 · Στις Μούσες και τον Απόλλωνα",
+          "source_grc_sha256": "6cdc55537730ad6faea547c251b117cb4e1771630e57cede94432484b47a6be2",
+          "el": "Οι Ελικωνιάδες είναι οι Μούσες· η προσφορά φυτών διακρίνεται από τη θυσία του τράγου. Η EL διατηρεί το μαλός ως λευκό, ενώ η EN παραλείπει το χρώμα.",
+          "en": "Distinguish the floral offerings to the Muses and Apollo from the goat sacrifice; English omits the colour expressed in the Greek/EL.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "2 · Τα αφιερώματα του Δάφνι",
+          "source_grc_sha256": "ce24908bee26d746d9aa661811d24c3c5c38eb8e42641c5178595746c754c066",
+          "el": "Τα τρητά δόνακα είναι οι σωλήνες της σύριγγας· νεβρίς είναι δέρμα νεαρού ελαφιού, όχι γενικά ελαφιού. Διατηρούνται τα λοιπά αναθήματα.",
+          "en": "The pierced reeds, hare-stick, spear and fawnskin form the dedication; retain the bag and apple reference.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "3 · Ο Δάφνις κοιμάται",
+          "source_grc_sha256": "fd1afc5c228d3a597391d83593d5db2ca81c5dc79f9f81a6aa98f887fe1fa0c9",
+          "el": "Οι στάλικες είναι οι πάσσαλοι της παγίδας, όχι ολόκληρη η παγίδα. Η EN διατηρεί ακριβέστερα το υλικό αντικείμενο· οι δύο θεοί προχωρούν μαζί.",
+          "en": "The stakes are the physical trap supports; both gods approach together. Preserve the doubled imperative to flee.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "4",
+          "label": "4 · Στον Πρίαπο για τον έρωτα του Δάφνι",
+          "source_grc_sha256": "c09fcad08fdacb999fc67aef470cf70df4edd6594db936bb63a4eda42122f408",
+          "el": "Η ανάγνωση ἀσκελές διαφέρει από το τρισκελές της Ανθολογίας. Το ἀνανεύσῃ δηλώνει άρνηση, όχι συναίνεση· η υπόσχεση τριπλής θυσίας εξαρτάται από την επίτευξη του σκοπού.",
+          "en": "Retain the legless reading distinct from the Anthology witness; ἀνανεύσῃ is a refusal, with the three offerings contingent on obtaining the wish.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "5",
+          "label": "5 · Τρεις μουσικοί για τον Πάνα",
+          "source_grc_sha256": "4d3c9a33e0f75e8ad0da69d2029cbf8152d617d6f2bd6c7a4fc05f7b323efcc4",
+          "el": "Διακρίνονται διπλοί αυλοί, πακτίς και κηρόδετη σύριγγα. Το αἰγιβάταν έχει ερμηνευτική απόκλιση ανάμεσα στην EL και την EN· διατηρείται ως εκκρεμές.",
+          "en": "Preserve the three different instruments and flag the divergent interpretations of αἰγιβάταν.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6",
+          "label": "6 · Ο Θύρσις για τη γίδα του",
+          "source_grc_sha256": "87971e24801cffb571bd495c6f13255b543d8e32b447a050bd97c1db7041c640",
+          "el": "Η χίμαρος είναι νεαρή αίγα. Οι χαλαί του λύκου αποδίδονται διαφορετικά ως σαγόνια ή claws· δεν εξομοιώνεται η εκδοχή χωρίς λεξικογραφικό έλεγχο.",
+          "en": "The young goat is mourned as a child; retain the differing renderings of χαλαῖς for lexical review.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7",
+          "label": "7 · Μνήμα του Ευρυμέδοντα",
+          "source_grc_sha256": "ee377885dd73f1e18e7ddf16dba49f9ad9a503a6f2838806c09650496f27723e",
+          "el": "Η τιμή προς τον Ευρυμέδοντα μεταβιβάζεται στον μικρό γιο· το ἐν ἁλικίᾳ δηλώνει την ακμή του πατέρα.",
+          "en": "The father's premature death in his prime and the honours his child will receive are distinct.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "8",
+          "label": "8 · Ο γιατρός Νικίας και ο Ασκληπιός",
+          "source_grc_sha256": "22255aee3e1a25629305d228d5ccaf5555b7bdf750fc47c4cfba27a34120bd79",
+          "el": "Ο γιος του Παιήονα συνδέεται με την ιατρική· ο Νικίας είναι ο αναθέτης, ο Ηετίων ο τεχνίτης. Διατηρείται η ευωδία του κέδρου.",
+          "en": "Distinguish the healing deity, Nicias the dedicator, and Eetion the sculptor; preserve the cedar and payment.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9",
+          "label": "9 · Η συμβουλή του Όρθωνα",
+          "source_grc_sha256": "ce090141af3852d01e1bd0b2715e6b77f461fc4ff424f45ef5f5ed895f8a4c7c",
+          "el": "Η συμβουλή του νεκρού Όρθωνα συνδέει μέθη, χειμωνιάτικη νύχτα και ξένο τάφο. Η μεταφορά του χώματος ως ενδύματος αποδίδεται και στις δύο γλώσσες.",
+          "en": "Keep the dead man's warning and the metaphor of clothing in foreign earth.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "10",
+          "label": "10 · Το άγαλμα του Ξενοκλή",
+          "source_grc_sha256": "c4345f273fc601e39914699ff162be106222237c33e064f15bc1117f485bdc9a",
+          "el": "Η αριθμητική αναφορά ἐννέα υπάρχει σε αυτή την έκδοση, όχι στο αντίστοιχο 6.338. Η τέχνη του Ξενοκλή δεν αναιρεί την ευγνωμοσύνη προς τις Μούσες.",
+          "en": "Retain the explicit nine goddesses here, distinct from the parallel witness, and the contrast between skill and gratitude.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "11",
+          "label": "11 · Στον τάφο του Ευθένους",
+          "source_grc_sha256": "909e2a1159056883bf77a0200829863eb66c1574718973e46a078bfd3c8a5ed3",
+          "el": "Το όνομα Εὐσθένης πρέπει να διατηρήσει το σθ. Ο φυσιγνώμων διαβάζει και τη σκέψη από το βλέμμα, ενώ ο ὑμνοθέτης είναι συνθέτης ύμνων.",
+          "en": "Retain Eusthenes' name and the distinctions between physiognomy, hymn-making and the friends who bury him.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "12",
+          "label": "12 · Ο χορηγός Δαμομένης",
+          "source_grc_sha256": "b3a099909ecfe51973047c0dc81658301287b5655d8f7a3d7cd0d906da7e7e8f",
+          "el": "Ο χοραγός είναι ο χρηματοδότης/οργανωτής του χορού. Το ἀνδρῶν προσδιορίζει τον νικηφόρο χορό· διατηρείται η ηθική μετριοπάθεια.",
+          "en": "The chorus sponsor dedicates the tripod and image, winning with a men's chorus; preserve the ethical moderation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "13",
+          "label": "13 · Η Χρυσογόνη στην Ουράνια Αφροδίτη",
+          "source_grc_sha256": "f1fbaf08027a72003f696713f9dc0709c73c7e34803e69b6305e4ebf9eac3031",
+          "el": "Η διάκριση Πανδήμου και Ουρανίας αφορά λατρευτική επίκληση. Η Χρυσογόνη και ο Αμφικλής μοιράζονται τέκνα και βίο.",
+          "en": "Preserve the cultic distinction and the shared household and prosperity, not merely a generic contrast of love.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "14",
+          "label": "14 · Η τράπεζα του Κάικου",
+          "source_grc_sha256": "ec3cc1dc51bc4d30f894276a35fef37f3542e8b24bc4fb64017ac82a044200ad",
+          "el": "Η τράπεζα είναι χρηματοπιστωτική, η ψῆφος λογιστικό μέσο. Ο Κάικος επιστρέφει ξένες καταθέσεις ακόμη και τη νύχτα.",
+          "en": "Keep the banking and reckoning vocabulary and Caicus' equal treatment of citizens and strangers.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "15",
+          "label": "15 · Ένας χαιρετισμός στον Ευρυμέδοντα",
+          "source_grc_sha256": "218558958cb36415db41919a184ddd4d46e870597a36a7631fd704cd8643f384",
+          "el": "Ο τάφος ζητά από τον οδοιπόρο να διακρίνει την αξία του αγαθού από του δειλού. Το κοῦφος χαρακτηρίζει τον ελαφρό τάφο πάνω στο κεφάλι.",
+          "en": "Preserve the traveller's moral test and the lightness of the tomb over Eurymedon's head.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "16",
+          "label": "16 · Η μικρή Περιστερή",
+          "source_grc_sha256": "d8e7660aee009e67f05bec73ba218a55954e84964661da3c9e0ceae5720a609a",
+          "el": "Διατηρούνται οι δύο συγκεκριμένες ηλικίες, έβδομο έτος και είκοσι μήνες. Η τελευταία αποστροφή αναφέρεται στην αιφνίδια σκληρότητα της μοίρας.",
+          "en": "Keep both ages and the grief of Peristere for her infant brother; do not generalize away the numbers.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "17",
+          "label": "17 · Στον ανδριάντα του Ανακρέοντα",
+          "source_grc_sha256": "b1dcf97e586c3ccea0eb15135948424b6b46105403e36b1286ba461b75c2b4c8",
+          "el": "Η Τέως είναι ο τόπος του ανδριάντα. Το ἅδετο τοῖς νέοισιν αποτελεί καταληκτική πληροφορία για τον Ανακρέοντα, όχι στοιχείο της τεχνικής του.",
+          "en": "The statue's location and the final remark on Anacreon's delight in the young are distinct.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "18",
+          "label": "18 · Ο Επίχαρμος",
+          "source_grc_sha256": "3dc8748ba711c50a6d5442086712f48613c31d6434f0b62579a89cf00cbf9799",
+          "el": "Η εκδοχή τοῖς παισίν αφορά τα παιδιά και διαφέρει από το τοῖς πᾶσιν της Ανθολογίας. Διατηρείται και το σοφῶν ῥημάτων.",
+          "en": "Retain the children-specific reading and wise sayings, unlike the Anthology's general audience.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "19",
+          "label": "19 · Στο μνήμα του Ιππώνακτα",
+          "source_grc_sha256": "66b43bd0dbe499a918fab47935fac7e1d6627997d27adbbb93f8fd7f62f3578c",
+          "el": "Η προτροπή να πλησιάσει ο έντιμος και να κοιμηθεί δίπλα στον τάφο διατηρεί το σκωπτικό ύφος του Ιππώνακτα.",
+          "en": "Preserve the opposition between the wicked and honest visitor and the ironic invitation to sleep.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "20",
+          "label": "20 · Ο Μήδειος ευγνωμονεί την τροφό του",
+          "source_grc_sha256": "1e4fd1ab6e1c7f5408a158d2526994aef295831e27603cc903436030fd676bb3",
+          "el": "Το ἔθρεψε δηλώνει τη φροντίδα του παιδιού από τη Θρακιώτισσα· η επιγραφή είναι έμπρακτη ανταπόδοση, με διάκριση Μηδείου και Κλείτα.",
+          "en": "Distinguish the child, nurse, monument-maker and inscriber; the monument repays her care.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "21",
+          "label": "21 · Ο Αρχίλοχος",
+          "source_grc_sha256": "74fd03e16a5d8635a06b00e8efc4362d88e749f4417b032f276804d0696f095b",
+          "el": "Το κἠπὶ νύκτα καὶ ποτ’ ἀῶ εκτείνει τη φήμη σε δύση και ανατολή· η λύρα συνδέει ποίηση και εκτέλεση.",
+          "en": "Preserve the geographical night/dawn image and the distinction between composing and singing to the lyre.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "22",
+          "label": "22 · Ο ανδριάντας του Πεισάνδρου",
+          "source_grc_sha256": "f32b2e6adc4765393d3c5d51e4ece9086c1823ece183e3325c3a3c3488ea5737",
+          "el": "Ο Πείσανδρος είναι ο ποιητής και ο γιος του Δία το θέμα του. Το τελικό […] υπάρχει στην πηγή και διατηρείται, χωρίς επινόηση κειμένου.",
+          "en": "Distinguish poet and hero; preserve the explicit terminal lacuna absent from the parallel Anthology entry.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "23",
+          "label": "23 · Το μνήμα της Γλαύκης",
+          "source_grc_sha256": "170dbd6115f8f3247ecbbe1a48094a5e55ab50492ad75beed043cc58af12efd0",
+          "el": "Το γράμμα προσωποποιείται ως φωνή του τάφου· η Γλαύκη κατονομάζεται χωρίς πρόσθετη βιογραφική ταύτιση.",
+          "en": "The inscription speaks for the tomb; do not invent a biographical identity for Glauce.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "24",
+          "label": "24 · Η βάση και τ’ αφιερώματα του Απόλλωνα",
+          "source_grc_sha256": "265892b7ee874e7dad3b2eac38d171ca7d3976c659752805f518f3513ce65c23",
+          "el": "Οι αριθμοί είκοσι, επτά, πέντε, δώδεκα και διακόσια δηλώνουν διαφορετικές χρονολογικές αποστάσεις της βάσης από τα αναθήματα.",
+          "en": "Preserve all five numbers and the relative dating of the base, not an absolute chronology.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "25",
+          "label": "25 · Ο Κλεόνικος στη θάλασσα",
+          "source_grc_sha256": "a6a7eb8f2f136b943122c9600bab61aaab70965ca1272b27d618c92a8c9217a2",
+          "el": "Ο Κλεόνικος είναι έμπορος από την Κοίλη Συρία· το συγκατέδυς συνδέει τη δύση της Πλειάδας με τον χαμό του. Η επανάληψη ἔμπορος διατηρείται.",
+          "en": "Keep the route, repetition of trader and the wordplay between the setting of the Pleiades and the drowning.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "26",
+          "label": "26 · Οι βουκολικές Μούσες",
+          "source_grc_sha256": "9e3ee24ee1595017afd57e589c7440d23601e9ef69cf631d2793e6414c78517b",
+          "el": "Οι σποράδες Μούσες συγκεντρώνονται σε μία μάνδρα και αγέλη· πρόκειται για ποιητική εικόνα συλλογής.",
+          "en": "Retain the twin images of enclosure and herd as a metaphor for collected pastoral poetry.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "27",
+          "label": "27 · Ο Θεόκριτος από τις Συρακούσες",
+          "source_grc_sha256": "28970101812ee7fc90b1aa639210baadf3dbadc850e06ad8c49676f7f3b269db",
+          "el": "Η αυτοπαρουσίαση διακρίνει τον Συρακούσιο από τον Χίο Θεόκριτο· διατηρούνται τα ονόματα των γονέων και η δήλωση ποιητικής αυτονομίας.",
+          "en": "Preserve the distinction from the Chian namesake, parentage and claim of an unborrowed Muse.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "izc-ab": {
       "title": "Ἐπιγράμματα",
       "author_id": "izc",
       "bundle": "eulogikon-izc-ab",
       "paragraphs": [
-        "Η παράλληλη καταχώριση των Επιγραμμάτων αρχίζει με την αφιέρωση φυτών στις Ελικωνιάδες και στον Πύθιο Απόλλωνα.",
-        "Η χρήση της διαλέκτου και η σύντομη προσφώνηση εντάσσουν το επίγραμμα στην ποιητική παράδοση της συλλογής. Η παράλληλη έκδοση επιτρέπει σύγκριση της διατύπωσης."
+        "Οι 18 ενότητες αυτής της καταχώρισης παρουσιάζουν επιγράμματα με την αρίθμηση της Ελληνικής Ανθολογίας, μεταξύ των οποίων αναθήματα, επιτύμβιες προσφωνήσεις, βουκολικά ποιήματα και κείμενα για ανδριάντες ποιητών. Οι θεματικές συναντήσεις με την άλλη συλλογή επιγραμμάτων δεν συνεπάγονται ταυτόσημο αρχαίο κείμενο: ορισμένες διαφορές αφορούν τη διατύπωση, τον αποδέκτη ή την περιγραφή μιας σκηνής.",
+        "Η παράλληλη ανάγνωση επιτρέπει να διακρίνουμε τις ιδιαίτερες γραφές, όπως το τρίσκελο ξόανο του Πριάπου και την ευρύτερη αναφορά στους αποδέκτες των λόγων του Επιχάρμου. Στο τέλος περιλαμβάνεται η Σύριγξ, ένα αινιγματικό σχηματικό ποίημα που συνδέεται με τον Πάνα και τη μουσική. Η συλλογή φωτίζει τόσο την ποικιλία του επιγραμματικού είδους όσο και την αξία της διατήρησης διαφορετικών κειμενικών μαρτυριών."
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
-      "basis": "HELLENIKA · editions/eulogikon-izc-ab.json"
+      "basis": "HELLENIKA · editions/eulogikon-izc-ab.json",
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "6.336",
+          "label": "6.336 · Στις Μούσες και τον Απόλλωνα",
+          "source_grc_sha256": "e25e61046cc088394032761f46e21983a64bf2d344b980198f38d659aac6088f",
+          "el": "Η παραλλαγή μᾶλος και η στίξη δεν αναιρούν το λευκό χρώμα του τράγου· εδώ η EN το διατηρεί, σε αντίθεση με izc-aa/1.",
+          "en": "This witness retains the white goat in English; preserve the source spelling and punctuation independently.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6.337",
+          "label": "6.337 · Ο γιατρός Νικίας και ο Ασκληπιός",
+          "source_grc_sha256": "5496823cf2eb701a703f0a8e0ba8b06916645f38d3e9620a16cda57aa4a1dca7",
+          "el": "Οι δωρικοί τύποι Μίλατον, ἆμαρ και τέχναν δεν αλλάζουν την ταυτότητα του γιατρού Νικία ή του γλύπτη Ηετίωνα.",
+          "en": "Doric forms differ from the parallel witness without changing Nicias, Eetion, the cedar or the payment.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6.338",
+          "label": "6.338 · Το άγαλμα του Ξενοκλή",
+          "source_grc_sha256": "b6caf8dfff6a4c66e97ff5d64cec3ddd5254cf3c68ddf28aa08b468d6f06f06d",
+          "el": "Το πάσαις δεν κατονομάζει αριθμό σε αυτή την εκδοχή· η απουσία του ἐννέα αποδίδεται ορθά και στις δύο μεταφράσεις.",
+          "en": "Do not import the explicit nine from izc-aa/10 into this witness; the dedication addresses all the goddesses.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6.339",
+          "label": "6.339 · Ο χορηγός Δαμομένης",
+          "source_grc_sha256": "236d7d688488ef79d0980afd132097d4696073d4cb7bee52980ba8d4c7d1516e",
+          "el": "Το ἐκτάσατο νίκαν και το ἀνδρῶν παραμένουν· διακρίνονται ανάθεση τρίποδα και εικόνας και νίκη ανδρικού χορού.",
+          "en": "Preserve both dedications, the men's chorus and the praise of moderation.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "6.340",
+          "label": "6.340 · Η Χρυσογόνη στην Ουράνια Αφροδίτη",
+          "source_grc_sha256": "f9c99def9d71c0cbf01781d24e48d9cda289b024e5cb9d4442ab1b6bb7d32937",
+          "el": "Η γραφή ἔσχε αντί εἶχε διατηρεί την κοινότητα βίου· η EN common Aphrodite χρειάζεται να διαβάζεται ως λατρευτική διάκριση, όχι απλή αξιολόγηση.",
+          "en": "The shared household remains; note that Heavenly versus common Aphrodite is a cultic distinction.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7.262",
+          "label": "7.262 · Το μνήμα της Γλαύκης",
+          "source_grc_sha256": "d0195a9a421521dd3f750a2e587a53458ae55c67254f6bcb80aa13877c2aebba",
+          "el": "Το τίς υποδηλώνει το πρόσωπο που βρίσκεται κάτω από τον τάφο, η δε επιγραφή δηλώνει το όνομα Γλαύκη.",
+          "en": "Preserve the grave's speaking voice and the named deceased without adding identification.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "7.658",
+          "label": "7.658 · Ένας χαιρετισμός στον Ευρυμέδοντα",
+          "source_grc_sha256": "5b2050d44018b5c817f58b5823c693965b82b0a2e8057c19fa06a103ff660e32",
+          "el": "Το τύμβοσ είναι η γραφή της πηγής· οι μεταφράσεις διατηρούν την προσφώνηση και το κοῦφος χωρίς αυθαίρετη αλλαγή του αρχαίου.",
+          "en": "Keep the pinned spelling and the traveller's moral test; the tomb lies lightly.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.338",
+          "label": "9.338 · Ο Δάφνις κοιμάται",
+          "source_grc_sha256": "62f615a920407cf3ce3f8a387ee58206264a3f021875827344e0879bc4dcfaeb",
+          "el": "Η στίξη μετά το ἀμπαύων διαφέρει από το izc-aa/3, αλλά διατηρείται η διαδοχή ύπνου, πασσάλων, προσέγγισης θεών και φυγής.",
+          "en": "Preserve the sequence and the freshly driven stakes; this is a parallel witness, not a duplicate translation task.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.432",
+          "label": "9.432 · Ο Θύρσις για τη γίδα του",
+          "source_grc_sha256": "fd73823daee7fe0b6d3eac39c2b3b196f983ee855871cc3570f461d916bf1ec2",
+          "el": "Η EN αποδίδει young goat και jaws, ενώ το izc-aa/6 έχει she-goat και claws. Διατηρούνται οι διαφορές των υπαρχουσών αποδόσεων με λεξικογραφική επιφύλαξη.",
+          "en": "Flag the divergent age and χαλαῖς renderings without silently harmonizing witnesses.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.433",
+          "label": "9.433 · Τρεις μουσικοί για τον Πάνα",
+          "source_grc_sha256": "13a772f823066011d5dc301f031f86f9366afb49d131e0128a6407f42b8fb360",
+          "el": "Η λασιαύχενος ἄντρου διαφέρει από λασίας δρυὸς· εδώ δεν εισάγεται βελανιδιά. Η EL/EN διατηρούν τη δασωμένη σπηλιά.",
+          "en": "The overgrown cave replaces the oak reading in the other witness; retain the separate source text.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.434",
+          "label": "9.434 · Ο Θεόκριτος από τις Συρακούσες",
+          "source_grc_sha256": "c67a07c7a965c977d6d9cff7dcf147d28f018232dfd9a429d737ee52ca2f1fcb",
+          "el": "Το περικλειτῆς Φιλίννης αποτελεί ορθογραφική παραλλαγή της μητρικής αναφοράς. Η δήλωση περί ξένης Μούσας παραμένει.",
+          "en": "Preserve the Chian/Syracusan distinction and the variant form of Philinna's name.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.435",
+          "label": "9.435 · Η τράπεζα του Κάικου",
+          "source_grc_sha256": "0fbf9901b030552f9937fe94ca60b73ed67af905e3b98aa0fd22df0500f32265",
+          "el": "Το ἐρχομένης αντικαθιστά το ἑλκομένης στο λογιστικό χωρίο. Η EN τονίζει τη συμφωνία του λογαριασμού, η EL την καταμέτρηση.",
+          "en": "Retain the distinct reckoning phrasing and flag the existing interpretive difference in the two translations.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.437",
+          "label": "9.437 · Στον Πρίαπο για τον έρωτα του Δάφνι",
+          "source_grc_sha256": "13d7d5b7fa2000c46c9e413fc1175b839be2728046f72b8bcc0363489ccb981b",
+          "el": "Το τρισκελές απαιτεί διαφορετική απόδοση από το ἀσκελές της άλλης έκδοσης. Η EN διατηρεί την άρνηση του θεού, ενώ η EL χρειάζεται τοπική διόρθωση στο ἀνανεύσῃ.",
+          "en": "Preserve the three-legged reading and the distinction between divine refusal and obtaining the wish.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.598",
+          "label": "9.598 · Ο ανδριάντας του Πεισάνδρου",
+          "source_grc_sha256": "f142ab68f530ce4a7a7a552ed417c7c237a2ddbf2941168b6cd66d1c484e4127",
+          "el": "Η ενότητα τελειώνει στους μήνες και τα έτη χωρίς το […] του izc-aa/22. Δεν προστίθεται κενό ούτε νέα μετάφραση.",
+          "en": "Keep this witness's ending, which lacks the terminal critical marker of the parallel entry.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.599",
+          "label": "9.599 · Στον ανδριάντα του Ανακρέοντα",
+          "source_grc_sha256": "a3d4a67d4cc17717828f41881a8f89d0ff4873c16b8295fb2793d1ad99c6143f",
+          "el": "Η γραφή ἐπὰν διαφέρει από ἐπὴν· η προσφώνηση του ξένου και το καταληκτικό γνώρισμα του Ανακρέοντα διατηρούνται.",
+          "en": "Preserve the variant spelling and the closing characterization of Anacreon.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "9.600",
+          "label": "9.600 · Ο Επίχαρμος",
+          "source_grc_sha256": "21e8c3af3c607b70f4ffc377520a320c21a15f3fa68ffa3d5deb23e6aa296527",
+          "el": "Το τοῖς πᾶσιν και ο σωρός ῥημάτων διαφέρουν από την εκδοχή τοῖς παισίν και σοφῶν ῥημάτων. Οι μεταφράσεις διατηρούν τη διαφορά.",
+          "en": "Retain the broader audience and heap of sayings, unlike the children-specific parallel text.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "13.3",
+          "label": "13.3 · Στο μνήμα του Ιππώνακτα",
+          "source_grc_sha256": "53c102b2ed88413ce021440d0460a4be0c70ab7fb1d87e94a84acceb6eb2807f",
+          "el": "Το ποτέρχευ είναι δωρική παραλλαγή του προσέρχευ. Διατηρείται η ίδια σκωπτική αντίθεση των δύο επισκεπτών.",
+          "en": "The dialectal verb does not change the contrasting invitations; retain the separate witness.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "15.21",
+          "label": "15.21 · Σύριγγα",
+          "source_grc_sha256": "943e9070a8445fb8f54dd14f2a1f8293a9a4cd7d9fd5343f6ba15403541d5e2e",
+          "el": "Η Σύριγξ της Ανθολογίας αποτελεί σχηματικό αίνιγμα, με 〈ἐξήλασεν〉 ως εκδοτική συμπλήρωση. Η αναφορά Μέροπος διαφέρει ως προς την ερμηνεία στην EL/EN· απαιτείται ειδικός έλεγχος των περιφράσεων.",
+          "en": "This shaped riddle preserves the marked supplement; the Merops reference and obscure periphrases require dedicated commentary.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "mdu-ae": {
       "title": "Εὐρώπη",
