@@ -199,7 +199,7 @@
    <GridSplitter Grid.Column="3" Width="6" Background="{DynamicResource StrokeBrush}" HorizontalAlignment="Stretch"/>
    <!-- Reader with Greek, Modern and English modes; parallel panes. The text gets all the height that is left. -->
    <Border x:Name="ReaderPanel" Visibility="Collapsed" Grid.Column="4" Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1,0,0,0">
-    <Grid Margin="10,6,10,8">
+    <Grid x:Name="ReaderFrame15" Margin="10,6,10,8">
      <Grid.Resources>
       <Style x:Key="ReaderButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
        <Setter Property="Padding" Value="8,2"/><Setter Property="Margin" Value="2"/><Setter Property="MinHeight" Value="28"/>
@@ -310,7 +310,7 @@
      <Grid Grid.Row="2">
       <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
       <Border Background="{DynamicResource ReaderBrush}" CornerRadius="8" BorderBrush="{DynamicResource AccentBrush}" BorderThickness="1">
-       <Grid Margin="12,8">
+       <Grid x:Name="ReaderPaperFrame15" Margin="12,8">
         <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
         <Border x:Name="TocPanel" Width="220" Visibility="Collapsed" Margin="0,0,12,0" Background="{DynamicResource PanelBrush}" CornerRadius="8" Padding="8">
          <DockPanel><TextBlock DockPanel.Dock="Top" Text="ΠΕΡΙΕΧΟΜΕΝΑ" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}" Margin="4,4,4,8"/>
