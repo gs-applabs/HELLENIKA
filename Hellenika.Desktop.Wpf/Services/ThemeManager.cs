@@ -21,7 +21,7 @@ public static class ThemeManager
     public static (Color Paper,Color Ink) ReaderColors(ThemeMode mode,int paper)
     {
         var palette=Palette(mode);
-        if(mode==ThemeMode.Contrast||SystemParameters.HighContrast)return(palette.Reader,palette.ReaderText);
+        if(mode==ThemeMode.Contrast||SystemParameters.HighContrast)return(Colors.Black,Colors.White);
         return paper switch{1=>(C("#FFFCF6"),C("#34322C")),2=>(C("#F2E8D1"),C("#514330")),3=>(C("#20262D"),C("#E8E3D8")),_=>(palette.Reader,palette.ReaderText)};
     }
     public static string NameOf(ThemeMode mode)=>mode switch

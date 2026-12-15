@@ -284,9 +284,9 @@
           <MenuItem Header="Γλωσσάρι / χωρία…" Click="Reference_OnClick" ToolTip="Εισαγωγικό γλωσσάρι και αναζήτηση τύπου λέξης στο αρχαίο κείμενο"/>
           <MenuItem x:Name="RelatedWorkItem" Header="Σχετικό έργο" Click="RelatedWork_OnClick"/>
           <Separator/>
-          <MenuItem Header="▶ Εκφώνηση νέων ελληνικών" Tag="el" Click="Speak_OnClick"/>
-          <MenuItem Header="▶ Εκφώνηση αγγλικών" Tag="en" Click="Speak_OnClick"/>
-          <MenuItem Header="■ Διακοπή εκφώνησης" Click="StopSpeech_OnClick"/>
+          <MenuItem Header="Εκφώνηση νέων ελληνικών" Tag="el" Click="Speak_OnClick"/>
+          <MenuItem Header="Εκφώνηση αγγλικών" Tag="en" Click="Speak_OnClick"/>
+          <MenuItem Header="Διακοπή εκφώνησης" Click="StopSpeech_OnClick"/>
          </ContextMenu>
         </Button.ContextMenu>
        </Button>

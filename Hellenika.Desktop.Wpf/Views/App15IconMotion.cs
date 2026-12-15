@@ -21,6 +21,22 @@ public static class App15IconMotion
     public static string GetMode(DependencyObject target) => (string)target.GetValue(ModeProperty);
     public static void SetMode(DependencyObject target, string value) => target.SetValue(ModeProperty, value);
 
+    public static FrameworkElement CreateGlyph(string mode,string data,string brushKey)
+    {
+        var path=new System.Windows.Shapes.Path{Data=Geometry.Parse(data),StrokeThickness=1.8,StrokeStartLineCap=PenLineCap.Round,StrokeEndLineCap=PenLineCap.Round,StrokeLineJoin=PenLineJoin.Round};
+        path.SetResourceReference(System.Windows.Shapes.Shape.StrokeProperty,brushKey);
+        var canvas=new Canvas{Width=24,Height=24};canvas.Children.Add(path);
+        var view=new Viewbox{Width=16,Height=16,IsHitTestVisible=false,VerticalAlignment=VerticalAlignment.Center,Child=canvas};
+        SetMode(view,mode);return view;
+    }
+    public static void SetButtonCaption(Button button,string caption,string mode,string data,string brushKey)
+    {
+        var stack=new StackPanel{Orientation=Orientation.Horizontal};
+        var glyph=CreateGlyph(mode,data,brushKey);glyph.Margin=new Thickness(0,0,7,0);stack.Children.Add(glyph);
+        stack.Children.Add(new TextBlock{Text=caption,VerticalAlignment=VerticalAlignment.Center,TextWrapping=TextWrapping.Wrap});
+        button.Content=stack;System.Windows.Automation.AutomationProperties.SetName(button,caption);
+    }
+
     private static readonly DependencyProperty StateProperty = DependencyProperty.RegisterAttached(
         "State", typeof(MotionState), typeof(App15IconMotion), new PropertyMetadata(null));
 
@@ -43,12 +59,13 @@ public static class App15IconMotion
         private readonly Transform priorTransform;
         private readonly Point priorOrigin;
         private ButtonBase? button;
+        private MenuItem? menuItem;
         private Window? window;
         private bool connected;
         private bool Idle => mode is "PageIdle" or "GlobeIdle";
         private bool Allowed => connected && element.IsVisible && !UserReduced && SystemParameters.ClientAreaAnimation
             && !SystemParameters.HighContrast && (window == null || (window.IsActive && window.WindowState != WindowState.Minimized))
-            && (button == null || button.IsEnabled);
+            && (button == null || button.IsEnabled) && (menuItem==null||menuItem.IsEnabled);
 
         public MotionState(FrameworkElement element, string mode)
         {
@@ -84,7 +101,7 @@ public static class App15IconMotion
             if (!Idle)
             {
                 for (DependencyObject? p = VisualTreeHelper.GetParent(element); p != null; p = VisualTreeHelper.GetParent(p))
-                    if (p is ButtonBase owner) { button = owner; break; }
+                    { if (p is ButtonBase owner) { button = owner; break; } if(p is MenuItem item){menuItem=item;break;} }
                 if (button != null)
                 {
                     button.MouseEnter += Hover;
@@ -92,6 +109,7 @@ public static class App15IconMotion
                     button.Click += Click;
                     button.IsEnabledChanged += VisibilityChanged;
                 }
+                if(menuItem!=null){menuItem.MouseEnter+=Hover;menuItem.GotKeyboardFocus+=Focus;menuItem.Click+=Click;menuItem.IsEnabledChanged+=VisibilityChanged;}
             }
             element.IsVisibleChanged += VisibilityChanged;
             SystemParameters.StaticPropertyChanged += SettingsChanged;
@@ -119,7 +137,8 @@ public static class App15IconMotion
                 button.Click -= Click;
                 button.IsEnabledChanged -= VisibilityChanged;
             }
-            button = null; window = null;
+            if(menuItem!=null){menuItem.MouseEnter-=Hover;menuItem.GotKeyboardFocus-=Focus;menuItem.Click-=Click;menuItem.IsEnabledChanged-=VisibilityChanged;}
+            menuItem=null;button = null; window = null;
             Reset();
         }
 

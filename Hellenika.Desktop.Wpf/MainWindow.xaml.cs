@@ -85,6 +85,19 @@ public partial class MainWindow : Window
             "Έλεγχος ακεραιότητας",MessageBoxButton.OK,MessageBoxImage.Warning);
     }
     /// <summary>Smoke check: the height left for the text when the window is as small as it can be.</summary>
+    internal void VerifyApp15Chrome()
+    {
+        double width=ActualWidth;int paper=ThemeManager.ReaderPaperMode;bool reduced=App15IconMotion.UserReduced;
+        try
+        {
+            UpdateHeader15(1600);if(Grid.GetRow(HeaderActions15)!=0||Grid.GetColumn(HeaderActions15)!=1)throw new InvalidOperationException("Wide header");
+            UpdateHeader15(960);if(Grid.GetRow(HeaderActions15)!=2||Grid.GetColumnSpan(HeaderActions15)!=2)throw new InvalidOperationException("Compact header");
+            ThemeManager.SetReaderPaper(3);if(ThemeManager.ReaderPaperMode!=3)throw new InvalidOperationException("Independent reader paper");
+            var colors=ThemeManager.ReaderColors(ThemeManager.Current,3);if(ThemeManager.Contrast(colors.Paper,colors.Ink)<4.5)throw new InvalidOperationException("Reader contrast");
+            ThemeManager.SetReducedMotion(true);if(!App15IconMotion.UserReduced)throw new InvalidOperationException("Reduced motion");
+        }
+        finally{ThemeManager.SetReaderPaper(paper);ThemeManager.SetReducedMotion(reduced);UpdateHeader15(width);}
+    }
     internal double ReaderHeightAtMinimumSize()
     {
         Width=MinWidth;Height=MinHeight;
@@ -119,6 +132,14 @@ public partial class MainWindow : Window
     {
         var menu=ToolsButton.ContextMenu;
         if(menu==null)return;
+        foreach(var item in menu.Items.OfType<MenuItem>())
+        {
+            if(item.Icon!=null)continue;
+            string header=item.Header?.ToString()??"";
+            bool sound=header.Contains("Εκφώνηση",StringComparison.OrdinalIgnoreCase),stop=header.Contains("Διακοπή",StringComparison.OrdinalIgnoreCase);
+            string geometry=sound?"M3,9 H7 L12,4 V20 L7,15 H3 Z M16,8 Q21,12 16,16":stop?"M5,5 H19 V19 H5 Z":"M5,3 H15 L19,7 V21 H5 Z M15,3 V8 H19 M8,12 H16 M8,16 H16";
+            item.Icon=App15IconMotion.CreateGlyph(sound?"Sound":stop?"Stop":"Document",geometry,"AccentBrush");
+        }
         RelatedWorkItem.IsEnabled=_viewModel.HasRelatedWork;
         menu.PlacementTarget=ToolsButton;
         menu.Placement=PlacementMode.Bottom;
@@ -167,7 +188,8 @@ public partial class MainWindow : Window
         var panel=new DockPanel{Margin=new Thickness(16)};
         var caption=new TextBlock{Text=$"{rows.Count} ευρήματα ανά ενότητα και γλώσσα · όριο 300",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)};
         DockPanel.SetDock(caption,Dock.Top);panel.Children.Add(caption);
-        var open=new Button{Content="Μετάβαση στην ενότητα",IsDefault=true,IsEnabled=false};
+        var open=new Button{IsDefault=true,IsEnabled=false};
+        App15IconMotion.SetButtonCaption(open,"Μετάβαση στην ενότητα","Next","M9,4 L17,12 L9,20","AccentBrush");
         DockPanel.SetDock(open,Dock.Bottom);panel.Children.Add(open);
         var list=new ListBox{ItemsSource=rows,DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
         System.Windows.Automation.AutomationProperties.SetName(list,"Ευρήματα εντός έργου");panel.Children.Add(list);
@@ -190,7 +212,8 @@ public partial class MainWindow : Window
             line.SetResourceReference(TextBlock.ForegroundProperty,"ForegroundBrush");panel.Children.Add(line);
         }
         Add(work.Title,26,true);Add(work.AuthorName,19,true);Add(_viewModel.SelectedAuthorMeta);Add(_viewModel.SelectedWorkMeta);
-        var author=new Button{Content="Όλα τα έργα του συγγραφέα",HorizontalAlignment=HorizontalAlignment.Left};
+        var author=new Button{HorizontalAlignment=HorizontalAlignment.Left};
+        App15IconMotion.SetButtonCaption(author,"Όλα τα έργα του συγγραφέα","Authors","M12,12 A4,4 0 1 0 12,4 A4,4 0 1 0 12,12 M4,21 V19 Q4,14 12,14 Q20,14 20,19 V21","AccentBrush");
         var dialog=new Window{Owner=this,Title="Στοιχεία έργου",Width=640,Height=580,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto}};
         dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
         author.Click+=(_,_)=>{dialog.Close();_viewModel.BrowseAuthor(work.AuthorId);};panel.Children.Add(author);

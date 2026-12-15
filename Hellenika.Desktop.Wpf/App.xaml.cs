@@ -364,11 +364,12 @@ public partial class App : Application
                     {
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
                         ReleaseUpdateWindow.VerifyContract();
+                        main.VerifyApp15Chrome();
                         var readerHeight=main.ReaderHeightAtMinimumSize();
                         if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
                         UiTrace($"reader height at minimum size: {readerHeight:0}");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
-                            $"ReaderHeight={readerHeight:0};WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
+                            $"App15Chrome=OK;ReaderHeight={readerHeight:0};WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
                         main.Close();
                         UiTrace("window closed");
                         Shutdown(0);
