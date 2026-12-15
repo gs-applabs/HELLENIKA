@@ -230,6 +230,7 @@
       <DockPanel Margin="0,5,0,0"><TextBlock DockPanel.Dock="Right" Text="{Binding ReadingPositionLabel}" Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="10,0,0,0"/><ProgressBar Height="6" Maximum="100" Value="{Binding ReadingProgress,Mode=OneWay}" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="Θέση στο έργο" VerticalAlignment="Center"/></DockPanel>
      </StackPanel>
      <StackPanel Grid.Row="1" Margin="0,0,0,4">
+      <ScrollViewer x:Name="ReaderToolsScroll15" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Disabled" CanContentScroll="False">
       <WrapPanel x:Name="ReaderTools" Orientation="Horizontal">
        <Button Content="Αρχαίο" Command="{Binding SetAncientCommand}">
         <Button.Style><Style TargetType="Button" BasedOn="{StaticResource ReaderButtonStyle}"><Style.Triggers><DataTrigger Binding="{Binding ReaderMode}" Value="Αρχαίο"><Setter Property="Background" Value="{DynamicResource AccentFillBrush}"/><Setter Property="Foreground" Value="{DynamicResource OnAccentBrush}"/><Setter Property="BorderBrush" Value="{DynamicResource AccentFillBrush}"/><Setter Property="FontWeight" Value="Bold"/></DataTrigger></Style.Triggers></Style></Button.Style>
@@ -274,6 +275,8 @@
         </Border>
        </Popup>
       </WrapPanel>
+      </ScrollViewer>
+      <ScrollViewer x:Name="ReaderActionsScroll15" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Disabled" CanContentScroll="False">
       <WrapPanel x:Name="ReaderActions" Orientation="Horizontal">
        <Button Click="DistractionFree_OnClick" ToolTip="Απόκρυψη εργαλείων· Esc για επιστροφή"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Focus"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon16}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Εστίαση (F10)" VerticalAlignment="Center"/></StackPanel></Button>
        <Button ContentTemplate="{StaticResource App15HeartContent}" Content="{Binding FavoriteLabel}" Command="{Binding ToggleFavoriteCommand}"/>
@@ -302,6 +305,7 @@
        <Button Command="{Binding FindNextCommand}"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Search"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon17}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Επόμενο εύρημα" VerticalAlignment="Center"/></StackPanel></Button>
        <Button Content="Όλα τα ευρήματα" ContentTemplate="{StaticResource App15SearchContent}" Click="FindAll15_OnClick" AutomationProperties.Name="Όλα τα ευρήματα στο έργο"/><TextBlock Text="{Binding FindStatus}" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" Margin="8,0,0,0" FontSize="11"/>
       </WrapPanel>
+      </ScrollViewer>
      </StackPanel>
      <Grid Grid.Row="2">
       <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
