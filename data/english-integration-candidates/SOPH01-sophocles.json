@@ -4,7 +4,7 @@
   "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
   "review_path": "data/editorial-reviews/SOPH01-sophocles-bilingual.json",
-  "expected_new_en": 19,
+  "expected_new_en": 40,
   "works": [
     {
       "work_id": "buo-ad",
@@ -223,6 +223,216 @@
           "source_language": "grc",
           "english": "CHORUS: But if it has ceased, I think he has indeed had great good fortune. When the evil is gone, there is less account of it.\nTECMESSA: If someone offered you a choice, which would you take: to enjoy pleasure yourself while grieving your friends, or to grieve with them, sharing their common distress?\nCHORUS: The doubled suffering, woman, is the greater evil.\nTECMESSA: Then we, though not sick ourselves, are now afflicted.\nCHORUS: How have you said that? I do not understand your meaning.\nTECMESSA: That man, when he was in the sickness, himself delighted in the evils that possessed him, while his presence grieved us who were in our senses. But now that it has ceased and he has drawn breath from the sickness, he is wholly driven by grievous sorrow, and we likewise suffer no less than before. Are not these evils twice what they were, instead of single?\nCHORUS: I agree with you, and fear that some blow has come from a god. For how is it that, having recovered, he rejoices no more than when sick?\nTECMESSA: You must know that the matter is indeed so.\nCHORUS: What beginning did the evil have when it fell upon him? Tell us, who share his suffering, what happened.",
           "editorial_note": "Ελληνικά: Το διπλάζον και το δίς τόσα εξηγούν τη διπλή οδύνη· η εναλλαγή ομιλητών διατηρείται.\n\nEnglish: Keep the ethical distinction between personal pleasure and shared pain, and the argument for doubled suffering.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "284",
+          "label": "Στίχοι από 284",
+          "source_grc_sha256": "192ec5f17a35c9b47fbdb454e70e0002e3d328b3ddd97773a4c44d582442ef97",
+          "source_language": "grc",
+          "english": "TECMESSA\nYou shall learn the whole deed, since you have a share in it. At dead of night, when the evening lamps no longer burned, he took up his two-edged weapon and was eager to go out on a needless expedition. I reproached him and said: \"What are you doing, Ajax? Why do you set out on this enterprise unbidden, summoned by no messenger and hearing no trumpet? The whole army is asleep now.\" He said a few words to me, words often repeated: \"Woman, silence is an adornment to women.\" I understood and desisted; he rushed away alone.\n\nI cannot tell what befell him there. But he came inside bringing bulls, shepherd dogs and woolly prey bound together. Some he struck at the neck, others he turned over and slaughtered and split along the spine; others, still bound, he maltreated as though they were men he had captured among the flocks. At last he darted through the doors and hurled words at some shadow, some against the sons of Atreus, others about Odysseus, mingling much laughter with his talk of how greatly he had gone to avenge their outrage. Then he rushed back inside and, with difficulty, gradually came to his senses. When he surveyed the dwelling filled with ruin, he struck his head and cried out. Sinking among the remains of the slaughtered sheep, he sat there clutching his hair tightly in his hand.\n\nFor a very long time he sat speechless. Then he threatened me with terrible words unless I revealed all the misfortune that had occurred, and asked me what situation he was in. Friends, frightened by what had been done, I told him everything I knew. At once he broke into bitter lamentations such as I had never heard from him before. He had always maintained that such lamentations belonged to a cowardly, faint-hearted man; without uttering sharp cries, he used to groan deeply like a bellowing bull. But now, lying in such evil fortune, the man sits fallen and silent, neither eating nor drinking, amid the beasts laid low by iron. It is clear that he intends some harm; such are the things he says and laments. Friends, come inside and help, if you can, for that is why I was sent. Men of this kind are overcome by the words of friends.",
+          "editorial_note": "Ελληνικά: Η μαρτυρία της Τέκμησσας διακρίνει τα γεγονότα που είδε από εκείνα που αγνοεί· το ἐξεργασμένον δεν μεταβάλλεται σε βεβαιωμένη πρόθεση.\n\nEnglish: Preserve the distinction between eyewitness testimony and events beyond her knowledge, the reported speech and the transition to restored awareness.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "331",
+          "label": "Στίχοι από 331",
+          "source_grc_sha256": "e936d599fa12386c0cf609a99d3eec3854f20a0ed5e268d7c2fd1d2f5650b934",
+          "source_language": "grc",
+          "english": "CHORUS: Tecmessa, daughter of Teleutas, you tell us terrible things, that the man has been driven frantic by calamities.\nAJAX: Alas, alas for me!\nTECMESSA: Perhaps worse still, it seems. Did you not hear what a cry Ajax utters?\nAJAX: Alas, alas for me!\nCHORUS: The man seems either still to be sick or to be suffering now because of the consequences of his former sickness.\nAJAX: O child, child!\nTECMESSA: Alas, unhappy woman that I am! Eurysaces, it is for you he calls. What can he intend? Where are you? Wretched that I am!\nAJAX: I call Teucer. Where is Teucer? Will he be gathering booty for ever, while I perish?\nCHORUS: The man appears to be in his senses. Open the doors; perhaps he may feel some regard when he looks on me.\nTECMESSA: See, I open them. You may now look upon his deeds and the condition in which he himself is.",
+          "editorial_note": "Ελληνικά: Ο Χορός αναθεωρεί σταδιακά την εκτίμησή του για τη φρόνηση του Αίαντα.\n\nEnglish: Preserve the uncertain assessment, repeated cries and the difference between Eurysaces and Teucer.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "348",
+          "label": "Στίχοι από 348",
+          "source_grc_sha256": "299978ba1bfa453c7a27944095ccc81acf81a67798d7032072855881bb2f4971",
+          "source_language": "grc",
+          "english": "AJAX: Ah, friends who sail with me, alone among my friends, alone still abiding by the right rule, see what a wave of bloody tempest now surrounds me, sweeping around me on every side.\nCHORUS: Alas, how all too truly you seem to testify! The deed itself shows how bereft of thought it is.",
+          "editorial_note": "Ελληνικά: Η θαλάσσια εικόνα και η μοναδική πίστη των ναυτών διατηρούνται.\n\nEnglish: Retain the surrounding wave and contrast between Ajax's testimony and visible deed.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "356",
+          "label": "Στίχοι από 356",
+          "source_grc_sha256": "557d68676a7b08b7e77258cf86312e3499e4ceef2e31eff66e81c6c4337ebaba",
+          "source_language": "grc",
+          "english": "AJAX: Ah, people who assist the seafarer's craft, who have gone upon the sea swinging the oar, you, you alone I see as able to help me in my distress. Come, put an end to me as well.\nCHORUS: Speak auspiciously. Do not prescribe evil as the remedy for evil, making the suffering greater than the ruin itself.",
+          "editorial_note": "Ελληνικά: Η επανάληψη σέ τοι σέ τοι και η αντίθεση κακοῦ–ἄκους είναι καίριες.\n\nEnglish: Preserve the repeated appeal and the Chorus's rejection of harm as a remedy.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "364",
+          "label": "Στίχοι από 364",
+          "source_grc_sha256": "9f01cdbb822aefbdcb5f8e733fddaac76dee6bd204571ec22dc58593b8a3b675",
+          "source_language": "grc",
+          "english": "AJAX: Do you see me, the bold, the courageous, the fearless in murderous battles, terrible of hand among beasts that inspire no fear? Alas for the laughter! How I have been insulted!\nTECMESSA: Do not speak thus, master Ajax, I beg you.\nAJAX: Will you not go outside? Will you not turn your steps back? Alas, alas!\nCHORUS: By the gods, yield and think rightly.\nAJAX: Wretched that I am! I let the accursed men escape my hand, but fell upon the curved-horned cattle and splendid herds of goats, drenching the place with dark blood.",
+          "editorial_note": "Ελληνικά: Η ειρωνική αντίθεση ανάμεσα στην ανδρεία και τα άφοβα ζώα διατηρείται.\n\nEnglish: Keep the self-mocking irony and the Chorus's call for sound judgment.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "377",
+          "label": "Στίχοι από 377",
+          "source_grc_sha256": "13d7ad36e7e7e0d610244a5b96e9c5cbcaa6a42b354aca84d70bf322682c8466",
+          "source_language": "grc",
+          "english": "CHORUS: Why grieve over what has already been done? It cannot be made otherwise than it is.",
+          "editorial_note": "Ελληνικά: Το ἐξειργασμένοις αναφέρεται στο αμετάκλητο παρελθόν.\n\nEnglish: Preserve the irreversibility of the completed act.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "379",
+          "label": "Στίχοι από 379",
+          "source_grc_sha256": "bd45f3e6e06738bfad8ab497725abbf83e0a50ce3e222db029aec34ddff93af5",
+          "source_language": "grc",
+          "english": "AJAX: Ah, all-seeing son of Laertes, ever the instrument of every evil, foulest refuse of the army, surely you are laughing long with delight!\nCHORUS: With a god's aid every man both laughs and laments.\nAJAX: If only I could see him, even in this wretched state! Alas for me!\nCHORUS: Speak no arrogant word. Do you not see the evil in which you stand?\nAJAX: Zeus, forefather of my ancestors, how might I destroy that most cunning man, that hateful refuse, and the two kings who rule, and then at last die myself?",
+          "editorial_note": "Ελληνικά: Η κατάρα είναι λόγος του ήρωα· η αντίδραση του Χορού διατηρεί τη θεϊκή διάσταση.\n\nEnglish: Keep the hostile characterization as Ajax's speech and preserve the Chorus's admonition.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "392",
+          "label": "Στίχοι από 392",
+          "source_grc_sha256": "03d4565156833db30bd592ca41c7418fab009b5aa28b6e471077ca9dc0c57628",
+          "source_language": "grc",
+          "english": "TECMESSA: When you pray for these things, pray that I may die with you too. For why should I live when you are dead?",
+          "editorial_note": "Ελληνικά: Η ερώτηση της Τέκμησσας λειτουργεί ως δραματική έκκληση.\n\nEnglish: Preserve the rhetorical question and the dependent relationship.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "394",
+          "label": "Στίχοι από 394",
+          "source_grc_sha256": "28ce614c055b1089a5a90de56bc223ecb15adf1330293f43c9ff398451232207",
+          "source_language": "grc",
+          "english": "AJAX\nAh, darkness, my light; Erebus, brightest of all to me, take me, take me as your inhabitant, take me! For I am no longer worthy to look towards either the race of gods or any mortal man in hope of benefit. The mighty goddess, daughter of Zeus, torments me to destruction. Where then can one flee? Where shall I go and stay? My affairs perish, friends, amid such things here beside me; I am beset by foolish quarry, and the entire army would slay me with its weapons in hand.",
+          "editorial_note": "Ελληνικά: Το παράδοξο σκότος–φάος και ἔρεβος–φαεννότατον διατηρείται· η τελευταία εικόνα παραμένει ερμηνευτικά δύσκολη.\n\nEnglish: Preserve the paradoxical invocation and refrain; flag the nuance of δίπαλτος.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "410",
+          "label": "Στίχοι από 410",
+          "source_grc_sha256": "08d32429acb304fc5c6f31b3201760c87410e2cc26fed084c960be3b253e34ec",
+          "source_language": "grc",
+          "english": "TECMESSA: Ah, unhappy woman that I am, to hear so worthy a man utter things he would never before have endured to say!",
+          "editorial_note": "Ελληνικά: Το χρήσιμον δηλώνει την αξία του άνδρα, όχι χρησιμότητα αντικειμένου.\n\nEnglish: Preserve the contrast with Ajax's former character.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "412",
+          "label": "Στίχοι από 412",
+          "source_grc_sha256": "402dedaf1b01180e3819b340ea96b612c65cd23ade3ffbc0b6e22802158b4e5a",
+          "source_language": "grc",
+          "english": "AJAX\nAh, sea-swept passages, coastal caves and grove by the shore, for a long, long time you have held me here around Troy. But no longer, no longer shall you hold me breathing; let whoever understands know this. O neighbouring streams of the Scamander, kindly to the Argives, no longer shall you see this man. I shall speak a great word: Troy has seen no other like him among the army that came from the land of Hellas. Yet now I lie here dishonoured.",
+          "editorial_note": "Ελληνικά: Η προσφώνηση στον Σκάμανδρο και η αντίθεση της παλαιάς ανδρείας προς την ατιμία παραμένουν.\n\nEnglish: Retain the personified landscape and the deliberately proud claim.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "428",
+          "label": "Στίχοι από 428",
+          "source_grc_sha256": "08856d581a5bd94bb193d1734049b38b67ded4d335bfcb53eb1aa4a55be080ca",
+          "source_language": "grc",
+          "english": "CHORUS: I cannot restrain you, nor do I know how to allow you to speak, fallen as you are into such calamities.",
+          "editorial_note": "Ελληνικά: Το δίλημμα του Χορού δεν εξομαλύνεται.\n\nEnglish: Preserve both alternatives of restraint and permission.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "430",
+          "label": "Στίχοι από 430",
+          "source_grc_sha256": "e693cca2bb8629695066eac0eb0d5cf0acd932d230e8d0310cf5d133e1eb90ef",
+          "source_language": "grc",
+          "english": "AJAX\nAiai! Who would ever have thought that my name would correspond so aptly to my misfortunes? Now I can cry aiai twice and thrice, such are the evils I encounter. My father came home from this land of Ida, having won the foremost prizes for valour in the army, bringing every kind of renown. I, his son, have come to the same place at Troy with no lesser strength, and my hand has performed no lesser deeds; yet I perish thus dishonoured by the Argives.\n\nAnd I think I know this much: if Achilles were alive and were himself to decide to whom the prize of valour in his arms should go, no other man would have seized them instead of me. Now the sons of Atreus have secured them for a man whose mind stops at nothing, thrusting aside this man's prowess. And had my sight and my disordered mind not swerved from my purpose, they would never have passed such a judgment against another man. But now the fierce-eyed, indomitable daughter of Zeus, just as I was preparing my hand against them, made me stumble, casting upon me a raging sickness, so that I stained my hands with the blood of such beasts. They have escaped and mock me, against my will. If a god does harm, even the inferior man may escape the stronger.\n\nAnd now what must I do? Plainly I am hated by the gods; the army of the Greeks hates me, and all Troy and these plains are hostile to me. Shall I leave the stations where the ships are moored and the sons of Atreus alone, and cross the Aegean to my home? With what face shall I appear before my father Telamon? How will he ever endure to see me appear stripped of the prizes of valour with which he himself won a great crown of renown? The thing is unbearable. Or shall I go against the Trojan stronghold, meet them alone in combat, accomplish some worthy deed and then die at last? But in that way I would surely delight the sons of Atreus. That cannot be. I must seek an undertaking by which I shall show my aged father that I was not born of him without courage.\n\nFor it is shameful for a man to long for a long life if he finds no change in his sufferings. What joy does one day after another possess, advancing us towards death and then postponing it? I would not buy for any price a mortal who warms himself with empty hopes. The noble man must either live honourably or have died honourably. You have heard the whole account.",
+          "editorial_note": "Ελληνικά: Το αἰαῖ συνδέεται ηχητικά με το όνομα Αἴας· η αξιολογική θέση περί ευγένειας ανήκει στον ήρωα.\n\nEnglish: Retain the name-pun by transliteration, the contrast with Telamon's prizes, and Ajax's own moral claim rather than endorse it.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "481",
+          "label": "Στίχοι από 481",
+          "source_grc_sha256": "2e2feb397fd6b9d6b834eca335a20361ca2cacfdbcd503cbb3af60a6b78e0d1d",
+          "source_language": "grc",
+          "english": "CHORUS: No one will ever say, Ajax, that you spoke words prompted by another; they came from your own mind. Yet cease and allow your friends' judgment to prevail, letting go these thoughts.\nTECMESSA\nMaster Ajax, there is no greater evil for human beings than the fortune imposed by necessity. I was born of a free father, one as powerful in wealth as any of the Phrygians. Now I am a slave: for so, it seems, the gods decreed, and above all your hand. Accordingly, since I came to share your bed, I have your welfare at heart. I beseech you by Zeus of the hearth and by the bed in which you were joined with me, do not deem me worthy of hearing painful words from your enemies, by surrendering me into someone's hands.\n\nFor on the day when you die and leave me, know that on that same day I shall be carried off by force by the Argives with your child and shall live a slave's life. One of the masters will address me bitterly, wounding me with words: \"Look at the bedfellow of Ajax, who was the mightiest in the army; see what servitude she maintains in return for her once-envied lot!\" Someone will say such things. A divine power will drive me on, but these words will be a shame to you and your family.\n\nHave regard for your father, whom you would leave in painful old age; have regard for your mother, to whom many years have been allotted, and who often prays to the gods that you may return home alive. Pity your own child, lord, deprived of your care while young, who will live alone among unkind guardians; think what harm you will allot him and me when you die. For there is nothing left for me to look towards except you. You destroyed my homeland with the spear, and another fate brought down my mother and my father to dwell as dead among the inhabitants of Hades. What homeland could I have in your place? What wealth? In you lies all my safety. Therefore keep some remembrance of me too; a man ought to remember any pleasure or benefit he has received. For favour always begets favour; and he from whom the memory of a kindness received slips away could no longer be a noble man.",
+          "editorial_note": "Ελληνικά: Η Τέκμησσα συνδέει την αιχμαλωσία, την τύχη του παιδιού και την αμοιβαιότητα χάριτος· η εξάρτησή της δεν παρουσιάζεται ως ελεύθερη επιλογή.\n\nEnglish: Retain her former free status, present enslavement and the reciprocity of gratitude; distinguish her appeal from Ajax's values.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "525",
+          "label": "Στίχοι από 525",
+          "source_grc_sha256": "28f63fc49dcef3e70a767e54292b75d0f3740c2e2ab2d2ed41d855acbd02859f",
+          "source_language": "grc",
+          "english": "CHORUS: Ajax, I wish you would feel the pity that I desire in my heart; then you would approve her words.\nAJAX: She will indeed receive great praise from me, provided she has the courage to accomplish well what is appointed.\nTECMESSA: Dear Ajax, I will obey you in everything.\nAJAX: Bring me my child now, so I may see him.\nTECMESSA: Indeed I sent him away for fear.\nAJAX: Amid these calamities? What are you telling me?\nTECMESSA: Lest the poor child meet you and die.\nAJAX: That too would have been fitting for my fate.\nTECMESSA: But I guarded against this happening.\nAJAX: I praise the deed and the forethought you showed.\nTECMESSA: How then might I help you after this?\nAJAX: Let me speak to him and see him before me.\nTECMESSA: He is nearby, guarded by attendants.\nAJAX: Why then is he not yet here?\nTECMESSA: Child, your father calls you. Whoever of the attendants is guiding him by the hand, bring him here.\nAJAX: Are you speaking to one who is coming, or who is beyond the reach of your words?\nTECMESSA: Look, this attendant is bringing him from nearby.",
+          "editorial_note": "Ελληνικά: Το παιδί έχει απομακρυνθεί για ασφάλεια από την Τέκμησσα· ο διάλογος διατηρεί τη διαφορά γνώσης.\n\nEnglish: Keep all exchanges and the distinction between the absent child and his approaching attendant.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "545",
+          "label": "Στίχοι από 545",
+          "source_grc_sha256": "1c182c8511423795035aa8b1da9fe95ed1d0b40a0fe1d94b92c117ee8fcd5806",
+          "source_language": "grc",
+          "english": "AJAX\nLift him up, lift him here. He will not be frightened at the sight of this fresh slaughter, if he is truly mine by descent from his father. He must at once be trained like a colt in his father's stern ways and made like him in nature. Child, may you be more fortunate than your father, and like him in all else; then you would not be unworthy. Yet even now I have reason to envy you in this, that you perceive none of these evils. Life is sweetest in knowing nothing, for ignorance is an evil that causes no pain until you learn what rejoicing and sorrow mean. When you reach that point you must show your father's enemies what kind of man was bred from what kind of father. Until then grow amid gentle breezes, nurturing your young soul, a joy to your mother.\n\nI know that no Achaean shall outrage you with hateful abuse, even in my absence. I shall leave Teucer as such a guardian at your door, untiring in your upbringing, even though he is now far away pursuing the enemy as his quarry. But you, shield-bearing men, people of the sea, I charge you with this common favour: convey my command to him, that he take this child to my home and show him to Telamon and to my mother, Eriboea, so that he may sustain them in their old age for ever, until they reach the recesses of the god below. Let neither arbiters of contests nor the man who has maltreated me offer my armour as a prize to the Achaeans. You yourself, child Eurysaces, take the shield from which you have your name; wield it by its many-stitched grip, that unbreakable shield of seven ox-hides. The rest of my armour shall be buried with me.\n\nCome, take this child now as quickly as you can, secure the dwelling and do not weep laments before the hut; a woman is exceedingly prone to pity. Close it quickly. It is not the part of a skilful physician to chant lamenting spells over a suffering that calls for incision.",
+          "editorial_note": "Ελληνικά: Το λογοπαίγνιο Εὐρύσακες–σάκος, η επτάβοιος ασπίδα και η ιατρική μεταφορά διατηρούνται.\n\nEnglish: Preserve the name's connection with the broad shield, the guardianship charge, and the final medical metaphor as character speech.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "583",
+          "label": "Στίχοι από 583",
+          "source_grc_sha256": "711738693cc7808158c42049461d36f07b12cd011f6d90ee176916056daa00cf",
+          "source_language": "grc",
+          "english": "CHORUS: I fear, hearing this eagerness; your sharpened tongue does not please me.\nTECMESSA: Master Ajax, what do you intend to do in your mind?\nAJAX: Do not judge, do not examine; restraint is good.\nTECMESSA: Alas, how disheartened I am! By your child and by the gods I implore you, do not betray us.\nAJAX: You grieve me too much. Do you not know that I owe the gods no service any longer?\nTECMESSA: Speak auspiciously.\nAJAX: Say it to those who listen.\nTECMESSA: Will you not heed me?\nAJAX: You already say far too much.\nTECMESSA: Because I fear, my lord.\nAJAX: Will you not close the doors quickly?\nTECMESSA: By the gods, soften your heart.\nAJAX: You seem to me to think foolishly, if you intend to educate my character now.",
+          "editorial_note": "Ελληνικά: Η αλληλουχία σωφρονεῖν–εὔφημα και η έκκληση της Τέκμησσας παραμένουν.\n\nEnglish: Preserve the sharp exchanges and the contrast between restraint and refusal to heed.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "596",
+          "label": "Στίχοι από 596",
+          "source_grc_sha256": "f535e9ce56aec5ea7e5f9331973f5dffa67fe3be475c42dc618b3aa23f8071e1",
+          "source_language": "grc",
+          "english": "CHORUS\nO renowned Salamis, wave-beaten, you dwell in happiness, conspicuous to all for ever. But I, unhappy, have long remained in the pastures of Ida, sleeping in their folds for countless months, worn away by time, with the bitter expectation that I shall one day reach hateful, unseen Hades.",
+          "editorial_note": "Ελληνικά: Το χορικό αντιπαραθέτει την πατρίδα προς την παρατεταμένη παραμονή στην Ίδη.\n\nEnglish: Retain the home/war contrast and the unseen Hades epithet.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "609",
+          "label": "Στίχοι από 609",
+          "source_grc_sha256": "4294a315446275f27900aebf4eb6bdf312145147693cb19d7f556afd43a25fa2",
+          "source_language": "grc",
+          "english": "CHORUS\nAnd beside me sits Ajax, hard to heal, alas, sharing his dwelling with madness sent by a god. Once you sent him forth victorious in furious war; but now he wanders alone with his own mind, and has become a great grief to his friends. The former deeds of his hands, deeds of greatest valour, have fallen, fallen without love among the loveless, wretched sons of Atreus.",
+          "editorial_note": "Ελληνικά: Η επανάληψη ἔπεσʼ και το ἄφιλα παρʼ ἀφίλοις διατηρούνται· το οἰοβώτας δυσχερές.\n\nEnglish: Preserve the repeated fall and wordplay on lovelessness; flag the solitary-mind expression.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "622",
+          "label": "Στίχοι από 622",
+          "source_grc_sha256": "296b86b9bb0dcc357c2997cce909627ca06dc135540e90f40bce05ac94ebccfb",
+          "source_language": "grc",
+          "english": "CHORUS\nSurely his mother, companion of the light of old days, white with age, when she hears of his sickness that destroys the mind, will not, poor woman, utter a mournful refrain or the lament of a sorrowful nightingale. She will bewail him in piercing songs; blows of hands upon her breast and the tearing of grey hair will follow.",
+          "editorial_note": "Ελληνικά: Η θρηνητική επωδός αἴλινον και η εικόνα της αηδόνας διατηρούνται.\n\nEnglish: Keep the contrast between ordinary lament and piercing grief and the reference to old age.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "635",
+          "label": "Στίχοι από 635",
+          "source_grc_sha256": "9059c5c56a782595fedfbef65966b7489f01c78c0c9a237041996515615853d5",
+          "source_language": "grc",
+          "english": "CHORUS\nBetter hidden in Hades is he who suffers sickness in vain, who, springing from his father's race, was the best of the much-enduring Achaeans, but is no longer steadfast in the dispositions in which he was reared and wanders outside them. O suffering father, what unbearable ruin of your child awaits your hearing, such as no lifetime has yet nurtured for any of the descendants of Aeacus except this man.",
+          "editorial_note": "Ελληνικά: Η αξιολογική κρίση ανήκει στον Χορό· το Αἰακιδᾶν δηλώνει τους Αιακίδες.\n\nEnglish: Retain the family lineage and the contrast with former character as the Chorus's lament.",
           "requires_philological_review": true,
           "publication_ready": false
         }
