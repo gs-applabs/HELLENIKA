@@ -227,7 +227,7 @@
       <TextBlock Text="{Binding ReadError}" Foreground="OrangeRed" TextWrapping="Wrap" FontSize="11">
        <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding ReadError}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
       </TextBlock>
-      <DockPanel Margin="0,5,0,0"><TextBlock DockPanel.Dock="Right" Text="{Binding ReadingPositionLabel}" Foreground="{DynamicResource MutedBrush}" FontSize="11" Margin="10,0,0,0"/><ProgressBar Height="6" Maximum="100" Value="{Binding ReadingProgress,Mode=OneWay}" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="Θέση στο έργο" VerticalAlignment="Center"/></DockPanel>
+      <DockPanel Margin="0,5,0,0"><Button DockPanel.Dock="Right" Click="JumpReader15_OnClick" AutomationProperties.Name="Μετάβαση σε θέση ανάγνωσης" AutomationProperties.AcceleratorKey="Ctrl+G" ToolTip="Μετάβαση σε ενότητα (Ctrl+G)" Background="Transparent" BorderThickness="0" MinHeight="0" Padding="2,0" Margin="10,0,0,0"><TextBlock Text="{Binding ReadingPositionLabel}" Foreground="{DynamicResource MutedBrush}" FontSize="11"/></Button><ProgressBar Height="6" Maximum="100" Value="{Binding ReadingProgress,Mode=OneWay}" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="Θέση στο έργο" VerticalAlignment="Center"/></DockPanel>
      </StackPanel>
      <StackPanel Grid.Row="1" Margin="0,0,0,4">
       <ScrollViewer x:Name="ReaderToolsScroll15" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Disabled" CanContentScroll="False">
