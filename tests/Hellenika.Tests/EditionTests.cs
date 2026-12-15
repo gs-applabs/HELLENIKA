@@ -14,6 +14,30 @@ namespace Hellenika.Tests;
 /// <summary>Credits, draft notices and A5 pagination, on a synthetic edition.</summary>
 public sealed class EditionTests
 {
+
+    [Fact]
+    public void RecoveredEnglishCarriesHistoricalCredit()
+    {
+        using var doc = System.Text.Json.JsonDocument.Parse("""
+            {"source_provenance":{"kind":"historical_translation","translator":"Richard C. Jebb",
+            "credit":"Perseus Digital Library, Tufts University","source_url":"https://example.org/source",
+            "source_blob":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","source_card":"1",
+            "license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/",
+            "alignment":"matching card"}}
+            """);
+        var credit = TranslationDeltaOverlay.HistoricalEnglishCredit(doc.RootElement);
+        Assert.NotNull(credit);
+        var detail = new BookDetail { Sources = new[] { credit! } };
+        Assert.Contains("Richard C. Jebb", detail.SourcesText("English"));
+        Assert.Contains("CC BY-SA 4.0", detail.SourcesText("English"));
+        Assert.Contains("https://example.org/source", detail.SourcesText("English"));
+        Assert.DoesNotContain("Richard C. Jebb", detail.SourcesText("Αρχαίο"));
+        using var plain = System.Text.Json.JsonDocument.Parse("{}");
+        Assert.Null(TranslationDeltaOverlay.HistoricalEnglishCredit(plain.RootElement));
+        using var invalid = System.Text.Json.JsonDocument.Parse("""{"source_provenance":{"kind":"historical_translation"}}""");
+        Assert.Throws<InvalidDataException>(() => TranslationDeltaOverlay.HistoricalEnglishCredit(invalid.RootElement));
+    }
+
     [Fact]
     public void TheCorpusCreditsAndDraftMarksAreRead()
     {

@@ -5,6 +5,7 @@ using System.Reflection;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
+using Hellenika.Desktop.Wpf.Models;
 
 namespace Hellenika.Desktop.Wpf.Services;
 
@@ -17,6 +18,9 @@ internal sealed class TranslationDeltaOverlay
     private readonly Dictionary<string, Dictionary<string, (string Text,string Source,string Note)>> _english = new(StringComparer.Ordinal);
     private readonly Dictionary<(string Work,string Ref), (string Old,string Revised)> _baseGreek = new();
     private readonly Dictionary<(string Work,string Ref), (string Old,string Revised,bool View)> _baseEnglish = new();
+    private readonly Dictionary<string, HashSet<SourceCredit>> _englishCredits = new(StringComparer.Ordinal);
+    public IReadOnlyList<SourceCredit> EnglishCreditsFor(string work) => _englishCredits.TryGetValue(work, out var credits)
+        ? credits.OrderBy(c => c.Url,StringComparer.Ordinal).ToArray() : Array.Empty<SourceCredit>();
     public int EnglishCount => _english.Values.Sum(rows => rows.Count);
     public int EnglishCountFor(string work) => _english.TryGetValue(work, out var rows) ? rows.Count : 0;
     public int Pass { get; private set; }
@@ -188,6 +192,23 @@ internal sealed class TranslationDeltaOverlay
         CorrectedCount = pending.Count;
     }
 
+
+    internal static SourceCredit? HistoricalEnglishCredit(JsonElement entry)
+    {
+        if (!entry.TryGetProperty("source_provenance", out var p)) return null;
+        Require(p.ValueKind == JsonValueKind.Object && S(p,"kind") == "historical_translation",
+            "unknown English provenance");
+        foreach (var key in new[] {"translator","credit","source_url","source_blob","source_card","license","license_url","alignment"})
+            Require(!string.IsNullOrWhiteSpace(S(p,key)), "missing English provenance: " + key);
+        string blob = S(p,"source_blob");
+        Require(blob.Length == 40 && blob.All(c => "0123456789abcdef".Contains(c)), "invalid historical English blob");
+        string url = S(p,"source_url"), licenseUrl = S(p,"license_url");
+        Require(url.StartsWith("https://",StringComparison.Ordinal) && licenseUrl.StartsWith("https://",StringComparison.Ordinal),
+            "invalid historical English provenance URL");
+        return new SourceCredit("en", "Historical English translation (review pending)", S(p,"translator"),
+            S(p,"license"), url, licenseUrl, S(p,"credit"));
+    }
+
     private void LoadEnglish(ZipArchive archive, Dictionary<string,JsonElement> works, string baseHash)
     {
         using var doc = JsonDocument.Parse(Resource("English.index.json"));
@@ -248,7 +269,14 @@ internal sealed class TranslationDeltaOverlay
                     string translation = S(entry,"english");
                     Require(!string.IsNullOrWhiteSpace(translation) && (S(entry,"source_language") is "grc" or "la")
                         && entry.GetProperty("requires_philological_review").GetBoolean() && !entry.GetProperty("publication_ready").GetBoolean(), "invalid English draft");
-                    rows.Add(reference,(translation,"HELLENIKA direct source translation " + S(pack,"pass"),S(entry,"editorial_note")));
+                    var credit = HistoricalEnglishCredit(entry);
+                    if (credit != null)
+                    {
+                        if (!_englishCredits.TryGetValue(wid,out var credits))
+                            _englishCredits.Add(wid,credits = new HashSet<SourceCredit>());
+                        credits.Add(credit);
+                    }
+                    rows.Add(reference,(translation,credit?.Text ?? ("HELLENIKA direct source translation " + S(pack,"pass")),S(entry,"editorial_note")));
                 }
                 Require(rows.Count > 0 && rows.Count + existing.Count <= total, "English coverage overflow");
                 _english.Add(wid,rows);
