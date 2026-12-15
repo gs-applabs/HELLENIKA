@@ -560,7 +560,10 @@ public partial class MainWindow : Window
         copyCitation.Click+=(_,args)=>CopyCitation15_OnClick(copyCitation,args);
         var resultStatus=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,6)};
         System.Windows.Automation.AutomationProperties.SetLiveSetting(resultStatus,System.Windows.Automation.AutomationLiveSetting.Polite);
-        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);header.Children.Add(resultStatus);
+        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);
+        var lexicon=new Button{Content="Λεξικά Perseus / Scaife ATLAS (διαδίκτυο)",ToolTip="Άνοιγμα εξωτερικής λεξικογραφικής πηγής"};
+        lexicon.Click+=(_,_)=>{try{Process.Start(new ProcessStartInfo("https://atlas.perseus.tufts.edu/dictionaries/"){UseShellExecute=true});}catch(Exception ex){resultStatus.Text=ex.Message;}};
+        header.Children.Add(lexicon);header.Children.Add(resultStatus);
         var tabs=new TabControl();
         var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
         var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
@@ -666,6 +669,53 @@ public partial class MainWindow : Window
         filter.TextChanged+=(_,_)=>Refresh();period.SelectionChanged+=(_,_)=>Refresh();Refresh();dialog.ShowDialog();
     }
     private sealed record ChronologyRow15(string Id,string Caption);
+    private sealed record AuthorPlace15(string Id,string Place,string Association,string Source);
+    private static readonly AuthorPlace15[] AuthorPlaces15=[
+        new("hgw","Στάγειρα","Τόπος γέννησης Αριστοτέλη","https://plato.stanford.edu/entries/aristotle/"),
+        new("hgw","Αθήνα","Σπουδές στην Ακαδημία","https://plato.stanford.edu/entries/aristotle/"),
+        new("hgw","Άσσος","Περίοδος φιλοσοφικής δραστηριότητας","https://plato.stanford.edu/entries/aristotle/"),
+        new("hgw","Λέσβος","Περίοδος έρευνας και διδασκαλίας","https://plato.stanford.edu/entries/aristotle/"),
+        new("buo","Κολωνός (Αθήνα)","Τόπος γέννησης Σοφοκλή κατά την παράδοση","https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html"),
+        new("elu","Αλικαρνασσός","Παραδοσιακός τόπος γέννησης Ηροδότου","https://www.iranicaonline.org/articles/herodotus/")
+    ];
+    private void AuthorPlaces15_OnClick(object sender,RoutedEventArgs e)
+    {
+        var root=new DockPanel{Margin=new Thickness(16)};
+        var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);root.Children.Add(top);
+        top.Children.Add(new TextBlock{Text="Γεωγραφικό ευρετήριο συγγραφέων · αρχικό, τεκμηριωμένο σύνολο. Δεν αποδίδεται τόπος σε μη τεκμηριωμένους συγγραφείς.",TextWrapping=TextWrapping.Wrap});
+        var filter=new TextBox{MaxLength=120,Margin=new Thickness(0,8,0,8)};
+        System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο τόπου ή συγγραφέα");top.Children.Add(filter);
+        var status=new TextBlock{TextWrapping=TextWrapping.Wrap};top.Children.Add(status);
+        var authors=_viewModel.AllAuthors.ToArray();
+        var rows=AuthorPlaces15.Select(p=>(Place:p,Author:authors.FirstOrDefault(a=>a.Id==p.Id))).Where(x=>x.Author!=null)
+            .Select(x=>new PlaceRow15(x.Place,x.Author!.Name)).ToArray();
+        var list=new ListBox{DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var source=new TextBox{IsReadOnly=true,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,0)};
+        System.Windows.Automation.AutomationProperties.SetName(source,"Βιβλιογραφική πηγή επιλεγμένου τόπου");
+        var bottom=new StackPanel();DockPanel.SetDock(bottom,Dock.Bottom);root.Children.Add(bottom);
+        bottom.Children.Add(source);
+        var open=new Button{Content="Έργα συγγραφέα",Margin=new Thickness(0,6,0,0)};bottom.Children.Add(open);
+        root.Children.Add(list);
+        var dlg=ReferenceWindow("Γεωγραφικό ευρετήριο",root);
+        void Refresh()
+        {
+            var words=ReferenceTools.Normalize(filter.Text).Split((char[]?)null,StringSplitOptions.RemoveEmptyEntries);
+            var shown=rows.Where(x=>words.All(w=>ReferenceTools.Normalize(x.Caption).Contains(w,StringComparison.Ordinal))).ToArray();
+            list.ItemsSource=shown;
+            status.Text=$"{shown.Length:N0}/{rows.Length:N0} συσχετίσεις · {rows.Select(x=>x.Place.Id).Distinct().Count():N0}/{authors.Length:N0} συγγραφείς με τεκμηρίωση";
+            source.Clear();
+        }
+        void Go(){if(list.SelectedItem is PlaceRow15 row){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.Place.Id);dlg.Close();}}
+        filter.TextChanged+=(_,_)=>Refresh();
+        list.SelectionChanged+=(_,_)=>source.Text=(list.SelectedItem as PlaceRow15)?.Place.Source??"";
+        open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
+        Refresh();dlg.ShowDialog();
+    }
+    private sealed record PlaceRow15(AuthorPlace15 Place,string Author)
+    {
+        public string Caption=>$"{Place.Place} · {Author} · {Place.Association}";
+    }
+
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
     private void Collections_OnClick(object sender,RoutedEventArgs e)
     {
