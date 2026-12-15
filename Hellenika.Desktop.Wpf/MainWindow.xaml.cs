@@ -168,6 +168,8 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(HeaderBrand15,"Ελληνική Γραμματεία");
         HeaderSearch15.Margin=compactReader?new Thickness(0,3,0,0):new Thickness(0,8,0,0);
         SearchBox.Height=compactReader?34:42;
+        ReaderFrame15.Margin=compactReader?new Thickness(10,2,10,2):new Thickness(10,6,10,8);
+        ReaderPaperFrame15.Margin=compactReader?new Thickness(12,4):new Thickness(12,8);
         ReaderToolsScroll15.HorizontalScrollBarVisibility=ReaderActionsScroll15.HorizontalScrollBarVisibility=compactReader?ScrollBarVisibility.Auto:ScrollBarVisibility.Disabled;
         if(!compactReader){ReaderToolsScroll15.ScrollToHorizontalOffset(0);ReaderActionsScroll15.ScrollToHorizontalOffset(0);}
     }
