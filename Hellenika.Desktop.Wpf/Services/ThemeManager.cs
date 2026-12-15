@@ -16,6 +16,14 @@ public static class ThemeManager
     public static ThemeMode Current {get;private set;}=ThemeMode.Parchment;
     public static bool IsDark {get;private set;}
     public static int ReaderPaperMode {get;private set;}
+    public static int ReaderFontChoice {get;private set;}
+    public static int ReaderMarginChoice {get;private set;}=1;
+    public static void SetReaderTypography(int font,int margin)
+    {
+        font=Math.Clamp(font,0,5);margin=Math.Clamp(margin,0,2);
+        if(ReaderFontChoice==font&&ReaderMarginChoice==margin)return;
+        ReaderFontChoice=font;ReaderMarginChoice=margin;SavePreferences();
+    }
     public static void SetReaderPaper(int mode){ReaderPaperMode=Math.Clamp(mode,0,3);Apply(Current);}
     public static void SetReducedMotion(bool reduced){Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=reduced;Apply(Current);}
     public static (Color Paper,Color Ink) ReaderColors(ThemeMode mode,int paper)
@@ -37,6 +45,8 @@ public static class ThemeManager
         {
             using var json=JsonDocument.Parse(File.ReadAllText(PreferencesPath));
             if(json.RootElement.TryGetProperty("readerPaper",out var paper)&&paper.TryGetInt32(out int p))ReaderPaperMode=Math.Clamp(p,0,3);
+            if(json.RootElement.TryGetProperty("readerFontChoice",out var font)&&font.TryGetInt32(out int f))ReaderFontChoice=Math.Clamp(f,0,5);
+            if(json.RootElement.TryGetProperty("readerMarginChoice",out var margin)&&margin.TryGetInt32(out int m))ReaderMarginChoice=Math.Clamp(m,0,2);
             if(json.RootElement.TryGetProperty("reduceMotion",out var motion)&&motion.ValueKind is JsonValueKind.True or JsonValueKind.False)Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=motion.GetBoolean();
             int mode=json.RootElement.GetProperty("theme").GetInt32();return Enum.IsDefined(typeof(ThemeMode),mode)?(ThemeMode)mode:ThemeMode.Parchment;
         }}catch{ /* Corrupt preferences should not prevent reading offline books. */ }
@@ -95,11 +105,15 @@ public static class ThemeManager
         Set("OpsisTextBrush",p.Foreground);Set("OpsisTextMutedBrush",p.Muted);Set("OpsisAccentBrush",p.AccentFill);
         // A find result stays marked while the keyboard is still in the search box.
         Application.Current.Resources[SystemColors.InactiveSelectionHighlightBrushKey]=new SolidColorBrush(p.AccentFill);
+        SavePreferences();
+    }
+    private static void SavePreferences()
+    {
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PreferencesPath)!);
             var temp=PreferencesPath+"."+Guid.NewGuid().ToString("N")+".tmp";
-            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current,readerPaper=ReaderPaperMode,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced}));File.Move(temp,PreferencesPath,true);}
+            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current,readerPaper=ReaderPaperMode,readerFontChoice=ReaderFontChoice,readerMarginChoice=ReaderMarginChoice,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced}));File.Move(temp,PreferencesPath,true);}
             finally {if(File.Exists(temp))File.Delete(temp);}
         }
         catch { /* Read-only profile: keep the current session's theme. */ }
