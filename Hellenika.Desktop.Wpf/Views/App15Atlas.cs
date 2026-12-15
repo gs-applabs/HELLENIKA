@@ -52,11 +52,21 @@ internal sealed class App15Atlas<T> : Border where T:class
     internal void Select(T? item)
     {
         selected=item;
-        foreach(var p in pins)
-            p.Pin.SetResourceReference(Control.ForegroundProperty,p.Items.Any(x=>Equals(x.Item,selected))?"AccentBrush":"ForegroundBrush");
+        foreach(var p in pins) StylePin(p.Pin,p.Items);
+    }
+    private void StylePin(Button pin, Point[] items)
+    {
+        bool active=items.Any(p=>Equals(p.Item,selected));
+        pin.Content=(active?"✓ ":"")+(items.Length>1?items.Length.ToString():"●");
+        pin.BorderThickness=new Thickness(active?3:1);
+        pin.SetResourceReference(Control.ForegroundProperty,active?"AccentBrush":"ForegroundBrush");
+        Panel.SetZIndex(pin,active?2:1);
+        AutomationProperties.SetName(pin,(active?"Επιλεγμένη θέση · ":"")+string.Join(" · ",items.Select(p=>p.Caption)));
     }
     private void Draw()
     {
+        object? focusedPin = canvas.IsKeyboardFocusWithin && System.Windows.Input.Keyboard.FocusedElement is Button focused ? focused.Tag : null;
+        Button? restoreFocus = null;
         canvas.Children.Clear();pins.Clear();
         double width=canvas.ActualWidth,height=canvas.ActualHeight;
         if(width<100||height<100)return;
@@ -98,12 +108,12 @@ internal sealed class App15Atlas<T> : Border where T:class
         // Group coincident locations rather than stacking inaccessible buttons.
         foreach(var group in points.GroupBy(p=>(p.Latitude,p.Longitude)))
         {
-            var items=group.ToArray();var active=items.Any(p=>Equals(p.Item,selected));
-            var pin=new Button{Content=items.Length>1?items.Length.ToString():"●",MinWidth=30,MinHeight=30,Padding=new Thickness(4,0,4,0),Margin=new Thickness(0),
+            var items=group.ToArray();
+            var pin=new Button{Tag=group.Key,MinWidth=30,MinHeight=30,Padding=new Thickness(4,0,4,0),Margin=new Thickness(0),
                 ToolTip=string.Join("\n",items.Select(p=>p.Caption))};
-            pin.SetResourceReference(Control.ForegroundProperty,active?"AccentBrush":"ForegroundBrush");
             pin.SetResourceReference(Control.BorderBrushProperty,"AccentBrush");
-            AutomationProperties.SetName(pin,string.Join(" · ",items.Select(p=>p.Caption)));
+            StylePin(pin,items);
+            if(focusedPin!=null&&Equals(focusedPin,group.Key))restoreFocus=pin;
             pin.Click+=(_,_)=>{
                 if(items.Length==1){Selected?.Invoke(items[0].Item);return;}
                 var menu=new ContextMenu{PlacementTarget=pin};
@@ -112,6 +122,7 @@ internal sealed class App15Atlas<T> : Border where T:class
             };
             Canvas.SetLeft(pin,Math.Clamp(X(group.Key.Longitude)-15,0,width-30));Canvas.SetTop(pin,Math.Clamp(Y(group.Key.Latitude)-15,0,height-30));canvas.Children.Add(pin);pins.Add((pin,items));
         }
+        restoreFocus?.Focus();
         void AddLine(double x1,double y1,double x2,double y2)
         {
             var line=new Line{X1=x1,Y1=y1,X2=x2,Y2=y2,StrokeThickness=1,IsHitTestVisible=false,Opacity=.65};
