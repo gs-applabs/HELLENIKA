@@ -4,7 +4,7 @@
  xmlns:views="clr-namespace:Hellenika.Desktop.Wpf.Views"
  Title="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ — v1.5.0 ALPHA · UI/UX preview" Icon="/Resources/App15-preview.ico"
  Width="1560" Height="930" MinWidth="960" MinHeight="620"
- WindowStartupLocation="CenterScreen" KeyDown="Window_OnKeyDown" Background="{DynamicResource ShellBrush}" FontFamily="Segoe UI" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display" Foreground="{DynamicResource ForegroundBrush}">
+ WindowStartupLocation="CenterScreen" KeyDown="Window_OnKeyDown" Background="{DynamicResource ShellBrush}" FontFamily="Segoe UI" UseLayoutRounding="True" SnapsToDevicePixels="True" TextOptions.TextFormattingMode="Display" Foreground="{DynamicResource ForegroundBrush}">
  <Window.Resources><ResourceDictionary Source="Resources/App15Icons.xaml"/></Window.Resources>
  <Grid>
   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
@@ -109,7 +109,7 @@
      </StackPanel>
     </ScrollViewer>
    </Border>
-   <GridSplitter Grid.Column="1" Width="6" Background="{DynamicResource StrokeBrush}" HorizontalAlignment="Stretch"/>
+   <GridSplitter Grid.Column="1" Width="6" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" ResizeBehavior="PreviousAndNext" ShowsPreview="True" Focusable="True" KeyboardIncrement="12" AutomationProperties.Name="Αλλαγή πλάτους πλοήγησης" ToolTip="Αλλαγή πλάτους πλοήγησης"><GridSplitter.Style><Style TargetType="GridSplitter"><Setter Property="Background" Value="{DynamicResource StrokeBrush}"/><Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger></Style.Triggers></Style></GridSplitter.Style></GridSplitter>
    <!-- Library: the selected work, one row of filters, one row of letters, then as many covers as fit. 30 per page. -->
    <Grid x:Name="LibraryPanel" Grid.Column="2" Margin="16,10,16,10">
     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
@@ -122,8 +122,8 @@
       <StackPanel Grid.Column="1" VerticalAlignment="Center">
        <TextBlock Text="{Binding CatalogCaption}" FontSize="11" Foreground="{DynamicResource AccentBrush}" FontWeight="SemiBold"/>
        <TextBlock Text="{Binding SelectedTitle}" ToolTip="{Binding SelectedTitle}" FontFamily="Georgia" FontSize="23" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource ForegroundBrush}" Margin="0,3"/>
-       <TextBlock Text="{Binding SelectedAuthor}" Foreground="{DynamicResource ForegroundBrush}" FontSize="14" TextTrimming="CharacterEllipsis"/>
-       <TextBlock Text="{Binding SelectedWorkMeta}" Foreground="{DynamicResource MutedBrush}" FontSize="12" TextTrimming="CharacterEllipsis" Margin="0,5,0,0"/>
+       <TextBlock Text="{Binding SelectedAuthor}" ToolTip="{Binding SelectedAuthor}" Foreground="{DynamicResource ForegroundBrush}" FontSize="14" TextTrimming="CharacterEllipsis"/>
+       <TextBlock Text="{Binding SelectedWorkMeta}" ToolTip="{Binding SelectedWorkMeta}" Foreground="{DynamicResource MutedBrush}" FontSize="12" TextTrimming="CharacterEllipsis" Margin="0,5,0,0"/>
       </StackPanel>
       <StackPanel Grid.Column="2" VerticalAlignment="Center" Margin="8,0,0,0">
        <Button Style="{StaticResource MainActionButtonStyle}" Click="ExpandReader_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Άνοιγμα στο αναγνωστήριο (Enter ή διπλό κλικ)" AutomationProperties.Name="Άνοιγμα ή συνέχεια ανάγνωσης">
@@ -197,7 +197,7 @@
       </Border></DataTemplate></ListBox.ItemTemplate>
     </ListBox>
    </Grid>
-   <GridSplitter Grid.Column="3" Width="6" Background="{DynamicResource StrokeBrush}" HorizontalAlignment="Stretch"/>
+   <GridSplitter Grid.Column="3" Width="6" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" ResizeBehavior="PreviousAndNext" ShowsPreview="True" Focusable="True" KeyboardIncrement="12" AutomationProperties.Name="Αλλαγή πλάτους βιβλιοθήκης και αναγνώστη" ToolTip="Αλλαγή πλάτους βιβλιοθήκης και αναγνώστη"><GridSplitter.Style><Style TargetType="GridSplitter"><Setter Property="Background" Value="{DynamicResource StrokeBrush}"/><Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger></Style.Triggers></Style></GridSplitter.Style></GridSplitter>
    <!-- Reader with Greek, Modern and English modes; parallel panes. The text gets all the height that is left. -->
    <Border x:Name="ReaderPanel" Visibility="Collapsed" Grid.Column="4" Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1,0,0,0">
     <Grid x:Name="ReaderFrame15" Margin="10,6,10,8">
@@ -333,7 +333,7 @@
         </Border>
         <TextBox Grid.Row="1" x:Name="LeftReader" AutomationProperties.Name="{Binding LeftHeader}" TextOptions.TextFormattingMode="Ideal" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding LeftText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="16,12" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
        </Grid>
-       <GridSplitter Grid.Column="1" Width="5" Background="{DynamicResource StrokeBrush}" Margin="7,0" Visibility="{Binding RightVisibility}"/>
+       <GridSplitter Grid.Column="1" Width="5" Margin="7,0" Visibility="{Binding RightVisibility}" ResizeBehavior="PreviousAndNext" ShowsPreview="True" Focusable="True" KeyboardIncrement="12" AutomationProperties.Name="Αλλαγή πλάτους πρώτου και δεύτερου κειμένου" ToolTip="Αλλαγή πλάτους πρώτου και δεύτερου κειμένου"><GridSplitter.Style><Style TargetType="GridSplitter"><Setter Property="Background" Value="{DynamicResource StrokeBrush}"/><Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger></Style.Triggers></Style></GridSplitter.Style></GridSplitter>
        <Grid Grid.Column="2" Visibility="{Binding RightVisibility}">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1" Padding="6,4,6,9" Margin="0,0,0,6">
@@ -342,7 +342,7 @@
         </Border>
         <TextBox Grid.Row="1" x:Name="RightReader" AutomationProperties.Name="{Binding RightHeader}" TextOptions.TextFormattingMode="Ideal" IsInactiveSelectionHighlightEnabled="True" TextChanged="ReaderText_OnChanged" SelectionChanged="ReaderSelection_OnChanged" Text="{Binding RightText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" BorderThickness="0" Padding="16,12" Background="Transparent" Foreground="{DynamicResource ReaderTextBrush}" FontFamily="Georgia" FontSize="{Binding ReaderFontSize}"/>
        </Grid>
-       <GridSplitter Grid.Column="3" Width="5" Background="{DynamicResource StrokeBrush}" Margin="7,0" Visibility="{Binding ThirdVisibility}"/>
+       <GridSplitter Grid.Column="3" Width="5" Margin="7,0" Visibility="{Binding ThirdVisibility}" ResizeBehavior="PreviousAndNext" ShowsPreview="True" Focusable="True" KeyboardIncrement="12" AutomationProperties.Name="Αλλαγή πλάτους δεύτερου και τρίτου κειμένου" ToolTip="Αλλαγή πλάτους δεύτερου και τρίτου κειμένου"><GridSplitter.Style><Style TargetType="GridSplitter"><Setter Property="Background" Value="{DynamicResource StrokeBrush}"/><Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger></Style.Triggers></Style></GridSplitter.Style></GridSplitter>
        <Grid Grid.Column="4" Visibility="{Binding ThirdVisibility}">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1" Padding="6,4,6,9" Margin="0,0,0,6">
