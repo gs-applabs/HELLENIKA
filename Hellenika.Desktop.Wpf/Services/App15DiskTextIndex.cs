@@ -23,10 +23,13 @@ internal sealed class App15DiskTextIndex
             try
             {
                 string path=FileFor(key);
-                using var input=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read);
-                if(input.Length<33||input.Length>MaxEntryBytes+32)return null;
-                var digest=new byte[32];input.ReadExactly(digest);
-                var payload=new byte[(int)input.Length-32];input.ReadExactly(payload);
+                byte[] digest=new byte[32],payload;
+                using(var input=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read))
+                {
+                    if(input.Length<33||input.Length>MaxEntryBytes+32)return null;
+                    input.ReadExactly(digest);
+                    payload=new byte[(int)input.Length-32];input.ReadExactly(payload);
+                }
                 if(!CryptographicOperations.FixedTimeEquals(digest,SHA256.HashData(payload)))return null;
                 var value=JsonSerializer.Deserialize<T>(payload);
                 try{File.SetLastWriteTimeUtc(path,DateTime.UtcNow);}catch(IOException){}catch(UnauthorizedAccessException){}
