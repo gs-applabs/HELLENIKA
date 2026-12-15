@@ -1,0 +1,3 @@
+# PASS 03 — Animated GS App Labs icons
+
+All 22 vector command instances in MainWindow have semantic hover, keyboard focus and click animations. Animated layered brand mark (book page) while active and visible. WPF RenderTransform keyframes, no timer or layout reflow. Windows ClientAreaAnimation and HighContrast respected; reset on unload, deactivation, minimization, disable and visibility change. Static ICO retained for native shell/taskbar. Local adapter based on the GS App Labs motion principles (Opsis.UI Motion.cs and GearWin ThreeGearIcon.xaml); no dependency binary changes. Remaining dynamically built dialogs and controls still need coverage; source only, Windows validation pending. No corpus or agent branch changes.
