@@ -1,0 +1,47 @@
+name: Stage reviewed active-author candidate output
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/stage-active-author-artwork.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49458193823
+          name: active-author-a5-artwork-candidates
+          path: artwork-candidates/active-authors
+      - name: Validate artifact and stage without altering production assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,pathlib
+          p=pathlib.Path('artwork-candidates/active-authors')
+          m=json.loads((p/'manifest.json').read_text())
+          records=[r for r in m['records'] if r['status']=='CANDIDATE_RENDERED_REVIEW_PENDING']
+          assert len(records)==m['rendered_candidates']==19
+          expected={'manifest.json'}
+          for r in records:
+              for suffix,sha in zip(('-cover.webp','-back-cover.webp'),r['face_sha256']):
+                  f=p/(r['work_id']+suffix)
+                  assert hashlib.sha256(f.read_bytes()).hexdigest()==sha
+                  expected.add(f.name)
+          assert {f.name for f in p.iterdir()}==expected
+          print(json.dumps({'rendered':len(records),'failed':[r for r in m['records'] if r['status']=='CANDIDATE_FAILED']},ensure_ascii=False))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c artwork/active-authors-a5-20261215
+          git add artwork-candidates/active-authors
+          git commit -m "Stage 19 hash-verified A5 candidate pairs for visual review"
+          git push origin HEAD:refs/heads/artwork/active-authors-a5-20261215
