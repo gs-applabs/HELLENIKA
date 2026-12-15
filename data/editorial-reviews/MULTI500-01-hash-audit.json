@@ -1,0 +1,80 @@
+{
+  "format": "HELLENIKA MULTI500 editorial integrity audit v1",
+  "pass": "MULTI500-01",
+  "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "head": "8f8d0d9c585ce3e485fec907a885cc3f7b9ad5d9",
+  "source_reviews": [
+    {
+      "path": "data/editorial-reviews/MULTI500-01A.json",
+      "git_blob": "7c206cd87e7c2241b4c2a5966adba491948ca029",
+      "sections": 128,
+      "corrections": 25,
+      "sha256": "cd6305a88697026ae426f080d01e46e3c9c1be61b0f79b4ef724206c0802f311"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01B.json",
+      "git_blob": "5c981cf6e3c589f04ced404df8da09dfcc2c6f45",
+      "sections": 111,
+      "corrections": 22,
+      "sha256": "402591847389e9362f81d59f5dade302ac30984534a33389664b1d262572feaf"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01C.json",
+      "git_blob": "5f7365fa3127cf38af542712bceea3516c685835",
+      "sections": 92,
+      "corrections": 12,
+      "sha256": "677a706b92faad272f1a9beb9cccc8250fe9df8acbb5fdf84cf41f3183de6f1d"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01D.json",
+      "git_blob": "5ee2da6abaf563aecd0537077c5ee185ee87cab3",
+      "sections": 63,
+      "corrections": 7,
+      "sha256": "f0a8bcf8b2c972c48abea09ebd850fa53392a98d459d21085454e8e267b5aa91"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01E.json",
+      "git_blob": "8b9dae2afb24b1bfd9b164c5b0116de9c985578b",
+      "sections": 64,
+      "corrections": 7,
+      "sha256": "0ce393258bc4de0b422ca4194590bf0b0c9d47c89092ca9aa7065fdb6c7e6889"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01F.json",
+      "git_blob": "73d8f3987ce7d0231358c70de9b916bba4f0c286",
+      "sections": 32,
+      "corrections": 2,
+      "sha256": "6134abaaaf24c1e4b556f8d111226365662d91ccc176c62dffe2cd8aede78ef8"
+    },
+    {
+      "path": "data/editorial-reviews/MULTI500-01G.json",
+      "git_blob": "38f9f8ad89eb5c26df07eeeea3ec5fad86de8d5e",
+      "sections": 10,
+      "corrections": 1,
+      "sha256": "6f36bc1ebf85c7cb4571d48734222c71f8fc18d82661da961693af2a293a3bf3"
+    }
+  ],
+  "counts": {
+    "target": 500,
+    "sections": 500,
+    "works": 26,
+    "corrections": 76,
+    "unique_work_refs": 500,
+    "unique_source_hashes": 438,
+    "sha256_exact": 500,
+    "mismatches": 0,
+    "new_en": 0
+  },
+  "allocation": {
+    "closing_MULTI300_05": 34,
+    "remaining_new_MULTI500_01": 466,
+    "count_each_once": true
+  },
+  "limitations": [
+    "Catalogue rows include headings, fragmented lines and parallel witnesses; not 500 independent literary passages.",
+    "SHA-256 validates P369 exported texts and delta hash fields, not independent immutable-corpus extraction.",
+    "No independent editorial certification, production replacement or runtime replay.",
+    "P576 work fdc-aa previously reviewed; P584–587 sources not located at examined P369 paths; untranslated/nontext refs excluded."
+  ],
+  "overlay_commit": "bc7045e6a1791f355ec0e78e1efd74f2bf111f55"
+}
