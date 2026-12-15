@@ -27,6 +27,15 @@ reader (side panel, sources) and adds them to every export and printed edition.
 
 The Perseus digital editions and the extracted/adapted rows in SOPH02 are provided under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not MIT. Adaptations: XML to plain text, whitespace normalization, explicit speaker/stage/gap/deletion markup, local card numbering alignment, and redistribution of the Aphrodite phrase at the Colonus 681/693 boundary. This does not claim independent philological certification. Any corrections to the Perseus texts must be offered back to Perseus; the present changes are local alignment/formatting, not corrections to the source TEI.
 
+### SOPH11 — additional Jebb restorations and local editorial adaptations
+
+- *Ajax*, Richard C. Jebb, modernized by Perseus Digital Library, Tufts University. [Pinned TEI](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg003/tlg0011.tlg003.perseus-eng2.xml), blob `a290b08693b24c78cf92059355f266a8f649fe86`, cards 815 and 1376. The TEI main title is Ajax; its sourceDesc subtitle incorrectly says Antigone, so no uncertain bibliographic volume/date is asserted here.
+- *Oedipus Tyrannus*, Richard C. Jebb, Cambridge University Press, 1887, vol. 1. Modernized by Perseus Digital Library, Tufts University. [Pinned TEI](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml), blob `ba604c533c83242f84f7cda637568e2fa04acd11`, cards 678 and 1286.
+- *Electra*, Richard C. Jebb, Cambridge University Press, 1894, vol. 6. Modernized by Perseus Digital Library, Tufts University. [Pinned TEI](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg005/tlg0011.tlg005.perseus-eng2.xml), blob `ed9dbdba20df24b0de0949ac9bd1c1904ebfdf9e`, cards 23 (existing text boundary) and 1398.
+- *Oedipus at Colonus*, Richard C. Jebb, [1917 edition, Wikisource](https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_at_Colonus), public-domain historical wording for the counterfactual clause at Greek ref 542. The rest of the card retains its Perseus attribution.
+
+The Perseus-derived rows remain under CC BY-SA 4.0. Local changes: card redistribution, speaker correction at Colonus 1737, copyediting of existing translations, TEI extraction with speaker/stage/deletion/gap annotations, and the explicitly credited 1917 variant. The original TEI is unmodified. Corrections intended for the source publisher are not represented as submitted or accepted. Independent editorial review remains pending.
+
 ## Artwork
 
 Author portraits, as recorded in the library file (`cover-designs.json`):
