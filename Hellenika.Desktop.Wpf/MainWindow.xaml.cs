@@ -825,7 +825,35 @@ public partial class MainWindow : Window
             System.Windows.Automation.AutomationProperties.SetName(viewer,"Σελίδες έκδοσης Α5");
             var previewPanel=new DockPanel();
             var info=new TextBlock{Text=$"Α5 · 148 × 210 mm · {_viewModel.IsTriple switch { true => "Αρχαία / Νέα ελληνικά", false => _viewModel.ReaderMode }} · Δοκιμαστική προεπισκόπηση",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(12)};
-            DockPanel.SetDock(info,Dock.Top);previewPanel.Children.Add(info);previewPanel.Children.Add(viewer);
+            DockPanel.SetDock(info,Dock.Top);previewPanel.Children.Add(info);
+            var toolbar=new WrapPanel{Margin=new Thickness(10,0,10,8),VerticalAlignment=VerticalAlignment.Center};
+            int total=document.Pages.Count;
+            Button NavigationButton(string caption,string motion,string geometry,Action action)
+            {
+                var button=new Button{Margin=new Thickness(2),Padding=new Thickness(8,5,8,5),MinHeight=32,ToolTip=caption};
+                App15IconMotion.SetButtonCaption(button,caption,motion,geometry,"AccentBrush");
+                System.Windows.Automation.AutomationProperties.SetName(button,caption);
+                button.Click+=(_,_)=>action();toolbar.Children.Add(button);return button;
+            }
+            NavigationButton("Πρώτη","Previous","M5,4 V20 M19,4 L10,12 L19,20",()=>viewer.GoToPage(1));
+            NavigationButton("Προηγούμενη","Previous","M15,4 L7,12 L15,20",()=>viewer.GoToPage(Math.Max(1,viewer.MasterPageNumber-1)));
+            NavigationButton("Επόμενη","Next","M9,4 L17,12 L9,20",()=>viewer.GoToPage(Math.Min(total,viewer.MasterPageNumber+1)));
+            NavigationButton("Τελευταία","Next","M19,4 V20 M5,4 L14,12 L5,20",()=>viewer.GoToPage(total));
+            var position=new TextBlock{VerticalAlignment=VerticalAlignment.Center,Margin=new Thickness(8,0,8,0)};
+            position.SetBinding(TextBlock.TextProperty,new System.Windows.Data.Binding(nameof(DocumentViewer.MasterPageNumber)){Source=viewer,StringFormat="{0} / "+total});
+            System.Windows.Automation.AutomationProperties.SetName(position,"Τρέχουσα σελίδα και πλήθος σελίδων");
+            toolbar.Children.Add(position);
+            var jump=new TextBox{Width=64,MinHeight=32,Margin=new Thickness(2),VerticalContentAlignment=VerticalAlignment.Center,ToolTip="Αριθμός φυσικής σελίδας"};
+            System.Windows.Automation.AutomationProperties.SetName(jump,"Μετάβαση σε αριθμό σελίδας");toolbar.Children.Add(jump);
+            var feedback=new TextBlock{VerticalAlignment=VerticalAlignment.Center,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(6,0,0,0)};
+            System.Windows.Automation.AutomationProperties.SetLiveSetting(feedback,System.Windows.Automation.AutomationLiveSetting.Polite);
+            void Jump(){if(int.TryParse(jump.Text,out int p)&&p>=1&&p<=total){viewer.GoToPage(p);feedback.Text="";}else{feedback.Text=$"Επιτρεπτές σελίδες: 1–{total}";jump.Focus();}}
+            NavigationButton("Μετάβαση","Next","M4,12 H20 M14,6 L20,12 L14,18",Jump);
+            jump.KeyDown+=(_,key)=>{if(key.Key==Key.Enter){Jump();key.Handled=true;}};
+            NavigationButton("Σμίκρυνση","Search","M5,12 H19",()=>viewer.Zoom=Math.Clamp(viewer.Zoom-10,25,300));
+            NavigationButton("Μεγέθυνση","Search","M5,12 H19 M12,5 V19",()=>viewer.Zoom=Math.Clamp(viewer.Zoom+10,25,300));
+            toolbar.Children.Add(feedback);
+            DockPanel.SetDock(toolbar,Dock.Top);previewPanel.Children.Add(toolbar);previewPanel.Children.Add(viewer);
             new Window {Title="ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),
                Width=1020,Height=870,MinWidth=690,MinHeight=520,Owner=this,
                WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=previewPanel}.Show();
