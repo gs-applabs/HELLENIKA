@@ -733,14 +733,14 @@ public partial class MainWindow : Window
         filter.TextChanged+=(_,_)=>Refresh();period.SelectionChanged+=(_,_)=>Refresh();Refresh();dialog.ShowDialog();
     }
     private sealed record ChronologyRow15(string Id,string Caption);
-    private sealed record AuthorPlace15(string Id,string Place,string Association,string Source);
+    private sealed record AuthorPlace15(string Id,string Place,string Association,string Source,double Latitude,double Longitude);
     private static readonly AuthorPlace15[] AuthorPlaces15=[
-        new("hgw","Στάγειρα","Τόπος γέννησης Αριστοτέλη","https://plato.stanford.edu/entries/aristotle/"),
-        new("hgw","Αθήνα","Σπουδές στην Ακαδημία","https://plato.stanford.edu/entries/aristotle/"),
-        new("hgw","Άσσος","Περίοδος φιλοσοφικής δραστηριότητας","https://plato.stanford.edu/entries/aristotle/"),
-        new("hgw","Λέσβος","Περίοδος έρευνας και διδασκαλίας","https://plato.stanford.edu/entries/aristotle/"),
-        new("buo","Κολωνός (Αθήνα)","Τόπος γέννησης Σοφοκλή κατά την παράδοση","https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html"),
-        new("elu","Αλικαρνασσός","Παραδοσιακός τόπος γέννησης Ηροδότου","https://www.iranicaonline.org/articles/herodotus/")
+        new("hgw","Στάγειρα","Τόπος γέννησης Αριστοτέλη","https://plato.stanford.edu/entries/aristotle/",40.59,23.79),
+        new("hgw","Αθήνα","Σπουδές στην Ακαδημία","https://plato.stanford.edu/entries/aristotle/",37.98,23.73),
+        new("hgw","Άσσος","Περίοδος φιλοσοφικής δραστηριότητας","https://plato.stanford.edu/entries/aristotle/",39.49,26.34),
+        new("hgw","Λέσβος","Περίοδος έρευνας και διδασκαλίας","https://plato.stanford.edu/entries/aristotle/",39.2,26.3),
+        new("buo","Κολωνός (Αθήνα)","Τόπος γέννησης Σοφοκλή κατά την παράδοση","https://kvl.cch.kcl.ac.uk/THEATRON/biographys/biosophocles.html",37.99,23.71),
+        new("elu","Αλικαρνασσός","Παραδοσιακός τόπος γέννησης Ηροδότου","https://www.iranicaonline.org/articles/herodotus/",37.03,27.43)
     ];
     private void AuthorPlaces15_OnClick(object sender,RoutedEventArgs e)
     {
@@ -759,19 +759,32 @@ public partial class MainWindow : Window
         var bottom=new StackPanel();DockPanel.SetDock(bottom,Dock.Bottom);root.Children.Add(bottom);
         bottom.Children.Add(source);
         var open=new Button{Content="Έργα συγγραφέα",Margin=new Thickness(0,6,0,0)};bottom.Children.Add(open);
-        root.Children.Add(list);
-        var dlg=ReferenceWindow("Γεωγραφικό ευρετήριο",root);
+        var body=new Grid();body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(2,GridUnitType.Star)});body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(3,GridUnitType.Star)});
+        var atlas=new App15Atlas<PlaceRow15>();Grid.SetColumn(atlas,1);body.Children.Add(list);body.Children.Add(atlas);root.Children.Add(body);
+        var map=new Button{Content="Άνοιγμα επιλεγμένου τόπου σε OpenStreetMap (διαδίκτυο)",IsEnabled=false};
+        bottom.Children.Add(map);
+        map.Click+=(_,_)=>{if(list.SelectedItem is PlaceRow15 row)try
+        {
+            string lat=row.Place.Latitude.ToString(System.Globalization.CultureInfo.InvariantCulture),lon=row.Place.Longitude.ToString(System.Globalization.CultureInfo.InvariantCulture);
+            Process.Start(new ProcessStartInfo($"https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=10/{lat}/{lon}"){UseShellExecute=true});
+        }catch(Exception ex){status.Text=ex.Message;}};
+        var dlg=ReferenceWindow("Γεωγραφικός άτλαντας · ενδεικτικές συντεταγμένες",root,1040,680);
+        atlas.Selected+=row=>{list.SelectedItem=row;list.ScrollIntoView(row);};
         void Refresh()
         {
             var words=ReferenceTools.Normalize(filter.Text).Split((char[]?)null,StringSplitOptions.RemoveEmptyEntries);
             var shown=rows.Where(x=>words.All(w=>ReferenceTools.Normalize(x.Caption).Contains(w,StringComparison.Ordinal))).ToArray();
             list.ItemsSource=shown;
+            atlas.Update(shown.Select(row=>new App15Atlas<PlaceRow15>.Point(row,row.Caption,row.Place.Latitude,row.Place.Longitude)));
             status.Text=$"{shown.Length:N0}/{rows.Length:N0} συσχετίσεις · {rows.Select(x=>x.Place.Id).Distinct().Count():N0}/{authors.Length:N0} συγγραφείς με τεκμηρίωση";
             source.Clear();
         }
         void Go(){if(list.SelectedItem is PlaceRow15 row){if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(row.Place.Id);dlg.Close();}}
         filter.TextChanged+=(_,_)=>Refresh();
-        list.SelectionChanged+=(_,_)=>source.Text=(list.SelectedItem as PlaceRow15)?.Place.Source??"";
+        list.SelectionChanged+=(_,_)=>{
+            var row=list.SelectedItem as PlaceRow15;atlas.Select(row);map.IsEnabled=row!=null;
+            source.Text=row==null?"":row.Place.Source+" · ενδεικτικές σύγχρονες συντεταγμένες, όχι ακριβής αρχαιολογική θέση.";
+        };
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         Refresh();dlg.ShowDialog();
     }
