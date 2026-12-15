@@ -1,0 +1,151 @@
+{
+  "format": "HELLENIKA source-bound Greek editorial review v1",
+  "pass": "MULTI300-05B",
+  "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "reconciled_head": "addbedb8b2dac72340b172f086044a0c84785143",
+  "scope": "Greek comparison against source exports and translation deltas; prior review files screened during previous pass and 04D files screened. kpk-ac parallel witness excluded from this pass; skw-ak 2 lacks delta. No independent certification.",
+  "counts": {
+    "works": 2,
+    "sections": 9,
+    "el_changed": 4,
+    "new_en": 0
+  },
+  "works": [
+    {
+      "work_id": "kpk-ab",
+      "title": "Ἀποσπάσματα",
+      "bundle": "eulogikon-kpk-ab",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-kpk-ab-source.json",
+      "source_blob": "c8d092b96a4dee700cd63c403cd42f40ef886be8",
+      "sections": [
+        {
+          "work_id": "kpk-ab",
+          "ref": "1",
+          "label": "book 1.1",
+          "source_grc_sha256": "47d9a1308454bb67cf370db7f7fd3ceb339624b3ff83c9ca73d6fd9c6992cece",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "Τίποτε δεν μου είναι πιο ευχάριστο από τη ματτύη [είδος εδέσματος]. Αυτό είτε",
+          "revised_el": "Τίποτε δεν μου είναι πιο ευχάριστο από τη ματτύη [είδος εδέσματος]. Αυτό είτε",
+          "editorial_note": "ματτύη: είδος εκλεκτού εδέσματος, όχι βέβαιη συγκεκριμένη συνταγή· ἥδιον συγκριτικό.",
+          "source_text": "ἥδιον οὐδέν ἐστί μοι τῆς ματτύης. τοῦτ’ εἴτε",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "2",
+          "label": "book 1.2",
+          "source_grc_sha256": "17a80ac6a5f1e1fe91c27e4c3cdbe9b9553ac1a9b4ff73cf306dfe317ded691b",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "πρώτοι οι Μακεδόνες",
+          "revised_el": "πρώτοι οι Μακεδόνες",
+          "editorial_note": "πρῶτοι κατηγορηματικός προσδιορισμός των Μακεδόνων.",
+          "source_text": "πρῶτοι Μακεδόνες",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "3",
+          "label": "book 1.3",
+          "source_grc_sha256": "f90c8a44fa3f605fe9dbfac67f317924864e1d56eb59da08cd53a43e02b09e3b",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "μας το δίδαξαν εμάς τους Αττικούς είτε όλοι οι θεοί, δεν ξέρω· μόνο πως είμαι λάτρης κάποιου εξαιρετικά αρμονικού",
+          "revised_el": "μας το δίδαξαν εμάς τους Αττικούς είτε όλοι οι θεοί, δεν ξέρω· μόνο πως κάποιου εξαιρετικά αρμονικού",
+          "editorial_note": "κατέδειξαν: δίδαξαν/υπέδειξαν· μουσικωτάτου γενική που εξαρτάται από ὀψοφάγος· η μουσική μεταφορά συνεχίζεται.",
+          "source_text": "τοῖς Ἀττικοῖς κατέδειξαν ἡμῖν, εἴτε πάντες οἱ θεοί, οὐκ οἶδα· πλήν γ’ ὅτι μουσικωτάτου",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "4",
+          "label": "book 1.4",
+          "source_grc_sha256": "b3aa382b4d11af111de756d9bdd01bb2fd2ce69ae1fc662c545ff07fc434945b",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "εδέσματος,",
+          "revised_el": "εδέσματος",
+          "editorial_note": "τινός: αόριστη αντωνυμία που συμπληρώνει τον υπερθετικό· η σύνταξη ολοκληρώνεται στο επόμενο χωρίο.",
+          "source_text": "τινὸς",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "5",
+          "label": "book 2.1",
+          "source_grc_sha256": "bba8019fea4a5766a16422ffbf23c1fb160e429ba5693d9194565f1c293da50b",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "λαίμαργος. Αυτό είναι για εμάς το θεμέλιο της τέχνης. Κάποια προτίμηση",
+          "revised_el": "είμαι λάτρης. Αυτό είναι για εμάς το θεμέλιο της τέχνης. Κάποια προτίμηση",
+          "editorial_note": "ὀψοφάγος: λάτρης εκλεκτών φαγητών/λιχούδης, όχι κατ’ ανάγκην υπερβολικά αδηφάγος· θεμέλιος μεταφορά βάσης.",
+          "source_text": "ὀψοφάγος εἰμί. τοῦτο δ’ ἐστὶ τῆς τέχνης θεμέλιος ἡμῖν. προσπεπονθέναι",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "6",
+          "label": "book 2.2",
+          "source_grc_sha256": "7d00c255ef3f634a09ce86c96a33b637f75f317683c12f3fb0d7595ceac4abdb",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "πρέπει να έχει όποιος δεν χαλά τα φαγητά που παραθέτει· γιατί όποιος φροντίζει τον εαυτό του δεν θα είναι κακός [μάγειρας]. Έπειτα, αν είναι καθαρές οι αισθήσεις, δεν θα αστοχήσεις. Βράζε και δοκίμαζε",
+          "revised_el": "πρέπει να έχει όποιος δεν χαλά τα φαγητά που παραθέτει· γιατί όποιος φροντίζει τον εαυτό του δεν θα είναι κακός [μάγειρας]. Έπειτα, αν είναι καθαρές οι αισθήσεις, δεν θα αστοχήσεις. Βράζε και δοκίμαζε",
+          "editorial_note": "λυμανούμενον: αυτόν που καταστρέφει/χαλά· τᾀσθητήρια κράση, τα αισθητήρια· ἕψε και γεύου προστακτικές.",
+          "source_text": "τι δεῖ τὸν μὴ τὰ παρατεθέντα λυμανούμενον. πεφροντικὼς αὑτοῦ γὰρ οὐκ ἔσται κακός.[ln_5]ἔπειτ’ ἐπὰν ᾖ καθαρὰ τᾀσθητήρια, οὐκ ἂν διαμάρτοις. ἕψε καὶ γεύου",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "7",
+          "label": "book 2.3",
+          "source_grc_sha256": "4e2152638e6b03da1fb9a5ad59f7bea4dc4f028d4fa3cc23bb132b432b32c14c",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "συχνά. Δεν έχει αλάτι; Πρόσθεσε. Χρειάζεται ακόμη κάτι άλλο; Δοκίμασε πάλι ώσπου να γίνει ευχάριστο. Σαν λύρα, τέντωνε τις χορδές ώσπου να κουρδιστεί· κι έπειτα, όταν πια όλα",
+          "revised_el": "συχνά. Δεν έχει αλάτι; Πρόσθεσε. Χρειάζεται ακόμη κάτι άλλο; Δοκίμασε πάλι ώσπου να γίνει ευχάριστο. Σαν λύρα, τέντωνε τις χορδές ώσπου να κουρδιστεί· κι έπειτα, όταν πια όλα",
+          "editorial_note": "πυκνά: συχνά· ἐπίτεινε: τέντωσε τις χορδές· ἁρμόσῃ μουσική αναλογία της γεύσης.",
+          "source_text": "πυκνά. ἅλας οὐκ ἔχει· προσένεγκ’. ἔτ’ ἐπιδεῖταί τινος ἑτέρου· πάλιν γεύου σὺ μέχρι ἂν ἡδὺς ᾖ· ὥσπερ λύραν ἐπίτειν’ ἕως ἂν ἁρμόσῃ·[ln_10]εἶθ’ ὁπόταν ἤδη πάντα",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "work_id": "kpk-ab",
+          "ref": "8",
+          "label": "book 2.4",
+          "source_grc_sha256": "101eaae6eb141d4099207ec71affa3e4c3e4b09bcf6f9f99485d1f8853703a1d",
+          "delta_pass": 520,
+          "delta_git_blob": "42b9cd10114e64ecdf3fbaded3cfbfab3b625cef",
+          "original_el": "σου φαίνονται αρμονικά, παρουσίασε το σύνολο [διά πασών, μουσικός υπαινιγμός], Νικολαΐδα Μυκόνιε.",
+          "revised_el": "σου φαίνονται αρμονικά, παρουσίασέ τα σε πλήρη αρμονία [διά πασών, μουσικός υπαινιγμός]. [Νικολαΐδας ο Μυκόνιος.]",
+          "editorial_note": "διὰ πασῶν: μουσικό διάστημα οκτάβας, λογοπαίγνιο ολοκληρωμένης αρμονίας· Νικολαΐδας Μυκόνιος ονομαστική, πιθανή χωριστή απόδοση μαρτυρίας, όχι κλητική.",
+          "source_text": "συμφωνεῖν δοκῇς, εἴσαγε διὰ πασῶν Νικολαΐδας Μυκόνιος.",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "skw-ak",
+      "title": "Ἀπολλώνιος",
+      "bundle": "eulogikon-skw-ak",
+      "source_path": "data/library-audit/P223/1b11d7b93cb7/short-next-skw-ak-source.json",
+      "source_blob": "6a4ab1fe57d4afb2f3f7b08b9032d40adfd1f8fd",
+      "sections": [
+        {
+          "work_id": "skw-ak",
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "847ebd0b48c9875a0d99b910cbb523b8d5f03100cc5cdcc36f36e8a3894874dc",
+          "delta_pass": 522,
+          "delta_git_blob": "b22d4d73598c161cf30809b0b2e3d99aeaf18169",
+          "original_el": "[…] οι σατράπες και οι μεγιστάνες [και οι άλλοι]· καθένας ξάπλωσε στη συνηθισμένη του κλίνη, ενώ η βασίλισσα, η γυναίκα του, ήταν ξαπλωμένη ψηλότερα από αυτόν, στολισμένη με θεϊκή ομορφιά. Όταν το συμπόσιο βρισκόταν στα μισά του, ο βασιλιάς, αφού ανασηκώθηκε στον αγκώνα, πρότεινε στον Διονύσιο το κύπελλο που κρατούσε […] και στον Απολλώνιο […] προπίνω […] γέροντας […] προς τη βασίλισσα […] δώρα […] είπε την αλήθεια […].",
+          "revised_el": "[…] οι σατράπες και οι μεγιστάνες [και οι άλλοι]· καθένας ξάπλωσε στη συνηθισμένη του κλίνη, ενώ η βασίλισσα, η γυναίκα του, ήταν ξαπλωμένη ψηλότερα από αυτόν, στολισμένη με θεϊκή ομορφιά. Όταν το συμπόσιο βρισκόταν στα μισά του, ο βασιλιάς, αφού ανασηκώθηκε στον αγκώνα, πρότεινε στον Διονύσιο το κύπελλο που κρατούσε […] και στον Απολλώνιο […] προπίνω […] γέροντας […] προς τη βασίλισσα […] δώρα […] είπε την αλήθεια […].",
+          "editorial_note": "ἐκλίθη: ξάπλωσε στην κλίνη· βασιλίς βασίλισσα· πότου μεσάσαντος χρονική γενική απόλυτη· σκύφος κύπελλο· ἀναστημένος στον αγκώνα, όχι όρθιος. Η τελική παπυρική φθορά παραμένει.",
+          "source_text": "[Break in Text (point at which text breaks off for an unknown length)] [ ..... ] . σατράπαι καὶ μεγι[στᾶ]ν[ες καὶ] [οἱ ἄλλ]οι, ἕκαστος δὲ εἰς τὴν συνήθη [κλίνην] ἐκλίθη, ἡ δὲ βασιλὶς ἡ τού[του] γυνὴ ὑπεράνω αὐτοῦ ἀνέκει [το θε]οπρεπεῖ κάλλει κοσμουμένη. τοῦ [δὲ πό] του μεσάσαντος, ὁ βασιλεὺς με[ταν]αστὰς ἐπὶ τὸν ἀγκῶνα, ὃν κατεῖ[χε σκύ]φον προέτεινεν τῷ Διονυσίῳ [ ..... .. ]βων καὶ τῷ Ἀπολλωνίῳ [ ..... .. ] . [ .. ]η . ριον προπίνω [ ] πρεσβύτης ἀνα [ ]ς εἰς τὴν βασιλίδ[α] [ ] . δωρ . ων προς [ ] ε[ἶ]πεν ἀληθ[ ... ] .",
+          "status": "AI_EL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    }
+  ]
+}
