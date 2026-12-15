@@ -59,7 +59,7 @@ def main():
         names=set(z.namelist())
         catalog=json.loads(z.read("catalog.json"))
         english_overlays=active_rows(z, catalog, idx["base_corpus_sha256"])
-        args.output.mkdir(parents=True,exist_ok=True)
+        args.output.mkdir(parents=True,exist_ok=False)
         reconcile(z, catalog, idx["base_corpus_sha256"], args.output, idx, english_overlays)
         base_doc=json.loads((ROOT/"data/editorial-corrections/HES-05-base.json").read_text(encoding="utf-8"))
         base_works={w["id"]:w for w in catalog["works"]}
@@ -174,7 +174,7 @@ def main():
     assert sum(r["el_covered"] for r in rows)==idx["effective_counts"]["el"]
     assert sum(r["en_covered"] for r in rows)==proof["effective_counts"]["en"]
     rows.sort(key=lambda r:(r["author"].casefold(),r["title"].casefold(),r["work_id"]))
-    args.output.mkdir(parents=True,exist_ok=False)
+
     with (args.output/"works.csv").open("w",encoding="utf-8-sig",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
     def aggregate(rs):
