@@ -105,3 +105,7 @@ NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPO
 NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
 DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
 OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+### Sophocles, Antigone — SOPH06 editorial restoration
+
+Richard C. Jebb, *The Antigone* (Cambridge University Press, 1891, vol. 3), modernized by [Perseus Digital Library, Tufts University](https://www.perseus.tufts.edu/). [Pinned TEI](https://github.com/PerseusDL/canonical-greekLit/blob/daa9bbe6fd77ade271b9fd90838dddd1edb6ea55/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml) (Git blob 8b85d91113d555e9733b1caa6a3633e6f5154833), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The existing card 332 is recovered into local ref 315 with whitespace normalization, not retranslated. Local ref 929 speaker label is aligned with the canonical Greek; no historical English prose is rewritten. Any corrections to the Perseus source must be offered back to Perseus; this change is local alignment. Independent review pending.

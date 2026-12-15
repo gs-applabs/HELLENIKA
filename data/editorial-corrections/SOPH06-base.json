@@ -70,6 +70,44 @@
           }
         ]
       }
+    },
+    {
+      "work_id": "buo-ah",
+      "ref": "853",
+      "label": "Ενότητα 853",
+      "source_grc_sha256": "a35b0baedd57049d8e4068310e32ec219cc82e485ec1cca99599f6f5cf16c763",
+      "editorial_note": "Το ἆθλον εδώ είναι δοκιμασία ή άθλημα που συνδέεται με τον πατέρα, όχι θετικός ηρωικός άθλος. Διορθώνεται η νεοελληνική αμφισημία· η EN 'paternal crime' εξειδικεύει ερμηνευτικά την αιτία. / The high seat of Justice and the paternal ordeal correspond; the English construes the paternal burden as a crime.",
+      "greek": {
+        "original_blocks": [
+          {
+            "start": 1,
+            "end": 5,
+            "text": "ΧΟΡΟΣ\nΠροχώρησες στην άκρη της τόλμης και χτύπησες, παιδί μου, δυνατά στο ψηλό βάθρο της Δίκης. Ξεπληρώνεις κάποιον άθλο του πατέρα σου."
+          }
+        ],
+        "revised_blocks": [
+          {
+            "start": 1,
+            "end": 5,
+            "text": "ΧΟΡΟΣ\nΠροχώρησες στην άκρη της τόλμης και χτύπησες, παιδί μου, δυνατά στο ψηλό βάθρο της Δίκης. Πληρώνεις κάποια δοκιμασία που κληρονόμησες από τον πατέρα σου."
+          }
+        ]
+      }
+    },
+    {
+      "work_id": "buo-ah",
+      "ref": "929",
+      "label": "Ενότητα 929",
+      "source_grc_sha256": "0c580b29a4e534489a8d4fe13c5468887af136e3e381ccc1df33cb3a82e232b9",
+      "editorial_note": "Το αρχαίο και τα νέα ελληνικά αποδίδουν στον Χορό τη φράση θαρσεῖν οὐδὲν παραμυθοῦμαι. Η EN την αποδίδει στον Κρέοντα. Διορθώνεται μόνο η ετικέτα ομιλητή, χωρίς αλλαγή της ιστορικής διατύπωσης. / The wind image, final civic appeal and piety wordplay are present. Restore the local Greek speaker attribution for the consolation sentence; retain the historical English wording.",
+      "english": {
+        "origin": "section",
+        "original": "Chorus\nStill the same tempest of the soul\ngrips this girl with the same fierce gusts.\n\nCreon\nThen because of this her guards will have reason to lament their slowness.\n\nAntigone\nAh, no! That command verges close on death.\n\nCreon\nI cannot console you with any hope that your doom is not to be fulfilled in that way.\n\nAntigone\nO city of my fathers, land of Thebes, and you gods, our ancestors! I am led away now; there is no more delay!\nLook at me, you who are Thebes’ lords—look at the only remaining daughter of the house of your kings. See what I suffer, and at whose hands, because I revered reverence! Antigone is led away by the guards.",
+        "revised": "Chorus\nStill the same tempest of the soul\ngrips this girl with the same fierce gusts.\n\nCreon\nThen because of this her guards will have reason to lament their slowness.\n\nAntigone\nAh, no! That command verges close on death.\n\nChorus\nI cannot console you with any hope that your doom is not to be fulfilled in that way.\n\nAntigone\nO city of my fathers, land of Thebes, and you gods, our ancestors! I am led away now; there is no more delay!\nLook at me, you who are Thebes’ lords—look at the only remaining daughter of the house of your kings. See what I suffer, and at whose hands, because I revered reverence! Antigone is led away by the guards."
+      }
     }
+  ],
+  "additional_source_reviews": [
+    "data/editorial-reviews/SOPH06-antigone-part2.json"
   ]
 }
