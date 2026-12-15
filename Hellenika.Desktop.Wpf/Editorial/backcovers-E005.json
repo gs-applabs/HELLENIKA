@@ -190,7 +190,513 @@
       ],
       "status": "EDITORIAL_DRAFT_REVIEW_PENDING",
       "basis": "HELLENIKA · editions/tlg0011.tlg007.json",
-      "replace_existing_synopsis": true
+      "replace_existing_synopsis": true,
+      "section_notes": [
+        {
+          "ref": "1",
+          "label": "Στίχοι από 1",
+          "source_grc_sha256": "c3fa31f7c6c8a7e8fda404a76b45e7049314843375fd6efcc43592e5427d51c5",
+          "el": "Το στέργειν συνδέεται με τρεις δασκάλους της καρτερίας: παθήματα, χρόνο και γενναῖον. Το βέβηλος αντιτίθεται στο ιερό άλσος· η νεοελληνική απόδοση «τόπος ανοιχτός» αμβλύνει τη λατρευτική διάκριση. Η Αντιγόνη καθοδηγεί τον τυφλό πατέρα.",
+          "en": "Both versions retain the three sources of endurance, the grove's vegetation and the daughter's guidance. English 'profane ground' preserves the contrast with sacred ground more explicitly than modern Greek.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "33",
+          "label": "Στίχοι από 33",
+          "source_grc_sha256": "bac20f6b645eeddbf33db21a473e354dddc7d31e86658337caa887b6e0f72942",
+          "el": "Οι δύο διαγραφές της TEI («Colonus», «in assembly») δεν ανήκουν ρητά στο αντίστοιχο αρχαίο κείμενο· παραμένουν διακριτές ως εκδοτικό υπόμνημα. Η διάκριση ἄθικτος–οὐδʼ οἰκητός και το λογοπαίγνιο βλέπω/ὁρῶντα διατηρούνται.",
+          "en": "Both deleted English additions are editorial, not words to reinstate in the Greek. Keep their explicit markup, the inviolable grove, the local ruler and the closing contrast of physical and intellectual sight.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "75",
+          "label": "Στίχοι από 75",
+          "source_grc_sha256": "aed044caf18eb059f3a411946a61480dc0f7013fd449eb117932473ea8807ea4",
+          "el": "Οι δημόται του Κολωνού διακρίνονται από το άστυ. Ο χρησμός συνδέει τη φιλοξενία με όφελος και την εκδίωξη με ἄτην· το σεισμικό ή ουράνιο σημείο δεν έχει ακόμη συμβεί. Το πτερόν δηλώνει οιωνό, ενώ το ἄοινοι τη λατρευτική αποχή από οίνο.",
+          "en": "The local demesmen's authority, the oracle's reciprocal benefits and harms, and the three possible signs correspond. The wine-free goddesses and the sobriety of the suppliant are retained; exit directions are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "117",
+          "label": "Στίχοι από 117",
+          "source_grc_sha256": "cfbbb92bfbe58ace5376545b291c239ec6c8d753a12c9029b89fad0bf282bcc4",
+          "el": "Το αρχαίο 117 και η αγγλική κάρτα 118 αρχίζουν με τις ερωτήσεις του χορού και ολοκληρώνονται με την εξάρτηση του Οιδίποδα από ξένα μάτια. Οι διπλές επαναλήψεις πάντων και πλανάτας αποδίδονται με διαφορετικό βαθμό έμφασης.",
+          "en": "The entire card aligns with the local section; the repeated wanderer image and sight-through-sound are present. Jebb compresses the repetition of πάντων; no new translation or shifted boundary is necessary.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "149",
+          "label": "Στίχοι από 149",
+          "source_grc_sha256": "bab0fecba9da65b0e5708e212553790840f8de287f169e003c5413a6e04bbeb1",
+          "el": "Το 149 αντιστοιχεί στην αγγλική κάρτα 148: απαγορευμένος χώρος, σπονδές, απομάκρυνση, καθοδήγηση από την Αντιγόνη και αίτημα να μη βλαφθεί ο ικέτης. Το κάθυδρος κρατήρ αφορά την τελετουργική ανάμειξη των υγρών.",
+          "en": "The opening question, ritual bowl, repeated command and last appeal match the Greek and modern Greek section. Numbering alone differs; preserve Jebb's idiom.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "176",
+          "label": "Στίχοι από 176",
+          "source_grc_sha256": "5e55ea9a3e1652b9c29572b21a568b9b80a06f89e6e0565792d7debf88417c06",
+          "el": "Τρία ρητά κενά της TEI και ένα επιπλέον κενό πριν από το σωζόμενο ἕπεο της Αντιγόνης στο τοπικό αρχαίο κείμενο. Το πρόσθετο σημείο πρέπει να δηλώνεται στο υπόμνημα, χωρίς συμπλήρωση ανύπαρκτου λόγου.",
+          "en": "The extant dialogue aligns, but local Greek has a fourth gap before Antigone's surviving words. Record it separately; do not reconstruct lost text. The three TEI gap markers are preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "192",
+          "label": "Στίχοι από 192",
+          "source_grc_sha256": "6f8a9729c597fb92d8339b53c7abee519ae14b4e36dccd09ca3a9d37f50ece39",
+          "el": "Το αὐτόπετρον βῆμα ορίζει το επιτρεπόμενο όριο της κίνησης. Οι διακοπές της Αντιγόνης από τον Οιδίποδα διατηρούνται. Το τίς ἔφυς αφορά ταυτότητα και καταγωγή, όχι μόνο όνομα.",
+          "en": "The rock boundary, posture, interleaved instructions and question of origin are preserved. English adds a staging direction and makes the implied question of lineage explicit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "207",
+          "label": "Στίχοι από 207",
+          "source_grc_sha256": "88f0f5e8e37c65ae30f7e7e7fb00da6306fc6a94ce0beadb42e10f7163ad15bd",
+          "el": "Η σταδιακή αποκάλυψη της ταυτότητας (Λάιος, Λαβδακίδες, Οιδίποδας) προκαλεί ανατροπή της υπόσχεσης του χορού. Η Αντιγόνη αντιπαραθέτει τα ἄκοντα ἔργα στη γενικευμένη κρίση περί απάτης· το βλέμμα της συνδέεται με την τύφλωση του πατέρα.",
+          "en": "Both texts preserve the broken exchanges, gradual recognition and withdrawal of hospitality. Antigone's appeal stresses involuntary deeds and her direct eye contact; χρέος in the invocation is rendered differently (vow/treasure).",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "254",
+          "label": "Στίχοι από 254",
+          "source_grc_sha256": "17066d7d028f59fdee3482c6cba9bd2e42e27f49cfd4190008437668fccf6f4c",
+          "el": "Το πεπονθότα–δεδρακότα αποτελεί ρητή αντίθεση ανάμεσα σε παθήματα και πράξεις. Ο Οιδίποδας επικαλείται τη φήμη της ευσεβούς Αθήνας και την εγγύηση στον ικέτη. Το μηδαμῶς μοίρας ποιεῖσθε δηλώνει μηδενική εκτίμηση, ενώ η EN απόδοση «fools» εξειδικεύει.",
+          "en": "Both texts retain the distinction between suffering and agency, the city's reputation for sheltering strangers and the obligation to protect a suppliant. English 'fools' interprets the admonition not to hold the gods in no account.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "296",
+          "label": "Στίχοι από 296",
+          "source_grc_sha256": "73008ae8b26caf894257ac44231c87f670d11df070dcac1dff7c5c1e138433ff",
+          "el": "Η προσδοκία άφιξης του Θησέα προηγείται της αναγνώρισης της Ισμήνης μέσω όψης και φωνής. Το Αἰτναῖον πουλάρι και η θεσσαλική κυνῆ διατηρούνται. Το ὅμαιμον σπέρμα δηλώνει συγγένεια· η αγγλική αναφορά σε «children, sisters» αναπτύσσει την ιδιαίτερη οικογενειακή σχέση.",
+          "en": "The ruler's anticipated arrival, visual recognition and subsequent recognition by voice correspond. The horse and Thessalian headgear survive. English expands the kinship phrase and the exchange about the three sufferers.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "337",
+          "label": "Στίχοι από 337",
+          "source_grc_sha256": "a68210146a5b05dd80dc14df03f14a88ef16ce0bf8c94409a9a224d950a0440d",
+          "el": "Η αιγυπτιακή αναλογία αντιστρέφει τους αναμενόμενους κοινωνικούς ρόλους των γιων και των θυγατέρων. Το τροφὴν ἔχοι αφορά την τροφή του πατέρα, που το EN γενικεύει ως φροντίδα. Η Ισμήνη διακρίνει την αρχική συμφωνία για τον Κρέοντα από την έριδα των αδελφών.",
+          "en": "Both versions preserve the Egyptian analogy, the daughters' sacrifices and Ismene's account of the throne dispute. English generalizes the father's food as care; the concluding Argos alternative remains difficult and should not be silently harmonized.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "385",
+          "label": "Στίχοι από 385",
+          "source_grc_sha256": "2f2834232b42c03b0da9de3fd9fc0dd9c38fcf256ce4df82176631214d2b7570",
+          "el": "Η αξία του Οιδίποδα ζωντανού και νεκρού συνδέεται με τη σωτηρία της Θήβας. Η εγκατάσταση εκτός συνόρων αποσκοπεί στον έλεγχο χωρίς αποδοχή του συγγενικού αίματος. Το ἐν σοὶ κράτη αντιπαραβάλλεται με την προηγούμενη εγκατάλειψη.",
+          "en": "The prophecy, exclusion from Theban soil, power of the tomb and the sons' knowledge align. English 'your tomb contains a curse' makes the threat more explicit than the Greek description of its burden.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "421",
+          "label": "Στίχοι από 421",
+          "source_grc_sha256": "b65de2600ce8dd59b20fccb72dcc41f7f6c9c5bb7e0d425d56ad51d13c6e7e87",
+          "el": "Ο Οιδίποδας διακρίνει την αρχική επιθυμία τιμωρίας από τη μεταγενέστερη βίαιη εξορία. Το πέπων αφορά την ωρίμανση/καταλάγιασμα του πόνου. Η αντίθεση ανάμεσα στη φροντίδα των θυγατέρων και την επιλογή της εξουσίας από τους γιους τεκμηριώνει την άρνηση συμμαχίας.",
+          "en": "Both texts preserve the chronology of his changing wishes, the sons' refusal to intervene and the daughters' practical support. The promise of protection for Athens and harm for enemies is grounded in his interpretation of oracles.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "461",
+          "label": "Στίχοι από 461",
+          "source_grc_sha256": "53e66916e6a000b385dc7733fa3fdd7b2a211f655ffddf42a6c55bd7c97db408",
+          "el": "Το καθαρμός, οι ιερές χοές και η ευμενής αποδοχή του ικέτη αποτελούν ενιαία λατρευτική ακολουθία. Στο τὸν τελευταῖον δʼ ὅλον η ελληνική απόδοση διατηρεί το σύνολο του τελευταίου περιεχομένου, που δεν δηλώνεται ρητά στο EN. Η Ισμήνη αναλαμβάνει την τελετή λόγω της αδυναμίας του πατέρα.",
+          "en": "Both texts preserve the purification ritual, water-and-honey offering, olive branches and prayer for acceptance. English does not explicitly render ὅλον, the entirety of the last vessel. Ismene's substitution and the editorial exit direction remain distinct.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "510",
+          "label": "Στίχοι από 510",
+          "source_grc_sha256": "8e75eb45239e05af32aed2abcf8a9b32a10fd7a03db035c9d229fb9882f06608",
+          "el": "Η ανάκληση του παλαιού κακού παρουσιάζεται ως επώδυνη. Το ὀρθὸν ἄκουσμα αφορά ακριβή μαρτυρία έναντι της διαδεδομένης φήμης. Η φιλοξενία χρησιμοποιείται ως επιχείρημα αποφυγής και κατόπιν ως βάση αμοιβαιότητας.",
+          "en": "The Chorus' demand for a firsthand account, Oedipus' reluctance and the appeal to reciprocal hospitality correspond. The interruptions and cries are preserved.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "521",
+          "label": "Στίχοι από 521",
+          "source_grc_sha256": "8273197a83e3e848eb24ec2e30579a798fe929067364edad5b247eb1ecb595b2",
+          "el": "Το ἀέκων και αὐθαίρετον οὐδέν διακρίνουν την ακούσια πράξη από την εκλογή. Το κοινᾶς ματρός δηλώνει την κοινή μητέρα του Οιδίποδα και των θυγατέρων του· οι διακοπές του χορού διατηρούνται.",
+          "en": "Both texts retain the claim of involuntary action, the city's role in the marriage and the shared maternal relationship. English 'two curses' conveys the force of δύο ἄτα.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "535",
+          "label": "Στίχοι από 535",
+          "source_grc_sha256": "bc1d169b3131d45a999175ddeffa7b81e609f31d8ce8a97e289ca7031822e9a7",
+          "el": "Η κάρτα 534 αντιστοιχεί στο 535 μέχρι την αναφορά στο δώρο της πόλης. Η αντίθεση ἔπαθες–ἔρεξας και η απάντηση οὐκ ἔρεξα διατηρούνται. Το ἐδεξάμην είναι ενεργητικό ως προς την αποδοχή, ενώ Jebb επιλέγει παθητική έκφραση.",
+          "en": "Matching speaker turns and final civic gift establish the alignment. Jebb's passive 'A gift was given' is an interpretive rendering of ἐδεξάμην, not an omitted speech.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "542",
+          "label": "Στίχοι από 542",
+          "source_grc_sha256": "30ab0efb55573d9d9284c2ab04d594d9d19d7fa3f484f84e7ea0e2fd6aa3326a",
+          "el": "Το ἔκανον αποτελεί ρητή παραδοχή, ακολουθούμενη από επίκληση δικαίου. Το οὓς ἐφόνευσʼ ἔμʼ ἀπώλεσαν δηλώνει ότι οι φονευθέντες θα τον αφάνιζαν, όπως αποδίδεται στα νέα ελληνικά. Η αγγλική κάρτα παραλείπει τη σαφή αυτή αιτιολόγηση και τη μετατρέπει σε δήλωση δικής του καταστροφής.",
+          "en": "The admission and appeal to legal innocence align, but the English 'I killed in ignorance and perished utterly' does not preserve the counterfactual self-defense clause. Flag the substantive discrepancy and preserve historical English pending source-critical restoration.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "549",
+          "label": "Στίχοι από 549",
+          "source_grc_sha256": "7856733354a87233fde08f55f92c0faf69947e68c71a0e730492f6bc0d305602",
+          "el": "Ο Θησέας συνδέει την προσωπική εμπειρία ξενιτείας με την προστασία του ικέτη. Το μερίδιο της αυριανής ημέρας εκφράζει την κοινή ανθρώπινη επισφάλεια. Το δώρο του σώματος αποτιμάται έναντι της εξωτερικής μορφής.",
+          "en": "Both texts retain Theseus' prior exile, his solidarity with the stranger and the equal uncertainty of tomorrow. English construes the current recognition through sight while modern Greek retains the hearing on the road.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "579",
+          "label": "Στίχοι από 579",
+          "source_grc_sha256": "b8647fe104c42df465fd580eeb7aedce178b2f4b5f9b3cb712908331763ba97d",
+          "el": "Η υπόσχεση του ταφέως συνδέει το ύστατο αίτημα με την ασφάλεια της ενδιάμεσης ζωής. Το κείνοι κομίζειν ... χρῄζουσί με δηλώνει την επιθυμία των γιων για μεταφορά· το EN προσθέτει εξαναγκασμό του Θησέα. Η απαγόρευση επιστροφής ως πατροκτόνου διακρίνεται από την αναγκαστική προσέγγιση.",
+          "en": "The burial request, sons' prior refusal, prohibition on return and oracle-driven threat correspond. English 'They will compel you' goes beyond the Greek statement that they wish to take Oedipus back; retain the historical text with the distinction.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "607",
+          "label": "Στίχοι από 607",
+          "source_grc_sha256": "7e07f984714d2f2a30115a14f9330121594925bee1d954a661c24097b21fc616",
+          "el": "Ο παγκρατὴς χρόνος φθείρει την ισχύ και μεταβάλλει την πίστη ανάμεσα σε ανθρώπους και πόλεις. Το ψυχρός–θερμόν συνδέει τον μελλοντικό τάφο με την προφητική προστασία. Ο Θησέας προσφέρει ἐμπολιν κατοικία και δικαίωμα επιλογής, όχι μόνο προσωρινή φιλοξενία.",
+          "en": "Both versions preserve the universal change of alliances, the cold/warm contrast and Theseus' commitment to settle the suppliant as a citizen. The spear-friendship and reciprocal hearth relationship are retained.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "642",
+          "label": "Στίχοι από 642",
+          "source_grc_sha256": "155a93e8d1784f9d85431796398fee98a2b0fddced61c37a25fb1201e4fff3f0",
+          "el": "Η δέσμευση του Θησέα στηρίζεται στον λόγο του και όχι σε όρκο. Το μακρὸν πέλαγος οὐδὲ πλώσιμον είναι μεταφορά της αδυναμίας αρπαγής· η προστασία από το όνομά του ισχύει και κατά την απουσία του.",
+          "en": "The rapid exchanges preserve the rejection of a compulsory oath and the ruler's guarantee. The difficult voyage is a metaphor for resistance to the threatened removal, not a geographical instruction.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "668",
+          "label": "Στίχοι από 668",
+          "source_grc_sha256": "e69c5adc4cab92e437f7b5647efd1673595444e66b505f2733de7004ed1ef793",
+          "el": "Το εὔιππος και ἀργής προσδιορίζουν την ιδιαίτερη ταυτότητα του Κολωνού. Ο οἰνωπὸς κισσός, το άβατο της φυλλάδας, η απουσία ήλιου και ανέμου και οι τροφοί του Διονύσου διατηρούνται.",
+          "en": "Both texts preserve the landscape's horse-rich identity, the nightingale, wine-dark ivy, sheltered foliage and Dionysus with his nurses. English explicitly identifies the nurses as nymphs.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "681",
+          "label": "Στίχοι από 681",
+          "source_grc_sha256": "08e2dffa195c9e4f07b249ed60b4bb90f8626bf8208c0bd7d78e709c39d92c6c",
+          "el": "Η ενότητα τελειώνει στο οὐδʼ ἁ, πριν από την Αφροδίτη. Η μεταφορά του ονόματος της θεάς στο 693 αποκαθιστά το τοπικό όριο χωρίς αφαίρεση ιστορικού μεταφραστικού κειμένου. Τα άνθη, οι δύο μεγάλες θεές και ο Κηφισός διατηρούνται.",
+          "en": "The English now ends at the same suspended conjunction as the Greek. Narcissus, crocus, springs and Muses align; the displaced Aphrodite phrase is retained in the next section.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "693",
+          "label": "Στίχοι από 693",
+          "source_grc_sha256": "b3c64bf0d7e950a1b7bfc1c8981f4dcc8c1f63a5f741e0baa16bf67a4a3a430c",
+          "el": "Η αρχική φράση χρυσάνιος Ἀφροδίτα ολοκληρώνει το προηγούμενο χορικό σκέλος· η συνέχεια για την ελιά έως τη γλαυκῶπι Ἀθηνά αντιστοιχεί στην κάρτα 694. Το Μορίου Διός διατηρείται ως λατρευτικό επίθετο.",
+          "en": "The carried phrase belongs here under local segmentation. Olive, protection from destruction, Zeus Morios and Athena match; retain the historical wording.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "707",
+          "label": "Στίχοι από 707",
+          "source_grc_sha256": "48917af342928e17bda0d0031a0d032d9cd9bc74d482681e435d926c93acc333",
+          "el": "Η τριπλή αναφορά εὔιππον–εὔπωλον–εὐθάλασσον συνδέει ιππική και ναυτική υπεροχή. Το ἀκεστῆρα χαλινόν αποδίδει τη θεραπευτική/δαμαστική μεταφορά και το κουπί ακολουθεί τις Νηρηίδες· η αγγλική απόδοση μετατοπίζει την εικόνα των χεριών στην ακτή.",
+          "en": "The three civic excellences and Poseidon's gift of the horse-bit are preserved. English 'cures the rage' retains the therapeutic metaphor; 'flying past the land' differs from the Greek image of oars worked by hands.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "720",
+          "label": "Στίχοι από 720",
+          "source_grc_sha256": "408f1b587c8f2d0b30706600dfa572f2a144cd1167d57b6f84f255151f5b30c2",
+          "el": "Η Αντιγόνη απαιτεί να επαληθευτούν έμπρακτα οι έπαινοι του τόπου. Ο Κρέων επικαλείται συγγένεια, κοινή εντολή και τη δυστυχία της κόρης, ενώ δηλώνει ότι δεν επιδιώκει βία· πρόκειται για δικό του ισχυρισμό, όχι αφηγηματική εγγύηση. Το σθένος της χώρας αντιπαραβάλλεται με τα γηρατειά του χορού.",
+          "en": "Both versions retain the transition from praise to action, the Chorus' assurance and Creon's persuasive claims. His stated rejection of force remains his own claim; English marks his entrance as an editorial stage direction.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "761",
+          "label": "Στίχοι από 761",
+          "source_grc_sha256": "87cd6b8ff5c51095ea6bba39e326d505905b0cbf78880f08b2fe6b4017f22687",
+          "el": "Η χρονική αντίθεση ανάμεσα στην επιθυμία φυγής και στη μεταγενέστερη εκδίωξη επαναλαμβάνεται ως κατηγορία κατά του Κρέοντα. Το σκληρὰ μαλθακῶς λέγων και το λόγῳ–ἔργοισιν οργανώνουν την αντίθεση προσποίησης και πράξης. Το ἀλάστωρ έχει χθόνια, εκδικητική σημασία.",
+          "en": "Both versions retain the chronology, the gift offered too late, and the contrast between soft words and hostile deeds. English 'self-made evils' adds a suggestion of agency to οἰκείοις κακοῖς; the vengeful spirit and sons' burial allotment correspond.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "800",
+          "label": "Στίχοι από 800",
+          "source_grc_sha256": "39518bab3aefceaff89ea00aa695682ffe83d043fd496cb75fe398c3742693b2",
+          "el": "Η διάκριση πολλὰ–καίρια και η ειρωνεία του Οιδίποδα προηγούνται της αποκάλυψης της αρπαγής της Ισμήνης και της βίαιης απομάκρυνσης της Αντιγόνης. Η επίκληση δικαίου από τον Κρέοντα αντιπαρατίθεται στην κρίση του χορού. Οι σκηνικές οδηγίες της EN ανήκουν στην έκδοση.",
+          "en": "The shift from rhetorical argument to coercion, the two daughters' distinct situations and the competing claims of justice correspond. The historical stage directions identify physical action but are editorial additions.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "848",
+          "label": "Στίχοι από 848",
+          "source_grc_sha256": "02b1f773374474d98e90c258285040b1b74be394a77d38150170fa9a2bfd777f",
+          "el": "Η μεταφορά των δύο στηριγμάτων δηλώνει την εξάρτηση του τυφλού από τις θυγατέρες. Η κατάρα προς τον παντεπόπτη Ήλιο αντιπαραβάλλει την απώλεια όρασης με τη θεϊκή θέαση. Η άφιξη του Θησέα διακόπτει τη σύγκρουση και αναγνωρίζεται από τη φωνή του.",
+          "en": "The loss of the daughters as supports and as substitute eyesight, the appeal to the all-seeing Sun and the arrival of Theseus align. English uses a singular substitute for eyesight where modern Greek stresses the daughters collectively; the entry direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "897",
+          "label": "Στίχοι από 897",
+          "source_grc_sha256": "b010da9e1e443be3c60f083ae3a0468fea545bc11e2fcadead7969933978377e",
+          "el": "Ο Θησέας διακρίνει την προσωπική οργή από την εφαρμογή του νόμου. Το ἱκτήρια προσδίδει θρησκευτική διάσταση στην προσβολή και ο μέτοικος χρησιμοποιείται ως απειλή αναγκαστικής παραμονής. Ο χορός αντιπαραβάλλει την καταγωγή του Κρέοντα με τις πράξεις του.",
+          "en": "Both versions preserve Theseus' insistence on lawful authority, the inviolability of suppliants and the distinction between anger and justice. English 'unwilling immigrant' captures the threatened residence but not the full civic resonance of μέτοικος.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "939",
+          "label": "Στίχοι από 939",
+          "source_grc_sha256": "872e364c63551bbafd4ef7be0541c31b90349c27403db732b91b0b743ae69ba2",
+          "el": "Ο Κρέων επικαλείται τον Άρειο Πάγο ως επιχείρημα για τον αποκλεισμό του Οιδίποδα· η άποψη αυτή ανήκει στον ίδιο και δεν αποδεικνύει πραγματική δικαστική απόφαση. Η αντίθεση γήρατος και θυμού συνδέεται με την υπεράσπιση της ανταπόδοσης.",
+          "en": "Both texts preserve Creon's defense through kinship, pollution and his invocation of the Areopagus. His description of the court's policy is a character's claim. The maxim that anger does not age before death is intact.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "960",
+          "label": "Στίχοι από 960",
+          "source_grc_sha256": "372ca6d42336142047d049ade4c60babd41ca39885c8d0f372745b8642a3a1d1",
+          "el": "Ο Οιδίποδας αντιπαραθέτει την προγεννητική ισχύ του χρησμού με την ανυπαρξία προσωπικής ευθύνης για αυτόν. Τα οὐκ εἰδότα οὐκ εἰδυῖα δηλώνουν αμοιβαία άγνοια. Η υποθετική αυτοάμυνα, η διάκριση ἑκών–ἄκων και η τελική ικεσία διατηρούνται. Το ὁμαίμου δηλώνει συγγένεια, την οποία η EN εξειδικεύει ως αδελφή.",
+          "en": "Both translations preserve the argument from the oracle before birth, mutual ignorance, the hypothetical self-defense argument and the contrast between voluntary insult and involuntary acts. English clarifies the kinship as sister and treats the attempted seizure as a plan; the two daughters' abduction remains explicit.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1014",
+          "label": "Στίχοι από 1014",
+          "source_grc_sha256": "8b9f31b1526e422349a58f17918c9d127710f47c2326853cf7ff4f0b082d1e14",
+          "el": "Ο Θησέας αντιπαραβάλλει τους δράστες και τους παθόντες και μεταστρέφει τη μεταφορά θήρευσης στον Κρέοντα. Το ἔχων ἔχει ... εἷλε θηρῶνθʼ διατηρείται ως αντιστροφή της τύχης. Η υπόσχεση αποκατάστασης των τέκνων τελεί υπό τη ρητή επιφύλαξη του θανάτου του Θησέα.",
+          "en": "Both texts preserve the reversal of captor and captive, the maxim on unjust gains, the suspicion of accomplices and Theseus' conditional promise. The final exit direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1044",
+          "label": "Στίχοι από 1044",
+          "source_grc_sha256": "004bd7d80ad2050973b6c9a08778774f9f6fe109b8135d8838b7875847ec3e01",
+          "el": "Η χορική ευχή αφορά πιθανή και όχι διαπιστωμένη σύγκρουση. Το πρὸς Πυθίαις παραπέμπει στον Πύθιο Απόλλωνα, ενώ οι λαμπάδες, οι τελετές και το χρυσό κλειδί των Ευμολπιδών συνδέονται με τα μυστήρια. Η EN μεταφέρει το κλειδί ως σφραγίδα σιωπής και διαφοροποιεί τη σύνταξη του ἐπὶ γλώσσᾳ.",
+          "en": "The Chorus imagines alternative locations and the encounter with the sisters; it does not report a witnessed battle. English 'golden seal of silence' explicates the ritual metaphor but differs from the literal golden key resting on the ministers' tongues.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1059",
+          "label": "Στίχοι από 1059",
+          "source_grc_sha256": "91b86e5d5eb32534a9ee70dd657b5789d5e2c761ce16d743357b08647fca3a9f",
+          "el": "Το ἤ που δηλώνει εναλλακτική υπόθεση. Η αναφορά στην Οιάτιδα και το δυτικό βράχο παραμένει τοπογραφικά αβέβαιη. Διατηρούνται οι ιππικές εικόνες και η κοινή λατρευτική επίκληση της ἱππίας Αθηνάς και του γαιάοχου Ποσειδώνα.",
+          "en": "Both texts preserve the conjectural setting, the horse imagery and the two patron deities. English condenses the detailed bridle imagery; its singular 'he' interprets the unspecified subject of ἁλώσεται.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1074",
+          "label": "Στίχοι από 1074",
+          "source_grc_sha256": "13e8d37ef4aaaf9fa56e112e9fb2655d821cfb2dc7c7651b90be211da06ef5c0",
+          "el": "Το ἔρδουσʼ ἢ μέλλουσιν διακρίνει παρόν από επικείμενο συμβάν. Η επανάληψη δεινά και τελεῖ εντείνει την αγωνία και την προσδοκία. Η ευχή μεταμόρφωσης σε περιστέρι δηλώνει την επιθυμία αυτοψίας, όχι γνώση της έκβασης.",
+          "en": "Both versions retain the uncertainty about timing, the suffering caused by kin, the expectation of Zeus' intervention and the dove image. English compresses the repeated τελεῖ and emphasizes noble contests rather than a definite successful outcome.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1085",
+          "label": "Στίχοι από 1085",
+          "source_grc_sha256": "f135d2a0873aa02cf0e817730144e51388a02cf9a5a6957794571e751646a227",
+          "el": "Η επίκληση του παντόπτη Δία και της Παλλάδας συμπληρώνεται από το δίδυμο Απόλλων–Άρτεμις. Το εὔαγρον λόχον είναι μεταφορά επιτυχούς θήρας. Η καταληκτική οπτική επιβεβαίωση των θυγατέρων μετατρέπει την προσδοκία σε διαπιστωμένο γεγονός.",
+          "en": "The invocations of Zeus, Athena and the divine siblings correspond. The hunt metaphor is retained in English as a successful capture. The final visual recognition of the daughters is distinguished from the earlier choral predictions.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1098",
+          "label": "Στίχοι από 1098",
+          "source_grc_sha256": "825ce3b10b69cd49bd8bc6d987c638da109b7f8385bd873d5e3a7934bdc8afa2",
+          "el": "Το 1098 και η κάρτα 1099 αρχίζουν με την αναγνώριση της επιστροφής των θυγατέρων. Ο έπαινος του Θησέα, η ευσέβεια και η άρνηση σωματικής επαφής λόγω του μιάσματος αποτελούν τα ίδια διαδοχικά νοήματα.",
+          "en": "Opening question and final request for righteous care match. Jebb's kiss of the cheek and modern Greek kiss of the head are distinct renderings; no omitted dialogue identified.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1139",
+          "label": "Στίχοι από 1139",
+          "source_grc_sha256": "ec9f0629c8a39f5cf2cf07a52557f142be3fa78dffa94172cca52cabff9eefd2",
+          "el": "Ο Θησέας αντιπαραθέτει τα έργα στα λόγια και προσκομίζει ως απόδειξη την ασφαλή επιστροφή των κοριτσιών. Η αναγνώριση του Πολυνείκη γίνεται έμμεσα, μέσω συγγένειας και Άργους. Η ικεσία στον Ποσειδώνα θεμελιώνει θρησκευτικό καθήκον ακρόασης, όχι υποχρέωση αποδοχής του αιτήματος.",
+          "en": "Both texts preserve Theseus' action-over-words ethic, the returned daughters, and the gradual recognition of the suppliant. Theseus distinguishes hearing the son from granting his request. The historical English has the minor typographical error 'come form'.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1181",
+          "label": "Στίχοι από 1181",
+          "source_grc_sha256": "a6e45de5c0e3c861409252efa2c03022ca211b36d7a39081459e5450ddc792fe",
+          "el": "Η Αντιγόνη επικαλείται τη συγγένεια, το παράδειγμα των παλαιών παθημάτων και την ανταπόδοση της ευεργεσίας. Το φίλων ἐπῳδαῖς είναι μεταφορά παρηγορητικού ξορκιού. Η παραχώρηση του Οιδίποδα δεν αναιρεί την αυτοδιάθεσή του· το ψυχῆς αποδίδεται άλλοτε ως ζωή, άλλοτε ως ψυχή.",
+          "en": "Both versions preserve Antigone's distinction between hearing and yielding, the healing spells of friends and the appeal to reciprocity. Oedipus consents conditionally while retaining autonomy. English 'master over my soul' preserves the lexical image of ψυχή.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1211",
+          "label": "Στίχοι από 1211",
+          "source_grc_sha256": "e6301432ee3420a6b4d5729eea3238d6f54bea33904a870da1bcde9b849f03b1",
+          "el": "Το μέτριον αντιτίθεται στην υπερβολική παράταση του βίου. Ο θάνατος προσωποποιείται ως ἐπίκουρος ἰσοτέλεστος, ενώ το τριπλό ἀνυμέναιος–ἄλυρος–ἄχορος υποδηλώνει απουσία εορταστικής τελετής. Πρόκειται για χορική γνώμη.",
+          "en": "The choral meditation contrasts a moderate lifespan with prolonged suffering, and names death as the equalizing helper. Both retain the triple absence of wedding song, lyre and dance.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1225",
+          "label": "Στίχοι από 1225",
+          "source_grc_sha256": "f5368fe56685c3579e50cf673a1709571af52e760a11b0420a4ab5a7916f7a59",
+          "el": "Το μὴ φῦναι και η δεύτερη επιλογή επιστροφής διατυπώνονται ως χορικός γνωμικός στοχασμός. Οι κούφαι ἀφροσύναι σημαίνουν επιπόλαιη ανοησία, όχι απλώς διασκέδαση, όπως εξειδικεύει το EN. Διατηρείται η κλιμάκωση από νεότητα προς γήρας.",
+          "en": "Both texts retain the comparative maxim, catalogue of human afflictions and the accumulation of miseries in old age. English 'easy merry-making' softens the critical sense of youthful folly; the passage is a tragic choral utterance.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1239",
+          "label": "Στίχοι από 1239",
+          "source_grc_sha256": "ab8c2e8bba0d493ede6e55bd0e5472be01964841849bab064a8ccb543a72da94",
+          "el": "Η θαλασσινή παρομοίωση παρουσιάζει τον Οιδίποδα ως ακτή βαλλόμενη από κάθε κατεύθυνση. Το Ῥιπαῖον τοπωνύμιο παραμένει ρητό στην ελληνική απόδοση, ενώ στο EN γενικεύεται σε βόρεια βουνά. Το κυματοαγεῖς διατηρεί τη συνοχή της μεταφοράς.",
+          "en": "Both translations preserve the north-facing shore and successive waves of misfortune from four directions. The Greek Rhipaean mountains are explicitly named in modern Greek but generalized as northern hills in English.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1249",
+          "label": "Στίχοι από 1249",
+          "source_grc_sha256": "3381e9058f80d24d784424e74c49412657ffcb6214dfb9274487c9018d9ef481",
+          "el": "Ο Πολυνείκης αναγνωρίζει όψιμα την εγκατάλειψη του πατέρα και προσωποποιεί την Αἰδώ ως συγκάθεδρο του Δία. Το γέρων γέροντι πίνος αποτελεί εικόνα παλαιού ρύπου στον γέροντα. Η φράση προσφορὰ δʼ οὐκ ἔστʼ ἔτι έχει ερμηνευτική δυσκολία· οι αποδόσεις διαφέρουν στην απόδοση της προσθήκης νέων σφαλμάτων.",
+          "en": "Both texts preserve Polyneices' belated remorse, appeal to personified Shame and the father's silence. The claim that past faults can be healed is retained; the final clause on προσφορά receives a different interpretation in each translation. The entrance direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1284",
+          "label": "Στίχοι από 1284",
+          "source_grc_sha256": "6468cae71bab5f6e4e4e9a9fdfa6495b37e3891c1e6bf1193a8f525b811fa9fc",
+          "el": "Η πρωτοτοκία προβάλλεται ως αξίωση του Πολυνείκη, όχι αμερόληπτη κρίση περί διαδοχής. Ο Ετέοκλος του Άργους διακρίνεται από τον αδελφό Ετεοκλή. Οι έξι ονομασμένοι σύμμαχοι και ο Πολυνείκης συμπληρώνουν τους επτά· το ἐρινύς τὴν σήν εξειδικεύει την πατρική κατάρα. Η επίκληση κοινής μοίρας αποβλέπει στη συμμαχία.",
+          "en": "Both versions retain the claim of seniority, the Argive alliance, all seven leaders, and the appeal to the oracle. English generalizes the father's Erinys as the curse on his house. The speaker's promise to restore Oedipus is conditional and self-interested.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1346",
+          "label": "Στίχοι από 1346",
+          "source_grc_sha256": "fe6c148d7ccd2fd0dc49d886be527667300ff2f855ced6ca6125fdcfb2bda598",
+          "el": "Η άρνηση του Οιδίποδα στηρίζεται στην παλαιότερη εκδίωξή του από τον Πολυνείκη, σε αντίθεση με τη φροντίδα των θυγατέρων. Το ἄπολιν αφορά απώλεια πολιτειακής εστίας. Η επίκληση Δίκης, Ταρτάρου και Άρη πλαισιώνει την κατάρα των αδελφών. Το φονεύς είναι κατηγορία του πατέρα, όχι κυριολεκτική αφήγηση τετελεσμένου φόνου.",
+          "en": "Both texts preserve the account of the sons' abandonment, the contrast with the daughters, and the curse of mutual destruction. English 'voice of prophecy' explicates ὀμφή. The final distribution of honors is bitterly ironic.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1397",
+          "label": "Στίχοι από 1397",
+          "source_grc_sha256": "ac1a36fd9153796a9e596ae3e717b10734c5889c0fd0f681a9e5eab7ba0ff8d3",
+          "el": "Το αίτημα ταφής του Πολυνείκη εξαρτάται από την εκπλήρωση των πατρικών καταρών. Η Αντιγόνη ζητεί αποχώρηση ώστε να σωθούν ο ίδιος και η πόλη· ο Πολυνείκης αντιπαραθέτει την τιμή του πρωτοτόκου. Το καταληκτικό ρητό για τα καθήκοντα του στρατηγού αποτελεί δική του δικαιολόγηση της αποσιώπησης.",
+          "en": "Both versions preserve the conditional burial request, Antigone's plea to abandon the campaign and Polyneices' concern for honor. His claim about reporting favorable news belongs to his own reasoning, not the narrator.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1431",
+          "label": "Στίχοι από 1431",
+          "source_grc_sha256": "2b84ea22df443c4c6da7aadcf219aab507cb2d79747b0afeab55a2e5bee68998",
+          "el": "Η αποχώρηση συνδέεται με την πατρική κατάρα και τις Ερινύες. Το προὖπτον Ἅιδην δηλώνει προδιαγεγραμμένη ή ορατή καταστροφή. Ο Πολυνείκης αναγνωρίζει την αβεβαιότητα της θείας βούλησης, ενώ εύχεται να μη βρουν οι αδελφές του αντίστοιχα βάσανα.",
+          "en": "Both texts retain the farewell, the sisters' burial obligation, Antigone's objection and the conditional appeal to fate. The exit direction in English belongs to the edition.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1447",
+          "label": "Στίχοι από 1447",
+          "source_grc_sha256": "f27ffd199f4cbdbd09e58c03404e3c2efcbddef9052c113d6842bc2fc4148c5e",
+          "el": "Το 1447 αντιστοιχεί στο 1448: χορική προειδοποίηση, βροντή, κλήση του Θησέα και προαναγγελία του Άδη. Το τρέχων μὲν ἕτερα δεν αποδίδεται ευκρινώς στο Jebb, που επαναλαμβάνει raises up· καταγράφεται ως ερμηνευτική απόκλιση.",
+          "en": "The scene is aligned from the opening choral warning to Oedipus' urgent summons. The temporal contrast in τρέχων μὲν ἕτερα versus αὔξων is less distinct in Jebb; preserve the historical text and note the issue.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1462",
+          "label": "Στίχοι από 1462",
+          "source_grc_sha256": "c030c5db17ec36e91b97fd6ae52487ca8040c5b239113090eec31cadfaa0047f",
+          "el": "Η κάρτα 1463 αντιστοιχεί στο 1462 έως την επαναλαμβανόμενη παράκληση να έρθει ο άρχοντας. Η βροντή αποτελεί σημείο του Δία και η θέσφατος τελευτή είναι το προφητευμένο τέλος.",
+          "en": "Thunder, fear, prophetic end and summons match. The source stage direction is supplementary and is marked as such.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1477",
+          "label": "Στίχοι από 1477",
+          "source_grc_sha256": "68f8f948bb3293701158c813b6e59f4e708c22ec6da2303fd9593a1d3650d1f9",
+          "el": "Ο επανερχόμενος ὄτοβος συνδέεται με τα προηγούμενα θεϊκά σημεία. Ο χορός φοβάται μήπως η φιλοξενία δεν αποδώσει όφελος, ενώ ο Οιδίποδας θέλει να εκπληρώσει την αμοιβαία χάρη πριν χάσει ζωή ή διαύγεια. Το ἄλαστος αποδίδεται ως καταραμένος ή αξιοθρήνητος.",
+          "en": "The repeated din, the Chorus' anxious prayer and Oedipus' urgent desire to fulfill the promised favor correspond. The identification of thunder in the English stage direction is an editorial cue.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1491",
+          "label": "Στίχοι από 1491",
+          "source_grc_sha256": "c0c09d551b7ed92e35daa3799e7205e8fc99f09040c8022376164e1184570c04",
+          "el": "Η πρόσκληση προς τον Θησέα επαναλαμβάνεται και τον συνδέει με τη θυσία του Ποσειδώνα. Το ἄκρα ... γύαλα δηλώνει βραχώδη τοποθεσία, που το EN γενικεύει ως glade. Η δίκαια χάρις αναφέρεται στην ανταπόδοση της φιλοξενίας.",
+          "en": "Both translations retain the summons during the sacrifice and the reciprocal favor owed to Theseus, his city and friends. The English geographical description is less specific than the Greek rocky hollows.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1500",
+          "label": "Στίχοι από 1500",
+          "source_grc_sha256": "dfb70456e10dcebd40b7c57e3696aab5a983b067ebecc3b9e3c4bc9b9c0610a9",
+          "el": "Τα σημεία βροντής και αστραπής εκπληρώνουν την προφητεία. Η φύλαξη της γνώσης του τόπου και η μεταβίβασή της στον προφερτάτῳ μόνῳ είναι κρίσιμες· το EN 'eldest son' εξειδικεύει περισσότερο από το αρχαίο, που σημαίνει τον εξέχοντα. Ο τυφλός γίνεται οδηγός των θυγατέρων του· η επίκληση του Ἑρμῆ και της νερτέρας θεᾶς διατηρείται.",
+          "en": "Both texts retain the signs, secrecy, succession of the sacred knowledge and reversal of the guide relationship. English 'eldest son' narrows προφερτάτῳ to birth order; modern Greek retains distinction by excellence. The added movement and exit directions are editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1556",
+          "label": "Στίχοι από 1556",
+          "source_grc_sha256": "45e0fc5db666119519af0063db3ffd4ea8469130b7a2f28bdeeb6a94f92f0ad9",
+          "el": "Η χορική δέηση απευθύνεται στην αθέατη θεά και στον Αϊδωνέα, του οποίου το όνομα επαναλαμβάνεται. Ο ἄπονος μόρος αντιπαρατίθεται στα μάταια προηγούμενα πήματα. Η αναφορά σε δίκαιη θεότητα διατηρεί την προσδοκία αποκατάστασης.",
+          "en": "Both versions preserve the invocation of the unseen goddess and Aidoneus, the prayer for a painless passage and the hope of divine redress. English 'without cause' interprets μάταν more causally than the modern Greek.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1568",
+          "label": "Στίχοι από 1568",
+          "source_grc_sha256": "a6fa0ba5589930e991c6ca816377c23f087b53e89dd9d7bd10c9c570427bb033",
+          "el": "Ο αδάμαστος φύλακας του Άδη διακρίνεται από τον αποδέκτη της τελευταίας επίκλησης, παιδί Γης και Ταρτάρου. Το αἰένυπνος παραπέμπει στον αιώνιο ύπνο. Η EN κατονομάζει τον Θάνατο ως αποδέκτη, ενώ η ελληνική διατηρεί την έμμεση προσφώνηση.",
+          "en": "Both versions preserve the underworld deities, the guardian's roar and the prayer for an unobstructed passage. English explicitly names Death where Greek uses the genealogical and eternal-sleep epithets.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1579",
+          "label": "Στίχοι από 1579",
+          "source_grc_sha256": "dc09c9191a731c7743b3dd3b27f47a274da0b81508a069e2ec40786c7fa5dbd8",
+          "el": "Ο αγγελιαφόρος επιβεβαιώνει τον θάνατο αλλά τονίζει την αδυναμία σύντομης εξιστόρησης. Το Θορικίου πέτρου διατηρείται ως Θορικός βράχος στην EL, ενώ η EN δίνει Leaping stone. Οι τελετουργικές προετοιμασίες και η στοργή του πατέρα προς τις κόρες οργανώνουν τον αποχαιρετισμό.",
+          "en": "The messenger's account preserves Oedipus' guidance, the covenant of Theseus and Peirithous, ritual preparations and final declaration of love. English 'Leaping stone' interprets the name Θορικίου; modern Greek keeps the toponymic form.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1620",
+          "label": "Στίχοι από 1620",
+          "source_grc_sha256": "7ef9e9b67af22e11886873123f8625d665b5bff94c9d7e6eeeef46dfa7b7baf0",
+          "el": "Η αιφνίδια θεϊκή φωνή διακόπτει τη σιωπή. Ο όρκος προστασίας αφορά τις θυγατέρες και μόνο ο Θησέας επιτρέπεται να παραμείνει. Ο αγγελιαφόρος αποκλείει κεραυνό και θαλάσσια θύελλα, αλλά παραθέτει ως εναλλακτικές τη θεϊκή συνοδεία και το άνοιγμα της γης, χωρίς να επιβεβαιώνει τον τρόπο θανάτου.",
+          "en": "Both versions preserve the pledge, the exclusion of witnesses other than Theseus, the king's gesture and the explicitly unknowable manner of Oedipus' departure. The two divine possibilities are conjectures, not settled facts.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1670",
+          "label": "Στίχοι από 1670",
+          "source_grc_sha256": "dc76565b9c77531a569b525bb62a4427daf5f01066a1b6dea9db9b9a66a6d4f2",
+          "el": "Ο θρήνος των αδελφών συνδέει την κοινή πατρική καταγωγή με τη μελλοντική αβεβαιότητα του βιοπορισμού. Η αθέατη μοίρα διακρίνεται από θάνατο στη μάχη ή στη θάλασσα. Η απελπισία της Ισμήνης και η παρηγορητική απάντηση του χορού αποδίδονται ως λόγοι των προσώπων.",
+          "en": "Both texts preserve the sisters' grief, the mysterious departure and their fear for the future. English makes the curse on their blood explicit; the Chorus replies with an appeal to endurance and absence of blame.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1696",
+          "label": "Στίχοι από 1696",
+          "source_grc_sha256": "551851db02d10799746e9874dbd369d2f378fa4980c3ea371ae7b2caafd49168",
+          "el": "Η κάρτα 1697 αντιστοιχεί στο 1696 μέχρι την καταληκτική γνώμη του χορού. Στον λόγο της Ισμήνης το τοπικό αρχαίο και τα νέα ελληνικά έχουν δύο κενά που η ιστορική αγγλική έκδοση δεν σημειώνει. Δεν θεωρείται ότι αποκαταστάθηκαν από το Jebb.",
+          "en": "The lament and choral conclusion align. Two local lacunae in Ismene's speech are not represented in the historical English edition; retain its wording with explicit editorial notice rather than assert a restored Greek text.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1723",
+          "label": "Στίχοι από 1723",
+          "source_grc_sha256": "253343af8d79e54832e970ef69aa3798e9b403384b0619e8aef64d6ed4732ae1",
+          "el": "Η χθόνιος ἑστία δηλώνει την κατοικία του νεκρού. Η Ισμήνη αντιπαραθέτει το θέμις στην επιθυμία αυτοψίας της Αντιγόνης· το ἄταφος και δίχα παντός διατηρούν την απουσία συνήθους ταφής και μαρτύρων. Οι διακοπές της στιχομυθίας διατηρούνται.",
+          "en": "Both versions preserve the broken exchange, Antigone's wish to see the father's resting place and Ismene's reminder that the death occurred apart from others. The anguished final utterances remain character speech.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1737",
+          "label": "Στίχοι από 1737",
+          "source_grc_sha256": "c662f4a49dbebe08547a768ab3cdf15f836fe2c7a3ac2614dc593e1a502a8fd4",
+          "el": "Η ερώτηση τί; αποδίδεται στο πρωτότυπο στην Αντιγόνη, όπως και στην EL. Το ιστορικό EN φέρει λανθασμένη ετικέτα OEDIPUS, μολονότι έχει ήδη πεθάνει· απαιτείται στοχευμένη αποκατάσταση ετικέτας. Το μέγα πέλαγος είναι μεταφορά των δυσχερειών και όχι πραγματικό ταξίδι.",
+          "en": "The dialogue about refuge, hardship and hope otherwise aligns. The English speaker label OEDIPUS for τί; is inconsistent with the Greek ANTIGONE and the dramatic context. Flag for a source-bound speaker-label correction; the historical wording itself need not change.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "1751",
+          "label": "Στίχοι από 1751",
+          "source_grc_sha256": "9fc473d12ca76077193bf4530f05d84b4fd2ca853f61729aefb0d53de87e990f",
+          "el": "Ο Θησέας επικαλείται τη ρητή απαγόρευση προσέγγισης του ιερού τάφου και τον Όρκο του Δία. Η Αντιγόνη αποδέχεται τη μυστικότητα και ζητεί επιστροφή στη Θήβα για αποτροπή της αδελφικής σύγκρουσης. Το κῦρος δηλώνει οριστική ισχύ. Το EN έχει μικρή τυπογραφική παράλειψη 'want look'.",
+          "en": "Both versions preserve the prohibition, oath, daughters' request to return to Thebes and Theseus' assurance. The final Chorus affirms binding authority; English 'want look' is a minor textual typo and the entry direction is editorial.",
+          "status": "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
     },
     "buo-ae": {
       "title": "Φιλοκτήτης",
