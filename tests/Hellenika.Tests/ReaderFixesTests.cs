@@ -60,6 +60,20 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
+    public void ConcordanceCountsAllOccurrencesEvenWithNoDisplayedRows()
+    {
+        using var repository=Library();
+        var book=repository.ReadBook(repository.Works.Single(w=>w.Id=="soul"));
+        var result=ReferenceTools.Scan(book,"αρετη",0);
+        Assert.Empty(result.Hits);
+        Assert.Equal(1,result.Sections);
+        Assert.Equal(2,result.Occurrences);
+        using var cancelled=new CancellationTokenSource();
+        cancelled.Cancel();
+        Assert.Throws<OperationCanceledException>(()=>ReferenceTools.Scan(book,"αρετη",250,cancelled.Token));
+    }
+
+    [Fact]
     public void FindSaysWhenTheMatchIsInAHiddenLanguage()
     {
         using var repository = Library();
