@@ -8,18 +8,19 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>Hellenika.Desktop.Wpf</AssemblyName>
     <RootNamespace>Hellenika.Desktop.Wpf</RootNamespace>
-    <Version>1.5.0-alpha.1</Version>
+    <Version>1.5.0-alpha.2</Version>
     <AssemblyVersion>1.5.0.0</AssemblyVersion>
     <FileVersion>1.5.0.0</FileVersion>
     <Product>HELLENIKA BETA</Product>
     <DefineConstants Condition="'$(HellenikaProduction)' == 'true'">$(DefineConstants);HELLENIKA_PRODUCTION</DefineConstants>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <ApplicationIcon>Resources\Hellenika.ico</ApplicationIcon>
+    <ApplicationIcon>Resources\App15-preview.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Hellenika.Tests" />
     <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
     <Resource Include="Resources\Hellenika.ico" />
+    <Resource Include="Resources\App15-preview.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
     <!-- Git is the canonical translation store; each build embeds the indexed text deltas. -->
     <EmbeddedResource Include="..\data\translation-deltas\*.json">
