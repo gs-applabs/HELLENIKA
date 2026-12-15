@@ -47,3 +47,7 @@ AES09 audit 49457590568, installer 49457590587, snapshot 49457590590 and WPF 494
 ## AES11 — Eumenides complete textual comparison
 
 19 remaining catalogue records compared; 2 Greek and 11 English targeted revisions staged; synopsis revised. Eumenides 72/72 catalogue anchors, including two duplicate anchors. Cumulative 341/631 (54.04%) catalogue anchors compared, 7/10 works fully compared and 7/10 synopses revised; 290 records and 3 synopses remaining. Translation coverage 631/631 EL and EN from prior verified audit; no independent certification. AES10 snapshot 49472636090 passed, Windows 49472635494 failed on two unpinned workflow actions, P0 49472635473 failed on English overlay invalid draft. These failures are not editorial acceptance; reconcile live parallel changes before repair. Session 11/20. No graphics.
+
+## AES12 — Choephori partial bilingual comparison; per-author allocation
+
+User revised allocation to 20 GIGA passes per author, not 20 across four authors. AES01–11 retained; AES12 is 12/20 for Aeschylus. 40 newly compared Choephori refs and 15 targeted EN corrections; Choephori 43/87, 44 remain. Cumulative 381/631 (60.38%) catalogue anchors, 7/10 fully compared works and 7/10 revised synopses. 250 records and three synopses remain. AES11 inventory 49474353256, WPF 49474353257, installer 49474353253 and snapshot 49474353280 passed at check; offline and P0 not yet confirmed. No new coverage, no independent certification. Cross-session translation reconciliation tracked separately. No graphics.
