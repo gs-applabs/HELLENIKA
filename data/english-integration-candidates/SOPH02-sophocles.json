@@ -4,7 +4,7 @@
   "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
   "review_path": "data/editorial-reviews/SOPH02-sophocles-bilingual.json",
-  "expected_new_en": 16,
+  "expected_new_en": 35,
   "works": [
     {
       "work_id": "buo-ab",
@@ -169,6 +169,196 @@
           "source_language": "grc",
           "english": "CHORUS: Queen, joy is now plainly yours, both from what is present and from what you have learned by report.\nDEIANIRA: How could I not rejoice wholeheartedly and with full justice at hearing of this fortunate achievement of my husband? Necessarily joy accompanies it. Yet those who consider things well may fear even for the prosperous, lest they stumble one day. For a terrible pity has entered me, friends, as I see these ill-fated women wandering in a foreign land, homeless and fatherless. Once, perhaps, they were daughters of free men; now they have a life of slavery. Zeus who grants victory, may I never see you advance thus against my own offspring; or if you are to do so, at least not while I am alive! So greatly do I fear at seeing them. O unhappy girl, who among young women are you? Unmarried or a mother? To judge by your appearance, you have no experience of these things, but you are of noble birth. Lichas, to which mortal does this foreign girl belong? Who bore her, and who was the father who begot her? Tell me; for of them all I have felt the greatest pity for her as I look upon her, inasmuch as she alone knows how to understand her situation.",
           "editorial_note": "Ελληνικά: Το ἀπάτορας δηλώνει απώλεια πατέρα· το ἀνάνδρος εδώ αφορά την κατάσταση γάμου. Η τελευταία παρατήρηση για τη φρόνηση της Ιόλης είναι της Δηιάνειρας.\n\nEnglish: Maintain the movement from joy to pity and fear for her own offspring; preserve Deianira's questions without anticipating the captive's identification.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "314",
+          "label": "Στίχοι από 314",
+          "source_grc_sha256": "c12f01c789555300ea03e4f0a3f29ea687321324ecd441ba361e13bbdbaa37db",
+          "source_language": "grc",
+          "english": "LICHAS: What do I know? Why question me? Perhaps she is the offspring of one of the families there, not among the least distinguished.\nDEIANIRA: Surely not of the royal house? Was she a child of Eurytus?\nLICHAS: I do not know; I did not inquire at length.\nDEIANIRA: Have you not even learned her name from one of her fellow travellers?\nLICHAS: Not at all; I carried out my task in silence.\nDEIANIRA: Speak to us yourself, poor girl; it is a misfortune too that we do not know who you are.\nLICHAS: No, any more than before will she loosen her tongue, for never has she uttered anything, great or small; the unhappy girl has continually wept under the burden of her suffering since she left her ruined homeland. Her fortune is indeed cruel, but her conduct deserves understanding.\nDEIANIRA: Leave her then; let her go into the house as comfortably as possible, and let her receive no further sorrow from me in addition to the troubles she already has; her present sorrow is enough. Let us all go indoors now, so that you may hasten where you wish and I may make adequate provision within.",
+          "editorial_note": "Ελληνικά: Το οὐκ ἐν ὑστάτοις υποδηλώνει υψηλή κοινωνική θέση χωρίς ρητή αναγνώριση· διατηρείται η συγγνώμη προς τη σιωπηλή αιχμάλωτη.\n\nEnglish: Preserve Lichas' evasiveness and Deianira's compassionate response; the captive is not yet named.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "335",
+          "label": "Στίχοι από 335",
+          "source_grc_sha256": "7411611475c73a1dc44b6a8879b39ebf1a9984fbeba0c095d3cf984d88ca619c",
+          "source_language": "grc",
+          "english": "MESSENGER: Stay here a little first, so that in their absence you may learn whom you are bringing inside and what you need to know of matters you have not heard at all. For I have full knowledge of these things.\nDEIANIRA: What is it? Why do you stop me on my way?\nMESSENGER: Stand and listen. You did not hear my previous report in vain, nor, I think, will you do so now.\nDEIANIRA: Shall we call those people back again, or do you wish to speak to me and these women?\nMESSENGER: There is nothing to prevent you and these women from hearing; let the others go.\nDEIANIRA: They have gone indeed; let your words make the matter clear.\nMESSENGER: Of what that man said just now, none is spoken in accordance with truth and justice: either he is dishonest now or he was not an honest messenger before.\nDEIANIRA: What do you say? Tell me clearly everything you have in mind. For as to what you have said already, I am still in ignorance.",
+          "editorial_note": "Ελληνικά: Η αντίθεση ανάμεσα στα δύο χρονικά επίπεδα νῦν–πρόσθεν είναι το επιχείρημα του αγγέλου· το δίκης ἐς ὀρθόν αφορά την ορθότητα της μαρτυρίας.\n\nEnglish: Maintain the confidential setting and the logical alternatives concerning Lichas' reliability.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "351",
+          "label": "Στίχοι από 351",
+          "source_grc_sha256": "2713faa159282c12b7850bc6258d82f2200cb811d1a2f933b45650b4b993e24e",
+          "source_language": "grc",
+          "english": "MESSENGER\nI heard this man say, with many witnesses present, that it was for this girl's sake that Heracles captured Eurytus and high-towered Oechalia; Love alone of all the gods had bewitched him into taking these things by the spear, not the labours of slavery among the Lydians under Omphale, nor Iphitus' death by being hurled down. Setting that account aside now, this man tells the story the other way round. When Heracles could not persuade the girl's father to give her to him to share his bed secretly, he prepared a small charge as a pretext and marched against her homeland, where, according to Lichas, this Eurytus ruled upon the throne. He killed her royal father and sacked the city. And now, as you see, she has come here, for he sent her to this house neither without thought for her, woman, nor as a slave. Do not expect that; it would not be likely, if he is heated by desire. So I thought I should make known to you, my lady, everything I happened to learn from this man. Many people in the middle of the marketplace of Trachis heard it along with me and can prove it. If I do not speak pleasant things, I take no pleasure in that, yet I have spoken the truth.",
+          "editorial_note": "Ελληνικά: Ο Ἔρως προσωποποιείται ως θεός· η διαφορά πρόφασης και πραγματικού κινήτρου διατηρείται ως ισχυρισμός του αγγέλου.\n\nEnglish: Keep the competing explanations of the campaign distinct and the public testimony as a claim by the messenger.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "375",
+          "label": "Στίχοι από 375",
+          "source_grc_sha256": "737869eb9cb9a1514d0a7bc7f7a55c0027a1fdbedb69afa0a0782dfa34ade0c7",
+          "source_language": "grc",
+          "english": "DEIANIRA: Alas, unhappy woman that I am! Where do I stand in this affair? What calamity have I unknowingly received beneath my roof? Alas, wretched me! Is she nameless, as her escort swore?\nMESSENGER: Indeed, distinguished both in name and in birth; being the offspring of Eurytus, her father, she was called Iole. This man said nothing whatever of her parentage, on the pretext that he had made no inquiry.\nCHORUS: May they perish—not all the wicked, but the one who secretly practises evil unbecoming to him.\nDEIANIRA: What should I do, women? I am utterly stunned by the words I have just heard.\nCHORUS: Go and learn from the man himself; he might soon speak plainly if you insist on questioning him.\nDEIANIRA: I shall go, for you speak not without good judgment.\nMESSENGER: Shall we wait here, then, or what should we do?\nDEIANIRA: Stay, for here the man comes out of the house, not summoned by any messenger of mine but of his own accord.",
+          "editorial_note": "Ελληνικά: Το αὐτόκλητος σημαίνει ότι ο Λίχας εξέρχεται χωρίς πρόσκληση· η αναγνώριση της Ιόλης γίνεται τώρα με την πατρωνυμική της ταυτότητα.\n\nEnglish: Preserve the irony of the supposedly nameless captive and the chorus' qualification of its curse.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "393",
+          "label": "Στίχοι από 393",
+          "source_grc_sha256": "56a295a3ece1479a574943eeb714005d8b2501c21b36f33f1b62b3ac55375c6d",
+          "source_language": "grc",
+          "english": "LICHAS: What should I say to Heracles when I arrive, woman? Tell me, since, as you see, I am on my way.\nDEIANIRA: How hastily you rush away after coming so late, before we have even renewed our conversation!\nLICHAS: But if you wish to ask anything, I am here.\nDEIANIRA: And will you grant me the assurance of truth?\nLICHAS: Let great Zeus be my witness, in whatever I happen to know fully.\nDEIANIRA: Who, then, is the woman you have brought with you?\nLICHAS: A Euboean; I cannot say from whom she springs.\nMESSENGER: You there, look this way: to whom do you think you are speaking?\nLICHAS: What is your purpose in asking me this?\nMESSENGER: Dare to answer my question, if you have your wits.\nLICHAS: To the ruling lady Deianira, daughter of Oeneus and wife of Heracles, unless my eyes deceive me, and my own mistress.\nMESSENGER: That is exactly what I wanted to learn from you. You say this woman is your mistress?\nLICHAS: Rightly so.\nMESSENGER: What penalty, then, do you think you deserve to pay if you are found to be acting unjustly towards her?\nLICHAS: How unjustly? What tricks have you in mind?\nMESSENGER: None. But you are certainly practising them yourself.\nLICHAS: I am leaving. I was foolish to listen to you for so long.\nMESSENGER: No, not before you answer a short question.\nLICHAS: Say what you want; you are hardly a man of silence.\nMESSENGER: You surely know the captive you sent into the house?\nLICHAS: I say I do; why do you inquire?\nMESSENGER: Was it not you who said you were bringing this girl, whom you now look upon as if you did not know her, Iole, the offspring of Eurytus?\nLICHAS: Among what people? Who will come from where to testify for you that he heard these things from me?\nMESSENGER: Before many of our citizens; a great crowd heard these very words from you in the middle of the marketplace of Trachis.\nLICHAS: I said I had heard it, indeed; to report a supposition is not the same as to establish the exact truth of an account.\nMESSENGER: What supposition? Did you not swear that you were bringing her as a wife for Heracles?\nLICHAS: I said a wife? By the gods, dear mistress, tell me who this stranger is!\nMESSENGER: One who was present and heard you say that for desire of this girl the entire city was subdued, and that it was not Lydia that sacked it, but the love for her that arose.\nLICHAS: Mistress, let this fellow go away; to talk nonsense with a man whose mind is diseased is not the part of a sensible man.",
+          "editorial_note": "Ελληνικά: Διατηρείται η πλήρης στιχομυθία, το λογοπαίγνιο δίκη–δίκαιος και η διάκριση δόκησις–ἐξακριβόω.\n\nEnglish: Keep every speaker turn and Lichas' distinction between hearsay and verified information; the messenger's oath claim is not a narrator's assertion.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "436",
+          "label": "Στίχοι από 436",
+          "source_grc_sha256": "c7c5d12aaf0efb796cb53fe12752686ac558deaad21cda020ccf05ab70aac964",
+          "source_language": "grc",
+          "english": "DEIANIRA\nNo, I beg you by Zeus who flashes over the high glens of Oeta, do not steal the truth from your account. For you will not speak to a wicked woman, nor to one ignorant of the human condition, that it is not our nature always to rejoice in the same things. Whoever stands up against Love, like a boxer exchanging blows, is not wise; for Love rules even the gods as he wishes, and me at least; how could he not rule another woman such as I am? So if I find fault with my husband for being seized by this disease, I am utterly mad, or if I find fault with this woman, who shares responsibility for nothing shameful or harmful to me. That cannot be. But if you lie because you learned it from him, you are learning no good lesson; and if you school yourself in this way, when you wish to appear good, you will be seen to be bad.\nTell me the whole truth, for to be called a liar is no honourable fate for a free man. Nor can you succeed in concealing it: many are those to whom you have spoken, and they will tell me. If you are afraid, you fear without good reason, since what would hurt me is not learning the truth. What is terrible about knowing? Has not Heracles, one man, married very many other women already? Not one of them has ever had an evil word or reproach from me, nor would this woman, even were she utterly consumed by love; for I pitied her most of all when I saw her, because her beauty destroyed her life and, unwillingly, the unhappy woman has sacked and enslaved her father's land. But let these things drift with a favourable wind. I tell you to be dishonest with another, but always truthful with me.",
+          "editorial_note": "Ελληνικά: Το ἐκκλέψῃς λόγον αποδίδεται ως απόκρυψη της αλήθειας· το «οὐχ ἑκοῦσα» αποκλείει εσκεμμένη υπαιτιότητα της Ιόλης.\n\nEnglish: Preserve Love as a power over gods and mortals, the boxing simile, Deianira's defence of Iole and the final sea metaphor.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "470",
+          "label": "Στίχοι από 470",
+          "source_grc_sha256": "69c55796bbec905a0e8414793c51c01c101d84511f4f70300659960e21043147",
+          "source_language": "grc",
+          "english": "CHORUS: Obey her good counsel and you will not blame this woman in time to come; you will earn gratitude from me too.\nLICHAS: Dear mistress, since I learn that you, a mortal, think mortal thoughts and are not unreasonable, I shall tell you the whole truth and conceal nothing. It is just as this man says. A terrible desire for this girl once passed through Heracles, and for her sake her ancestral Oechalia was brought down by the spear with great destruction. And this too must be said on his behalf: he neither told me to hide these things nor ever denied them. But I myself, mistress, fearing to pain your heart with these words, went wrong, if you count this as an error. Now that you know the whole story, show him and yourself an equal kindness, welcome the woman and be willing to stand firmly by what you have said concerning her. For though he prevails with his hands in every other matter, he has proved wholly inferior to his love for her.\nDEIANIRA: We intend to act in just this way; we shall not bring a new affliction on ourselves by fighting unsuccessfully against the gods. Let us go into the house so that you may carry my verbal instructions and take the gifts that ought to be given in return for gifts; for it is not right that you should depart empty-handed after coming here with so great a company.",
+          "editorial_note": "Ελληνικά: Η παραδοχή του Λίχα διαχωρίζει τον Ηρακλή από την επιλογή της απόκρυψης· η χάρις και η ανταλλαγή δώρων διατηρούνται.\n\nEnglish: Retain the repeated mortal language, the qualified admission of error and the ironic exchange of gifts.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "497",
+          "label": "Στίχοι από 497",
+          "source_grc_sha256": "82e0535035b761a5cd2bfef1fd6a0c54bd3c849a3e6836e2eb4f79d67fa23fee",
+          "source_language": "grc",
+          "english": "CHORUS\nGreat is the strength that Cypris bears, ever carrying away victories. I pass over the affairs of the gods, and do not tell how she deceived the son of Cronus, nor Hades of the night, nor Poseidon who shakes the earth. But for this wife, what warriors went down into the contest before her marriage? What trials, all blows and dust, did they come through in their struggle?",
+          "editorial_note": "Ελληνικά: Η Κύπρις είναι η Αφροδίτη· η αμφιγυία και η αγωνιστική γλώσσα συνδέουν τη δύναμή της με τον διαγωνισμό μνηστήρων.\n\nEnglish: Preserve the rhetorical omission of divine affairs and the athletic language of the contest for Deianira.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "507",
+          "label": "Στίχοι από 507",
+          "source_grc_sha256": "797d62f9a205eb29154fe862aba2878412445bd3c8b64b31ec16238b14c42deb",
+          "source_language": "grc",
+          "english": "CHORUS\nOne was the strength of a river, a tall-horned apparition of a four-legged bull, Achelous from Oeniadae; the other came from Bacchic Thebes, shaking his bent bow, spears and club, the son of Zeus. Then both rushed together into the midst, longing for her marriage-bed; Cypris alone, who grants a happy bed, stood with them in the middle as judge, wielding the umpire's rod.",
+          "editorial_note": "Ελληνικά: Το ῥαβδονόμει δηλώνει διαιτησία με ράβδο· η Κύπρις δεν είναι απλός θεατής του αγώνα.\n\nEnglish: Retain the identification of both combatants, the marriage-bed motive and Aphrodite as umpire.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "517",
+          "label": "Στίχοι από 517",
+          "source_grc_sha256": "cf672e1243c532af6db1a2e5e61621c769364b4f13cdbe4bb850126d3af3056c",
+          "source_language": "grc",
+          "english": "CHORUS\nThen there was the clash of hands and of bows, and among them the horns of the bull; there were interlocked grappling holds, deadly blows of foreheads, and the groaning of both. The delicate, lovely-eyed girl sat beside a bank visible from afar, waiting for the man who would be her husband. The contest rages as I describe it; the pitiable gaze of the bride, for whom they fight, waits; and suddenly she has gone away from her mother, like a solitary heifer.",
+          "editorial_note": "Ελληνικά: Η παρομοίωση πόρτις ἐρήμα συνδέει τη νύφη με την απομάκρυνση από τη μητέρα· οι αγωνιστικές κλίμακες αποδίδονται ως λαβές πάλης.\n\nEnglish: Preserve the abrupt shift from the contest to the waiting bride and the final image of the lonely heifer.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "531",
+          "label": "Στίχοι από 531",
+          "source_grc_sha256": "ba7666bc13a71c5ed94e411545fbed5f63700d72075fda40b31f8ecff508c464",
+          "source_language": "grc",
+          "english": "DEIANIRA\nFriends, while the stranger speaks to the captive girls inside the house as he prepares to depart, I have slipped out of doors to you, to tell you what I have devised with my hands and to have your sympathy for what I suffer.\nFor I have taken in a maiden—or, I think, no longer a maiden, but one joined to a man—like a sailor taking on cargo, a merchandise ruinous to my heart. And now we two wait to be embraced beneath one cloak. Such is the return Heracles, called faithful and good to me, has sent for my long years of guarding the house. I do not know how to be angry with him when he suffers so much from this disease; but what woman could live together with her, sharing the same marriage? I see the youth of one advancing and that of the other fading; the eye loves to snatch the blossom of the first, but turns its foot away from the second. I fear, therefore, that Heracles may be called my husband, but be the younger woman's man. Yet, as I said, it is not good for a woman of understanding to give way to anger. Friends, I shall tell you the remedy by which I hope for relief.\nI had a gift from a creature of long ago hidden in a bronze vessel, which I received, while still a girl, from the shaggy-breasted Nessus as he lay dying from his wounds. He used to carry mortals for payment across the deep-flowing Evenus with his arms, using neither ferrying oars nor the sails of a ship. When I first left my father's home with Heracles as his bride, Nessus carried me too on his shoulders, and in the middle of the passage touched me with wanton hands. I cried out, and Zeus's son immediately turned and let fly a feathered arrow; it whistled into the beast's lungs. As he died he spoke to me of a charm, claiming that it would ensure that Heracles loved no other woman more than me. Remembering this, friends, I had kept the gift well shut up in the house since his death; with it I have treated this tunic, following what he told me while alive, and the matter is now put to the test. May I neither know nor learn evil deeds of daring, and I hate women who dare them. But if by charms and spells upon Heracles we can somehow surpass this girl, the deed has been devised, unless I seem to you to be acting foolishly; if so, I shall desist.",
+          "editorial_note": "Ελληνικά: Η ναυτική μεταφορά, η αντιπαράθεση των δύο ηλικιών και η αβεβαιότητα της Δηιάνειρας διατηρούνται. Το χωρίο του Νέσσου αποδίδεται συνοπτικότερα ως προς την περιγραφή της ουσίας και χρειάζεται αποκατάσταση για πλήρη έκδοση.\n\nEnglish: Preserve the contrast between intention and outcome and the first-person account; the description of Nessus' substance is condensed and must not be certified as a full literal edition.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "588",
+          "label": "Στίχοι από 588",
+          "source_grc_sha256": "16b66967640e2dd96a055276eabb4b70c85efbf49b34f49cb924da2a3c13f4b4",
+          "source_language": "grc",
+          "english": "CHORUS: If there is any ground for confidence in what you have done, it seems to us that you have not planned badly.\nDEIANIRA: My confidence amounts to this: I have a belief, but I have not yet had acquaintance with experience.\nCHORUS: You must know by acting; even if you think you have knowledge, you cannot have certainty without making trial.\nDEIANIRA: We shall know at once, for I see this man already at the door, and he will come quickly. Only may my secret be well sheltered by you; for even if one does shameful things in darkness, one never falls into shame.\nLICHAS: What must I do? Give me instructions, daughter of Oeneus; with so much time elapsed we are already late.",
+          "editorial_note": "Ελληνικά: Η αντιπαράθεση δόκησις–πεῖρα–γνώμη και η αμφισημία της μυστικότητας είναι κρίσιμες για την τραγική ειρωνεία.\n\nEnglish: Keep the difference between belief and empirical knowledge and the morally uneasy maxim about concealment.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "600",
+          "label": "Στίχοι από 600",
+          "source_grc_sha256": "2c722fa180b02c6616d88b9235605c8f29ca43d2519c3d0be4459704e77f4389",
+          "source_language": "grc",
+          "english": "DEIANIRA\nThat very thing I have been arranging for you, Lichas, while you were speaking to the foreign women inside, so that you may carry this finely woven robe, a gift from my own hand for my husband. Convey to him my wish that he alone wear this gift when he appears before the gods at the sacrifice. For I made a vow that if I ever saw him safely home or learned on reliable authority that he was safe, I would attire him in this tunic and present him to the gods as a renewed sacrificer in a new garment. And you shall take a token of these instructions, which he will readily recognize by the impression of this seal. Go, then; observe first the rule of a messenger, not to desire to do more than your office requires; next see that his gratitude and mine, joined together, appear twofold instead of single.",
+          "editorial_note": "Ελληνικά: Το καινὸν–καινῷ είναι σκόπιμη επανάληψη, όπως και η ἁπλή–διπλῆ χάρις. Οι επιμέρους οδηγίες για τον χιτώνα συνοψίζονται και χρειάζονται τελική αποκατάσταση.\n\nEnglish: Preserve the ritual vow, token of the seal and herald's professional duty; the garment instructions are condensed and the draft is not final.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "620",
+          "label": "Στίχοι από 620",
+          "source_grc_sha256": "31de369b4d816a07a577612eb4be6d6a6cf0887d2d174acec3cec9ad0d241462",
+          "source_language": "grc",
+          "english": "LICHAS: If indeed I faithfully practise this craft of Hermes, I shall never fail you in this: to carry and show the container as it is and to convey accurately the trustworthiness of your words.\nDEIANIRA: You may go now, for you know fully how matters stand in the house.\nLICHAS: I know, and I shall report that all is well.\nDEIANIRA: And you know, having seen it, how kindly I received the foreign girl.\nLICHAS: So kindly that my heart was astonished with delight.\nDEIANIRA: What else, then, might you tell him? For I fear that you might speak too soon of the longing on my side, before we know whether we are longed for on his.",
+          "editorial_note": "Ελληνικά: Η τέχνη του Ερμή είναι η αποστολή του κήρυκα· το πόθος αναπτύσσεται αμφίδρομα στο κλείσιμο.\n\nEnglish: Keep the container and the exact message as distinct duties; preserve the uncertainty about reciprocal affection.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "633",
+          "label": "Στίχοι από 633",
+          "source_grc_sha256": "65ae5c8d1b72e894e72d8b50f725b67c662b0400eaa4667925cc978af1256ed2",
+          "source_language": "grc",
+          "english": "CHORUS\nYou who dwell beside the warm rocky baths where ships find anchorage and by the peaks of Oeta, you who live beside the Malian waters and the shore of the maiden of the golden spindle, where the assemblies of the Greeks at the Gates are celebrated—",
+          "editorial_note": "Ελληνικά: Η τοπογραφία Οίτη–Μηλίς–Πύλαι διατηρείται· το χορικό συνεχίζεται συντακτικά στο 640.\n\nEnglish: Preserve the local geographical invocations and the suspended syntax continued in the next card.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "640",
+          "label": "Στίχοι από 640",
+          "source_grc_sha256": "0f148a1015d1ed58d11193eb2cfdb5bbb76fe2087d8ca38f3be8f451b02d7084",
+          "source_language": "grc",
+          "english": "CHORUS\n—soon the lovely-sounding flute will bring you no discordant din of grief, but music worthy of the lyre of the divine Muse. For the son of Zeus and Alcmene hastens home, bearing spoils of every kind of valour—",
+          "editorial_note": "Ελληνικά: Η ἀντίλυρος μοῦσα δηλώνει μουσική ανάλογη της λύρας· το χωρίο συνδέεται με τα προηγούμενα και τα επόμενα.\n\nEnglish: Keep the opposition between discordant lament and harmonious music and the expectation of the hero's return.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "647",
+          "label": "Στίχοι από 647",
+          "source_grc_sha256": "348f218e809ccb70a4c4a069843f359b90344bc427316f76000205eee42f18c7",
+          "source_language": "grc",
+          "english": "CHORUS\n—whom we had wholly absent from the city, waiting through twelve months, wandering across the sea, knowing nothing. His dear wife, unhappy woman, with a heart full of sorrow, was continually wasting away in tears. But now Ares, driven by frenzy, has released us from the grievous day.",
+          "editorial_note": "Ελληνικά: Το δωδεκάμηνο του χορού διατηρείται χωριστά από τη δεκαπεντάμηνη προθεσμία της Δηιάνειρας· δεν εξομαλύνεται η διαφορά.\n\nEnglish: Preserve the chorus' twelve-month expression as transmitted and the personification of Ares.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "655",
+          "label": "Στίχοι από 655",
+          "source_grc_sha256": "ceee0bb7af69b92eeb8767e31bb250c17a652baa901666856ff0e75d9232e1c3",
+          "source_language": "grc",
+          "english": "CHORUS\nMay he arrive, may he arrive! May the many-oared vessel not halt for him before he reaches this city, leaving the island hearth where he is summoned to sacrifice. May he come from there filled with longing, steeped in Persuasion's all-anointing charm, through the agency of the robe.",
+          "editorial_note": "Ελληνικά: Η Πειθώ προσωποποιείται και η ευχή εμπεριέχει τραγική ειρωνεία· διατηρείται η διπλή επίκληση.\n\nEnglish: Retain the repetition, the image of the many-oared vessel and the personified Persuasion; the final phrase is intentionally ironic.",
+          "requires_philological_review": true,
+          "publication_ready": false
+        },
+        {
+          "ref": "663",
+          "label": "Στίχοι από 663",
+          "source_grc_sha256": "73d9f90505c330c44a8eff7636315f04d60d3d762f0aa317dae1478fcf7e1a04",
+          "source_language": "grc",
+          "english": "DEIANIRA: Women, how I fear that all I did just now may have gone further than I intended.\nCHORUS: What is it, Deianira, daughter of Oeneus?\nDEIANIRA: I do not know; I am disheartened lest I soon be shown to have wrought a great evil out of a good hope.\nCHORUS: Surely it is not something concerning your gifts to Heracles?\nDEIANIRA: Precisely that; I would never again advise anyone to undertake eagerly an action whose result is unknown.\nCHORUS: Tell us, if it may be told, what causes your fear.",
+          "editorial_note": "Ελληνικά: Η αντίθεση κακὸν μέγα–ἐλπὶς καλή αποτελεί τον πυρήνα της αναγνώρισης· το ἄδηλον αφορά την έκβαση.\n\nEnglish: Keep Deianira's uncertainty and the antithesis of good hope and great harm rather than anticipate certainty.",
           "requires_philological_review": true,
           "publication_ready": false
         }
