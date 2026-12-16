@@ -17,7 +17,7 @@ internal sealed class TranslationDeltaOverlay
     private readonly Dictionary<string, Dictionary<string, string>> _texts = new(StringComparer.Ordinal);
     private readonly Dictionary<string, Dictionary<string, (string Text,string Source,string Note)>> _english = new(StringComparer.Ordinal);
     private readonly Dictionary<(string Work,string Ref), (string Old,string Revised)> _baseGreek = new();
-    private readonly Dictionary<(string Work,string Ref), (string Old,string Revised,bool View)> _baseEnglish = new();
+    private readonly Dictionary<(string Work,string Ref), (string Old,string Revised,bool View,SourceCredit? Credit,string Note)> _baseEnglish = new();
     private readonly Dictionary<string, HashSet<SourceCredit>> _englishCredits = new(StringComparer.Ordinal);
     public IReadOnlyList<SourceCredit> EnglishCreditsFor(string work) => _englishCredits.TryGetValue(work, out var credits)
         ? credits.OrderBy(c => c.Url,StringComparer.Ordinal).ToArray() : Array.Empty<SourceCredit>();
@@ -349,8 +349,15 @@ internal sealed class TranslationDeltaOverlay
                     Require(!_english.TryGetValue(key.Work,out var added) || !added.ContainsKey(key.Ref),"English correction overlaps overlay");
                     bool view = cached.English.TryGetValue(key.Ref,out var baseEnglish);
                     string oldText = S(view ? baseEnglish : src,"en"), newText = S(en,"revised");
+                    var credit = HistoricalEnglishCredit(e);
                     Require(S(en,"origin")== (view ? "view" : "section") && oldText==S(en,"original") && !string.IsNullOrWhiteSpace(oldText)
-                        && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view)),"stale base English correction");
+                        && !string.IsNullOrWhiteSpace(newText) && oldText!=newText && _baseEnglish.TryAdd(key,(oldText,newText,view,credit,e.TryGetProperty("editorial_note",out var note) && note.ValueKind == JsonValueKind.String ? note.GetString() ?? "" : "")),"stale base English correction");
+                    if (credit != null)
+                    {
+                        if (!_englishCredits.TryGetValue(key.Work,out var credits))
+                            _englishCredits.Add(key.Work,credits = new HashSet<SourceCredit>());
+                        credits.Add(credit);
+                    }
                 }
             }
         }
@@ -368,7 +375,7 @@ internal sealed class TranslationDeltaOverlay
             System.Buffers.Binary.BinaryPrimitives.WriteInt32LittleEndian(size,bytes.Length);
             hash.AppendData(size);hash.AppendData(bytes);
         }
-        Field("overlay-search-input-v1");Field(work);
+        Field("overlay-search-input-v2");Field(work);
         if(_texts.TryGetValue(work,out var greek))
             foreach(var row in greek.OrderBy(p=>p.Key,StringComparer.Ordinal))
             {Field("el");Field(row.Key);Field(row.Value);}
@@ -378,12 +385,13 @@ internal sealed class TranslationDeltaOverlay
         foreach(var row in _baseGreek.Where(p=>p.Key.Work==work).OrderBy(p=>p.Key.Ref,StringComparer.Ordinal))
         {Field("base-el");Field(row.Key.Ref);Field(row.Value.Old);Field(row.Value.Revised);}
         foreach(var row in _baseEnglish.Where(p=>p.Key.Work==work).OrderBy(p=>p.Key.Ref,StringComparer.Ordinal))
-        {Field("base-en");Field(row.Key.Ref);Field(row.Value.Old);Field(row.Value.Revised);Field(row.Value.View?"view":"inline");}
+        {Field("base-en");Field(row.Key.Ref);Field(row.Value.Old);Field(row.Value.Revised);Field(row.Value.View?"view":"inline");Field(row.Value.Credit?.Text??"");Field(row.Value.Note);}
         return Convert.ToHexString(hash.GetHashAndReset());
     }
 
     public void ApplyBaseTo(string work, Dictionary<string,string> greek, Dictionary<string,string> english,
-        HashSet<string> greekDrafts, HashSet<string> englishDrafts)
+        HashSet<string> greekDrafts, HashSet<string> englishDrafts,
+        Dictionary<string,string>? englishSources = null, Dictionary<string,string>? englishNotes = null)
     {
         foreach (var row in _baseGreek.Where(p=>p.Key.Work==work))
         {
@@ -397,6 +405,10 @@ internal sealed class TranslationDeltaOverlay
             Require(row.Value.View ? exists && old==row.Value.Old : !exists,"base English reader anchor mismatch");
             english[row.Key.Ref]=row.Value.Revised;
             englishDrafts.Add(row.Key.Ref);
+            if (row.Value.Credit is {} credit && englishSources != null)
+                englishSources[row.Key.Ref] = credit.Text;
+            if (englishNotes != null && !string.IsNullOrWhiteSpace(row.Value.Note))
+                englishNotes[row.Key.Ref] = row.Value.Note;
         }
     }
 
