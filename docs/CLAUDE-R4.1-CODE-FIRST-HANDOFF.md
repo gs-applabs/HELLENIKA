@@ -1,4 +1,4 @@
-# HELLENIKA — cumulative R4.1 code-first handoff (01–05)
+# HELLENIKA — cumulative R4.1 code-first handoff (01–06)
 
 Scope: isolated preview branch `chatgpt/app-1.5-uiux`, source changes only. Production main importer is separately maintained. No release authorization. No new builds, native runs, tests or certification by ChatGPT for these passes. Refresh exact heads before acting; preserve parallel changes and the existing 0.6.1 ABI/hash gate. The approved OPSIS.UI 0.7.0 producer and consumer admission remain separate.
 
@@ -76,3 +76,19 @@ The current source inventory has 37 cumulative source commits in passes 01–05.
 
 Cache contract: per-edition decompressed byte digest plus validated overlay fields and explicit projection schema revision; no cache of user query or personal data. Bump projection version whenever searchable field extraction semantics change. Claude owns final corrections, improvements and validation of reuse, cache invalidation, corpus equivalence, accessibility, installation and certification. No builds/tests or release changes in this pass.
 Registry: https://github.com/gs-applabs/gs-applabs/commit/adcbbb7b95d17ff22b6636315dbda92f6870d2e4
+
+## PASS 06 — production source reconciliation and WPF candidate staging
+
+| Commit | Scope |
+|---|---|
+| fe375fd603751e80b5e5b00ae37e4f8a7f8f8e97 | Reconcile historical English source credits and notes with incremental overlay fingerprint |
+| 141b9be41f27fdc4cfe32b3f337818a497b46d77 | Reader credit/note propagation |
+| cb2b65b29a3620b0cacda208b0da15d5398a1289 | Exact main apply_translation_deltas.py |
+| f236983ca58e37651da87f7ac5e564998b502997 | Exact main english_overlay.py |
+| 9b16bbd0c8771ffaed06d9c657bdd8fa548d960f | Exact WPF 0.7.0 producer package staging tool |
+
+At source review, main a7b68a7 and preview c2bb649 diverged from f46abb0 (161 main / 115 preview commits before PASS 06). GitHub comparison returned 300 files; do not treat that list as exhaustive. Direct three-way directory listings identified the four source differences above, alongside importer already reconciled and two changed main test files intentionally left to Claude (tools/test_editorial_corrections.py, tools/test_english_overlay.py). Scope: application root, Services, Models, ViewModels, Views, Resources, tools and installer top-level files. No data migration, whole-tree merge, or changes to test files. All five source commits read back successfully.
+
+Consumer staging: tools/stage_opsis_wpf070.py takes a producer reproducible WPF ZIP, a fresh destination, exact producer commit and independently known expected DLL SHA-256. It checks package members, manifest, ABI 0.6.1.0, product/file version 0.7.0, and hash, then emits candidate-only build arguments. It does not execute build, alter pins, or enable release publication. The historical delivery commit 55271412 contains WPF version/fileVersion 0.6.1/0.6.1.0 even though the unified package is named 0.7.0. No approved newer WPF package located in the published releases. Do not equate development producer source with an approved binary. Preserve existing pin until approved canonical delivery; Claude handles final integration checks, tests, corrections and certification.
+
+Authentic intro still missing; existing local player/approval mechanism remains available for a reviewed original. No new source module is claimed for intro in this pass. Prior weighted inventory remains 82/90 (91.11% provisional coverage, not measured completion); both LIB01 and LIB19 remain open. 42 cumulative source commits across PASS 01–06. Registry: https://github.com/gs-applabs/gs-applabs/commit/fdd4ac735e70120dbfcfc5df92d9693f6cb3fd92 .
