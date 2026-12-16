@@ -12,6 +12,13 @@ namespace Hellenika.Desktop.Wpf.Services;
 /// <summary>Offline, local-only export. Includes no proprietary translation not present in the source corpus.</summary>
 public static class ReadingExportService
 {
+    // The existing edition contract is monolingual or facing-page bilingual.
+    // Never silently fall back to the original for an unknown or screen-only mode.
+    internal static void RequireSupportedMode(string mode)
+    {
+        if(mode is not ("Αρχαίο" or "Νέα ελληνικά" or "English" or "Παράλληλα" or "Παράλληλα · Νέα ελληνικά" or "Παράλληλα · English"))
+            throw new ArgumentException("Η επιλεγμένη λειτουργία δεν υποστηρίζεται στην έκδοση Α5 ή στην εξαγωγή.",nameof(mode));
+    }
     private static bool IsParallel(string mode)=>mode.StartsWith("Παράλληλα",StringComparison.Ordinal);
     private static bool IsParallelEnglish(string mode)=>mode.Contains("English",StringComparison.Ordinal);
     private static string Target(ReadingSection s,string mode)=>IsParallelEnglish(mode)?s.EnglishForEdition:s.ModernForEdition;
@@ -41,6 +48,7 @@ public static class ReadingExportService
         GreekTypography.UpperTitle(string.IsNullOrWhiteSpace(section.Label)?$"Ενότητα {index+1}":section.Label);
     public static void Save(WorkRecord work,BookDetail detail,string mode,string path)
     {
+        RequireSupportedMode(mode);
         var extension=Path.GetExtension(path).ToLowerInvariant();
         if(Entries(detail,mode).Count==0)
             throw new InvalidOperationException("Δεν υπάρχουν διαθέσιμες πλήρεις ενότητες για τη συγκεκριμένη γλώσσα/αντιπαραβολή.");
