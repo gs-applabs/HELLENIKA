@@ -54,6 +54,10 @@ Source: "{#PayloadDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 [Icons]
 Name: "{autoprograms}\HELLENIKA 1.5 Preview"; Filename: "{app}\{#PreviewExe}"
 Name: "{autodesktop}\HELLENIKA 1.5 Preview"; Filename: "{app}\{#PreviewExe}"; Tasks: desktopicon
+#if FileExists(PayloadDir + "\assets\intro\hellenika-intro.mp4")
+[Run]
+Filename: "{app}\{#PreviewExe}"; Parameters: "--play-preview-intro"; Description: "Play the approved HELLENIKA introduction"; Flags: postinstall skipifsilent unchecked nowait runasoriginaluser
+#endif
 [Code]
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 begin
