@@ -63,6 +63,27 @@
     <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
     <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
   </ItemGroup>
+  <!-- Optional original intro: no admission by a loose sidecar alone. The approval
+       hash must be reviewed and committed with the original MP4 before activation. -->
+  <PropertyGroup>
+    <_IntroSource>$(MSBuildProjectDirectory)/Resources/hellenika-intro.mp4</_IntroSource>
+    <_IntroApproval>$(MSBuildProjectDirectory)/Resources/IntroApproval.sha256</_IntroApproval>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(_IntroSource)') And Exists('$(_IntroApproval)')">
+    <EmbeddedResource Include="$(_IntroApproval)" LogicalName="Hellenika.Intro.ApprovedSha256" WithCulture="false" />
+    <None Update="Resources\hellenika-intro.mp4" Link="assets\intro\hellenika-intro.mp4" TargetPath="assets\intro\hellenika-intro.mp4" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="VerifyApprovedIntro" BeforeTargets="PrepareForBuild">
+    <Error Condition="Exists('$(_IntroSource)') And !Exists('$(_IntroApproval)')" Text="Unapproved intro video; missing reviewed hash." />
+    <Error Condition="Exists('$(_IntroApproval)') And !Exists('$(_IntroSource)')" Text="Approved original intro video is missing." />
+    <ReadLinesFromFile File="$(_IntroApproval)" Condition="Exists('$(_IntroApproval)')">
+      <Output TaskParameter="Lines" ItemName="_IntroApprovedHash" />
+    </ReadLinesFromFile>
+    <GetFileHash Files="$(_IntroSource)" Algorithm="SHA256" Condition="Exists('$(_IntroApproval)') And Exists('$(_IntroSource)')">
+      <Output TaskParameter="Hash" PropertyName="_IntroActualHash" />
+    </GetFileHash>
+    <Error Condition="Exists('$(_IntroApproval)') And '$(_IntroActualHash)' != '@(_IntroApprovedHash)'" Text="Original HELLENIKA intro SHA-256 mismatch." />
+  </Target>
   <Target Name="RequireTranslationIndex" BeforeTargets="PrepareForBuild">
     <Error Condition="!Exists('..\data\translation-deltas\index.json')" Text="Missing canonical translation delta index. Build from the complete Git checkout." />
   </Target>
