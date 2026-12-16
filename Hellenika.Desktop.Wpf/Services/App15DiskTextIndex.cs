@@ -16,6 +16,10 @@ internal sealed class App15DiskTextIndex
     readonly string root;
     internal App15DiskTextIndex(string root)=>this.root=root;
     string FileFor(string key)=>Path.Combine(root,Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes("index-v1\n"+key)))+".idx");
+    // Cache locations are disposable; refuse redirected directories and entries.
+    // A missing root is normal on first use. Never touch an external target's timestamps.
+    private bool SafeRoot()=>!Directory.Exists(root)||(File.GetAttributes(root)&FileAttributes.ReparsePoint)==0;
+    private static bool SafeEntry(string path)=>!File.Exists(path)||(File.GetAttributes(path)&FileAttributes.ReparsePoint)==0;
     internal T? Read<T>(string key) where T:class
     {
         lock(Gate)
@@ -23,6 +27,7 @@ internal sealed class App15DiskTextIndex
             try
             {
                 string path=FileFor(key);
+                if(!SafeRoot()||!SafeEntry(path))return null;
                 byte[] digest=new byte[32],payload;
                 using(var input=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read))
                 {
@@ -32,7 +37,7 @@ internal sealed class App15DiskTextIndex
                 }
                 if(!CryptographicOperations.FixedTimeEquals(digest,SHA256.HashData(payload)))return null;
                 var value=JsonSerializer.Deserialize<T>(payload);
-                try{File.SetLastWriteTimeUtc(path,DateTime.UtcNow);}catch(IOException){}catch(UnauthorizedAccessException){}
+                try{if(SafeRoot()&&SafeEntry(path))File.SetLastWriteTimeUtc(path,DateTime.UtcNow);}catch(IOException){}catch(UnauthorizedAccessException){}
                 return value;
             }
             catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or JsonException or NotSupportedException){return null;}
@@ -45,13 +50,17 @@ internal sealed class App15DiskTextIndex
             string? temp=null;
             try
             {
+                if(!SafeRoot())return;
                 Directory.CreateDirectory(root);
+                if(!SafeRoot())return;
                 var payload=JsonSerializer.SerializeToUtf8Bytes(value);
                 if(payload.Length>MaxEntryBytes)return;
                 string path=FileFor(key);
+                if(!SafeEntry(path))return;
                 temp=path+"."+Guid.NewGuid().ToString("N")+".tmp";
                 using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 {output.Write(SHA256.HashData(payload));output.Write(payload);output.Flush(true);}
+                if(!SafeRoot()||!SafeEntry(path))return;
                 File.Move(temp,path,true);temp=null;
                 var files=new DirectoryInfo(root).EnumerateFiles("*.idx").Where(f=>IsOwnedIndex(f.Name)&&(f.Attributes&FileAttributes.ReparsePoint)==0).OrderBy(f=>f.LastWriteTimeUtc).ToArray();
                 long bytes=files.Sum(f=>f.Length);int count=files.Length;
@@ -72,7 +81,7 @@ internal sealed class App15DiskTextIndex
     {
         using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         var buffer=new byte[128*1024];int count;
-        while((count=input.Read(buffer,0,buffer.Length))>0){token.ThrowIfCancellationRequested();hash.AppendData(buffer,0,count);}
+        while(true){token.ThrowIfCancellationRequested();count=input.Read(buffer,0,buffer.Length);if(count==0)break;hash.AppendData(buffer,0,count);}
         token.ThrowIfCancellationRequested();return Convert.ToHexString(hash.GetHashAndReset());
     }
 }
