@@ -39,6 +39,8 @@ OutputBaseFilename=HELLENIKA-1.5-Preview-Setup-x64
 Compression=lzma2
 SolidCompression=yes
 UninstallDisplayIcon={app}\{#PreviewExe}
+; Do not force-close the reader or replace files while its preview session is open.
+AppMutex=Local\GSAppLabs.HELLENIKA.Reader.Preview15
 CloseApplications=no
 RestartApplications=no
 SetupIconFile=..\Hellenika.Desktop.Wpf\Resources\App15-preview.ico
