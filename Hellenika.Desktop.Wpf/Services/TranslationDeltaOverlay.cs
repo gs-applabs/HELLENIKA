@@ -356,6 +356,32 @@ internal sealed class TranslationDeltaOverlay
         }
     }
 
+    // Deterministic identity of the validated overlay inputs affecting this edition.
+    // Include old anchors and view flags, not merely the latest global pass number.
+    internal string SearchProjectionFingerprint(string work)
+    {
+        using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        void Field(string value)
+        {
+            var bytes=Encoding.UTF8.GetBytes(value);
+            Span<byte> size=stackalloc byte[4];
+            System.Buffers.Binary.BinaryPrimitives.WriteInt32LittleEndian(size,bytes.Length);
+            hash.AppendData(size);hash.AppendData(bytes);
+        }
+        Field("overlay-search-input-v1");Field(work);
+        if(_texts.TryGetValue(work,out var greek))
+            foreach(var row in greek.OrderBy(p=>p.Key,StringComparer.Ordinal))
+            {Field("el");Field(row.Key);Field(row.Value);}
+        if(_english.TryGetValue(work,out var english))
+            foreach(var row in english.OrderBy(p=>p.Key,StringComparer.Ordinal))
+            {Field("en");Field(row.Key);Field(row.Value.Text);Field(row.Value.Source);Field(row.Value.Note);}
+        foreach(var row in _baseGreek.Where(p=>p.Key.Work==work).OrderBy(p=>p.Key.Ref,StringComparer.Ordinal))
+        {Field("base-el");Field(row.Key.Ref);Field(row.Value.Old);Field(row.Value.Revised);}
+        foreach(var row in _baseEnglish.Where(p=>p.Key.Work==work).OrderBy(p=>p.Key.Ref,StringComparer.Ordinal))
+        {Field("base-en");Field(row.Key.Ref);Field(row.Value.Old);Field(row.Value.Revised);Field(row.Value.View?"view":"inline");}
+        return Convert.ToHexString(hash.GetHashAndReset());
+    }
+
     public void ApplyBaseTo(string work, Dictionary<string,string> greek, Dictionary<string,string> english,
         HashSet<string> greekDrafts, HashSet<string> englishDrafts)
     {
