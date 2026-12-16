@@ -26,7 +26,7 @@ internal sealed class StartupPresentation15
    if(input.ReadByte()!=-1)return new();
    var settings=JsonSerializer.Deserialize<StartupPresentation15>(bytes)??new();
    settings.IntroLanguage=settings.IntroLanguage=="english"?"english":"greek";
-   if(!IntroAvailable)settings.IntroAtStartup=false;
+   // Preserve the saved opt-in if the original asset is temporarily unavailable.
    return settings;
   }
   catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or JsonException or NotSupportedException){return new();}
@@ -42,7 +42,7 @@ internal sealed class StartupPresentation15
   }
   finally{if(File.Exists(tmp))File.Delete(tmp);}
  }
- internal static bool IntroAvailable=>false;
+ internal static bool IntroAvailable=>ApprovedIntro15.Available;
  internal static Window? ShowSplash(StartupPresentation15 settings)
  {
   if(!settings.Splash)return null;
@@ -62,12 +62,12 @@ internal sealed class StartupPresentation15
  }
  internal static void ShowSettings(Window owner)
  {
-  var settings=Load();var panel=new StackPanel{Margin=new Thickness(18)};
+  var settings=Load();bool introAvailable=IntroAvailable;var panel=new StackPanel{Margin=new Thickness(18)};
   var splash=new CheckBox{Content="Εμφάνιση splash screen κατά την εκκίνηση",IsChecked=settings.Splash,Margin=new Thickness(0,4,0,12)};
-  var intro=new CheckBox{Content="Προβολή εισαγωγικού βίντεο κατά την εκκίνηση",IsChecked=IntroAvailable&&settings.IntroAtStartup,IsEnabled=IntroAvailable,Margin=new Thickness(0,4,0,12)};
+  var intro=new CheckBox{Content="Προβολή εισαγωγικού βίντεο κατά την εκκίνηση",IsChecked=settings.IntroAtStartup,IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
   panel.Children.Add(splash);panel.Children.Add(intro);
-  panel.Children.Add(new TextBlock{Text=IntroAvailable?"Χρησιμοποιείται το εγκεκριμένο βίντεο της εφαρμογής. Η επιλογή ισχύει στην επόμενη εκκίνηση.":"Δεν υπάρχει εγκεκριμένο βίντεο στον παρόντα κλάδο. Η ρύθμιση παραμένει ανενεργή.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,12)});
-  var language=new ComboBox{ItemsSource=new[]{"greek","english"},SelectedItem=settings.IntroLanguage=="english"?"english":"greek",IsEnabled=IntroAvailable,Margin=new Thickness(0,4,0,12)};
+  panel.Children.Add(new TextBlock{Text=introAvailable?"Χρησιμοποιείται το εγκεκριμένο τοπικό βίντεο της εφαρμογής. Η αυτόματη αναπαραγωγή σέβεται τη μειωμένη κίνηση και την υψηλή αντίθεση.":"Δεν υπάρχει εγκεκριμένο βίντεο στον παρόντα κλάδο. Η ρύθμιση παραμένει ανενεργή.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,12)});
+  var language=new ComboBox{ItemsSource=new[]{"greek","english"},SelectedItem=settings.IntroLanguage=="english"?"english":"greek",IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
   System.Windows.Automation.AutomationProperties.SetName(language,"Γλώσσα χειριστηρίων εισαγωγής");panel.Children.Add(language);
   var actions=new WrapPanel();var save=new Button{Content="Αποθήκευση",IsDefault=true};var cancel=new Button{Content="Ακύρωση",IsCancel=true};actions.Children.Add(save);actions.Children.Add(cancel);panel.Children.Add(actions);
   var dialog=new Window{Owner=owner,Title="Ρυθμίσεις εισαγωγής και εκκίνησης",Width=520,MinWidth=360,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
@@ -75,7 +75,9 @@ internal sealed class StartupPresentation15
   dialog.SetResourceReference(Window.ForegroundProperty,"ForegroundBrush");
   dialog.SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(dialog);
   
-  save.Click+=(_,_)=>{try{settings.Splash=splash.IsChecked==true;settings.IntroAtStartup=IntroAvailable&&intro.IsChecked==true;settings.IntroLanguage=language.SelectedItem as string??"greek";settings.Save();dialog.DialogResult=true;}catch(Exception ex){MessageBox.Show(dialog,"Αποτυχία αποθήκευσης: "+ex.Message);}};
+  var replay=new Button{Content="Προβολή τώρα",IsEnabled=introAvailable};actions.Children.Add(replay);
+  replay.Click+=(_,_)=>{try{ApprovedIntro15.Play(language.SelectedItem as string??"greek",dialog);}catch(Exception ex){MessageBox.Show(dialog,"Η εισαγωγή δεν είναι διαθέσιμη: "+ex.Message);}};
+  save.Click+=(_,_)=>{try{settings.Splash=splash.IsChecked==true;if(introAvailable){settings.IntroAtStartup=intro.IsChecked==true;settings.IntroLanguage=language.SelectedItem as string??"greek";}settings.Save();dialog.DialogResult=true;}catch(Exception ex){MessageBox.Show(dialog,"Αποτυχία αποθήκευσης: "+ex.Message);}};
   dialog.ShowDialog();
  }
 }
