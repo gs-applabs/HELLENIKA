@@ -280,6 +280,9 @@ public partial class MainWindow : Window
         var dialog=new Window{Owner=this,Title="Στοιχεία έργου",Width=640,Height=580,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto}};
         dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
         author.Click+=(_,_)=>{dialog.Close();_viewModel.BrowseAuthor(work.AuthorId);};panel.Children.Add(author);
+        var authorDetails=new Button{Content="Στοιχεία συγγραφέα",HorizontalAlignment=HorizontalAlignment.Left};
+        authorDetails.Click+=(_,_)=>{dialog.Close();ShowAuthorDetails15(work.AuthorId);};
+        panel.Children.Add(authorDetails);
         Add("Σύνοψη",18,true);Add(_viewModel.BackcoverText);Add("Πηγές και άδειες",18,true);Add(_viewModel.SourcesText);
         var works=_repository.Works.Where(w=>w.AuthorId==work.AuthorId).OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.CurrentCulture).ToArray();
         Add($"Κατάλογος συγγραφέα · {works.Length} έργα",18,true);
