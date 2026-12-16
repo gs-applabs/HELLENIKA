@@ -48,6 +48,15 @@ public partial class App : Application
     }
     protected override void OnStartup(StartupEventArgs e)
     {
+        // Setup-only playback: no corpus load, reader profile, or production updater.
+        if(e.Args.Length==1&&e.Args[0]=="--play-preview-intro")
+        {
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            try{ApprovedIntro15.Play(System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName=="el"?"greek":"english",automatic:true);}
+            catch(Exception ex){UiTrace("INTRO: "+ex.Message);}
+            Shutdown(0);
+            return;
+        }
         if(e.Args.Length==2&&e.Args[0]=="--audit-edition-visuals")
         {
             try { EditorialAudit.Run(Path.GetFullPath(e.Args[1]));Shutdown(0); }
@@ -404,7 +413,15 @@ public partial class App : Application
         try
         {
             ShutdownMode=ShutdownMode.OnExplicitShutdown;
-            var splash=StartupPresentation15.ShowSplash(StartupPresentation15.Load());
+            var presentation=StartupPresentation15.Load();
+            if(presentation.IntroAtStartup)
+            {
+                // Load the reader's reduced-motion preference before showing media.
+                ThemeManager.Load();
+                try{ApprovedIntro15.Play(presentation.IntroLanguage,automatic:true);}
+                catch(Exception ex){UiTrace("INTRO: "+ex.Message);}
+            }
+            var splash=StartupPresentation15.ShowSplash(presentation);
             try{var window=new MainWindow();MainWindow=window;window.Show();}finally{splash?.Close();}
             ShutdownMode=ShutdownMode.OnMainWindowClose;
         }
