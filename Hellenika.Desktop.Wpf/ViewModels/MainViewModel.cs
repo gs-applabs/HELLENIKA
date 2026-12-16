@@ -17,6 +17,37 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private (string Work,string Section)? _noteTarget; // the section the note box belongs to
     private bool _noteDirty;
     internal PersonalReference15[] PersonalReferences15(){CommitNote();return _state.PersonalReferences15();}
+    internal sealed record PersonalLibraryRow(string WorkId,string SectionRef,string Kind,string Author,string Title,string Text,bool CatalogueMatch)
+    {
+        public string Caption=>$"{Kind} · {Author} — {Title} · {SectionRef}"+(CatalogueMatch?"":" · Χωρίς μοναδική αντιστοίχιση");
+        public string SearchKey=>GreekAlphabet.Key(Caption+" "+Text);
+    }
+    internal IReadOnlyList<PersonalLibraryRow> PersonalLibraryRows()
+    {
+        CommitNote();
+        var catalogue=_repository.Works.GroupBy(w=>w.Id,StringComparer.Ordinal)
+            .Where(g=>g.Count()==1).ToDictionary(g=>g.Key,g=>g.Single(),StringComparer.Ordinal);
+        return _state.PersonalReferences15().Select(reference=>{
+            var work=catalogue.GetValueOrDefault(reference.Work);
+            string text=reference.Kind=="Σημείωση"?_state.GetNote(reference.Work,reference.Section):
+                reference.Highlight?.Quote??"";
+            return new PersonalLibraryRow(reference.Work,reference.Section,reference.Kind,
+                work?.AuthorName??"Άγνωστος συγγραφέας",work?.Title??reference.Work,text,work!=null);
+        }).OrderBy(row=>GreekAlphabet.SortKey(row.Author),StringComparer.Ordinal)
+          .ThenBy(row=>GreekAlphabet.SortKey(row.Title),StringComparer.Ordinal)
+          .ThenBy(row=>row.SectionRef,StringComparer.Ordinal).ThenBy(row=>row.Kind,StringComparer.Ordinal).ToArray();
+    }
+    internal bool OpenPersonalLibraryRow(PersonalLibraryRow row)
+    {
+        var work=UniqueWorkFor(row.WorkId);
+        if(work==null||string.IsNullOrWhiteSpace(row.SectionRef))return false;
+        var book=ReferenceEquals(SelectedWork,work)?_detail:_repository.ReadBook(work);
+        if(book==null||book.Sections.Count(s=>s.Ref==row.SectionRef)!=1)return false;
+        SelectedWork=work;
+        if(!TryNavigateReference(row.WorkId,row.SectionRef))return false;
+        OpenCurrentTab();
+        return true;
+    }
     public string StateWarning=>_state.SaveError.Length>0?_state.SaveError:_state.LoadWarning;
     public string LoadWarning=>_state.LoadWarning;
     private IReadOnlyList<WorkRecord> _filtered=[];
