@@ -4,6 +4,8 @@ import argparse
 import copy
 import hashlib
 import json
+import os
+import tempfile
 from pathlib import Path
 import zipfile
 
@@ -170,20 +172,25 @@ def import_corpus(master, corpus, output, allow_rebase=False):
                 errors.append(str(e))
         require(not errors, 'Import blocked; originals unchanged:\n' + '\n'.join(errors))
         replacements['catalog.json'] = encode(catalog)
-        temp = output.with_name(output.name + '.tmp')
-        require(not temp.exists(), 'Temporary output already exists')
-        try:
+        # Stage on the destination filesystem, with a private temporary directory.
+        # A concurrent importer must never replace a candidate published by another process.
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix='.hellenika-import-', dir=output.parent) as directory:
+            temp = Path(directory) / 'candidate.zip'
             with zipfile.ZipFile(temp, 'w', compression=zipfile.ZIP_DEFLATED) as nz:
                 for info in cz.infolist():
                     nz.writestr(copy.copy(info), replacements[info.filename] if info.filename in replacements else cz.read(info.filename))
             with zipfile.ZipFile(temp) as nz:
                 checked_zip(nz)
                 require(nz.namelist() == cz.namelist(), 'Corpus inventory changed')
-                require(all(nz.read(n) == cz.read(n) for n in cz.namelist() if n not in replacements), 'Unrelated data changed')
-            temp.replace(output)
-        finally:
-            if temp.exists():
-                temp.unlink()
+                for name in cz.namelist():
+                    expected = replacements[name] if name in replacements else cz.read(name)
+                    require(nz.read(name) == expected, 'Staged member mismatch: ' + name)
+            with temp.open('rb') as stream:
+                os.fsync(stream.fileno())
+            # Hard-link admission is atomic and refuses an existing destination.
+            # Unsupported filesystems fail closed; never fall back to replace().
+            os.link(temp, output)
     return {'editions_merged': len(replacements) - 1, 'master_coverage': counts, 'output': str(output)}
 
 
