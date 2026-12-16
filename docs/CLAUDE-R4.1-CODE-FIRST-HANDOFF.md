@@ -1,4 +1,4 @@
-# HELLENIKA — cumulative R4.1 code-first handoff (01–03)
+# HELLENIKA — cumulative R4.1 code-first handoff (01–04)
 
 Scope: isolated preview branch `chatgpt/app-1.5-uiux`, source changes only. Production main importer is separately maintained. No release authorization. No new builds, native runs, tests or certification by ChatGPT for these passes. Refresh exact heads before acting; preserve parallel changes and the existing 0.6.1 ABI/hash gate. The approved OPSIS.UI 0.7.0 producer and consumer admission remain separate.
 
@@ -47,3 +47,17 @@ After approval, supply `Hellenika.Desktop.Wpf/Resources/hellenika-intro.mp4` and
 - On disposable Windows .NET 11: compile exact branch, run existing suites, investigate first real failure, validate shared UI, 960x620 triple pane, DPI, keyboard/screen reader, high contrast transition and reduced motion. Static inspection identified legacy smoke-reader checks for heart/star prefixes despite current text labels; verify underlying state assertions and reconcile stale UI assertions without weakening them.
 - Use isolated fixture profiles and real corpus only for approved offline acceptance, including overlay and sidecar hash checks, stable reference ambiguity, duplicate/corrupt notes, import conflict/no-overwrite, cache fallback, A5 five modes, PDF/DOCX/HTML/EPUB/TXT. Verify installer mutex, uninstall/reinstall, no profile loss, updater bad hash/non-PE/cancel and stable-vs-preview isolation. Updater checks PE structure, not Authenticode. Reparse-point checks are defensive, not a race-proof boundary.
 - Report source residuals separately from certification; no release without explicit approval. Editorial synopses, artwork, translations and actual video remain their own content lane. This handoff supplements, not replaces, the previous editorial cumulative package.
+
+## PASS 04 — additional functional source implementation only
+
+| Commit | Scope |
+|---|---|
+| 820f4e2bfc5c45db095aa01555266007d1761d09 | Personal passage index and stable opening |
+| f8e716a56b13e675507ef1174c26e0c7e1a93980 | Cross-work browser and note/quote detail |
+| 794952282482beeaf5d96908fb6af553f5db734f | Library navigation entry |
+| e3a7b09ced2862215f9842a0a883d52057a3e585 | Standalone author detail, filters and existing source metadata |
+| 168ade78131341c73731715bd480d74340b415bf | Author catalogue detail entry |
+| 0a54b4e8ef033797b2acceb00918f9b01cde8a23 | Accessible binding |
+| afa3f4422d3721736fef6b5167e558844c346cd3 | Work-to-author navigation |
+
+Scope is implementation only per owner direction. Claude owns compilation, testing, final improvements and corrections, certification and evidence. No new test changes or execution, release, shared pin change, or corpus content edits in PASS 04. Personal index uses local profile records; author page reuses existing chronology and geographical metadata without increasing data coverage. Confirm actual WPF compilation and native behavior before assigning acceptance. Registry: https://github.com/gs-applabs/gs-applabs/commit/891d8e7c218706f3791549e347f16024b96310d1 . Cumulative 32 source commits across PASS 01–04. No new measured overall completion percentage.
