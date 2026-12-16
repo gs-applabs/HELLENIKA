@@ -207,6 +207,23 @@ public sealed class LibraryRepository : IDisposable
     public int SynopsisCount=>Works.Count(work=>_backcovers.TryGetValue(work.Id,out var paragraphs)
         && paragraphs.Length>=2 && paragraphs.Take(2).All(p=>!string.IsNullOrWhiteSpace(p)));
 
+    // Projection schema: ref, label, ancient, modern and English as emitted by
+    // ReadBook. Bump this version whenever their extraction semantics change.
+    // The global archive hash and assembly MVID are intentionally not part of
+    // this key: unrelated edits must not invalidate an unchanged edition.
+    private const string SearchProjectionVersion="hellenika-search-projection-v2";
+    internal string SearchProjectionKey(WorkRecord work,CancellationToken token)
+    {
+        token.ThrowIfCancellationRequested();
+        var entry=_archive.GetEntry("editions/"+work.Bundle+".json")
+            ??throw new InvalidDataException("Missing edition: "+work.Bundle);
+        using var stream=entry.Open();
+        string edition=App15DiskTextIndex.Fingerprint(stream,token);
+        token.ThrowIfCancellationRequested();
+        string overlay=_translationDeltas.SearchProjectionFingerprint(work.Id);
+        // JSON string tuple preserves exact boundaries even for unusual identifiers.
+        return JsonSerializer.Serialize(new[]{SearchProjectionVersion,work.Id,work.Bundle,edition,overlay});
+    }
     public BookDetail ReadBook(WorkRecord work)
     {
         using var doc=ReadJson("editions/"+work.Bundle+".json");var root=doc.RootElement;
