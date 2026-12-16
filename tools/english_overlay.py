@@ -82,15 +82,17 @@ def apply_section_notes(rows, bindings, documents):
             if wid not in rows or "section_notes" not in work:
                 continue
             notes = work["section_notes"]
-            require(len(notes) == len(rows[wid]), "incomplete bilingual apparatus: " + wid)
+            refs = {note["ref"] for note in notes}
+            require(len(refs) == len(notes) and set(rows[wid]) <= refs, "incomplete or duplicate bilingual apparatus: " + wid)
             for note in notes:
                 ref = note["ref"]
                 key = (wid, ref)
-                require(ref in rows[wid] and key in bindings and key not in seen, "unknown or duplicate apparatus ref")
+                require(key in bindings and key not in seen, "unknown or duplicate apparatus ref")
                 require((note["label"], note["source_grc_sha256"]) == bindings[key]
                         and note["status"] == "AI_EDITORIAL_REVIEWED_INDEPENDENT_REVIEW_PENDING"
                         and note["el"].strip() and note["en"].strip(), "invalid bilingual apparatus")
-                rows[wid][ref]["editorial_note"] = "Ελληνικά: " + note["el"] + "\n\nEnglish: " + note["en"]
+                if ref in rows[wid]:
+                    rows[wid][ref]["editorial_note"] = "Ελληνικά: " + note["el"] + "\n\nEnglish: " + note["en"]
                 seen.add(key)
 
 
@@ -111,8 +113,12 @@ def active_rows(archive, catalog, base_hash, index_path=INDEX, packs_dir=PACKS):
         pack = json.loads(raw)
         rows = validate_pack(archive, works, pack, base_hash, result)
         for candidate in pack["works"]:
-            for entry in candidate["entries"]:
-                bindings[(candidate["work_id"], entry["ref"])] = (entry["label"], entry["source_grc_sha256"])
+            wid = candidate["work_id"]
+            # Full-work apparatus may include original English as well as added rows.
+            # Bind every note to the immutable source, never to an unverified label.
+            edition = json.loads(archive.read("editions/" + works[wid]["bundle"] + ".json"))
+            for entry in edition["sections"]:
+                bindings[(wid, str(entry["ref"]))] = (entry["label"], hashlib.sha256(entry["grc"].encode("utf-8")).hexdigest())
         require(sum(map(len, rows.values())) == item["new_en"], "index package count mismatch")
         result.update(rows)
     require(sum(map(len, result.values())) == index["expected_new_en"], "index total mismatch")
