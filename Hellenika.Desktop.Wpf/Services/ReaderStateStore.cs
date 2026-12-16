@@ -195,7 +195,11 @@ public sealed class ReaderStateStore
     }
     public void RemoveHighlight(string id)
     {
-        _state.Highlights.RemoveAll(h=>h!=null&&h.Id==id);Save();
+        // A damaged or imported profile may contain repeated identifiers.
+        // Never remove several personal records as a side effect of one action.
+        var matches=_state.Highlights.Where(h=>h!=null&&h.Id==id).Take(2).ToArray();
+        if(matches.Length!=1)return;
+        _state.Highlights.Remove(matches[0]);Save();
     }
     public string Mode => _state.Mode;
     public double FontSize => _state.FontSize;
@@ -282,11 +286,11 @@ public sealed class ReaderStateStore
         foreach(var mark in incoming.Highlights)
         {
             if(mark==null||string.IsNullOrWhiteSpace(mark.Id))continue;
-            var existing=_state.Highlights.FirstOrDefault(x=>x!=null&&x.Id==mark.Id);
-            if(existing==null){_state.Highlights.Add(mark);added++;}
-            else if(!Equals(existing,mark))conflicts++;
+            var existing=_state.Highlights.Where(x=>x!=null&&x.Id==mark.Id).Take(2).ToArray();
+            if(existing.Length==0){_state.Highlights.Add(mark);added++;}
+            else if(existing.Length!=1||!Equals(existing[0],mark))conflicts++;
         }
-        return (added,conflicts,added==0||Save());
+        return (added,conflicts,added==0?Flush():Save());
     }
     private static void RejectDuplicateProperties(JsonElement element)
     {
