@@ -98,6 +98,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private string? _letterFilter;
     private bool _isAuthorView;
     private int _sectionIndex;
+    private bool _preserveUnresolvedPosition;
     private double _readerFontSize=20;
     private const int PageSize=30;
 
@@ -250,7 +251,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
             }
             Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));Changed(nameof(SelectedWorkMeta));Changed(nameof(SelectedAuthorMeta));Changed(nameof(SelectionActionLabel));
-            _detail=null;_sectionIndex=0;ReadError="";
+            _detail=null;_sectionIndex=0;_preserveUnresolvedPosition=false;ReadError="";
             _editionIndex=0;
             if(value!=null)
             {
@@ -258,8 +259,17 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 {
                     _detail=_repository.ReadBook(value);
                     string saved=_state.PositionFor(value.Id);
-                    var idx=_detail.Sections.ToList().FindIndex(s=>s.Ref==saved);
-                    if(idx>=0) _sectionIndex=idx;
+                    if(!string.IsNullOrEmpty(saved))
+                    {
+                        var indices=_detail.Sections.Select((section,index)=>(section,index))
+                            .Where(x=>x.section.Ref==saved).Take(2).ToArray();
+                        if(indices.Length==1)_sectionIndex=indices[0].index;
+                        else
+                        {
+                            _preserveUnresolvedPosition=true;
+                            ReadError="Η αποθηκευμένη αναφορά δεν είναι μοναδική ή δεν υπάρχει. Διατηρήθηκε για έλεγχο· επιλέξτε έγκυρη ενότητα για νέα θέση.";
+                        }
+                    }
                 }
                 catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
             }
@@ -283,6 +293,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         {
             if (_detail == null || value < 0 || value >= _detail.Sections.Count || value == _sectionIndex) return;
             _sectionIndex = value;
+            _preserveUnresolvedPosition=false;
             RefreshSection();
         }
     }
@@ -406,7 +417,10 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void SetMode(string mode){_mode=mode;Changed(nameof(ReaderMode));RefreshSection();}
     private void SavePosition()
     {
-        if(SelectedWork!=null&&Current!=null)_state.SavePosition(SelectedWork.Id,Current.Ref,_mode,_readerFontSize);
+        if(_preserveUnresolvedPosition||SelectedWork is not { } work||Current is not { } section||
+           string.IsNullOrWhiteSpace(section.Ref)||_repository.Works.Count(w=>w.Id==work.Id)!=1||
+           _detail!.Sections.Count(s=>s.Ref==section.Ref)!=1)return;
+        _state.SavePosition(work.Id,section.Ref,_mode,_readerFontSize);
     }
     private void RefreshSection()
     {
@@ -422,7 +436,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void ChangeSection(int delta)
     {
         if(_detail==null)return;
-        _sectionIndex=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));RefreshSection();
+        int next=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));
+        if(next!=_sectionIndex)_preserveUnresolvedPosition=false;
+        _sectionIndex=next;RefreshSection();
     }
     private void ToggleBookmark()
     {
@@ -447,6 +463,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     };
     public sealed record ReaderSearchResult(int SectionIndex,string Section,string Language,string Excerpt)
     {
+        public string WorkId {get;init;}="";
+        public string SectionRef {get;init;}="";
         public string Caption=>$"{Section} · {Language} — {Excerpt}";
     }
     public IReadOnlyList<ReaderSearchResult> FindAllInWork(string query,int limit=300)
@@ -463,11 +481,23 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 if(at<0)continue;
                 int start=Math.Max(0,at-45),end=Math.Min(pair.Item2.Length,at+Math.Max(length,100));
                 string excerpt=(start>0?"…":"")+pair.Item2[start..end]+(end<pair.Item2.Length?"…":"");
-                results.Add(new(i,section.Label,pair.Item1,excerpt));
+                results.Add(new(i,section.Label,pair.Item1,excerpt){WorkId=SelectedWork?.Id??"",SectionRef=section.Ref});
                 if(results.Count>=limit)return results;
             }
         }
         return results;
+    }
+    public bool TryNavigateSearchResult(ReaderSearchResult result)
+    {
+        if(_detail==null||SelectedWork is not { } work||work.Id!=result.WorkId||
+           _repository.Works.Count(w=>w.Id==work.Id)!=1||string.IsNullOrWhiteSpace(result.SectionRef))return false;
+        var matches=_detail.Sections.Select((section,index)=>(section,index))
+            .Where(x=>x.section.Ref==result.SectionRef).Take(2).ToArray();
+        if(matches.Length!=1)return false;
+        _preserveUnresolvedPosition=false;
+        _sectionIndex=matches[0].index;
+        RefreshSection();
+        return true;
     }
     private void FindNext()
     {
@@ -481,7 +511,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
             var index=(start+step)%count;
             var s=_detail.Sections[index];
             if(!(Matches(s.Ancient)||Matches(s.Modern)||Matches(s.English)||Matches(s.Label)))continue;
-            if(index!=_sectionIndex){_sectionIndex=index;RefreshSection();}
+            if(index!=_sectionIndex){_preserveUnresolvedPosition=false;_sectionIndex=index;RefreshSection();}
             if(ShowMatch(0,0))return;
             _found=null;
             FindStatus=$"Βρέθηκε στην ενότητα {index+1}/{count}, σε τίτλο ή γλώσσα που δεν εμφανίζεται τώρα.";
