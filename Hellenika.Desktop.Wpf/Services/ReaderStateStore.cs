@@ -37,7 +37,7 @@ public sealed class ReaderStateStore
     private enum LoadProblem { None, Missing, Damaged, Unreadable }
     public static ReaderStateStore Open(string? path=null)
     {
-        path??=Path.Combine(ProfilePaths.Root,"reader-state.json");
+        path=Path.GetFullPath(path??Path.Combine(ProfilePaths.Root,"reader-state.json"));
         // Recovery can rename a corrupt primary. Take the same cross-process
         // lease as Save before inspecting or moving it, so a concurrent writer
         // cannot replace the inspected file before recovery sets it aside.
@@ -99,7 +99,15 @@ public sealed class ReaderStateStore
         catch(UnauthorizedAccessException){problem=LoadProblem.Unreadable;return null;}
         try
         {
-            var parsed = JsonSerializer.Deserialize<State>(json);
+            using var document=JsonDocument.Parse(json);
+            RejectDuplicateProperties(document.RootElement);
+            // Do not mistake unrelated JSON for an empty, valid reader profile.
+            if(document.RootElement.ValueKind!=JsonValueKind.Object||
+               !document.RootElement.TryGetProperty(nameof(State.LastWork),out _)||
+               !document.RootElement.TryGetProperty(nameof(State.Notes),out var notes)||
+               (notes.ValueKind!=JsonValueKind.Object&&notes.ValueKind!=JsonValueKind.Null))
+            {problem=LoadProblem.Damaged;return null;}
+            var parsed = document.RootElement.Deserialize<State>();
             if (parsed != null)
             {
                 parsed.RecentWorks=(parsed.RecentWorks??[]).Where(x=>!string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.Ordinal).Take(50).ToList();
@@ -143,7 +151,7 @@ public sealed class ReaderStateStore
     }
     public string LastWork => _state.LastWork;
     public string LastSection => _state.LastSection;
-    public string PositionFor(string workId)=>_state.Positions.GetValueOrDefault(workId,"");
+    public string PositionFor(string workId)=>_state.Positions.GetValueOrDefault(workId,"")??"";
     public bool IsFavorite(string workId)=>_state.Favorites.Contains(workId);
     public void ToggleFavorite(string workId)
     {
@@ -193,8 +201,8 @@ public sealed class ReaderStateStore
     public double FontSize => _state.FontSize;
     public int BookmarkCount => _state.Bookmarks.Count;
     public bool IsBookmarked(string workId, string sectionRef) => _state.Bookmarks.Contains(Key(workId,sectionRef));
-    public bool HasBookmarks(string workId) => _state.Bookmarks.Any(x=>x.StartsWith(workId+"::",StringComparison.Ordinal));
-    public string GetNote(string workId, string sectionRef) => _state.Notes.GetValueOrDefault(Key(workId,sectionRef), "");
+    public bool HasBookmarks(string workId) => _state.Bookmarks.Any(x=>x!=null&&x.StartsWith(workId+"::",StringComparison.Ordinal));
+    public string GetNote(string workId, string sectionRef) => _state.Notes.GetValueOrDefault(Key(workId,sectionRef), "")??"";
     public void ToggleBookmark(string workId, string sectionRef)
     {
         var key=Key(workId,sectionRef);
