@@ -317,6 +317,7 @@ public static class A5BookPrintService
     }
     private static IEnumerable<double> Compose(FixedDocument document,WorkRecord work,BookDetail detail,string mode,Action<int>? navigate)
     {
+        ReadingExportService.RequireSupportedMode(mode);
         AddCover(document,work);
         var title=MakePage();title.Tag="title";
         var titlePanel=new StackPanel{Width=Width-Mm(38)};
