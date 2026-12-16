@@ -351,9 +351,8 @@ public partial class MainWindow : Window
         {
             var result=await Task.Run(()=>{
                 using var source=OverlayResources.OpenLibrary();
-                // Exact archive plus compiled resource identity covers the embedded translation overlay.
-                string revision=App15DiskTextIndex.Fingerprint(source,stop.Token)+":"+typeof(LibraryRepository).Module.ModuleVersionId;
-                source.Position=0;
+                // The repository validates its canonical corpus and embedded overlay.
+                // Cache keys are now edition-specific, so unchanged books survive a corpus update.
                 using var repo=new LibraryRepository(source);
                 var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
                 var hits=new App15TopResults<LibraryHit15>(300);int done=0,failed=0,cached=0;
@@ -363,7 +362,7 @@ public partial class MainWindow : Window
                     stop.Token.ThrowIfCancellationRequested();
                     try
                     {
-                        string key=revision+":"+work.Id+":"+work.Bundle;
+                        string key=repo.SearchProjectionKey(work,stop.Token);
                         var sections=index.Read<IndexedSection15[]>(key);
                         if(sections!=null&&sections.All(s=>s!=null&&s.Ref!=null&&s.Label!=null&&s.Ancient!=null&&s.Modern!=null&&s.English!=null))cached++;
                         else
