@@ -16,8 +16,20 @@
 #if GetFileVersion(PayloadDir + "\Hellenika.Desktop.Wpf.dll") != "1.5.0.0"
   #error Wrong application file version; preview 1.5 required
 #endif
-#if GetFileVersion(PayloadDir + "\Opsis.UI.Wpf.dll") != "0.6.1.0"
-  #error Wrong shared WPF library version; pinned 0.6.1 required
+#define WpfPinFile ExpandFileName(PayloadDir + "\opsis-wpf-pin.ini")
+#if !FileExists(WpfPinFile)
+  #error Missing canonical WPF publish pin
+#endif
+#define WpfPinnedVersion ReadIni(WpfPinFile, "Wpf", "FileVersion", "")
+#define WpfPinnedHash ReadIni(WpfPinFile, "Wpf", "Sha256", "")
+#if WpfPinnedVersion == "" || Len(WpfPinnedHash) != 64
+  #error Incomplete WPF publish pin
+#endif
+#if GetFileVersion(PayloadDir + "\Opsis.UI.Wpf.dll") != WpfPinnedVersion
+  #error Wrong shared WPF library product version
+#endif
+#if LowerCase(GetSHA256OfFile(PayloadDir + "\Opsis.UI.Wpf.dll")) != LowerCase(WpfPinnedHash)
+  #error Shared WPF library does not match the publish pin
 #endif
 #define ProductID "GSAppLabs.HELLENIKA.Preview15"
 [Setup]

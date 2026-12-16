@@ -1,4 +1,5 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="OpsisWpfPinnedFileVersion;OpsisWpfPinnedSha256;OpsisWpfPinnedSource;OpsisWpfPinnedDeliveryCommit">
+  <Import Project="OpsisWpfPin.props" />
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net11.0-windows</TargetFramework>
@@ -114,12 +115,12 @@
     <Reference Include="$(OpsisWpfDll)"><HintPath>$(OpsisWpfDll)</HintPath><Private>true</Private></Reference>
   </ItemGroup>
   <Target Name="RequireOpsisWpf061" BeforeTargets="ResolveReferences">
-    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Supply the certified .NET 11 Opsis.UI.Wpf 0.6.1 DLL using -p:OpsisWpfDll=path. No WinForms or .NET 10 DLL substitution." />
+    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Supply the pinned .NET 11 Opsis.UI.Wpf DLL using -p:OpsisWpfDll=path. No WinForms or .NET 10 DLL substitution." />
     <GetFileHash Files="$(OpsisWpfDll)" Algorithm="SHA256"><Output TaskParameter="Hash" PropertyName="_OpsisWpfActualHash"/></GetFileHash>
     <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(OpsisWpfExpectedSha256)' != ''" Text="An alternative hash is allowed only in explicit candidate certification mode." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(GITHUB_ACTIONS)' != 'true'" Text="Candidate certification requires GitHub Actions." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And !$([System.Text.RegularExpressions.Regex]::IsMatch('$(OpsisWpfExpectedSha256)', '^[A-Fa-f0-9]{64}$'))" Text="Candidate certification requires a valid expected SHA256." />
-    <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(_OpsisWpfActualHash)' != '7DBA792BC8721780EF1F405CE485A4E7798D7AE316D3DFBFE58B5049A9C086AB'" Text="WPF binary differs from the pinned 0.6.1 package." />
+    <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(_OpsisWpfActualHash)' != '$(OpsisWpfPinnedSha256)'" Text="WPF binary differs from the canonical pinned package." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(_OpsisWpfActualHash)' != '$(OpsisWpfExpectedSha256)'" Text="WPF binary differs from the verified CI candidate." />
     <GetAssemblyIdentity AssemblyFiles="$(OpsisWpfDll)"><Output TaskParameter="Assemblies" ItemName="_OpsisWpfIdentity"/></GetAssemblyIdentity>
     <Error Condition="'%(_OpsisWpfIdentity.Name)' != 'Opsis.UI.Wpf' Or '%(_OpsisWpfIdentity.Version)' != '0.6.1.0'" Text="Wrong WPF assembly identity." />
@@ -134,11 +135,26 @@
   </Target>
   <!-- Validate the actual product version in candidate mode; ABI and exact
        SHA-256 admission remain separate. Existing certified production pins stay intact. -->
-  <Target Name="VerifyOpsisWpf070ProductVersion" BeforeTargets="ResolveReferences"
-          Condition="'$(OpsisWpfCertification)' == 'true'">
-    <Error Condition="'$(GITHUB_ACTIONS)' != 'true'" Text="Candidate version admission requires GitHub Actions." />
-    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="OPSIS.UI 0.7.0 candidate missing." />
-    <Exec EnvironmentVariables="OPSIS_WPF_CANDIDATE=$(OpsisWpfDll)"
-          Command="powershell.exe -NoProfile -NonInteractive -Command &quot;if ([Diagnostics.FileVersionInfo]::GetVersionInfo($env:OPSIS_WPF_CANDIDATE).FileVersion -ne '0.7.0.0') { throw 'Expected OPSIS.UI.Wpf product file version 0.7.0.0' }&quot;" />
+  <Target Name="VerifyOpsisWpf070ProductVersion" BeforeTargets="ResolveReferences">
+    <PropertyGroup>
+      <_OpsisExpectedProductVersion>$(OpsisWpfPinnedFileVersion)</_OpsisExpectedProductVersion>
+      <_OpsisExpectedProductVersion Condition="'$(OpsisWpfCertification)' == 'true'">0.7.0.0</_OpsisExpectedProductVersion>
+    </PropertyGroup>
+    <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(GITHUB_ACTIONS)' != 'true'" Text="Candidate version admission requires GitHub Actions." />
+    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Selected OPSIS.UI WPF reference is missing." />
+    <Exec EnvironmentVariables="OPSIS_WPF_CANDIDATE=$(OpsisWpfDll);OPSIS_WPF_EXPECTED_VERSION=$(_OpsisExpectedProductVersion)"
+          Command="powershell.exe -NoProfile -NonInteractive -Command &quot;if ([Diagnostics.FileVersionInfo]::GetVersionInfo($env:OPSIS_WPF_CANDIDATE).FileVersion -ne $env:OPSIS_WPF_EXPECTED_VERSION) { throw 'Wrong OPSIS.UI.Wpf product file version' }&quot;" />
+  </Target>
+  <!-- Installer consumes the exact source pin emitted by a successful non-candidate publish.
+       The assembly ABI stays frozen independently of the product version. -->
+  <Target Name="EmitOpsisWpfInstallerPin" AfterTargets="Publish" Condition="'$(OpsisWpfCertification)' != 'true'">
+    <Error Condition="!Exists('$(PublishDir)Opsis.UI.Wpf.dll')" Text="Missing WPF library in published payload." />
+    <GetFileHash Files="$(PublishDir)Opsis.UI.Wpf.dll" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_OpsisWpfPublishHash"/>
+    </GetFileHash>
+    <Error Condition="'$(_OpsisWpfPublishHash)' != '$(OpsisWpfPinnedSha256)'" Text="Published WPF library does not match canonical pin." />
+    <WriteLinesToFile File="$(PublishDir)opsis-wpf-pin.ini"
+      Lines="[Wpf];FileVersion=$(OpsisWpfPinnedFileVersion);Sha256=$(OpsisWpfPinnedSha256);Source=$(OpsisWpfPinnedSource);DeliveryCommit=$(OpsisWpfPinnedDeliveryCommit)"
+      Overwrite="true" Encoding="ASCII" />
   </Target>
 </Project>
