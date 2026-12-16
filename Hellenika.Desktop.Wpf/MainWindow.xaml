@@ -192,7 +192,7 @@
       <ListBox.ItemTemplate><DataTemplate><Border Margin="3" Padding="12,10" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" CornerRadius="9">
        <DockPanel>
         <Path DockPanel.Dock="Left" Data="M2,7 L13,1 L24,7 Z M4,10 H22 M6,10 V21 M12,10 V21 M19,10 V21 M3,21 H23 M1,24 H25" Stroke="{DynamicResource AccentBrush}" StrokeThickness="1.6" StrokeLineJoin="Round" Margin="0,0,12,0" VerticalAlignment="Center"/>
-        <Button DockPanel.Dock="Right" Content="Στοιχεία" Click="AuthorDetails15_OnClick" AutomationProperties.Name="{Binding Name, StringFormat=Στοιχεία συγγραφέα: {0}}" VerticalAlignment="Center" Margin="8,0,0,0" Padding="6,3"/>
+        <Button DockPanel.Dock="Right" Content="Στοιχεία" Click="AuthorDetails15_OnClick" AutomationProperties.Name="{Binding Name, StringFormat='Στοιχεία συγγραφέα: {0}'}" VerticalAlignment="Center" Margin="8,0,0,0" Padding="6,3"/>
         <StackPanel><TextBlock Text="{Binding Name}" TextWrapping="Wrap" Foreground="{DynamicResource ForegroundBrush}" FontFamily="Georgia" FontSize="17"/><TextBlock Text="{Binding WorkCount, StringFormat={}{0:N0} έργα}" Foreground="{DynamicResource MutedBrush}" FontSize="12" Margin="0,3,0,0"/></StackPanel>
        </DockPanel>
       </Border></DataTemplate></ListBox.ItemTemplate>
