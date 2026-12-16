@@ -57,10 +57,10 @@ public sealed class MainViewModel : INotifyPropertyChanged
         if(string.Equals(_collectionFilter,name,StringComparison.OrdinalIgnoreCase))SelectAuthor(null);
         Changed(nameof(CollectionNames));return true;
     }
-    public bool InCollection(string name)=>SelectedWork!=null&&_state.CollectionContains(name,SelectedWork.Id);
+    public bool InCollection(string name)=>_selectedWorkUnique&&SelectedWork!=null&&_state.CollectionContains(name,SelectedWork.Id);
     public bool ToggleCollectionWork(string name)
     {
-        if(SelectedWork==null||!_state.ToggleCollectionWork(name,SelectedWork.Id))return false;
+        if(!_selectedWorkUnique||SelectedWork==null||!_state.ToggleCollectionWork(name,SelectedWork.Id))return false;
         if(_collectionFilter!=null)RefreshFilter();
         return true;
     }
@@ -74,14 +74,14 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private bool _openingTab;
     public ObservableCollection<WorkRecord> OpenTabs {get;}=[];
     public WorkRecord? ActiveTab {get=>_selectedWork;set{if(value!=null)SelectedWork=value;}}
-    public string FavoriteLabel=>SelectedWork!=null&&_state.IsFavorite(SelectedWork.Id)?"Στα αγαπημένα":"Αγαπημένο";
+    public string FavoriteLabel=>_selectedWorkUnique&&SelectedWork!=null&&_state.IsFavorite(SelectedWork.Id)?"Στα αγαπημένα":"Αγαπημένο";
     public ICommand FavoritesCommand {get;}
     public ICommand ToggleFavoriteCommand {get;}
     public ICommand CloseTabCommand {get;}
     public void OpenCurrentTab()
     {
         if(SelectedWork==null||!CanExport)return;
-        _state.RecordOpened(SelectedWork.Id);
+        if(_selectedWorkUnique)_state.RecordOpened(SelectedWork.Id);
         if(!OpenTabs.Contains(SelectedWork))OpenTabs.Add(SelectedWork);
         SavePosition();
         Changed(nameof(ActiveTab));
@@ -165,7 +165,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         AristotleCommand=new RelayCommand(_=>SelectAuthor("hgw"));
         BookmarkedWorksCommand=new RelayCommand(_=>ShowBookmarkedWorks());
         FavoritesCommand=new RelayCommand(_=>{_collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=true;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();});
-        ToggleFavoriteCommand=new RelayCommand(_=>{if(SelectedWork is { } w){_state.ToggleFavorite(w.Id);Changed(nameof(FavoriteLabel));if(_favoritesOnly)RefreshFilter();}},_=>SelectedWork!=null);
+        ToggleFavoriteCommand=new RelayCommand(_=>{if(_selectedWorkUnique&&SelectedWork is { } w){_state.ToggleFavorite(w.Id);Changed(nameof(FavoriteLabel));if(_favoritesOnly)RefreshFilter();}},_=>_selectedWorkUnique&&SelectedWork!=null);
         CloseTabCommand=new RelayCommand(_=>CloseTab(),_=>SelectedWork!=null&&OpenTabs.Contains(SelectedWork));
         PreviousPageCommand=new RelayCommand(_=>ChangePage(-1),_=>_page>0);
         NextPageCommand=new RelayCommand(_=>ChangePage(1),_=>_page+1<PageCount);
@@ -179,11 +179,11 @@ public sealed class MainViewModel : INotifyPropertyChanged
         SetTripleCommand=new RelayCommand(_=>SetMode("Τρεις γλώσσες"));
         IncreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Min(34,ReaderFontSize+2));
         DecreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Max(14,ReaderFontSize-2));
-        ToggleBookmarkCommand=new RelayCommand(_=>ToggleBookmark(),_=>Current!=null);
-        SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>Current!=null);
+        ToggleBookmarkCommand=new RelayCommand(_=>ToggleBookmark(),_=>CanAnnotate);
+        SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>CanAnnotate);
         FindNextCommand=new RelayCommand(_=>FindNext(),_=>Current!=null&&!string.IsNullOrWhiteSpace(_findText));
         RefreshFilter();
-        var last=_repository.Works.FirstOrDefault(w=>w.Id==(_state.RecentWorkIds.FirstOrDefault()??_state.LastWork));
+        var last=_state.RecentWorkIds.Append(_state.LastWork).Select(UniqueWorkFor).OfType<WorkRecord>().FirstOrDefault();
         if(last!=null)
         {
             if(!PageItems.Contains(last)) { _authorFilter=null;RefreshFilter(); }
@@ -200,7 +200,13 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
     public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
-    public IReadOnlyList<WorkRecord> RecentWorks15=>_state.RecentWorkIds.Select(id=>_repository.Works.FirstOrDefault(w=>w.Id==id)).OfType<WorkRecord>().ToArray();
+    private WorkRecord? UniqueWorkFor(string? id)
+    {
+        if(string.IsNullOrWhiteSpace(id))return null;
+        var matches=_repository.Works.Where(w=>w.Id==id).Take(2).ToArray();
+        return matches.Length==1?matches[0]:null;
+    }
+    public IReadOnlyList<WorkRecord> RecentWorks15=>_state.RecentWorkIds.Select(UniqueWorkFor).OfType<WorkRecord>().ToArray();
     public (int Added,int Conflicts,bool Saved) MergeReaderSnapshot(string path)
     {
         CommitNote();
@@ -334,18 +340,20 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Hellenika.Desktop.Wpf.Views.BackcoverPrintData? EditionBackcover=>
         EditionWork is { } work && EditionDetail is { } detail ? new(work,detail):null;
     public ReadingSection? CurrentSection=>Current;
-    public IReadOnlyList<ReadingHighlight> CurrentHighlights=>SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
+    public bool CanAnnotate=>_selectedWorkUnique&&Current is { } section&&_uniqueSectionRefs.Contains(section.Ref)&&!_preserveUnresolvedPosition;
+    public string AnnotationIdentityWarning=>Current!=null&&!CanAnnotate?"Οι προσωπικές σημειώσεις και οι επισημάνσεις είναι ανενεργές μέχρι να επιλεγεί μοναδική, έγκυρη αναφορά.":"";
+    public IReadOnlyList<ReadingHighlight> CurrentHighlights=>CanAnnotate&&SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
     public string TextForLanguage(string language)=>language switch{"grc"=>Current?.Ancient??"","el"=>Current?.Modern??"","en"=>Current?.English??"",_=>""};
     public bool AddHighlight(string language,int start,int length,string quote,string color)
     {
-        if(SelectedWork is not { } work||Current is not { } section||length<=0||length>4000)return false;
+        if(!CanAnnotate||SelectedWork is not { } work||Current is not { } section||length<=0||length>4000)return false;
         string text=TextForLanguage(language);
         if(start<0||start>text.Length||length>text.Length-start||text.Substring(start,length)!=quote||string.IsNullOrWhiteSpace(quote))return false;
         _state.AddHighlight(new(Guid.NewGuid().ToString("N"),work.Id,section.Ref,language,start,length,quote,color,AnnotationText.Fingerprint(text)));
         Changed(nameof(AnnotationCaption));return true;
     }
-    public void RemoveHighlight(string id){_state.RemoveHighlight(id);Changed(nameof(AnnotationCaption));}
-    public WorkRecord? RelatedWork=>SelectedWork?.RelatedWorkId is { } id?_repository.Works.FirstOrDefault(w=>w.Id==id):null;
+    public void RemoveHighlight(string id){if(!CanAnnotate||!CurrentHighlights.Any(h=>h.Id==id))return;_state.RemoveHighlight(id);Changed(nameof(AnnotationCaption));}
+    public WorkRecord? RelatedWork=>UniqueWorkFor(SelectedWork?.RelatedWorkId);
     public bool HasRelatedWork=>RelatedWork!=null;
     public void OpenRelatedWork()
     {
@@ -413,9 +421,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
         ?Available(Current?.English,"Δεν υπάρχει αγγλική απόδοση αυτής της ενότητας.")
         :Available(Current?.Modern,"Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα.");
     private static string Available(string? text,string missing)=>string.IsNullOrWhiteSpace(text)?"["+missing+"]":text;
-    public string BookmarkButtonLabel=>Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"Αφαίρεση σελιδοδείκτη":"Σελιδοδείκτης";
+    public string BookmarkButtonLabel=>CanAnnotate&&Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"Αφαίρεση σελιδοδείκτη":"Σελιδοδείκτης";
     public string BookmarkCountText=>$"{_state.BookmarkCount} σελιδοδείκτες";
-    public string NoteText {get=>_noteText;set{if(_noteText==value)return;_noteText=value;_noteDirty=true;Changed();}}
+    public string NoteText {get=>_noteText;set{if(!CanAnnotate||_noteText==value)return;_noteText=value;_noteDirty=true;Changed();}}
     public string FindText {get=>_findText;set{_findText=value;Changed();CommandManager.InvalidateRequerySuggested();}}
     public string FindStatus {get=>_findStatus;private set{_findStatus=value;Changed();}}
 
@@ -436,9 +444,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void RefreshSection()
     {
         CommitNote();
-        _noteTarget=SelectedWork!=null && Current!=null?(SelectedWork.Id,Current.Ref):null;
+        _noteTarget=CanAnnotate&&SelectedWork!=null && Current!=null?(SelectedWork.Id,Current.Ref):null;
         _noteText=_noteTarget is { } target?_state.GetNote(target.Work,target.Section):"";
-        _noteDirty=false;Changed(nameof(NoteText));
+        _noteDirty=false;Changed(nameof(NoteText));Changed(nameof(CanAnnotate));Changed(nameof(AnnotationIdentityWarning));Changed(nameof(FavoriteLabel));
         Changed(nameof(TocSelectedIndex));
         Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(ReadingPositionLabel));Changed(nameof(AnnotationCaption));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));Changed(nameof(ThirdHeader));
         Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));Changed(nameof(AnnotationCaption));
@@ -453,14 +461,14 @@ public sealed class MainViewModel : INotifyPropertyChanged
     }
     private void ToggleBookmark()
     {
-        if(SelectedWork==null||Current==null)return;
+        if(!CanAnnotate||SelectedWork==null||Current==null)return;
         _state.ToggleBookmark(SelectedWork.Id,Current.Ref);
         Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));Changed(nameof(AnnotationCaption));
         if(_bookmarksOnly) RefreshFilter();
     }
     private void SaveNote()
     {
-        if(SelectedWork==null||Current==null)return;
+        if(!CanAnnotate||SelectedWork==null||Current==null)return;
         _noteDirty=false;
         FindStatus=_state.SaveNote(SelectedWork.Id,Current.Ref,NoteText)?"Η σημείωση αποθηκεύτηκε τοπικά.":"Η σημείωση ΔΕΝ αποθηκεύτηκε.";
     }
