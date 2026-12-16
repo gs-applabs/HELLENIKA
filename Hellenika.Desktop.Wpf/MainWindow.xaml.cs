@@ -234,7 +234,16 @@ public partial class MainWindow : Window
         System.Windows.Automation.AutomationProperties.SetName(list,"Ευρήματα εντός έργου");panel.Children.Add(list);
         var dialog=new Window{Owner=this,Title="Αποτελέσματα στο έργο",Width=850,Height=510,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
         dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
-        void Go(){if(list.SelectedItem is MainViewModel.ReaderSearchResult hit){dialog.Close();_viewModel.TocSelectedIndex=hit.SectionIndex;}}
+        void Go()
+        {
+            if(list.SelectedItem is not MainViewModel.ReaderSearchResult hit)return;
+            if(!_viewModel.TryNavigateSearchResult(hit))
+            {
+                caption.Text="Η αναφορά του χωρίου δεν είναι μοναδική ή η έκδοση άλλαξε. Επαναλάβετε την αναζήτηση.";
+                return;
+            }
+            dialog.Close();
+        }
         list.SelectionChanged+=(_,_)=>open.IsEnabled=list.SelectedItem is MainViewModel.ReaderSearchResult;
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();
         list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
