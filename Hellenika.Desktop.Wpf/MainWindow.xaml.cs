@@ -310,6 +310,8 @@ public partial class MainWindow : Window
         var query=SearchBox.Text.Trim();if(query.Length==0){SearchBox.Focus();return;}if(query.Length>250){MessageBox.Show(this,"Μέγιστο μήκος αναζήτησης: 250 χαρακτήρες.");return;}
         bool wordMode=Equals((sender as FrameworkElement)?.Tag,"word");
         if(wordMode&&!App15WordIndex.IsWord(query)){MessageBox.Show(this,"Για ακριβή λέξη εισαγάγετε μία μόνο λέξη. Για φράσεις χρησιμοποιήστε το πλήρες κείμενο.");return;}
+        var scope=SelectCorpusSearchScope15(query,wordMode);
+        if(scope==null)return;
         var rows=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
         var panel=new DockPanel{Margin=new Thickness(12)};
         var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
@@ -355,7 +357,8 @@ public partial class MainWindow : Window
                 using var repo=new LibraryRepository(source);
                 var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
                 var hits=new App15TopResults<LibraryHit15>(300);int done=0,failed=0,cached=0;
-                foreach(var work in repo.Works.OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))))
+                var scopedWorks=repo.Works.Where(scope.Includes).OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))).ToArray();
+                foreach(var work in scopedWorks)
                 {
                     stop.Token.ThrowIfCancellationRequested();
                     try
@@ -386,6 +389,7 @@ public partial class MainWindow : Window
                             LibraryHit15? best=null;int bestScore=-1;
                             foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
                             {
+                                if(!scope.IncludesLanguage(pair.Item1))continue;
                                 int len;int at=wordMode?App15WordIndex.Find(pair.Item2,query,out len):TextSearch.Find(pair.Item2,query,0,out len);if(at<0||len<=0)continue;
                                 int score=App15SearchRanking.Score(pair.Item2,at,len,title,author,TextSearch.Find(s.Label,query,0,out _)>=0);
                                 if(score<=bestScore)continue;
@@ -396,9 +400,9 @@ public partial class MainWindow : Window
                         }
                     }
                     catch(Exception ex) when(ex is IOException or System.Text.Json.JsonException){failed++;}
-                    ((IProgress<(int Done,int Total)>)report).Report((++done,repo.Works.Count));
+                    ((IProgress<(int Done,int Total)>)report).Report((++done,scopedWorks.Length));
                 }
-                return (Hits:hits.Ranked(),Matches:hits.Total,Done:done,Total:repo.Works.Count,Failed:failed,Cached:cached);
+                return (Hits:hits.Ranked(),Matches:hits.Total,Done:done,Total:scopedWorks.Length,Failed:failed,Cached:cached);
             },stop.Token);
             if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Length}/{result.Matches} ευρήματα κατά συνάφεια · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
         }
