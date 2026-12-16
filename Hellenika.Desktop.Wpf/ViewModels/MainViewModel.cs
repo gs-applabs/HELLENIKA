@@ -506,12 +506,13 @@ public sealed class MainViewModel : INotifyPropertyChanged
         }
         return results;
     }
-    public bool TryNavigateSearchResult(ReaderSearchResult result)
+    public bool TryNavigateSearchResult(ReaderSearchResult result)=>TryNavigateReference(result.WorkId,result.SectionRef);
+    public bool TryNavigateReference(string workId,string reference)
     {
-        if(_detail==null||SelectedWork is not { } work||work.Id!=result.WorkId||
-           !_selectedWorkUnique||!_uniqueSectionRefs.Contains(result.SectionRef))return false;
+        if(_detail==null||SelectedWork is not { } work||work.Id!=workId||
+           !_selectedWorkUnique||!_uniqueSectionRefs.Contains(reference))return false;
         var matches=_detail.Sections.Select((section,index)=>(section,index))
-            .Where(x=>x.section.Ref==result.SectionRef).Take(2).ToArray();
+            .Where(x=>x.section.Ref==reference).Take(2).ToArray();
         if(matches.Length!=1)return false;
         _sectionIndex=matches[0].index;
         AcceptExplicitPosition();
