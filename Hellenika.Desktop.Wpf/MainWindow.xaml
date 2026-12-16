@@ -361,7 +361,8 @@
            <TextBlock Text="{Binding AnnotationCaption}" TextWrapping="Wrap" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,8" FontSize="12"/>
            <TextBlock Text="{Binding SectionExplanation}" Foreground="{DynamicResource ForegroundBrush}" TextWrapping="Wrap" FontSize="12"/>
            <TextBlock Text="Προσωπικές σημειώσεις · αποθηκεύονται αυτόματα" Foreground="{DynamicResource MutedBrush}" Margin="0,8,0,3" TextWrapping="Wrap"/>
-           <TextBox MinHeight="120" MaxHeight="260" Text="{Binding NoteText,UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Προσωπική σημείωση"/>
+           <TextBlock Text="{Binding AnnotationIdentityWarning}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+           <TextBox MinHeight="120" MaxHeight="260" IsEnabled="{Binding CanAnnotate}" Text="{Binding NoteText,UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Προσωπική σημείωση"/>
            <Button Style="{StaticResource MainActionButtonStyle}" Command="{Binding SaveNoteCommand}" HorizontalAlignment="Right" Margin="0,4,0,0"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Save"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon18}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="Αποθήκευση σημείωσης" VerticalAlignment="Center"/></StackPanel></Button>
           </StackPanel>
          </Expander>
