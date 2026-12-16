@@ -38,19 +38,24 @@ public static class ThemeManager
         ThemeMode.Marble=>"Μάρμαρο",ThemeMode.Aegean=>"Αιγαίο",ThemeMode.Obsidian=>"Οψιδιανός",
         ThemeMode.Dawn=>"Αυγή",ThemeMode.Contrast=>"Υψηλή αντίθεση",_=>"Περγαμηνή"
     };
-    public static string Label=>NameOf(Current)+" ▾";
+    public static string Label=>SystemParameters.HighContrast&&Current!=ThemeMode.Contrast
+        ?NameOf(ThemeMode.Contrast)+" (Windows) ▾":NameOf(Current)+" ▾";
     public static ThemeMode Load()
     {
         try {if(File.Exists(PreferencesPath))
         {
-            using var json=JsonDocument.Parse(File.ReadAllText(PreferencesPath));
+            using var input=new FileStream(PreferencesPath,FileMode.Open,FileAccess.Read,FileShare.Read);
+            if(input.Length>64*1024)return ThemeMode.Parchment;
+            var bytes=new byte[(int)input.Length];input.ReadExactly(bytes);
+            if(input.ReadByte()!=-1)return ThemeMode.Parchment;
+            using var json=JsonDocument.Parse(bytes);
             if(json.RootElement.TryGetProperty("readerPaper",out var paper)&&paper.TryGetInt32(out int p))ReaderPaperMode=Math.Clamp(p,0,3);
             if(json.RootElement.TryGetProperty("readerFontChoice",out var font)&&font.TryGetInt32(out int f))ReaderFontChoice=Math.Clamp(f,0,5);
             if(json.RootElement.TryGetProperty("readerMarginChoice",out var margin)&&margin.TryGetInt32(out int m))ReaderMarginChoice=Math.Clamp(m,0,2);
             if(json.RootElement.TryGetProperty("reduceMotion",out var motion)&&motion.ValueKind is JsonValueKind.True or JsonValueKind.False)Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=motion.GetBoolean();
             int mode=json.RootElement.GetProperty("theme").GetInt32();return Enum.IsDefined(typeof(ThemeMode),mode)?(ThemeMode)mode:ThemeMode.Parchment;
         }}catch{ /* Corrupt preferences should not prevent reading offline books. */ }
-        return SystemParameters.HighContrast?ThemeMode.Contrast:ThemeMode.Parchment;
+        return ThemeMode.Parchment; // system contrast is transient, not the saved theme
     }
     public static ThemePalette Palette(ThemeMode mode)=>mode switch
     {
@@ -95,6 +100,14 @@ public static class ThemeManager
     public static void Apply(ThemeMode mode)
     {
         Current=mode;
+        RefreshSystemAppearance();
+        SavePreferences();
+    }
+    // Honour Windows contrast for the whole reader, without replacing the user's
+    // preferred theme or writing profile data when the OS setting changes.
+    public static void RefreshSystemAppearance()
+    {
+        var mode=SystemParameters.HighContrast?ThemeMode.Contrast:Current;
         var p=Palette(mode);IsDark=p.IsDark;
         void Set(string key,Color color)=>Application.Current.Resources[key]=new SolidColorBrush(color);
         var reader=ReaderColors(mode,ReaderPaperMode);
@@ -104,8 +117,8 @@ public static class ThemeManager
         Set("OpsisBackgroundBrush",p.Shell);Set("OpsisSurfaceBrush",p.Panel);Set("OpsisBorderBrush",p.Stroke);
         Set("OpsisTextBrush",p.Foreground);Set("OpsisTextMutedBrush",p.Muted);Set("OpsisAccentBrush",p.AccentFill);
         // A find result stays marked while the keyboard is still in the search box.
-        Application.Current.Resources[SystemColors.InactiveSelectionHighlightBrushKey]=new SolidColorBrush(p.AccentFill);
-        SavePreferences();
+        Application.Current.Resources[SystemColors.InactiveSelectionHighlightBrushKey]=SystemParameters.HighContrast?SystemColors.HighlightBrush:new SolidColorBrush(p.AccentFill);
+        Application.Current.Resources[SystemColors.InactiveSelectionHighlightTextBrushKey]=SystemParameters.HighContrast?SystemColors.HighlightTextBrush:new SolidColorBrush(p.OnAccent);
     }
     private static void SavePreferences()
     {
@@ -113,7 +126,15 @@ public static class ThemeManager
         {
             Directory.CreateDirectory(Path.GetDirectoryName(PreferencesPath)!);
             var temp=PreferencesPath+"."+Guid.NewGuid().ToString("N")+".tmp";
-            try {File.WriteAllText(temp,JsonSerializer.Serialize(new {theme=(int)Current,readerPaper=ReaderPaperMode,readerFontChoice=ReaderFontChoice,readerMarginChoice=ReaderMarginChoice,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced}));File.Move(temp,PreferencesPath,true);}
+            try
+            {
+                using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
+                {
+                    JsonSerializer.Serialize(output,new {theme=(int)Current,readerPaper=ReaderPaperMode,readerFontChoice=ReaderFontChoice,readerMarginChoice=ReaderMarginChoice,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced});
+                    output.Flush(true);
+                }
+                File.Move(temp,PreferencesPath,true);
+            }
             finally {if(File.Exists(temp))File.Delete(temp);}
         }
         catch { /* Read-only profile: keep the current session's theme. */ }
