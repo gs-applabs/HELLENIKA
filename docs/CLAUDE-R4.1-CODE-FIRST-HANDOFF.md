@@ -1,4 +1,4 @@
-# HELLENIKA — cumulative R4.1 code-first handoff (01–04)
+# HELLENIKA — cumulative R4.1 code-first handoff (01–05)
 
 Scope: isolated preview branch `chatgpt/app-1.5-uiux`, source changes only. Production main importer is separately maintained. No release authorization. No new builds, native runs, tests or certification by ChatGPT for these passes. Refresh exact heads before acting; preserve parallel changes and the existing 0.6.1 ABI/hash gate. The approved OPSIS.UI 0.7.0 producer and consumer admission remain separate.
 
@@ -61,3 +61,18 @@ After approval, supply `Hellenika.Desktop.Wpf/Resources/hellenika-intro.mp4` and
 | afa3f4422d3721736fef6b5167e558844c346cd3 | Work-to-author navigation |
 
 Scope is implementation only per owner direction. Claude owns compilation, testing, final improvements and corrections, certification and evidence. No new test changes or execution, release, shared pin change, or corpus content edits in PASS 04. Personal index uses local profile records; author page reuses existing chronology and geographical metadata without increasing data coverage. Confirm actual WPF compilation and native behavior before assigning acceptance. Registry: https://github.com/gs-applabs/gs-applabs/commit/891d8e7c218706f3791549e347f16024b96310d1 . Cumulative 32 source commits across PASS 01–04. No new measured overall completion percentage.
+
+## PASS 05 — scoped search and incremental cache implementation
+
+| Commit | Scope |
+|---|---|
+| 66502519231d2d8c7c522d8dfc9946c748522c6e | Corpus search language, author and genre selection |
+| e741c082d6243f82e2a337084b9d73ea32f63ba7 | Scoped corpus scan, ranking and progress |
+| 9740c2fac8fd0a135b272ac2712958c5627d33eb | Deterministic per-work translation overlay fingerprint |
+| 1bdc8a6e2a20d19b9d3ffc5a6fc7bcc6516e15ce | Per-edition search projection key |
+| fc27fac760d12221287b86f21249d9ae2f3d983f | Incremental cache identity connected to search |
+
+The current source inventory has 37 cumulative source commits in passes 01–05. Provisional implementation-coverage assessment from TASKS-CHATGPT.json: of 18 HELLENIKA software criteria (excluding PGK-only LIB14 and final QA/release LIB20), 16 have existing implementation evidence without an explicitly identified missing major functional module in this review. Their weight is 82/90 (91.11%). This is a source inventory estimate, not 16 verified closures or a measured code-completion score. LIB01 (weight 5) still requires exact approved OPSIS.UI 0.7.0 admission and branch reconciliation; LIB19 (weight 3) still requires authentic approved intro asset integration. LIB15 metadata coverage is separate; normal linguistic substring scan remains an exact functional fallback with optimization/relevance/latency review for Claude. All criteria retain their existing certification state. The unified registry still has no affirmative codeComplete measurement. Do not mark 100% source closure solely from this inventory.
+
+Cache contract: per-edition decompressed byte digest plus validated overlay fields and explicit projection schema revision; no cache of user query or personal data. Bump projection version whenever searchable field extraction semantics change. Claude owns final corrections, improvements and validation of reuse, cache invalidation, corpus equivalence, accessibility, installation and certification. No builds/tests or release changes in this pass.
+Registry: https://github.com/gs-applabs/gs-applabs/commit/adcbbb7b95d17ff22b6636315dbda92f6870d2e4
