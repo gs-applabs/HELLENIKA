@@ -92,3 +92,32 @@ At source review, main a7b68a7 and preview c2bb649 diverged from f46abb0 (161 ma
 Consumer staging: tools/stage_opsis_wpf070.py takes a producer reproducible WPF ZIP, a fresh destination, exact producer commit and independently known expected DLL SHA-256. It checks package members, manifest, ABI 0.6.1.0, product/file version 0.7.0, and hash, then emits candidate-only build arguments. It does not execute build, alter pins, or enable release publication. The historical delivery commit 55271412 contains WPF version/fileVersion 0.6.1/0.6.1.0 even though the unified package is named 0.7.0. No approved newer WPF package located in the published releases. Do not equate development producer source with an approved binary. Preserve existing pin until approved canonical delivery; Claude handles final integration checks, tests, corrections and certification.
 
 Authentic intro still missing; existing local player/approval mechanism remains available for a reviewed original. No new source module is claimed for intro in this pass. Prior weighted inventory remains 82/90 (91.11% provisional coverage, not measured completion); both LIB01 and LIB19 remain open. 42 cumulative source commits across PASS 01–06. Registry: https://github.com/gs-applabs/gs-applabs/commit/fdd4ac735e70120dbfcfc5df92d9693f6cb3fd92 .
+
+## Unified UI 0.7.0 final closure — passes 01–04
+
+This section supersedes the earlier WPF-only staging command in PASS 06. All previous source evidence remains historical. Four-pass closure covers the identified consolidation and consumer implementation scope, NOT verified complete product code or a production release.
+
+| Pass | Repository | Exact commit | Source scope |
+|---|---|---|---|
+| Prior consolidation | Opsis.UI-public | 13794e6f8f59b2075c8afab05e842d0ee52748cf | FlatSlider |
+| Prior consolidation | Opsis.UI-public | 2b0158fe81d52a7734b0d2f8642d408dc86ff801 | CompositionGlassRenderer |
+| Prior consolidation | Opsis.UI-public | c6189bf0de616da4b82be09567dbf0e2c7dc47de | CompositionPaneBinding |
+| 01 | Opsis.UI-public | cc2541987178a5d1613dd18264ea7d054cfdc0bc | 51 cinematic source files integrated into existing engine tree (32 new, 19 modified) |
+| 02 | Opsis.UI-public | 89844d909a0f9712219bc20a27fd6fca93f62ee2 | Canonical unified manifest exposes WPF identity |
+| 02 | HELLENIKA | 0fe1a9b1e56dbfd626a60119c59490fea9d5e7fc | Unified ZIP reader stages WPF alone |
+| 03 | HELLENIKA | 786562ed703377d20a2ef7edf44ad4163634c8c2 | Common build/publish/preview installer deployment pin |
+| 04 | Central registry | adab3c51b2d0e35385504166e23a5285294e03d2 | Source evidence, no certification credit |
+
+Canonical producer source branch: candidate/ui-0.7.0. No second Cinematic Engine tree and no duplicate runtime versions. 51 production-oriented top-level Python modules transferred by exact Git blob identity from 432303d1. Existing test files untouched; changed/new upstream QA-only files and fixtures remain on their source branch for Claude to reconcile, as do non-source docs and workflow differences. Historical delivery branches remain untouched. Do not equate imported source with complete native functionality or full-tree convergence.
+
+### Activation handoff
+
+The unified consumer now accepts only the new unified 0.7.0 ZIP, with full member digests and exact design manifest. Invoke the existing tools/stage_opsis_wpf070.py with --package, --destination (fresh), --source, --sha256 (WPF DLL), and --package-sha256 (unified archive). Supply all three identities from independently approved producer evidence; do not derive trust from the package itself. The script emits candidate-only build arguments and does not change pins or publish.
+
+One deployment pin in Hellenika.Desktop.Wpf/OpsisWpfPin.props retains the existing 0.6.1 product file version and exact hash until the approved 0.7.0 package exists. Frozen WPF ABI 0.6.1.0 is a separate identity. Only after explicit producer approval, update all source/delivery/version/hash fields together and use the exact DLL. Non-candidate publish emits opsis-wpf-pin.ini after comparing published DLL bytes; preview installer consumes the receipt, checks file version and SHA256. Use an Inno compiler supporting ISPP GetSHA256OfFile; verify compiler compatibility (the new gate may require a newer compiler than the prior minimum). The receipt is derived from the trusted build, not a standalone signature or independent approval. Candidate publish prohibition remains.
+
+### Remaining work and status
+
+- Claude: compile and correct exact producer and HELLENIKA source, reconcile remaining upstream QA/tests, verify generated design inventory and unified ZIP shape, run native/UI/installer/codec acceptance, obtain approved 0.7.0 producer package and update consumer pin; reconcile final branches and authorize release separately.
+- Authentic intro asset remains absent; existing player and approved hash admission code remains inactive pending original asset.
+- No new tests, builds, certification, publication or branch promotion performed. Product code is not established at 100%; previous weighted functional inventory remains provisional 82/90 (91.11%). 44 HELLENIKA source commits in total across prior 01–06 and this consolidation, plus five OPSIS.UI source commits (three prior component commits and two new producer commits). No tests or content changes credited as code.
