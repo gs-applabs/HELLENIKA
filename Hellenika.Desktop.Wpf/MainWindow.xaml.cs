@@ -319,10 +319,8 @@ public partial class MainWindow : Window
                 var matches=book?.Sections.Select((s,i)=>(s,i)).Where(x=>!string.IsNullOrWhiteSpace(hit.SectionRef)&&x.s.Ref==hit.SectionRef).Take(2).ToArray();
                 if(matches==null||matches.Length!=1){status.Text="Το χωρίο λείπει ή έχει διπλή αναφορά. Δεν άλλαξε η ανάγνωση.";return;}
                 _viewModel.SelectedWork=w;
-                int index=matches[0].i;
-                if(index>=_viewModel.TableOfContents.Count||_viewModel.TableOfContents[index].Ref!=hit.SectionRef)
+                if(!_viewModel.TryNavigateReference(hit.WorkId,hit.SectionRef))
                 {status.Text="Η έκδοση άλλαξε. Επαναλάβετε την αναζήτηση.";return;}
-                _viewModel.TocSelectedIndex=index;
                 if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();
                 dialog.Close();
             }
@@ -624,10 +622,8 @@ public partial class MainWindow : Window
             if(hit.Index<0||hit.Index>=book.Sections.Count||!ReferenceEquals(book,_viewModel.CurrentBook))
             {resultStatus.Text="Το έργο άλλαξε. Ανοίξτε ξανά το γλωσσάρι.";return;}
             string reference=book.Sections[hit.Index].Ref;
-            var indices=_viewModel.TableOfContents.Select((section,index)=>(section,index))
-                .Where(x=>!string.IsNullOrWhiteSpace(reference)&&x.section.Ref==reference).Take(2).ToArray();
-            if(indices.Length!=1){resultStatus.Text="Μη μοναδική ή ελλιπής αναφορά χωρίου. Δεν άλλαξε η θέση ανάγνωσης.";return;}
-            _viewModel.TocSelectedIndex=indices[0].index;
+            if(_viewModel.SelectedWork is not { } work||!_viewModel.TryNavigateReference(work.Id,reference))
+            {resultStatus.Text="Μη μοναδική ή ελλιπής αναφορά χωρίου. Δεν άλλαξε η θέση ανάγνωσης.";return;}
             if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();
             dialog.Close();
         }
