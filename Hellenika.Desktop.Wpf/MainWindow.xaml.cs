@@ -52,6 +52,7 @@ public partial class MainWindow : Window
         SizeChanged+=(_,e)=>UpdateHeader15(e.NewSize.Width);
         Loaded+=(_,_)=>UpdateHeader15(ActualWidth);
         SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(this);
+        SystemParameters.StaticPropertyChanged+=SystemAppearanceChanged;
         LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         RightReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         ThirdReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
@@ -72,13 +73,25 @@ public partial class MainWindow : Window
                 MessageBox.Show(this,_viewModel.LoadWarning,"Σημειώσεις και ρυθμίσεις",MessageBoxButton.OK,MessageBoxImage.Warning);
             CheckLibraryFile();
         };
-        Closed+=(_,_)=>{_closed.Cancel();_autosave.Stop();_speech.Dispose();_repository.Dispose();};
+        Closed+=(_,_)=>{SystemParameters.StaticPropertyChanged-=SystemAppearanceChanged;_closed.Cancel();_autosave.Stop();_speech.Dispose();_repository.Dispose();};
+    }
+    private void SystemAppearanceChanged(object? sender,System.ComponentModel.PropertyChangedEventArgs args)
+    {
+        if(args.PropertyName!=nameof(SystemParameters.HighContrast))return;
+        void Refresh()
+        {
+            if(_closed.IsCancellationRequested)return;
+            ThemeManager.RefreshSystemAppearance();ThemeButton.Content=ThemeManager.Label;
+            foreach(Window window in Application.Current.Windows)ThemeManager.ApplyTitleBar(window);
+        }
+        if(Dispatcher.CheckAccess())Refresh();
+        else _=Dispatcher.InvokeAsync(Refresh);
     }
     internal bool SaveNow()=>_viewModel.PersistState();
-    /// <summary>Installed releases compare the library with its audited hash, without delaying the start.</summary>
+    /// <summary>Installed releases compare either sidecar or appended library with its audited hash, without delaying the start.</summary>
     private async void CheckLibraryFile()
     {
-        if(!DataIntegrity.Enforced||ProfilePaths.IsTest||OverlayResources.IsOverlayAvailable)return;
+        if(!DataIntegrity.Enforced||ProfilePaths.IsTest)return;
         bool intact;
         try
         {
