@@ -99,6 +99,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private bool _isAuthorView;
     private int _sectionIndex;
     private bool _preserveUnresolvedPosition;
+    private bool _selectedWorkUnique;
+    private HashSet<string> _uniqueSectionRefs=new(StringComparer.Ordinal);
     private double _readerFontSize=20;
     private const int PageSize=30;
 
@@ -251,19 +253,22 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
             }
             Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));Changed(nameof(SelectedWorkMeta));Changed(nameof(SelectedAuthorMeta));Changed(nameof(SelectionActionLabel));
-            _detail=null;_sectionIndex=0;_preserveUnresolvedPosition=false;ReadError="";
+            _detail=null;_sectionIndex=0;_preserveUnresolvedPosition=false;_selectedWorkUnique=false;_uniqueSectionRefs.Clear();ReadError="";
             _editionIndex=0;
             if(value!=null)
             {
                 try
                 {
                     _detail=_repository.ReadBook(value);
+                    _selectedWorkUnique=_repository.Works.Count(w=>w.Id==value.Id)==1;
+                    _uniqueSectionRefs=_detail.Sections.GroupBy(section=>section.Ref,StringComparer.Ordinal)
+                        .Where(g=>!string.IsNullOrWhiteSpace(g.Key)&&g.Count()==1).Select(g=>g.Key).ToHashSet(StringComparer.Ordinal);
                     string saved=_state.PositionFor(value.Id);
                     if(!string.IsNullOrEmpty(saved))
                     {
                         var indices=_detail.Sections.Select((section,index)=>(section,index))
                             .Where(x=>x.section.Ref==saved).Take(2).ToArray();
-                        if(indices.Length==1)_sectionIndex=indices[0].index;
+                        if(_selectedWorkUnique&&indices.Length==1)_sectionIndex=indices[0].index;
                         else
                         {
                             _preserveUnresolvedPosition=true;
@@ -293,7 +298,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         {
             if (_detail == null || value < 0 || value >= _detail.Sections.Count || value == _sectionIndex) return;
             _sectionIndex = value;
-            _preserveUnresolvedPosition=false;
+            AcceptExplicitPosition();
             RefreshSection();
         }
     }
@@ -417,10 +422,16 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void SetMode(string mode){_mode=mode;Changed(nameof(ReaderMode));RefreshSection();}
     private void SavePosition()
     {
-        if(_preserveUnresolvedPosition||SelectedWork is not { } work||Current is not { } section||
-           string.IsNullOrWhiteSpace(section.Ref)||_repository.Works.Count(w=>w.Id==work.Id)!=1||
-           _detail!.Sections.Count(s=>s.Ref==section.Ref)!=1)return;
+        if(_preserveUnresolvedPosition||!_selectedWorkUnique||SelectedWork is not { } work||
+           Current is not { } section||!_uniqueSectionRefs.Contains(section.Ref))return;
         _state.SavePosition(work.Id,section.Ref,_mode,_readerFontSize);
+    }
+    private void AcceptExplicitPosition()
+    {
+        if(!_preserveUnresolvedPosition||!_selectedWorkUnique||Current is not { } section||
+           !_uniqueSectionRefs.Contains(section.Ref))return;
+        _preserveUnresolvedPosition=false;
+        ReadError="";
     }
     private void RefreshSection()
     {
@@ -437,8 +448,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     {
         if(_detail==null)return;
         int next=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));
-        if(next!=_sectionIndex)_preserveUnresolvedPosition=false;
-        _sectionIndex=next;RefreshSection();
+        bool changed=next!=_sectionIndex;
+        _sectionIndex=next;if(changed)AcceptExplicitPosition();RefreshSection();
     }
     private void ToggleBookmark()
     {
@@ -490,12 +501,12 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public bool TryNavigateSearchResult(ReaderSearchResult result)
     {
         if(_detail==null||SelectedWork is not { } work||work.Id!=result.WorkId||
-           _repository.Works.Count(w=>w.Id==work.Id)!=1||string.IsNullOrWhiteSpace(result.SectionRef))return false;
+           !_selectedWorkUnique||!_uniqueSectionRefs.Contains(result.SectionRef))return false;
         var matches=_detail.Sections.Select((section,index)=>(section,index))
             .Where(x=>x.section.Ref==result.SectionRef).Take(2).ToArray();
         if(matches.Length!=1)return false;
-        _preserveUnresolvedPosition=false;
         _sectionIndex=matches[0].index;
+        AcceptExplicitPosition();
         RefreshSection();
         return true;
     }
@@ -511,7 +522,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
             var index=(start+step)%count;
             var s=_detail.Sections[index];
             if(!(Matches(s.Ancient)||Matches(s.Modern)||Matches(s.English)||Matches(s.Label)))continue;
-            if(index!=_sectionIndex){_preserveUnresolvedPosition=false;_sectionIndex=index;RefreshSection();}
+            if(index!=_sectionIndex){_sectionIndex=index;AcceptExplicitPosition();RefreshSection();}
             if(ShowMatch(0,0))return;
             _found=null;
             FindStatus=$"Βρέθηκε στην ενότητα {index+1}/{count}, σε τίτλο ή γλώσσα που δεν εμφανίζεται τώρα.";
