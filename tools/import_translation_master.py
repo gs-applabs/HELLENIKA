@@ -186,7 +186,7 @@ def import_corpus(master, corpus, output, allow_rebase=False):
                 for name in cz.namelist():
                     expected = replacements[name] if name in replacements else cz.read(name)
                     require(nz.read(name) == expected, 'Staged member mismatch: ' + name)
-            with temp.open('rb') as stream:
+            with temp.open('r+b') as stream:
                 os.fsync(stream.fileno())
             # Hard-link admission is atomic and refuses an existing destination.
             # Unsupported filesystems fail closed; never fall back to replace().
