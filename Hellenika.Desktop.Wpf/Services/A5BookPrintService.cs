@@ -103,7 +103,17 @@ public static class A5BookPrintService
         if(best<=0)throw new InvalidOperationException("Ανεπαρκής χώρος Α5 για κείμενο.");
         int boundary=best;
         while(boundary>best/2 && !char.IsWhiteSpace(text[offset+boundary-1]))boundary--;
-        return boundary<best/2?best:boundary;
+        int chosen=boundary<best/2?best:boundary;
+        // Do not separate a base letter from combining polytonic marks or a surrogate pair.
+        while(chosen>0&&offset+chosen<text.Length)
+        {
+            char next=text[offset+chosen];
+            var category=CharUnicodeInfo.GetUnicodeCategory(next);
+            if(!char.IsLowSurrogate(next)&&category is not (UnicodeCategory.NonSpacingMark or UnicodeCategory.SpacingCombiningMark or UnicodeCategory.EnclosingMark))break;
+            chosen--;
+        }
+        if(chosen==0)throw new InvalidOperationException("Μη έγκυρο όριο σελιδοποίησης Unicode.");
+        return chosen;
     }
     /// <summary>Breaks lines with the same fonts, width and line height as the page's TextBlock.</summary>
     private sealed class LineBreaker(string text,double width):TextSource,IDisposable

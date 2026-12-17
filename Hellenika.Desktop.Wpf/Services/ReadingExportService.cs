@@ -267,7 +267,7 @@ public static class ReadingExportService
             BinaryEntry(zip,"word/media/seal.png",png.ToArray());
         }
         Entry(zip,"word/settings.xml",new XDocument(new XElement(ns+"settings",
-          new XElement(ns+"autoHyphenation",new XAttribute(ns+"val",type.Hyphenation?"true":"false")),new XElement(ns+"mirrorMargins"),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
+          new XElement(ns+"mirrorMargins"),new XElement(ns+"autoHyphenation",new XAttribute(ns+"val",type.Hyphenation?"true":"false")),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
         Entry(zip,"word/styles.xml",new XDocument(new XElement(ns+"styles",new XElement(ns+"docDefaults",
           new XElement(ns+"rPrDefault",new XElement(ns+"rPr",new XElement(ns+"rFonts",new XAttribute(ns+"ascii",type.Font),new XAttribute(ns+"hAnsi",type.Font),new XAttribute(ns+"cs",type.Font)),new XElement(ns+"sz",new XAttribute(ns+"val",type.HalfPoints)),new XElement(ns+"lang",new XAttribute(ns+"val",Languages(mode)[0])))),
           new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","0"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto")),new XElement(ns+"jc",new XAttribute(ns+"val",type.WordAlignment))))),

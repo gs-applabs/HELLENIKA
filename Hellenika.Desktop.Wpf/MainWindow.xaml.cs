@@ -926,8 +926,16 @@ public partial class MainWindow : Window
         var sample=new TextBlock{Text="Ἄνδρα μοι ἔννεπε, Μοῦσα, πολύτροπον· ᾧ ᾗ ῥ ᾶ ῗ ὦ",FontSize=22,TextWrapping=TextWrapping.Wrap};panel.Children.Add(sample);
         void Preview(){if(list.SelectedItem is string name)sample.FontFamily=new FontFamily(name);}list.SelectionChanged+=(_,_)=>Preview();Preview();
         var apply=new Button{Content="Εφαρμογή γραμματοσειράς",IsEnabled=names.Length>0,Margin=new Thickness(0,12,0,6)};panel.Children.Add(apply);
-        var info=new TextBlock{Text="Για επιπλέον δωρεάν οικογένειες αναζητήστε Gentium Plus, SBL Greek, Noto Serif, GFS Didot ή New Athena Unicode στις επίσημες σελίδες τους. Μετά την εγκατάσταση επαναλάβετε την εύρεση.",TextWrapping=TextWrapping.Wrap};panel.Children.Add(info);
-        TypographyPopup.IsOpen=false;var window=ReferenceWindow("Πολυτονικές γραμματοσειρές",panel,580,420);apply.Click+=(_,_)=>{if(list.SelectedItem is string name){FontChoice.SelectedItem=FontChoice.Items.OfType<ComboBoxItem>().First(i=>Equals(i.Content,name));window.Close();}};window.ShowDialog();
+        var info=new TextBlock{Text="Πρόσθετες οικογένειες — επίσημες πηγές. Ελέγξτε την άδεια χρήσης/ενσωμάτωσης, εγκαταστήστε τη γραμματοσειρά στα Windows και επαναλάβετε την εύρεση.",TextWrapping=TextWrapping.Wrap};panel.Children.Add(info);
+        var links=new WrapPanel();
+        foreach(var (label,url) in new[]{("Gentium","https://software.sil.org/gentium/download/"),("GFS Didot / GFS","https://www.greekfontsociety-gfs.gr/typefaces/20th_21st_century"),("SBL Greek","https://www.sbl-site.org/resources/fonts/"),("New Athena Unicode","https://apagreekkeys.org/")})
+        {
+            var link=new Button{Content=label,Margin=new Thickness(2),ToolTip=url};
+            link.Click+=(_,_)=>{try{Process.Start(new ProcessStartInfo(url){UseShellExecute=true});}catch(Exception ex) when(ex is System.ComponentModel.Win32Exception or InvalidOperationException){MessageBox.Show(this,"Ανοίξτε τη σελίδα στον browser: "+url,"Γραμματοσειρές");}};
+            links.Children.Add(link);
+        }
+        panel.Children.Add(links);
+        TypographyPopup.IsOpen=false;var window=ReferenceWindow("Πολυτονικές γραμματοσειρές",new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto},600,510);apply.Click+=(_,_)=>{if(list.SelectedItem is string name){FontChoice.SelectedItem=FontChoice.Items.OfType<ComboBoxItem>().First(i=>Equals(i.Content,name));window.Close();}};window.ShowDialog();
     }
     private void RefreshTypeset()
     {
