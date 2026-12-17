@@ -119,3 +119,8 @@ for marker in ['HighlightsFor','AddHighlight','RemoveHighlight']:
     assert marker in state,marker
 assert 'EnglishSource=englishSources' in repo
 print('PASS: provenance-aware comparison and persistent annotation contract')
+
+
+# Isolated 1.5 preview: additional source gate, without replacing existing contracts.
+import runpy
+runpy.run_path(str(Path(__file__).with_name("check_app15_ui_contract.py")), run_name="__main__")

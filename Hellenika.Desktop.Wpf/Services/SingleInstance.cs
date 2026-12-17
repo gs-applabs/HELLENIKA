@@ -7,7 +7,7 @@ namespace Hellenika.Desktop.Wpf.Services;
 /// <summary>One reader per Windows session: two processes would overwrite each other's notes.</summary>
 public sealed class SingleInstance : IDisposable
 {
-    public const string DefaultName=@"Local\GSAppLabs.HELLENIKA.Reader";
+    public const string DefaultName=@"Local\GSAppLabs.HELLENIKA.Reader.Preview15";
     private readonly Mutex _mutex;
     public bool IsFirst {get;}
     public SingleInstance(string name=DefaultName)

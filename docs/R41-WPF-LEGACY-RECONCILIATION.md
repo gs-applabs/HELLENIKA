@@ -1,0 +1,3 @@
+# R4.1 old WPF branch reconciliation
+Candidate 359152df2fa34cb97f6e6fb3dfeb15c89bc27dc5; old WPF branch fc5089db214f671a7e27c1d836e28e974120bca5.
+Both carry byte-identical DLL blob 98dffb9006d9075bab9b2983c9d951feae027ab4 and manifest blob ca241acea72270b7e85ddcaf5ea490495dace4ad. The recorded SHA-256 is 7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab. Same provider source and delivery in current main-derived metadata; retain current provenance, project admission gates, deployed and publish verification, visual contract and candidate CI triggers. Old branch's six-path changes have been reviewed; no older binary, source or workflow substituted. Join history, not release promotion. No execution/certification credit.

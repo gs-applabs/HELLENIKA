@@ -1,4 +1,5 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="OpsisWpfPinnedFileVersion;OpsisWpfPinnedSha256;OpsisWpfPinnedSource;OpsisWpfPinnedDeliveryCommit">
+  <Import Project="OpsisWpfPin.props" />
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net11.0-windows</TargetFramework>
@@ -8,18 +9,20 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>Hellenika.Desktop.Wpf</AssemblyName>
     <RootNamespace>Hellenika.Desktop.Wpf</RootNamespace>
-    <Version>1.1.2-beta</Version>
-    <AssemblyVersion>1.1.2.0</AssemblyVersion>
-    <FileVersion>1.1.2.0</FileVersion>
+    <Version>1.5.0-alpha.15</Version>
+    <AssemblyVersion>1.5.0.0</AssemblyVersion>
+    <FileVersion>1.5.0.0</FileVersion>
     <Product>HELLENIKA BETA</Product>
     <DefineConstants Condition="'$(HellenikaProduction)' == 'true'">$(DefineConstants);HELLENIKA_PRODUCTION</DefineConstants>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <ApplicationIcon>Resources\Hellenika.ico</ApplicationIcon>
+    <ApplicationIcon>Resources\App15-preview.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Resources\App15NaturalEarth.json" LogicalName="App15Atlas.NaturalEarth" />
     <InternalsVisibleTo Include="Hellenika.Tests" />
     <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
     <Resource Include="Resources\Hellenika.ico" />
+    <Resource Include="Resources\App15-preview.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
     <!-- Git is the canonical translation store; each build embeds the indexed text deltas. -->
     <EmbeddedResource Include="..\data\translation-deltas\*.json">
@@ -61,6 +64,27 @@
     <EmbeddedResource Include="Data\Manuscripts-Volume-A.pdf" LogicalName="Hellenika.Manuscripts.A" />
     <EmbeddedResource Include="Data\Manuscripts-Volume-B.pdf" LogicalName="Hellenika.Manuscripts.B" Condition="Exists('Data\Manuscripts-Volume-B.pdf')" />
   </ItemGroup>
+  <!-- Optional original intro: no admission by a loose sidecar alone. The approval
+       hash must be reviewed and committed with the original MP4 before activation. -->
+  <PropertyGroup>
+    <_IntroSource>$(MSBuildProjectDirectory)/Resources/hellenika-intro.mp4</_IntroSource>
+    <_IntroApproval>$(MSBuildProjectDirectory)/Resources/IntroApproval.sha256</_IntroApproval>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(_IntroSource)') And Exists('$(_IntroApproval)')">
+    <EmbeddedResource Include="$(_IntroApproval)" LogicalName="Hellenika.Intro.ApprovedSha256" WithCulture="false" />
+    <None Update="Resources\hellenika-intro.mp4" Link="assets\intro\hellenika-intro.mp4" TargetPath="assets\intro\hellenika-intro.mp4" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="VerifyApprovedIntro" BeforeTargets="PrepareForBuild">
+    <Error Condition="Exists('$(_IntroSource)') And !Exists('$(_IntroApproval)')" Text="Unapproved intro video; missing reviewed hash." />
+    <Error Condition="Exists('$(_IntroApproval)') And !Exists('$(_IntroSource)')" Text="Approved original intro video is missing." />
+    <ReadLinesFromFile File="$(_IntroApproval)" Condition="Exists('$(_IntroApproval)')">
+      <Output TaskParameter="Lines" ItemName="_IntroApprovedHash" />
+    </ReadLinesFromFile>
+    <GetFileHash Files="$(_IntroSource)" Algorithm="SHA256" Condition="Exists('$(_IntroApproval)') And Exists('$(_IntroSource)')">
+      <Output TaskParameter="Hash" PropertyName="_IntroActualHash" />
+    </GetFileHash>
+    <Error Condition="Exists('$(_IntroApproval)') And '$(_IntroActualHash)' != '@(_IntroApprovedHash)'" Text="Original HELLENIKA intro SHA-256 mismatch." />
+  </Target>
   <Target Name="RequireTranslationIndex" BeforeTargets="PrepareForBuild">
     <Error Condition="!Exists('..\data\translation-deltas\index.json')" Text="Missing canonical translation delta index. Build from the complete Git checkout." />
   </Target>
@@ -88,20 +112,49 @@
     <OpsisWpfDll Condition="'$(OpsisWpfDll)' == ''">$(MSBuildProjectDirectory)/libs/Opsis.UI.Wpf.dll</OpsisWpfDll>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Opsis.UI.Wpf"><HintPath>$(OpsisWpfDll)</HintPath><Private>true</Private></Reference>
+    <Reference Include="$(OpsisWpfDll)"><HintPath>$(OpsisWpfDll)</HintPath><Private>true</Private></Reference>
   </ItemGroup>
   <Target Name="RequireOpsisWpf061" BeforeTargets="ResolveReferences">
-    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Supply the certified .NET 11 Opsis.UI.Wpf 0.6.1 DLL using -p:OpsisWpfDll=path. No WinForms or .NET 10 DLL substitution." />
+    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Supply the pinned .NET 11 Opsis.UI.Wpf DLL using -p:OpsisWpfDll=path. No WinForms or .NET 10 DLL substitution." />
     <GetFileHash Files="$(OpsisWpfDll)" Algorithm="SHA256"><Output TaskParameter="Hash" PropertyName="_OpsisWpfActualHash"/></GetFileHash>
     <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(OpsisWpfExpectedSha256)' != ''" Text="An alternative hash is allowed only in explicit candidate certification mode." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(GITHUB_ACTIONS)' != 'true'" Text="Candidate certification requires GitHub Actions." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And !$([System.Text.RegularExpressions.Regex]::IsMatch('$(OpsisWpfExpectedSha256)', '^[A-Fa-f0-9]{64}$'))" Text="Candidate certification requires a valid expected SHA256." />
-    <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(_OpsisWpfActualHash)' != '7DBA792BC8721780EF1F405CE485A4E7798D7AE316D3DFBFE58B5049A9C086AB'" Text="WPF binary differs from the pinned 0.6.1 package." />
+    <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(_OpsisWpfActualHash)' != '$(OpsisWpfPinnedSha256)'" Text="WPF binary differs from the canonical pinned package." />
     <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(_OpsisWpfActualHash)' != '$(OpsisWpfExpectedSha256)'" Text="WPF binary differs from the verified CI candidate." />
     <GetAssemblyIdentity AssemblyFiles="$(OpsisWpfDll)"><Output TaskParameter="Assemblies" ItemName="_OpsisWpfIdentity"/></GetAssemblyIdentity>
     <Error Condition="'%(_OpsisWpfIdentity.Name)' != 'Opsis.UI.Wpf' Or '%(_OpsisWpfIdentity.Version)' != '0.6.1.0'" Text="Wrong WPF assembly identity." />
   </Target>
+  <Target Name="VerifyDeployedOpsisWpf" AfterTargets="Build" Condition="'$(DesignTimeBuild)' != 'true'">
+    <Error Condition="!Exists('$(TargetDir)Opsis.UI.Wpf.dll')" Text="Missing deployed shared WPF library." />
+    <GetFileHash Files="$(TargetDir)Opsis.UI.Wpf.dll" Algorithm="SHA256"><Output TaskParameter="Hash" PropertyName="_OpsisWpfDeployedHash"/></GetFileHash>
+    <Error Condition="'$(_OpsisWpfDeployedHash)' != '$(_OpsisWpfActualHash)'" Text="Deployed shared WPF library differs from the verified reference." />
+  </Target>
   <Target Name="RejectUnpromotedWpfCandidatePublish" BeforeTargets="PrepareForPublish" Condition="'$(OpsisWpfCertification)' == 'true'">
     <Error Text="Candidate certification builds cannot be published. Promote the verified DLL and update the production pin first." />
+  </Target>
+  <!-- Validate the actual product version in candidate mode; ABI and exact
+       SHA-256 admission remain separate. Existing certified production pins stay intact. -->
+  <Target Name="VerifyOpsisWpf070ProductVersion" BeforeTargets="ResolveReferences">
+    <PropertyGroup>
+      <_OpsisExpectedProductVersion>$(OpsisWpfPinnedFileVersion)</_OpsisExpectedProductVersion>
+      <_OpsisExpectedProductVersion Condition="'$(OpsisWpfCertification)' == 'true'">0.7.0.0</_OpsisExpectedProductVersion>
+    </PropertyGroup>
+    <Error Condition="'$(OpsisWpfCertification)' == 'true' And '$(GITHUB_ACTIONS)' != 'true'" Text="Candidate version admission requires GitHub Actions." />
+    <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Selected OPSIS.UI WPF reference is missing." />
+    <Exec EnvironmentVariables="OPSIS_WPF_CANDIDATE=$(OpsisWpfDll);OPSIS_WPF_EXPECTED_VERSION=$(_OpsisExpectedProductVersion)"
+          Command="powershell.exe -NoProfile -NonInteractive -Command &quot;if ([Diagnostics.FileVersionInfo]::GetVersionInfo($env:OPSIS_WPF_CANDIDATE).FileVersion -ne $env:OPSIS_WPF_EXPECTED_VERSION) { throw 'Wrong OPSIS.UI.Wpf product file version' }&quot;" />
+  </Target>
+  <!-- Installer consumes the exact source pin emitted by a successful non-candidate publish.
+       The assembly ABI stays frozen independently of the product version. -->
+  <Target Name="EmitOpsisWpfInstallerPin" AfterTargets="Publish" Condition="'$(OpsisWpfCertification)' != 'true'">
+    <Error Condition="!Exists('$(PublishDir)Opsis.UI.Wpf.dll')" Text="Missing WPF library in published payload." />
+    <GetFileHash Files="$(PublishDir)Opsis.UI.Wpf.dll" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_OpsisWpfPublishHash"/>
+    </GetFileHash>
+    <Error Condition="'$(_OpsisWpfPublishHash)' != '$(OpsisWpfPinnedSha256)'" Text="Published WPF library does not match canonical pin." />
+    <WriteLinesToFile File="$(PublishDir)opsis-wpf-pin.ini"
+      Lines="[Wpf];FileVersion=$(OpsisWpfPinnedFileVersion);Sha256=$(OpsisWpfPinnedSha256);Source=$(OpsisWpfPinnedSource);DeliveryCommit=$(OpsisWpfPinnedDeliveryCommit)"
+      Overwrite="true" Encoding="ASCII" />
   </Target>
 </Project>

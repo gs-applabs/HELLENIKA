@@ -37,7 +37,27 @@ public static class ReferenceTools
         new("ἕξις","Σταθερή κατάσταση ή επίκτητη διάθεση."),
         new("λόγος","Λόγος, διατύπωση, λογική εξήγηση ή αναλογία, ανάλογα με τα συμφραζόμενα."),
         new("φύσις","Φύση ή εσωτερική αρχή ανάπτυξης και μεταβολής."),
-        new("κίνησις","Κίνηση ή μεταβολή, ανάλογα με τη χρήση.")
+        new("κίνησις","Κίνηση ή μεταβολή, ανάλογα με τη χρήση."),
+        new("ἀρχή","Αρχή, αφετηρία, εξουσία ή θεμελιώδης αιτία."),
+        new("ἀπόδειξις","Απόδειξη ή τεκμηρίωση ενός συμπεράσματος."),
+        new("συλλογισμός","Συναγωγή συμπεράσματος από προκείμενες."),
+        new("ἐπιστήμη","Γνώση ή συστηματική κατανόηση."),
+        new("δόξα","Γνώμη, πεποίθηση ή φήμη, αναλόγως των συμφραζομένων."),
+        new("ἀλήθεια","Αλήθεια ή συμφωνία με το πραγματικό."),
+        new("δικαιοσύνη","Δικαιοσύνη, αρετή που αφορά και τις σχέσεις προς τους άλλους."),
+        new("σωφροσύνη","Σωφροσύνη ή αυτοσυγκράτηση."),
+        new("ἀνδρεία","Ανδρεία ή θάρρος."),
+        new("φιλία","Φιλία, σχέση οικειότητας ή αμοιβαίου δεσμού."),
+        new("ἡδονή","Ηδονή ή ευχαρίστηση."),
+        new("πάθος","Πάθημα, συναίσθημα ή κατάσταση που υφίσταται κάποιος."),
+        new("ἦθος","Χαρακτήρας ή έθος, ανάλογα με το κείμενο."),
+        new("νόμος","Νόμος, κανόνας ή καθιερωμένη συνήθεια."),
+        new("πόλις","Πόλη ή οργανωμένη πολιτική κοινότητα."),
+        new("πολιτεία","Πολίτευμα, πολιτική οργάνωση ή ιδιότητα του πολίτη."),
+        new("ῥητορική","Ρητορική, τέχνη του πειστικού λόγου."),
+        new("μίμησις","Μίμηση ή αναπαράσταση."),
+        new("μῦθος","Αφήγηση, μύθος ή πλοκή."),
+        new("κάθαρσις","Κάθαρση ή καθαρμός· η ερμηνεία εξαρτάται από το χωρίο.")
     ];
     public static readonly AuthorPeriod[] Chronology=[
         new("abe",-800,"περ. 800–700 π.Χ.","Ενδεικτική περίοδος· όχι ασφαλείς βιογραφικές χρονολογίες."),
@@ -65,26 +85,38 @@ public static class ReferenceTools
     {
         string q=Normalize(query);
         if(q.Length==0)return Glossary;
-        return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal));
+        return Glossary.Where(e=>Normalize(e.Term).Contains(q,StringComparison.Ordinal)||Normalize(e.Meaning).Contains(q,StringComparison.Ordinal))
+            .OrderBy(e=>Normalize(e.Term)==q?0:Normalize(e.Term).StartsWith(q,StringComparison.Ordinal)?1:2);
+    }
+    public sealed record ConcordanceResult(IReadOnlyList<ConcordanceHit> Hits,int Sections,int Occurrences);
+    private static readonly Regex WordForm=new(@"[\p{L}\p{M}]+",RegexOptions.CultureInvariant);
+    public static ConcordanceResult Scan(BookDetail book,string query,int limit=250,CancellationToken token=default)
+    {
+        token.ThrowIfCancellationRequested();
+        string q=Normalize(query);
+        if(q.Length==0||q.Length>100||!WordForm.IsMatch(q)||WordForm.Match(q).Length!=q.Length)return new([],0,0);
+        limit=Math.Clamp(limit,0,1000);
+        var results=new List<ConcordanceHit>();int sections=0,occurrences=0;
+        for(int i=0;i<book.Sections.Count;i++)
+        {
+            token.ThrowIfCancellationRequested();
+            var section=book.Sections[i];int first=-1;
+            foreach(Match match in WordForm.Matches(section.Ancient))
+            {
+                token.ThrowIfCancellationRequested();
+                if(Normalize(match.Value)!=q)continue;
+                occurrences++;
+                if(first<0)first=match.Index;
+            }
+            if(first<0)continue;
+            sections++;
+            if(results.Count>=limit)continue;
+            int start=Math.Max(0,first-45);
+            int length=Math.Min(section.Ancient.Length-start,100+query.Length);
+            results.Add(new(i,section.Label,section.Ancient.Substring(start,length).Replace('\n',' ')));
+        }
+        return new(results,sections,occurrences);
     }
     public static IReadOnlyList<ConcordanceHit> Find(BookDetail book,string query,int limit=250)
-    {
-        string q=Normalize(query);
-        if(q.Length==0||q.Length>100)return [];
-        var results=new List<ConcordanceHit>();
-        for(int i=0;i<book.Sections.Count&&results.Count<limit;i++)
-        {
-            var section=book.Sections[i];
-            // Exact normalized word form; no fabricated lemma or paragraph correspondence.
-            foreach(var match in Regex.Matches(section.Ancient,@"[\p{L}\p{M}]+").Cast<Match>())
-            {
-                if(Normalize(match.Value)!=q)continue;
-                int start=Math.Max(0,match.Index-45);
-                int length=Math.Min(section.Ancient.Length-start,100+match.Length);
-                results.Add(new(i,section.Label,section.Ancient.Substring(start,length).Replace('\n',' ')));
-                break;
-            }
-        }
-        return results;
-    }
+        =>Scan(book,query,limit).Hits;
 }

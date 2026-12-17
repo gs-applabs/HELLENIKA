@@ -9,6 +9,7 @@ public sealed class ReaderStateStore
 {
     private sealed class State
     {
+        public List<string> RecentWorks {get;set;}=[];
         public string LastWork { get; set; } = "";
         public string LastSection { get; set; } = "";
         public string Mode { get; set; } = "Παράλληλα";
@@ -36,7 +37,7 @@ public sealed class ReaderStateStore
     private enum LoadProblem { None, Missing, Damaged, Unreadable }
     public static ReaderStateStore Open(string? path=null)
     {
-        path??=Path.Combine(ProfilePaths.Root,"reader-state.json");
+        path=Path.GetFullPath(path??Path.Combine(ProfilePaths.Root,"reader-state.json"));
         // Recovery can rename a corrupt primary. Take the same cross-process
         // lease as Save before inspecting or moving it, so a concurrent writer
         // cannot replace the inspected file before recovery sets it aside.
@@ -98,9 +99,18 @@ public sealed class ReaderStateStore
         catch(UnauthorizedAccessException){problem=LoadProblem.Unreadable;return null;}
         try
         {
-            var parsed = JsonSerializer.Deserialize<State>(json);
+            using var document=JsonDocument.Parse(json);
+            RejectDuplicateProperties(document.RootElement);
+            // Do not mistake unrelated JSON for an empty, valid reader profile.
+            if(document.RootElement.ValueKind!=JsonValueKind.Object||
+               !document.RootElement.TryGetProperty(nameof(State.LastWork),out _)||
+               !document.RootElement.TryGetProperty(nameof(State.Notes),out var notes)||
+               (notes.ValueKind!=JsonValueKind.Object&&notes.ValueKind!=JsonValueKind.Null))
+            {problem=LoadProblem.Damaged;return null;}
+            var parsed = document.RootElement.Deserialize<State>();
             if (parsed != null)
             {
+                parsed.RecentWorks=(parsed.RecentWorks??[]).Where(x=>!string.IsNullOrWhiteSpace(x)).Distinct(StringComparer.Ordinal).Take(50).ToList();
                 parsed.Positions ??= new(StringComparer.Ordinal);
                 parsed.Favorites ??= new(StringComparer.Ordinal);
                 parsed.Highlights ??= [];
@@ -116,9 +126,32 @@ public sealed class ReaderStateStore
         catch (Exception) { /* Any unusable content counts as damaged; the file itself is kept. */ }
         problem=LoadProblem.Damaged;return null;
     }
+    public IReadOnlyList<string> RecentWorkIds=>_state.RecentWorks.ToArray();
+    public void RecordOpened(string workId)
+    {
+        if(string.IsNullOrWhiteSpace(workId))return;
+        _state.RecentWorks.RemoveAll(x=>x==workId);
+        _state.RecentWorks.Insert(0,workId);
+        if(_state.RecentWorks.Count>50)_state.RecentWorks.RemoveRange(50,_state.RecentWorks.Count-50);
+        _dirty=true;
+    }
+    internal PersonalReference15[] PersonalReferences15()
+    {
+        var result=new List<PersonalReference15>();
+        void Add(string key,string kind)
+        {
+            int i=key.IndexOf("::",StringComparison.Ordinal);
+            result.Add(new(i<0?key:key[..i],i<0?"":key[(i+2)..],kind,null));
+        }
+        foreach(var key in _state.Notes.Keys)Add(key,"Σημείωση");
+        foreach(var key in _state.Bookmarks)if(key!=null)Add(key,"Σελιδοδείκτης");
+        foreach(var pair in _state.Positions)result.Add(new(pair.Key,pair.Value??"","Θέση",null));
+        foreach(var mark in _state.Highlights)if(mark!=null)result.Add(new(mark.WorkId??"",mark.SectionRef??"","Επισήμανση",mark));
+        return result.ToArray();
+    }
     public string LastWork => _state.LastWork;
     public string LastSection => _state.LastSection;
-    public string PositionFor(string workId)=>_state.Positions.GetValueOrDefault(workId,"");
+    public string PositionFor(string workId)=>_state.Positions.GetValueOrDefault(workId,"")??"";
     public bool IsFavorite(string workId)=>_state.Favorites.Contains(workId);
     public void ToggleFavorite(string workId)
     {
@@ -162,14 +195,18 @@ public sealed class ReaderStateStore
     }
     public void RemoveHighlight(string id)
     {
-        _state.Highlights.RemoveAll(h=>h!=null&&h.Id==id);Save();
+        // A damaged or imported profile may contain repeated identifiers.
+        // Never remove several personal records as a side effect of one action.
+        var matches=_state.Highlights.Where(h=>h!=null&&h.Id==id).Take(2).ToArray();
+        if(matches.Length!=1)return;
+        _state.Highlights.Remove(matches[0]);Save();
     }
     public string Mode => _state.Mode;
     public double FontSize => _state.FontSize;
     public int BookmarkCount => _state.Bookmarks.Count;
     public bool IsBookmarked(string workId, string sectionRef) => _state.Bookmarks.Contains(Key(workId,sectionRef));
-    public bool HasBookmarks(string workId) => _state.Bookmarks.Any(x=>x.StartsWith(workId+"::",StringComparison.Ordinal));
-    public string GetNote(string workId, string sectionRef) => _state.Notes.GetValueOrDefault(Key(workId,sectionRef), "");
+    public bool HasBookmarks(string workId) => _state.Bookmarks.Any(x=>x!=null&&x.StartsWith(workId+"::",StringComparison.Ordinal));
+    public string GetNote(string workId, string sectionRef) => _state.Notes.GetValueOrDefault(Key(workId,sectionRef), "")??"";
     public void ToggleBookmark(string workId, string sectionRef)
     {
         var key=Key(workId,sectionRef);
@@ -217,6 +254,52 @@ public sealed class ReaderStateStore
             File.Move(temp,target,overwrite:true);
         }
         finally{if(File.Exists(temp))File.Delete(temp);}
+    }
+    // Additive recovery: existing values always win, no deletion or replacement.
+    public (int Added,int Conflicts,bool Saved) MergeSnapshot(string source)
+    {
+        State incoming;
+        using(var input=new FileStream(source,FileMode.Open,FileAccess.Read,FileShare.Read))
+        {
+            if(input.Length>MaxProfileBytes)throw new IOException("Υπερβολικά μεγάλο αντίγραφο.");
+            var bytes=new byte[(int)input.Length];input.ReadExactly(bytes);if(input.ReadByte()!=-1)throw new IOException("Το αντίγραφο άλλαξε κατά την ανάγνωση.");
+            using var doc=JsonDocument.Parse(bytes);
+            RejectDuplicateProperties(doc.RootElement);
+            if(doc.RootElement.ValueKind!=JsonValueKind.Object||!doc.RootElement.TryGetProperty("LastWork",out _)||!doc.RootElement.TryGetProperty("Notes",out var notes)||notes.ValueKind!=JsonValueKind.Object)
+                throw new InvalidDataException("Δεν αναγνωρίζεται αντίγραφο HELLENIKA.");
+            incoming=doc.RootElement.Deserialize<State>()??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
+        }
+        incoming.Notes??=new();incoming.Positions??=new();incoming.Favorites??=new();incoming.Bookmarks??=new();incoming.Collections??=new();incoming.Highlights??=[];
+        int added=0,conflicts=0;
+        void MergeMap(Dictionary<string,string> target,Dictionary<string,string> from)
+        {foreach(var pair in from){if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;if(target.TryAdd(pair.Key,pair.Value))added++;else if(target[pair.Key]!=pair.Value)conflicts++;}}
+        void MergeSet(HashSet<string> target,IEnumerable<string> from)
+        {foreach(var value in from)if(!string.IsNullOrWhiteSpace(value)&&target.Add(value))added++;}
+        MergeMap(_state.Notes,incoming.Notes);MergeMap(_state.Positions,incoming.Positions);
+        MergeSet(_state.Favorites,incoming.Favorites);MergeSet(_state.Bookmarks,incoming.Bookmarks);
+        foreach(var pair in incoming.Collections)
+        {
+            if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;
+            if(!_state.Collections.TryGetValue(pair.Key,out var set)||set==null){_state.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
+            MergeSet(set,pair.Value);
+        }
+        foreach(var mark in incoming.Highlights)
+        {
+            if(mark==null||string.IsNullOrWhiteSpace(mark.Id))continue;
+            var existing=_state.Highlights.Where(x=>x!=null&&x.Id==mark.Id).Take(2).ToArray();
+            if(existing.Length==0){_state.Highlights.Add(mark);added++;}
+            else if(existing.Length!=1||!Equals(existing[0],mark))conflicts++;
+        }
+        return (added,conflicts,added==0?Flush():Save());
+    }
+    private static void RejectDuplicateProperties(JsonElement element)
+    {
+        if(element.ValueKind==JsonValueKind.Object)
+        {
+            var names=new HashSet<string>(StringComparer.Ordinal);
+            foreach(var p in element.EnumerateObject()){if(!names.Add(p.Name))throw new JsonException("Διπλό κλειδί στο αντίγραφο.");RejectDuplicateProperties(p.Value);}
+        }
+        else if(element.ValueKind==JsonValueKind.Array)foreach(var child in element.EnumerateArray())RejectDuplicateProperties(child);
     }
     private static string Key(string workId, string sectionRef) => workId+"::"+sectionRef;
     private bool Save()

@@ -23,6 +23,84 @@ public sealed class ProfileSafetyTests : IDisposable
     private string[] Damaged() => Directory.GetFiles(_folder, "*.damaged-*");
 
     [Fact]
+    public void ReferenceAuditReportsMissingAndChangedWithoutMutatingProfile()
+    {
+        using var repo=Library();var store=Open();
+        store.SaveNote("w0","1","keep");store.SaveNote("w0","missing","orphan");
+        store.ToggleBookmark("missing-work","1");
+        store.AddHighlight(new("h","w0","1","grc",0,1,"α","Gold",AnnotationText.Fingerprint("old")));
+        var before=File.ReadAllBytes(State);
+        var result=App15ReferenceAudit.Check(store.PersonalReferences15(),repo,CancellationToken.None);
+        Assert.Equal(4,result.Checked);Assert.Equal(3,result.Issues);
+        Assert.Equal(before,File.ReadAllBytes(State));
+        Assert.Equal("orphan",store.GetNote("w0","missing"));
+    }
+
+    [Fact]
+    public void PolytonicWordIndexKeepsExactTokensNotSubstrings()
+    {
+        var rows=new[]{new[]{"Ἀρετή",""},new[]{"παρετή",""},new[]{"ἀρετὴ καὶ λόγος",""},new[]{"ΛΟΓΟΣ",""}};
+        var index=App15WordIndex.Build(rows,CancellationToken.None);
+        Assert.NotNull(index);Assert.True(App15WordIndex.Valid(index!,rows.Length));
+        Assert.Equal(new[]{0,2},App15WordIndex.Candidates(index,"αρετη",rows.Length).ToArray());
+        Assert.Equal(new[]{2,3},App15WordIndex.Candidates(index,"λόγος",rows.Length).ToArray());
+        Assert.Equal(-1,App15WordIndex.Find("παρετή","αρετη",out _));
+        Assert.Equal(0,App15WordIndex.Find("Ἀρετή","αρετη",out int length));Assert.Equal(5,length);
+        Assert.False(App15WordIndex.IsWord("δύο λέξεις"));
+    }
+
+    [Fact]
+    public void DuplicateSnapshotKeysAreRejectedWithoutChangingNotes()
+    {
+        var store=Open();store.SaveNote("w","1","keep");
+        var source=Path.Combine(_folder,"invalid.json");
+        File.WriteAllText(source,"{\"LastWork\":\"w\",\"Notes\":{\"w::1\":\"a\",\"w::1\":\"b\"}}");
+        Assert.Throws<System.Text.Json.JsonException>(()=>store.MergeSnapshot(source));
+        Assert.Equal("keep",store.GetNote("w","1"));
+    }
+
+    [Fact]
+    public void RankedResultsKeepLateHighScoreAndStableTies()
+    {
+        var top=new App15TopResults<string>(2);
+        top.Add("first",1);top.Add("second",1);top.Add("late",10);top.Add("third",1);
+        Assert.Equal(4L,top.Total);Assert.Equal(new[]{"late","first"},top.Ranked());
+        Assert.True(App15SearchRanking.Score("αρετή",0,5,false,false,false)>App15SearchRanking.Score("παρετή",1,5,false,false,false));
+    }
+
+    [Fact]
+    public void DiskIndexRejectsCorruptPayloadAndSeparatesRevisions()
+    {
+        var index=new App15DiskTextIndex(_folder);
+        index.Write("rev1",new[]{"ἀρετή","English"});
+        Assert.Equal(new[]{"ἀρετή","English"},new App15DiskTextIndex(_folder).Read<string[]>("rev1"));
+        Assert.Null(index.Read<string[]>("rev2"));
+        var path=Assert.Single(Directory.GetFiles(_folder,"*.idx"));
+        File.SetLastWriteTimeUtc(path,DateTime.UtcNow.AddDays(-7));
+        Assert.NotNull(index.Read<string[]>("rev1"));
+        Assert.True(File.GetLastWriteTimeUtc(path)>DateTime.UtcNow.AddDays(-1));
+        var bytes=File.ReadAllBytes(path);bytes[^1]^=1;File.WriteAllBytes(path,bytes);
+        Assert.Null(index.Read<string[]>("rev1"));
+        index.Write("rev1",new[]{"new"});
+        Assert.Equal(new[]{"new"},index.Read<string[]>("rev1"));
+    }
+
+    [Fact]
+    public void AdditiveSnapshotRecoveryPreservesCurrentNotes()
+    {
+        var original=Open();original.SaveNote("w","1","old");original.SaveNote("w","2","recover");
+        var outside=Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N")+".json");
+        try
+        {
+            original.ExportSnapshot(outside);original.SaveNote("w","1","new");original.SaveNote("w","2","");
+            var result=original.MergeSnapshot(outside);
+            Assert.True(result.Saved);Assert.Equal(1,result.Conflicts);
+            Assert.Equal("new",Open().GetNote("w","1"));Assert.Equal("recover",Open().GetNote("w","2"));
+        }
+        finally{File.Delete(outside);}
+    }
+
+    [Fact]
     public void ADamagedFileIsKeptAndTheBackupIsRestored()
     {
         var store = Open();

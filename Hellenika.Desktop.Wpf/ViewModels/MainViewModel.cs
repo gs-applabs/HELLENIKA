@@ -16,6 +16,38 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private readonly ReaderStateStore _state;
     private (string Work,string Section)? _noteTarget; // the section the note box belongs to
     private bool _noteDirty;
+    internal PersonalReference15[] PersonalReferences15(){CommitNote();return _state.PersonalReferences15();}
+    internal sealed record PersonalLibraryRow(string WorkId,string SectionRef,string Kind,string Author,string Title,string Text,bool CatalogueMatch)
+    {
+        public string Caption=>$"{Kind} · {Author} — {Title} · {SectionRef}"+(CatalogueMatch?"":" · Χωρίς μοναδική αντιστοίχιση");
+        public string SearchKey=>GreekAlphabet.Key(Caption+" "+Text);
+    }
+    internal IReadOnlyList<PersonalLibraryRow> PersonalLibraryRows()
+    {
+        CommitNote();
+        var catalogue=_repository.Works.GroupBy(w=>w.Id,StringComparer.Ordinal)
+            .Where(g=>g.Count()==1).ToDictionary(g=>g.Key,g=>g.Single(),StringComparer.Ordinal);
+        return _state.PersonalReferences15().Select(reference=>{
+            var work=catalogue.GetValueOrDefault(reference.Work);
+            string text=reference.Kind=="Σημείωση"?_state.GetNote(reference.Work,reference.Section):
+                reference.Highlight?.Quote??"";
+            return new PersonalLibraryRow(reference.Work,reference.Section,reference.Kind,
+                work?.AuthorName??"Άγνωστος συγγραφέας",work?.Title??reference.Work,text,work!=null);
+        }).OrderBy(row=>GreekAlphabet.SortKey(row.Author),StringComparer.Ordinal)
+          .ThenBy(row=>GreekAlphabet.SortKey(row.Title),StringComparer.Ordinal)
+          .ThenBy(row=>row.SectionRef,StringComparer.Ordinal).ThenBy(row=>row.Kind,StringComparer.Ordinal).ToArray();
+    }
+    internal bool OpenPersonalLibraryRow(PersonalLibraryRow row)
+    {
+        var work=UniqueWorkFor(row.WorkId);
+        if(work==null||string.IsNullOrWhiteSpace(row.SectionRef))return false;
+        var book=ReferenceEquals(SelectedWork,work)?_detail:_repository.ReadBook(work);
+        if(book==null||book.Sections.Count(s=>s.Ref==row.SectionRef)!=1)return false;
+        SelectedWork=work;
+        if(!TryNavigateReference(row.WorkId,row.SectionRef))return false;
+        OpenCurrentTab();
+        return true;
+    }
     public string StateWarning=>_state.SaveError.Length>0?_state.SaveError:_state.LoadWarning;
     public string LoadWarning=>_state.LoadWarning;
     private IReadOnlyList<WorkRecord> _filtered=[];
@@ -56,10 +88,10 @@ public sealed class MainViewModel : INotifyPropertyChanged
         if(string.Equals(_collectionFilter,name,StringComparison.OrdinalIgnoreCase))SelectAuthor(null);
         Changed(nameof(CollectionNames));return true;
     }
-    public bool InCollection(string name)=>SelectedWork!=null&&_state.CollectionContains(name,SelectedWork.Id);
+    public bool InCollection(string name)=>_selectedWorkUnique&&SelectedWork!=null&&_state.CollectionContains(name,SelectedWork.Id);
     public bool ToggleCollectionWork(string name)
     {
-        if(SelectedWork==null||!_state.ToggleCollectionWork(name,SelectedWork.Id))return false;
+        if(!_selectedWorkUnique||SelectedWork==null||!_state.ToggleCollectionWork(name,SelectedWork.Id))return false;
         if(_collectionFilter!=null)RefreshFilter();
         return true;
     }
@@ -73,14 +105,16 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private bool _openingTab;
     public ObservableCollection<WorkRecord> OpenTabs {get;}=[];
     public WorkRecord? ActiveTab {get=>_selectedWork;set{if(value!=null)SelectedWork=value;}}
-    public string FavoriteLabel=>SelectedWork!=null&&_state.IsFavorite(SelectedWork.Id)?"♥ Αγαπημένο":"♡ Αγαπημένο";
+    public string FavoriteLabel=>_selectedWorkUnique&&SelectedWork!=null&&_state.IsFavorite(SelectedWork.Id)?"Στα αγαπημένα":"Αγαπημένο";
     public ICommand FavoritesCommand {get;}
     public ICommand ToggleFavoriteCommand {get;}
     public ICommand CloseTabCommand {get;}
     public void OpenCurrentTab()
     {
         if(SelectedWork==null||!CanExport)return;
+        if(_selectedWorkUnique)_state.RecordOpened(SelectedWork.Id);
         if(!OpenTabs.Contains(SelectedWork))OpenTabs.Add(SelectedWork);
+        SavePosition();
         Changed(nameof(ActiveTab));
     }
     private void CloseTab()
@@ -95,6 +129,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private string? _letterFilter;
     private bool _isAuthorView;
     private int _sectionIndex;
+    private bool _preserveUnresolvedPosition;
+    private bool _selectedWorkUnique;
+    private HashSet<string> _uniqueSectionRefs=new(StringComparer.Ordinal);
     private double _readerFontSize=20;
     private const int PageSize=30;
 
@@ -153,7 +190,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         AristotleCommand=new RelayCommand(_=>SelectAuthor("hgw"));
         BookmarkedWorksCommand=new RelayCommand(_=>ShowBookmarkedWorks());
         FavoritesCommand=new RelayCommand(_=>{_collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=true;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();});
-        ToggleFavoriteCommand=new RelayCommand(_=>{if(SelectedWork is { } w){_state.ToggleFavorite(w.Id);Changed(nameof(FavoriteLabel));if(_favoritesOnly)RefreshFilter();}},_=>SelectedWork!=null);
+        ToggleFavoriteCommand=new RelayCommand(_=>{if(_selectedWorkUnique&&SelectedWork is { } w){_state.ToggleFavorite(w.Id);Changed(nameof(FavoriteLabel));if(_favoritesOnly)RefreshFilter();}},_=>_selectedWorkUnique&&SelectedWork!=null);
         CloseTabCommand=new RelayCommand(_=>CloseTab(),_=>SelectedWork!=null&&OpenTabs.Contains(SelectedWork));
         PreviousPageCommand=new RelayCommand(_=>ChangePage(-1),_=>_page>0);
         NextPageCommand=new RelayCommand(_=>ChangePage(1),_=>_page+1<PageCount);
@@ -167,11 +204,11 @@ public sealed class MainViewModel : INotifyPropertyChanged
         SetTripleCommand=new RelayCommand(_=>SetMode("Τρεις γλώσσες"));
         IncreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Min(34,ReaderFontSize+2));
         DecreaseFontCommand=new RelayCommand(_=>ReaderFontSize=Math.Max(14,ReaderFontSize-2));
-        ToggleBookmarkCommand=new RelayCommand(_=>ToggleBookmark(),_=>Current!=null);
-        SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>Current!=null);
+        ToggleBookmarkCommand=new RelayCommand(_=>ToggleBookmark(),_=>CanAnnotate);
+        SaveNoteCommand=new RelayCommand(_=>SaveNote(),_=>CanAnnotate);
         FindNextCommand=new RelayCommand(_=>FindNext(),_=>Current!=null&&!string.IsNullOrWhiteSpace(_findText));
         RefreshFilter();
-        var last=_repository.Works.FirstOrDefault(w=>w.Id==_state.LastWork);
+        var last=_state.RecentWorkIds.Append(_state.LastWork).Select(UniqueWorkFor).OfType<WorkRecord>().FirstOrDefault();
         if(last!=null)
         {
             if(!PageItems.Contains(last)) { _authorFilter=null;RefreshFilter(); }
@@ -186,8 +223,26 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Visibility WorksVisibility=>_isAuthorView?Visibility.Collapsed:Visibility.Visible;
     public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
-    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter=="hgw"?"Ἀριστοτέλης · 56 καταχωρίσεις":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
+    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
     public int TotalWorkCount=>_repository.Works.Count;
+    private WorkRecord? UniqueWorkFor(string? id)
+    {
+        if(string.IsNullOrWhiteSpace(id))return null;
+        var matches=_repository.Works.Where(w=>w.Id==id).Take(2).ToArray();
+        return matches.Length==1?matches[0]:null;
+    }
+    public IReadOnlyList<WorkRecord> RecentWorks15=>_state.RecentWorkIds.Select(UniqueWorkFor).OfType<WorkRecord>().ToArray();
+    public (int Added,int Conflicts,bool Saved) MergeReaderSnapshot(string path)
+    {
+        CommitNote();
+        var result=_state.MergeSnapshot(path);
+        RefreshSection();Changed(nameof(CollectionNames));Changed(nameof(FavoriteLabel));RefreshFilter();
+        return result;
+    }
+    public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {AllAuthors.Count:N0} συγγραφείς";
+    public string SelectedWorkMeta=>SelectedWork is { } w?$"{w.Genre} · {w.CoverageText}":"";
+    public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
+    public string SelectionActionLabel=>SelectedWork is { } w&&!string.IsNullOrEmpty(_state.PositionFor(w.Id))?"Συνέχεια ανάγνωσης":"Άνοιγμα βιβλίου";
     public IReadOnlyList<ProgressMetric> LibraryProgress { get; }
     public string InstalledLibraryCaption=>$"Τοπική βιβλιοθήκη · {TotalWorkCount:N0} καταχωρίσεις";
     // Catalog and admitted translation overlays belong to this installed build.
@@ -270,17 +325,29 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 try{value.CoverImage=_repository.CoverFor(value);}
                 catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
             }
-            Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));
-            _detail=null;_sectionIndex=0;ReadError="";
+            Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));Changed(nameof(SelectedWorkMeta));Changed(nameof(SelectedAuthorMeta));Changed(nameof(SelectionActionLabel));
+            _detail=null;_sectionIndex=0;_preserveUnresolvedPosition=false;_selectedWorkUnique=false;_uniqueSectionRefs.Clear();ReadError="";
             _editionIndex=0;
             if(value!=null)
             {
                 try
                 {
                     _detail=_repository.ReadBook(value);
+                    _selectedWorkUnique=_repository.Works.Count(w=>w.Id==value.Id)==1;
+                    _uniqueSectionRefs=_detail.Sections.GroupBy(section=>section.Ref,StringComparer.Ordinal)
+                        .Where(g=>!string.IsNullOrWhiteSpace(g.Key)&&g.Count()==1).Select(g=>g.Key).ToHashSet(StringComparer.Ordinal);
                     string saved=_state.PositionFor(value.Id);
-                    var idx=_detail.Sections.ToList().FindIndex(s=>s.Ref==saved);
-                    if(idx>=0) _sectionIndex=idx;
+                    if(!string.IsNullOrEmpty(saved))
+                    {
+                        var indices=_detail.Sections.Select((section,index)=>(section,index))
+                            .Where(x=>x.section.Ref==saved).Take(2).ToArray();
+                        if(_selectedWorkUnique&&indices.Length==1)_sectionIndex=indices[0].index;
+                        else
+                        {
+                            _preserveUnresolvedPosition=true;
+                            ReadError="Η αποθηκευμένη αναφορά δεν είναι μοναδική ή δεν υπάρχει. Διατηρήθηκε για έλεγχο· επιλέξτε έγκυρη ενότητα για νέα θέση.";
+                        }
+                    }
                 }
                 catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
             }
@@ -304,6 +371,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         {
             if (_detail == null || value < 0 || value >= _detail.Sections.Count || value == _sectionIndex) return;
             _sectionIndex = value;
+            AcceptExplicitPosition();
             RefreshSection();
         }
     }
@@ -339,18 +407,20 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Hellenika.Desktop.Wpf.Views.BackcoverPrintData? EditionBackcover=>
         EditionWork is { } work && EditionDetail is { } detail ? new(work,detail):null;
     public ReadingSection? CurrentSection=>Current;
-    public IReadOnlyList<ReadingHighlight> CurrentHighlights=>SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
+    public bool CanAnnotate=>_selectedWorkUnique&&Current is { } section&&_uniqueSectionRefs.Contains(section.Ref)&&!_preserveUnresolvedPosition;
+    public string AnnotationIdentityWarning=>Current!=null&&!CanAnnotate?"Οι προσωπικές σημειώσεις και οι επισημάνσεις είναι ανενεργές μέχρι να επιλεγεί μοναδική, έγκυρη αναφορά.":"";
+    public IReadOnlyList<ReadingHighlight> CurrentHighlights=>CanAnnotate&&SelectedWork is { } work&&Current is { } section?_state.HighlightsFor(work.Id,section.Ref):[];
     public string TextForLanguage(string language)=>language switch{"grc"=>Current?.Ancient??"","el"=>Current?.Modern??"","en"=>Current?.English??"",_=>""};
     public bool AddHighlight(string language,int start,int length,string quote,string color)
     {
-        if(SelectedWork is not { } work||Current is not { } section||length<=0||length>4000)return false;
+        if(!CanAnnotate||SelectedWork is not { } work||Current is not { } section||length<=0||length>4000)return false;
         string text=TextForLanguage(language);
         if(start<0||start>text.Length||length>text.Length-start||text.Substring(start,length)!=quote||string.IsNullOrWhiteSpace(quote))return false;
         _state.AddHighlight(new(Guid.NewGuid().ToString("N"),work.Id,section.Ref,language,start,length,quote,color,AnnotationText.Fingerprint(text)));
-        return true;
+        Changed(nameof(AnnotationCaption));return true;
     }
-    public void RemoveHighlight(string id)=>_state.RemoveHighlight(id);
-    public WorkRecord? RelatedWork=>SelectedWork?.RelatedWorkId is { } id?_repository.Works.FirstOrDefault(w=>w.Id==id):null;
+    public void RemoveHighlight(string id){if(!CanAnnotate||!CurrentHighlights.Any(h=>h.Id==id))return;_state.RemoveHighlight(id);Changed(nameof(AnnotationCaption));}
+    public WorkRecord? RelatedWork=>UniqueWorkFor(SelectedWork?.RelatedWorkId);
     public bool HasRelatedWork=>RelatedWork!=null;
     public void OpenRelatedWork()
     {
@@ -390,6 +460,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string ReaderMode=>_mode;
     public string SectionCaption=>_detail==null||_detail.Sections.Count==0?"":$"{GreekTypography.UpperTitle(_detail.Sections[_sectionIndex].Label)} · {_sectionIndex+1}/{_detail.Sections.Count}";
     public double ReadingProgress=>_detail==null||_detail.Sections.Count==0?0:100.0*(_sectionIndex+1)/_detail.Sections.Count;
+    public string ReadingPositionLabel=>$"Θέση στο έργο · {ReadingProgress:0}%";
+    public string AnnotationCaption=>$"{CurrentHighlights.Count:N0} επισημάνσεις στην ενότητα · {BookmarkCountText} συνολικά";
     public string TranslationCaption=>Current==null?"":$"Νέα ελληνικά: {Availability(Current.Modern,Current.ModernDraft)} · English: {Availability(Current.English,Current.EnglishDraft)}";
     private static string Availability(string text,bool draft)=>string.IsNullOrWhiteSpace(text)?"εκκρεμεί":draft?"πρόχειρη":"διαθέσιμα";
     private const string DraftSuffix=" · ΠΡΟΧΕΙΡΗ (χωρίς φιλολογικό έλεγχο)";
@@ -416,43 +488,54 @@ public sealed class MainViewModel : INotifyPropertyChanged
         ?Available(Current?.English,"Δεν υπάρχει αγγλική απόδοση αυτής της ενότητας.")
         :Available(Current?.Modern,"Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα.");
     private static string Available(string? text,string missing)=>string.IsNullOrWhiteSpace(text)?"["+missing+"]":text;
-    public string BookmarkButtonLabel=>Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"★  Αφαίρεση σελιδοδείκτη":"☆  Σελιδοδείκτης";
+    public string BookmarkButtonLabel=>CanAnnotate&&Current!=null&&SelectedWork!=null&&_state.IsBookmarked(SelectedWork.Id,Current.Ref)?"Αφαίρεση σελιδοδείκτη":"Σελιδοδείκτης";
     public string BookmarkCountText=>$"{_state.BookmarkCount} σελιδοδείκτες";
-    public string NoteText {get=>_noteText;set{if(_noteText==value)return;_noteText=value;_noteDirty=true;Changed();}}
+    public string NoteText {get=>_noteText;set{if(!CanAnnotate||_noteText==value)return;_noteText=value;_noteDirty=true;Changed();}}
     public string FindText {get=>_findText;set{_findText=value;Changed();CommandManager.InvalidateRequerySuggested();}}
     public string FindStatus {get=>_findStatus;private set{_findStatus=value;Changed();}}
 
     private void SetMode(string mode){_mode=mode;Changed(nameof(ReaderMode));RefreshSection();}
     private void SavePosition()
     {
-        if(SelectedWork!=null&&Current!=null)_state.SavePosition(SelectedWork.Id,Current.Ref,_mode,_readerFontSize);
+        if(_preserveUnresolvedPosition||!_selectedWorkUnique||SelectedWork is not { } work||
+           Current is not { } section||!_uniqueSectionRefs.Contains(section.Ref))return;
+        _state.SavePosition(work.Id,section.Ref,_mode,_readerFontSize);
+    }
+    private void AcceptExplicitPosition()
+    {
+        if(!_preserveUnresolvedPosition||!_selectedWorkUnique||Current is not { } section||
+           !_uniqueSectionRefs.Contains(section.Ref))return;
+        _preserveUnresolvedPosition=false;
+        ReadError="";
     }
     private void RefreshSection()
     {
         CommitNote();
-        _noteTarget=SelectedWork!=null && Current!=null?(SelectedWork.Id,Current.Ref):null;
+        _noteTarget=CanAnnotate&&SelectedWork!=null && Current!=null?(SelectedWork.Id,Current.Ref):null;
         _noteText=_noteTarget is { } target?_state.GetNote(target.Work,target.Section):"";
-        _noteDirty=false;Changed(nameof(NoteText));
+        _noteDirty=false;Changed(nameof(NoteText));Changed(nameof(CanAnnotate));Changed(nameof(AnnotationIdentityWarning));Changed(nameof(FavoriteLabel));
         Changed(nameof(TocSelectedIndex));
-        Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));Changed(nameof(ThirdHeader));
-        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));
+        Changed(nameof(SectionCaption));Changed(nameof(ReadingProgress));Changed(nameof(ReadingPositionLabel));Changed(nameof(AnnotationCaption));Changed(nameof(TranslationCaption));Changed(nameof(SectionExplanation));Changed(nameof(LeftHeader));Changed(nameof(LeftText));Changed(nameof(RightHeader));Changed(nameof(RightText));Changed(nameof(RightVisibility));Changed(nameof(RightColumnWidth));Changed(nameof(IsTriple));Changed(nameof(ThirdVisibility));Changed(nameof(ThirdColumnWidth));Changed(nameof(ThirdText));Changed(nameof(ThirdHeader));
+        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));Changed(nameof(AnnotationCaption));
         SavePosition();CommandManager.InvalidateRequerySuggested();
     }
     private void ChangeSection(int delta)
     {
         if(_detail==null)return;
-        _sectionIndex=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));RefreshSection();
+        int next=Math.Clamp(_sectionIndex+delta,0,Math.Max(0,_detail.Sections.Count-1));
+        bool changed=next!=_sectionIndex;
+        _sectionIndex=next;if(changed)AcceptExplicitPosition();RefreshSection();
     }
     private void ToggleBookmark()
     {
-        if(SelectedWork==null||Current==null)return;
+        if(!CanAnnotate||SelectedWork==null||Current==null)return;
         _state.ToggleBookmark(SelectedWork.Id,Current.Ref);
-        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));
+        Changed(nameof(BookmarkButtonLabel));Changed(nameof(BookmarkCountText));Changed(nameof(AnnotationCaption));
         if(_bookmarksOnly) RefreshFilter();
     }
     private void SaveNote()
     {
-        if(SelectedWork==null||Current==null)return;
+        if(!CanAnnotate||SelectedWork==null||Current==null)return;
         _noteDirty=false;
         FindStatus=_state.SaveNote(SelectedWork.Id,Current.Ref,NoteText)?"Η σημείωση αποθηκεύτηκε τοπικά.":"Η σημείωση ΔΕΝ αποθηκεύτηκε.";
     }
@@ -464,6 +547,45 @@ public sealed class MainViewModel : INotifyPropertyChanged
         "Αρχαίο"=>["grc"],"Νέα ελληνικά"=>["el"],"English"=>["en"],
         "Παράλληλα · English"=>["grc","en"],"Τρεις γλώσσες"=>["grc","el","en"],_=>["grc","el"]
     };
+    public sealed record ReaderSearchResult(int SectionIndex,string Section,string Language,string Excerpt)
+    {
+        public string WorkId {get;init;}="";
+        public string SectionRef {get;init;}="";
+        public string Caption=>$"{Section} · {Language} — {Excerpt}";
+    }
+    public IReadOnlyList<ReaderSearchResult> FindAllInWork(string query,int limit=300)
+    {
+        if(_detail==null||string.IsNullOrWhiteSpace(query))return [];
+        query=query.Trim();limit=Math.Clamp(limit,1,300);
+        var results=new List<ReaderSearchResult>();
+        for(int i=0;i<_detail.Sections.Count;i++)
+        {
+            var section=_detail.Sections[i];
+            foreach(var pair in new[]{("Αρχαίο",section.Ancient),("Νέα ελληνικά",section.Modern),("English",section.English),("Τίτλος",section.Label)})
+            {
+                int at=TextSearch.Find(pair.Item2,query,0,out int length);
+                if(at<0)continue;
+                int start=Math.Max(0,at-45),end=Math.Min(pair.Item2.Length,at+Math.Max(length,100));
+                string excerpt=(start>0?"…":"")+pair.Item2[start..end]+(end<pair.Item2.Length?"…":"");
+                results.Add(new(i,section.Label,pair.Item1,excerpt){WorkId=SelectedWork?.Id??"",SectionRef=section.Ref});
+                if(results.Count>=limit)return results;
+            }
+        }
+        return results;
+    }
+    public bool TryNavigateSearchResult(ReaderSearchResult result)=>TryNavigateReference(result.WorkId,result.SectionRef);
+    public bool TryNavigateReference(string workId,string reference)
+    {
+        if(_detail==null||SelectedWork is not { } work||work.Id!=workId||
+           !_selectedWorkUnique||!_uniqueSectionRefs.Contains(reference))return false;
+        var matches=_detail.Sections.Select((section,index)=>(section,index))
+            .Where(x=>x.section.Ref==reference).Take(2).ToArray();
+        if(matches.Length!=1)return false;
+        _sectionIndex=matches[0].index;
+        AcceptExplicitPosition();
+        RefreshSection();
+        return true;
+    }
     private void FindNext()
     {
         if(_detail==null||_detail.Sections.Count==0||string.IsNullOrWhiteSpace(FindText))return;
@@ -476,7 +598,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
             var index=(start+step)%count;
             var s=_detail.Sections[index];
             if(!(Matches(s.Ancient)||Matches(s.Modern)||Matches(s.English)||Matches(s.Label)))continue;
-            if(index!=_sectionIndex){_sectionIndex=index;RefreshSection();}
+            if(index!=_sectionIndex){_sectionIndex=index;AcceptExplicitPosition();RefreshSection();}
             if(ShowMatch(0,0))return;
             _found=null;
             FindStatus=$"Βρέθηκε στην ενότητα {index+1}/{count}, σε τίτλο ή γλώσσα που δεν εμφανίζεται τώρα.";
@@ -556,7 +678,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         foreach(var old in previous)if(!ReferenceEquals(old,SelectedWork)){old.CoverImage=null;old.AuthorPortrait=null;old.SeriesSeal=null;}
         foreach(var work in _filtered.Skip(_page*PageSize).Take(PageSize))
         {
-            work.CoverImage??=_repository.CoverFor(work);
+            try{work.CoverImage??=_repository.CoverFor(work);}catch(Exception ex) when(ex is System.IO.IOException or NotSupportedException or DllNotFoundException){/* artwork failure must not hide catalogue entry */}
             PageItems.Add(work);
         }
         Changed(nameof(PageCaption));CommandManager.InvalidateRequerySuggested();
