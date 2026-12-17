@@ -5,6 +5,23 @@
  Title="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ — v1.1.2 BETA · WPF / .NET 11" Icon="/Resources/Hellenika.ico"
  Width="1560" Height="930" MinWidth="960" MinHeight="620"
  WindowStartupLocation="CenterScreen" KeyDown="Window_OnKeyDown" Background="{DynamicResource ShellBrush}" FontFamily="Segoe UI" Foreground="{DynamicResource ForegroundBrush}">
+ <Window.Resources><DataTemplate x:Key="InstalledCoverageGauge">
+    <Border Padding="7,4" Margin="0,0,8,2" CornerRadius="7" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" ToolTip="{Binding AccessibleLabel}" AutomationProperties.Name="{Binding AccessibleLabel}">
+     <StackPanel Orientation="Horizontal">
+      <Viewbox Width="52" Height="52" Margin="0,0,8,0">
+       <Grid Width="48" Height="48">
+        <Ellipse Margin="1.5" Stroke="{DynamicResource StrokeBrush}" StrokeThickness="3"/>
+        <Path Data="{Binding Ring}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="3" Stretch="None" HorizontalAlignment="Left" VerticalAlignment="Top" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <TextBlock Text="{Binding Percent}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/>
+       </Grid>
+      </Viewbox>
+      <StackPanel VerticalAlignment="Center" MaxWidth="156">
+       <TextBlock Text="{Binding Label}" Foreground="{DynamicResource AccentBrush}" FontSize="12" TextWrapping="Wrap" FontWeight="SemiBold"/>
+       <TextBlock Text="{Binding Counts}" Foreground="{DynamicResource MutedBrush}" FontSize="11"/>
+      </StackPanel>
+     </StackPanel>
+    </Border>
+   </DataTemplate></Window.Resources>
  <Grid>
   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
   <!-- Header + toolbar, single theme switch cycling Dark, Light, Parchment. -->
@@ -117,6 +134,9 @@
      </DockPanel>
     </Border>
     <StackPanel Grid.Row="1">
+     <Expander Header="Πληρότητα επιλεγμένου έργου (τοπικές ενότητες)" IsExpanded="False" Margin="0,0,0,5" AutomationProperties.Name="Πληρότητα επιλεγμένου έργου" ToolTip="Πραγματικά φορτωμένες ενότητες, όχι πιστοποίηση επιμέλειας">
+      <ItemsControl ItemsSource="{Binding SelectedInstalledProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" Margin="0,4,0,0"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
+     </Expander>
      <DockPanel Margin="2,0,0,4">
       <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
        <TextBlock Text="{Binding PageCaption}" Foreground="{DynamicResource MutedBrush}" FontSize="12" VerticalAlignment="Center" Margin="8,0"/>
@@ -366,24 +386,13 @@
     <TextBlock DockPanel.Dock="Top" Text="{Binding StateWarning}" Foreground="OrangeRed" TextWrapping="Wrap" FontSize="12" FontWeight="SemiBold">
      <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding StateWarning}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
     </TextBlock>
-    <ItemsControl ItemsSource="{Binding LibraryProgress}" AutomationProperties.Name="Πρόοδος βιβλιοθήκης">
-     <ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
-     <ItemsControl.ItemTemplate><DataTemplate>
-      <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
-       <Grid Width="48" Height="48" Margin="0,0,8,0">
-        <Ellipse Margin="1.5" Stroke="{DynamicResource StrokeBrush}" StrokeThickness="3"/>
-        <Path Data="{Binding Ring}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="3" Stretch="None"
-              HorizontalAlignment="Left" VerticalAlignment="Top"/>
-        <TextBlock Text="{Binding Percent}" HorizontalAlignment="Center" VerticalAlignment="Center"
-                   FontSize="10" FontWeight="SemiBold"/>
-       </Grid>
-       <StackPanel VerticalAlignment="Center">
-        <TextBlock Text="{Binding Label}" Foreground="{DynamicResource AccentBrush}" FontSize="12"/>
-        <TextBlock Text="{Binding Counts}" Foreground="{DynamicResource MutedBrush}" FontSize="11"/>
-       </StackPanel>
-      </StackPanel>
-     </DataTemplate></ItemsControl.ItemTemplate>
-    </ItemsControl>
+    <Expander IsExpanded="True" AutomationProperties.Name="Κάλυψη εγκατεστημένης βιβλιοθήκης" ToolTip="Μετρήσεις από τον τοπικό κατάλογο και τις ενσωματωμένες αποδόσεις. Όχι ζωντανή πρόοδος αποθετηρίου ή πιστοποίηση επιμέλειας.">
+     <Expander.Header><TextBlock Text="{Binding InstalledLibraryCaption}" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/></Expander.Header>
+     <StackPanel Margin="0,5,0,0">
+      <ItemsControl ItemsSource="{Binding LibraryProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" AutomationProperties.Name="Πληρότητα έργων τοπικού καταλόγου"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
+      <TextBlock Text="Κάλυψη κειμένου κατά την εγκατάσταση · δεν αποτελεί φιλολογική πιστοποίηση." FontSize="11" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"/>
+     </StackPanel>
+    </Expander>
    </DockPanel>
   </Border>
  </Grid>
