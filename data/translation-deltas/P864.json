@@ -1,0 +1,2652 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 864,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUDIT_JOB_154152850589; authorial review policy; legacy runtime status retained",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "credit": "https://www.perseus.tufts.edu/"
+  },
+  "proof": {
+    "commit": "f418e8a34a6efc3fadcc13e44bca78095f352ed5",
+    "job": 154152850589,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-303A-thalia-sections-008-020-el.json",
+        "count": 51
+      },
+      {
+        "file": "data/herodotus-editorial-reviews/HER-303B-thalia-sections-021-035-el.json",
+        "count": 58
+      },
+      {
+        "file": "data/herodotus-editorial-reviews/HER-303C-thalia-sections-036-051-el.json",
+        "count": 50
+      },
+      {
+        "file": "data/herodotus-editorial-reviews/HER-303D-thalia-sections-052-053-el.json",
+        "count": 14
+      },
+      {
+        "file": "data/herodotus-editorial-reviews/HER-304A-thalia-sections-054-065-el.json",
+        "count": 44
+      },
+      {
+        "file": "data/herodotus-editorial-reviews/HER-304B-thalia-sections-066-076-el.json",
+        "count": 43
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "3.8.1",
+      "label": "Ενότητα 3.8.1",
+      "grc_characters": 424,
+      "source_grc_sha256": "bc976ed760c9872ec89d6393b55991374816c29f934db7263d8d6b2672cdfc85",
+      "modern_greek": "Οι Άραβες σέβονται τις δεσμεύσεις που αναλαμβάνουν με όρκο όσο σχεδόν κανένας άλλος λαός, και τις συνάπτουν με τον ακόλουθο τρόπο. Ένας τρίτος άνδρας, όρθιος ανάμεσα σε εκείνους που θέλουν να συνάψουν τη συμφωνία, χαράζει με κοφτερή πέτρα το εσωτερικό των χεριών τους κοντά στους αντίχειρες. Έπειτα παίρνει από το ένδυμα καθενός μια μάλλινη κλωστή και αλείφει με το αίμα επτά πέτρες που βρίσκονται ανάμεσά τους. Καθώς το κάνει αυτό, επικαλείται τον Διόνυσο και την Ουρανία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.8.2",
+      "label": "Ενότητα 3.8.2",
+      "grc_characters": 183,
+      "source_grc_sha256": "56dc6167dc3e2a3f42e38a6f8ca738daf3506b238e9d42e1ea28953b86ccfa9c",
+      "modern_greek": "Όταν εκείνος τελειώσει αυτές τις πράξεις, ο άνθρωπος που συνήψε τη συμφωνία συστήνει στους φίλους του τον ξένο, ή και τον συμπολίτη του, αν συνήψε τη συμφωνία με συμπολίτη. Και οι φίλοι του θεωρούν επίσης δίκαιο να σέβονται τις δεσμεύσεις.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.8.3",
+      "label": "Ενότητα 3.8.3",
+      "grc_characters": 253,
+      "source_grc_sha256": "0a761403246a6badda57bbf6c6e86e7d52fa4379ad6548569d0f58d4d7418957",
+      "modern_greek": "Θεωρούν ότι από τους θεούς υπάρχουν μόνο ο Διόνυσος και η Ουρανία, και λένε ότι κόβουν τα μαλλιά τους κατά τον τρόπο που ήταν κουρεμένος ο ίδιος ο Διόνυσος. Τα κουρεύουν κυκλικά, ξυρίζοντας από κάτω τους κροτάφους. Ονομάζουν τον Διόνυσο Οροτάλτ και την Ουρανία Αλιλάτ.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.9.1",
+      "label": "Ενότητα 3.9.1",
+      "grc_characters": 255,
+      "source_grc_sha256": "f01abf4e3dafe64dfaf981b49161f7803c25f18b81be7eff91be3e6dd5721bd7",
+      "modern_greek": "Όταν λοιπόν ο Άραβας συνήψε τη συμφωνία με τους απεσταλμένους που είχαν έρθει από τον Καμβύση, επινόησε τα εξής. Γέμισε ασκούς από δέρματα καμηλών με νερό και τους φόρτωσε επάνω σε όλες τις ζωντανές καμήλες του. Αφού το έκανε αυτό, προχώρησε προς την άνυδρη περιοχή και περίμενε εκεί τον στρατό του Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.9.2",
+      "label": "Ενότητα 3.9.2",
+      "grc_characters": 203,
+      "source_grc_sha256": "9a3b0004b7ec22b9d7ce5d17049bacd69da524a6710079b78905e0d13eaa5813",
+      "modern_greek": "Αυτή είναι η πιο πιθανή από τις διηγήσεις που αναφέρθηκαν· πρέπει όμως να αναφερθεί και η λιγότερο πιθανή, αφού πράγματι κυκλοφορεί. Υπάρχει στην Αραβία ένας μεγάλος ποταμός που ονομάζεται Κόρυς, και αυτός εκβάλλει στη λεγόμενη Ερυθρά Θάλασσα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.9.3",
+      "label": "Ενότητα 3.9.3",
+      "grc_characters": 255,
+      "source_grc_sha256": "d89b961fb44857b2a4deb76f2328d583acf2b9b0e7e0ba05edacfa42d38dc339",
+      "modern_greek": "Λέγεται λοιπόν ότι από αυτόν τον ποταμό ο βασιλιάς των Αράβων, ράβοντας δέρματα άξεστα από βόδια και άλλα ζώα, κατασκεύασε αγωγό τόσο μακρύ ώστε να φτάνει στην άνυδρη περιοχή και διοχέτευσε μέσα από αυτά το νερό. Στην άνυδρη περιοχή έσκαψε μεγάλες δεξαμενές, ώστε να δέχονται το νερό και να το διατηρούν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.9.4",
+      "label": "Ενότητα 3.9.4",
+      "grc_characters": 113,
+      "source_grc_sha256": "94b13c2a2e241d7d187169e5b205c6e522cb93fff414121a6f4c7513a078b13d",
+      "modern_greek": "Η διαδρομή από τον ποταμό ως αυτή την άνυδρη περιοχή είναι δώδεκα ημερών. Λέγεται ότι διοχέτευσε το νερό με τρεις αγωγούς σε τρεις διαφορετικές τοποθεσίες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.10.1",
+      "label": "Ενότητα 3.10.1",
+      "grc_characters": 107,
+      "source_grc_sha256": "be401573893b69b50b282fbc5c7a0de17616db6a3170079551660994870068d8",
+      "modern_greek": "Στο λεγόμενο Πηλούσιο στόμιο του Νείλου είχε στρατοπεδεύσει ο Ψαμμήνιτος, ο γιος του Άμασι, περιμένοντας τον Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.10.2",
+      "label": "Ενότητα 3.10.2",
+      "grc_characters": 257,
+      "source_grc_sha256": "9cb5144542229a70e3d6cd53f7b0cc73ed7944ef01c361022e34c3945437f774",
+      "modern_greek": "Γιατί ο Καμβύσης, όταν εκστράτευσε εναντίον της Αιγύπτου, δεν βρήκε τον Άμασι ζωντανό. Ο Άμασις είχε βασιλεύσει σαράντα τέσσερα χρόνια και είχε πεθάνει, χωρίς να του συμβεί μέσα σε αυτά καμιά μεγάλη συμφορά. Μετά τον θάνατό του ταριχεύθηκε και τάφηκε στους τάφους μέσα στο ιερό, τους οποίους είχε οικοδομήσει ο ίδιος.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.10.3",
+      "label": "Ενότητα 3.10.3",
+      "grc_characters": 293,
+      "source_grc_sha256": "97ac12c0bb2de78dc1a1248985e91cced85e35ea2836ac15fb97633c4b5fdf6d",
+      "modern_greek": "Όταν βασίλευε στην Αίγυπτο ο Ψαμμήνιτος, ο γιος του Άμασι, συνέβη στους Αιγυπτίους ένα εξαιρετικά μεγάλο παράδοξο: έβρεξε στις αιγυπτιακές Θήβες, όπου ούτε προηγουμένως είχε βρέξει ποτέ ούτε αργότερα, ως τα χρόνια μου, όπως λένε οι ίδιοι οι Θηβαίοι. Γιατί στην Άνω Αίγυπτο δεν βρέχει καθόλου. Αλλά και τότε στις Θήβες έπεσε μόνο ένα ψιλόβροχο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.11.1",
+      "label": "Ενότητα 3.11.1",
+      "grc_characters": 261,
+      "source_grc_sha256": "f43a867a4e9294d94a26542dc98dec0ad35feec04277a12b018eee7aa33aac68",
+      "modern_greek": "Όταν οι Πέρσες διέσχισαν την άνυδρη περιοχή και εγκαταστάθηκαν κοντά στους Αιγυπτίους, έτοιμοι να συγκρουστούν μαζί τους, οι μισθοφόροι του Αιγυπτίου βασιλιά, Έλληνες και Κάρες, αγανακτισμένοι με τον Φάνη επειδή είχε οδηγήσει εναντίον της Αιγύπτου στρατό αλλόγλωσσο, επινόησαν την ακόλουθη πράξη εναντίον του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.11.2",
+      "label": "Ενότητα 3.11.2",
+      "grc_characters": 225,
+      "source_grc_sha256": "265bdb6fa147832795f5fe083b1c3fde683adab217fb2cee450d5026b4981dd0",
+      "modern_greek": "Ο Φάνης είχε αφήσει παιδιά στην Αίγυπτο. Τα οδήγησαν στο στρατόπεδο, μπροστά στα μάτια του πατέρα τους, και τοποθέτησαν έναν κρατήρα ανάμεσα στα δύο στρατόπεδα. Έπειτα έφερναν ένα ένα τα παιδιά και τα έσφαζαν μέσα στον κρατήρα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.11.3",
+      "label": "Ενότητα 3.11.3",
+      "grc_characters": 247,
+      "source_grc_sha256": "2f44a0a317e20b4c3b372a12548c71e4c2dcd8e96d8fb894d3301736a598fa7f",
+      "modern_greek": "Όταν τελείωσαν με όλα τα παιδιά, έριξαν στον κρατήρα κρασί και νερό, και αφού όλοι οι μισθοφόροι ήπιαν από το αίμα, μπήκαν στη μάχη. Έγινε σκληρή μάχη, στην οποία έπεσε μεγάλο πλήθος ανθρώπων και από τα δύο στρατόπεδα, και οι Αιγύπτιοι τράπηκαν σε φυγή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.12.1",
+      "label": "Ενότητα 3.12.1",
+      "grc_characters": 387,
+      "source_grc_sha256": "dbfb7e75165b8a7d6a0b17afab0927e1b0d4760d36922884870b6dba46c2fd56",
+      "modern_greek": "Είδα ένα μεγάλο παράδοξο, αφού πληροφορήθηκα γι’ αυτό από τους ντόπιους. Τα οστά εκείνων που έπεσαν στη μάχη ήταν σκορπισμένα χωριστά για καθεμιά από τις δύο παρατάξεις —σε ένα μέρος βρίσκονταν τα οστά των Περσών, όπως είχαν χωριστεί εξαρχής, και αλλού των Αιγυπτίων. Τα κρανία των Περσών είναι τόσο εύθραυστα, ώστε αν θελήσεις να τα χτυπήσεις μόνο με ένα χαλίκι, θα τα τρυπήσεις, ενώ των Αιγυπτίων είναι τόσο ανθεκτικά, ώστε μόλις και μετά βίας θα τα έσπαζες χτυπώντας τα με πέτρα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.12.2",
+      "label": "Ενότητα 3.12.2",
+      "grc_characters": 166,
+      "source_grc_sha256": "ade63a33e06e68d1bec2da37379f44617d8aeefcce076eda0dc488056b121820",
+      "modern_greek": "Έλεγαν ότι η αιτία αυτού του φαινομένου είναι η ακόλουθη, και εμένα τουλάχιστον με έπειθαν εύκολα: οι Αιγύπτιοι ξυρίζουν το κεφάλι τους από την παιδική ηλικία και το οστό, εκτεθειμένο στον ήλιο, παχαίνει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.12.3",
+      "label": "Ενότητα 3.12.3",
+      "grc_characters": 117,
+      "source_grc_sha256": "9ec9e088fc553836f09c6144afb77ca0177f18b2d5abd703342f7dc47c6e9015",
+      "modern_greek": "Το ίδιο πράγμα είναι και η αιτία για την οποία δεν φαλακραίνουν. Γιατί στους Αιγυπτίους θα έβλεπε κανείς τους λιγότερους φαλακρούς από όλους τους ανθρώπους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.12.4",
+      "label": "Ενότητα 3.12.4",
+      "grc_characters": 305,
+      "source_grc_sha256": "02bd102f921dd59a5a70092b4effc1db5217402a2e4aaf4640037e827788abf6",
+      "modern_greek": "Αυτή λοιπόν είναι, κατά τη διήγηση, η αιτία που εκείνοι έχουν ανθεκτικά κρανία. Όσο για τους Πέρσες, η αιτία που έχουν εύθραυστα κρανία είναι η εξής: ανατρέφονται εξαρχής στη σκιά, φορώντας πίλινους σκούφους, τις τιάρες. Αυτά λοιπόν έχουν έτσι. Είδα και άλλα παρόμοια ευρήματα στην Παπρήμι, από εκείνους που εξοντώθηκαν μαζί με τον Αχαιμένη, τον γιο του Δαρείου, από τον Λίβυο Ινάρω.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.13.1",
+      "label": "Ενότητα 3.13.1",
+      "grc_characters": 204,
+      "source_grc_sha256": "1e50e57f340ed74a17b633f504d7724f923b5e615b3ed08c7d8799157e0692e5",
+      "modern_greek": "Όταν οι Αιγύπτιοι τράπηκαν σε φυγή από τη μάχη, έφευγαν χωρίς καμιά τάξη. Αφού αποκλείστηκαν στη Μέμφιδα, ο Καμβύσης έστειλε προς τα πάνω στον ποταμό ένα μυτιληναϊκό πλοίο, που μετέφερε έναν Πέρση κήρυκα, καλώντας τους Αιγυπτίους να συνάψουν συμφωνία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.13.2",
+      "label": "Ενότητα 3.13.2",
+      "grc_characters": 169,
+      "source_grc_sha256": "56c028ba1cb9795bae561beaed2c8e6f6332a03c8657bfa8a4e7300d294adb67",
+      "modern_greek": "Εκείνοι, μόλις είδαν το πλοίο να μπαίνει στη Μέμφιδα, ξεχύθηκαν όλοι μαζί από τα τείχη, κατέστρεψαν το πλοίο, κατακρεούργησαν τους άνδρες και μετέφεραν τα κομμάτια τους μέσα στα τείχη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.13.3",
+      "label": "Ενότητα 3.13.3",
+      "grc_characters": 275,
+      "source_grc_sha256": "9fd7b0b27dcee5350e9e8ee30f938817562675159d5f85859bc8b0dcbc3b2395",
+      "modern_greek": "Ύστερα από αυτά οι Αιγύπτιοι, αφού πολιορκήθηκαν για ένα διάστημα, παραδόθηκαν. Οι γειτονικοί Λίβυες, φοβισμένοι από όσα είχαν συμβεί στην Αίγυπτο, παραδόθηκαν χωρίς μάχη, όρισαν τον φόρο που θα κατέβαλλαν και έστειλαν δώρα. Το ίδιο έκαναν και οι Κυρηναίοι και οι Βαρκαίοι, φοβούμενοι όπως και οι Λίβυες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.13.4",
+      "label": "Ενότητα 3.13.4",
+      "grc_characters": 242,
+      "source_grc_sha256": "882393f4a94f4ba5ef1e35167205cde5f7599e9ee0fbf86970b5873c547d3517",
+      "modern_greek": "Ο Καμβύσης δέχθηκε ευμενώς τα δώρα που ήρθαν από τους Λίβυες, αλλά δυσαρεστήθηκε με όσα έφτασαν από τους Κυρηναίους, όπως νομίζω, επειδή ήταν λίγα. Γιατί οι Κυρηναίοι έστειλαν πεντακόσιες μνες αργύρου· εκείνος τις πήρε με τις χούφτες του και τις σκόρπισε με το ίδιο του το χέρι στον στρατό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.1",
+      "label": "Ενότητα 3.14.1",
+      "grc_characters": 239,
+      "source_grc_sha256": "bc6bf7545c2adf892f0ecc624eff27fa3eb341def64feaedbce739e6df25b6ea",
+      "modern_greek": "Τη δέκατη ημέρα αφότου ο Καμβύσης κατέλαβε τα τείχη της Μέμφιδας, έβαλε να καθίσει έξω από την πόλη, για να τον ταπεινώσει, τον βασιλιά των Αιγυπτίων Ψαμμήνιτο, ο οποίος είχε βασιλεύσει έξι μήνες. Τον έβαλε να καθίσει εκεί μαζί με άλλους Αιγυπτίους και δοκίμαζε την ψυχική του αντοχή κάνοντας τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.2",
+      "label": "Ενότητα 3.14.2",
+      "grc_characters": 172,
+      "source_grc_sha256": "d64b8b9f383ebcab83a0b23207bba7b2d917d00dcab5c172d87b655ffa678e98",
+      "modern_greek": "Έντυσε την κόρη του με ένδυμα δούλης και την έστειλε να φέρει νερό, κρατώντας μια υδρία. Μαζί της έστειλε και άλλα κορίτσια που είχε διαλέξει από τις κόρες των επιφανέστερων ανδρών, ντυμένα όπως και η κόρη του βασιλιά.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.3",
+      "label": "Ενότητα 3.14.3",
+      "grc_characters": 192,
+      "source_grc_sha256": "650da668d7cd9291ce9325de923e1f74b839b018a97ec4730363d5ab794a885d",
+      "modern_greek": "Καθώς οι κοπέλες περνούσαν μπροστά από τους πατέρες τους με φωνές και κλάματα, όλοι οι άλλοι ανταποκρίνονταν με φωνές και κλάματα βλέποντας τα παιδιά τους να υποφέρουν. Ο Ψαμμήνιτος όμως, μόλις την είδε και κατάλαβε τι συνέβαινε, έσκυψε προς τη γη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.4",
+      "label": "Ενότητα 3.14.4",
+      "grc_characters": 181,
+      "source_grc_sha256": "f59ec64d2ed2b13a84e471b5f609a1e1b460cb8295a28596df2e3d9c1b776eeb",
+      "modern_greek": "Αφού πέρασαν οι γυναίκες που μετέφεραν νερό, του έστειλε δεύτερο τον γιο του, μαζί με άλλους δύο χιλιάδες Αιγυπτίους της ίδιας ηλικίας, δεμένους στον λαιμό με σχοινί και με χαλινάρια στο στόμα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.5",
+      "label": "Ενότητα 3.14.5",
+      "grc_characters": 180,
+      "source_grc_sha256": "6619df12e2406f92a5cb9c066058924aec82a8b76af7eecd89c57c215f2f8706",
+      "modern_greek": "Τους οδηγούσαν για να πληρώσουν την ποινή για τους Μυτιληναίους που είχαν χαθεί στη Μέμφιδα μαζί με το πλοίο. Γιατί αυτή ήταν η απόφαση των βασιλικών δικαστών: για κάθε άνδρα να θανατωθούν ως αντίποινα δέκα από τους επιφανέστερους Αιγυπτίους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.6",
+      "label": "Ενότητα 3.14.6",
+      "grc_characters": 176,
+      "source_grc_sha256": "d3ea749847ac117c543e84878ee420f3f125b71de92c4aa6018838f608da9bd9",
+      "modern_greek": "Εκείνος, βλέποντάς τους να περνούν και καταλαβαίνοντας ότι οδηγούσαν τον γιο του στον θάνατο, ενώ οι άλλοι Αιγύπτιοι που κάθονταν γύρω του έκλαιγαν και εκδήλωναν τρομερό πόνο, έκανε το ίδιο που είχε κάνει και για την κόρη του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.7",
+      "label": "Ενότητα 3.14.7",
+      "grc_characters": 347,
+      "source_grc_sha256": "c63ec8de480bc5097b7fcfc8fa22ad6ab6d6e5674c8f9e597aafae7fa773862b",
+      "modern_greek": "Όταν πέρασαν και αυτοί, έτυχε ένας από τους παλιούς συντρόφους του στα συμπόσια, ένας ηλικιωμένος άνδρας, που είχε χάσει την περιουσία του και δεν είχε τίποτε πέρα από όσα έχει ένας ζητιάνος, να ζητά ελεημοσύνη από τον στρατό και να περνά μπροστά από τον Ψαμμήνιτο, τον γιο του Άμασι, και τους Αιγυπτίους που κάθονταν έξω από την πόλη. Μόλις τον είδε ο Ψαμμήνιτος, ξέσπασε σε δυνατό κλάμα, φώναξε τον σύντροφό του με το όνομά του και χτύπησε το κεφάλι του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.8",
+      "label": "Ενότητα 3.14.8",
+      "grc_characters": 170,
+      "source_grc_sha256": "8f7a0cdeade700dbdf95d66d53d7b70c1467eb1224143dc301b2e3c86320129b",
+      "modern_greek": "Υπήρχαν όμως φρουροί του, οι οποίοι ανέφεραν στον Καμβύση κάθε πράξη του σε καθεμιά από τις εξόδους. Ο Καμβύσης, απορημένος με όσα έκανε, έστειλε αγγελιαφόρο και τον ρώτησε τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.9",
+      "label": "Ενότητα 3.14.9",
+      "grc_characters": 268,
+      "source_grc_sha256": "ea2359b5d14db7c5d46922c1dc8d2b5429ce49806d64a3d6b35f2140d4aa6adc",
+      "modern_greek": "«Ψαμμήνιτε, ο κύριός σου Καμβύσης σε ρωτά για ποιον λόγο, βλέποντας την κόρη σου ταπεινωμένη και τον γιο σου να προχωρά προς τον θάνατο, ούτε φώναξες ούτε έκλαψες, ενώ τίμησες με τον θρήνο σου τον ζητιάνο, που, όπως πληροφορείται από άλλους, δεν σου είναι καθόλου συγγενής». Αυτά τον ρώτησε εκείνος, κι αυτός απάντησε τα εξής.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.10",
+      "label": "Ενότητα 3.14.10",
+      "grc_characters": 239,
+      "source_grc_sha256": "1210ec30ff814ae967286dc82a3521943814ebbcc48098d4ba80754d7c65f865",
+      "modern_greek": "«Γιε του Κύρου, οι συμφορές του σπιτιού μου ήταν μεγαλύτερες από όσο μπορούσαν να εκφραστούν με κλάματα· η δυστυχία όμως του συντρόφου μου άξιζε δάκρυα, γιατί, έχοντας ξεπέσει από μεγάλη ευπορία και ευτυχία, έφτασε στη ζητιανιά στο κατώφλι των γηρατειών». Όταν αυτά μεταφέρθηκαν από τον αγγελιαφόρο, τους φάνηκε ότι είχε μιλήσει σωστά.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.14.11",
+      "label": "Ενότητα 3.14.11",
+      "grc_characters": 306,
+      "source_grc_sha256": "b55ba365d1f54ff9db223a2f874d44997544948859976d40329eba5123f86460",
+      "modern_greek": "Όπως διηγούνται οι Αιγύπτιοι, δάκρυσε ο Κροίσος —γιατί είχε τύχει και αυτός να ακολουθήσει τον Καμβύση στην εκστρατεία εναντίον των Αιγυπτίων— και δάκρυσαν και οι Πέρσες που ήταν παρόντες. Και τον ίδιο τον Καμβύση τον κατέλαβε κάποιος οίκτος, και διέταξε αμέσως να σώσουν τον γιο του Ψαμμήνιτου από εκείνους που θανατώνονταν και να σηκώσουν τον ίδιο από το προάστιο και να τον οδηγήσουν κοντά του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.15.1",
+      "label": "Ενότητα 3.15.1",
+      "grc_characters": 136,
+      "source_grc_sha256": "f0bb4fc6a98604fc3ea6cf3b1cb6ced1414b12ac4e8a66d72322a6e04100e315",
+      "modern_greek": "Όσοι πήγαν να πάρουν τον γιο του τον βρήκαν να μην είναι πια ζωντανός, αλλά να έχει θανατωθεί πρώτος. Σήκωσαν όμως τον ίδιο τον Ψαμμήνιτο και τον οδήγησαν στον Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.15.2",
+      "label": "Ενότητα 3.15.2",
+      "grc_characters": 255,
+      "source_grc_sha256": "181a91ce04844eeb2858fd30543aad39abb576d8346d87802f703c90cc890abc",
+      "modern_greek": "Εκεί έζησε το υπόλοιπο διάστημα χωρίς να υφίσταται καμιά βία. Και αν ήξερε να μην αναμειγνύεται σε υποθέσεις που δεν του επιτρέπονταν, θα ανακτούσε την Αίγυπτο, ώστε να τη διοικεί ως επίτροπος. Γιατί οι Πέρσες συνηθίζουν να τιμούν τα παιδιά των βασιλέων· ακόμη κι αν οι ίδιοι οι βασιλείς αποστατήσουν από αυτούς, ωστόσο αποδίδουν την εξουσία στα παιδιά τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.15.3",
+      "label": "Ενότητα 3.15.3",
+      "grc_characters": 295,
+      "source_grc_sha256": "fe4d478cad4ba7f3883caf1a411b2398547fd27e0e7edef14fe33239895778b4",
+      "modern_greek": "Από πολλά λοιπόν άλλα παραδείγματα μπορεί κανείς να συμπεράνει ότι έτσι συνηθίζουν να ενεργούν, μεταξύ άλλων από την περίπτωση του Θαννύρα, του γιου του Ινάρου, ο οποίος ανέκτησε την εξουσία που είχε ο πατέρας του, και του Παυσίρι, του γιου του Αμυρταίου. Γιατί και αυτός ανέκτησε την εξουσία του πατέρα του. Κι όμως, κανένας ως τότε δεν είχε προξενήσει στους Πέρσες περισσότερα δεινά από τον Ινάρω και τον Αμυρταίο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.15.4",
+      "label": "Ενότητα 3.15.4",
+      "grc_characters": 185,
+      "source_grc_sha256": "c88a66552007f93078bb2ee200ec8b1ad3cce99a33893398414ae3ec84c470fb",
+      "modern_greek": "Τώρα όμως ο Ψαμμήνιτος, επειδή επιβουλεύτηκε τους Πέρσες, έλαβε την ανταμοιβή του: πιάστηκε να παρακινεί τους Αιγυπτίους σε αποστασία. Όταν ο Καμβύσης αντιλήφθηκε τι έκανε, ο Ψαμμήνιτος ήπιε αίμα ταύρου και πέθανε αμέσως. Έτσι λοιπόν τελείωσε τη ζωή του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.1",
+      "label": "Ενότητα 3.16.1",
+      "grc_characters": 304,
+      "source_grc_sha256": "6453ac096e2b6f9dd71717801c7ce7e514beda59b1900f3532a4da50a4db0c5f",
+      "modern_greek": "Ο Καμβύσης έφτασε από τη Μέμφιδα στην πόλη Σάιδα, θέλοντας να κάνει όσα και έκανε. Γιατί, μόλις μπήκε στην κατοικία του Άμασι, διέταξε αμέσως να βγάλουν το νεκρό σώμα του Άμασι από τον τάφο. Όταν αυτό έγινε, διέταξε να το μαστιγώσουν, να του ξεριζώσουν τις τρίχες, να το τρυπήσουν και να το κακοποιήσουν με κάθε άλλο τρόπο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.2",
+      "label": "Ενότητα 3.16.2",
+      "grc_characters": 200,
+      "source_grc_sha256": "29caa038fd226c396b5e0f70d13369875b82182fc6fd0b46cce976e8bafb09f3",
+      "modern_greek": "Όταν κουράστηκαν να τα κάνουν και αυτά —γιατί το σώμα, καθώς ήταν ταριχευμένο, άντεχε και δεν διαλυόταν καθόλου—, ο Καμβύσης διέταξε να το κάψουν, δίνοντας ανόσιες εντολές. Γιατί οι Πέρσες θεωρούν ότι η φωτιά είναι θεός.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.3",
+      "label": "Ενότητα 3.16.3",
+      "grc_characters": 302,
+      "source_grc_sha256": "c4dcc845379ae4b38f6474c84ecad3cc55e7f512081f82240ce1b187bd00171d",
+      "modern_greek": "Η καύση των νεκρών λοιπόν δεν είναι καθόλου σύμφωνη με το έθιμο ούτε του ενός ούτε του άλλου λαού. Για τους Πέρσες για τον λόγο που αναφέρθηκε, επειδή λένε ότι δεν είναι δίκαιο να προσφέρεται σε θεό ένα νεκρό ανθρώπινο σώμα. Οι Αιγύπτιοι πάλι πιστεύουν ότι η φωτιά είναι έμψυχο θηρίο που κατατρώει καθετί που πιάνει, και όταν χορτάσει την τροφή της, πεθαίνει μαζί με αυτό που κατατρώει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.4",
+      "label": "Ενότητα 3.16.4",
+      "grc_characters": 180,
+      "source_grc_sha256": "ce203304f739607673025faf3eae53443bf531f6f92f953b923e1c32f89ee8eb",
+      "modern_greek": "Δεν είναι λοιπόν καθόλου έθιμό τους να δίνουν τον νεκρό στα θηρία, και γι’ αυτό ταριχεύουν τους νεκρούς, ώστε να μην καταφαγωθούν από σκουλήκια όσο βρίσκονται στον τάφο. Έτσι ο Καμβύσης διέταζε να κάνουν πράγματα που δεν συμφωνούσαν με τα έθιμα κανενός από τους δύο λαούς.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.5",
+      "label": "Ενότητα 3.16.5",
+      "grc_characters": 167,
+      "source_grc_sha256": "88ee8276e465f0227cd7b76a0c9d83cb938a1f5aef9d278552f2b1e3066051eb",
+      "modern_greek": "Ωστόσο, όπως λένε οι Αιγύπτιοι, δεν ήταν ο Άμασις αυτός που τα υπέστη, αλλά κάποιος άλλος Αιγύπτιος, που είχε την ίδια ηλικία με τον Άμασι, και κακοποιώντας τον οι Πέρσες νόμιζαν ότι κακοποιούσαν τον Άμασι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.6",
+      "label": "Ενότητα 3.16.6",
+      "grc_characters": 288,
+      "source_grc_sha256": "de6088be3d52a3aa53899c9ed331355d89fd06bd2ff3e28519f5d108d70f2cc7",
+      "modern_greek": "Γιατί λένε ότι ο Άμασις, όταν πληροφορήθηκε από μαντείο όσα επρόκειτο να συμβούν σχετικά με τον ίδιο μετά τον θάνατό του, προσπάθησε να προλάβει όσα θα τον έβρισκαν. Έθαψε λοιπόν εκείνον τον άνθρωπο που μαστιγώθηκε, αφού πέθανε, κοντά στις θύρες, μέσα στον δικό του τάφο, ενώ έδωσε εντολή στον γιο του να τοποθετήσει τον ίδιο όσο γινόταν βαθύτερα στο εσωτερικό του τάφου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.16.7",
+      "label": "Ενότητα 3.16.7",
+      "grc_characters": 148,
+      "source_grc_sha256": "cb126ddb00207558b3a1d8a3be531871fb5189283d978b0ed27d1d96d0d5c0bc",
+      "modern_greek": "Αυτές λοιπόν οι εντολές του Άμασι που αφορούσαν την ταφή και εκείνον τον άνθρωπο δεν νομίζω ότι δόθηκαν ποτέ, και πιστεύω ότι οι Αιγύπτιοι τις παρουσιάζουν έτσι για να τις περιβάλουν με μεγαλείο, χωρίς πραγματική βάση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.17.1",
+      "label": "Ενότητα 3.17.1",
+      "grc_characters": 172,
+      "source_grc_sha256": "d9f6f6064572adb466c939f27f32ec29b8ae44fb4718e779012e41d2a78f4092",
+      "modern_greek": "Μετά από αυτά ο Καμβύσης σχεδίασε τρεις εκστρατείες: εναντίον των Καρχηδονίων, εναντίον των Αμμωνίων και εναντίον των μακρόβιων Αιθιόπων, που κατοικούν στη Λιβύη, δίπλα στη νότια θάλασσα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.17.2",
+      "label": "Ενότητα 3.17.2",
+      "grc_characters": 327,
+      "source_grc_sha256": "95b9440f830605f4c9b2bf2d84f01550b01b1986d6447c78a6f98320efc47ced",
+      "modern_greek": "Αφού το σκέφτηκε, αποφάσισε να στείλει τον ναυτικό στρατό εναντίον των Καρχηδονίων, να αποσπάσει μέρος του πεζικού εναντίον των Αμμωνίων και να στείλει πρώτα κατασκόπους στους Αιθίοπες, για να δουν αν υπάρχει πράγματι το λεγόμενο τραπέζι του ήλιου που βρίσκεται, όπως λέγεται, ανάμεσα σε αυτούς τους Αιθίοπες, και επιπλέον να παρατηρήσουν τα υπόλοιπα. Ως πρόσχημα θα μετέφεραν δώρα στον βασιλιά τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.18.1",
+      "label": "Ενότητα 3.18.1",
+      "grc_characters": 329,
+      "source_grc_sha256": "46fac7a698a0aeae366e0408219a1e2d7d8c4ead565566a30ddd56b8bb9e1279",
+      "modern_greek": "Το τραπέζι του ήλιου λέγεται ότι είναι κάτι τέτοιο: ένα λιβάδι έξω από την πόλη, γεμάτο βρασμένα κρέατα από κάθε είδους τετράποδα. Τις νύχτες, όσοι από τους πολίτες κατέχουν κάθε φορά αξιώματα φροντίζουν να τοποθετούν εκεί τα κρέατα, ενώ τις ημέρες πηγαίνει και τρώει όποιος θέλει. Οι ντόπιοι λένε ότι η ίδια η γη παράγει κάθε φορά αυτά τα πράγματα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.19.1",
+      "label": "Ενότητα 3.19.1",
+      "grc_characters": 208,
+      "source_grc_sha256": "02026ff327d6f1dc9bb25e06f2f2944fac8126218a9cea9e22c4add6e06f1911",
+      "modern_greek": "Έτσι λοιπόν λέγεται ότι είναι το αποκαλούμενο τραπέζι του ήλιου. Όταν ο Καμβύσης αποφάσισε να στείλει τους κατασκόπους, κάλεσε αμέσως από την πόλη Ελεφαντίνη εκείνους από τους Ιχθυοφάγους που γνώριζαν την αιθιοπική γλώσσα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.19.2",
+      "label": "Ενότητα 3.19.2",
+      "grc_characters": 290,
+      "source_grc_sha256": "3c14fc1c0073278bc890981fa8fdfcd2a1154a5b1931a7ed1d948286f89a8565",
+      "modern_greek": "Όσο πήγαιναν να τους φέρουν, διέταξε τον ναυτικό στρατό να πλεύσει εναντίον της Καρχηδόνας. Οι Φοίνικες όμως δήλωσαν ότι δεν θα το έκαναν, γιατί δεσμεύονταν από μεγάλους όρκους και δεν θα ενεργούσαν σύμφωνα με το όσιο εκστρατεύοντας εναντίον των ίδιων τους των παιδιών. Και αφού οι Φοίνικες δεν ήθελαν, οι υπόλοιποι δεν είχαν επαρκή δύναμη για μάχη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.19.3",
+      "label": "Ενότητα 3.19.3",
+      "grc_characters": 265,
+      "source_grc_sha256": "4625bc11e8e476755093ca98ca5fbd2bdb61c6aea56f1aeaf44b89dec85b7fc3",
+      "modern_greek": "Έτσι λοιπόν οι Καρχηδόνιοι διέφυγαν την υποδούλωση στους Πέρσες. Γιατί ο Καμβύσης δεν θεωρούσε δίκαιο να ασκήσει βία στους Φοίνικες, επειδή είχαν παραδοθεί οικειοθελώς στους Πέρσες και όλος ο ναυτικός στρατός εξαρτιόταν από τους Φοίνικες. Και οι Κύπριοι, αφού είχαν παραδοθεί οικειοθελώς στους Πέρσες, εκστράτευαν εναντίον της Αιγύπτου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.20.1",
+      "label": "Ενότητα 3.20.1",
+      "grc_characters": 357,
+      "source_grc_sha256": "9b146095b0c1cb59030d1370336cbfab512a6d861e453e3da83753f3e533ac4b",
+      "modern_greek": "Όταν οι Ιχθυοφάγοι έφτασαν στον Καμβύση από την Ελεφαντίνη, τους έστειλε στους Αιθίοπες, αφού τους έδωσε οδηγίες για όσα έπρεπε να πουν και τους ανέθεσε να φέρουν ως δώρα ένα πορφυρό ένδυμα, ένα χρυσό στριφτό περιδέραιο, βραχιόλια, ένα αλάβαστρο με μύρο και έναν κάδο φοινικικού κρασιού. Αυτοί οι Αιθίοπες, στους οποίους τους έστειλε ο Καμβύσης, λέγεται ότι είναι οι ψηλότεροι και οι ωραιότεροι από όλους τους ανθρώπους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.20.2",
+      "label": "Ενότητα 3.20.2",
+      "grc_characters": 216,
+      "source_grc_sha256": "ed12bb4255eacb4fd579622aef595444b4c555fd68895bac912d5f01715d6215",
+      "modern_greek": "Λέγεται επίσης ότι έχουν έθιμα διαφορετικά από εκείνα των άλλων ανθρώπων, και ειδικά ως προς τη βασιλεία έχουν το ακόλουθο: εκείνον από τους πολίτες τον οποίο κρίνουν ότι είναι ο ψηλότερος και ότι διαθέτει δύναμη ανάλογη με το ανάστημά του, αυτόν θεωρούν άξιο να βασιλεύει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "ed5255d4395f88b1094916aced346f1e76ef3a14"
+    },
+    {
+      "ref": "3.21.1",
+      "label": "Ενότητα 3.21.1",
+      "grc_characters": 289,
+      "source_grc_sha256": "15aacc7c4f44f9184ffa8f6da85369c66973ab6f261c8b86b1bed1993bea7a2d",
+      "modern_greek": "Όταν λοιπόν οι Ιχθυοφάγοι έφτασαν σε αυτούς τους ανθρώπους, πρόσφεραν τα δώρα στον βασιλιά τους και του είπαν τα εξής: «Ο βασιλιάς των Περσών Καμβύσης, επιθυμώντας να γίνει φίλος σου και να συνδεθεί μαζί σου με δεσμούς φιλοξενίας, μας έστειλε με την εντολή να έρθουμε σε συνομιλίες μαζί σου και σου προσφέρει αυτά τα δώρα, που και ο ίδιος χρησιμοποιεί με τη μεγαλύτερη ευχαρίστηση».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.21.2",
+      "label": "Ενότητα 3.21.2",
+      "grc_characters": 414,
+      "source_grc_sha256": "4efbfc3617a7a4a9b62cdf3f6d4b468185952054a4edefddb82341cf91be8580",
+      "modern_greek": "Ο Αιθίοπας όμως, καταλαβαίνοντας ότι είχαν έρθει ως κατάσκοποι, τους είπε τα ακόλουθα: «Ούτε ο βασιλιάς των Περσών σάς έστειλε να φέρετε δώρα επειδή θεωρεί πολύ σημαντικό να συνδεθεί μαζί μου με δεσμούς φιλοξενίας, ούτε εσείς λέτε την αλήθεια, γιατί έχετε έρθει ως κατάσκοποι της επικράτειάς μου, ούτε εκείνος είναι δίκαιος άνθρωπος. Γιατί, αν ήταν δίκαιος, ούτε θα επιθυμούσε άλλη χώρα πέρα από τη δική του ούτε θα οδηγούσε στη δουλεία ανθρώπους από τους οποίους δεν έχει υποστεί καμιά αδικία. Τώρα όμως δώστε του αυτό εδώ το τόξο και πείτε του τα ακόλουθα λόγια».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.21.3",
+      "label": "Ενότητα 3.21.3",
+      "grc_characters": 297,
+      "source_grc_sha256": "4fe68f85670c3e206ad5d8751457a8b95b41dac9d3bce6b110ca0fa31943cae1",
+      "modern_greek": "«Ο βασιλιάς των Αιθιόπων συμβουλεύει τον βασιλιά των Περσών, όταν οι Πέρσες θα μπορούν να τεντώνουν τόσο εύκολα τόξα τέτοιου μεγέθους, τότε να εκστρατεύσει εναντίον των μακρόβιων Αιθιόπων με στρατό υπέρτερο σε πλήθος. Ως τότε να ευχαριστεί τους θεούς, που δεν βάζουν στον νου των παιδιών των Αιθιόπων να αποκτήσουν και άλλη γη, πέρα από τη δική τους».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.22.1",
+      "label": "Ενότητα 3.22.1",
+      "grc_characters": 263,
+      "source_grc_sha256": "3fb2e20b2a236129b30000a6eaf19a7b03a0db74d8828b30d7a65a98acf080d3",
+      "modern_greek": "Αφού είπε αυτά, χαλάρωσε το τόξο και το παρέδωσε στους απεσταλμένους. Πήρε έπειτα το πορφυρό ένδυμα και ρώτησε τι ήταν και πώς είχε κατασκευαστεί. Όταν οι Ιχθυοφάγοι τού είπαν την αλήθεια για την πορφύρα και τη βαφή, είπε ότι δόλιοι ήταν οι άνθρωποι και δόλια επίσης τα ενδύματά τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.22.2",
+      "label": "Ενότητα 3.22.2",
+      "grc_characters": 223,
+      "source_grc_sha256": "b8f932c0343cbf8b28e72748d244156d76fd2ed263a1b049cca4d3008cf427f8",
+      "modern_greek": "Δεύτερο ρώτησε για το χρυσό στριφτό περιδέραιο και τα βραχιόλια. Καθώς οι Ιχθυοφάγοι τού εξηγούσαν ότι χρησίμευαν ως κοσμήματα, ο βασιλιάς γέλασε και, νομίζοντας ότι ήταν δεσμά, είπε ότι στον τόπο τους έχουν δεσμά πιο ανθεκτικά από αυτά.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.22.3",
+      "label": "Ενότητα 3.22.3",
+      "grc_characters": 280,
+      "source_grc_sha256": "1488e163e1f6de5d5eefec1a6e474d502e3a3d3373ffbeddebb649f20e8ba958",
+      "modern_greek": "Τρίτο ρώτησε για το μύρο. Όταν του μίλησαν για την παρασκευή του και τον τρόπο με τον οποίο αλείφονται με αυτό, είπε τα ίδια λόγια που είχε πει και για το ένδυμα. Όταν έφτασε στο κρασί και πληροφορήθηκε την παρασκευή του, ευχαριστήθηκε υπερβολικά από το ποτό και ρώτησε τι τρώει ο βασιλιάς και πόσο είναι το μεγαλύτερο διάστημα που ζει ένας Πέρσης.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.22.4",
+      "label": "Ενότητα 3.22.4",
+      "grc_characters": 355,
+      "source_grc_sha256": "d26204fab533904828e43e1fba7ddc68c397f16e7138235b24869089c8966cea",
+      "modern_greek": "Εκείνοι απάντησαν ότι τρώει ψωμί, εξηγώντας τη φύση του σιταριού, και ότι ο μεγαλύτερος χρόνος που ορίζεται ως πλήρης διάρκεια ζωής για έναν άνθρωπο είναι ογδόντα χρόνια. Σε αυτά ο Αιθίοπας απάντησε ότι δεν απορεί καθόλου αν, τρώγοντας κοπριά, ζουν λίγα χρόνια· ούτε τόσα θα μπορούσαν να ζήσουν, αν δεν αναζωογονούνταν με το ποτό, εννοώντας στους Ιχθυοφάγους το κρασί. Γιατί, είπε, σε αυτό οι ίδιοι υστερούν από τους Πέρσες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.23.1",
+      "label": "Ενότητα 3.23.1",
+      "grc_characters": 208,
+      "source_grc_sha256": "d5c18de90be2aeda55e3b2e6dbae344aec0c0253534ae89cd7ae1a9acf11113b",
+      "modern_greek": "Όταν οι Ιχθυοφάγοι ρώτησαν με τη σειρά τους τον βασιλιά για τη διάρκεια της ζωής τους και τον τρόπο διατροφής τους, απάντησε ότι οι περισσότεροι από αυτούς φτάνουν τα εκατόν είκοσι χρόνια και μερικοί ξεπερνούν ακόμη και αυτά, και ότι τροφή τους είναι τα βρασμένα κρέατα και ποτό τους το γάλα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.23.2",
+      "label": "Ενότητα 3.23.2",
+      "grc_characters": 168,
+      "source_grc_sha256": "a4827c321ba4135ebbaa0154318f720614986072e4da291e2d43f684d664514a",
+      "modern_greek": "Καθώς οι κατάσκοποι απορούσαν για τα χρόνια της ζωής τους, τους οδήγησε, όπως διηγήθηκαν, σε μια κρήνη, από το νερό της οποίας, όταν λούζονταν, γίνονταν πιο γυαλιστεροί, σαν να ήταν νερό από λάδι· και από αυτήν έβγαινε μυρωδιά σαν των μενεξέδων.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.23.3",
+      "label": "Ενότητα 3.23.3",
+      "grc_characters": 312,
+      "source_grc_sha256": "777d6e82f7deb5940e9f7973fa7b88e79436050715c1f6c23adbfe4e52078b80",
+      "modern_greek": "Οι κατάσκοποι έλεγαν ότι το νερό αυτής της κρήνης ήταν τόσο ελαφρύ, ώστε τίποτε δεν μπορούσε να επιπλεύσει πάνω του, ούτε ξύλο ούτε κανένα από όσα είναι ελαφρύτερα από το ξύλο, αλλά όλα κατέβαιναν στον βυθό. Αν πράγματι το νερό τους είναι τέτοιο όπως λέγεται, για αυτόν τον λόγο θα ήταν μακρόβιοι, καθώς το χρησιμοποιούν για τα πάντα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.23.4",
+      "label": "Ενότητα 3.23.4",
+      "grc_characters": 276,
+      "source_grc_sha256": "a4408392bd0dbb2f90f0a2aed7b3c94dad4d4dcfd5e31fd921f3ac0f185eff58",
+      "modern_greek": "Όταν έφευγαν από την κρήνη, τους οδήγησε, όπως έλεγαν, σε μια φυλακή ανδρών, όπου όλοι ήταν δεμένοι με χρυσά δεσμά. Στους Αιθίοπες αυτούς ο χαλκός είναι το σπανιότερο και πολυτιμότερο από όλα τα μέταλλα. Αφού είδαν και τη φυλακή, είδαν επίσης το λεγόμενο τραπέζι του ήλιου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.24.1",
+      "label": "Ενότητα 3.24.1",
+      "grc_characters": 99,
+      "source_grc_sha256": "2095c6b8edcaf1fb4e290c63419994068706668965b2391c3d5ff2a7339086d0",
+      "modern_greek": "Ύστερα από αυτό, τελευταία είδαν τα ταφικά τους δοχεία, τα οποία λέγεται ότι κατασκευάζονται από γυαλί με τον ακόλουθο τρόπο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.24.2",
+      "label": "Ενότητα 3.24.2",
+      "grc_characters": 246,
+      "source_grc_sha256": "a2d81ef09266165ee0678741fb314eac7dc7dbea6324b52034f84eb188ba9afd",
+      "modern_greek": "Όταν αποξηράνουν τον νεκρό, είτε όπως οι Αιγύπτιοι είτε με κάποιον άλλο τρόπο, τον καλύπτουν ολόκληρο με γύψο και τον διακοσμούν με ζωγραφική, αποδίδοντας τη μορφή του όσο γίνεται πιο πιστά. Έπειτα τοποθετούν γύρω του μια κοίλη στήλη κατασκευασμένη από γυαλί· το υλικό αυτό εξορύσσεται εκεί σε μεγάλη ποσότητα και είναι εύκολο στην κατεργασία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.24.3",
+      "label": "Ενότητα 3.24.3",
+      "grc_characters": 153,
+      "source_grc_sha256": "eb3a7fc5e4366bbc2dc2fd08049212ba75f01a884daf3fe3409879e111b86f59",
+      "modern_greek": "Ο νεκρός, καθώς βρίσκεται στο εσωτερικό της στήλης, διακρίνεται μέσα από αυτήν, χωρίς να αναδίδει καμιά δυσάρεστη οσμή ούτε να παρουσιάζει τίποτε άλλο απωθητικό· και όλα τα γνωρίσματά του είναι ορατά όπως στο ίδιο το νεκρό σώμα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.24.4",
+      "label": "Ενότητα 3.24.4",
+      "grc_characters": 171,
+      "source_grc_sha256": "917383418d51e067749caa2afbb3244e176c15cef036adcbb00a6339b4298e47",
+      "modern_greek": "Για έναν χρόνο οι στενότεροι συγγενείς κρατούν τη στήλη στα σπίτια τους, προσφέροντας τις απαρχές από όλα και προσάγοντας θυσίες στον νεκρό. Ύστερα από αυτά τη βγάζουν έξω και τη στήνουν γύρω από την πόλη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.1",
+      "label": "Ενότητα 3.25.1",
+      "grc_characters": 262,
+      "source_grc_sha256": "f0ac477f1967925fc8a4402204e87c84f1a0b5070469c157b114b9c0e626e115",
+      "modern_greek": "Αφού οι κατάσκοποι είδαν τα πάντα, αναχώρησαν για να επιστρέψουν. Όταν εκείνοι τα ανέφεραν, ο Καμβύσης, κυριευμένος αμέσως από οργή, εκστράτευσε εναντίον των Αιθιόπων, χωρίς ούτε να διατάξει καμιά προετοιμασία εφοδίων ούτε να συλλογιστεί ότι επρόκειτο να εκστρατεύσει στα πέρατα της γης.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.2",
+      "label": "Ενότητα 3.25.2",
+      "grc_characters": 159,
+      "source_grc_sha256": "cdee55da9f24037335474aa6a07a49c51b2e1c799218d19894a9cdaf0be7b03f",
+      "modern_greek": "Επειδή ήταν έξαλλος και δεν είχε σώα κρίση, μόλις άκουσε τους Ιχθυοφάγους, ξεκίνησε την εκστρατεία, διατάζοντας τους Έλληνες που ήταν εκεί να τον περιμένουν, ενώ πήρε μαζί του ολόκληρο το πεζικό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.3",
+      "label": "Ενότητα 3.25.3",
+      "grc_characters": 232,
+      "source_grc_sha256": "2dacf93a242ac892f02e0963e040b525cfbdb0f84815e210f0aa16d94a600616",
+      "modern_greek": "Όταν στην εκστρατεία του έφτασε στις Θήβες, απέσπασε από τον στρατό περίπου πενήντα χιλιάδες άνδρες. Σε αυτούς έδωσε εντολή, αφού υποδουλώσουν τους Αμμωνίους, να κάψουν το μαντείο του Δία, ενώ ο ίδιος πήρε τον υπόλοιπο στρατό και προχώρησε εναντίον των Αιθιόπων.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.4",
+      "label": "Ενότητα 3.25.4",
+      "grc_characters": 172,
+      "source_grc_sha256": "89c094b35c908cc382da02a61a2693d6673f19aea65c4a4be549e7cd0e80738d",
+      "modern_greek": "Προτού όμως ο στρατός διανύσει το πέμπτο μέρος της διαδρομής, είχαν κιόλας εξαντληθεί όλα όσα είχαν μαζί τους ως τρόφιμα· και μετά τα τρόφιμα εξαντλήθηκαν και τα υποζύγια, καθώς τα έτρωγαν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.5",
+      "label": "Ενότητα 3.25.5",
+      "grc_characters": 178,
+      "source_grc_sha256": "9ae16586056c5c6ce31488ea678c682a3472511d3d3c935b3d3f533b44e57ad1",
+      "modern_greek": "Αν λοιπόν ο Καμβύσης, όταν αντιλήφθηκε αυτά τα πράγματα, είχε αλλάξει γνώμη και είχε οδηγήσει τον στρατό του πίσω, παρά το αρχικό σφάλμα του θα είχε φανεί άνθρωπος συνετός. Τώρα όμως, χωρίς να τα λαμβάνει καθόλου υπόψη του, προχωρούσε συνεχώς προς τα εμπρός.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.6",
+      "label": "Ενότητα 3.25.6",
+      "grc_characters": 203,
+      "source_grc_sha256": "abca36886da7b6d96d25a11e1edac9a65cfedfec161dd97a976a66b4d2ec4461",
+      "modern_greek": "Οι στρατιώτες, όσο είχαν κάτι να παίρνουν από τη γη, συντηρούνταν τρώγοντας χόρτα. Όταν όμως έφτασαν στην άμμο, μερικοί από αυτούς διέπραξαν φοβερό έργο: από κάθε δεκάδα έβγαζαν με κλήρο έναν από τους ίδιους και τον έτρωγαν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.25.7",
+      "label": "Ενότητα 3.25.7",
+      "grc_characters": 216,
+      "source_grc_sha256": "8650508ad845f627d0d49083c6f014d3e067adb999551269f831ab7737953eef",
+      "modern_greek": "Όταν ο Καμβύσης πληροφορήθηκε αυτά, φοβούμενος ότι θα αλληλοφαγωθούν, εγκατέλειψε την εκστρατεία εναντίον των Αιθιόπων και πήρε τον δρόμο της επιστροφής. Έφτασε στις Θήβες έχοντας χάσει πολλούς από τον στρατό του, και αφού κατέβηκε από τις Θήβες στη Μέμφιδα, επέτρεψε στους Έλληνες να φύγουν με πλοία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.26.1",
+      "label": "Ενότητα 3.26.1",
+      "grc_characters": 373,
+      "source_grc_sha256": "64da23469c2b105eb0eb965282a8c887ce955010110b50140df6bb6918df0bbf",
+      "modern_greek": "Έτσι εξελίχθηκε η εκστρατεία εναντίον των Αιθιόπων. Όσοι από αυτούς είχαν σταλεί να εκστρατεύσουν εναντίον των Αμμωνίων, αφού ξεκίνησαν από τις Θήβες με οδηγούς, είναι βέβαιο ότι έφτασαν στην πόλη Όαση. Την κατοικούν Σάμιοι που λέγεται ότι ανήκουν στην Αισχριωνίδα φυλή, και απέχει από τις Θήβες επτά ημέρες δρόμο μέσα στην άμμο. Ο τόπος αυτός ονομάζεται στην ελληνική γλώσσα Νήσος των Μακάρων.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.26.2",
+      "label": "Ενότητα 3.26.2",
+      "grc_characters": 225,
+      "source_grc_sha256": "cce3a27bc3e0da0463003e9e964d85b99b4efc6909f5be9a6a7eb0311ece4681",
+      "modern_greek": "Λέγεται λοιπόν ότι ο στρατός έφτασε σε αυτόν τον τόπο. Από εκεί και πέρα, εκτός από τους ίδιους τους Αμμωνίους και όσους άκουσαν από αυτούς, κανένας άλλος δεν έχει τίποτε να πει για εκείνους. Γιατί ούτε στους Αμμωνίους έφτασαν ούτε επέστρεψαν πίσω.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.26.3",
+      "label": "Ενότητα 3.26.3",
+      "grc_characters": 370,
+      "source_grc_sha256": "0db0508a5657d65fb01bbdf0ecf87197d5ad42f610d37c5cc05db1f7bfef9858",
+      "modern_greek": "Οι ίδιοι οι Αμμώνιοι διηγούνται τα ακόλουθα: όταν εκείνοι έφυγαν από αυτή την Όαση και προχωρούσαν μέσα από την άμμο προς τον τόπο τους, έφτασαν περίπου στα μισά της απόστασης ανάμεσα στους ίδιους και στην Όαση. Την ώρα που έτρωγαν το πρωινό τους γεύμα φύσηξε ένας μεγάλος και ασυνήθιστα δυνατός νότιος άνεμος, που μετέφερε λόφους άμμου και τους καταπλάκωσε. Με αυτόν τον τρόπο εξαφανίστηκαν. Αυτά λένε οι Αμμώνιοι ότι συνέβησαν σχετικά με την εκστρατεία αυτή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.27.1",
+      "label": "Ενότητα 3.27.1",
+      "grc_characters": 184,
+      "source_grc_sha256": "54460f489572b844d9a1b5d8ec7204e6f4d0c5e70e46264f70512c288c38fecd",
+      "modern_greek": "Όταν ο Καμβύσης έφτασε στη Μέμφιδα, εμφανίστηκε στους Αιγυπτίους ο Άπις, τον οποίο οι Έλληνες ονομάζουν Έπαφο. Μόλις εμφανίστηκε αυτός, οι Αιγύπτιοι φόρεσαν αμέσως τα ωραιότερα ενδύματά τους και επιδόθηκαν σε γιορτές.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.27.2",
+      "label": "Ενότητα 3.27.2",
+      "grc_characters": 320,
+      "source_grc_sha256": "d91fe8037c1db07c480d7ae53ad0034cdef3abf4294fdc23388ba3d7922c5b6f",
+      "modern_greek": "Ο Καμβύσης, βλέποντας τους Αιγυπτίους να ενεργούν έτσι και πιστεύοντας ακράδαντα ότι έκαναν αυτές τις εκδηλώσεις χαράς επειδή ο ίδιος είχε αποτύχει, κάλεσε τους διοικητές της Μέμφιδας. Όταν παρουσιάστηκαν μπροστά του, τους ρώτησε γιατί προηγουμένως, όταν ο ίδιος βρισκόταν στη Μέμφιδα, οι Αιγύπτιοι δεν έκαναν τίποτε τέτοιο, ενώ το έκαναν τώρα, που είχε επιστρέψει έχοντας χάσει σημαντικό μέρος του στρατού του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.27.3",
+      "label": "Ενότητα 3.27.3",
+      "grc_characters": 217,
+      "source_grc_sha256": "6d928be6ead150697964d37052782f8dd5a68c1d55598153080b22aa67cdd8d5",
+      "modern_greek": "Εκείνοι του εξήγησαν ότι είχε εμφανιστεί σε αυτούς ένας θεός, που συνηθίζει να εμφανίζεται ύστερα από μεγάλο χρονικό διάστημα, και ότι, όποτε εμφανίζεται, όλοι οι Αιγύπτιοι χαίρονται και γιορτάζουν. Ο Καμβύσης, ακούγοντας αυτά, είπε ότι έλεγαν ψέματα και, με την κατηγορία ότι ψεύδονταν, τους τιμώρησε με θάνατο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.28.1",
+      "label": "Ενότητα 3.28.1",
+      "grc_characters": 241,
+      "source_grc_sha256": "b345e8695c06335556c960bdebf0685e6de42e39ac8e47b1b5681deff84f1e7f",
+      "modern_greek": "Αφού τους θανάτωσε, κάλεσε δεύτερους μπροστά του τους ιερείς. Καθώς και οι ιερείς έλεγαν τα ίδια, είπε ότι δεν θα του διέφευγε αν είχε έρθει στους Αιγυπτίους κάποιος θεός που μπορούσαν να τον αγγίξουν. Αφού είπε αυτά, διέταξε τους ιερείς να του φέρουν τον Άπι. Εκείνοι λοιπόν πήγαν να τον φέρουν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.28.2",
+      "label": "Ενότητα 3.28.2",
+      "grc_characters": 211,
+      "source_grc_sha256": "da1e4e4cb7a6233583266e7eb9aa32b2f867deb21c72cb020e71fdb082d4768f",
+      "modern_greek": "Ο Άπις αυτός, ο Έπαφος, γεννιέται ως μοσχάρι από αγελάδα που δεν μπορεί πλέον να συλλάβει άλλο γέννημα στην κοιλιά της. Οι Αιγύπτιοι λένε ότι μια λάμψη κατεβαίνει από τον ουρανό επάνω στην αγελάδα και ότι εξαιτίας αυτής γεννά τον Άπι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.28.3",
+      "label": "Ενότητα 3.28.3",
+      "grc_characters": 199,
+      "source_grc_sha256": "a89e098f35d1bc92c3ab16d197ed37dbeb9d6827d7073beb1196af0e71c2cc97",
+      "modern_greek": "Το μοσχάρι αυτό, που ονομάζεται Άπις, έχει τα ακόλουθα σημάδια. Είναι μαύρο και έχει στο μέτωπό του ένα λευκό τρίγωνο, στη ράχη του τη μορφή ενός αετού, στην ουρά του διπλές τρίχες και κάτω από τη γλώσσα του ένα σημάδι σαν σκαθάρι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.29.1",
+      "label": "Ενότητα 3.29.1",
+      "grc_characters": 176,
+      "source_grc_sha256": "a556bf811dadcab3fabf37d6899ed7d39a47c80e3e81459923559e1f25992d84",
+      "modern_greek": "Όταν οι ιερείς έφεραν τον Άπι, ο Καμβύσης, καθώς ήταν κάπως παραφρονέστερος, τράβηξε το εγχειρίδιό του και, θέλοντας να χτυπήσει την κοιλιά του Άπι, τον πλήγωσε στον μηρό. Έπειτα γέλασε και είπε στους ιερείς:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.29.2",
+      "label": "Ενότητα 3.29.2",
+      "grc_characters": 312,
+      "source_grc_sha256": "f2c0639e51d42c9ecb35886801603c36c75859cf03334eff13c9812add3e8000",
+      "modern_greek": "«Ανόητοι άνθρωποι, τέτοιοι είναι οι θεοί, με αίμα και σάρκα, που αισθάνονται τα χτυπήματα του σιδήρου; Άξιος των Αιγυπτίων είναι αυτός ο θεός. Εσείς όμως δεν θα με κάνετε ατιμώρητα περίγελο». Αφού είπε αυτά, έδωσε εντολή στους αρμοδίους να μαστιγώσουν τους ιερείς και να θανατώνουν όποιον από τους υπόλοιπους Αιγυπτίους έβρισκαν να γιορτάζει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.29.3",
+      "label": "Ενότητα 3.29.3",
+      "grc_characters": 195,
+      "source_grc_sha256": "963c5d740b9fd83fa9a87fdb44389d317c458ce7d3502461310de66cc9211c76",
+      "modern_greek": "Η γιορτή λοιπόν των Αιγυπτίων διαλύθηκε, οι ιερείς τιμωρούνταν, ενώ ο Άπις, πληγωμένος στον μηρό, αργοπέθαινε ξαπλωμένος στο ιερό. Όταν πέθανε από το τραύμα, οι ιερείς τον έθαψαν κρυφά από τον Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.30.1",
+      "label": "Ενότητα 3.30.1",
+      "grc_characters": 381,
+      "source_grc_sha256": "87bcf510721ed5fe7b70d49f50a3c4486251562a60982fe26c63d556f24478c9",
+      "modern_greek": "Ο Καμβύσης, όπως λένε οι Αιγύπτιοι, έχασε αμέσως τα λογικά του εξαιτίας αυτού του αδικήματος, μολονότι ούτε προηγουμένως είχε σώα κρίση. Και το πρώτο από τα κακά που διέπραξε ήταν εναντίον του αδελφού του Σμέρδι, που είχε τον ίδιο πατέρα και την ίδια μητέρα. Τον είχε στείλει από την Αίγυπτο πίσω στην Περσία από φθόνο, επειδή μόνο αυτός από τους Πέρσες είχε καταφέρει να τραβήξει κατά δύο περίπου δάχτυλα το τόξο που είχαν φέρει οι Ιχθυοφάγοι από τον Αιθίοπα, ενώ κανένας από τους άλλους Πέρσες δεν το είχε κατορθώσει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.30.2",
+      "label": "Ενότητα 3.30.2",
+      "grc_characters": 199,
+      "source_grc_sha256": "fe0a02af5a37eb5659ccb7ccb6ee3247e91d0babab244de9e9131afcb3cf46d4",
+      "modern_greek": "Αφού λοιπόν ο Σμέρδις έφυγε για την Περσία, ο Καμβύσης είδε στον ύπνο του το ακόλουθο όραμα: του φάνηκε ότι ένας αγγελιαφόρος ήρθε από την Περσία και του ανήγγειλε ότι ο Σμέρδις καθόταν στον βασιλικό θρόνο και άγγιζε με το κεφάλι του τον ουρανό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.30.3",
+      "label": "Ενότητα 3.30.3",
+      "grc_characters": 280,
+      "source_grc_sha256": "02f8d6d7a951b1d5e3494b9119607fdf6ad8ba05a455bf6befff5a8a6bc32449",
+      "modern_greek": "Φοβούμενος λοιπόν για τον εαυτό του, μήπως ο αδελφός του τον σκοτώσει και πάρει την εξουσία, έστειλε στην Περσία τον Πρηξάσπη, τον πιο έμπιστό του άνδρα από τους Πέρσες, για να τον σκοτώσει. Εκείνος πήγε στα Σούσα και θανάτωσε τον Σμέρδι. Μερικοί λένε ότι τον έβγαλε για κυνήγι, ενώ άλλοι λένε ότι τον οδήγησε στην Ερυθρά Θάλασσα και τον έπνιξε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.1",
+      "label": "Ενότητα 3.31.1",
+      "grc_characters": 162,
+      "source_grc_sha256": "c209e68e360ce3f1946cf992ed9097fdfb3c0786bc31956b3ae8ddf855e39bac",
+      "modern_greek": "Λένε λοιπόν ότι αυτό ήταν το πρώτο από τα κακά που άρχισε να διαπράττει ο Καμβύσης. Δεύτερο ήταν ότι θανάτωσε την αδελφή του που τον είχε ακολουθήσει στην Αίγυπτο, με την οποία ήταν παντρεμένος και η οποία ήταν αδελφή του και από τους δύο γονείς.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.2",
+      "label": "Ενότητα 3.31.2",
+      "grc_characters": 286,
+      "source_grc_sha256": "54c40468eac0d8612c2952d1762f18e0096458d381eddd7245596b3a3fce8516",
+      "modern_greek": "Την παντρεύτηκε με τον εξής τρόπο. Γιατί προηγουμένως οι Πέρσες δεν συνήθιζαν καθόλου να παντρεύονται τις αδελφές τους. Ο Καμβύσης ερωτεύτηκε μία από τις αδελφές του και, θέλοντας έπειτα να την παντρευτεί, επειδή σκόπευε να κάνει κάτι που δεν ήταν σύνηθες, κάλεσε τους βασιλικούς δικαστές και τους ρώτησε αν υπήρχε κάποιος νόμος που να επιτρέπει σε όποιον το θέλει να παντρεύεται την αδελφή του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.3",
+      "label": "Ενότητα 3.31.3",
+      "grc_characters": 230,
+      "source_grc_sha256": "62540cb543bca2bb87c5685297a71d2048a4ae8b243728e9b2dd9282b7a21612",
+      "modern_greek": "Οι βασιλικοί δικαστές είναι επιλεγμένοι άνδρες από τους Πέρσες και παραμένουν στο αξίωμα ώσπου να πεθάνουν ή να αποδειχθεί κάποια άδικη πράξη τους. Αυτοί εκδικάζουν τις υποθέσεις των Περσών και είναι ερμηνευτές των πατροπαράδοτων νόμων, και όλα τα σχετικά ζητήματα παραπέμπονται σε αυτούς.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.4",
+      "label": "Ενότητα 3.31.4",
+      "grc_characters": 233,
+      "source_grc_sha256": "fb20788ed77b26ee0c23314948cf62cfa65c96d353d207d467907cf6f3ccdb54",
+      "modern_greek": "Όταν λοιπόν ο Καμβύσης τούς ρώτησε, εκείνοι του έδωσαν μια απάντηση που ήταν και δίκαιη και ασφαλής για τους ίδιους. Είπαν ότι δεν έβρισκαν κανέναν νόμο που να επιτρέπει σε αδελφό να παντρεύεται την αδελφή του, είχαν όμως βρει έναν άλλο νόμο, σύμφωνα με τον οποίο επιτρέπεται στον βασιλιά των Περσών να κάνει ό,τι θέλει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.5",
+      "label": "Ενότητα 3.31.5",
+      "grc_characters": 159,
+      "source_grc_sha256": "17512e7a231071982cb9c66bfce0b3d72840ed76b9b81ad823c93ea65417c560",
+      "modern_greek": "Έτσι ούτε κατάργησαν τον νόμο από φόβο για τον Καμβύση ούτε, για να μην αφανιστούν οι ίδιοι προσπαθώντας να διαφυλάξουν τον νόμο, παρέλειψαν να βρουν άλλον νόμο, που θα ήταν σύμμαχος εκείνου που ήθελε να παντρευτεί τις αδελφές του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.31.6",
+      "label": "Ενότητα 3.31.6",
+      "grc_characters": 155,
+      "source_grc_sha256": "f755a3171033e22704f44a90e7cc92a5dd8957c848faa70305b3b864dcebd81d",
+      "modern_greek": "Τότε λοιπόν ο Καμβύσης παντρεύτηκε εκείνη που αγαπούσε, και ύστερα από όχι πολύ χρόνο πήρε και άλλη αδελφή του ως σύζυγο. Από αυτές σκότωσε τη νεότερη, που τον είχε ακολουθήσει στην Αίγυπτο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.32.1",
+      "label": "Ενότητα 3.32.1",
+      "grc_characters": 330,
+      "source_grc_sha256": "ac960f17cd002907b8107219290dfdd5ffa1e9183b07f3533fa32abc246015ce",
+      "modern_greek": "Για τον θάνατό της κυκλοφορούν δύο διηγήσεις, όπως και για τον Σμέρδι. Οι Έλληνες λένε ότι ο Καμβύσης έβαλε ένα μικρό λιοντάρι να παλέψει με ένα κουτάβι, και ότι παρακολουθούσε και αυτή η γυναίκα. Καθώς το κουτάβι νικιόταν, ένα άλλο κουτάβι, ο αδελφός του, έσπασε το δεσμό του και ήρθε σε βοήθειά του, και έτσι, αφού έγιναν δύο, τα κουτάβια επικράτησαν του μικρού λιονταριού.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.32.2",
+      "label": "Ενότητα 3.32.2",
+      "grc_characters": 255,
+      "source_grc_sha256": "71010ac447461255e880887de99afac69fec3b01725726169e0f22239301b36d",
+      "modern_greek": "Ο Καμβύσης ευχαριστιόταν βλέποντας το θέαμα, ενώ εκείνη που καθόταν δίπλα του δάκρυζε. Όταν ο Καμβύσης το αντιλήφθηκε, τη ρώτησε γιατί δακρύζει. Εκείνη είπε ότι δάκρυσε βλέποντας το κουτάβι να εκδικείται για χάρη του αδελφού του, γιατί θυμήθηκε τον Σμέρδι και κατάλαβε ότι για εκείνον δεν υπήρχε κανένας που να πάρει εκδίκηση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.32.3",
+      "label": "Ενότητα 3.32.3",
+      "grc_characters": 259,
+      "source_grc_sha256": "740044631b7d4efeab714060a6a0ef82d9e2f40b448876c114a061bdc80b43df",
+      "modern_greek": "Οι Έλληνες λοιπόν λένε ότι εξαιτίας αυτών των λόγων χάθηκε από το χέρι του Καμβύση. Οι Αιγύπτιοι όμως λένε ότι, ενώ κάθονταν στο τραπέζι, η γυναίκα πήρε ένα μαρούλι, του αφαίρεσε τα φύλλα γύρω γύρω και ρώτησε τον άνδρα της αν το μαρούλι ήταν ωραιότερο απογυμνωμένο ή με πλούσια φύλλα. Εκείνος είπε με πλούσια φύλλα, και αυτή είπε:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.32.4",
+      "label": "Ενότητα 3.32.4",
+      "grc_characters": 150,
+      "source_grc_sha256": "b986849c59916bf84edb1dc779c7dc08a438b701d3d9d0eaf765cd9013603a9f",
+      "modern_greek": "«Κι όμως εσύ κάποτε μιμήθηκες αυτό το μαρούλι, όταν απογύμνωσες τον οίκο του Κύρου». Εκείνος οργίστηκε και όρμησε επάνω της ενώ ήταν έγκυος, με αποτέλεσμα να αποβάλει και να πεθάνει.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.33.1",
+      "label": "Ενότητα 3.33.1",
+      "grc_characters": 310,
+      "source_grc_sha256": "406876d493a762fa5cfe8cf6e403a1659a4848d33764982dc934dc3f7f4fa24d",
+      "modern_greek": "Αυτές τις πράξεις παραφροσύνης διέπραξε ο Καμβύσης εναντίον των δικών του, είτε εξαιτίας του Άπι είτε για κάποιον άλλο λόγο, καθώς πολλά κακά συνηθίζουν να βρίσκουν τους ανθρώπους. Λέγεται μάλιστα ότι ο Καμβύσης έπασχε από τη γέννησή του από κάποια βαριά ασθένεια, την οποία μερικοί ονομάζουν ιερή νόσο. Δεν θα ήταν λοιπόν καθόλου παράξενο, όταν το σώμα νοσούσε από βαριά ασθένεια, να μην ήταν υγιής ούτε η σκέψη του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.34.1",
+      "label": "Ενότητα 3.34.1",
+      "grc_characters": 227,
+      "source_grc_sha256": "032c3c04d52eca4c77a14c1259e73b66a9e66fbf7d4cbe9d0c3e3361a9dcae3c",
+      "modern_greek": "Και τις ακόλουθες πράξεις παραφροσύνης διέπραξε εναντίον των άλλων Περσών. Λέγεται ότι μίλησε στον Πρηξάσπη, τον οποίο τιμούσε περισσότερο από όλους και ο οποίος του μετέφερε τις αγγελίες. Ο γιος εκείνου ήταν οινοχόος του Καμβύση, και ούτε αυτή η τιμή ήταν μικρή. Λέγεται λοιπόν ότι του είπε τα εξής:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.34.2",
+      "label": "Ενότητα 3.34.2",
+      "grc_characters": 195,
+      "source_grc_sha256": "f391043fc87ccdda91883654b0925ca5f673f8e3e858333eaf747f162b782631",
+      "modern_greek": "«Πρηξάσπη, τι λογής άνθρωπο με θεωρούν οι Πέρσες και τι συζητούν για μένα;». Εκείνος λέγεται ότι απάντησε: «Κύριέ μου, σε επαινούν πολύ για όλα τα άλλα, αλλά λένε ότι είσαι υπερβολικά αφοσιωμένος στην αγάπη του κρασιού».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.34.3",
+      "label": "Ενότητα 3.34.3",
+      "grc_characters": 197,
+      "source_grc_sha256": "a2d167eeb05b50f64d8e19c9bfa524b8a39e13fdb991ae900058d00554fb5483",
+      "modern_greek": "Εκείνος λοιπόν έλεγε αυτά για τους Πέρσες, ενώ ο Καμβύσης, οργισμένος, απάντησε τα ακόλουθα: «Τώρα λοιπόν οι Πέρσες λένε ότι, επειδή είμαι αφοσιωμένος στο κρασί, έχω χάσει τα λογικά μου και δεν είμαι συνετός. Άρα ούτε τα προηγούμενα λόγια τους ήταν αληθινά».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.34.4",
+      "label": "Ενότητα 3.34.4",
+      "grc_characters": 261,
+      "source_grc_sha256": "99d769d239520215be393b181714fb2ff350d17030e9d8e9d26594e398a4fa3c",
+      "modern_greek": "Γιατί προηγουμένως, όταν βρίσκονταν μαζί του σε συμβούλιο οι Πέρσες και ο Κροίσος, ο Καμβύσης είχε ρωτήσει τι λογής άνδρα τον θεωρούσαν σε σύγκριση με τον πατέρα του Κύρο. Εκείνοι απάντησαν ότι ήταν ανώτερος από τον πατέρα του, επειδή είχε όλα όσα είχε εκείνος και είχε αποκτήσει επιπλέον την Αίγυπτο και τη θάλασσα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.34.5",
+      "label": "Ενότητα 3.34.5",
+      "grc_characters": 281,
+      "source_grc_sha256": "6e46511744ce234df9c8a2812069032947700191f69048a951de6c17e35a54c5",
+      "modern_greek": "Αυτά έλεγαν οι Πέρσες. Ο Κροίσος όμως, που ήταν παρών και δεν συμφωνούσε με την κρίση τους, είπε στον Καμβύση τα εξής: «Εμένα, γιε του Κύρου, δεν μου φαίνεσαι όμοιος με τον πατέρα σου· γιατί δεν έχεις ακόμη γιο σαν αυτόν που εκείνος άφησε πίσω του, εσένα». Ο Καμβύσης χάρηκε ακούγοντας αυτά και επαίνεσε την κρίση του Κροίσου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.35.1",
+      "label": "Ενότητα 3.35.1",
+      "grc_characters": 134,
+      "source_grc_sha256": "4ed11a141e97b2b518573f6ebeda802ae3da7e36912561482422a4a02ca8a1c8",
+      "modern_greek": "Όταν λοιπόν θυμήθηκε αυτά, λέγεται ότι είπε οργισμένος στον Πρηξάσπη: «Μάθε τώρα εσύ αν οι Πέρσες λένε την αλήθεια ή αν οι ίδιοι έχουν χάσει τα λογικά τους όταν λένε αυτά».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.35.2",
+      "label": "Ενότητα 3.35.2",
+      "grc_characters": 196,
+      "source_grc_sha256": "387a329888f5dfde85b21b6ae70e58f785b4bc642aa2e3d35d8e4eb67a29c60b",
+      "modern_greek": "«Γιατί αν χτυπώντας αυτόν εδώ τον γιο σου, που στέκεται στα προπύλαια, πετύχω το κέντρο της καρδιάς του, θα αποδειχθεί ότι οι Πέρσες δεν λένε τίποτε βάσιμο. Αν όμως αστοχήσω, να πεις ότι οι Πέρσες λένε την αλήθεια και ότι εγώ δεν είμαι συνετός».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.35.3",
+      "label": "Ενότητα 3.35.3",
+      "grc_characters": 249,
+      "source_grc_sha256": "f7c46bfa7af92f0a0acac48839771e39635f77af18e3ff96cc42b383077a5097",
+      "modern_greek": "Αφού είπε αυτά, λέγεται ότι τέντωσε το τόξο και χτύπησε το παιδί. Όταν το παιδί έπεσε, διέταξε να το ανοίξουν και να εξετάσουν το τραύμα. Και όταν βρέθηκε το βέλος μέσα στην καρδιά, γέλασε και, γεμάτος χαρά, είπε στον πατέρα του παιδιού:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.35.4",
+      "label": "Ενότητα 3.35.4",
+      "grc_characters": 289,
+      "source_grc_sha256": "a95ce87380b78278c3fee388f2b91cc0431559c3e35c8e410ffa78c781a72388",
+      "modern_greek": "«Πρηξάσπη, σου έγινε πια φανερό ότι εγώ δεν έχω χάσει τα λογικά μου, αλλά οι Πέρσες παραφρονούν. Τώρα πες μου, ποιον έχεις δει ποτέ από όλους τους ανθρώπους να τοξεύει με τόση ακρίβεια;». Ο Πρηξάσπης, βλέποντας έναν άνθρωπο που δεν είχε σώα κρίση και φοβούμενος για τον εαυτό του, λέγεται ότι απάντησε: «Κύριέ μου, νομίζω πως ούτε ο ίδιος ο θεός δεν θα μπορούσε να πετύχει τόσο καλά τον στόχο».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.35.5",
+      "label": "Ενότητα 3.35.5",
+      "grc_characters": 138,
+      "source_grc_sha256": "82ed946b001cfcc2dc1757ad51896ea6a795b6233636721bc8ee8804c0258685",
+      "modern_greek": "Τότε λοιπόν διέπραξε αυτά. Σε άλλη περίπτωση συνέλαβε δώδεκα Πέρσες ισάξιους με τους επιφανέστερους και, χωρίς καμιά σημαντική αιτία, τους έθαψε ζωντανούς με το κεφάλι προς τα κάτω.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "b194feda53452e600a6bf45babd957df8983a0d5"
+    },
+    {
+      "ref": "3.36.1",
+      "label": "Ενότητα 3.36.1",
+      "grc_characters": 302,
+      "source_grc_sha256": "c1f58989cfc027aa04458b74c9ac47623438d0d6fca3d2a548d93f719e266888",
+      "modern_greek": "Καθώς εκείνος διέπραττε αυτά, ο Κροίσος ο Λυδός θεώρησε σωστό να τον νουθετήσει με τα ακόλουθα λόγια: «Βασιλιά, μην εμπιστεύεσαι τα πάντα στη νεότητά σου και στην οργή σου, αλλά συγκρατήσου και έλεγχε τον εαυτό σου. Είναι αγαθό να προνοεί κανείς και η προνοητικότητα είναι σοφία. Εσύ όμως σκοτώνεις άνδρες, συμπολίτες σου, αφού τους συλλάβεις χωρίς καμιά επαρκή αιτία, και σκοτώνεις ακόμη και παιδιά».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.36.2",
+      "label": "Ενότητα 3.36.2",
+      "grc_characters": 236,
+      "source_grc_sha256": "b55b80b82dc5ec15d7dd9eae627824fefce06fa8e9b29d4ce116622aea827ba4",
+      "modern_greek": "«Αν κάνεις πολλά τέτοια πράγματα, πρόσεξε μήπως οι Πέρσες αποστατήσουν από εσένα. Ο πατέρας σου Κύρος μού είχε δώσει πολλές εντολές, ζητώντας μου να σε νουθετώ και να σου υποδεικνύω οτιδήποτε βρίσκω ωφέλιμο». Εκείνος λοιπόν τον συμβούλευε έτσι δείχνοντας την καλή του διάθεση, ενώ ο άλλος απάντησε τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.36.3",
+      "label": "Ενότητα 3.36.3",
+      "grc_characters": 402,
+      "source_grc_sha256": "31fd62e7a638a9591884290e182ac43b7a26af986ec3c155504a56ae1c1f44db",
+      "modern_greek": "«Εσύ τολμάς να συμβουλεύεις και εμένα, εσύ που διοίκησες τόσο καλά την ίδια σου την πατρίδα και τόσο καλά συμβούλευσες τον πατέρα μου, όταν του είπες να περάσει τον ποταμό Αράξη και να προχωρήσει εναντίον των Μασσαγετών, ενώ εκείνοι ήθελαν να περάσουν στη δική μας χώρα! Αφάνισες τον εαυτό σου, επειδή διοίκησες άσχημα την πατρίδα σου, και αφάνισες και τον Κύρο που σε άκουσε. Δεν θα χαρείς όμως γι’ αυτά, γιατί από καιρό ζητούσα κάποια αφορμή για να σε πιάσω».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.36.4",
+      "label": "Ενότητα 3.36.4",
+      "grc_characters": 169,
+      "source_grc_sha256": "14b10a9fd68988d07f38273a130dce104ad296e074c3400b16a318ad2a387b2b",
+      "modern_greek": "Αφού είπε αυτά, έπαιρνε το τόξο για να τον σκοτώσει με τα βέλη του, ο Κροίσος όμως πετάχτηκε όρθιος και έτρεξε έξω. Και ο Καμβύσης, αφού δεν μπορούσε να τον τοξεύσει, έδωσε εντολή στους υπηρέτες του να τον συλλάβουν και να τον θανατώσουν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.36.5",
+      "label": "Ενότητα 3.36.5",
+      "grc_characters": 259,
+      "source_grc_sha256": "12e26f9ab89d93456ff2ceb417452c08dddbbf70b1add16891424e6e77421737",
+      "modern_greek": "Οι υπηρέτες όμως, γνωρίζοντας τον χαρακτήρα του, έκρυψαν τον Κροίσο με τον ακόλουθο υπολογισμό: αν ο Καμβύσης μεταμεληθεί και αναζητήσει τον Κροίσο, εκείνοι, παρουσιάζοντάς τον ζωντανό, θα λάβουν δώρα ως αμοιβή για τη διάσωσή του· αν όμως δεν μεταμεληθεί ούτε του λείψει ο Κροίσος, τότε θα τον θανατώσουν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.36.6",
+      "label": "Ενότητα 3.36.6",
+      "grc_characters": 273,
+      "source_grc_sha256": "87042f29af93c7d4150793d73cb0afa75358143f6ee5cde33a238973422aef9d",
+      "modern_greek": "Και πράγματι, ύστερα από όχι πολύ χρόνο, ο Καμβύσης νοστάλγησε τον Κροίσο, και οι υπηρέτες του, όταν το κατάλαβαν, του ανήγγειλαν ότι εκείνος ζούσε. Ο Καμβύσης είπε ότι χαιρόταν μαζί με τον Κροίσο που ήταν ζωντανός, αλλά ότι εκείνοι που τον είχαν σώσει δεν θα έμεναν ατιμώρητοι, παρά θα τους σκότωνε. Και το έκανε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.37.1",
+      "label": "Ενότητα 3.37.1",
+      "grc_characters": 140,
+      "source_grc_sha256": "3b04fc7cae1f2385c154bb30be9284ac24c8ae88928f9323526ca43de66a4dd1",
+      "modern_greek": "Πολλές τέτοιες πράξεις παραφροσύνης διέπραττε λοιπόν εναντίον των Περσών και των συμμάχων, όσο έμενε στη Μέμφιδα, ανοίγοντας επίσης παλιούς τάφους και εξετάζοντας τους νεκρούς.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.37.2",
+      "label": "Ενότητα 3.37.2",
+      "grc_characters": 274,
+      "source_grc_sha256": "51eed2666a9471b4057e5ef1abe7b8ffa9a781512a12397d106b609a2e847317",
+      "modern_greek": "Έτσι μπήκε και στο ιερό του Ηφαίστου και περιγέλασε πολύ το άγαλμα. Γιατί το άγαλμα του Ηφαίστου μοιάζει πάρα πολύ με τους φοινικικούς Παταΐκους, τους οποίους οι Φοίνικες μεταφέρουν στις πλώρες των τριήρων τους. Και σε όποιον δεν τους έχει δει θα το εξηγήσω έτσι: είναι ομοίωμα ανθρώπου με πολύ μικρό ανάστημα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.37.3",
+      "label": "Ενότητα 3.37.3",
+      "grc_characters": 223,
+      "source_grc_sha256": "0a9f4941e853b0e2df0ea8305f3364202566352b2150d9818aa69970f6e14f76",
+      "modern_greek": "Μπήκε επίσης στο ιερό των Καβείρων, όπου δεν επιτρέπεται να εισέλθει κανένας άλλος εκτός από τον ιερέα. Και τα αγάλματα αυτά, αφού τα περιγέλασε πολύ, τα έκαψε. Είναι και αυτά όμοια με εκείνα του Ηφαίστου, και λένε ότι είναι παιδιά του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.38.1",
+      "label": "Ενότητα 3.38.1",
+      "grc_characters": 324,
+      "source_grc_sha256": "ec3af71f4f141b1dfdf3c06b5dda3416119a1ba838db7d5e1134dab08c82611d",
+      "modern_greek": "Από κάθε άποψη λοιπόν μου είναι φανερό ότι ο Καμβύσης είχε χάσει σε μεγάλο βαθμό τα λογικά του, γιατί διαφορετικά δεν θα επιχειρούσε να περιγελάσει τα ιερά και τα καθιερωμένα έθιμα. Αν κάποιος πρότεινε σε όλους τους ανθρώπους να διαλέξουν από όλα τα έθιμα τα καλύτερα, αφού τα εξέταζαν προσεκτικά, ο καθένας θα διάλεγε τα δικά του. Τόσο πολύ θεωρεί κάθε λαός ότι τα δικά του έθιμα είναι τα καλύτερα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.38.2",
+      "label": "Ενότητα 3.38.2",
+      "grc_characters": 208,
+      "source_grc_sha256": "0eb86b2250c7d05c5e4e423a7f55203294618d6aa2528f945e3b81456b9b6b5e",
+      "modern_greek": "Δεν είναι λοιπόν εύλογο κανένας άλλος εκτός από έναν άνθρωπο που έχει χάσει τα λογικά του να κάνει αντικείμενο γέλιου τέτοια πράγματα. Και ότι έτσι αντιλαμβάνονται όλοι οι άνθρωποι τα ζητήματα των εθίμων, μπορεί κανείς να το συμπεράνει από πολλά άλλα τεκμήρια, μεταξύ των οποίων και το ακόλουθο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.38.3",
+      "label": "Ενότητα 3.38.3",
+      "grc_characters": 179,
+      "source_grc_sha256": "edbd50fd64826dfcc89a6a09c05174160d4803d3357be524fd81ee53c680a036",
+      "modern_greek": "Ο Δαρείος, κατά τη διάρκεια της βασιλείας του, κάλεσε τους Έλληνες που βρίσκονταν κοντά του και τους ρώτησε για πόσα χρήματα θα δέχονταν να φάνε τους πατέρες τους όταν πέθαιναν. Εκείνοι απάντησαν ότι δεν θα το έκαναν για κανένα χρηματικό ποσό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.38.4",
+      "label": "Ενότητα 3.38.4",
+      "grc_characters": 383,
+      "source_grc_sha256": "14626f3aefc2f87aedda954a789a0fe28278d92cf21faba8ce3bbb78b1e7b391",
+      "modern_greek": "Ύστερα από αυτά ο Δαρείος κάλεσε τους Ινδούς που ονομάζονται Καλλατίες, οι οποίοι τρώνε τους γονείς τους, και τους ρώτησε, ενώ ήταν παρόντες οι Έλληνες και καταλάβαιναν μέσω διερμηνέα όσα λέγονταν, για πόσα χρήματα θα δέχονταν να κάψουν τους πατέρες τους στη φωτιά όταν πέθαιναν. Εκείνοι έβγαλαν δυνατή κραυγή και τον παρακαλούσαν να μη λέει ανόσια λόγια. Έτσι λοιπόν έχουν καθιερωθεί αυτά τα έθιμα, και νομίζω ότι σωστά έγραψε ο Πίνδαρος, λέγοντας ότι ο νόμος είναι βασιλιάς των πάντων.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.39.1",
+      "label": "Ενότητα 3.39.1",
+      "grc_characters": 143,
+      "source_grc_sha256": "0eabc33d28a8bf52f868540e3752002df0d2dce15067806d4618aac85a6f40e5",
+      "modern_greek": "Ενώ ο Καμβύσης εκστράτευε εναντίον της Αιγύπτου, οι Λακεδαιμόνιοι επιχείρησαν και αυτοί εκστρατεία εναντίον της Σάμου και του Πολυκράτη, γιου του Αιάκη, ο οποίος είχε καταλάβει τη Σάμο ύστερα από εξέγερση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.39.3",
+      "label": "Ενότητα 3.39.3",
+      "grc_characters": 270,
+      "source_grc_sha256": "7d139f64b38d7bfbd52a1f1bc7f995b5603e1aaf466e2b6308f3d5a45722d591",
+      "modern_greek": "Μέσα σε λίγο χρόνο η δύναμη του Πολυκράτη μεγάλωσε αμέσως και η φήμη της απλώθηκε στην Ιωνία και στην υπόλοιπη Ελλάδα. Γιατί όπου και αν κατευθυνόταν για να εκστρατεύσει, όλα του πήγαιναν ευνοϊκά. Κατείχε εκατό πεντηκοντόρους και χίλιους τοξότες, και άρπαζε περιουσίες και ανθρώπους από όλους, χωρίς να κάνει διάκριση σε κανέναν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.39.4",
+      "label": "Ενότητα 3.39.4",
+      "grc_characters": 282,
+      "source_grc_sha256": "406f80de89d1a0a7ea1effd44aed7bba670631f7a8d89cc61fee9afc3fa7a5b3",
+      "modern_greek": "Έλεγε μάλιστα ότι θα ευχαριστούσε περισσότερο έναν φίλο αν του επέστρεφε όσα του είχε πάρει παρά αν δεν του τα έπαιρνε εξαρχής. Είχε καταλάβει πολλά από τα νησιά και πολλές πόλεις της ηπειρωτικής χώρας. Μεταξύ άλλων, νίκησε σε ναυμαχία και αιχμαλώτισε τους Λεσβίους που είχαν έρθει με όλες τους τις δυνάμεις να βοηθήσουν τους Μιλησίους· εκείνοι, δεμένοι, έσκαψαν ολόκληρη την τάφρο γύρω από τα τείχη της Σάμου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.40.1",
+      "label": "Ενότητα 3.40.1",
+      "grc_characters": 204,
+      "source_grc_sha256": "8f4aeb1d8954fde932d569b88369370495a8c3526382fa7155e0b918642cd1c7",
+      "modern_greek": "Και κατά κάποιον τρόπο η μεγάλη ευτυχία του Πολυκράτη δεν ξέφευγε από την προσοχή του Άμασι, αλλά αποτελούσε γι’ αυτόν αντικείμενο φροντίδας. Καθώς η ευτυχία εκείνου γινόταν ακόμη μεγαλύτερη, έγραψε σε επιστολή τα ακόλουθα και την έστειλε στη Σάμο: «Ο Άμασις λέει στον Πολυκράτη τα εξής».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.40.2",
+      "label": "Ενότητα 3.40.2",
+      "grc_characters": 307,
+      "source_grc_sha256": "787cbe0d3e2cc1fd8e91984cedf8302815ab46d785e4b99366f5049e2dc2f3c9",
+      "modern_greek": "«Είναι ευχάριστο να πληροφορείσαι ότι ένας φίλος και άνθρωπος με τον οποίο συνδέεσαι με δεσμό φιλοξενίας ευημερεί. Εμένα όμως δεν μου αρέσουν οι μεγάλες σου επιτυχίες, επειδή γνωρίζω ότι το θείο είναι φθονερό. Και κάπως προτιμώ τόσο εγώ όσο και εκείνοι για τους οποίους νοιάζομαι να ευτυχούμε σε ορισμένες υποθέσεις και σε άλλες να προσκρούουμε σε αποτυχίες, και έτσι να περνούμε τη ζωή μας με εναλλαγές, παρά να ευτυχούμε σε όλα».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.40.3",
+      "label": "Ενότητα 3.40.3",
+      "grc_characters": 153,
+      "source_grc_sha256": "b73d36ee8205716d9dcf23c0de030b60081ad7038620a6feab48a42aad3a7719",
+      "modern_greek": "«Γιατί δεν γνωρίζω ακόμη κανέναν, από όσους έχω ακούσει να μνημονεύονται, που, ενώ ευτυχούσε σε όλα, να μην τελείωσε τη ζωή του οικτρά, ξεριζωμένος ολοκληρωτικά. Εσύ λοιπόν άκουσέ με και κάνε τα εξής απέναντι στις επιτυχίες σου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.40.4",
+      "label": "Ενότητα 3.40.4",
+      "grc_characters": 253,
+      "source_grc_sha256": "4504e7e7a76b25c97b4775c3e48528be92bfd106050347165ef86ae4ec883d83",
+      "modern_greek": "«Σκέψου ποιο από τα υπάρχοντά σου θα βρεις ότι έχει για σένα τη μεγαλύτερη αξία και για ποιο θα πονέσει περισσότερο η ψυχή σου αν χαθεί. Αυτό πέταξέ το με τέτοιον τρόπο ώστε να μην έρθει πια στα χέρια ανθρώπων. Και αν στο εξής οι επιτυχίες δεν εναλλάσσονται πια με συμφορές, να εφαρμόζεις τη θεραπεία που σου υπέδειξα».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.41.1",
+      "label": "Ενότητα 3.41.1",
+      "grc_characters": 274,
+      "source_grc_sha256": "c3eb1f150bdb723e6a04e29dcf18ee6f6318ec0e52e2e55384df838667a8f4fe",
+      "modern_greek": "Όταν ο Πολυκράτης διάβασε αυτά και κατάλαβε ότι ο Άμασις τον συμβούλευε σωστά, αναζητούσε ποιο από τα πολύτιμα αποκτήματά του, αν χανόταν, θα προκαλούσε τη μεγαλύτερη λύπη στην ψυχή του. Καθώς έψαχνε, βρήκε το ακόλουθο. Είχε μια σφραγίδα που φορούσε, δεμένη σε χρυσό, από σμαραγδένιο λίθο, έργο του Σαμίου Θεοδώρου, γιου του Τηλεκλή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.41.2",
+      "label": "Ενότητα 3.41.2",
+      "grc_characters": 315,
+      "source_grc_sha256": "84a77e9af8a68c621235e48876b1bcd14ab398d017cae00a0944385861e4eb62",
+      "modern_greek": "Αφού λοιπόν αποφάσισε να πετάξει αυτήν, έκανε τα εξής. Επάνδρωσε μια πεντηκόντορο και επιβιβάστηκε σε αυτήν, και ύστερα διέταξε να ανοιχτούν στο πέλαγος. Όταν βρέθηκε μακριά από το νησί, έβγαλε τη σφραγίδα και την έριξε στο πέλαγος μπροστά στα μάτια όλων όσοι ταξίδευαν μαζί του. Αφού το έκανε, επέστρεψε και, όταν έφτασε στο σπίτι του, τον κατείχε λύπη για τη συμφορά.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.42.1",
+      "label": "Ενότητα 3.42.1",
+      "grc_characters": 249,
+      "source_grc_sha256": "d723b9bbd0e900906943ab935308d7ec9a99e6a41cd3c8fbf00ef29c507aff95",
+      "modern_greek": "Την πέμπτη ή την έκτη ημέρα ύστερα από αυτά έτυχε να του συμβούν τα ακόλουθα. Ένας ψαράς έπιασε ένα μεγάλο και όμορφο ψάρι και το θεώρησε άξιο να δοθεί ως δώρο στον Πολυκράτη. Το έφερε λοιπόν στις θύρες του Πολυκράτη και είπε ότι ήθελε να παρουσιαστεί μπροστά του. Όταν του επιτράπηκε αυτό, του είπε, προσφέροντας το ψάρι:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.42.2",
+      "label": "Ενότητα 3.42.2",
+      "grc_characters": 300,
+      "source_grc_sha256": "5ec606c3d7f4c12c44da7ef31f6d93e37e49b7809482e2fc7cbde5aea9cc0003",
+      "modern_greek": "«Βασιλιά, όταν έπιασα αυτό το ψάρι, δεν θεώρησα σωστό να το φέρω στην αγορά, μολονότι ζω από τη δουλειά των χεριών μου, αλλά μου φάνηκε ότι είναι αντάξιο δικό σου και της εξουσίας σου. Γι’ αυτό σου το φέρνω και σου το προσφέρω». Εκείνος, ευχαριστημένος από τα λόγια του, απάντησε: «Έκανες πάρα πολύ καλά, και διπλές ευχαριστίες για τα λόγια και για το δώρο σου· σε προσκαλούμε επίσης σε δείπνο».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.42.3",
+      "label": "Ενότητα 3.42.3",
+      "grc_characters": 155,
+      "source_grc_sha256": "f6fa185899f72ea07d930ddfa255c3cd2cb1577e5f7b2910a693bb5cdbae303d",
+      "modern_greek": "Ο ψαράς λοιπόν, θεωρώντας αυτά μεγάλη τιμή, πήγε στο σπίτι του, ενώ οι υπηρέτες, καθώς έκοβαν το ψάρι, βρήκαν μέσα στην κοιλιά του τη σφραγίδα του Πολυκράτη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.42.4",
+      "label": "Ενότητα 3.42.4",
+      "grc_characters": 258,
+      "source_grc_sha256": "25ab23e078fb8c92d21cec5542080c966b8462ac645d18bdcf809009a168932d",
+      "modern_greek": "Μόλις την είδαν και την πήραν, την έφεραν χαρούμενοι στον Πολυκράτη, και παραδίδοντάς του τη σφραγίδα, του διηγήθηκαν με ποιον τρόπο βρέθηκε. Καθώς του ήρθε η σκέψη ότι το γεγονός ήταν θεϊκό, έγραψε σε επιστολή όλα όσα είχε κάνει και όσα τον είχαν βρει και, αφού την έγραψε, την έστειλε στην Αίγυπτο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.43.1",
+      "label": "Ενότητα 3.43.1",
+      "grc_characters": 249,
+      "source_grc_sha256": "a9377de76084e65c03e8f88a5839ee1b5e996e32fc17b1cd9b7a19f7cf5288d7",
+      "modern_greek": "Όταν ο Άμασις διάβασε την επιστολή που είχε έρθει από τον Πολυκράτη, κατάλαβε ότι είναι αδύνατον ένας άνθρωπος να διασώσει άλλον άνθρωπο από εκείνο που πρόκειται να συμβεί και ότι ο Πολυκράτης δεν επρόκειτο να έχει καλό τέλος, αφού ευτυχούσε σε όλα και έβρισκε ακόμη και όσα πετούσε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.43.2",
+      "label": "Ενότητα 3.43.2",
+      "grc_characters": 198,
+      "source_grc_sha256": "aab91c2c3b988892f7c1ce78e535254c8c16283107773a89ad7f707fa1731358",
+      "modern_greek": "Έστειλε λοιπόν κήρυκα στη Σάμο και του δήλωσε ότι διαλύει τον μεταξύ τους δεσμό φιλοξενίας. Το έκανε για τον ακόλουθο λόγο: για να μην πονέσει ο ίδιος στην ψυχή του, σαν να επρόκειτο για άνθρωπο με τον οποίο συνδεόταν με δεσμό φιλοξενίας, όταν κάποια φοβερή και μεγάλη συμφορά θα έβρισκε τον Πολυκράτη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.44.1",
+      "label": "Ενότητα 3.44.1",
+      "grc_characters": 310,
+      "source_grc_sha256": "cffd7905a504e240f685639f6b18fb9dd95bc040a274eab0dc97c88fa0b1ee64",
+      "modern_greek": "Εναντίον λοιπόν αυτού του Πολυκράτη, που ευτυχούσε σε όλα, εκστράτευαν οι Λακεδαιμόνιοι, ύστερα από έκκληση των Σαμίων που αργότερα ίδρυσαν την Κυδωνία στην Κρήτη. Ο Πολυκράτης είχε στείλει κρυφά από τους Σαμίους κήρυκα στον Καμβύση, γιο του Κύρου, που συγκέντρωνε στρατό εναντίον της Αιγύπτου, και του ζήτησε να στείλει και αυτός στη Σάμο για να ζητήσει στρατιωτική δύναμη από εκείνον.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.44.2",
+      "label": "Ενότητα 3.44.2",
+      "grc_characters": 263,
+      "source_grc_sha256": "6bbdaf8ea31d155ff79562b1e04e2bf5af6b81cdcd9eb538e34150502b64a87a",
+      "modern_greek": "Όταν ο Καμβύσης άκουσε αυτά, έστειλε πρόθυμα στη Σάμο, ζητώντας από τον Πολυκράτη να του στείλει ναυτική δύναμη για την εκστρατεία του στην Αίγυπτο. Εκείνος διάλεξε από τους πολίτες όσους υποπτευόταν περισσότερο ότι θα εξεγείρονταν και τους έστειλε με σαράντα τριήρεις, δίνοντας εντολή στον Καμβύση να μην τους στείλει πίσω.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.45.1",
+      "label": "Ενότητα 3.45.1",
+      "grc_characters": 276,
+      "source_grc_sha256": "2289527398edd88286e0b3c929be931a46c718eff73954bb37fb984f60b6bab1",
+      "modern_greek": "Μερικοί λοιπόν λένε ότι οι Σάμιοι που στάλθηκαν από τον Πολυκράτη δεν έφτασαν στην Αίγυπτο, αλλά όταν, ταξιδεύοντας, έφτασαν στην Κάρπαθο, συσκέφθηκαν μεταξύ τους και αποφάσισαν να μην πλεύσουν πια παραπέρα. Άλλοι λένε ότι έφτασαν στην Αίγυπτο και, ενώ τους φρουρούσαν, δραπέτευσαν από εκεί.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.45.2",
+      "label": "Ενότητα 3.45.2",
+      "grc_characters": 193,
+      "source_grc_sha256": "39c240341ba3abf689e938e6ea745c01661db801b6cd1ee3e7cd8d128a0ab920",
+      "modern_greek": "Καθώς κατέπλεαν στη Σάμο, ο Πολυκράτης τους συνάντησε με πλοία και παρατάχθηκε για μάχη. Εκείνοι που επέστρεφαν νίκησαν και αποβιβάστηκαν στο νησί, αλλά όταν πολέμησαν στην ξηρά, ηττήθηκαν, και έτσι έπλευσαν προς τη Λακεδαίμονα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.45.3",
+      "label": "Ενότητα 3.45.3",
+      "grc_characters": 348,
+      "source_grc_sha256": "b1533d64713b60839ff4057dad66819c964bc73e1ea0f13ee0d00325c5e2c1f5",
+      "modern_greek": "Υπάρχουν και όσοι λένε ότι εκείνοι που επέστρεψαν από την Αίγυπτο νίκησαν τον Πολυκράτη, πράγμα που νομίζω ότι δεν είναι σωστό. Γιατί δεν θα είχαν καμιά ανάγκη να επικαλεστούν τους Λακεδαιμονίους, αν ήταν οι ίδιοι ικανοί να υποτάξουν τον Πολυκράτη. Επιπλέον δεν είναι λογικό εκείνος που είχε τόσο πολλούς μισθοφόρους και δικούς του τοξότες να ηττήθηκε από τους Σαμίους που επέστρεφαν και ήταν λίγοι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.45.4",
+      "label": "Ενότητα 3.45.4",
+      "grc_characters": 198,
+      "source_grc_sha256": "9927831727b42bc0bb731adaba3174964f4b360b022f87c303ba6e00e7df9773",
+      "modern_greek": "Τα παιδιά και τις γυναίκες των πολιτών που βρίσκονταν υπό την εξουσία του ο Πολυκράτης τα είχε συγκεντρώσει και κλείσει στα νεώσοικα, έτοιμος, αν εκείνοι πρόδιδαν την παράταξή του υπέρ των Σαμίων που επέστρεφαν, να τα κάψει μαζί με τα ίδια τα νεώσοικα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.46.1",
+      "label": "Ενότητα 3.46.1",
+      "grc_characters": 238,
+      "source_grc_sha256": "1e54a687dbf22c7b60f3e9d1f19a0d7f0b180c141383ebee443a22cffc04d892",
+      "modern_greek": "Όταν οι Σάμιοι που είχαν εκδιωχθεί από τον Πολυκράτη έφτασαν στη Σπάρτη, παρουσιάστηκαν στους άρχοντες και μίλησαν πολύ, όπως κάνουν εκείνοι που έχουν μεγάλη ανάγκη. Οι άρχοντες, στην πρώτη τους παρουσίαση, τους απάντησαν ότι είχαν ξεχάσει όσα ειπώθηκαν στην αρχή και δεν καταλάβαιναν όσα ειπώθηκαν στο τέλος.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.46.2",
+      "label": "Ενότητα 3.46.2",
+      "grc_characters": 187,
+      "source_grc_sha256": "fcd41ed01a5d235a150e8f19544dd825f56b0cbee0f3aaca33e4d8b926bdf1a2",
+      "modern_greek": "Ύστερα από αυτά παρουσιάστηκαν δεύτερη φορά και δεν είπαν τίποτε άλλο, παρά έφεραν ένα σακί και είπαν ότι το σακί χρειάζεται κριθαρένιο αλεύρι. Εκείνοι απάντησαν ότι ακόμη και με το σακί είχαν κάνει περιττή ενέργεια. Αποφάσισαν ωστόσο να τους βοηθήσουν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.47.1",
+      "label": "Ενότητα 3.47.1",
+      "grc_characters": 383,
+      "source_grc_sha256": "585ed553f2bcb8ad990956bd80df8465c5bd9dd72e6187868a0fb85818d0c70d",
+      "modern_greek": "Έπειτα, αφού προετοιμάστηκαν, οι Λακεδαιμόνιοι εκστράτευαν εναντίον της Σάμου, όπως λένε οι Σάμιοι, για να ανταποδώσουν ευεργεσίες, επειδή προηγουμένως οι ίδιοι τους είχαν βοηθήσει με πλοία εναντίον των Μεσσηνίων. Όπως όμως λένε οι Λακεδαιμόνιοι, δεν εκστράτευαν τόσο για να βοηθήσουν τους Σαμίους που τους είχαν ανάγκη, όσο για να πάρουν εκδίκηση για την αρπαγή του κρατήρα που μετέφεραν στον Κροίσο και του θώρακα που ο Άμασις, βασιλιάς της Αιγύπτου, τους είχε στείλει ως δώρο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.47.2",
+      "label": "Ενότητα 3.47.2",
+      "grc_characters": 157,
+      "source_grc_sha256": "3d3dfd7105831430d528ce6cf6d029dc27d0409d48317011dda2584f32067c84",
+      "modern_greek": "Γιατί οι Σάμιοι είχαν αρπάξει και τον θώρακα το προηγούμενο έτος από εκείνο κατά το οποίο άρπαξαν τον κρατήρα. Ήταν λινός, με πολλές υφασμένες παραστάσεις ζώων, και ήταν στολισμένος με χρυσό και ίνες που προέρχονταν από δέντρο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.47.3",
+      "label": "Ενότητα 3.47.3",
+      "grc_characters": 209,
+      "source_grc_sha256": "725a87dcef74adc9bedb7f285fbd07130c7f74ea231d82aa8a4710b7ce5a4cb8",
+      "modern_greek": "Εκείνο όμως που κάνει τον θώρακα άξιο θαυμασμού είναι κάθε νήμα του. Γιατί, ενώ είναι λεπτό, περιέχει μέσα του τριακόσια εξήντα νήματα, όλα ευδιάκριτα. Παρόμοιος είναι και ένας άλλος θώρακας που ο Άμασις αφιέρωσε στην Αθηνά στη Λίνδο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.48.1",
+      "label": "Ενότητα 3.48.1",
+      "grc_characters": 238,
+      "source_grc_sha256": "109bdada4bf11efab71ba5ae943875523e9f785753a1b6b1aa04e81bcf065b67",
+      "modern_greek": "Οι Κορίνθιοι συμμετείχαν επίσης πρόθυμα στην πραγματοποίηση της εκστρατείας εναντίον της Σάμου. Γιατί είχε γίνει και εις βάρος τους μια προσβολή από τους Σαμίους, μία γενεά πριν από την εκστρατεία αυτή και περίπου στον ίδιο χρόνο με την αρπαγή του κρατήρα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.48.2",
+      "label": "Ενότητα 3.48.2",
+      "grc_characters": 294,
+      "source_grc_sha256": "30e1ff9391f9366cd11dcdc4ee931054ae0973e372682596531eebbeb94ce472",
+      "modern_greek": "Γιατί ο Περίανδρος, γιος του Κυψέλου, είχε στείλει στις Σάρδεις, στον Αλυάττη, τριακόσια παιδιά από τους επιφανέστερους άνδρες της Κέρκυρας, για να ευνουχιστούν. Όταν οι Κορίνθιοι που μετέφεραν τα παιδιά προσέγγισαν τη Σάμο, οι Σάμιοι πληροφορήθηκαν την υπόθεση και για ποιον σκοπό οδηγούνταν στις Σάρδεις· πρώτα λοιπόν δίδαξαν στα παιδιά να προσπέσουν ως ικέτες στο ιερό της Αρτέμιδος.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.48.3",
+      "label": "Ενότητα 3.48.3",
+      "grc_characters": 394,
+      "source_grc_sha256": "32201079326a1167a98cfdae69c80c26a1e5b8f3299316bc9a879ccda4cf7c85",
+      "modern_greek": "Ύστερα, επειδή δεν ανέχονταν να αποσπαστούν οι ικέτες από το ιερό και οι Κορίνθιοι εμπόδιζαν να δοθεί τροφή στα παιδιά, οι Σάμιοι καθιέρωσαν γιορτή, την οποία ακόμη και σήμερα τελούν με τον ίδιο τρόπο. Όταν δηλαδή ερχόταν η νύχτα, όσο διάστημα τα παιδιά παρέμεναν ικέτες, συγκροτούσαν χορούς κοριτσιών και νεαρών αγοριών, και καθιέρωσαν ως έθιμο οι χοροί αυτοί να φέρνουν γλυκίσματα από σουσάμι και μέλι, ώστε τα παιδιά των Κερκυραίων να τα αρπάζουν και να έχουν τροφή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.48.4",
+      "label": "Ενότητα 3.48.4",
+      "grc_characters": 133,
+      "source_grc_sha256": "9905b92e1f8a09768b400a6cc2a4dcca8bae28e0d24c1fefaf504b144eaf18ca",
+      "modern_greek": "Αυτό γινόταν ώσπου οι Κορίνθιοι φρουροί των παιδιών έφυγαν, εγκαταλείποντάς τα. Και οι Σάμιοι οδήγησαν τα παιδιά πίσω στην Κέρκυρα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.49.2",
+      "label": "Ενότητα 3.49.2",
+      "grc_characters": 234,
+      "source_grc_sha256": "29a29d99921a7e06dfd30bd7a697daeec93d8733a2db1d22b39a4a35c31d266e",
+      "modern_greek": "Γι’ αυτά λοιπόν οι Κορίνθιοι κρατούσαν κακία στους Σαμίους. Ο Περίανδρος έστειλε στις Σάρδεις για ευνουχισμό τα παιδιά που διάλεξε από τους επιφανέστερους Κερκυραίους, για να εκδικηθεί· γιατί προηγουμένως οι Κερκυραίοι είχαν δώσει την αφορμή, διαπράττοντας εναντίον του μια ασεβή και παράτολμη πράξη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.50.1",
+      "label": "Ενότητα 3.50.1",
+      "grc_characters": 209,
+      "source_grc_sha256": "390608b957fe7277cb3dd9d682b5931c2f0063779ee2dad455f44fe5885a69e4",
+      "modern_greek": "Γιατί όταν ο Περίανδρος σκότωσε τη γυναίκα του Μέλισσα, του συνέβη και η ακόλουθη άλλη συμφορά, πέρα από εκείνη που είχε ήδη συμβεί. Είχε από τη Μέλισσα δύο παιδιά, από τα οποία το ένα είχε ηλικία δεκαεπτά και το άλλο δεκαοκτώ ετών.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.50.2",
+      "label": "Ενότητα 3.50.2",
+      "grc_characters": 191,
+      "source_grc_sha256": "01a81d48ba2f2b0923353ced6d975b5e8fa3a924451dd0649425e3a0427289d7",
+      "modern_greek": "Ο παππούς τους από τη μητέρα τους, ο Προκλής, που ήταν τύραννος της Επιδαύρου, τα κάλεσε κοντά του και τα υποδέχτηκε με πολλή στοργή, όπως ήταν φυσικό, αφού ήταν παιδιά της δικής του κόρης. Όταν όμως τα έστειλε πίσω, τους είπε, καθώς τα ξεπροβόδιζε:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.50.3",
+      "label": "Ενότητα 3.50.3",
+      "grc_characters": 386,
+      "source_grc_sha256": "2e11858ce4948b327c61b6386aba14571e944217611569e3bb9031bdc116dea3",
+      "modern_greek": "«Ξέρετε άραγε, παιδιά μου, ποιος σκότωσε τη μητέρα σας;». Ο μεγαλύτερος από τους δύο δεν έδωσε καμιά σημασία σε αυτά τα λόγια. Ο νεότερος όμως, που ονομαζόταν Λυκόφρων, πόνεσε τόσο πολύ όταν τα άκουσε, ώστε όταν έφτασε στην Κόρινθο, ούτε χαιρέτησε τον πατέρα του, επειδή ήταν ο φονιάς της μητέρας του, ούτε, όταν εκείνος του μιλούσε, συνομιλούσε μαζί του, ούτε, όταν τον ρωτούσε, του έδινε καμιά απάντηση. Τελικά ο Περίανδρος, γεμάτος οργή εναντίον του, τον έδιωξε από το σπίτι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.51.1",
+      "label": "Ενότητα 3.51.1",
+      "grc_characters": 334,
+      "source_grc_sha256": "70433ca446e1d0412996d7eaac6e12bdc923b0ad53eeceab88d49a4682ff5b08",
+      "modern_greek": "Αφού τον έδιωξε, ρωτούσε τον μεγαλύτερο τι τους είχε πει ο παππούς τους από τη μητέρα τους. Εκείνος του διηγούνταν πόσο φιλόφρονα τους είχε υποδεχτεί. Τα λόγια όμως που τους είχε πει ο Προκλής όταν τους έστελνε πίσω, επειδή δεν τα είχε προσέξει, δεν τα θυμόταν. Ο Περίανδρος είπε ότι ήταν αδύνατον να μην τους είχε υποβάλει κάποια ιδέα εκείνος και επέμενε να τον ρωτά. Ο γιος, αφού θυμήθηκε, του είπε και αυτό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.51.2",
+      "label": "Ενότητα 3.51.2",
+      "grc_characters": 184,
+      "source_grc_sha256": "95e1b40afa20370018fcf9dcb5820e9969954181b5c500904d11bf4e139feacc",
+      "modern_greek": "Ο Περίανδρος, αφού αντιλήφθηκε [και αυτό], και επειδή δεν ήθελε να δείξει καμιά επιείκεια, έστελνε αγγελιαφόρο στους ανθρώπους στους οποίους διέμενε ο γιος που είχε διώξει και τους απαγόρευε να τον δέχονται στα σπίτια τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.51.3",
+      "label": "Ενότητα 3.51.3",
+      "grc_characters": 265,
+      "source_grc_sha256": "49068ba7d638cb4edb92ae0e69a1998737a89d0f7b5744d6f105d0e0760b665d",
+      "modern_greek": "Εκείνος, όποτε τον έδιωχναν και πήγαινε σε άλλο σπίτι, διωχνόταν και από αυτό, γιατί ο Περίανδρος απειλούσε όσους τον δέχονταν και τους διέταζε να τον αποκλείουν. Όταν τον έδιωχναν, πήγαινε στο σπίτι κάποιου άλλου από τους φίλους του, και εκείνοι, επειδή ήταν γιος του Περιάνδρου, μολονότι φοβούνταν, τον δέχονταν ωστόσο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c"
+    },
+    {
+      "ref": "3.52.1",
+      "label": "Ενότητα 3.52.1",
+      "grc_characters": 144,
+      "source_grc_sha256": "a05671bf006a7cc1f9ab916677e1a5d3786df59309f6ad311326ac5cc5c6bdd5",
+      "modern_greek": "Τελικά ο Περίανδρος εξέδωσε δημόσιο κήρυγμα ότι όποιος τον υποδεχόταν στο σπίτι του ή του μιλούσε θα όφειλε να καταβάλει στον Απόλλωνα ένα ιερό πρόστιμο, το ύψος του οποίου και καθόρισε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.2",
+      "label": "Ενότητα 3.52.2",
+      "grc_characters": 186,
+      "source_grc_sha256": "156d10e43d2eb7325787fff6edc500cf1e37b45ea257c1b546a1d01af68686dc",
+      "modern_greek": "Εξαιτίας λοιπόν αυτού του κηρύγματος κανένας δεν ήθελε ούτε να του μιλά ούτε να τον δέχεται στο σπίτι του. Εξάλλου ούτε ο ίδιος θεωρούσε σωστό να προσπαθεί να το επιτύχει, αφού είχε απαγορευτεί, αλλά υπέμενε καρτερικά και περιφερόταν στις στοές.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.3",
+      "label": "Ενότητα 3.52.3",
+      "grc_characters": 283,
+      "source_grc_sha256": "52cecaa79b58548ab5814118d0a169d202733de79f6d74d93df318dc76ada86e",
+      "modern_greek": "Την τέταρτη ημέρα, όταν ο Περίανδρος τον είδε καταβεβλημένο από την έλλειψη λουτρού και τροφής, τον λυπήθηκε. Αφού χαλάρωσε την οργή του, πλησίασε και του είπε: «Παιδί μου, ποιο από τα δύο είναι προτιμότερο, να υποφέρεις αυτά που υποφέρεις τώρα, ή να παραλάβεις την τυραννική εξουσία και τα αγαθά που τώρα κατέχω εγώ, με το να είσαι σε φιλικές σχέσεις με τον πατέρα σου;»",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.4",
+      "label": "Ενότητα 3.52.4",
+      "grc_characters": 284,
+      "source_grc_sha256": "a380e2bc8f2ea25a76083babcf312dd9c4312930ade74dcf77803280f6e9c79c",
+      "modern_greek": "«Εσύ που είσαι παιδί μου και βασιλιάς της ευτυχισμένης Κορίνθου, διάλεξες τη ζωή του περιπλανώμενου ζητιάνου, αντιστεκόμενος και δείχνοντας οργή απέναντι σε εκείνον εναντίον του οποίου θα έπρεπε λιγότερο από όλους να οργίζεσαι. Γιατί αν συνέβη ανάμεσά μας κάποια συμφορά, εξαιτίας της οποίας έχεις υποψίες εναντίον μου, αυτή συνέβη και σε εμένα, και εγώ έχω το μεγαλύτερο μερίδιο σε αυτήν, στον βαθμό που ο ίδιος την προκάλεσα».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.5",
+      "label": "Ενότητα 3.52.5",
+      "grc_characters": 140,
+      "source_grc_sha256": "1ca709c8d785f31ce79492b0234ed8e239ac171be0a140ed5a876c3e4f60e2b0",
+      "modern_greek": "«Εσύ λοιπόν, αφού καταλάβεις πόσο καλύτερο είναι να σε φθονούν παρά να σε λυπούνται και συγχρόνως τι σημαίνει να οργίζεσαι εναντίον των γονέων και των ισχυρότερων, πήγαινε στο σπίτι».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.6",
+      "label": "Ενότητα 3.52.6",
+      "grc_characters": 306,
+      "source_grc_sha256": "22d9203c4005daa86a1c68a2e9cd5873336987fcc5331a44ce8cce2b8997e600",
+      "modern_greek": "Με αυτά τα λόγια προσπαθούσε ο Περίανδρος να τον συνετίσει. Εκείνος όμως δεν απάντησε τίποτε άλλο στον πατέρα του, παρά μόνο του είπε ότι, αφού είχε έρθει να του μιλήσει, όφειλε να καταβάλει στον θεό το ιερό πρόστιμο. Όταν ο Περίανδρος κατάλαβε ότι το κακό του γιου του ήταν αδιέξοδο και ακατανίκητο, τον έστειλε μακριά από τα μάτια του, εξοπλίζοντας πλοίο για την Κέρκυρα· γιατί είχε υπό την εξουσία του και αυτήν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.52.7",
+      "label": "Ενότητα 3.52.7",
+      "grc_characters": 182,
+      "source_grc_sha256": "9501ae61e98a971b369b0b20f3e319b62d8b56084a66b463f38b7b6b0cd93d12",
+      "modern_greek": "Αφού τον έστειλε μακριά, ο Περίανδρος εκστράτευσε εναντίον του πεθερού του Προκλή, θεωρώντας τον κύριο υπαίτιο της κατάστασης στην οποία βρισκόταν. Κατέλαβε την Επίδαυρο και συνέλαβε αιχμάλωτο τον ίδιο τον Προκλή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.1",
+      "label": "Ενότητα 3.53.1",
+      "grc_characters": 288,
+      "source_grc_sha256": "8136b6cddfe404e2e701a1f0a32e96261100a1c06a36b5a012b32c25f8cd91b8",
+      "modern_greek": "Καθώς περνούσε ο χρόνος, ο Περίανδρος είχε πια γεράσει και αναγνώριζε ότι δεν ήταν πλέον ικανός να επιβλέπει και να διευθύνει τις υποθέσεις του. Έστειλε λοιπόν στην Κέρκυρα και κάλεσε πίσω τον Λυκόφρονα για να αναλάβει την τυραννική εξουσία. Γιατί στον μεγαλύτερο από τους γιους του δεν έβλεπε πια καμιά ελπίδα, αλλά του φαινόταν ότι είχε πιο νωθρό νου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.2",
+      "label": "Ενότητα 3.53.2",
+      "grc_characters": 202,
+      "source_grc_sha256": "f28ac9f914abcd0d544fe5b7ef73985d0ff69111652318b3752acbd81f0a91a7",
+      "modern_greek": "Ο Λυκόφρων όμως δεν έκρινε άξιο ούτε να απευθύνει μια ερώτηση στον άνθρωπο που του μετέφερε το μήνυμα. Ο Περίανδρος, επειδή αγαπούσε πολύ τον νεαρό, έστειλε δεύτερη σε αυτόν την αδελφή του, τη δική του κόρη, πιστεύοντας ότι περισσότερο από όλους θα άκουγε εκείνη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.3",
+      "label": "Ενότητα 3.53.3",
+      "grc_characters": 198,
+      "source_grc_sha256": "dfe19d631bfd84d0c9483d0c305d2f8498a50a131cf739e0599c71654db32d0f",
+      "modern_greek": "Εκείνη έφτασε και του είπε: «Παιδί μου, θέλεις να περάσει η τυραννική εξουσία σε άλλους και να διαρπαγεί ο οίκος του πατέρα σου, αντί να πας ο ίδιος και να τα κατέχεις; Πήγαινε στο σπίτι και πάψε να ζημιώνεις τον εαυτό σου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.4",
+      "label": "Ενότητα 3.53.4",
+      "grc_characters": 271,
+      "source_grc_sha256": "f3cf00d0d478b2820fbd9da4b8a284165f5a645564526f16a4ceafcf93d45376",
+      "modern_greek": "«Η φιλοτιμία είναι άχαρο απόκτημα. Μη θεραπεύεις το κακό με κακό. Πολλοί προτιμούν το επιεικέστερο από το αυστηρά δίκαιο, και πολλοί, αναζητώντας όσα ανήκαν στη μητέρα τους, έχασαν ήδη όσα ανήκαν στον πατέρα τους. Η τυραννική εξουσία είναι επισφαλές πράγμα και πολλοί την επιθυμούν, ενώ εκείνος είναι πια γέρος και έχει περάσει την ακμή του. Μη δώσεις σε άλλους τα δικά σου αγαθά».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.5",
+      "label": "Ενότητα 3.53.5",
+      "grc_characters": 157,
+      "source_grc_sha256": "78d14d0877e0c60b1c721afedbaa0b82f33a52fa16be8643e94dc50749397f18",
+      "modern_greek": "Εκείνη λοιπόν του έλεγε αυτά τα εξαιρετικά πειστικά λόγια, τα οποία της είχε διδάξει ο πατέρας της. Εκείνος όμως απάντησε ότι σε καμία περίπτωση δεν θα ερχόταν στην Κόρινθο όσο μάθαινε ότι ο πατέρας του βρισκόταν ακόμη στη ζωή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.6",
+      "label": "Ενότητα 3.53.6",
+      "grc_characters": 180,
+      "source_grc_sha256": "5c742cd9fe1e3cf926edc76d6b9591e196adda0d80635782c1ae25a56faa3449",
+      "modern_greek": "Όταν εκείνη ανέφερε αυτά στον πατέρα της, ο Περίανδρος έστειλε για τρίτη φορά κήρυκα, δηλώνοντας ότι ο ίδιος ήθελε να πάει στην Κέρκυρα και καλώντας τον γιο του να έρθει στην Κόρινθο και να γίνει διάδοχός του στην τυραννική εξουσία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.53.7",
+      "label": "Ενότητα 3.53.7",
+      "grc_characters": 277,
+      "source_grc_sha256": "fd41122e76beda76b2c7e065c70ae8bb6cbe4cbf0ab4e183a728750853412ef4",
+      "modern_greek": "Όταν ο γιος συμφώνησε με αυτούς τους όρους, ο Περίανδρος ετοιμαζόταν να μεταβεί στην Κέρκυρα και ο γιος του στην Κόρινθο. Όταν όμως οι Κερκυραίοι πληροφορήθηκαν όλα αυτά, για να μην έρθει ο Περίανδρος στη χώρα τους, σκότωσαν τον νεαρό. Γι’ αυτά λοιπόν ο Περίανδρος εκδικούνταν τους Κερκυραίους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "0a78bc1d3706a8da7c912c2ebc1973be0853fa29"
+    },
+    {
+      "ref": "3.54.1",
+      "label": "Ενότητα 3.54.1",
+      "grc_characters": 232,
+      "source_grc_sha256": "5d85a8bd8609c894283d57d84ffeb191a81d5c49838dfbf2e15cea3195bf1d54",
+      "modern_greek": "Οι Λακεδαιμόνιοι, όταν έφτασαν με μεγάλη εκστρατευτική δύναμη, πολιορκούσαν τη Σάμο. Προσβάλλοντας τα τείχη, ανέβηκαν στον πύργο που βρισκόταν προς τη θάλασσα, κοντά στο προάστιο της πόλης. Ύστερα όμως ο ίδιος ο Πολυκράτης έσπευσε σε βοήθεια με μεγάλη δύναμη και τους απώθησε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.54.2",
+      "label": "Ενότητα 3.54.2",
+      "grc_characters": 206,
+      "source_grc_sha256": "f41e98e495d91f670cf0bbb53a5be203f518c7d90bfbac1086f526b34205ca21",
+      "modern_greek": "Από τον επάνω πύργο, που βρισκόταν στη ράχη του βουνού, βγήκαν εναντίον τους οι μισθοφόροι και πολλοί από τους ίδιους τους Σαμίους. Αφού αντιμετώπισαν για λίγο τους Λακεδαιμονίους, υποχώρησαν τρέχοντας, και εκείνοι τους καταδίωκαν και τους σκότωναν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.55.1",
+      "label": "Ενότητα 3.55.1",
+      "grc_characters": 255,
+      "source_grc_sha256": "242b6d754cd6ef00dd0e3a12e8301843e08134c04193564ebafdf333c693475c",
+      "modern_greek": "Αν λοιπόν οι Λακεδαιμόνιοι που βρίσκονταν εκεί είχαν φανεί εκείνη την ημέρα αντάξιοι του Αρχία και του Λυκώπη, η Σάμος θα είχε κυριευτεί. Γιατί μόνο ο Αρχίας και ο Λυκώπης όρμησαν μαζί με τους Σαμίους που έφευγαν μέσα στα τείχη και, όταν αποκλείστηκε ο δρόμος της επιστροφής τους, σκοτώθηκαν στην πόλη των Σαμίων.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.55.2",
+      "label": "Ενότητα 3.55.2",
+      "grc_characters": 327,
+      "source_grc_sha256": "b126a736623e93031c1e274e929626ce39535a5ade7a4cb302f37b37b131a8d5",
+      "modern_greek": "Εγώ ο ίδιος συνάντησα στην Πιτάνη —γιατί από αυτόν τον δήμο καταγόταν— έναν άλλον Αρχία, εγγονό εκείνου του Αρχία και γιο του Σαμίου, γιου του Αρχία. Αυτός τιμούσε τους Σαμίους περισσότερο από όλους τους ξένους και έλεγε ότι στον πατέρα του είχε δοθεί το όνομα Σάμιος, επειδή ο πατέρας εκείνου, ο Αρχίας, είχε πεθάνει στη Σάμο αφού διακρίθηκε για την ανδρεία του. Έλεγε ακόμη ότι τιμούσε τους Σαμίους επειδή είχαν θάψει τον παππού του με δημόσια δαπάνη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.56.1",
+      "label": "Ενότητα 3.56.1",
+      "grc_characters": 152,
+      "source_grc_sha256": "d8f035ad94f2e6d89a80fe217ae0deb311feeb43eaa2b49117d1059d4c4ff564",
+      "modern_greek": "Οι Λακεδαιμόνιοι, όταν είχαν περάσει σαράντα ημέρες πολιορκώντας τη Σάμο και οι επιχειρήσεις τους δεν παρουσίαζαν καμιά περαιτέρω πρόοδο, αναχώρησαν για την Πελοπόννησο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.56.2",
+      "label": "Ενότητα 3.56.2",
+      "grc_characters": 235,
+      "source_grc_sha256": "3a6a508f6405a62ad55e4ed1c31baddf7e55ee88dafaa91ffec47be112414b19",
+      "modern_greek": "Σύμφωνα όμως με μια λιγότερο αξιόπιστη διήγηση που κυκλοφορεί, λέγεται ότι ο Πολυκράτης έκοψε μεγάλη ποσότητα τοπικού νομίσματος από μόλυβδο, το επιχρύσωσε και τους το έδωσε, και εκείνοι, αφού το δέχτηκαν, αναχώρησαν. Αυτή ήταν η πρώτη εκστρατεία που πραγματοποίησαν οι Δωριείς Λακεδαιμόνιοι στην Ασία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.57.1",
+      "label": "Ενότητα 3.57.1",
+      "grc_characters": 125,
+      "source_grc_sha256": "698c2fd9717668fd0275d37fe57a5633545e1d9c1ef5b23ba8c07b4ea7e31c8f",
+      "modern_greek": "Οι Σάμιοι που είχαν εκστρατεύσει εναντίον του Πολυκράτη, όταν κατάλαβαν ότι οι Λακεδαιμόνιοι επρόκειτο να τους εγκαταλείψουν, απέπλευσαν και οι ίδιοι προς τη Σίφνο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.57.2",
+      "label": "Ενότητα 3.57.2",
+      "grc_characters": 343,
+      "source_grc_sha256": "2560715ad64a9dce06cd2d8590df35da4eba2d51c70496b53b11a64a3f265f47",
+      "modern_greek": "Γιατί είχαν ανάγκη από χρήματα, ενώ η ευημερία των Σιφνίων βρισκόταν τότε στην ακμή της. Ήταν οι πλουσιότεροι από τους νησιώτες, επειδή είχαν στο νησί τους μεταλλεία χρυσού και αργύρου, τόσο ώστε από το ένα δέκατο των χρημάτων που προέρχονταν από αυτά να έχουν αφιερώσει στους Δελφούς θησαυρό αντάξιο εκείνων των πλουσιότερων λαών. Τα χρήματα που προέκυπταν κάθε χρόνο τα μοίραζαν μεταξύ τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.57.3",
+      "label": "Ενότητα 3.57.3",
+      "grc_characters": 147,
+      "source_grc_sha256": "2534f139a0c709639c4a3e7e41d019e8f74bbe70ff2af16b94a5ed620cc89596",
+      "modern_greek": "Όταν λοιπόν κατασκεύαζαν τον θησαυρό, ρωτούσαν το μαντείο αν τα αγαθά που απολάμβαναν τότε μπορούσαν να παραμείνουν για πολύ χρόνο. Η Πυθία τούς έδωσε τον ακόλουθο χρησμό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.57.4",
+      "label": "Ενότητα 3.57.4",
+      "grc_characters": 212,
+      "source_grc_sha256": "b16dad1ccbea29394f46fa5b757692613988b39465ad094934ccf5ea797ef729",
+      "modern_greek": "«Όταν στη Σίφνο το πρυτανείο γίνει λευκό και λευκόφρυδη η αγορά, τότε χρειάζεται συνετός άνδρας, για να αντιληφθεί την ξύλινη ενέδρα και τον κόκκινο κήρυκα». Η αγορά και το πρυτανείο των Σιφνίων ήταν τότε διακοσμημένα με παριανό μάρμαρο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.58.1",
+      "label": "Ενότητα 3.58.1",
+      "grc_characters": 194,
+      "source_grc_sha256": "75e6a8c5f8e73b96fd18a772e37c274141a5e9b596ffbc06b617273e48a7cf60",
+      "modern_greek": "Αυτόν τον χρησμό δεν μπόρεσαν να τον καταλάβουν ούτε αμέσως τότε ούτε όταν έφτασαν οι Σάμιοι. Γιατί μόλις οι Σάμιοι προσέγγισαν τη Σίφνο, έστειλαν ένα από τα πλοία τους να μεταφέρει πρέσβεις στην πόλη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.58.2",
+      "label": "Ενότητα 3.58.2",
+      "grc_characters": 157,
+      "source_grc_sha256": "8d3328359371964c28e0a135c2868f01083be75ed36fcc7bfc711e440acd819a",
+      "modern_greek": "Στα παλαιότερα χρόνια όλα τα πλοία ήταν βαμμένα με κόκκινη ώχρα, και αυτό ακριβώς είχε προαναγγείλει η Πυθία στους Σιφνίους, όταν τους προέτρεπε να φυλαχτούν από την ξύλινη ενέδρα και τον κόκκινο κήρυκα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.58.3",
+      "label": "Ενότητα 3.58.3",
+      "grc_characters": 152,
+      "source_grc_sha256": "cc31d3aadfa5cbb6cf2901734ef0718b01246a0ea71d49c0165f43b52f2bb763",
+      "modern_greek": "Όταν λοιπόν έφτασαν οι απεσταλμένοι, ζήτησαν από τους Σιφνίους να τους δανείσουν δέκα τάλαντα. Επειδή οι Σίφνιοι δήλωσαν ότι δεν θα τους τα δάνειζαν, οι Σάμιοι άρχισαν να λεηλατούν τα κτήματά τους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.58.4",
+      "label": "Ενότητα 3.58.4",
+      "grc_characters": 184,
+      "source_grc_sha256": "da9ccef7e8916d07b2facbc5c6b4b309bc411e93d17d225b1f1c04eb52ba35b7",
+      "modern_greek": "Μόλις το πληροφορήθηκαν οι Σίφνιοι, έσπευσαν σε βοήθεια και συγκρούστηκαν μαζί τους, αλλά ηττήθηκαν. Πολλοί από αυτούς αποκλείστηκαν από την πόλη τους από τους Σαμίους, οι οποίοι ύστερα τους ανάγκασαν να καταβάλουν εκατό τάλαντα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.59.1",
+      "label": "Ενότητα 3.59.1",
+      "grc_characters": 215,
+      "source_grc_sha256": "fb8d1defa38c955976a6f0024a72315be6fa9dd5ccfbda9b37d4c78dc90c83f9",
+      "modern_greek": "Από τους Ερμιονείς παρέλαβαν, αντί χρημάτων, το νησί Υδρέα κοντά στην Πελοπόννησο και το εμπιστεύτηκαν στους Τροιζηνίους. Οι ίδιοι ίδρυσαν την Κυδωνία στην Κρήτη, μολονότι δεν είχαν αποπλεύσει με αυτόν τον σκοπό, αλλά είχαν εκδιώξει τους Ζακυνθίους από το νησί.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.59.3",
+      "label": "Ενότητα 3.59.3",
+      "grc_characters": 180,
+      "source_grc_sha256": "67e7b162ae2911d6aa510026cb61478a66f698f1f6e88773996bfbe96b063ba9",
+      "modern_greek": "Το έκτο όμως έτος οι Αιγινήτες τούς νίκησαν σε ναυμαχία και μαζί με τους Κρήτες τούς υποδούλωσαν. Απέκοψαν τα ακρόπρωρα των πλοίων τους, που είχαν μορφή αγριόχοιρων, και τα αφιέρωσαν στο ιερό της Αθηνάς στην Αίγινα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.59.4",
+      "label": "Ενότητα 3.59.4",
+      "grc_characters": 210,
+      "source_grc_sha256": "0c17b100879a8b60b285e3c9292b258c366a7c696b8e3c753f9ab8452d86cbaa",
+      "modern_greek": "Οι Αιγινήτες τα έκαναν αυτά επειδή έτρεφαν μνησικακία εναντίον των Σαμίων. Γιατί παλαιότερα οι Σάμιοι, όταν βασίλευε στη Σάμο ο Αμφικράτης, είχαν εκστρατεύσει κατά της Αίγινας, είχαν προκαλέσει μεγάλες συμφορές στους Αιγινήτες και είχαν υποστεί συμφορές από εκείνους. Αυτή ήταν η αιτία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.60.1",
+      "label": "Ενότητα 3.60.1",
+      "grc_characters": 180,
+      "source_grc_sha256": "1b949b5a28c2fe9cd9906ad3cbcfeae03d19f4eca34465beda1cd15865b67716",
+      "modern_greek": "Μακρηγόρησα περισσότερο για τους Σαμίους, επειδή έχουν κατασκευάσει τρία έργα που είναι τα μεγαλύτερα ανάμεσα στα έργα όλων των Ελλήνων. Σε βουνό ύψους περίπου εκατόν πενήντα οργυιών έχουν ανοίξει από τη βάση του μια σήραγγα με δύο στόμια.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.60.2",
+      "label": "Ενότητα 3.60.2",
+      "grc_characters": 265,
+      "source_grc_sha256": "de349a2d071e236514b123d48ef9f9f8020fefd1808ef4045c48cff247439d8c",
+      "modern_greek": "Το μήκος της σήραγγας είναι επτά στάδια και το ύψος και το πλάτος της είναι από οκτώ πόδια. Σε όλο το μήκος της έχει ανοιχτεί άλλη τάφρος, βάθους είκοσι πήχεων και πλάτους τριών ποδιών, μέσα από την οποία το νερό διοχετεύεται με σωλήνες και φτάνει στην πόλη, μεταφερόμενο από μεγάλη πηγή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.60.3",
+      "label": "Ενότητα 3.60.3",
+      "grc_characters": 213,
+      "source_grc_sha256": "d5eb8ad24231a243db41bd32fdc58b9503131146f3689db90e7fffc17d521d51",
+      "modern_greek": "Αρχιτέκτονας αυτής της σήραγγας ήταν ο Μεγαρεύς Ευπαλίνος, γιος του Ναυστρόφου. Αυτό λοιπόν είναι το ένα από τα τρία έργα. Το δεύτερο είναι ένα ανάχωμα μέσα στη θάλασσα, γύρω από το λιμάνι, σε βάθος ακόμη και είκοσι οργυιών. Το μήκος του αναχώματος ξεπερνά τα δύο στάδια.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.60.4",
+      "label": "Ενότητα 3.60.4",
+      "grc_characters": 167,
+      "source_grc_sha256": "7ef9a54d83e868c22e172140f9444d013cad5a61d8970ce4258ed578552a56a0",
+      "modern_greek": "Τρίτο έργο που έχουν κατασκευάσει είναι ένας ναός, ο μεγαλύτερος από όλους τους ναούς που γνωρίζουμε. Πρώτος αρχιτέκτονάς του ήταν ο ντόπιος Ροίκος, γιος του Φιλέα. Για αυτούς τους λόγους μακρηγόρησα κάπως περισσότερο για τους Σαμίους.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.61.1",
+      "label": "Ενότητα 3.61.1",
+      "grc_characters": 331,
+      "source_grc_sha256": "c3f21825d1fc544a68522a1e0e1d015c495af7f9c27c55f26910556169392b74",
+      "modern_greek": "Ενώ ο Καμβύσης, γιος του Κύρου, παρέμενε για μεγάλο διάστημα στην Αίγυπτο και είχε χάσει τα λογικά του, εξεγέρθηκαν εναντίον του δύο αδελφοί, άνδρες από τους Μάγους. Τον έναν από αυτούς ο Καμβύσης είχε αφήσει διαχειριστή του οίκου του. Αυτός εξεγέρθηκε, αφού πληροφορήθηκε ότι ο θάνατος του Σμέρδι είχε συμβεί μυστικά και ότι λίγοι από τους Πέρσες γνώριζαν γι’ αυτόν, ενώ οι περισσότεροι πίστευαν ότι ήταν ζωντανός.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.61.2",
+      "label": "Ενότητα 3.61.2",
+      "grc_characters": 257,
+      "source_grc_sha256": "e7f9d654ff8444b1c0b923299d22cbdc7c3228ff5707d86bc205d932a7740656",
+      "modern_greek": "Αφού σκέφτηκε αυτά, επιχείρησε τα ακόλουθα σχετικά με τη βασιλική εξουσία. Είχε έναν αδελφό, για τον οποίο είπα ότι συμμετείχε στην εξέγερσή του, που έμοιαζε πάρα πολύ στην όψη με τον Σμέρδι, γιο του Κύρου, τον οποίο είχε σκοτώσει ο Καμβύσης, μολονότι ήταν αδελφός του. Όχι μόνο έμοιαζε στην όψη με τον Σμέρδι, αλλά είχε και το ίδιο όνομα, Σμέρδις.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.61.3",
+      "label": "Ενότητα 3.61.3",
+      "grc_characters": 262,
+      "source_grc_sha256": "f97664c7eaa5553571ee4840b365f8cc6e2778783c64304bea18c939fc4455bd",
+      "modern_greek": "Ο Μάγος Πατιζείθης έπεισε αυτόν τον άνδρα ότι ο ίδιος θα τα διευθετούσε όλα για χάρη του και τον οδήγησε να καθίσει στον βασιλικό θρόνο. Αφού το έκανε αυτό, έστειλε κήρυκες σε διάφορα μέρη και ειδικά στην Αίγυπτο, για να διακηρύξουν στον στρατό ότι στο εξής έπρεπε να υπακούει στον Σμέρδι, γιο του Κύρου, και όχι στον Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.62.1",
+      "label": "Ενότητα 3.62.1",
+      "grc_characters": 202,
+      "source_grc_sha256": "188080e9eaf937343f1cb80657e3958d87b87c5e8a927a697bc25342cd897422",
+      "modern_greek": "Οι άλλοι κήρυκες διακήρυτταν αυτά, όπως και εκείνος που είχε οριστεί να πάει στην Αίγυπτο. Γιατί βρήκε τον Καμβύση και τον στρατό του στα Αγβάτανα της Συρίας, στάθηκε ανάμεσά τους και διακήρυξε όσα του είχε παραγγείλει ο Μάγος.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.62.2",
+      "label": "Ενότητα 3.62.2",
+      "grc_characters": 253,
+      "source_grc_sha256": "1487fbb72154e5f98b83e807a7d57364941c763170c809a44e9c78c833c04b94",
+      "modern_greek": "Όταν ο Καμβύσης άκουσε αυτά από τον κήρυκα, πίστεψε ότι έλεγε την αλήθεια και ότι ο ίδιος είχε προδοθεί από τον Πρηξάσπη —ότι δηλαδή εκείνος, μολονότι είχε σταλεί να σκοτώσει τον Σμέρδι, δεν το είχε κάνει—, και στρέφοντας το βλέμμα στον Πρηξάσπη, του είπε: «Πρηξάσπη, έτσι διεκπεραίωσες την υπόθεση που σου ανέθεσα;».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.62.3",
+      "label": "Ενότητα 3.62.3",
+      "grc_characters": 233,
+      "source_grc_sha256": "bd3dba8ff358c5fa004b4aea5df8f57eeaca0fdae1ffa47379cdf943f659dd5c",
+      "modern_greek": "Εκείνος απάντησε: «Κύριέ μου, δεν είναι αλήθεια ότι εξεγέρθηκε ποτέ εναντίον σου ο Σμέρδις, ο αδελφός σου, ούτε ότι θα προέλθει από εκείνον τον άνδρα για σένα κάποια διένεξη, μεγάλη ή μικρή. Γιατί εγώ ο ίδιος, αφού έκανα όσα με διέταξες, τον έθαψα με τα ίδια μου τα χέρια».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.62.4",
+      "label": "Ενότητα 3.62.4",
+      "grc_characters": 283,
+      "source_grc_sha256": "df2e76e927f95557f9a626cf6e49b25f88723f53a19ebff7eecab8929278fab9",
+      "modern_greek": "«Αν λοιπόν ανασταίνονται οι νεκροί, να περιμένεις ότι θα εξεγερθεί εναντίον σου και ο Αστυάγης ο Μήδος. Αν όμως τα πράγματα παραμένουν όπως πριν, δεν πρόκειται να ξεπηδήσει από εκείνον κανένα νέο πρόβλημα για σένα. Τώρα λοιπόν νομίζω ότι πρέπει να στείλουμε να φέρουν πίσω τον κήρυκα και να τον εξετάσουμε, ρωτώντας τον από ποιον έρχεται και μας διακηρύσσει να υπακούμε στον βασιλιά Σμέρδι».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.63.1",
+      "label": "Ενότητα 3.63.1",
+      "grc_characters": 315,
+      "source_grc_sha256": "ce6bf47d49ba77674f4bbde74349974896f9ddd99242807bf58cf1cc028804df",
+      "modern_greek": "Όταν ο Πρηξάσπης είπε αυτά, επειδή η πρότασή του άρεσε στον Καμβύση, έστειλαν αμέσως να φέρουν πίσω τον κήρυκα και εκείνος ήρθε. Μόλις έφτασε, ο Πρηξάσπης τον ρώτησε: «Άνθρωπέ μου, λες ότι έρχεσαι ως αγγελιαφόρος από τον Σμέρδι, γιο του Κύρου. Πες λοιπόν τώρα την αλήθεια και φύγε χαρούμενος: ο ίδιος ο Σμέρδις σού παρουσιάστηκε και σου έδωσε αυτές τις εντολές ή κάποιος από τους υπηρέτες του;».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.63.2",
+      "label": "Ενότητα 3.63.2",
+      "grc_characters": 241,
+      "source_grc_sha256": "7835ea280277d8035fe106f7c56b7ddc67cb9026c8410f62171fc52d8476679b",
+      "modern_greek": "Εκείνος απάντησε: «Εγώ τον Σμέρδι, γιο του Κύρου, δεν τον έχω δει από τότε που ο βασιλιάς Καμβύσης εκστράτευσε στην Αίγυπτο. Ο Μάγος όμως, τον οποίο ο Καμβύσης όρισε διαχειριστή του οίκου του, αυτός μου έδωσε τις εντολές, λέγοντας ότι ο Σμέρδις, γιος του Κύρου, ήταν εκείνος που του είχε αναθέσει να σας τα πει».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.63.3",
+      "label": "Ενότητα 3.63.3",
+      "grc_characters": 220,
+      "source_grc_sha256": "791546c3afd44f2194b73e617fc85d5bebc0f81c20fc8b58177a20f895b44e5c",
+      "modern_greek": "Αυτά τους έλεγε χωρίς να προσθέτει κανένα ψέμα. Ο Καμβύσης είπε: «Πρηξάσπη, εσύ, ως ενάρετος άνδρας, έκανες ό,τι διατάχθηκες και απαλλάχτηκες από την κατηγορία. Ποιος όμως από τους Πέρσες θα μπορούσε να έχει εξεγερθεί εναντίον μου χρησιμοποιώντας το όνομα του Σμέρδι;». Εκείνος απάντησε:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.63.4",
+      "label": "Ενότητα 3.63.4",
+      "grc_characters": 165,
+      "source_grc_sha256": "34c67e2c27792cd39eed7368cc3f3cb8c7ce5ec823c20fd28010cb2e7c218e3c",
+      "modern_greek": "«Νομίζω ότι καταλαβαίνω τι συνέβη, βασιλιά. Οι Μάγοι είναι αυτοί που έχουν εξεγερθεί εναντίον σου: ο Πατιζείθης, τον οποίο άφησες διαχειριστή του οίκου σου, και ο αδελφός του Σμέρδις».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.64.1",
+      "label": "Ενότητα 3.64.1",
+      "grc_characters": 207,
+      "source_grc_sha256": "ef86d684e574367a96e75fb97088dfb93da23118eefb00c50bc2890ef7040aaf",
+      "modern_greek": "Τότε, όταν ο Καμβύσης άκουσε το όνομα του Σμέρδι, τον χτύπησε η αλήθεια τόσο των λόγων όσο και του ονείρου του. Στον ύπνο του τού είχε φανεί ότι κάποιος του ανήγγειλε πως ο Σμέρδις, καθισμένος στον βασιλικό θρόνο, άγγιζε με το κεφάλι του τον ουρανό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.64.2",
+      "label": "Ενότητα 3.64.2",
+      "grc_characters": 201,
+      "source_grc_sha256": "eddc7b18756438b2f28a2336d1b1818a30ebce54d8f6723fa94346f186594463",
+      "modern_greek": "Καταλαβαίνοντας ότι είχε σκοτώσει μάταια τον αδελφό του, θρήνησε τον Σμέρδι. Αφού τον θρήνησε και αγανάκτησε για ολόκληρη τη συμφορά, πήδησε επάνω στο άλογο, έχοντας στον νου του να εκστρατεύσει όσο το δυνατόν γρηγορότερα στα Σούσα εναντίον του Μάγου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.64.3",
+      "label": "Ενότητα 3.64.3",
+      "grc_characters": 291,
+      "source_grc_sha256": "7572ed6ed97ae52d77b10d7ce0d0f6629cd1ad2b0b6e5d71c73723cd8532f65f",
+      "modern_greek": "Καθώς ανέβαινε στο άλογο, έπεσε η άκρη της θήκης του ξίφους του, και το γυμνό ξίφος τον τραυμάτισε στον μηρό. Επειδή τραυματίστηκε στο ίδιο σημείο όπου προηγουμένως είχε χτυπήσει ο ίδιος τον θεό των Αιγυπτίων Άπι και του φάνηκε ότι είχε δεχτεί καίριο πλήγμα, ο Καμβύσης ρώτησε ποιο ήταν το όνομα της πόλης. Εκείνοι είπαν ότι ήταν τα Αγβάτανα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.64.4",
+      "label": "Ενότητα 3.64.4",
+      "grc_characters": 243,
+      "source_grc_sha256": "9d5d3e6a9e482d71229aaedd554eb701b3ce78fb7f5a08bb16a8e0b4423a3a41",
+      "modern_greek": "Ακόμη νωρίτερα είχε λάβει χρησμό από την πόλη Βουτώ ότι θα τελείωνε τη ζωή του στα Αγβάτανα. Εκείνος νόμιζε ότι θα πέθαινε γέρος στα Αγβάτανα της Μηδίας, όπου βρίσκονταν όλες οι υποθέσεις της εξουσίας του· ο χρησμός όμως εννοούσε, όπως αποδείχτηκε, τα Αγβάτανα της Συρίας.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.64.5",
+      "label": "Ενότητα 3.64.5",
+      "grc_characters": 220,
+      "source_grc_sha256": "360a4dcfe0c25a107d0e9e0e9d8f6aee1e2ed0abce1e117abe5dfa5c2066fce4",
+      "modern_greek": "Και όταν τότε, ρωτώντας, πληροφορήθηκε το όνομα της πόλης, συγκλονισμένος από τη συμφορά που του είχε προκαλέσει ο Μάγος και από το τραύμα του, συνήλθε στα λογικά του. Κατανοώντας τον χρησμό, είπε: «Εδώ είναι πεπρωμένο να πεθάνει ο Καμβύσης, γιος του Κύρου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.1",
+      "label": "Ενότητα 3.65.1",
+      "grc_characters": 206,
+      "source_grc_sha256": "6e20b0a601be666bf32d8226a4c4c8dc244a869750e167d3f32708f6fc5d212f",
+      "modern_greek": "Τότε είπε μόνο αυτά. Ύστερα από περίπου είκοσι ημέρες κάλεσε τους επιφανέστερους από τους Πέρσες που βρίσκονταν εκεί και τους μίλησε ως εξής: «Πέρσες, με έχει βρει η ανάγκη να σας αποκαλύψω εκείνο που έκρυβα περισσότερο από κάθε άλλη υπόθεσή μου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.2",
+      "label": "Ενότητα 3.65.2",
+      "grc_characters": 195,
+      "source_grc_sha256": "800f09821d2778957f0c78d76c49d2362468892460d9447d681ceeb1be3c8ff6",
+      "modern_greek": "«Γιατί, όταν βρισκόμουν στην Αίγυπτο, είδα στον ύπνο μου ένα όραμα, που μακάρι να μην το είχα δει ποτέ. Μου φάνηκε ότι ένας αγγελιαφόρος ήρθε από την πατρίδα και μου ανήγγειλε ότι ο Σμέρδις, καθισμένος στον βασιλικό θρόνο, άγγιζε με το κεφάλι του τον ουρανό».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.3",
+      "label": "Ενότητα 3.65.3",
+      "grc_characters": 351,
+      "source_grc_sha256": "eddeeb3067c83fcb2a2e5ed22b1ee073297f53e301d65101e1bacba808fd7d6e",
+      "modern_greek": "«Φοβούμενος μήπως μου αφαιρεθεί η εξουσία από τον αδελφό μου, ενήργησα περισσότερο βιαστικά παρά συνετά. Γιατί, όπως αποδείχτηκε, δεν ήταν μέσα στην ανθρώπινη φύση να αποτρέψει όσα πρόκειται να συμβούν. Και εγώ ο ανόητος έστειλα τον Πρηξάσπη στα Σούσα για να σκοτώσει τον Σμέρδι. Αφού διαπράχθηκε τόσο μεγάλο κακό, ζούσα χωρίς φόβο, χωρίς ποτέ να σκεφτώ μήπως, όταν ο Σμέρδις θα είχε απομακρυνθεί, κάποιος άλλος άνθρωπος εξεγειρόταν εναντίον μου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.4",
+      "label": "Ενότητα 3.65.4",
+      "grc_characters": 194,
+      "source_grc_sha256": "faf8507b09e725731e3d958a1061066162e3b7a668300ab20c264e0b06dad042",
+      "modern_greek": "«Επειδή αστόχησα εντελώς ως προς όσα επρόκειτο να συμβούν, έγινα αδελφοκτόνος χωρίς καμιά ανάγκη και παρ’ όλα αυτά στερήθηκα τη βασιλική εξουσία. Γιατί εκείνος που η θεότητα μου προέδειχνε στο όραμα ότι θα εξεγειρόταν εναντίον μου ήταν ο Μάγος Σμέρδις».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.5",
+      "label": "Ενότητα 3.65.5",
+      "grc_characters": 332,
+      "source_grc_sha256": "311963b3705b8658bcac713d63843c30b383c2805bbd1e3cf23b5152f342db6f",
+      "modern_greek": "«Η πράξη έχει λοιπόν γίνει από εμένα, και να μη θεωρείτε πια ότι ζει ο Σμέρδις, γιος του Κύρου. Τη βασιλική εξουσία σας κατέχουν οι Μάγοι, εκείνος τον οποίο άφησα διαχειριστή του οίκου μου και ο αδελφός εκείνου, ο Σμέρδις. Εκείνος λοιπόν που περισσότερο από κάθε άλλον θα έπρεπε να με εκδικηθεί για τις ατιμώσεις που υπέστην από τους Μάγους έχει πεθάνει με ανόσιο θάνατο από τους πιο στενούς συγγενείς του».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.6",
+      "label": "Ενότητα 3.65.6",
+      "grc_characters": 447,
+      "source_grc_sha256": "e31fbe66721869f14828da2c2377dec578a7cddd67518de2547cad71e9eaa3cb",
+      "modern_greek": "«Αφού αυτός δεν υπάρχει πια, δεύτερη και επιτακτικότερη ανάγκη μου, από όσους απομένουν, είναι να εμπιστευτώ σε εσάς, Πέρσες, όσα επιθυμώ να συμβούν για χάρη μου καθώς τελειώνω τη ζωή μου. Σας αναθέτω λοιπόν τα ακόλουθα, επικαλούμενος τους βασιλικούς θεούς, σε όλους σας και ιδιαίτερα στους Αχαιμενίδες που είναι παρόντες: να μην ανεχτείτε να περιέλθει πάλι η ηγεμονία στους Μήδους· αν την κατέχουν αποκτώντας την με δόλο, να τους την αφαιρέσετε με δόλο, και αν την κατέκτησαν με κάποια δύναμη, να την ανακτήσετε με δύναμη και με την υπεροχή σας».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.65.7",
+      "label": "Ενότητα 3.65.7",
+      "grc_characters": 369,
+      "source_grc_sha256": "6a7633306df7ac7d29831f555c7cf0ca2417df59bbe960cbe23d4251bd3bf492",
+      "modern_greek": "«Αν τα κάνετε αυτά, είθε η γη να σας δίνει καρπούς και οι γυναίκες και τα κοπάδια σας να γεννούν, ενώ εσείς θα παραμένετε ελεύθεροι για πάντα. Αν όμως δεν ανακτήσετε την εξουσία ούτε επιχειρήσετε να την ανακτήσετε, σας καταριέμαι να σας συμβούν τα αντίθετα από αυτά και επιπλέον να βρει καθέναν από τους Πέρσες τέλος σαν αυτό που βρήκε εμένα». Και μόλις είπε αυτά ο Καμβύσης, ξέσπασε σε κλάματα για ολόκληρη τη μοίρα του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061"
+    },
+    {
+      "ref": "3.66.1",
+      "label": "Ενότητα 3.66.1",
+      "grc_characters": 128,
+      "source_grc_sha256": "cead6867641cba3c18244a844c88957f00a853fa97eab4eaf0bee4c588debf83",
+      "modern_greek": "Οι Πέρσες, όταν είδαν τον βασιλιά να ξεσπά σε κλάματα, έσχιζαν όλοι όσα ενδύματα φορούσαν και θρηνούσαν ακατάπαυστα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.66.2",
+      "label": "Ενότητα 3.66.2",
+      "grc_characters": 202,
+      "source_grc_sha256": "a0f0d1087b1801e6cf26ab1957d59773ed36cbd0fd72f91fa972c960bf9336fc",
+      "modern_greek": "Ύστερα από αυτά, καθώς το οστό προσβλήθηκε από γάγγραινα και ο μηρός σάπισε πολύ γρήγορα, ο Καμβύσης, γιος του Κύρου, πέθανε. Είχε βασιλεύσει συνολικά επτά χρόνια και πέντε μήνες και δεν είχε αφήσει κανένα παιδί, ούτε αρσενικό ούτε θηλυκό.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.66.3",
+      "label": "Ενότητα 3.66.3",
+      "grc_characters": 193,
+      "source_grc_sha256": "41a50ebdb2f417c553b1af8c816d5ec824c320c8a674feefbaa32c8c45c816cb",
+      "modern_greek": "Στους Πέρσες που ήταν παρόντες είχε απλωθεί μεγάλη δυσπιστία ως προς το ότι οι Μάγοι κατείχαν την εξουσία. Πίστευαν αντίθετα ότι ο Καμβύσης είχε πει όσα είπε για τον θάνατο του Σμέρδι από συκοφαντική διάθεση, ώστε ολόκληρο το περσικό έθνος να γίνει εχθρικό προς εκείνον.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.67.1",
+      "label": "Ενότητα 3.67.1",
+      "grc_characters": 216,
+      "source_grc_sha256": "2115c7d9b92d5133273999ff5d2f7dcfec51081ae699fcd5fd29e7b68c78dc5c",
+      "modern_greek": "Αυτοί λοιπόν πίστευαν ότι ο Σμέρδις, γιος του Κύρου, είχε εξεγερθεί ως βασιλιάς. Γιατί και ο Πρηξάσπης αρνιόταν κατηγορηματικά ότι είχε σκοτώσει τον Σμέρδι· δεν ήταν ασφαλές για εκείνον, μετά τον θάνατο του Καμβύση, να ομολογήσει ότι είχε αφαιρέσει με τα ίδια του τα χέρια τη ζωή του γιου του Κύρου.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.67.2",
+      "label": "Ενότητα 3.67.2",
+      "grc_characters": 164,
+      "source_grc_sha256": "a1ac925252d546ae46305a406aa5776164ec0b502e15165771e83fdb41e2d18b",
+      "modern_greek": "Ο Μάγος, μετά τον θάνατο του Καμβύση, βασίλευσε χωρίς φόβο, χρησιμοποιώντας το όνομα του ομώνυμού του Σμέρδι, γιου του Κύρου, για τους επτά μήνες που απέμεναν ώστε να συμπληρωθούν τα οκτώ έτη της βασιλείας του Καμβύση.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.67.3",
+      "label": "Ενότητα 3.67.3",
+      "grc_characters": 243,
+      "source_grc_sha256": "3d7e8efbc0908ba6db93016a5376d1d1154d1247abf0fcfb472b84747f913c97",
+      "modern_greek": "Στο διάστημα αυτό πρόσφερε μεγάλες ευεργεσίες σε όλους τους υπηκόους του, ώστε, όταν πέθανε, να τον νοσταλγούν όλοι στην Ασία εκτός από τους ίδιους τους Πέρσες. Γιατί ο Μάγος έστειλε μηνύματα σε κάθε έθνος που εξουσίαζε και διακήρυξε απαλλαγή από τη στρατιωτική υπηρεσία και τον φόρο για τρία χρόνια.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.68.1",
+      "label": "Ενότητα 3.68.1",
+      "grc_characters": 175,
+      "source_grc_sha256": "5493eed4043a69f15d6cbcd1388132f2cca7ea36ca5609876a806140e999dd08",
+      "modern_greek": "Αυτά λοιπόν διακήρυξε αμέσως μόλις ανέλαβε την εξουσία, ενώ τον όγδοο μήνα αποκαλύφθηκε με τον ακόλουθο τρόπο. Ο Οτάνης ήταν γιος του Φαρνάσπη και, ως προς την καταγωγή και την περιουσία, ισάξιος με τον επιφανέστερο από τους Πέρσες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.68.2",
+      "label": "Ενότητα 3.68.2",
+      "grc_characters": 202,
+      "source_grc_sha256": "72fcbde02c52b23f0733e95de75d7bfd808af3a7737da62b6a7aed67cd75fba2",
+      "modern_greek": "Αυτός ο Οτάνης ήταν ο πρώτος που υποψιάστηκε ότι ο Μάγος δεν ήταν ο Σμέρδις, γιος του Κύρου, αλλά αυτός που πραγματικά ήταν. Το συμπέρανε από το ότι δεν έβγαινε από την ακρόπολη και δεν καλούσε μπροστά του κανέναν από τους επιφανείς Πέρσες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.68.3",
+      "label": "Ενότητα 3.68.3",
+      "grc_characters": 328,
+      "source_grc_sha256": "c83952b943eb92ee0a295633e4f901a2cab94460c15b29712cb4a930c3914990",
+      "modern_greek": "Έχοντας αυτή την υποψία, έκανε τα εξής. Ο Καμβύσης είχε παντρευτεί την κόρη του, που ονομαζόταν Φαιδύμη. Αυτήν ακριβώς είχε τότε ο Μάγος και συζούσε μαζί της, όπως και με όλες τις άλλες γυναίκες του Καμβύση. Ο Οτάνης έστειλε μήνυμα στην κόρη του και τη ρώτησε με ποιον άνθρωπο κοιμόταν, με τον Σμέρδι, γιο του Κύρου, ή με κάποιον άλλο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.68.4",
+      "label": "Ενότητα 3.68.4",
+      "grc_characters": 343,
+      "source_grc_sha256": "a5c47fc78e22acbdd7fe6bdfa793b0684d36c765a70233a77c1f1b9c0b87e772",
+      "modern_greek": "Εκείνη του έστειλε απάντηση λέγοντας ότι δεν τον αναγνώριζε· γιατί ούτε είχε δει ποτέ τον Σμέρδι, γιο του Κύρου, ούτε γνώριζε ποιος ήταν αυτός με τον οποίο συζούσε. Ο Οτάνης έστειλε δεύτερο μήνυμα: «Αν εσύ η ίδια δεν γνωρίζεις τον Σμέρδι, γιο του Κύρου, ρώτησε την Άτοσσα με ποιον συζείτε εκείνη και εσύ. Γιατί ασφαλώς γνωρίζει τον δικό της αδελφό». Η κόρη του έστειλε την εξής απάντηση:",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.68.5",
+      "label": "Ενότητα 3.68.5",
+      "grc_characters": 202,
+      "source_grc_sha256": "4c2423936796a6fadbdc949b12173b43c2132acd9388243d01f0d4ae3d452e45",
+      "modern_greek": "«Δεν μπορώ ούτε να μιλήσω με την Άτοσσα ούτε να δω καμιά άλλη από τις γυναίκες που κατοικούν εδώ μαζί μου. Γιατί αμέσως μόλις αυτός ο άνθρωπος, όποιος κι αν είναι, ανέλαβε τη βασιλεία, μας διασκόρπισε, τοποθετώντας καθεμιά σε διαφορετικό μέρος».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.1",
+      "label": "Ενότητα 3.69.1",
+      "grc_characters": 111,
+      "source_grc_sha256": "49999c874dd1804e869c803ad6cb0ca699dcc481ac99db483c7b2bf03a0bb155",
+      "modern_greek": "Όταν ο Οτάνης άκουσε αυτά, η υπόθεση του φάνηκε ακόμη σαφέστερη. Έστειλε τρίτο μήνυμα στην κόρη του, που έλεγε τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.2",
+      "label": "Ενότητα 3.69.2",
+      "grc_characters": 247,
+      "source_grc_sha256": "74f4de5c38af0319fc76960e3c26d98bb558b932deced25b1d704b5ff4bde66b",
+      "modern_greek": "«Κόρη μου, επειδή έχεις ευγενική καταγωγή, πρέπει να αναλάβεις τον κίνδυνο στον οποίο θα σε προτρέψει ο πατέρας σου να εκτεθείς. Γιατί, αν δεν είναι ο Σμέρδις, γιος του Κύρου, αλλά εκείνος που εγώ υποψιάζομαι, δεν πρέπει να μείνει ατιμώρητος ενώ κοιμάται μαζί σου και κατέχει την εξουσία των Περσών, αλλά να πληρώσει την ποινή του».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.3",
+      "label": "Ενότητα 3.69.3",
+      "grc_characters": 199,
+      "source_grc_sha256": "954cc1a063d91ed214cac78410b05fd9c196db005418411e9ac7921b3725e07c",
+      "modern_greek": "«Κάνε λοιπόν τα εξής: όταν κοιμάται μαζί σου και καταλάβεις ότι έχει αποκοιμηθεί βαθιά, ψηλάφησε τα αυτιά του. Αν διαπιστώσεις ότι έχει αυτιά, θεώρησε ότι συζείς με τον Σμέρδι, γιο του Κύρου· αν όμως δεν έχει, συζείς με τον Μάγο Σμέρδι».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.4",
+      "label": "Ενότητα 3.69.4",
+      "grc_characters": 198,
+      "source_grc_sha256": "b464af48a6b2369ea92851cba642e267957ecf7d970b41ff5eaefa298eaac539",
+      "modern_greek": "Η Φαιδύμη έστειλε απάντηση ότι θα διέτρεχε μεγάλο κίνδυνο αν το έκανε αυτό. Γιατί, αν πράγματι εκείνος δεν είχε αυτιά και την έπιανε να τον ψηλαφεί, γνώριζε καλά ότι θα την αφάνιζε. Ωστόσο δήλωσε ότι θα το έκανε.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.5",
+      "label": "Ενότητα 3.69.5",
+      "grc_characters": 148,
+      "source_grc_sha256": "f263e3363ce62f1438a49da9f5ea97d205b0dfb13f57a090c6ef19607220bd1d",
+      "modern_greek": "Εκείνη λοιπόν υποσχέθηκε στον πατέρα της ότι θα εκτελούσε αυτά. Του Μάγου αυτού, του Σμέρδι, ο Κύρος, ο πατέρας του Καμβύση, όταν ήταν βασιλιάς, είχε κόψει τα αυτιά για κάποια διόλου ασήμαντη αιτία.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.69.6",
+      "label": "Ενότητα 3.69.6",
+      "grc_characters": 395,
+      "source_grc_sha256": "126cce859297906141e080d278636c13b178b749cc669912c349b91b083443fe",
+      "modern_greek": "Η Φαιδύμη λοιπόν, η κόρη του Οτάνη, εκπληρώνοντας όσα είχε υποσχεθεί στον πατέρα της, όταν ήρθε η σειρά της να πάει στον Μάγο —γιατί στους Πέρσες οι γυναίκες πηγαίνουν εναλλάξ—, πήγε κοντά του και κοιμήθηκε μαζί του. Όταν ο Μάγος αποκοιμήθηκε βαθιά, ψηλάφησε τα αυτιά του. Διαπίστωσε όχι δύσκολα αλλά εύκολα ότι ο άνδρας δεν είχε αυτιά, και μόλις ξημέρωσε έστειλε μήνυμα στον πατέρα της και του γνωστοποίησε όσα είχαν συμβεί.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.70.1",
+      "label": "Ενότητα 3.70.1",
+      "grc_characters": 228,
+      "source_grc_sha256": "ca7cd128ce23c3dcfd722704986359e7299adc9ffa6c08dac6ca1367e0f0a858",
+      "modern_greek": "Ο Οτάνης πήρε κοντά του τον Ασπαθίνη και τον Γοβρύη, που ήταν από τους επιφανέστερους Πέρσες και οι πιο έμπιστοι φίλοι του, και τους διηγήθηκε ολόκληρη την υπόθεση. Και εκείνοι, όπως αποδείχθηκε, υποψιάζονταν ήδη ότι έτσι είχαν τα πράγματα, και όταν ο Οτάνης τούς μετέφερε τα μηνύματα, τα δέχτηκαν.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.70.2",
+      "label": "Ενότητα 3.70.2",
+      "grc_characters": 162,
+      "source_grc_sha256": "2c7bdd0b2768b1c34fc2d9659e44be5fcdcd753cdd8e5bace765ea5ffaf7adad",
+      "modern_greek": "Αποφάσισαν ο καθένας τους να προσεταιριστεί εκείνον από τους Πέρσες τον οποίο εμπιστευόταν περισσότερο. Ο Οτάνης λοιπόν έφερε τον Ινταφρένη, ο Γοβρύης τον Μεγάβυζο και ο Ασπαθίνης τον Υδάρνη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.70.3",
+      "label": "Ενότητα 3.70.3",
+      "grc_characters": 200,
+      "source_grc_sha256": "f97e1da8d37255372e8f9196194617b1728d8e05705b524a8f98a3a2e8174cba",
+      "modern_greek": "Όταν αυτοί έγιναν έξι, έφτασε στα Σούσα ο Δαρείος, γιος του Υστάσπη, ερχόμενος από την Περσία· γιατί εκεί ο πατέρας του ήταν διοικητής. Όταν λοιπόν έφτασε, οι έξι Πέρσες αποφάσισαν να προσεταιριστούν και τον Δαρείο.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.71.1",
+      "label": "Ενότητα 3.71.1",
+      "grc_characters": 132,
+      "source_grc_sha256": "9a47feb316234714d969646e13d6c4ebf16845d1b591dcb221e7111b60fa9090",
+      "modern_greek": "Αυτοί, όταν συγκεντρώθηκαν, επτά πλέον, αντάλλαξαν μεταξύ τους διαβεβαιώσεις πίστης και συμφωνίες. Όταν ήρθε η σειρά του Δαρείου να διατυπώσει τη γνώμη του, τους είπε τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.71.2",
+      "label": "Ενότητα 3.71.2",
+      "grc_characters": 305,
+      "source_grc_sha256": "d39edbb5dc6da24d84dcb1380359a996ca4581a507bf714a503fae0db739d33e",
+      "modern_greek": "«Εγώ νόμιζα ότι μόνο εγώ γνώριζα αυτά, ότι δηλαδή αυτός που βασιλεύει είναι ο Μάγος και ότι ο Σμέρδις, γιος του Κύρου, έχει πεθάνει. Γι’ αυτό ακριβώς ήρθα με βιασύνη, για να οργανώσω τη θανάτωση του Μάγου. Αφού όμως έτυχε να το γνωρίζετε και εσείς και όχι μόνο εγώ, νομίζω ότι πρέπει να ενεργήσουμε αμέσως και να μην αναβάλουμε, γιατί η αναβολή δεν είναι καλύτερη».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.71.3",
+      "label": "Ενότητα 3.71.3",
+      "grc_characters": 263,
+      "source_grc_sha256": "d6e689ce391df034bec3fe64525f9088ef436b01b26bcbdd94535e6f10288469",
+      "modern_greek": "Ο Οτάνης απάντησε: «Γιε του Υστάσπη, είσαι γιος ενάρετου πατέρα και φαίνεται ότι αποδεικνύεσαι καθόλου κατώτερός του. Μην επισπεύδεις όμως έτσι απερίσκεπτα αυτή την επιχείρηση, αλλά αντιμετώπισέ την με περισσότερη σύνεση· γιατί πρέπει πρώτα να γίνουμε περισσότεροι και τότε να επιχειρήσουμε».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.71.4",
+      "label": "Ενότητα 3.71.4",
+      "grc_characters": 185,
+      "source_grc_sha256": "04a9f1e05fbc2a25a2da5433231b3c05c0202228921b35d7df48d2b465a80e25",
+      "modern_greek": "Ο Δαρείος απάντησε: «Άνδρες που είστε παρόντες, αν ακολουθήσετε τον τρόπο που πρότεινε ο Οτάνης, να ξέρετε ότι θα χαθείτε με τον χειρότερο τρόπο. Γιατί κάποιος θα φανερώσει την υπόθεση στον Μάγο, επιδιώκοντας να εξασφαλίσει προσωπικό κέρδος».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.71.5",
+      "label": "Ενότητα 3.71.5",
+      "grc_characters": 274,
+      "source_grc_sha256": "8af4369496cbe468e70224c776db85df5cb3121272ae088facd7dc642c83e595",
+      "modern_greek": "«Το καλύτερο θα ήταν να έχετε ενεργήσει μόνοι σας, έχοντας πάρει την απόφαση μεταξύ σας. Αφού όμως κρίνατε σωστό να το ανακοινώσετε σε περισσότερους και το εμπιστευτήκατε και σε εμένα, ή θα ενεργήσουμε σήμερα ή να ξέρετε ότι, αν περάσει η σημερινή ημέρα, δεν θα με προλάβει κανένας άλλος να σας καταγγείλει· θα σας καταγγείλω εγώ ο ίδιος στον Μάγο».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.72.1",
+      "label": "Ενότητα 3.72.1",
+      "grc_characters": 322,
+      "source_grc_sha256": "63c5977942d8b5536770dd49f29a0a0398484c02b6ddd10fa8f80a1ab8228036",
+      "modern_greek": "Ο Οτάνης, βλέποντας ότι ο Δαρείος βιαζόταν, του είπε: «Αφού μας αναγκάζεις να επισπεύσουμε τα πράγματα και δεν μας αφήνεις να αναβάλουμε, έλα λοιπόν, εξήγησέ μας ο ίδιος με ποιον τρόπο θα μπούμε στα ανάκτορα και θα τους επιτεθούμε. Γιατί γνωρίζεις ασφαλώς και εσύ ότι υπάρχουν φρουρές σε διάφορα σημεία, αν όχι επειδή τις είδες, τουλάχιστον επειδή το άκουσες. Με ποιον τρόπο θα τις περάσουμε;». Ο Δαρείος απάντησε τα ακόλουθα.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.72.2",
+      "label": "Ενότητα 3.72.2",
+      "grc_characters": 205,
+      "source_grc_sha256": "85bccb54f46ad341bf84d7a3317d781c9f8d1bd17ab68098c7b10ac6effc4eff",
+      "modern_greek": "«Οτάνη, υπάρχουν πολλά που δεν είναι δυνατόν να εξηγηθούν με λόγια, αλλά μόνο με έργα, και υπάρχουν άλλα που μπορούν να εξηγηθούν με λόγια, χωρίς όμως να προκύπτει από αυτά κανένα αξιόλογο έργο. Να ξέρετε ότι οι φρουρές που έχουν τοποθετηθεί δεν είναι καθόλου δύσκολο να παρακαμφθούν».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.72.3",
+      "label": "Ενότητα 3.72.3",
+      "grc_characters": 255,
+      "source_grc_sha256": "033cde719da4a9e08657a79a52cd5d0a1c80923e39d190fece4289107e9fa223",
+      "modern_greek": "«Γιατί, καθώς είμαστε άνθρωποι τέτοιας θέσης, δεν υπάρχει κανένας που δεν θα μας αφήσει να περάσουμε, είτε από σεβασμό είτε και από φόβο. Εξάλλου έχω ο ίδιος μια πολύ ευπρεπή δικαιολογία για να μπούμε: θα πω ότι μόλις έφτασα από την Περσία και θέλω να μεταφέρω στον βασιλιά κάποιο μήνυμα από τον πατέρα μου».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.72.4",
+      "label": "Ενότητα 3.72.4",
+      "grc_characters": 321,
+      "source_grc_sha256": "a2a015e14455fedb31d803b05dc371b0be3fdea6909154a64aa57321c4743d16",
+      "modern_greek": "«Γιατί όπου χρειάζεται να ειπωθεί ένα ψέμα, ας λέγεται. Το ίδιο πράγμα επιδιώκουμε τόσο όσοι ψευδόμαστε όσο και όσοι χρησιμοποιούμε την αλήθεια. Οι πρώτοι λένε ψέματα όταν πρόκειται, πείθοντας με τα ψέματά τους, να κερδίσουν κάτι· οι άλλοι λένε την αλήθεια για να προσελκύσουν με αυτήν κάποιο κέρδος και για να τους εμπιστευτούν κάτι περισσότερο. Έτσι, παρότι δεν ακολουθούμε την ίδια πρακτική, επιδιώκουμε το ίδιο πράγμα».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.72.5",
+      "label": "Ενότητα 3.72.5",
+      "grc_characters": 271,
+      "source_grc_sha256": "91988135854bc1fdcdb42e493282881ed1ef62a50e06adef437b63d9f7871195",
+      "modern_greek": "«Αν όμως δεν επρόκειτο να κερδίσουν τίποτε, θα μπορούσε εξίσου εκείνος που λέει την αλήθεια να γίνει ψεύτης και ο ψεύτης να πει την αλήθεια. Όποιος λοιπόν από τους θυρωρούς μάς αφήσει πρόθυμα να περάσουμε, θα ωφεληθεί ο ίδιος στο μέλλον· όποιος όμως προσπαθήσει να μας εμποδίσει, ας φανεί τότε ότι είναι εχθρός μας, και έπειτα, αφού τον παραμερίσουμε, ας μπούμε και ας καταπιαστούμε με το έργο μας».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.73.1",
+      "label": "Ενότητα 3.73.1",
+      "grc_characters": 228,
+      "source_grc_sha256": "6a3ae4daaba9594f46cbe936c36f6c9e99a15efea486667d874173903a22aac4",
+      "modern_greek": "Ύστερα από αυτά μίλησε ο Γοβρύης: «Άνδρες φίλοι μου, πότε θα μας δοθεί καλύτερη ευκαιρία να ανακτήσουμε την εξουσία ή, αν δεν μπορέσουμε να την ξαναπάρουμε, να πεθάνουμε; Εμείς, μολονότι είμαστε Πέρσες, κυβερνιόμαστε από έναν Μήδο, έναν Μάγο, και μάλιστα έναν άνθρωπο που δεν έχει αυτιά».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.73.2",
+      "label": "Ενότητα 3.73.2",
+      "grc_characters": 208,
+      "source_grc_sha256": "24b36431e70e5486797b60586addc2505dd248dd091c465c7edc9ec049f5f025",
+      "modern_greek": "«Όσοι από εσάς ήσασταν παρόντες όταν ο Καμβύσης ήταν άρρωστος, ασφαλώς θυμάστε τις κατάρες που απηύθυνε στους Πέρσες, καθώς τελείωνε τη ζωή του, αν δεν επιχειρούσαν να ανακτήσουν την εξουσία. Τότε δεν τις παραδεχόμασταν, αλλά νομίζαμε ότι ο Καμβύσης είχε μιλήσει από συκοφαντική διάθεση».",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.73.3",
+      "label": "Ενότητα 3.73.3",
+      "grc_characters": 150,
+      "source_grc_sha256": "404e8f12f582a4957d41855ac8c26202387421673910ec22d948e97c030324ac",
+      "modern_greek": "«Τώρα λοιπόν ψηφίζω να πειστούμε στον Δαρείο και να μη διαλυθούμε από αυτή τη συγκέντρωση παρά μόνο για να πάμε κατευθείαν εναντίον του Μάγου». Αυτά είπε ο Γοβρύης και όλοι συμφώνησαν μαζί του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.74.1",
+      "label": "Ενότητα 3.74.1",
+      "grc_characters": 343,
+      "source_grc_sha256": "5279089652110a21eb07427a159546a38448460514f6a39c021463e24f19082b",
+      "modern_greek": "Ενώ εκείνοι συζητούσαν αυτά, έτυχε να συμβούν τα ακόλουθα. Οι Μάγοι, αφού συσκέφθηκαν, αποφάσισαν να προσεταιριστούν τον Πρηξάσπη ως φίλο, επειδή είχε υποστεί ανόσια πράγματα από τον Καμβύση, ο οποίος είχε σκοτώσει τον γιο του τοξεύοντάς τον, και επειδή μόνο αυτός γνώριζε για τον θάνατο του Σμέρδι, γιου του Κύρου, αφού τον είχε σκοτώσει με τα ίδια του τα χέρια. Επιπλέον ο Πρηξάσπης απολάμβανε εξαιρετικά μεγάλη εκτίμηση ανάμεσα στους Πέρσες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.74.2",
+      "label": "Ενότητα 3.74.2",
+      "grc_characters": 217,
+      "source_grc_sha256": "2298eb8a8a86f028996dbe36691dd0e36e102bcc9bd76c21dc7255c6a8dd0643",
+      "modern_greek": "Γι’ αυτούς τους λόγους τον κάλεσαν και τον έκαναν φίλο τους, δεσμεύοντάς τον με διαβεβαιώσεις πίστης και όρκους ότι θα κρατούσε για τον εαυτό του και δεν θα αποκάλυπτε σε κανέναν άνθρωπο την εξαπάτηση που είχαν διαπράξει εις βάρος των Περσών, με την υπόσχεση ότι θα του έδιναν αναρίθμητα αγαθά.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.74.3",
+      "label": "Ενότητα 3.74.3",
+      "grc_characters": 267,
+      "source_grc_sha256": "e780ca8ba5729c09b254d7532d4fd319dda4840f4f96033a73b4ecde3af1dc0c",
+      "modern_greek": "Όταν ο Πρηξάσπης υποσχέθηκε να το κάνει, και αφού οι Μάγοι τον έπεισαν, του υπέβαλαν δεύτερη πρόταση. Του είπαν ότι οι ίδιοι θα συγκέντρωναν όλους τους Πέρσες κάτω από το τείχος των ανακτόρων και τον προέτρεψαν να ανέβει σε πύργο και να διακηρύξει ότι κυβερνιούνται από τον Σμέρδι, γιο του Κύρου, και από κανέναν άλλον.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.74.4",
+      "label": "Ενότητα 3.74.4",
+      "grc_characters": 165,
+      "source_grc_sha256": "3a34be355192d152183e2a7ce89321b1f54aa749e7760efbe2cdde55196c7ef8",
+      "modern_greek": "Του έδιναν αυτές τις εντολές επειδή θεωρούσαν, βέβαια, ότι ήταν ο πιο αξιόπιστος άνθρωπος ανάμεσα στους Πέρσες και ότι είχε επανειλημμένα εκφράσει τη γνώμη πως ο Σμέρδις, γιος του Κύρου, ζούσε, και είχε αρνηθεί τη δολοφονία του.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.75.1",
+      "label": "Ενότητα 3.75.1",
+      "grc_characters": 348,
+      "source_grc_sha256": "6cf5f7be2c5db2ff18b0a95d6da6d0b5c182cb4f8c8e187eb6cfded5f64b1d25",
+      "modern_greek": "Όταν ο Πρηξάσπης δήλωσε ότι ήταν έτοιμος να κάνει και αυτά, οι Μάγοι συγκέντρωσαν τους Πέρσες, τον ανέβασαν σε έναν πύργο και τον προέτρεψαν να μιλήσει. Εκείνος όμως λησμόνησε επίτηδες όσα του είχαν ζητήσει και, αρχίζοντας από τον Αχαιμένη, ανέπτυξε τη γενεαλογία της οικογένειας του Κύρου. Όταν τέλος έφτασε στον Κύρο, απαρίθμησε όσα αγαθά είχε προσφέρει στους Πέρσες.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.75.2",
+      "label": "Ενότητα 3.75.2",
+      "grc_characters": 284,
+      "source_grc_sha256": "aa783d3c7c48834720c424b3fcc728214cda8b53b41504c2d2441e8395732a92",
+      "modern_greek": "Αφού τα διηγήθηκε αυτά, αποκάλυψε την αλήθεια, λέγοντας ότι προηγουμένως την έκρυβε —γιατί δεν ήταν ασφαλές να πει όσα είχαν συμβεί—, ενώ τώρα τον ανάγκαζε η ανάγκη να την αποκαλύψει. Και είπε ότι τον Σμέρδι, γιο του Κύρου, τον είχε σκοτώσει ο ίδιος, εξαναγκασμένος από τον Καμβύση, και ότι βασίλευαν οι Μάγοι.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.75.3",
+      "label": "Ενότητα 3.75.3",
+      "grc_characters": 214,
+      "source_grc_sha256": "5a6262cfdb1eea46f715d1f91300bf11151a494b6f493765c59f339c5d8770b7",
+      "modern_greek": "Αφού καταράστηκε πολλές φορές τους Πέρσες, αν δεν ανακτούσαν την εξουσία και δεν τιμωρούσαν τους Μάγους, έπεσε από τον πύργο και σκοτώθηκε. Έτσι τελείωσε τη ζωή του ο Πρηξάσπης, ο οποίος σε όλη τη διάρκεια της ζωής του ήταν άνδρας με μεγάλη υπόληψη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.76.1",
+      "label": "Ενότητα 3.76.1",
+      "grc_characters": 171,
+      "source_grc_sha256": "82ee9d020d6b3b20eee10ae8a1f3c15434332106e5f298982c6e0b8b4ae86106",
+      "modern_greek": "Οι επτά Πέρσες, αφού αποφάσισαν να επιχειρήσουν αμέσως εναντίον των Μάγων και να μην αναβάλουν, ξεκίνησαν έχοντας προσευχηθεί στους θεούς, χωρίς να γνωρίζουν τίποτε από όσα είχαν συμβεί με τον Πρηξάσπη.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.76.2",
+      "label": "Ενότητα 3.76.2",
+      "grc_characters": 319,
+      "source_grc_sha256": "58c2a47a0c93c00034f2870f3c0dab004faa458c3fa19c7f9fd0bca2810f61df",
+      "modern_greek": "Όταν προχωρώντας έφτασαν στα μισά της διαδρομής, πληροφορήθηκαν όσα είχαν συμβεί με τον Πρηξάσπη. Τότε παραμέρισαν από τον δρόμο και συσκέφθηκαν πάλι μεταξύ τους. Οι υποστηρικτές του Οτάνη επέμεναν να αναβάλουν και να μην επιτεθούν ενώ τα πράγματα βρίσκονταν σε αναβρασμό, ενώ οι υποστηρικτές του Δαρείου επέμεναν να προχωρήσουν αμέσως και να εκτελέσουν όσα είχαν αποφασίσει, χωρίς αναβολή.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    },
+    {
+      "ref": "3.76.3",
+      "label": "Ενότητα 3.76.3",
+      "grc_characters": 225,
+      "source_grc_sha256": "adc1f94b847c59a26d4ee982884724d9607dee3c1b4a7234f23b97f69cbf020b",
+      "modern_greek": "Ενώ διαφωνούσαν έντονα, εμφανίστηκαν επτά ζευγάρια γερακιών που καταδίωκαν δύο ζευγάρια γυπών, τα μαδούσαν και τα καταξεσχίζαν. Όταν το είδαν αυτό οι επτά, συμφώνησαν όλοι με τη γνώμη του Δαρείου και προχώρησαν στα ανάκτορα, έχοντας πάρει θάρρος από το σημάδι των πουλιών.",
+      "requires_philological_review": true,
+      "review_status": "ASSISTANT_REVIEW_PENDING",
+      "candidate_git_blob": "dfd3d63578e4101d39f7d94cc945703c27f1929c"
+    }
+  ]
+}
