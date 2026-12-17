@@ -1,0 +1,236 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 915,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "b40ab61877e7967f705049ef89f28bb1895d5f30",
+    "job": 154491596637,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+        "count": 17
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "8.31.1",
+      "label": "Ενότητα 8.31.1",
+      "grc_characters": 508,
+      "source_grc_sha256": "b784df914c84017de10540229e55c3bfd86bb84d9d16969c23d5a4b55bdd6d2e",
+      "modern_greek": "Όταν λοιπόν μεταφέρθηκαν αυτά τα λόγια, οι Θεσσαλοί, οργισμένοι με τους Φωκείς, έγιναν οδηγοί του βαρβάρου στον δρόμο του. Από την Τραχινία εισέβαλαν στη Δωρίδα. Γιατί μια στενή λωρίδα της χώρας της Δωρίδας εκτείνεται προς τα εκεί, με πλάτος περίπου τριάντα σταδίων, ανάμεσα στη Μαλίδα και τη Φωκίδα. Αυτή ήταν παλαιότερα η Δρυοπίδα· η χώρα αυτή είναι η μητρόπολη των Δωριέων της Πελοποννήσου. Όταν λοιπόν οι βάρβαροι εισέβαλαν στη Δωρίδα, δεν της προξένησαν ζημιές, γιατί οι κάτοικοί της είχαν μηδίσει και οι Θεσσαλοί δεν συμφωνούσαν να την καταστρέψουν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.32.1",
+      "label": "Ενότητα 8.32.1",
+      "grc_characters": 297,
+      "source_grc_sha256": "35eb453bb2842974dbc79ccb3d781d361db3cef2c711e0c249c1ff68d2c0b509",
+      "modern_greek": "Όταν από τη Δωρίδα εισέβαλαν στη Φωκίδα, δεν έπιασαν τους ίδιους τους Φωκείς. Γιατί ορισμένοι από τους Φωκείς είχαν ανεβεί στις κορυφές του Παρνασσού. Υπάρχει μάλιστα μια κορυφή του Παρνασσού κατάλληλη να δεχτεί πολύ κόσμο, που βρίσκεται μόνη της κοντά στην πόλη Νέωνα· ονομάζεται Τιθορέα. Εκεί μετέφεραν τα υπάρχοντά τους και ανέβηκαν και οι ίδιοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.32.2",
+      "label": "Ενότητα 8.32.2",
+      "grc_characters": 295,
+      "source_grc_sha256": "88af9275cf717d7cb4b906f3300732adeab37c5b0503b6fe7cb8915a49aff0cf",
+      "modern_greek": "Οι περισσότεροι από αυτούς κατέφυγαν στους Οζόλες Λοκρούς, στην πόλη Άμφισσα, που βρίσκεται πάνω από την Κρισαία πεδιάδα. Οι βάρβαροι λεηλάτησαν ολόκληρη τη χώρα της Φωκίδας, γιατί έτσι οδηγούσαν το στράτευμα οι Θεσσαλοί. Όσα μέρη καταλάμβαναν, τα πυρπολούσαν και τα ρήμαζαν όλα, βάζοντας φωτιά τόσο στις πόλεις όσο και στα ιερά.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.33.1",
+      "label": "Ενότητα 8.33.1",
+      "grc_characters": 521,
+      "source_grc_sha256": "4eee028d508d708eb20c677a4ae02f9ed7845023621a608c78fba25aeed62542",
+      "modern_greek": "Καθώς βάδιζαν από εκεί κατά μήκος του Κηφισού ποταμού, λεηλατούσαν τα πάντα και έκαψαν τις πόλεις Δρυμό, Χαράδρα, Έρωχο, Τεθρώνιο, Αμφίκαια, Νέωνα, Πεδιείς, Τριτέα, Ελάτεια, Υάμπολη, Παραποταμίους και Άβες. Εκεί υπήρχε πλούσιο ιερό του Απόλλωνα, εφοδιασμένο με θησαυρούς και πολλά αναθήματα· υπήρχε εκεί και τότε, και εξακολουθεί να υπάρχει ακόμη σήμερα, μαντείο. Αφού λεηλάτησαν και αυτό το ιερό, το πυρπόλησαν. Καταδιώκοντας τους Φωκείς, συνέλαβαν ορισμένους κοντά στα βουνά, ενώ κάποιες γυναίκες τις θανάτωσαν κακοποιώντας τες σεξουαλικά κατά πλήθος.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.34.1",
+      "label": "Ενότητα 8.34.1",
+      "grc_characters": 447,
+      "source_grc_sha256": "85d2ddad67ce2077b56e9d17f3128fb1b29dee768cb3d28d235164891ce3a52d",
+      "modern_greek": "Προσπερνώντας τους Παραποταμίους, οι βάρβαροι έφτασαν στον Πανοπέα. Από εκεί το στράτευμά τους χωρίστηκε σε δύο μέρη. Το μεγαλύτερο και ισχυρότερο τμήμα του στρατού, που προχωρούσε μαζί με τον ίδιο τον Ξέρξη προς την Αθήνα, εισέβαλε στη Βοιωτία, στη χώρα των Ορχομενίων. Το σύνολο του λαού των Βοιωτών είχε μηδίσει, και τις πόλεις τους προστάτευαν Μακεδόνες, τοποθετημένοι σε αυτές με εντολή του Αλεξάνδρου, ο οποίος τους είχε στείλει. Τις προστάτευαν για τον ακόλουθο λόγο: ήθελαν να καταστήσουν φανερό στον Ξέρξη ότι οι Βοιωτοί υποστήριζαν τους Μήδους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.35.1",
+      "label": "Ενότητα 8.35.1",
+      "grc_characters": 269,
+      "source_grc_sha256": "248f1efdf3a6e64a2ee526b723bdedd91b8eab48d8c1c886e49ede946d81cbf1",
+      "modern_greek": "Αυτοί λοιπόν από τους βαρβάρους στράφηκαν προς τα εκεί, ενώ άλλοι, έχοντας οδηγούς, ξεκίνησαν προς το ιερό των Δελφών, αφήνοντας τον Παρνασσό στα δεξιά τους. Και αυτοί προξενούσαν ζημιές σε όλα τα μέρη της Φωκίδας που καταλάμβαναν· πυρπόλησαν μάλιστα την πόλη των Πανοπέων, των Δαυλίων και των Αιολιδέων.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.35.2",
+      "label": "Ενότητα 8.35.2",
+      "grc_characters": 325,
+      "source_grc_sha256": "e3388d9bd36a01684457067d45e447982dd3a83a213e118f8dd9f3ffc72387d1",
+      "modern_greek": "Είχαν αποχωριστεί από το υπόλοιπο στράτευμα και βάδιζαν προς τα εκεί για τον ακόλουθο λόγο: για να λεηλατήσουν το ιερό των Δελφών και να παρουσιάσουν τους θησαυρούς στον βασιλιά Ξέρξη. Ο Ξέρξης, όπως πληροφορούμαι, γνώριζε όλα τα αξιομνημόνευτα αντικείμενα του ιερού καλύτερα από όσα είχε αφήσει στο δικό του ανάκτορο, γιατί πολλοί του μιλούσαν διαρκώς γι’ αυτά, και προπάντων για τα αναθήματα του Κροίσου, γιου του Αλυάττη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.36.1",
+      "label": "Ενότητα 8.36.1",
+      "grc_characters": 268,
+      "source_grc_sha256": "7e33838779a8a53d4b4bd21e1dafe629dad52dfdd140d0122d0e87104c3d4f1b",
+      "modern_greek": "Οι κάτοικοι των Δελφών, όταν πληροφορήθηκαν αυτά, κυριεύτηκαν από μεγάλο φόβο. Μέσα στον τρόμο τους ζήτησαν χρησμό σχετικά με τους ιερούς θησαυρούς, αν έπρεπε να τους θάψουν στη γη ή να τους μεταφέρουν σε άλλη χώρα. Ο θεός όμως δεν τους επέτρεψε να τους μετακινήσουν, λέγοντας ότι ο ίδιος ήταν ικανός να υπερασπιστεί όσα του ανήκαν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.36.2",
+      "label": "Ενότητα 8.36.2",
+      "grc_characters": 338,
+      "source_grc_sha256": "75b113f0665e5207b0710e86a13d68080db2b38de1474900cb800176272487e7",
+      "modern_greek": "Όταν άκουσαν αυτά οι κάτοικοι των Δελφών, φρόντισαν για τη δική τους ασφάλεια. Έστειλαν τα παιδιά και τις γυναίκες απέναντι στην Αχαΐα, ενώ οι περισσότεροι από τους ίδιους ανέβηκαν στις κορυφές του Παρνασσού και μετέφεραν τα υπάρχοντά τους στο Κωρύκιο άντρο· άλλοι αποσύρθηκαν στη λοκρική Άμφισσα. Έτσι όλοι οι κάτοικοι των Δελφών εγκατέλειψαν την πόλη, εκτός από εξήντα άνδρες και τον προφήτη του μαντείου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.37.1",
+      "label": "Ενότητα 8.37.1",
+      "grc_characters": 220,
+      "source_grc_sha256": "3eee778220aa4f99b7336a20951991c300d38f0bab9fb3321fe7103707aa6327",
+      "modern_greek": "Όταν οι βάρβαροι πλησίαζαν και έβλεπαν πια το ιερό, ο προφήτης, που ονομαζόταν Ακήρατος, είδε μπροστά στον ναό τα ιερά όπλα, που είχαν μεταφερθεί έξω από το εσωτερικό του μεγάρου και ήταν τοποθετημένα εκεί, ενώ δεν επιτρεπόταν σε κανέναν άνθρωπο να τα αγγίξει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.37.2",
+      "label": "Ενότητα 8.37.2",
+      "grc_characters": 364,
+      "source_grc_sha256": "5dadefa592fae822eb7c677376b4cbcc1eb61cc6945a92e1c72e4961199a6117",
+      "modern_greek": "Εκείνος λοιπόν πήγαινε να αναγγείλει στους παρόντες Δελφούς το θαυμαστό σημάδι. Όταν όμως οι βάρβαροι, προχωρώντας βιαστικά, έφτασαν κοντά στο ιερό της Προναίας Αθηνάς, τους συνέβησαν σημεία ακόμη μεγαλύτερα από εκείνο που είχε συμβεί προηγουμένως. Γιατί και αυτό είναι πολύ θαυμαστό, το ότι τα πολεμικά όπλα εμφανίστηκαν από μόνα τους τοποθετημένα έξω από τον ναό· όσα όμως συνέβησαν κατόπιν ήταν περισσότερο από κάθε άλλο θαυμαστό φαινόμενο άξια θαυμασμού.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.37.3",
+      "label": "Ενότητα 8.37.3",
+      "grc_characters": 293,
+      "source_grc_sha256": "fe321f7b03f252ca983d2e23b339ebc427b2c2e5196e47e3db4d539449f85618",
+      "modern_greek": "Γιατί όταν οι βάρβαροι προχωρούσαν κοντά στο ιερό της Προναίας Αθηνάς, τότε έπεφταν επάνω τους κεραυνοί από τον ουρανό, ενώ δύο κορυφές αποσπάστηκαν από τον Παρνασσό και κυλούσαν προς το μέρος τους με μεγάλο πάταγο, καταπλακώνοντας πολλούς από αυτούς. Και από το ιερό της Προναίας ακουγόταν βοή και πολεμική κραυγή.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.38.1",
+      "label": "Ενότητα 8.38.1",
+      "grc_characters": 380,
+      "source_grc_sha256": "4766ae4429165bd33b68e8e0299b806128f6399ed1afbafd9a4215d9e72a9389",
+      "modern_greek": "Καθώς συνέπεσαν όλα αυτά, έπεσε φόβος στους βαρβάρους. Όταν οι Δελφοί έμαθαν ότι έφευγαν, κατέβηκαν εναντίον τους και σκότωσαν πολλούς από αυτούς. Όσοι απέμειναν κατέφυγαν κατευθείαν προς τη Βοιωτία. Αυτοί οι βάρβαροι που επέστρεψαν έλεγαν, όπως πληροφορούμαι, ότι εκτός από αυτά είχαν δει και άλλα θεϊκά φαινόμενα: ότι τους ακολουθούσαν δύο οπλίτες με ανάστημα μεγαλύτερο από το φυσικό ανθρώπινο, οι οποίοι τους σκότωναν και τους καταδίωκαν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.39.1",
+      "label": "Ενότητα 8.39.1",
+      "grc_characters": 237,
+      "source_grc_sha256": "b85b7ae5547a8912dcaf8fe819adc73df4be7665fa2911c3813283cbba5e4120",
+      "modern_greek": "Οι Δελφοί λένε ότι αυτοί οι δύο ήταν ντόπιοι ήρωες, ο Φύλακος και ο Αυτόνοος. Τα ιερά τους τεμένη βρίσκονται γύρω από το ιερό, του Φύλακου δίπλα στον ίδιο τον δρόμο, πάνω από το ιερό της Προναίας, και του Αυτονόου κοντά στην Κασταλία, κάτω από την Υάμπεια κορυφή.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.39.2",
+      "label": "Ενότητα 8.39.2",
+      "grc_characters": 217,
+      "source_grc_sha256": "ec752f098d881d86358aa801647f4ba55daefb1990cc4f7b526580947648c232",
+      "modern_greek": "Οι βράχοι που έπεσαν από τον Παρνασσό σώζονταν ακόμη και στη δική μας εποχή, πεσμένοι μέσα στο τέμενος της Προναίας Αθηνάς, όπου είχαν καταλήξει κυλώντας ανάμεσα στους βαρβάρους. Έτσι λοιπόν αποχώρησαν οι άνδρες αυτοί από το ιερό.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.40.1",
+      "label": "Ενότητα 8.40.1",
+      "grc_characters": 360,
+      "source_grc_sha256": "9d8fc25218bbd8a23b8c1600fcaa25e14f13a44fecaebd92ce1476bdf8c494e4",
+      "modern_greek": "Ο ελληνικός στόλος, αναχωρώντας από το Αρτεμίσιο, αγκυροβόλησε στη Σαλαμίνα ύστερα από παράκληση των Αθηναίων. Οι Αθηναίοι τούς είχαν παρακαλέσει να σταματήσουν στη Σαλαμίνα για τον ακόλουθο λόγο: για να μεταφέρουν οι ίδιοι σε ασφαλές μέρος τα παιδιά και τις γυναίκες από την Αττική και επιπλέον να αποφασίσουν τι έπρεπε να κάνουν. Γιατί επρόκειτο να συσκεφθούν για τις άμεσες ανάγκες, καθώς οι προσδοκίες τους είχαν διαψευστεί.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.40.2",
+      "label": "Ενότητα 8.40.2",
+      "grc_characters": 342,
+      "source_grc_sha256": "7773ded0f50a639e0586772f0102c76f4bb96250efa9aab8244cf6b697996d81",
+      "modern_greek": "Ενώ περίμεναν δηλαδή να βρουν τους Πελοποννησίους με όλες τους τις δυνάμεις στη Βοιωτία να περιμένουν τον βάρβαρο, διαπίστωσαν ότι τίποτε από αυτά δεν συνέβαινε. Αντίθετα, πληροφορήθηκαν ότι εκείνοι οχύρωναν τον Ισθμό με τείχος, θεωρώντας σημαντικότερο από όλα να σωθεί η Πελοπόννησος και να την κρατήσουν υπό προστασία, εγκαταλείποντας τις υπόλοιπες περιοχές. Όταν πληροφορήθηκαν αυτά, παρακάλεσαν τους συμμάχους να αγκυροβολήσουν στη Σαλαμίνα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
