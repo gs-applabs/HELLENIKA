@@ -1,0 +1,272 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 895,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "a2e6de84784f8ed546a4477a6354956c867ccac7",
+    "job": 154319936109,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+        "count": 20
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "7.64.1",
+      "label": "Ενότητα 7.64.1",
+      "grc_characters": 123,
+      "source_grc_sha256": "3f4af935a27c5f1d6e47ee22c8c6757ba314005a563e8a41dc7a753fe5e84a6d",
+      "modern_greek": "Οι Βάκτριοι εκστράτευαν φορώντας στο κεφάλι καλύμματα που έμοιαζαν πολύ με τα μηδικά, και είχαν τόξα από καλάμι, του τόπου τους, και κοντά δόρατα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.64.2",
+      "label": "Ενότητα 7.64.2",
+      "grc_characters": 358,
+      "source_grc_sha256": "30dedc8dd2290cf5e90a35c543abd13582d51e8c786904f5a52e4e3eb86c4a09",
+      "modern_greek": "Οι Σάκες, που ήταν Σκύθες, φορούσαν στο κεφάλι ψηλά, άκαμπτα καλύμματα που κατέληγαν σε μυτερή κορυφή, και ήταν ντυμένοι με αναξυρίδες. Είχαν τόξα του τόπου τους και εγχειρίδια, καθώς και πελέκεις που ονομάζονται σάγαρεις. Αυτούς, μολονότι ήταν Αμύργιοι Σκύθες, τους ονόμαζαν Σάκες, γιατί οι Πέρσες ονομάζουν όλους τους Σκύθες Σάκες. Αρχηγός των Βακτρίων και των Σακών ήταν ο Υστάσπης, γιος του Δαρείου και της Άτοσσας, της κόρης του Κύρου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.65.1",
+      "label": "Ενότητα 7.65.1",
+      "grc_characters": 212,
+      "source_grc_sha256": "09cfc5d7aeebbbbe064734d58f03d8ef99dfe5a318d9c350ec074757ad6bba02",
+      "modern_greek": "Οι Ινδοί φορούσαν ενδύματα κατασκευασμένα από ίνες δέντρων και είχαν τόξα από καλάμι και καλαμένια βέλη με σιδερένιες αιχμές. Έτσι ήταν εξαρτυμένοι οι Ινδοί, και στην εκστρατεία είχαν τεθεί υπό τις διαταγές του Φαρναζάθρη, γιου του Αρταβάτη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.66.1",
+      "label": "Ενότητα 7.66.1",
+      "grc_characters": 234,
+      "source_grc_sha256": "4181349daf949289e3929b8d036645d53973d4000b8fe9083b2d26b2e5cb071b",
+      "modern_greek": "Οι Άριοι ήταν εξοπλισμένοι με μηδικά τόξα και κατά τα άλλα όπως οι Βάκτριοι. Αρχηγός των Αρίων ήταν ο Σισάμνης, γιος του Υδάρνη. Οι Πάρθοι, οι Χοράσμιοι, οι Σόγδοι, οι Γανδάριοι και οι Δαδίκες συμμετείχαν στην εκστρατεία με την ίδια εξάρτυση που είχαν και οι Βάκτριοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.66.2",
+      "label": "Ενότητα 7.66.2",
+      "grc_characters": 145,
+      "source_grc_sha256": "33a46980b2131bd586bd489567ebaca4480538258eb57be4d962b11d74a02f56",
+      "modern_greek": "Αρχηγοί τους ήταν οι ακόλουθοι: των Πάρθων και των Χορασμίων ο Αρτάβαζος, γιος του Φαρνάκη, των Σόγδων ο Αζάνης, γιος του Αρταίου, και των Γανδαρίων και των Δαδικών ο Αρτύφιος, γιος του Αρταβάνου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.67.1",
+      "label": "Ενότητα 7.67.1",
+      "grc_characters": 336,
+      "source_grc_sha256": "a4c8832a270724838358e5048ffbcffb8b36fc97fe3538048fae4b3ce6fe0f88",
+      "modern_greek": "Οι Κάσπιοι εκστράτευαν φορώντας δερμάτινες κάπες και κρατώντας ντόπια τόξα από καλάμι και ακινάκες, δηλαδή κοντά ξίφη. Αυτή ήταν η εξάρτυσή τους, και αρχηγό είχαν τον Αριόμαρδο, αδελφό του Αρτυφίου. Οι Σαράγγες ξεχώριζαν με τα βαμμένα ενδύματά τους, φορούσαν υποδήματα που έφταναν έως το γόνατο και είχαν μηδικά τόξα και δόρατα. Αρχηγός των Σαραγγών ήταν ο Φερενδάτης, γιος του Μεγαβάζου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.67.2",
+      "label": "Ενότητα 7.67.2",
+      "grc_characters": 126,
+      "source_grc_sha256": "345b1db5698c631dc5d66c84d57fe857690a33017a60e316cc198710db630046",
+      "modern_greek": "Οι Πάκτυες φορούσαν δερμάτινες κάπες και είχαν ντόπια τόξα και εγχειρίδια. Αρχηγό οι Πάκτυες είχαν τον Αρταΰκτη, γιο του Ιθαμίτρη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.68.1",
+      "label": "Ενότητα 7.68.1",
+      "grc_characters": 174,
+      "source_grc_sha256": "7f23473617c907263c4aef7046aa6374d150ab1955581a4ecb69cbbb5f5208af",
+      "modern_greek": "Οι Ούτιοι, οι Μύκοι και οι Παρικάνιοι ήταν εξαρτυμένοι όπως οι Πάκτυες. Αρχηγοί τους ήταν οι ακόλουθοι: των Ουτίων και των Μύκων ο Αρσαμένης, γιος του Δαρείου, και των Παρικανίων ο Σιρομίτρης, γιος του Οιοβάζου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.69.1",
+      "label": "Ενότητα 7.69.1",
+      "grc_characters": 508,
+      "source_grc_sha256": "58fd9645ca370525b8db72c3632029e0d4d83894671846fcc4e00598a763d79b",
+      "modern_greek": "Οι Άραβες φορούσαν μακριούς μανδύες ζωσμένους στη μέση και είχαν μακριά τόξα με αντίστροφη καμπύλη, στην δεξιά τους πλευρά. Οι Αιθίοπες φορούσαν δέρματα λεοπάρδαλης και λιονταριού και είχαν μακριά τόξα, κατασκευασμένα από τον μίσχο των φύλλων του φοίνικα, μήκους όχι μικρότερου από τέσσερις πήχεις, και μικρά καλαμένια βέλη. Αντί για σίδερο, αυτά είχαν στην άκρη ακονισμένη πέτρα, από εκείνη που χρησιμοποιούν και για να χαράζουν σφραγίδες. Είχαν επίσης δόρατα με ακονισμένο κέρατο γαζέλας αντί για μεταλλική αιχμή, καθώς και ρόπαλα με εξογκώματα. Όταν πήγαιναν στη μάχη, άλειφαν το μισό σώμα τους με γύψο και το άλλο μισό με κόκκινη ώχρα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.69.2",
+      "label": "Ενότητα 7.69.2",
+      "grc_characters": 185,
+      "source_grc_sha256": "37988cf059b741d7f85a99a8fde520d397b5dd886ffd1f3efb107fba18402d10",
+      "modern_greek": "Αρχηγός των Αράβων και των Αιθιόπων που κατοικούσαν νοτίως της Αιγύπτου ήταν ο Αρσάμης, γιος του Δαρείου και της Αρτυστώνης, της κόρης του Κύρου. Αυτήν ο Δαρείος την αγαπούσε περισσότερο από όλες τις γυναίκες του και είχε κατασκευάσει ομοίωμά της από σφυρήλατο χρυσό.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.70.1",
+      "label": "Ενότητα 7.70.1",
+      "grc_characters": 334,
+      "source_grc_sha256": "3216db9488ca3dc8aa0c4f676bb422a8b28575e7bc80299016ad95601c975005",
+      "modern_greek": "Αρχηγός λοιπόν των Αιθιόπων που κατοικούσαν νοτίως της Αιγύπτου και των Αράβων ήταν ο Αρσάμης. Οι Αιθίοπες από την ανατολή του ήλιου —γιατί δύο ομάδες Αιθιόπων συμμετείχαν στην εκστρατεία— είχαν παραταχθεί μαζί με τους Ινδούς. Δεν διέφεραν καθόλου στην όψη από τους άλλους, παρά μόνο στη γλώσσα και στα μαλλιά: οι ανατολικοί Αιθίοπες έχουν ίσια μαλλιά, ενώ εκείνοι της Λιβύης έχουν τα πιο σγουρά μαλλιά από όλους τους ανθρώπους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.70.2",
+      "label": "Ενότητα 7.70.2",
+      "grc_characters": 289,
+      "source_grc_sha256": "6eea44a23e46dd73a0e0134057819434a2df959578b824e7b2c53deb8fdacc3a",
+      "modern_greek": "Αυτοί οι Αιθίοπες από την Ασία ήταν εξοπλισμένοι στα περισσότερα όπως οι Ινδοί. Στο κεφάλι όμως φορούσαν δέρματα από το μέτωπο αλόγων, γδαρμένα μαζί με τα αυτιά και τη χαίτη. Η χαίτη χρησίμευε αντί για λοφίο και τα αυτιά των αλόγων στέκονταν όρθια. Αντί για ασπίδες χρησιμοποιούσαν ως προστατευτικά δέρματα γερανών.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.71.1",
+      "label": "Ενότητα 7.71.1",
+      "grc_characters": 125,
+      "source_grc_sha256": "e01e4a399adc80aab1cdea70cead73bb9929eef37f26733ce16c79b12be4dbc6",
+      "modern_greek": "Οι Λίβυες προχωρούσαν με δερμάτινη εξάρτυση και χρησιμοποιούσαν ακόντια με άκρες σκληρυμένες στη φωτιά. Αρχηγό είχαν τον Μασσάγη, γιο του Οαρίζου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.72.1",
+      "label": "Ενότητα 7.72.1",
+      "grc_characters": 359,
+      "source_grc_sha256": "675c6313697adc7dd0201a5e2776ed656ed70667926de3aa212da0ffac40593b",
+      "modern_greek": "Οι Παφλαγόνες εκστράτευαν φορώντας στο κεφάλι πλεκτά κράνη και κρατώντας μικρές ασπίδες, όχι μεγάλα δόρατα, καθώς και ακόντια και εγχειρίδια. Στα πόδια φορούσαν ντόπια υποδήματα που έφταναν έως τη μέση της κνήμης. Οι Λίγυες, οι Ματιηνοί, οι Μαριανδυνοί και οι Σύριοι εκστράτευαν με την ίδια εξάρτυση όπως οι Παφλαγόνες. Αυτούς τους Συρίους οι Πέρσες τους ονομάζουν Καππαδόκες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.72.2",
+      "label": "Ενότητα 7.72.2",
+      "grc_characters": 130,
+      "source_grc_sha256": "06e63bbc4ab90a96436a04cff3713b427b0e5ab494b323e85a032b58450325cb",
+      "modern_greek": "Αρχηγός των Παφλαγόνων και των Ματιηνών ήταν ο Δώτος, γιος του Μεγασίδρου, ενώ των Μαριανδυνών, των Λιγύων και των Συρίων ο Γοβρύης, γιος του Δαρείου και της Αρτυστώνης.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.73.1",
+      "label": "Ενότητα 7.73.1",
+      "grc_characters": 371,
+      "source_grc_sha256": "107ae463b114bf6c7c3d54346feabc986dc467f81aa2463313a076b36b617b65",
+      "modern_greek": "Οι Φρύγες είχαν εξάρτυση πολύ κοντινή στην παφλαγονική, με μικρές διαφορές. Οι Φρύγες, όπως λένε οι Μακεδόνες, ονομάζονταν Βρίγες όσο ζούσαν στην Ευρώπη μαζί με τους Μακεδόνες· όταν όμως πέρασαν στην Ασία, μαζί με τη χώρα τους άλλαξαν και το όνομά τους σε Φρύγες. Οι Αρμένιοι ήταν εξοπλισμένοι όπως οι Φρύγες, επειδή ήταν άποικοι των Φρυγών. Αρχηγός και των δύο λαών ήταν ο Αρτόχμης, που είχε σύζυγο μια κόρη του Δαρείου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.74.1",
+      "label": "Ενότητα 7.74.1",
+      "grc_characters": 260,
+      "source_grc_sha256": "7e9907e56fcc63392995d8a72834920713a5fde00607f14e91e7594a29394d84",
+      "modern_greek": "Οι Λυδοί είχαν όπλα πολύ παρόμοια με τα ελληνικά. Παλαιότερα οι Λυδοί ονομάζονταν Μήονες, αλλά πήραν το νέο τους όνομα από τον Λυδό, τον γιο του Άτυ, αλλάζοντας την ονομασία τους. Οι Μυσοί φορούσαν στο κεφάλι ντόπια κράνη, είχαν μικρές ασπίδες και χρησιμοποιούσαν ακόντια με άκρες σκληρυμένες στη φωτιά.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.74.2",
+      "label": "Ενότητα 7.74.2",
+      "grc_characters": 153,
+      "source_grc_sha256": "b352791986d6f871805d8c067b7323ac464b0e4e85acda19a7b739fe98f092f9",
+      "modern_greek": "Αυτοί είναι άποικοι των Λυδών και από το όρος Όλυμπος ονομάζονται Ολυμπιηνοί. Αρχηγός των Λυδών και των Μυσών ήταν ο Αρταφέρνης, γιος του Αρταφέρνη, ο οποίος είχε εισβάλει στον Μαραθώνα μαζί με τον Δάτη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.75.1",
+      "label": "Ενότητα 7.75.1",
+      "grc_characters": 232,
+      "source_grc_sha256": "4c942eda02fa4d7eeea7a15432313c9ee5f372e963b0cdadbe94560a7387a896",
+      "modern_greek": "Οι Θράκες εκστράτευαν φορώντας στο κεφάλι καλύμματα από δέρμα αλεπούς, στο σώμα χιτώνες και από πάνω πολύχρωμους μανδύες. Στα πόδια και στις κνήμες φορούσαν υποδήματα από δέρμα νεαρών ελαφιών. Είχαν επίσης ακόντια, πέλτες και μικρά εγχειρίδια.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.75.2",
+      "label": "Ενότητα 7.75.2",
+      "grc_characters": 242,
+      "source_grc_sha256": "9a4f3da59886be41da4b14bf8e40a8e6e21de9ef29cde26d748aed4ed039616f",
+      "modern_greek": "Αυτοί, όταν πέρασαν στην Ασία, ονομάστηκαν Βιθυνοί. Παλαιότερα ονομάζονταν, όπως λένε οι ίδιοι, Στρυμόνιοι, επειδή κατοικούσαν κοντά στον Στρυμόνα. Ισχυρίζονται ότι εκδιώχθηκαν από τις πατρογονικές τους κατοικίες από τους Τεύκρους και τους Μυσούς. Αρχηγός των Θρακών της Ασίας ήταν ο Βασσάκης, γιος του Αρταβάνου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "de4af8adb9579e29a616ff36fb8c630c3fa1f30d",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309I-polymnia-sections-064-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
