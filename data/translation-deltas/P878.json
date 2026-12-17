@@ -1,0 +1,299 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 878,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "CANONICAL_SOURCE_PROOF; EXACT_OR_WHITESPACE_ONLY_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "6f5ff4303fbf4ef4cfde28ac834dcb6a836c1c39",
+    "job": 154230965014,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+        "count": 22
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "6.16.1",
+      "label": "Ενότητα 6.16.1",
+      "grc_characters": 257,
+      "source_grc_sha256": "6ce80a1be5894547675082dcba4739d55ebe6fe24bccfdac0341971534fafa27",
+      "modern_greek": "Οι Χιώτες λοιπόν διέφυγαν στην πατρίδα τους με τα πλοία που τους είχαν απομείνει. Όσοι όμως από τους Χιώτες είχαν πλοία που δεν μπορούσαν πια να πλεύσουν εξαιτίας των ζημιών, καθώς τους καταδίωκαν, κατέφυγαν προς τη Μυκάλη. Προσάραξαν λοιπόν τα πλοία ακριβώς εκεί και τα εγκατέλειψαν, ενώ οι ίδιοι πορεύονταν πεζοί μέσα από τη στεριά.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.16.2",
+      "label": "Ενότητα 6.16.2",
+      "grc_characters": 348,
+      "source_grc_sha256": "fc3126b820db54d92a61a1cbae72f59591515bf10148fc9749de4f300f890c91",
+      "modern_greek": "Καθώς οι Χιώτες προχωρούσαν και μπήκαν στην περιοχή της Εφέσου, όπου έφτασαν νύχτα, ενώ οι γυναίκες εκεί γιόρταζαν τα Θεσμοφόρια, οι Εφέσιοι, που δεν είχαν πληροφορηθεί προηγουμένως τι είχε συμβεί στους Χιώτες, είδαν ένα στράτευμα να εισβάλλει στη χώρα τους και πίστεψαν απόλυτα ότι ήταν ληστές που κατευθύνονταν εναντίον των γυναικών. Έσπευσαν λοιπόν όλοι μαζί να τις υπερασπιστούν και σκότωσαν τους Χιώτες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.17.1",
+      "label": "Ενότητα 6.17.1",
+      "grc_characters": 424,
+      "source_grc_sha256": "7cef173915b716f59d8fc12a436cf6f3a06f8f9f07664eeeac5528085e98be5e",
+      "modern_greek": "Αυτοί λοιπόν είχαν τέτοια τύχη. Ο Διονύσιος ο Φωκαέας, μόλις έμαθε ότι η υπόθεση των Ιώνων είχε καταστραφεί, αφού κυρίευσε τρία εχθρικά πλοία, δεν απέπλευσε πια για τη Φώκαια, επειδή γνώριζε καλά ότι θα υποδουλωνόταν μαζί με την υπόλοιπη Ιωνία. Αντίθετα, κατευθύνθηκε αμέσως στη Φοινίκη, όπως ήταν· εκεί βύθισε εμπορικά πλοία και πήρε πολλά χρήματα, και ύστερα έπλευσε στη Σικελία. Έχοντας εκεί τη βάση του, έγινε πειρατής, όχι εναντίον κανενός Έλληνα, αλλά εναντίον των Καρχηδονίων και των Τυρρηνών.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.18.1",
+      "label": "Ενότητα 6.18.1",
+      "grc_characters": 314,
+      "source_grc_sha256": "187369563357e941244ea469559d6076735292a6b930cf4165663e1a6d3442ef",
+      "modern_greek": "Οι Πέρσες, αφού νίκησαν τους Ίωνες στη ναυμαχία, πολιορκούσαν τη Μίλητο από τη στεριά και τη θάλασσα, υπονόμευαν τα τείχη και χρησιμοποιούσαν κάθε λογής πολιορκητικές μηχανές. Την κυρίευσαν ολοκληρωτικά τον έκτο χρόνο από την αποστασία του Αρισταγόρα και υποδούλωσαν τους κατοίκους της πόλης, έτσι ώστε η συμφορά να συμπέσει με τον χρησμό που είχε δοθεί σχετικά με τη Μίλητο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.19.1",
+      "label": "Ενότητα 6.19.1",
+      "grc_characters": 216,
+      "source_grc_sha256": "9066197627362363a8bc429fa181d6ede766f7c652443b0863507e21076fe8d1",
+      "modern_greek": "Όταν δηλαδή οι Αργείοι ζητούσαν χρησμό στους Δελφούς για τη σωτηρία της πόλης τους, τους δόθηκε ένας κοινός χρησμός: το ένα μέρος του αφορούσε τους ίδιους τους Αργείους, ενώ ως προσθήκη δόθηκε χρησμός για τους Μιλησίους. Όσο λοιπόν για το μέρος που αφορά τους Αργείους,",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.19.2",
+      "label": "Ενότητα 6.19.2",
+      "grc_characters": 284,
+      "source_grc_sha256": "88cc708d2371d9a7377d02179054cc4239c1c63cd78e5fda29ebc8eb1715c190",
+      "modern_greek": "θα το μνημονεύσω όταν φτάσω σε αυτό το σημείο της αφήγησής μου. Όσα όμως χρησμοδότησε για τους Μιλησίους, μολονότι εκείνοι ήταν απόντες, έχουν ως εξής:\nΚαι τότε, Μίλητε, επινοήτρια κακών έργων,\nθα γίνεις δείπνο και λαμπρά δώρα για πολλούς,\nκαι οι γυναίκες σου θα πλένουν τα πόδια πολλών μακρυμάλληδων,\nκαι για τον ναό μας στα Δίδυμα θα φροντίζουν άλλοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_markup": [
+        "ORACLE_VERSE_LINE_BREAKS_PRESERVED_IN_TRANSLATION"
+      ]
+    },
+    {
+      "ref": "6.19.3",
+      "label": "Ενότητα 6.19.3",
+      "grc_characters": 321,
+      "source_grc_sha256": "89ec1dad8ffdcb73215d41991f228b6b1ed1e8a65530bbac4627ffb71723b23a",
+      "modern_greek": "Τότε λοιπόν συνέβαιναν αυτά στους Μιλησίους, όταν οι περισσότεροι άνδρες σκοτώνονταν από τους Πέρσες, που είχαν μακριά μαλλιά, ενώ οι γυναίκες και τα παιδιά λογαριάζονταν πια ως δούλοι. Το ιερό στα Δίδυμα, τόσο ο ναός όσο και το μαντείο, αφού λεηλατήθηκαν, παραδίδονταν στη φωτιά. Τα πλούτη που υπήρχαν σε αυτό το ιερό τα έχω μνημονεύσει πολλές φορές σε άλλα σημεία της αφήγησής μου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.20.1",
+      "label": "Ενότητα 6.20.1",
+      "grc_characters": 342,
+      "source_grc_sha256": "ebae2501b213a1612da4301ad7b45e79923969b85ae917ac31c86ab29982fee3",
+      "modern_greek": "Από εκεί όσοι Μιλήσιοι πιάστηκαν ζωντανοί οδηγούνταν στα Σούσα. Ο βασιλιάς Δαρείος δεν τους προξένησε κανένα άλλο κακό, αλλά τους εγκατέστησε κοντά στη λεγόμενη Ερυθρά θάλασσα, στην πόλη Άμπη, δίπλα στην οποία περνά ο ποταμός Τίγρης και εκβάλλει στη θάλασσα. Από τη χώρα των Μιλησίων οι ίδιοι οι Πέρσες κράτησαν την περιοχή γύρω από την πόλη και την πεδιάδα, ενώ τα εδάφη πέρα από τα υψώματα τα παραχώρησαν στους Κάρες της Πηδάσου για να τα κατέχουν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.21.1",
+      "label": "Ενότητα 6.21.1",
+      "grc_characters": 312,
+      "source_grc_sha256": "e7a934c675c745a24e9d1e8b394db33f2c7756f040bfccd978ad1a8246bfb930",
+      "modern_greek": "Όταν οι Μιλήσιοι έπαθαν αυτά από τους Πέρσες, δεν τους ανταπέδωσαν την ίδια συμπαράσταση οι Συβαρίτες, οι οποίοι, έχοντας στερηθεί την πόλη τους, κατοικούσαν στον Λάο και στον Σκίδρο. Όταν δηλαδή η Σύβαρη κυριεύτηκε από τους Κροτωνιάτες, όλοι οι Μιλήσιοι που είχαν φτάσει στην ηλικία της ήβης κούρεψαν τα κεφάλια τους και βυθίστηκαν σε μεγάλο πένθος. Γιατί από όσες πόλεις γνωρίζουμε αυτές οι δύο συνδέονταν μεταξύ τους περισσότερο από κάθε άλλη με δεσμούς φιλοξενίας.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.21.2",
+      "label": "Ενότητα 6.21.2",
+      "grc_characters": 315,
+      "source_grc_sha256": "90f03df4e3d9bb16a3bf030fb248e56aca5c1927bde0dab2a985cdf74856cde1",
+      "modern_greek": "Καθόλου παρόμοια δεν φέρθηκαν οι Αθηναίοι. Οι Αθηναίοι δηλαδή έδειξαν με πολλούς άλλους τρόπους πόσο βαριά τους λύπησε η άλωση της Μιλήτου. Και όταν ο Φρύνιχος συνέθεσε και παρουσίασε το δράμα «Μιλήτου άλωσις», το θέατρο ξέσπασε σε δάκρυα· του επέβαλαν πρόστιμο χιλίων δραχμών, επειδή τους θύμισε δικές τους συμφορές, και διέταξαν να μην παρουσιάσει κανείς πια αυτό το δράμα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.22.1",
+      "label": "Ενότητα 6.22.1",
+      "grc_characters": 310,
+      "source_grc_sha256": "abdbde4933b6f9cf484df1ef4bffc271592b4357a2b18b97ea2d163f5cea9ab8",
+      "modern_greek": "Η Μίλητος λοιπόν είχε ερημωθεί από τους Μιλησίους. Στους Σαμίους όμως που διέθεταν κάποια περιουσία δεν άρεσε καθόλου αυτό που είχαν κάνει οι στρατηγοί τους σχετικά με τους Μήδους. Αμέσως μετά τη ναυμαχία, αφού συσκέφθηκαν, αποφάσισαν, προτού φτάσει στη χώρα τους ο τύραννος Αιάκης, να αποπλεύσουν για να ιδρύσουν αποικία και να μη μείνουν εκεί υποδουλωμένοι στους Μήδους και στον Αιάκη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.22.2",
+      "label": "Ενότητα 6.22.2",
+      "grc_characters": 388,
+      "source_grc_sha256": "deabd2ab167d7461f01e2a0d958614055d25cc6d6eb8c118f943fdd8d057d463",
+      "modern_greek": "Γιατί οι Ζαγκλαίοι της Σικελίας, στέλνοντας την ίδια εκείνη εποχή αγγελιαφόρους στην Ιωνία, προσκαλούσαν τους Ίωνες στην Καλή Ακτή, θέλοντας να ιδρύσουν εκεί ιωνική πόλη. Η λεγόμενη Καλή Ακτή ανήκει στους Σικελούς και βρίσκεται στην πλευρά της Σικελίας που αντικρίζει την Τυρρηνία. Όταν λοιπόν εκείνοι απηύθυναν την πρόσκληση, μόνο οι Σάμιοι από όλους τους Ίωνες ξεκίνησαν, και μαζί τους όσοι Μιλήσιοι είχαν διαφύγει. Στο μεταξύ συνέβη το εξής.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.1",
+      "label": "Ενότητα 6.23.1",
+      "grc_characters": 192,
+      "source_grc_sha256": "c6007bcf98ddd5a6d00b6d899f8ace5881b03d37cc7951e5d9eeeea64a8558b4",
+      "modern_greek": "Οι Σάμιοι δηλαδή, ταξιδεύοντας προς τη Σικελία, έφτασαν στους Επιζεφύριους Λοκρούς, ενώ οι ίδιοι οι Ζαγκλαίοι και ο βασιλιάς τους, που ονομαζόταν Σκύθης, πολιορκούσαν μια πόλη των Σικελών, θέλοντας να την κυριεύσουν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.2",
+      "label": "Ενότητα 6.23.2",
+      "grc_characters": 215,
+      "source_grc_sha256": "b49e7f3cb387476c66765a58265479d22309ba489c5de067458f5a2881885475",
+      "modern_greek": "Όταν το πληροφορήθηκε ο Αναξίλαος, ο τύραννος του Ρηγίου, που τότε βρισκόταν σε έχθρα με τους Ζαγκλαίους, συναντήθηκε με τους Σαμίους και τους έπεισε ότι έπρεπε να αφήσουν κατά μέρος την Καλή Ακτή, προς την οποία έπλεαν, και να καταλάβουν τη Ζάγκλη, που ήταν έρημη από άνδρες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.3",
+      "label": "Ενότητα 6.23.3",
+      "grc_characters": 201,
+      "source_grc_sha256": "17e158220f305187aed193fa6e6adb7e6faabe9638f6570af5d114d8f400858d",
+      "modern_greek": "Οι Σάμιοι πείστηκαν και κατέλαβαν τη Ζάγκλη. Τότε οι Ζαγκλαίοι, μόλις πληροφορήθηκαν ότι η πόλη τους είχε καταληφθεί, έσπευσαν να τη βοηθήσουν και κάλεσαν σε βοήθεια τον Ιπποκράτη, τον τύραννο της Γέλας, γιατί αυτός ήταν σύμμαχός τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.4",
+      "label": "Ενότητα 6.23.4",
+      "grc_characters": 303,
+      "source_grc_sha256": "0e190eee76edf28c24801a558355af6b29b430f9300610ba95484ab49c110e99",
+      "modern_greek": "Όταν έφτασε και ο Ιπποκράτης με τον στρατό του για να τους βοηθήσει, έδεσε τον Σκύθη, τον μονάρχη των Ζαγκλαίων, επειδή είχε χάσει την πόλη, και τον αδελφό του Πυθογένη, και τους έστειλε στην πόλη Ίνυκα. Τους υπόλοιπους Ζαγκλαίους, αφού συνεννοήθηκε με τους Σαμίους και έδωσε και έλαβε όρκους, τους πρόδωσε.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.5",
+      "label": "Ενότητα 6.23.5",
+      "grc_characters": 164,
+      "source_grc_sha256": "b63a4bab567989b1a4619c1f610e775ea07251536c42f4689f3d35ab9dc370d7",
+      "modern_greek": "Ως αμοιβή τού είχαν υποσχεθεί οι Σάμιοι τα εξής: να πάρει τα μισά από όλα τα κινητά αγαθά και τους δούλους που βρίσκονταν στην πόλη, ενώ όλα όσα βρίσκονταν στην ύπαιθρο να περιέλθουν στον Ιπποκράτη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.23.6",
+      "label": "Ενότητα 6.23.6",
+      "grc_characters": 179,
+      "source_grc_sha256": "074b2c660f24c915deb59b406f262a0e38c3d8141e97efa6113488c9b33ceff0",
+      "modern_greek": "Τους περισσότερους λοιπόν από τους Ζαγκλαίους τους έδεσε και τους κράτησε ο ίδιος ως δούλους, ενώ τους τριακόσιους επιφανέστερους από αυτούς τους παρέδωσε στους Σαμίους για να τους σφάξουν. Οι Σάμιοι όμως δεν το έκαναν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.24.1",
+      "label": "Ενότητα 6.24.1",
+      "grc_characters": 235,
+      "source_grc_sha256": "8f516458d93cc991e4ac34511304b0648ef47ec172d1a8d994dca742b3b87983",
+      "modern_greek": "Ο Σκύθης, ο μονάρχης των Ζαγκλαίων, δραπέτευσε από την Ίνυκα στην Ιμέρα, και από εκεί έφτασε στην Ασία και ανέβηκε στον βασιλιά Δαρείο. Ο Δαρείος τον θεώρησε τον δικαιότερο από όλους τους άνδρες που είχαν έρθει σε αυτόν από την Ελλάδα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.24.2",
+      "label": "Ενότητα 6.24.2",
+      "grc_characters": 223,
+      "source_grc_sha256": "1045af360ef020a7ba00c34485bbad940c0f2fff2a6d69507fe6c743b690752c",
+      "modern_greek": "Γιατί, αφού ζήτησε και πήρε την άδεια του βασιλιά, έφτασε στη Σικελία και από τη Σικελία επέστρεψε πάλι κοντά στον βασιλιά, ώσπου πέθανε σε βαθιά γεράματα, πολύ ευτυχισμένος, ανάμεσα στους Πέρσες. Οι Σάμιοι, αφού απαλλάχθηκαν από τους Μήδους, είχαν αποκτήσει χωρίς κόπο μια πανέμορφη πόλη, τη Ζάγκλη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.25.1",
+      "label": "Ενότητα 6.25.1",
+      "grc_characters": 178,
+      "source_grc_sha256": "c8fbf4f968686ee29d2bab4f61a3d28b8c97d80d0c9e20474a6c82066c4e3470",
+      "modern_greek": "Μετά τη ναυμαχία που έγινε για την υπεράσπιση της Μιλήτου, οι Φοίνικες, με εντολή των Περσών, επανέφεραν στη Σάμο τον Αιάκη, τον γιο του Συλοσώντα, επειδή τους είχε προσφέρει πολύτιμες υπηρεσίες και είχε κατορθώσει μεγάλα πράγματα γι’ αυτούς.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "6.25.2",
+      "label": "Ενότητα 6.25.2",
+      "grc_characters": 244,
+      "source_grc_sha256": "b44e2f5a4deae5dbb78735ee43673e683f726463a6b6c6750172a27eadfadc48",
+      "modern_greek": "Και μόνο στους Σαμίους από όσους είχαν αποστατήσει από τον Δαρείο δεν πυρπολήθηκαν ούτε η πόλη ούτε τα ιερά, επειδή τα πλοία τους είχαν εγκαταλείψει τη ναυμαχία. Μόλις κυριεύτηκε η Μίλητος, οι Πέρσες κατέλαβαν αμέσως την Καρία· άλλες πόλεις υποτάχθηκαν με τη θέλησή τους και άλλες τις προσάρτησαν διά της βίας.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "2c8865eab7e88d849bc2de2c7066562a7bf28afb",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308B-erato-sections-016-025-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
