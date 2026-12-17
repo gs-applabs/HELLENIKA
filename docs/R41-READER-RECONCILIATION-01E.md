@@ -1,0 +1,5 @@
+# R4.1 01E — HELLENIKA reader coverage reconciliation, partial
+
+Main 7cd1b105ed2671f1520bf71b9f78406e67b26f5a, preview 97682064d3f3f4232a02f6f6a0691c386e169ace. Main exposes selected-work installed coverage in the library; preview already has local library gauges and work details dialog, and the same SelectedInstalledProgress view-model property with change notifications. Restore the library-side expander on preview with bounded height, keeping the existing gauge template and offline data model. No second progress algorithm. No translation or corpus changes, no artwork or binaries produced.
+
+Comparison lists 59 preview-changed paths, but recursive tree response truncated on at least one tree. Do not treat this as complete branch inventory. Translation overlay, import and data paths overlap the delegated translation lane and must not be overwritten. Main stays unchanged; full reader application reconciliation requires targeted complete subtree comparison and source contracts. No tests or release initiated.

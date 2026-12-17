@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - integration/r41-reader-main-reconciled
   pull_request:
     branches: [main]
   workflow_dispatch:
