@@ -1,0 +1,272 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 899,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "2e1e0a016262806fa32bad3158355aa28bdd9aaa",
+    "job": 154329137308,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+        "count": 20
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "7.111.1",
+      "label": "Ενότητα 7.111.1",
+      "grc_characters": 228,
+      "source_grc_sha256": "969f030fe5089c3a0303540b00ccfdeea163b35b430e80466d9620dbc766233e",
+      "modern_greek": "Οι Σάτρες, όσο γνωρίζουμε, δεν έγιναν ποτέ υπήκοοι κανενός ανθρώπου, αλλά μόνοι από τους Θράκες εξακολουθούν να είναι πάντοτε ελεύθεροι έως την εποχή μου. Κατοικούν σε ψηλά βουνά, σκεπασμένα με κάθε λογής δάση και με χιόνι, και είναι εξαιρετικά ικανοί στον πόλεμο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.111.2",
+      "label": "Ενότητα 7.111.2",
+      "grc_characters": 227,
+      "source_grc_sha256": "55fd3559ab45f572c881c02ca99d2645d5c6b8796011ac843f492c2451425eaf",
+      "modern_greek": "Αυτοί κατέχουν το μαντείο του Διονύσου. Το μαντείο αυτό βρίσκεται στα ψηλότερα βουνά· οι Βησσοί, που ανήκουν στους Σάτρες, είναι οι προφήτες του ιερού, ενώ τους χρησμούς δίνει μια προμάντισσα, όπως στους Δελφούς, και τίποτε δεν είναι πιο περίπλοκο εκεί.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.112.1",
+      "label": "Ενότητα 7.112.1",
+      "grc_characters": 349,
+      "source_grc_sha256": "1705d9519abf236d1d6e43ced5fb3e585c883d941197555e74d02745a014001f",
+      "modern_greek": "Αφού ο Ξέρξης προσπέρασε την περιοχή που αναφέρθηκε, πέρασε κατόπιν από τα οχυρά των Πιέρων, από τα οποία το ένα ονομάζεται Φάγρης και το άλλο Πέργαμος. Εκεί ακολουθούσε τον δρόμο δίπλα στα ίδια τα οχυρά, αφήνοντας στα δεξιά του το όρος Παγγαίο, μεγάλο και ψηλό, στο οποίο υπάρχουν μεταλλεία χρυσού και αργύρου, που εκμεταλλεύονται οι Πίερες, οι Οδόμαντες και προπάντων οι Σάτρες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.113.1",
+      "label": "Ενότητα 7.113.1",
+      "grc_characters": 234,
+      "source_grc_sha256": "18be1b1f1d9c51f9219ba7fafebcd63c6f1b63143cd1e5d43f556497d65ea526",
+      "modern_greek": "Περνώντας δίπλα από τους Παίονες, τους Δόβηρες και τους Παίοπλες, που κατοικούν βόρεια του Παγγαίου, πορευόταν προς τη δύση, ώσπου έφτασε στον ποταμό Στρυμόνα και στην πόλη Ηιόνα, την οποία διοικούσε ο Βόγης, που ήταν ακόμη ζωντανός και για τον οποίο μίλησα λίγο πριν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.113.2",
+      "label": "Ενότητα 7.113.2",
+      "grc_characters": 243,
+      "source_grc_sha256": "e21b4c81b572df8d0f3c4b07e560583788be4e899d94824f18f9d258e1c3ae67",
+      "modern_greek": "Η περιοχή αυτή γύρω από το Παγγαίο όρος ονομάζεται Φυλλίδα. Προς τη δύση εκτείνεται έως τον ποταμό Αγγίτη, που χύνεται στον Στρυμόνα, και προς τον νότο φτάνει στον ίδιο τον Στρυμόνα. Σε αυτόν οι Μάγοι έκαναν θυσίες για να εξασφαλίσουν ευνοϊκούς οιωνούς, σφάζοντας λευκά άλογα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.114.1",
+      "label": "Ενότητα 7.114.1",
+      "grc_characters": 297,
+      "source_grc_sha256": "99e6e1446e78c178a1d4a0fa7a4a8423bfedeeab6fd5d040f8ce72705d7d8628",
+      "modern_greek": "Αφού τέλεσαν αυτές τις μαγικές τελετές για τον ποταμό και πολλές άλλες επιπλέον στις Εννέα Οδούς των Ηδωνών, συνέχισαν την πορεία τους πάνω στις γέφυρες, καθώς βρήκαν τον Στρυμόνα γεφυρωμένο. Όταν πληροφορήθηκαν ότι ο τόπος αυτός ονομαζόταν Εννέα Οδοί, έθαψαν εκεί ζωντανά ισάριθμα αγόρια και κορίτσια των ντόπιων κατοίκων.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.114.2",
+      "label": "Ενότητα 7.114.2",
+      "grc_characters": 213,
+      "source_grc_sha256": "492ea55be1390c5240c88c16858700221bea9b50cb9956b2a29c7157dd1a1246",
+      "modern_greek": "Το να θάβουν ανθρώπους ζωντανούς είναι περσικό έθιμο. Γιατί πληροφορούμαι ότι και η Άμηστρη, η σύζυγος του Ξέρξη, όταν γέρασε, έθαψε ζωντανούς δεκατέσσερις γιους επιφανών Περσών, για να ανταποδώσει για χάρη της στον θεό που λέγεται ότι βρίσκεται κάτω από τη γη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.115.1",
+      "label": "Ενότητα 7.115.1",
+      "grc_characters": 182,
+      "source_grc_sha256": "aa41c295fc2197839bebac9544812024b702b6d06a01426a4507cd926cb556c4",
+      "modern_greek": "Καθώς ο στρατός προχωρούσε από τον Στρυμόνα, προσπέρασε την ελληνική πόλη Άργιλο, που βρίσκεται στην ακτή προς τη δύση του ήλιου. Η περιοχή αυτή και εκείνη που βρίσκεται ψηλότερα από αυτήν ονομάζονται Βισαλτία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.115.2",
+      "label": "Ενότητα 7.115.2",
+      "grc_characters": 374,
+      "source_grc_sha256": "0d2bd9c7b75eb2a02bea95ccc7e87fb116edd1cd6e763909f6d0a8309014ba26",
+      "modern_greek": "Από εκεί, έχοντας στα αριστερά του τον κόλπο κοντά στο Ποσείδιο, περνούσε μέσα από την πεδιάδα που ονομάζεται Συλέως, προσπέρασε την ελληνική πόλη Στάγειρα και έφτασε στην Άκανθο. Έπαιρνε μαζί του καθέναν από αυτούς τους λαούς και όσους κατοικούσαν γύρω από το Παγγαίο, όπως και όσους απαρίθμησα προηγουμένως: εκείνους που κατοικούσαν κοντά στη θάλασσα τους είχε να εκστρατεύουν με πλοία, ενώ εκείνους που κατοικούσαν στην ενδοχώρα να ακολουθούν πεζοί.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.115.3",
+      "label": "Ενότητα 7.115.3",
+      "grc_characters": 133,
+      "source_grc_sha256": "d9c690b3a2dc666f1b931a0d88f1385839f7fb21da1460ca8315975c4e8cfd60",
+      "modern_greek": "Αυτόν τον δρόμο, από τον οποίο ο βασιλιάς Ξέρξης οδήγησε τον στρατό του, οι Θράκες ούτε τον ανασκάπτουν ούτε τον σπέρνουν, αλλά τον σέβονται ιδιαίτερα έως την εποχή μου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.116.1",
+      "label": "Ενότητα 7.116.1",
+      "grc_characters": 195,
+      "source_grc_sha256": "ea0c3988a066054a3794fc7a02d051e5f243b0e86bccd085b340225e11e1f6d4",
+      "modern_greek": "Όταν έφτασε στην Άκανθο, ο Ξέρξης ανακήρυξε τους Ακανθίους φίλους του με δεσμό φιλοξενίας, τους πρόσφερε ως δώρο μηδική ενδυμασία και τους επαίνεσε, βλέποντας ότι και οι ίδιοι έδειχναν προθυμία για τον πόλεμο και έχοντας πληροφορηθεί για το έργο της διώρυγας.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.117.1",
+      "label": "Ενότητα 7.117.1",
+      "grc_characters": 379,
+      "source_grc_sha256": "8e868f9cca19aed9046c81dcfa069d9444e62746d49848d92c9a5754f47ed1ac",
+      "modern_greek": "Ενώ ο Ξέρξης βρισκόταν στην Άκανθο, συνέβη να πεθάνει από ασθένεια ο Αρταχαίης, ο επόπτης της διώρυγας, που έχαιρε μεγάλης εκτίμησης από τον Ξέρξη και καταγόταν από τους Αχαιμενίδες. Ήταν ο ψηλότερος από τους Πέρσες —του έλειπαν μόλις τέσσερα δάχτυλα από τους πέντε βασιλικούς πήχεις— και είχε την πιο δυνατή φωνή από όλους τους ανθρώπους. Ο Ξέρξης θεώρησε τον θάνατό του μεγάλη συμφορά και του έκανε μεγαλοπρεπέστατη κηδεία και ταφή· ολόκληρος ο στρατός συμμετείχε στην κατασκευή του τύμβου του.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.117.2",
+      "label": "Ενότητα 7.117.2",
+      "grc_characters": 84,
+      "source_grc_sha256": "6811f2ff1ce2015f62e7923b7a6391f761f8e54c5392f6710dd83088cfe7922a",
+      "modern_greek": "Στον Αρταχαίη οι Ακάνθιοι, σύμφωνα με χρησμό, προσφέρουν θυσίες σαν σε ήρωα, επικαλούμενοι το όνομά του.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.118.1",
+      "label": "Ενότητα 7.118.1",
+      "grc_characters": 432,
+      "source_grc_sha256": "6681723f928bad432791e65dd3af641756215f12d71307441d4b8feda66bd065",
+      "modern_greek": "Ο βασιλιάς Ξέρξης λοιπόν θεωρούσε συμφορά τον θάνατο του Αρταχαίη. Οι Έλληνες όμως που υποδέχονταν τον στρατό και παρέθεταν δείπνο στον Ξέρξη έφταναν σε έσχατη δυστυχία, σε σημείο να ξεσπιτώνονται. Για παράδειγμα, όταν οι Θάσιοι, για λογαριασμό των πόλεών τους στην ηπειρωτική χώρα, υποδέχτηκαν τον στρατό του Ξέρξη και του παρέθεσαν δείπνο, ο Αντίπατρος, γιος του Οργέα, ένας από τους πιο επιφανείς πολίτες, που είχε επιλεγεί για την εργασία αυτή, παρουσίασε λογαριασμό τετρακοσίων ταλάντων αργύρου για το δείπνο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.119.1",
+      "label": "Ενότητα 7.119.1",
+      "grc_characters": 178,
+      "source_grc_sha256": "187451a00a03c58d948ee378c3774889a3976a51cc749b1675fab422ac805dc7",
+      "modern_greek": "Παρόμοιους λογαριασμούς παρουσίαζαν και στις άλλες πόλεις οι υπεύθυνοι. Γιατί το δείπνο οργανωνόταν με τον ακόλουθο τρόπο, αφού είχε προαναγγελθεί από πολύ καιρό και οι κάτοικοι έδιναν σε αυτό μεγάλη σημασία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.119.2",
+      "label": "Ενότητα 7.119.2",
+      "grc_characters": 421,
+      "source_grc_sha256": "d58b9dc7b5e75b05e50768c20426c02975146cff63234b70e576e6841f3b186f",
+      "modern_greek": "Μόλις πληροφορούνταν τα σχετικά από τους κήρυκες που περιέφεραν την αναγγελία, οι πολίτες μοίραζαν τα σιτηρά στις πόλεις και όλοι παρασκεύαζαν για πολλούς μήνες αλεύρι από σιτάρι και κριθάρι. Επίσης πάχαιναν ζώα, αγοράζοντας τα καλύτερα, και έτρεφαν πουλιά της στεριάς και των λιμνών σε οικήματα και περιφραγμένους λάκκους, για την υποδοχή του στρατού. Κατασκεύαζαν ακόμη χρυσά και ασημένια ποτήρια και κρατήρες, καθώς και όλα τα άλλα αντικείμενα που τοποθετούνται στο τραπέζι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.119.3",
+      "label": "Ενότητα 7.119.3",
+      "grc_characters": 252,
+      "source_grc_sha256": "90af15637705c763f1f0c2eb7b243e21b06ee5b0f5dde24aad896bf7564f8079",
+      "modern_greek": "Αυτά είχαν ετοιμαστεί για τον ίδιο τον βασιλιά και για όσους έτρωγαν μαζί του, ενώ για τον υπόλοιπο στρατό είχαν οριστεί μόνο τα απαραίτητα για τη διατροφή του. Κάθε φορά που έφτανε ο στρατός, υπήρχε έτοιμη μια στημένη σκηνή, στην οποία κατέλυε ο ίδιος ο Ξέρξης, ενώ ο υπόλοιπος στρατός έμενε στο ύπαιθρο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.119.4",
+      "label": "Ενότητα 7.119.4",
+      "grc_characters": 221,
+      "source_grc_sha256": "5a797fe20ad3314b290d6d3cd121cc80d1f3462b461d5237e0db6a0828ca885a",
+      "modern_greek": "Όταν ερχόταν η ώρα του δείπνου, εκείνοι που τους υποδέχονταν κοπίαζαν, ενώ οι φιλοξενούμενοι, αφού χόρταιναν και περνούσαν εκεί τη νύχτα, την επόμενη ημέρα ξήλωναν τη σκηνή, έπαιρναν όλα τα σκεύη και αναχωρούσαν, χωρίς να αφήνουν τίποτε πίσω, παίρνοντάς τα μαζί τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.120.1",
+      "label": "Ενότητα 7.120.1",
+      "grc_characters": 358,
+      "source_grc_sha256": "ef016bec1ae5d9d27a348d31f9bc2d1dd3af4168eada459728aedcc63cb1cc45",
+      "modern_greek": "Τότε ειπώθηκε ένας εύστοχος λόγος από τον Μεγακρέοντα, έναν Αβδηρίτη. Αυτός συμβούλευσε όλους τους Αβδηρίτες, άνδρες και γυναίκες, να πάνε στα ιερά τους και να καθίσουν ως ικέτες των θεών, παρακαλώντας τους και στο μέλλον να τους προφυλάσσουν από τα μισά δεινά που θα τους έρχονταν, και για όσα είχαν ήδη περάσει να τους χρωστούν μεγάλη ευγνωμοσύνη, επειδή ο βασιλιάς Ξέρξης δεν συνήθιζε να τρώει δύο φορές την ημέρα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.120.2",
+      "label": "Ενότητα 7.120.2",
+      "grc_characters": 166,
+      "source_grc_sha256": "06512afd871b1e6f2c5187b611653646e9f9fef2e3331ce19b98320df1cc0d35",
+      "modern_greek": "Γιατί, αν είχε αναγγελθεί στους Αβδηρίτες να παρασκευάζουν και πρωινό γεύμα παρόμοιο με το δείπνο, θα ήταν αναγκασμένοι είτε να μη μείνουν για να υποδεχτούν τον Ξέρξη όταν ερχόταν είτε, αν παρέμεναν, να υποφέρουν χειρότερα από όλους τους ανθρώπους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "b7c4bd5af3ef059c7fadd2d7613a31739f70084b",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309M-polymnia-sections-111-120-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
