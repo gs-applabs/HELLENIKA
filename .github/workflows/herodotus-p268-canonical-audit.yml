@@ -31,6 +31,17 @@ jobs:
         run: python3 tools/audit_herodotus_chapter_alignment.py
       - name: Report complete translations not yet in the runtime index
         run: python3 tools/promote_herodotus_candidates.py > herodotus-promotion-preview.json
+      - name: Print compact proof for unindexed section candidates
+        run: |
+          python3 - <<'PY'
+          import json
+          with open('P268-herodotus-canonical-audit.json', encoding='utf-8') as stream:
+              audit = json.load(stream)
+          for package in audit['section_candidate_audits']:
+              for record in package['records']:
+                  if record['status'] != 'ALREADY_INDEXED':
+                      print(json.dumps({**record, 'candidate_file': package['file']}, ensure_ascii=False))
+          PY
       - name: Retain mapping
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
