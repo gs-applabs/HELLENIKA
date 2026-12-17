@@ -1,0 +1,260 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 916,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "13847a969f4989f682c5ded05434161c2d2aa907",
+    "job": 154508226886,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+        "count": 19
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "8.41.1",
+      "label": "Ενότητα 8.41.1",
+      "grc_characters": 250,
+      "source_grc_sha256": "4ebef8d10c91d05147400196166bc96876d8e71ba7a8bd33370e9f3f061bea63",
+      "modern_greek": "Οι υπόλοιποι λοιπόν αγκυροβόλησαν στη Σαλαμίνα, ενώ οι Αθηναίοι κατευθύνθηκαν στη δική τους χώρα. Μετά την άφιξή τους διακήρυξαν ότι κάθε Αθηναίος έπρεπε να σώσει τα παιδιά και τους ανθρώπους του σπιτιού του με όποιον τρόπο μπορούσε. Τότε οι περισσότεροι τους έστειλαν στην Τροιζήνα, άλλοι στην Αίγινα και άλλοι στη Σαλαμίνα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.41.2",
+      "label": "Ενότητα 8.41.2",
+      "grc_characters": 275,
+      "source_grc_sha256": "1075f0bd582dcdb584195055d40a3238642a946a8df76466180dd7668f61abb3",
+      "modern_greek": "Έσπευσαν να τους μεταφέρουν σε ασφαλές μέρος τόσο επειδή ήθελαν να υπακούσουν στον χρησμό όσο και, σε μεγάλο βαθμό, για τον ακόλουθο λόγο. Οι Αθηναίοι λένε ότι ένα μεγάλο φίδι, φύλακας της Ακρόπολης, κατοικεί μέσα στο ιερό. Και όχι μόνο το λένε, αλλά κάθε μήνα του προσφέρουν τροφή σαν να υπάρχει πραγματικά· η μηνιαία αυτή προσφορά είναι μια μελόπιτα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.41.3",
+      "label": "Ενότητα 8.41.3",
+      "grc_characters": 265,
+      "source_grc_sha256": "afc78194b970b58b404e4e5e3c1ddd4d4f164eeda7945f66442812263868051a",
+      "modern_greek": "Η μελόπιτα αυτή, που προηγουμένως καταναλωνόταν πάντοτε, τότε έμεινε ανέγγιχτη. Όταν η ιέρεια γνωστοποίησε το γεγονός, οι Αθηναίοι εγκατέλειψαν την πόλη με ακόμη μεγαλύτερη προθυμία, πιστεύοντας ότι και η ίδια η θεά είχε εγκαταλείψει την Ακρόπολη. Όταν πια είχαν μεταφέρει τα πάντα σε ασφαλές μέρος, έπλευσαν προς τον στόλο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.42.1",
+      "label": "Ενότητα 8.42.1",
+      "grc_characters": 284,
+      "source_grc_sha256": "216e8f9573373ace97d988e3ab7932ba3d9f161bdb402b68b23da8b2880e93d6",
+      "modern_greek": "Όταν όσοι είχαν φύγει από το Αρτεμίσιο αγκυροβόλησαν με τα πλοία τους στη Σαλαμίνα, συνέρρεε από την Τροιζήνα και ο υπόλοιπος ελληνικός στόλος, μόλις πληροφορήθηκε την άφιξή τους. Γιατί είχε δοθεί προηγουμένως εντολή να συγκεντρωθούν στον Πώγωνα, το λιμάνι των Τροιζηνίων. Συγκεντρώθηκαν λοιπόν πολύ περισσότερα πλοία από όσα είχαν ναυμαχήσει στο Αρτεμίσιο και από περισσότερες πόλεις.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.42.2",
+      "label": "Ενότητα 8.42.2",
+      "grc_characters": 194,
+      "source_grc_sha256": "2df899d78bd60ef91db2cc819b1d534cf0096d36aacbb7e9dc6c5d10ff793fc2",
+      "modern_greek": "Ναύαρχος ήταν ο ίδιος που είχε διοικήσει και στο Αρτεμίσιο, ο Ευρυβιάδης, γιος του Ευρυκλείδη, Σπαρτιάτης, που δεν ανήκε όμως στο βασιλικό γένος. Κατά πολύ τα περισσότερα και τα καλύτερα σε πλεύση πλοία τα παρείχαν οι Αθηναίοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.43.1",
+      "label": "Ενότητα 8.43.1",
+      "grc_characters": 476,
+      "source_grc_sha256": "2469c2246cec2cc6063028f3bf2a6d83a695959086de905ee3875b36031a3e8b",
+      "modern_greek": "Στην εκστρατεία συμμετείχαν οι ακόλουθοι: από την Πελοπόννησο οι Λακεδαιμόνιοι παρείχαν δεκαέξι πλοία, οι Κορίνθιοι τον ίδιο αριθμό που είχαν προσφέρει στο Αρτεμίσιο, οι Σικυώνιοι δεκαπέντε, οι Επιδαύριοι δέκα, οι Τροιζήνιοι πέντε και οι Ερμιονείς τρία. Όλοι αυτοί, εκτός από τους Ερμιονείς, ανήκαν στο δωρικό και μακεδνό έθνος και είχαν ξεκινήσει τελευταία από τον Ερινεό, την Πίνδο και τη Δρυοπίδα. Οι Ερμιονείς είναι Δρύοπες, που εκδιώχθηκαν από τον Ηρακλή και τους Μαλιείς από τη χώρα που σήμερα ονομάζεται Δωρίδα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.44.1",
+      "label": "Ενότητα 8.44.1",
+      "grc_characters": 441,
+      "source_grc_sha256": "1ba9f71740ffc81013ad23a8257c2535153cb26ce0a76d84cdd262b676adba27",
+      "modern_greek": "Αυτοί λοιπόν από τους Πελοποννησίους συμμετείχαν στην εκστρατεία. Από την ηπειρωτική χώρα έξω από την Πελοπόννησο, οι Αθηναίοι μόνοι τους παρείχαν εκατόν ογδόντα πλοία, απέναντι σε όλους τους υπόλοιπους. Γιατί στη Σαλαμίνα οι Πλαταιείς δεν ναυμάχησαν μαζί με τους Αθηναίους, για τον ακόλουθο λόγο: όταν οι Έλληνες αποχωρούσαν από το Αρτεμίσιο και έφτασαν κοντά στη Χαλκίδα, οι Πλαταιείς αποβιβάστηκαν στην απέναντι ακτή της Βοιωτίας και στράφηκαν προς τη διάσωση των ανθρώπων των σπιτιών τους. Ασχολούμενοι με τη σωτηρία τους, έμειναν πίσω.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.44.2",
+      "label": "Ενότητα 8.44.2",
+      "grc_characters": 285,
+      "source_grc_sha256": "0775305b014d4b10d10b4d152257568faaf8a7111f6b2be133f1e19599919a0f",
+      "modern_greek": "Οι Αθηναίοι, όταν οι Πελασγοί κατείχαν τη χώρα που σήμερα ονομάζεται Ελλάδα, ήταν Πελασγοί και ονομάζονταν Κραναοί. Επί βασιλείας του Κέκροπα ονομάστηκαν Κεκροπίδες, όταν δε ο Ερεχθέας διαδέχθηκε τον Κέκροπα στην εξουσία, μετονομάστηκαν σε Αθηναίους. Όταν ο Ίωνας, γιος του Ξούθου, έγινε αρχηγός του στρατού των Αθηναίων, από εκείνον πήραν το όνομα Ίωνες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.45.1",
+      "label": "Ενότητα 8.45.1",
+      "grc_characters": 162,
+      "source_grc_sha256": "608737a6b79834c7853fc42e18bc2c3d8221297e9f1264ef1bfba39089f98fc0",
+      "modern_greek": "Οι Μεγαρείς παρείχαν τον ίδιο αριθμό πλοίων με εκείνον του Αρτεμισίου, οι Αμπρακιώτες ήρθαν για ενίσχυση με επτά πλοία και οι Λευκάδιοι με τρία. Αυτοί ανήκαν στο δωρικό έθνος και κατάγονταν από την Κόρινθο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.46.1",
+      "label": "Ενότητα 8.46.1",
+      "grc_characters": 223,
+      "source_grc_sha256": "465e19da8d84b1ec78c0a417610d151c17c7b5fed868236b6b15435d6e58cb17",
+      "modern_greek": "Από τους νησιώτες οι Αιγινήτες παρείχαν τριάντα πλοία. Είχαν και άλλα επανδρωμένα πλοία, αλλά με εκείνα φύλαγαν τη χώρα τους, ενώ στη Σαλαμίνα ναυμάχησαν με τα τριάντα καλύτερα σε πλεύση. Οι Αιγινήτες είναι Δωριείς από την Επίδαυρο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.46.2",
+      "label": "Ενότητα 8.46.2",
+      "grc_characters": 215,
+      "source_grc_sha256": "a13978ccb436bfc600cce567fe2473eaa02a4b6de5f8c4ef45d9412583b69d27",
+      "modern_greek": "Το νησί παλαιότερα ονομαζόταν Οινώνη. Μετά τους Αιγινήτες, οι Χαλκιδείς παρείχαν τα είκοσι πλοία του Αρτεμισίου και οι Ερετριείς τα επτά· αυτοί είναι Ίωνες. Ακολουθούσαν οι Κείοι, που παρείχαν τα ίδια πλοία και ανήκαν στο ιωνικό έθνος με καταγωγή από την Αθήνα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.46.3",
+      "label": "Ενότητα 8.46.3",
+      "grc_characters": 278,
+      "source_grc_sha256": "f9b34a8441c231571631bf7b32a6dc0ff7a3764e632097d8a60986487b52bee4",
+      "modern_greek": "Οι Νάξιοι παρείχαν τέσσερα πλοία. Είχαν σταλεί από τους συμπολίτες τους στους Μήδους, όπως και οι άλλοι νησιώτες, αλλά, παραβλέποντας τις εντολές τους, ήρθαν στους Έλληνες χάρη στην πρωτοβουλία του Δημόκριτου, ενός διακεκριμένου πολίτη τους, που τότε ήταν τριήραρχος. Οι Νάξιοι είναι Ίωνες με καταγωγή από την Αθήνα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.46.4",
+      "label": "Ενότητα 8.46.4",
+      "grc_characters": 248,
+      "source_grc_sha256": "f70121b7234a56e4c9602361ac44e260c23d4daa84f1b6ced4ee489c058808e3",
+      "modern_greek": "Οι Στυρείς παρείχαν τα ίδια πλοία που είχαν προσφέρει στο Αρτεμίσιο, ενώ οι Κύθνιοι ένα πλοίο και μία πεντηκόντορο· και οι δύο αυτοί λαοί είναι Δρύοπες. Συμμετείχαν επίσης στην εκστρατεία οι Σερίφιοι, οι Σίφνιοι και οι Μήλιοι, γιατί αυτοί μόνο από τους νησιώτες δεν είχαν δώσει γη και ύδωρ στον βάρβαρο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.47.1",
+      "label": "Ενότητα 8.47.1",
+      "grc_characters": 348,
+      "source_grc_sha256": "da7d9822f20f58cdd6e0f0099ebe3cb62fab7e4df591ba571cf2bc7f17b8cef5",
+      "modern_greek": "Όλοι αυτοί που συμμετείχαν στην εκστρατεία κατοικούσαν εντός των ορίων που αποτελούσαν οι Θεσπρωτοί και ο ποταμός Αχέροντας. Γιατί οι Θεσπρωτοί συνορεύουν με τους Αμπρακιώτες και τους Λευκαδίους, που είχαν έρθει από τις πιο απομακρυσμένες περιοχές. Από όσους κατοικούσαν πέρα από αυτά τα όρια, μόνο οι Κροτωνιάτες βοήθησαν την Ελλάδα στον κίνδυνό της, με ένα πλοίο, του οποίου αρχηγός ήταν ο Φάυλλος, τρεις φορές νικητής στα Πύθια. Οι Κροτωνιάτες κατάγονται από τους Αχαιούς.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.48.1",
+      "label": "Ενότητα 8.48.1",
+      "grc_characters": 320,
+      "source_grc_sha256": "d8a5242a29c7d954cbf38d6e6458fd0e04ed11111c5c9c2778a4e64c6caa9464",
+      "modern_greek": "Οι υπόλοιποι συμμετείχαν στην εκστρατεία παρέχοντας τριήρεις, ενώ οι Μήλιοι, οι Σίφνιοι και οι Σερίφιοι πεντηκοντόρους. Οι Μήλιοι, που κατάγονταν από τη Λακεδαίμονα, παρείχαν δύο, ενώ οι Σίφνιοι και οι Σερίφιοι, Ίωνες με καταγωγή από την Αθήνα, παρείχαν από μία. Ο συνολικός αριθμός των πλοίων, εκτός από τις πεντηκοντόρους, ήταν τριακόσια εβδομήντα οκτώ.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.49.1",
+      "label": "Ενότητα 8.49.1",
+      "grc_characters": 281,
+      "source_grc_sha256": "47d7c14a517664788b0b5a36e8d963ce5566f66cb1cb3b3fda1634d3af870ae7",
+      "modern_greek": "Όταν συγκεντρώθηκαν στη Σαλαμίνα οι στρατηγοί από τις πόλεις που αναφέρθηκαν, άρχισαν να συσκέπτονται, αφού ο Ευρυβιάδης πρότεινε να εκφράσει όποιος ήθελε τη γνώμη του σχετικά με το ποιο μέρος, από εκείνα που κατείχαν ακόμη οι ίδιοι, θεωρούσε καταλληλότερο για τη ναυμαχία. Γιατί η Αττική είχε ήδη εγκαταλειφθεί και η πρότασή του αφορούσε τις υπόλοιπες περιοχές.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.49.2",
+      "label": "Ενότητα 8.49.2",
+      "grc_characters": 296,
+      "source_grc_sha256": "0e90fc24a1752c6448474d292946cf6faa9bcec6487618a4eea9b4685097d29c",
+      "modern_greek": "Οι περισσότερες γνώμες όσων μιλούσαν συνέκλιναν στο να πλεύσουν προς τον Ισθμό και να ναυμαχήσουν μπροστά στην Πελοπόννησο. Πρόσθεταν το ακόλουθο επιχείρημα: αν ηττηθούν στη ναυμαχία, στη Σαλαμίνα θα αποκλειστούν σε ένα νησί, όπου δεν θα τους φτάσει καμία βοήθεια, ενώ κοντά στον Ισθμό θα μπορέσουν να διαφύγουν προς τους δικούς τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.50.1",
+      "label": "Ενότητα 8.50.1",
+      "grc_characters": 146,
+      "source_grc_sha256": "b559930cc5cafc3ebea176fa059aa296bee6ae98d7e4c1796e76e5bcf9f46340",
+      "modern_greek": "Ενώ οι στρατηγοί από την Πελοπόννησο διατύπωναν αυτά τα επιχειρήματα, είχε έρθει ένας Αθηναίος αναγγέλλοντας ότι ο βάρβαρος είχε φτάσει στην Αττική και ότι ολόκληρη η χώρα καιγόταν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.50.2",
+      "label": "Ενότητα 8.50.2",
+      "grc_characters": 258,
+      "source_grc_sha256": "e95865e2d36839a3c2d4a3d68cfb2dd0d7896b73a23a2e4d12e00515a3f10a81",
+      "modern_greek": "Γιατί ο στρατός που είχε κινηθεί μέσω της Βοιωτίας μαζί με τον Ξέρξη, αφού πυρπόλησε την πόλη των Θεσπιέων, των οποίων οι κάτοικοι είχαν καταφύγει στην Πελοπόννησο, και με τον ίδιο τρόπο την πόλη των Πλαταιέων, έφτασε στην Αθήνα και λεηλατούσε τα πάντα εκεί. Πυρπόλησε τις Θεσπιές και τις Πλαταιές όταν πληροφορήθηκε από τους Θηβαίους ότι δεν είχαν μηδίσει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
