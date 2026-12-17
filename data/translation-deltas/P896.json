@@ -1,0 +1,239 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 896,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "0ad6f67bffef603cde248475d4fb1ed495c695b8",
+    "job": 154321416917,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+        "count": 17
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "7.76.1",
+      "label": "Ενότητα 7.76.1",
+      "grc_characters": 289,
+      "source_grc_sha256": "2d48546ce05c64e6993f6e6ef78c9b5ab0ce7803747a9d2b0e04d194ea3f3de3",
+      "modern_greek": "[…] είχαν μικρές ασπίδες από ακατέργαστο δέρμα βοδιού και ο καθένας είχε δύο δόρατα λυκιακής κατασκευής. Στο κεφάλι φορούσαν χάλκινα κράνη, στα οποία είχαν προσαρμοστεί χάλκινα αυτιά και κέρατα βοδιού, καθώς και λοφία. Τις κνήμες τους τις είχαν τυλιγμένες με κόκκινες λωρίδες υφάσματος. Στον λαό αυτόν υπάρχει μαντείο του Άρη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_markup": [
+        "Initial TEI gap reason=ellipsis preserved as […]; editorial note numeral excluded."
+      ]
+    },
+    {
+      "ref": "7.77.1",
+      "label": "Ενότητα 7.77.1",
+      "grc_characters": 339,
+      "source_grc_sha256": "39f0f469919192ae92611e71dfc8d0c4863f58381440b2161be44dab73bc1129",
+      "modern_greek": "Οι Καβηλείς Μήονες, που ονομάζονται Λασόνιοι, είχαν την ίδια εξάρτυση με τους Κίλικες, την οποία θα περιγράψω όταν φτάσω στη σειρά των Κιλίκων. Οι Μιλύες είχαν κοντά δόρατα και φορούσαν ενδύματα στερεωμένα με πόρπες. Μερικοί από αυτούς είχαν λυκιακά τόξα και στο κεφάλι φορούσαν καλύμματα κατασκευασμένα από δέρματα. Αρχηγός όλων αυτών ήταν ο Βάδρης, γιος του Υστάνη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.78.1",
+      "label": "Ενότητα 7.78.1",
+      "grc_characters": 417,
+      "source_grc_sha256": "55db0740b9212aaa659b775ee2bbaf817afe8badad4b6d6a454bc0693fbaa798",
+      "modern_greek": "Οι Μόσχοι φορούσαν στο κεφάλι ξύλινα κράνη και είχαν μικρές ασπίδες και κοντά δόρατα, αλλά οι αιχμές τους ήταν μεγάλες. Οι Τιβαρηνοί, οι Μάκρωνες και οι Μοσσύνοικοι εκστράτευαν εξοπλισμένοι όπως οι Μόσχοι. Τους διοικούσαν οι εξής αρχηγοί: τους Μόσχους και τους Τιβαρηνούς ο Αριόμαρδος, γιος του Δαρείου και της Πάρμυος, κόρης του Σμέρδη του γιου του Κύρου, και τους Μάκρωνες και τους Μοσσύνοικους ο Αρταΰκτης, γιος του Χερασμίου, που διοικούσε τη Σηστό στον Ελλήσποντο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.79.1",
+      "label": "Ενότητα 7.79.1",
+      "grc_characters": 376,
+      "source_grc_sha256": "550dbc7f59b24aa9c9078161e265a2ac3f694729be8ed04a7300029f808ba8fb",
+      "modern_greek": "Οι Μάρες φορούσαν στο κεφάλι ντόπια πλεκτά κράνη και είχαν μικρές δερμάτινες ασπίδες και ακόντια. Οι Κόλχοι φορούσαν ξύλινα κράνη και είχαν μικρές ασπίδες από ακατέργαστο δέρμα βοδιού, κοντά δόρατα και μαχαίρες. Αρχηγός των Μαρών και των Κόλχων ήταν ο Φαρανδάτης, γιος του Τεάσπη. Οι Αλαρόδιοι και οι Σάσπειρες εκστράτευαν οπλισμένοι όπως οι Κόλχοι. Αρχηγός τους ήταν ο Μασίστιος, γιος του Σιρομίτρη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.80.1",
+      "label": "Ενότητα 7.80.1",
+      "grc_characters": 288,
+      "source_grc_sha256": "41456358321cfa2acd8993f404d3900cf6b1ec4d4079d6104a51bfd1aaa1ee5f",
+      "modern_greek": "Οι νησιωτικοί λαοί που ακολουθούσαν από την Ερυθρά Θάλασσα, από τα νησιά στα οποία ο βασιλιάς εγκαθιστά τους λεγόμενους εκτοπισμένους, είχαν ενδύματα και όπλα πολύ παρόμοια με τα μηδικά. Αρχηγός αυτών των νησιωτών ήταν ο Μαρδόντης, γιος του Βαγαίου, που δύο χρόνια αργότερα, ως στρατηγός στη Μυκάλη, σκοτώθηκε στη μάχη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.81.1",
+      "label": "Ενότητα 7.81.1",
+      "grc_characters": 309,
+      "source_grc_sha256": "ce52dc466bfeaf8512c4e1f28be67b120ddca55a0ccf663dacb851a7cfc5f806",
+      "modern_greek": "Αυτοί ήταν οι λαοί που εκστράτευαν στην ξηρά και είχαν ενταχθεί στο πεζικό. Αρχηγοί αυτού του στρατού ήταν όσοι αναφέρθηκαν· αυτοί επίσης τον παρέταξαν, τον καταμέτρησαν και όρισαν χιλιάρχους και μυριάρχους, ενώ οι μυριάρχοι όρισαν εκατοντάρχους και δεκάρχους. Άλλοι ήταν οι διοικητές των στρατιωτικών σωμάτων και των επιμέρους λαών.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.82.1",
+      "label": "Ενότητα 7.82.1",
+      "grc_characters": 385,
+      "source_grc_sha256": "dbafd1c29e1eca4e60c9942735e575e949db674569b0584b0baae7f59f0cb0f9",
+      "modern_greek": "Αυτοί λοιπόν που αναφέρθηκαν ήταν οι αρχηγοί. Στρατηγοί αυτών και ολόκληρου του πεζικού ήταν ο Μαρδόνιος, γιος του Γοβρύη, ο Τριτανταίχμης, γιος του Αρταβάνου που είχε διατυπώσει τη γνώμη να μη γίνει εκστρατεία εναντίον της Ελλάδας, και ο Σμερδομένης, γιος του Οτάνη —οι δύο τελευταίοι ήταν γιοι αδελφών του Δαρείου και εξάδελφοι του Ξέρξη—, καθώς και ο Μασίστης, γιος του Δαρείου και της Άτοσσας, ο Γέργις, γιος του Αριάζου, και ο Μεγάβυζος, γιος του Ζωπύρου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.83.1",
+      "label": "Ενότητα 7.83.1",
+      "grc_characters": 325,
+      "source_grc_sha256": "679cb7ecf5f53a3204638ae74a341527f6cdab7e826c404a7d60d3161b2dac24",
+      "modern_greek": "Αυτοί ήταν οι στρατηγοί ολόκληρου του πεζικού, εκτός από τους δέκα χιλιάδες. Στρατηγός αυτών των δέκα χιλιάδων επίλεκτων Περσών ήταν ο Υδάρνης, γιος του Υδάρνη. Οι Πέρσες αυτοί ονομάζονταν Αθάνατοι για τον ακόλουθο λόγο: αν κάποιος έβγαινε από τον αριθμό τους, επειδή τον κατέβαλλε ο θάνατος ή μια ασθένεια, επιλεγόταν άλλος στη θέση του, και έτσι δεν γίνονταν ποτέ ούτε περισσότεροι ούτε λιγότεροι από δέκα χιλιάδες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.83.2",
+      "label": "Ενότητα 7.83.2",
+      "grc_characters": 327,
+      "source_grc_sha256": "8e418e8c5553be08c4597c4ff6834f7acac28e5738ed284a0c1f4fdf96f0da40",
+      "modern_greek": "Οι Πέρσες ξεχώριζαν από όλους για τη μεγαλοπρέπεια της εμφάνισής τους και ήταν οι ίδιοι οι εκλεκτότεροι. Η εξάρτυσή τους ήταν όπως περιγράφηκε, αλλά επιπλέον έλαμπαν από τον πολύ και άφθονο χρυσό που έφεραν. Έπαιρναν μαζί τους άμαξες, μέσα στις οποίες μετέφεραν παλλακίδες και πολυάριθμο, καλά εξοπλισμένο υπηρετικό προσωπικό. Τα τρόφιμά τους τα μετέφεραν καμήλες και υποζύγια, χωριστά από εκείνα των άλλων στρατιωτών.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.84.1",
+      "label": "Ενότητα 7.84.1",
+      "grc_characters": 215,
+      "source_grc_sha256": "f1416c2ea11b26b9247705d2db33b273129f09c484a51002271412896c89166c",
+      "modern_greek": "Ιππικό παρείχαν οι ακόλουθοι λαοί· δεν συνεισέφεραν όλοι ιππείς, αλλά μόνο όσοι θα αναφερθούν. Οι Πέρσες είχαν την ίδια εξάρτυση με το πεζικό τους, μόνο που μερικοί φορούσαν στο κεφάλι και σφυρήλατα καλύμματα από χαλκό ή σίδερο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.85.1",
+      "label": "Ενότητα 7.85.1",
+      "grc_characters": 305,
+      "source_grc_sha256": "88f6c6384028a09b90bd6e7261e45a5a13f26e530d1f94fa1e4206b2e633204a",
+      "modern_greek": "Υπάρχουν κάποιοι νομάδες που ονομάζονται Σαγάρτιοι, λαός περσικός και ως προς τη γλώσσα, με εξάρτυση που βρίσκεται ανάμεσα στην περσική και την πακτυϊκή. Αυτοί συνεισέφεραν οκτώ χιλιάδες ιππείς. Δεν συνηθίζουν να έχουν ούτε χάλκινα ούτε σιδερένια όπλα, εκτός από εγχειρίδια, αλλά χρησιμοποιούν σχοινιά πλεγμένα από δερμάτινους ιμάντες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.85.2",
+      "label": "Ενότητα 7.85.2",
+      "grc_characters": 259,
+      "source_grc_sha256": "3d7865cf0c5b0501cab65db1e5e186eadbc570ae25bb3c0a735f5c18c2cbc389",
+      "modern_greek": "Με εμπιστοσύνη σε αυτά πηγαίνουν στον πόλεμο. Ο τρόπος με τον οποίο μάχονται αυτοί οι άνδρες είναι ο εξής: όταν συναντούν τους εχθρούς, ρίχνουν τα σχοινιά που έχουν θηλιές στην άκρη. Ό,τι κι αν πιάσει ο καθένας, άλογο ή άνθρωπο, το τραβά προς το μέρος του· όσοι μπλέκονται στα δεσμά αυτά θανατώνονται.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.86.1",
+      "label": "Ενότητα 7.86.1",
+      "grc_characters": 319,
+      "source_grc_sha256": "3bbbb82bb3850146cc871e45e76d6d4e8fa9ca5935f7371feece01361cf42bb8",
+      "modern_greek": "Αυτός ήταν ο τρόπος μάχης τους και είχαν ενταχθεί στους Πέρσες. Οι Μήδοι είχαν την ίδια εξάρτυση με το πεζικό τους, και το ίδιο οι Κίσσιοι. Οι Ινδοί ήταν εξαρτυμένοι όπως και στο πεζικό, αλλά ίππευαν άλογα και οδηγούσαν άρματα· στα άρματα ήταν ζεμένα άλογα και άγριοι όνοι. Οι Βάκτριοι ήταν εξοπλισμένοι όπως και στο πεζικό, και το ίδιο οι Κάσπιοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.86.2",
+      "label": "Ενότητα 7.86.2",
+      "grc_characters": 255,
+      "source_grc_sha256": "3dc85afc0cec3901c8fc4cc24518a76c9f4a0dc9af9935e5836adf17b25b7d65",
+      "modern_greek": "Οι Λίβυες επίσης ήταν εξοπλισμένοι όπως στο πεζικό, αλλά όλοι τους οδηγούσαν άρματα. Ομοίως και οι Κάσπιοι και οι Παρικάνιοι είχαν την ίδια εξάρτυση με το πεζικό. Οι Άραβες είχαν την ίδια εξάρτυση με το πεζικό τους, αλλά όλοι ίππευαν καμήλες που δεν υστερούσαν σε ταχύτητα από τα άλογα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.87.1",
+      "label": "Ενότητα 7.87.1",
+      "grc_characters": 281,
+      "source_grc_sha256": "9d1310809342d4d0f8dd29acc69ccee72f2742489e7743a7657f33cb8bc0f40b",
+      "modern_greek": "Μόνο αυτοί οι λαοί παρείχαν ιππικό. Ο αριθμός των ιππέων έφτασε τις ογδόντα χιλιάδες, χωρίς να υπολογίζονται οι καμήλες και τα άρματα. Οι υπόλοιποι ιππείς είχαν παραταχθεί κατά σώματα, ενώ οι Άραβες είχαν τοποθετηθεί τελευταίοι, επειδή τα άλογα δεν ανέχονται τις καμήλες· είχαν λοιπόν παραταχθεί πίσω, για να μην τρομάζει το ιππικό.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.88.1",
+      "label": "Ενότητα 7.88.1",
+      "grc_characters": 376,
+      "source_grc_sha256": "c63e0e9ccdecbb0e021b09df3bbb0747b761eeee2a8b6eeb762b98ab7e16477e",
+      "modern_greek": "Αρχηγοί του ιππικού ήταν ο Αρμαμίθρης και ο Τίθαιος, γιοι του Δάτη. Ο τρίτος συνδιοικητής τους, ο Φαρνούχης, είχε μείνει άρρωστος στις Σάρδεις. Γιατί, όταν ξεκινούσαν από τις Σάρδεις, του συνέβη ένα απρόβλεπτο δυστύχημα: καθώς ίππευε, ένας σκύλος πέρασε τρέχοντας κάτω από τα πόδια του αλόγου του. Το άλογο, που δεν τον είχε δει έγκαιρα, τρόμαξε, σηκώθηκε στα πίσω πόδια του και έριξε τον Φαρνούχη. Μετά την πτώση εκείνος έκανε αιμόπτυση και η αρρώστια του εξελίχθηκε σε φθίση.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.88.2",
+      "label": "Ενότητα 7.88.2",
+      "grc_characters": 200,
+      "source_grc_sha256": "69c5715297ef195e64efaa3da85b649098d731f1dfb07be69db7454c4411f77a",
+      "modern_greek": "Όσο για το άλογο, αμέσως τότε έκαναν ό,τι διέταξε: οι υπηρέτες το οδήγησαν στον τόπο όπου είχε ρίξει τον κύριό του και του έκοψαν τα πόδια στα γόνατα. Έτσι ο Φαρνούχης απαλλάχθηκε από τη διοίκησή του.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6d10aae574a5b16af586f0abfcf8d9dffb4a7b9f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309J-polymnia-sections-076-088-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
