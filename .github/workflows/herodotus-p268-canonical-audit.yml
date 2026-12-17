@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'tools/audit_herodotus_chapter_alignment.py'
+      - 'tools/promote_herodotus_candidates.py'
+      - 'tests/test_herodotus_promotion.py'
+      - 'data/translation-deltas/index.json'
       - 'data/herodotus-editorial-reviews/HER-*-*-sections-*-el.json'
       - '.github/workflows/herodotus-p268-canonical-audit.yml'
   workflow_dispatch:
@@ -22,11 +25,17 @@ jobs:
           python3 tools/join_offline_parts.py
           python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
           python3 tools/verify_consolidated.py
+      - name: Regression tests for translation promotion
+        run: python3 tests/test_herodotus_promotion.py
       - name: Audit chapter alignment and translation coverage
         run: python3 tools/audit_herodotus_chapter_alignment.py
+      - name: Report complete translations not yet in the runtime index
+        run: python3 tools/promote_herodotus_candidates.py > herodotus-promotion-preview.json
       - name: Retain mapping
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: P268-herodotus-canonical-audit
-          path: P268-herodotus-canonical-audit.json
+          path: |
+            P268-herodotus-canonical-audit.json
+            herodotus-promotion-preview.json
           retention-days: 7

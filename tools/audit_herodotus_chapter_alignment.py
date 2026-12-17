@@ -42,7 +42,13 @@ def audit_section_candidates(source, translated):
             ref = str(e["ref"])
             require(ref not in seen, "Duplicate staged candidate: "+ref)
             seen.add(ref)
-            require(str(e["source_grc"]).strip() and str(e["modern_greek"]).strip(), "Empty candidate: "+ref)
+            rendering = str(e.get("rendering_status", "")).upper()
+            if any(word in rendering for word in ("ABRIDGED", "SUMMARY", "PARTIAL")):
+                records.append({"ref": ref, "status": "ABRIDGED_NOT_ADMISSIBLE"})
+                continue
+            require(isinstance(e.get("source_grc"), str) and e["source_grc"].strip()
+                    and isinstance(e.get("modern_greek"), str) and e["modern_greek"].strip(),
+                    "Missing source or translation: " + ref)
             row = source.get(ref)
             if row is None:
                 records.append({"ref":ref,"status":"UNKNOWN_CANONICAL_REF"})
