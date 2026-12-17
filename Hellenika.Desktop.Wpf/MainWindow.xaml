@@ -387,11 +387,14 @@
      <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers><DataTrigger Binding="{Binding StateWarning}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
     </TextBlock>
     <Expander IsExpanded="True" AutomationProperties.Name="Κάλυψη εγκατεστημένης βιβλιοθήκης" ToolTip="Μετρήσεις από τον τοπικό κατάλογο και τις ενσωματωμένες αποδόσεις. Όχι ζωντανή πρόοδος αποθετηρίου ή πιστοποίηση επιμέλειας.">
+     <Expander.Style><Style TargetType="Expander" BasedOn="{StaticResource {x:Type Expander}}"><Style.Triggers><DataTrigger Binding="{Binding Visibility,ElementName=ReaderPanel}" Value="Visible"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Expander.Style>
      <Expander.Header><TextBlock Text="{Binding InstalledLibraryCaption}" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/></Expander.Header>
+     <ScrollViewer MaxHeight="160" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
      <StackPanel Margin="0,5,0,0">
       <ItemsControl ItemsSource="{Binding LibraryProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" AutomationProperties.Name="Πληρότητα έργων τοπικού καταλόγου"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
       <TextBlock Text="Κάλυψη κειμένου κατά την εγκατάσταση · δεν αποτελεί φιλολογική πιστοποίηση." FontSize="11" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"/>
      </StackPanel>
+     </ScrollViewer>
     </Expander>
    </DockPanel>
   </Border>
