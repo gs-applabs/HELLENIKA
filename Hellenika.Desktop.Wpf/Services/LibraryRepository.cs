@@ -27,6 +27,9 @@ public sealed class LibraryRepository : IDisposable
     private readonly Dictionary<(string Work,string Ref),string> _sectionEditorialNotes = new();
     private readonly Dictionary<string, string> _editorialScenes = new();
     public IReadOnlyList<WorkRecord> Works { get; }
+    // Physical membership of the installed archive, not a remote manifest.
+    public bool HasInstalledEdition(WorkRecord work)=>!string.IsNullOrWhiteSpace(work.Bundle)&&
+        _archive.GetEntry("editions/"+work.Bundle+".json") is {Length:>0};
 
     public LibraryRepository(Stream source) : this(source, true) { }
 

@@ -37,7 +37,7 @@ public partial class MainWindow
         var root=new DockPanel{Margin=new Thickness(16)};
         var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);root.Children.Add(top);
         top.Children.Add(new TextBlock{Text=author.Name,FontSize=26,FontWeight=FontWeights.SemiBold,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,6)});
-        top.Children.Add(InstalledGaugePanel(ViewModels.MainViewModel.InstalledWorkProgress(works),$"{works.Length:N0} έργα του τοπικού καταλόγου · πληρότητα αποδόσεων"));
+        top.Children.Add(InstalledGaugePanel(ViewModels.MainViewModel.InstalledWorkProgress(works,_repository.HasInstalledEdition),$"{works.Length:N0} έργα του τοπικού καταλόγου · πληρότητα αποδόσεων"));
         var chronology=ReferenceTools.Chronology.Where(x=>x.Id==author.Id).ToArray();
         var places=AuthorPlaces15.Where(x=>x.Id==author.Id).ToArray();
         var evidence=new List<string>();

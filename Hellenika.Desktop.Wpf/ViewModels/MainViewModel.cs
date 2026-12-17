@@ -175,7 +175,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         _repository=repository;
         _state=state??ReaderStateStore.Open();
         _state.StatusChanged+=()=>Changed(nameof(StateWarning));
-        LibraryProgress=InstalledWorkProgress(repository.Works,repository.SynopsisCount);
+        LibraryProgress=InstalledWorkProgress(repository.Works,repository.HasInstalledEdition,repository.SynopsisCount);
         _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.Ordinal)
             .ThenBy(w=>GreekAlphabet.SortKey(w.AuthorName),StringComparer.Ordinal).ToArray();
         GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
@@ -247,20 +247,21 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string InstalledLibraryCaption=>$"Τοπική βιβλιοθήκη · {TotalWorkCount:N0} καταχωρίσεις";
     // Catalog and admitted translation overlays belong to this installed build.
     // Unknown, ambiguous or inconsistent counts do not qualify as complete.
-    internal static IReadOnlyList<ProgressMetric> InstalledWorkProgress(IEnumerable<WorkRecord> source,int? synopsisCount=null)
+    internal static IReadOnlyList<ProgressMetric> InstalledWorkProgress(IEnumerable<WorkRecord> source,Func<WorkRecord,bool> installed,int? synopsisCount=null)
     {
         var all=source.ToArray();
         var unique=all.Where(w=>!string.IsNullOrWhiteSpace(w.Id)).GroupBy(w=>w.Id,StringComparer.Ordinal)
-            .Where(g=>g.Count()==1).Select(g=>g.Single()).ToArray();
+            .Where(g=>g.Count()==1).Select(g=>g.Single()).Where(installed).ToArray();
         bool Greek(WorkRecord w)=>w.GreekTotal>0&&w.GreekTranslated==w.GreekTotal;
         bool English(WorkRecord w)=>w.EnglishTotal>0&&w.EnglishTranslated==w.EnglishTotal;
         var metrics=new List<ProgressMetric>
         {
-            new("Έργα με πλήρη ΝΕ",unique.Count(Greek),all.Length),
-            new("Έργα με πλήρη EN",unique.Count(English),all.Length),
-            new("Πλήρη ΝΕ + EN",unique.Count(w=>Greek(w)&&English(w)),all.Length)
+            new("Ενσωματωμένα έργα",unique.Length,all.Length),
+            new("Έργα με πλήρη ΝΕ",unique.Count(Greek),unique.Length),
+            new("Έργα με πλήρη EN",unique.Count(English),unique.Length),
+            new("Πλήρη ΝΕ + EN",unique.Count(w=>Greek(w)&&English(w)),unique.Length)
         };
-        if(synopsisCount is int n)metrics.Add(new("Δίπαραγραφες συνόψεις",n,all.Length));
+        if(synopsisCount is int n)metrics.Add(new("Συνόψεις καταλόγου",n,all.Length));
         return metrics;
     }
     public IReadOnlyList<ProgressMetric> SelectedInstalledProgress
