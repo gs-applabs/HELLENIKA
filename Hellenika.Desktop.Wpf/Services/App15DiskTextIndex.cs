@@ -15,7 +15,16 @@ internal sealed class App15DiskTextIndex
     static readonly object Gate=new();
     readonly string root;
     internal App15DiskTextIndex(string root)=>this.root=root;
-    string FileFor(string key)=>Path.Combine(root,Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes("index-v1\n"+key)))+".idx");
+    // Keep the key and payload bound together; moving a valid entry to a different
+    // edition key must not make it an accepted cache hit. v1 entries miss naturally.
+    private static byte[] KeyDigest(string key)=>SHA256.HashData(Encoding.UTF8.GetBytes("index-v2\n"+key));
+    string FileFor(string key)=>Path.Combine(root,Convert.ToHexString(KeyDigest(key))+".idx");
+    private static byte[] EntryDigest(string key,byte[] payload)
+    {
+        using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        hash.AppendData(KeyDigest(key));hash.AppendData(payload);
+        return hash.GetHashAndReset();
+    }
     // Cache locations are disposable; refuse redirected directories and entries.
     // A missing root is normal on first use. Never touch an external target's timestamps.
     private bool SafeRoot()=>!Directory.Exists(root)||(File.GetAttributes(root)&FileAttributes.ReparsePoint)==0;
@@ -35,7 +44,7 @@ internal sealed class App15DiskTextIndex
                     input.ReadExactly(digest);
                     payload=new byte[(int)input.Length-32];input.ReadExactly(payload);
                 }
-                if(!CryptographicOperations.FixedTimeEquals(digest,SHA256.HashData(payload)))return null;
+                if(!CryptographicOperations.FixedTimeEquals(digest,EntryDigest(key,payload)))return null;
                 var value=JsonSerializer.Deserialize<T>(payload);
                 try{if(SafeRoot()&&SafeEntry(path))File.SetLastWriteTimeUtc(path,DateTime.UtcNow);}catch(IOException){}catch(UnauthorizedAccessException){}
                 return value;
@@ -59,14 +68,17 @@ internal sealed class App15DiskTextIndex
                 if(!SafeEntry(path))return;
                 temp=path+"."+Guid.NewGuid().ToString("N")+".tmp";
                 using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
-                {output.Write(SHA256.HashData(payload));output.Write(payload);output.Flush(true);}
+                {output.Write(EntryDigest(key,payload));output.Write(payload);output.Flush(true);}
                 if(!SafeRoot()||!SafeEntry(path))return;
                 File.Move(temp,path,true);temp=null;
+                if(!SafeRoot())return;
                 var files=new DirectoryInfo(root).EnumerateFiles("*.idx").Where(f=>IsOwnedIndex(f.Name)&&(f.Attributes&FileAttributes.ReparsePoint)==0).OrderBy(f=>f.LastWriteTimeUtc).ToArray();
                 long bytes=files.Sum(f=>f.Length);int count=files.Length;
                 foreach(var file in files)
                 {
                     if(bytes<=MaxDiskBytes&&count<=MaxFiles)break;
+                    if(!SafeRoot())break;
+                    if(!SafeEntry(file.FullName))continue;
                     long size=file.Length;file.Delete();bytes-=size;count--;
                 }
             }
