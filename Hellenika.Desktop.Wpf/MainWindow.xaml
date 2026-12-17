@@ -158,6 +158,11 @@
      </Grid>
     </Border>
     <StackPanel Grid.Row="1">
+     <Expander Header="Πληρότητα επιλεγμένου έργου (τοπικές ενότητες)" IsExpanded="False" Margin="0,0,0,5" AutomationProperties.Name="Πληρότητα επιλεγμένου έργου" ToolTip="Πραγματικά φορτωμένες ενότητες, όχι πιστοποίηση επιμέλειας">
+      <ScrollViewer MaxHeight="110" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+       <ItemsControl ItemsSource="{Binding SelectedInstalledProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" Margin="0,4,0,0"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
+      </ScrollViewer>
+     </Expander>
      <DockPanel Margin="2,0,0,4">
       <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
        <TextBlock Text="{Binding PageCaption}" Foreground="{DynamicResource MutedBrush}" FontSize="12" VerticalAlignment="Center" Margin="8,0"/>
