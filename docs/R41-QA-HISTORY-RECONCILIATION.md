@@ -1,0 +1,2 @@
+# Existing HELLENIKA QA branch reconciliation
+Merged bounded app-check helper and its current call sites from 90cd683b7d7df85575e2bae33bb4d3071d400c3d, editorial audit timeout from b1032efd85081f8df2b7db7e47c92df906aff15a, and unsigned fixture integrity receipts and external setup hashes from e49d061bade434ae2cded00c754c9d86619bed88. Retain current workflow triggers and production/fixture acceptance conditions. No new tests executed, no release authorization; Claude owns exact integrated validation. A timeout is a failure, never an accepted result.
