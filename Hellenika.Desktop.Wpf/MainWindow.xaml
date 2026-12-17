@@ -11,19 +11,20 @@
    <DataTemplate x:Key="InstalledCoverageGauge">
     <Border Padding="7,4" Margin="0,0,8,2" CornerRadius="7" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" ToolTip="{Binding AccessibleLabel}" AutomationProperties.Name="{Binding AccessibleLabel}">
      <StackPanel Orientation="Horizontal">
-      <Viewbox Width="52" Height="52" Margin="0,0,8,0">
+      <Viewbox Width="58" Height="58" Margin="0,0,10,0" IsHitTestVisible="False">
        <Grid Width="48" Height="48">
-        <Ellipse Margin="1.5" Stroke="{DynamicResource StrokeBrush}" StrokeThickness="3"/>
-        <Path Data="{Binding Ring}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="3" Stretch="None" HorizontalAlignment="Left" VerticalAlignment="Top" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
-        <TextBlock Text="{Binding Percent}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/>
+        <Ellipse x:Name="CoverageTrack" Margin="1.5" Stroke="{DynamicResource StrokeBrush}" StrokeThickness="3"/>
+        <Canvas Width="48" Height="48"><Path Data="{Binding Ring}" Stroke="{DynamicResource AccentBrush}" StrokeThickness="3" Stretch="None" Width="48" Height="48" Canvas.Left="0" Canvas.Top="0" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas>
+        <TextBlock Text="{Binding Percent}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="9.5" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/>
        </Grid>
       </Viewbox>
       <StackPanel VerticalAlignment="Center" MaxWidth="156">
        <TextBlock Text="{Binding Label}" Foreground="{DynamicResource AccentBrush}" FontSize="12" TextWrapping="Wrap" FontWeight="SemiBold"/>
-       <TextBlock Text="{Binding Counts}" Foreground="{DynamicResource MutedBrush}" FontSize="11"/>
+       <TextBlock Text="{Binding Counts}" Foreground="{DynamicResource ForegroundBrush}" FontSize="11" TextWrapping="Wrap"/>
       </StackPanel>
      </StackPanel>
     </Border>
+    <DataTemplate.Triggers><DataTrigger Binding="{Binding Known}" Value="False"><Setter TargetName="CoverageTrack" Property="StrokeDashArray" Value="2 2"/></DataTrigger></DataTemplate.Triggers>
    </DataTemplate>
   </ResourceDictionary>
  </Window.Resources>
@@ -426,7 +427,7 @@
     <Expander IsExpanded="True" AutomationProperties.Name="Κάλυψη εγκατεστημένης βιβλιοθήκης" ToolTip="Μετρήσεις από τον τοπικό κατάλογο και τις ενσωματωμένες αποδόσεις. Όχι ζωντανή πρόοδος αποθετηρίου ή πιστοποίηση επιμέλειας.">
      <Expander.Header><TextBlock Text="{Binding InstalledLibraryCaption}" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource ForegroundBrush}"/></Expander.Header>
      <StackPanel Margin="0,5,0,0">
-      <ItemsControl ItemsSource="{Binding LibraryProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" AutomationProperties.Name="Πληρότητα έργων τοπικού καταλόγου"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
+      <ScrollViewer MaxHeight="88" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" AutomationProperties.Name="Μετρήσεις τοπικού καταλόγου"><ItemsControl ItemsSource="{Binding LibraryProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" AutomationProperties.Name="Πληρότητα έργων τοπικού καταλόγου"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl></ScrollViewer>
       <TextBlock Text="Κάλυψη κειμένου κατά την εγκατάσταση · δεν αποτελεί φιλολογική πιστοποίηση." FontSize="11" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"/>
      </StackPanel>
     </Expander>
