@@ -1,0 +1,124 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 866,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "MANUAL_TEI_APPARATUS_COLLATION; all seven lexical sources identical; audit job 154152850589",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "credit": "https://www.perseus.tufts.edu/"
+  },
+  "proof": {
+    "commit": "f418e8a34a6efc3fadcc13e44bca78095f352ed5",
+    "job": 154152850589
+  },
+  "entries": [
+    {
+      "ref": "3.39.2",
+      "label": "Ενότητα 3.39.2",
+      "grc_characters": 281,
+      "source_grc_sha256": "bb5c469e332dc2baf85e5bb41e41724b7c7cf3d8e155d181d94bc1b5a358b969",
+      "modern_greek": "Στην αρχή διαίρεσε την πόλη σε τρία μέρη […] και παραχώρησε μερίδια στους αδελφούς του Παντάγνωτο και Συλοσώντα. Ύστερα σκότωσε τον πρώτο και εξόρισε τον νεότερο, τον Συλοσώντα, και κατέλαβε ολόκληρη τη Σάμο. Αφού την κατέλαβε, σύναψε δεσμό φιλοξενίας με τον Άμασι, βασιλιά της Αιγύπτου, στέλνοντάς του δώρα και δεχόμενος άλλα από εκείνον.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c",
+      "editorial_markup": [
+        "<gap reason=\"ellipsis\"/>"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "3.49.1",
+      "label": "Ενότητα 3.49.1",
+      "grc_characters": 245,
+      "source_grc_sha256": "81abf56d4f4580fbbc0a70ae0e83a81467458ffcdcee267ce687e0b0ec21f115",
+      "modern_greek": "Αν λοιπόν, μετά τον θάνατο του Περιάνδρου, οι Κορίνθιοι είχαν φιλικές σχέσεις με τους Κερκυραίους, δεν θα συμμετείχαν γι’ αυτή την αιτία στην εκστρατεία εναντίον της Σάμου. Τώρα όμως, από τότε που αποίκισαν το νησί, βρίσκονται πάντοτε σε διένεξη μεταξύ τους, αν και μεταξύ τους είναι […].",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "61c9037eeb8011503f90abeb19fb1ffeb509a77c",
+      "editorial_markup": [
+        "<gap reason=\"ellipsis\"/>"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "3.59.2",
+      "label": "Ενότητα 3.59.2",
+      "grc_characters": 140,
+      "source_grc_sha256": "550ca9008fc97a9b885cebf1ca8ee771f7465556418471cf0ba3695e60d57ce9",
+      "modern_greek": "Έμειναν εκεί και ευημέρησαν για πέντε χρόνια, ώστε τα ιερά που υπάρχουν σήμερα στην Κυδωνία αυτοί είναι που τα κατασκεύασαν [καθώς και τον ναό της Δίκτυννας].",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "1224e123d673ebeeb5ddc66e85a7e90d68188061",
+      "editorial_markup": [
+        "<del>καὶ τὸν τῆς Δικτύνης νηόν</del>"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "3.91.3",
+      "label": "Ενότητα 3.91.3",
+      "grc_characters": 245,
+      "source_grc_sha256": "6a74b75aa658dcf919a87d0b878ed5e52b45a81b0ed97250532558b3575cdf67",
+      "modern_greek": "Εκτός από αυτό το ποσό αργύρου και το σιτάρι [που μετρούσαν για παράδοση], εισέρρεαν επτακόσια τάλαντα· γιατί μετρούν και παραδίδουν εκατόν είκοσι χιλιάδες μονάδες σιταριού στους Πέρσες που είναι εγκατεστημένοι στο Λευκό Τείχος της Μέμφιδας και στους μισθοφόρους τους. Αυτή ήταν η έκτη φορολογική περιφέρεια.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "d2d32e6491fe4a5f5e14ac9e93584c8be18885ec",
+      "editorial_markup": [
+        "<del>ἐπιμετρουμένου</del>"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "3.97.2",
+      "label": "Ενότητα 3.97.2",
+      "grc_characters": 366,
+      "source_grc_sha256": "b9c048939c1d7294058f9e340da5f05334a08b042971894b8af698eb67d78f1b",
+      "modern_greek": "Στους ακόλουθους λαούς δεν ορίστηκε να καταβάλλουν κανέναν φόρο, αλλά έφερναν δώρα: στους Αιθίοπες που συνορεύουν με την Αίγυπτο, τους οποίους υπέταξε ο Καμβύσης καθώς προχωρούσε εναντίον των μακρόβιων Αιθιόπων, και σε όσους κατοικούν γύρω από την ιερή Νύσα και τελούν τις γιορτές προς τιμήν του Διονύσου. [Αυτοί οι Αιθίοπες και οι γείτονές τους χρησιμοποιούν το ίδιο είδος σπόρου με τους Ινδούς Καλλαντίες και έχουν υπόγειες κατοικίες.]",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "d2d32e6491fe4a5f5e14ac9e93584c8be18885ec",
+      "editorial_markup": [
+        "<del>οὗτοι οἱ Αἰθίοπες καὶ οἱ πλησιόχωροι τούτοισι σπέρματι μὲν χρέωνται τῷ αὐτῷ τῷ καὶ οἱ Καλλαντίαι Ἰνδοί, οἰκήματα δὲ ἔκτηνται κατάγαια.</del>"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "3.149.1",
+      "label": "Ενότητα 3.149.1",
+      "grc_characters": 205,
+      "source_grc_sha256": "f8f90a19fdddce1a5a8891083a4e5d16b4ceaca126b008e8ea9bd57976192f15",
+      "modern_greek": "Οι Πέρσες, [αφού σάρωσαν τη Σάμο σαν με δίχτυ], την παρέδωσαν στον Συλοσώντα ερημωμένη από ανθρώπους. Αργότερα όμως ο στρατηγός Οτάνης συνέβαλε στον επανεποικισμό της, εξαιτίας ενός ονείρου που είδε και μιας ασθένειας που τον προσέβαλε στα γεννητικά όργανα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "84dfc9a4103929775505af16c282f8e9ca3b4720",
+      "editorial_markup": [
+        "del:σαγηνεύσαντες"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    },
+    {
+      "ref": "4.47.2",
+      "label": "Ενότητα 4.47.2",
+      "grc_characters": 222,
+      "source_grc_sha256": "59bdce15a406d50f092f546da6b77313a401bfcce6c51a32c47dfe0c02e3bb31",
+      "modern_greek": "Θα κατονομάσω όσους από αυτούς είναι γνωστοί και προσιτοί με πλοίο από τη θάλασσα: […] τον Ίστρο με τα πέντε στόμια, και ύστερα τον Τύρη, τον Ύπανι, τον Βορυσθένη, τον Παντικάπη, τον Υπάκυρι, τον Γέρρο και τον Τάναϊ. Η ροή τους είναι η ακόλουθη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "53f8ae6560613b0c63ee2c44cb26096cfdc8122f",
+      "editorial_markup": [
+        "gap:ellipsis"
+      ],
+      "editorial_note": "Manual source collation: all lexical text identical after removing TEI editorial brackets or lacuna markers only. Preserve the textual apparatus and do not invent missing words."
+    }
+  ]
+}
