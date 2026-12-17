@@ -5,6 +5,7 @@ using System.Linq;
 using System.Net;
 using System.Net.Http;
 using System.Reflection;
+using System.Reflection.PortableExecutable;
 using System.Security.Cryptography;
 using System.Security.Principal;
 using System.Text.Json;
@@ -48,7 +49,13 @@ internal sealed class ReleaseUpdateWindow : Window
         this.saveReader = saveReader;
         Owner = owner; Title = "Έκδοση και ενημερώσεις"; Width = 620;
         SizeToContent = SizeToContent.Height; WindowStartupLocation = WindowStartupLocation.CenterOwner;
-        Background = owner.Background; Foreground = owner.Foreground; ShowInTaskbar = false;
+        SetResourceReference(BackgroundProperty,"ShellBrush");
+        SetResourceReference(ForegroundProperty,"ForegroundBrush");
+        ShowInTaskbar = false;
+        MinWidth=360;MaxWidth=760;
+        System.Windows.Automation.AutomationProperties.SetName(bar,"Πρόοδος ενημέρωσης");
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
+        SourceInitialized+=(_,_)=>Services.ThemeManager.ApplyTitleBar(this);
         var panel = new StackPanel { Margin = new Thickness(20) };
         panel.Children.Add(new TextBlock { Text = "Ενημερώσεις εφαρμογής", FontSize = 18, FontWeight = FontWeights.SemiBold });
         panel.Children.Add(new TextBlock { Text = "Τρέχουσα έκδοση: " + CurrentLabel, Margin = new Thickness(0,8,0,8) });
@@ -205,12 +212,12 @@ internal sealed class ReleaseUpdateWindow : Window
             throw new InvalidOperationException("Εκτελέστε την εφαρμογή χωρίς δικαιώματα διαχειριστή για ασφαλή ενημέρωση.");
         if (MessageBox.Show(this,"Λήψη και εγκατάσταση της έκδοσης " + chosen.Tag + ";","Ενημέρωση",MessageBoxButton.YesNo,MessageBoxImage.Question,MessageBoxResult.No)!=MessageBoxResult.Yes) return;
         string folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"GSAppLabs",Repo,"updates",Guid.NewGuid().ToString("N"));
-        RejectLinks(folder); Directory.CreateDirectory(folder); RejectLinks(folder);
-        string file = Path.Combine(folder,chosen.Asset); bool launched = false;
+        string file = Path.Combine(folder,chosen.Asset); bool launched = false,created = false;
         using var deadline = CancellationTokenSource.CreateLinkedTokenSource(ct);
         deadline.CancelAfter(TimeSpan.FromMinutes(30));
         try
         {
+            RejectLinks(folder); Directory.CreateDirectory(folder); created=true; RejectLinks(folder);
             using var http = new HttpClient(new HttpClientHandler { AllowAutoRedirect = false }) { Timeout = TimeSpan.FromMinutes(30) };
             http.DefaultRequestHeaders.UserAgent.ParseAdd("GSAppLabs-ReaderUpdater");
             Uri url = new(chosen.Url); HttpResponseMessage? response = null;
@@ -230,6 +237,7 @@ internal sealed class ReleaseUpdateWindow : Window
                 response.EnsureSuccessStatusCode();
                 if (response.Content.Headers.ContentLength is long length && length != chosen.Size) throw new InvalidDataException("Ασυμφωνία μεγέθους.");
                 await using var input = await response.Content.ReadAsStreamAsync(deadline.Token);
+                RejectLinks(folder);
                 await using (var output = new FileStream(file,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 {
                     byte[] buffer = new byte[65536]; long done=0; int n;
@@ -249,16 +257,25 @@ internal sealed class ReleaseUpdateWindow : Window
             string actual = Convert.ToHexString(await SHA256.HashDataAsync(locked,deadline.Token));
             if (locked.Length!=chosen.Size || !actual.Equals(chosen.Sha256,StringComparison.OrdinalIgnoreCase))
                 throw new InvalidDataException("Αποτυχία SHA-256. Δεν εκτελέστηκε installer.");
+            // The digest authenticates the exact offered bytes; also reject a payload
+            // that is not even a Windows executable image. This is not a signature check.
+            locked.Position=0;
+            using(var image=new PEReader(locked,PEStreamOptions.LeaveOpen))
+            {
+                if(image.PEHeaders.PEHeader==null||image.PEHeaders.IsDll)
+                    throw new InvalidDataException("Το πακέτο δεν είναι εκτελέσιμο αρχείο Windows.");
+            }
             deadline.Token.ThrowIfCancellationRequested();
             // The updater never discards unsaved annotations or reading position.
             if (closed || !saveReader())
                 throw new IOException("Δεν αποθηκεύτηκαν οι αλλαγές ανάγνωσης. Ο installer δεν ξεκίνησε.");
             deadline.Token.ThrowIfCancellationRequested();
+            RejectLinks(file);
             using var process = Process.Start(new ProcessStartInfo(file) { UseShellExecute=false, WorkingDirectory=folder })
                 ?? throw new IOException("Δεν ξεκίνησε ο installer.");
             launched=true; Application.Current.Shutdown();
         }
-        finally { if (!launched) try { File.Delete(file); Directory.Delete(folder); } catch (IOException) {} catch (UnauthorizedAccessException) {} }
+        finally { if (!launched&&created) try { RejectLinks(folder);RejectLinks(file);File.Delete(file); Directory.Delete(folder); } catch (IOException) {} catch (UnauthorizedAccessException) {} }
     }
 }
 

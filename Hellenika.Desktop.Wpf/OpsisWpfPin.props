@@ -1,0 +1,11 @@
+<Project>
+  <!-- One current non-candidate deployment identity. Change these fields together
+       only after independent exact 0.7.0 producer approval. This preserves the
+       existing pinned 0.6.1 binary; it does not approve any new distribution. -->
+  <PropertyGroup>
+    <OpsisWpfPinnedFileVersion>0.6.1.0</OpsisWpfPinnedFileVersion>
+    <OpsisWpfPinnedSha256>7DBA792BC8721780EF1F405CE485A4E7798D7AE316D3DFBFE58B5049A9C086AB</OpsisWpfPinnedSha256>
+    <OpsisWpfPinnedSource>86e34e326175d818b8e9de756c2bc2a84fe741b6</OpsisWpfPinnedSource>
+    <OpsisWpfPinnedDeliveryCommit>55271412f29883642949f5391263da029aaf33c5</OpsisWpfPinnedDeliveryCommit>
+  </PropertyGroup>
+</Project>

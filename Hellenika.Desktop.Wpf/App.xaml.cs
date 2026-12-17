@@ -48,6 +48,15 @@ public partial class App : Application
     }
     protected override void OnStartup(StartupEventArgs e)
     {
+        // Setup-only playback: no corpus load, reader profile, or production updater.
+        if(e.Args.Length==1&&e.Args[0]=="--play-preview-intro")
+        {
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            try{ApprovedIntro15.Play(System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName=="el"?"greek":"english",automatic:true);}
+            catch(Exception ex){UiTrace("INTRO: "+ex.Message);}
+            Shutdown(0);
+            return;
+        }
         if(e.Args.Length==2&&e.Args[0]=="--audit-edition-visuals")
         {
             try { EditorialAudit.Run(Path.GetFullPath(e.Args[1]));Shutdown(0); }
@@ -364,11 +373,12 @@ public partial class App : Application
                     {
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
                         ReleaseUpdateWindow.VerifyContract();
+                        main.VerifyApp15Chrome();
                         var readerHeight=main.ReaderHeightAtMinimumSize();
                         if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
                         UiTrace($"reader height at minimum size: {readerHeight:0}");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
-                            $"ReaderHeight={readerHeight:0};WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
+                            $"App15Chrome=OK;ReaderHeight={readerHeight:0};WindowLoaded={main.IsLoaded};Title={main.Title};Overlay={OverlayResources.IsAvailable};elapsedMs={clock.ElapsedMilliseconds};workingSetBytes={Environment.WorkingSet};managedBytes={GC.GetTotalMemory(false)}");
                         main.Close();
                         UiTrace("window closed");
                         Shutdown(0);
@@ -392,8 +402,9 @@ public partial class App : Application
         _instance=new SingleInstance();
         if(!_instance.IsFirst)
         {
-            if(!SingleInstance.ActivateRunning())
-                MessageBox.Show("Η Ελληνική Γραμματεία είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
+            // The stable and preview executables can have the same process name.
+            // Do not activate a possibly unrelated stable window.
+            MessageBox.Show("Η δοκιμαστική έκδοση 1.5 είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία · Preview",MessageBoxButton.OK,MessageBoxImage.Information);
             Shutdown(0);
             return;
         }
@@ -401,9 +412,18 @@ public partial class App : Application
         _interactive=true;
         try
         {
-            var window=new MainWindow();
-            MainWindow=window;
-            window.Show();
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            var presentation=StartupPresentation15.Load();
+            if(presentation.IntroAtStartup)
+            {
+                // Load the reader's reduced-motion preference before showing media.
+                ThemeManager.Load();
+                try{ApprovedIntro15.Play(presentation.IntroLanguage,automatic:true);}
+                catch(Exception ex){UiTrace("INTRO: "+ex.Message);}
+            }
+            var splash=StartupPresentation15.ShowSplash(presentation);
+            try{var window=new MainWindow();MainWindow=window;window.Show();}finally{splash?.Close();}
+            ShutdownMode=ShutdownMode.OnMainWindowClose;
         }
         catch(Exception ex){Fail(true,ex);}
     }
