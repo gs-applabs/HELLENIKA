@@ -1,0 +1,58 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 872,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "MANUAL_TEI_NOTE_BOUNDARY_COLLATION; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "ad6b4b33fd520bd38f0ea9c07cfd883f15faa8a7",
+    "job": 154183990279,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-307E-terpsichore-sections-059-075-el.json",
+        "count": 2
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "5.69.2",
+      "label": "Ενότητα 5.69.2",
+      "grc_characters": 307,
+      "source_grc_sha256": "5fe1900de7b1a554158855dd92d33e6f0140026e3afe730d593de7dd75da25d7",
+      "modern_greek": "Γιατί, όταν προσέλκυσε τότε στην παράταξή του τον αθηναϊκό λαό που προηγουμένως ήταν αποκλεισμένος από όλα, μετονόμασε τις φυλές και τις έκανε περισσότερες από όσες ήταν. Όρισε λοιπόν δέκα φυλάρχους αντί για τέσσερις και κατένειμε τους δήμους σε δέκα ομάδες μεταξύ των φυλών. Και αφού πήρε με το μέρος του τον λαό, υπερίσχυσε κατά πολύ των αντιπάλων του.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6abe0757f7151d0bb6dccab3e8f8cf80e9af4b2c",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-307E-terpsichore-sections-059-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_note": "Manually collated: canonical corpus joins two adjacent words after TEI note removal; restored word boundary in candidate. All lexical text identical."
+    },
+    {
+      "ref": "5.73.1",
+      "label": "Ενότητα 5.73.1",
+      "grc_characters": 279,
+      "source_grc_sha256": "d421b91379dded04a343a7bfada9766d52b340268da481ccfe53224585a29c68",
+      "modern_greek": "Αυτοί λοιπόν, αφού φυλακίστηκαν, θανατώθηκαν. Ύστερα οι Αθηναίοι ανακάλεσαν τον Κλεισθένη και τις επτακόσιες οικογένειες που είχαν εκδιωχθεί από τον Κλεομένη και έστειλαν πρέσβεις στις Σάρδεις, θέλοντας να συνάψουν συμμαχία με τους Πέρσες. Γιατί γνώριζαν ότι οι Λακεδαιμόνιοι και ο Κλεομένης είχαν πλέον γίνει εχθροί τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "6abe0757f7151d0bb6dccab3e8f8cf80e9af4b2c",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-307E-terpsichore-sections-059-075-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_note": "Manually collated: canonical corpus joins two adjacent words after TEI note removal; restored word boundary in candidate. All lexical text identical."
+    }
+  ]
+}
