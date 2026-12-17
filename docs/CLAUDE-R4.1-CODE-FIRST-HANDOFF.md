@@ -128,3 +128,10 @@ One deployment pin in Hellenika.Desktop.Wpf/OpsisWpfPin.props retains the existi
 - Prior project conversation records `GS-App-Labs-Intros-30fps.zip`, HELLENIKA V2, 1920×1080, 30 fps, 15 seconds, H.264/AAC MP4. Preserve V2 unchanged. Actual ZIP, exact member name and original SHA-256 not accessible in this session. Historical description is not the video itself.
 - Existing installer recovery run 49515720332: SHA-256 passed; innoextract failed before a usable file list. No new run started. Do not infer the original is absent from installer.
 - Full recursive production tree response truncated; five known upstream source differences already reconciled. No full convergence claim. Remaining external gates: original video, approved exact 0.7.0 WPF distribution and final branch reconciliation. No build/test/certification. Provisional HELLENIKA weighted functional inventory remains 82/90 (91.11%); 45 cumulative HELLENIKA source commits. Registry: 3954f3d5e64f75fd17b9d1b7ddbe90e15724708d.
+
+
+## V2 technical admission — source-only follow-up
+
+The existing importer now inspects the exact independently hash-approved bytes with local ffprobe before creating any project files. Expected recorded V2 profile: 1920x1080 H.264/AAC, one video/audio stream, nominal and average 30 fps, 450 decoded frames, 15-second container duration (one-frame tolerance). No transcoding or approval generation; the original is never overwritten. ffprobe must be installed locally (or supplied via --ffprobe); missing tool, timeout or mismatch blocks import. A profile mismatch requires independent provenance reconciliation, never silent conversion. Frame-rate metadata and count do not establish every frame timestamp, brand identity, visual correctness or Windows codec playback. Claude owns real-master inspection, timing verification and native QA.
+
+Original V2 and original ZIP still unavailable; no import, render, build, test, certification or production promotion performed. The source change is isolated to the existing 1.5 preview branch and preserves main's parallel editorial work.
