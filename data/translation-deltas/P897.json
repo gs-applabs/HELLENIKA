@@ -1,0 +1,236 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 897,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "de799f79a1dd15d17aac725d766da99b35c37a12",
+    "job": 154322891616,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+        "count": 17
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "7.89.1",
+      "label": "Ενότητα 7.89.1",
+      "grc_characters": 328,
+      "source_grc_sha256": "fbd4798073b3d5d7ac5067098f9a566838ed88c661a58b50785ab0a65153a3d9",
+      "modern_greek": "Ο αριθμός των τριήρεων έφτασε τις χίλιες διακόσιες επτά. Τις συνεισέφεραν οι ακόλουθοι: οι Φοίνικες μαζί με τους Συρίους της Παλαιστίνης τριακόσιες, με την εξής εξάρτυση: στο κεφάλι φορούσαν κράνη κατασκευασμένα με τρόπο που έμοιαζε πολύ με τον ελληνικό, ήταν ντυμένοι με λινά θωράκια και είχαν ασπίδες χωρίς στεφάνη και ακόντια.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.89.2",
+      "label": "Ενότητα 7.89.2",
+      "grc_characters": 258,
+      "source_grc_sha256": "9920d6d5c5e333ec7fbee93bab444f44b65918bdaaeb1d44fa54f9e6c87ab03b",
+      "modern_greek": "Αυτοί οι Φοίνικες παλαιότερα κατοικούσαν, όπως λένε οι ίδιοι, κοντά στην Ερυθρά Θάλασσα. Από εκεί πέρασαν στην παράκτια περιοχή της Συρίας, όπου κατοικούν. Αυτό το μέρος της Συρίας και ολόκληρη η περιοχή έως την Αίγυπτο ονομάζεται Παλαιστίνη. Οι Αιγύπτιοι συνεισέφεραν διακόσια πλοία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.89.3",
+      "label": "Ενότητα 7.89.3",
+      "grc_characters": 205,
+      "source_grc_sha256": "fe244ab35d5926ba5f5559010cd4e0a6d89d8529482e16378af81b930d6b6ccf",
+      "modern_greek": "Αυτοί φορούσαν στο κεφάλι πλεκτά κράνη, είχαν κοίλες ασπίδες με μεγάλες στεφάνες, δόρατα για ναυμαχίες και μεγάλα τσεκούρια. Οι περισσότεροι από αυτούς φορούσαν θώρακες και είχαν μεγάλες μαχαίρες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.90.1",
+      "label": "Ενότητα 7.90.1",
+      "grc_characters": 368,
+      "source_grc_sha256": "6cebe70deaa7aba0232691408e219632f9b3730114d23e3b1cc6ef01434584c5",
+      "modern_greek": "Έτσι ήταν εξαρτυμένοι αυτοί. Οι Κύπριοι συνεισέφεραν εκατόν πενήντα πλοία και είχαν την εξής εξάρτυση: οι βασιλιάδες τους είχαν τυλίξει το κεφάλι τους με μίτρες, ενώ οι υπόλοιποι φορούσαν χιτώνες και κατά τα άλλα ήταν εξαρτυμένοι όπως οι Έλληνες. Οι λαοί από τους οποίους κατάγονται είναι οι ακόλουθοι: άλλοι προέρχονται από τη Σαλαμίνα και την Αθήνα, άλλοι από την Αρκαδία, άλλοι από την Κύθνο, άλλοι από τη Φοινίκη και άλλοι από την Αιθιοπία, όπως λένε οι ίδιοι οι Κύπριοι.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.91.1",
+      "label": "Ενότητα 7.91.1",
+      "grc_characters": 519,
+      "source_grc_sha256": "631d072403597a0b0e87b84f8aba0de42d5ecefca6c25e56994d6b5b5eceaab9",
+      "modern_greek": "Οι Κίλικες συνεισέφεραν εκατό πλοία. Αυτοί φορούσαν στο κεφάλι ντόπια κράνη, αντί για ασπίδες είχαν ελαφρά προστατευτικά από ακατέργαστο δέρμα βοδιού και φορούσαν μάλλινους χιτώνες. Καθένας είχε δύο ακόντια και ένα ξίφος κατασκευασμένο με τρόπο που έμοιαζε πολύ με τις αιγυπτιακές μαχαίρες. Αυτοί παλαιότερα ονομάζονταν Υπαχαιοί, αλλά πήραν το όνομά τους από τον Κίλικα, γιο του Φοίνικα Αγήνορα. Οι Πάμφυλοι συνεισέφεραν τριάντα πλοία, εξοπλισμένοι με ελληνικά όπλα. Αυτοί οι Πάμφυλοι κατάγονται από εκείνους που διασκορπίστηκαν από την Τροία μαζί με τον Αμφίλοχο και τον Κάλχαντα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.92.1",
+      "label": "Ενότητα 7.92.1",
+      "grc_characters": 397,
+      "source_grc_sha256": "8c6b02c4c7f63016b52e09cd7d88c21d4e9ca4043b9bd888782fe37f899ba5ff",
+      "modern_greek": "Οι Λύκιοι συνεισέφεραν πενήντα πλοία, φορώντας θώρακες και περικνημίδες. Είχαν τόξα από ξύλο κρανιάς, καλαμένια βέλη χωρίς φτερά και ακόντια, ενώ από τους ώμους τους κρεμόταν δέρμα κατσίκας. Στο κεφάλι φορούσαν πίλινα καλύμματα στεφανωμένα με φτερά. Είχαν επίσης εγχειρίδια και δρεπάνια. Οι Λύκιοι ονομάζονταν Τερμίλες και κατάγονταν από την Κρήτη· από τον Λύκο, τον γιο του Αθηναίου Πανδίονα, πήραν το νέο τους όνομα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.93.1",
+      "label": "Ενότητα 7.93.1",
+      "grc_characters": 300,
+      "source_grc_sha256": "87be17b89102fe01e0c609b51077a87538213c51fac9ec38ff3de423b15bbe7c",
+      "modern_greek": "Οι Δωριείς της Ασίας συνεισέφεραν τριάντα πλοία, είχαν ελληνικά όπλα και κατάγονταν από την Πελοπόννησο. Οι Κάρες συνεισέφεραν εβδομήντα πλοία και κατά τα άλλα ήταν εξαρτυμένοι όπως οι Έλληνες, αλλά είχαν και δρεπάνια και εγχειρίδια. Πώς ονομάζονταν αυτοί παλαιότερα έχει ήδη ειπωθεί στα πρώτα μέρη της αφήγησής μου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.94.1",
+      "label": "Ενότητα 7.94.1",
+      "grc_characters": 271,
+      "source_grc_sha256": "ba5ee83ab80a729474b0cc3627d9405ffa22d131b164712e7c29afa6e85080cd",
+      "modern_greek": "Οι Ίωνες συνεισέφεραν εκατό πλοία, εξαρτυμένοι όπως οι Έλληνες. Όσο οι Ίωνες κατοικούσαν στην περιοχή της Πελοποννήσου που σήμερα ονομάζεται Αχαΐα, πριν φτάσουν στην Πελοπόννησο ο Δαναός και ο Ξούθος, ονομάζονταν, όπως λένε οι Έλληνες, Αιγιαλείς Πελασγοί. Από τον Ίωνα, γιο του Ξούθου, ονομάστηκαν Ίωνες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.95.1",
+      "label": "Ενότητα 7.95.1",
+      "grc_characters": 297,
+      "source_grc_sha256": "867edc475dd1f53ea09d95e03b430207b5726348e132ba932b74c7e1a85b32b9",
+      "modern_greek": "Οι νησιώτες συνεισέφεραν δεκαεπτά πλοία, οπλισμένοι όπως οι Έλληνες. Και αυτός ο λαός ήταν πελασγικός, αργότερα όμως ονομάστηκε ιωνικός για τον ίδιο λόγο που ονομάστηκαν έτσι οι Ίωνες των δώδεκα πόλεων που προέρχονταν από την Αθήνα. Οι Αιολείς συνεισέφεραν εξήντα πλοία, ήταν εξαρτυμένοι όπως οι Έλληνες και παλαιότερα ονομάζονταν Πελασγοί, σύμφωνα με την ελληνική παράδοση.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.95.2",
+      "label": "Ενότητα 7.95.2",
+      "grc_characters": 258,
+      "source_grc_sha256": "63e96c775fd7950b4cba1c103b49cf4c02fa6f9442a51342da5036fffd276dca",
+      "modern_greek": "Οι κάτοικοι του Ελλησπόντου, εκτός από τους Αβυδηνούς —γιατί οι Αβυδηνοί είχαν λάβει διαταγή από τον βασιλιά να μείνουν στον τόπο τους ως φύλακες των γεφυρών—, και οι υπόλοιποι που εκστράτευαν από τον Πόντο συνεισέφεραν εκατό πλοία και ήταν εξοπλισμένοι όπως οι Έλληνες. Αυτοί ήταν άποικοι των Ιώνων και των Δωριέων.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.96.1",
+      "label": "Ενότητα 7.96.1",
+      "grc_characters": 300,
+      "source_grc_sha256": "d6c7dc4ad727a5314bf6a870c7c389d638ecfaa31ba92d2bfb76e00841903ab6",
+      "modern_greek": "Σε όλα τα πλοία επέβαιναν ως μάχιμοι άνδρες Πέρσες, Μήδοι και Σάκες. Τα πλοία που έπλεαν καλύτερα τα συνεισέφεραν οι Φοίνικες, και από τους Φοίνικες οι Σιδώνιοι. Όλοι αυτοί, όπως και όσοι από τους λαούς τους είχαν ενταχθεί στο πεζικό, είχαν ο καθένας ντόπιους αρχηγούς, τους οποίους δεν μνημονεύω, αφού δεν είμαι υποχρεωμένος να τους συμπεριλάβω στην ιστορική μου αφήγηση.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.96.2",
+      "label": "Ενότητα 7.96.2",
+      "grc_characters": 295,
+      "source_grc_sha256": "63169643f1371869b06d4adb6a8bcaf1cda02eb51f2add0ceb500a9e4ffab9a0",
+      "modern_greek": "Γιατί οι αρχηγοί δεν ήταν άξιοι του αντίστοιχου λαού τους, και σε κάθε λαό όσες ήταν οι πόλεις τόσοι ήταν και οι αρχηγοί. Ακολουθούσαν όχι ως στρατηγοί, αλλά ως υποτελείς, όπως και οι υπόλοιποι στρατευμένοι. Άλλωστε τους στρατηγούς που είχαν ολόκληρη την εξουσία και τους διοικητές των επιμέρους λαών, όσοι από αυτούς ήταν Πέρσες, τους έχω ήδη αναφέρει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.97.1",
+      "label": "Ενότητα 7.97.1",
+      "grc_characters": 448,
+      "source_grc_sha256": "1f9d48cf451aa3d613dad96813f6a5ecad848d087bc32508626989c970edb4f2",
+      "modern_greek": "Στρατηγοί του στόλου ήταν ο Αριαβίγνης, γιος του Δαρείου, ο Πρηξάσπης, γιος του Ασπαθίνη, ο Μεγάβαζος, γιος του Μεγαβάτη, και ο Αχαιμένης, γιος του Δαρείου. Του ιωνικού και του καρικού στόλου στρατηγός ήταν ο Αριαβίγνης, γιος του Δαρείου και της κόρης του Γοβρύη. Των Αιγυπτίων στρατηγός ήταν ο Αχαιμένης, αδελφός του Ξέρξη και από τους δύο γονείς, ενώ του υπόλοιπου στόλου στρατηγοί ήταν οι άλλοι δύο. Οι τριακόντοροι, οι πεντηκόντοροι, οι κέρκουροι και τα μακρόστενα πλοία μεταφοράς αλόγων, όλα μαζί, βρέθηκε ότι έφταναν τις τρεις χιλιάδες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.98.1",
+      "label": "Ενότητα 7.98.1",
+      "grc_characters": 358,
+      "source_grc_sha256": "b264a9c0aa2381fcc4cf42b4294d58e11ff8ede7364a7f1c6918d939eb1868b7",
+      "modern_greek": "Από εκείνους που επέβαιναν στα πλοία, μετά τους στρατηγούς, οι πιο ονομαστοί ήταν οι εξής: ο Σιδώνιος Τετράμνηστος, γιος του Ανύσου, ο Τύριος Ματτήν, γιος του Σιρώμου, ο Αράδιος Μέρβαλος, γιος του Αγβάλου, ο Κίλικας Συέννεσις, γιος του Ωρομέδοντα, ο Λύκιος Κυβερνίσκος, γιος του Σίκα, οι Κύπριοι Γόργος, γιος του Χέρσιος, και Τιμώναξ, γιος του Τιμαγόρα, και από τους Κάρες ο Ιστιαίος, γιος του Τύμνη, ο Πίγρης, γιος του Υσσελδώμου, και ο Δαμασίθυμος, γιος του Κανδαύλη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.99.1",
+      "label": "Ενότητα 7.99.1",
+      "grc_characters": 303,
+      "source_grc_sha256": "0d43bc241b6ff4227cc3954aac50f8c6378adcae352194bba9fec3ea99692e94",
+      "modern_greek": "Τους υπόλοιπους διοικητές των σωμάτων δεν τους μνημονεύω, επειδή δεν είναι αναγκαίο. Θαυμάζω όμως ιδιαίτερα την Αρτεμισία, μια γυναίκα που εκστράτευσε εναντίον της Ελλάδας. Όταν πέθανε ο άνδρας της, κατείχε η ίδια την εξουσία και είχε έναν νεαρό γιο· εκστράτευσε από δική της αποφασιστικότητα και ανδρεία, χωρίς να υπάρχει καμία ανάγκη που να την υποχρεώνει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.99.2",
+      "label": "Ενότητα 7.99.2",
+      "grc_characters": 214,
+      "source_grc_sha256": "d4ab228da750074f93e089948d706c9c154e0f71d38fdc1a6cbadfb01d93a28b",
+      "modern_greek": "Το όνομά της ήταν Αρτεμισία, ήταν κόρη του Λύγδαμη και από την πλευρά του πατέρα της καταγόταν από την Αλικαρνασσό, ενώ από την πλευρά της μητέρας της ήταν Κρητικιά. Κυβερνούσε τους Αλικαρνασσείς, τους Κώους, τους Νισυρίους και τους Καλυδνίους και συνεισέφερε πέντε πλοία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.99.3",
+      "label": "Ενότητα 7.99.3",
+      "grc_characters": 313,
+      "source_grc_sha256": "ae6c1d5c0e3f282037cbbc2c81c181ed688074cedfd1f1969cb52ebeacc6b686",
+      "modern_greek": "Από ολόκληρο τον στόλο, μετά τα πλοία των Σιδωνίων, συνεισέφερε τα πιο ονομαστά πλοία και από όλους τους συμμάχους διατύπωσε τις καλύτερες συμβουλές προς τον βασιλιά. Όσο για τις πόλεις που ανέφερα ότι κυβερνούσε, δηλώνω ότι ολόκληρος ο πληθυσμός τους ήταν δωρικός: οι Αλικαρνασσείς κατάγονταν από την Τροιζήνα και οι υπόλοιποι από την Επίδαυρο. Μέχρι εδώ η περιγραφή του ναυτικού στρατεύματος.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "0249479606d07fbb67f2ebb3191a75bf129dfb1f",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309K-polymnia-sections-089-099-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}
