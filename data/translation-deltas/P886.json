@@ -1,0 +1,48 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 886,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_SOURCE_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "2f9f4d541fb6dae740c3595bf41cae7c739711a6",
+    "job": 154289760415,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-308F-erato-sections-075-090-el.json",
+        "count": 1
+      }
+    ],
+    "editorial_revision": "Replaces earlier summarized rendering; canonical Greek source unchanged."
+  },
+  "entries": [
+    {
+      "ref": "6.75.3",
+      "label": "Ενότητα 6.75.3",
+      "grc_characters": 599,
+      "source_grc_sha256": "d9ab738bc67b2849ece82ef8685690c4855482d7a1a7fa35c39a410f5b5b5108",
+      "modern_greek": "Ο Κλεομένης, όταν πήρε το σιδερένιο εργαλείο, άρχισε να τραυματίζει τον εαυτό του από τις κνήμες. Τα τραύματα που προκαλούσε με τομές κατά μήκος εκτείνονταν από τις κνήμες στους μηρούς, από τους μηρούς στα ισχία και στα λαγόνια, ώσπου έφτασαν στην κοιλιά· εκεί προκάλεσε εκτεταμένα τραύματα και πέθανε με αυτόν τον τρόπο. Σύμφωνα με τους περισσότερους Έλληνες, αυτό συνέβη επειδή είχε πείσει την Πυθία να εκφέρει όσα ειπώθηκαν σχετικά με τον Δημάρατο· σύμφωνα μόνο με τους Αθηναίους, επειδή, εισβάλλοντας στην Ελευσίνα, είχε λεηλατήσει τον ιερό περίβολο των θεαινών· σύμφωνα με τους Αργείους, επειδή είχε βγάλει από το ιερό τους, του Άργου, τους Αργείους που είχαν καταφύγει εκεί από τη μάχη και τους είχε κατασφάξει, και επειδή, περιφρονώντας το ίδιο το ιερό άλσος, το είχε πυρπολήσει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "68bc4cdfd3f0150809d8d90d392ca033e6f01ac1",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-308F-erato-sections-075-090-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_markup": [
+        "HISTORICAL_SELF_INJURY_RENDERED_IN_CLINICAL_LANGUAGE"
+      ]
+    }
+  ]
+}
