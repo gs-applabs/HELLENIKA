@@ -1,0 +1,268 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 894,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "c345043fc9d5d47c50a7651eca9ea7c71305c174",
+    "job": 154319114204,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+        "count": 19
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "7.56.1",
+      "label": "Ενότητα 7.56.1",
+      "grc_characters": 170,
+      "source_grc_sha256": "2aa8834e5bed5aaa944626f3897f1b8a909584af3a2dedf63144f59bdda461d7",
+      "modern_greek": "Όταν ο Ξέρξης πέρασε στην Ευρώπη, παρακολουθούσε τον στρατό να διαβαίνει κάτω από τα χτυπήματα των μαστιγίων. Ο στρατός του πέρασε σε επτά ημέρες και επτά νύχτες, χωρίς να σταματήσει ούτε στιγμή.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.56.2",
+      "label": "Ενότητα 7.56.2",
+      "grc_characters": 258,
+      "source_grc_sha256": "f7d0c9c5ada5399d26fe1dc4eec9447eaf9701bce246a9a993cb92274c3de766",
+      "modern_greek": "Λέγεται ότι τότε, όταν ο Ξέρξης είχε πια περάσει τον Ελλήσποντο, ένας άνθρωπος από τον Ελλήσποντο είπε: «Δία, γιατί πήρες τη μορφή ενός Πέρση και, αντί για Δίας, ονομάστηκες Ξέρξης και θέλεις να καταστρέψεις συθέμελα την Ελλάδα, φέρνοντας μαζί σου όλους τους ανθρώπους; Γιατί μπορούσες να τα κάνεις αυτά και χωρίς εκείνους».",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.57.1",
+      "label": "Ενότητα 7.57.1",
+      "grc_characters": 370,
+      "source_grc_sha256": "8d7e9a7dbc4ab66f8b0d3d5593bc49dc46ccb24a7a66a9678413666468d9088f",
+      "modern_greek": "Όταν πέρασαν όλοι και ξεκίνησαν την πορεία τους, τους παρουσιάστηκε ένα μεγάλο προμήνυμα, στο οποίο ο Ξέρξης δεν έδωσε καμία σημασία, μολονότι ήταν εύκολο να ερμηνευτεί: μια φοράδα γέννησε λαγό. Το προμήνυμα αυτό ήταν εύκολο να ερμηνευτεί ως εξής: ο Ξέρξης έμελλε να οδηγήσει τον στρατό του εναντίον της Ελλάδας με τη μεγαλύτερη έπαρση και μεγαλοπρέπεια, αλλά στην επιστροφή θα έφτανε στο ίδιο μέρος τρέχοντας για να σώσει τη ζωή του. Και στις Σάρδεις τού είχε παρουσιαστεί ένα άλλο προμήνυμα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.57.2",
+      "label": "Ενότητα 7.57.2",
+      "grc_characters": 193,
+      "source_grc_sha256": "0a9cf0ca24fb9e6218932a71983720ac794a88be3a2d4b3c3b381766aca6a355",
+      "modern_greek": "Μια μουλάρα είχε γεννήσει ένα μουλάρι με δύο είδη γεννητικών οργάνων, αρσενικά και θηλυκά· τα αρσενικά βρίσκονταν από πάνω. Χωρίς να δώσει καμία σημασία σε κανένα από τα δύο προμηνύματα, συνέχισε να προχωρεί, και μαζί του ο στρατός της ξηράς.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.58.1",
+      "label": "Ενότητα 7.58.1",
+      "grc_characters": 89,
+      "source_grc_sha256": "8a887332ab67f99711e2ca618d381e3132b36e43ab11f872fcf822b2dbf81208",
+      "modern_greek": "Ο στόλος, βγαίνοντας από τον Ελλήσποντο, ταξίδευε κοντά στην ακτή, ακολουθώντας αντίθετη κατεύθυνση από τον στρατό της ξηράς.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.58.2",
+      "label": "Ενότητα 7.58.2",
+      "grc_characters": 353,
+      "source_grc_sha256": "f759c9b139603b67ee2a33c8cfbc395fc63ac1256519e62f4bb5f94a9c9fcd5c",
+      "modern_greek": "Ο στόλος δηλαδή έπλεε προς τη δύση, με προορισμό το ακρωτήριο Σαρπηδόνιο, όπου είχε λάβει διαταγή να περιμένει όταν θα έφτανε. Ο στρατός της ξηράς, αντίθετα, κατευθυνόταν προς την αυγή και την ανατολή του ήλιου, διασχίζοντας τη Χερσόνησο, με τον τάφο της Έλλης, της κόρης του Αθάμαντα, στα δεξιά του και την πόλη Καρδία στα αριστερά του. Πέρασε επίσης μέσα από μια πόλη που ονομάζεται Αγορά.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.58.3",
+      "label": "Ενότητα 7.58.3",
+      "grc_characters": 303,
+      "source_grc_sha256": "0bcd2142595cf4773ef9c21ab749085ec750fd7e63dd3e0a2016b7563f088a90",
+      "modern_greek": "Από εκεί, παρακάμπτοντας τον κόλπο που ονομάζεται Μέλας και τον ποταμό Μέλανα, του οποίου το ρεύμα δεν επαρκούσε τότε για τον στρατό και στέρεψε, πέρασε αυτόν τον ποταμό, από τον οποίο έχει πάρει το όνομά του και ο κόλπος. Έπειτα προχωρούσε προς τη δύση, περνώντας δίπλα από την αιολική πόλη Αίνο και τη Στεντορίδα λίμνη, ώσπου έφτασε στον Δορίσκο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.59.1",
+      "label": "Ενότητα 7.59.1",
+      "grc_characters": 267,
+      "source_grc_sha256": "04ce6570fc8ef524a5daa6e7697c9acc6ad3f9608b1dbf3007c4a3983b70c4f1",
+      "modern_greek": "Ο Δορίσκος είναι μια ακτή και μια μεγάλη πεδιάδα της Θράκης, την οποία διασχίζει ένας μεγάλος ποταμός, ο Έβρος. Εκεί είχε χτιστεί βασιλικό οχυρό, που ονομάζεται και αυτό Δορίσκος, και ο Δαρείος είχε εγκαταστήσει σε αυτό περσική φρουρά από την εποχή που εκστράτευε εναντίον των Σκυθών.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.59.2",
+      "label": "Ενότητα 7.59.2",
+      "grc_characters": 363,
+      "source_grc_sha256": "6d6c73dbb920a6d438b30b059719de9fc8a1b3300a256cd9a7c47676d190524d",
+      "modern_greek": "Ο Ξέρξης έκρινε λοιπόν ότι ο τόπος ήταν κατάλληλος για να παρατάξει και να καταμετρήσει τον στρατό του, και αυτό έκανε. Όταν όλα τα πλοία έφτασαν στον Δορίσκο, οι ναύαρχοι, κατόπιν διαταγής του Ξέρξη, τα οδήγησαν στην παρακείμενη ακτή, όπου έχουν χτιστεί η Σάλη των Σαμοθρακών και η Ζώνη και η οποία καταλήγει στο ονομαστό ακρωτήριο Σέρρειο. Η περιοχή αυτή ανήκε παλαιότερα στους Κίκονες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.59.3",
+      "label": "Ενότητα 7.59.3",
+      "grc_characters": 134,
+      "source_grc_sha256": "3e95702544a534a3267fc755f3e9fc8ca3ed8d289c00e48550d02ac93f97c9b7",
+      "modern_greek": "Αφού προσέγγισαν αυτή την ακτή, ανέσυραν τα πλοία στη στεριά για να τα αφήσουν να ξεκουραστούν. Στο μεταξύ ο Ξέρξης καταμετρούσε τον στρατό του στον Δορίσκο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.60.1",
+      "label": "Ενότητα 7.60.1",
+      "grc_characters": 197,
+      "source_grc_sha256": "e7bad8db6bc1477eb38ed1423bbde2609af92c18b07a715f9453f4dfa9d8322c",
+      "modern_greek": "Πόσους άνδρες συνεισέφερε αριθμητικά κάθε λαός, δεν μπορώ να το πω με ακρίβεια, γιατί κανένας άνθρωπος δεν το αναφέρει. Το πλήθος όμως ολόκληρου του πεζικού βρέθηκε ότι ήταν ένα εκατομμύριο επτακόσιες χιλιάδες.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.60.2",
+      "label": "Ενότητα 7.60.2",
+      "grc_characters": 259,
+      "source_grc_sha256": "8755b344ce0febf36e456483cb4ba05aa68cefa222150a3ff4c270fec52fdfb6",
+      "modern_greek": "Τους καταμέτρησαν με τον ακόλουθο τρόπο: συγκέντρωσαν σε έναν χώρο δέκα χιλιάδες ανθρώπους, τους έβαλαν όσο πιο πυκνά μπορούσαν και χάραξαν εξωτερικά έναν κύκλο γύρω τους. Αφού χάραξαν τον κύκλο και άφησαν τους δέκα χιλιάδες να φύγουν, έχτισαν κατά μήκος του κύκλου ένα πέτρινο περίφραγμα, που έφτανε σε ύψος έως τον ομφαλό ενός άνδρα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.60.3",
+      "label": "Ενότητα 7.60.3",
+      "grc_characters": 145,
+      "source_grc_sha256": "aad68e978ea8c78fe09afc5836987001ef1ca27ae84d27342236ab1060e54961",
+      "modern_greek": "Αφού το κατασκεύασαν, έβαζαν άλλους άνδρες μέσα στον περιφραγμένο χώρο, ώσπου τους καταμέτρησαν όλους με αυτόν τον τρόπο. Μετά την καταμέτρηση τους παρέταξαν κατά έθνη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.61.1",
+      "label": "Ενότητα 7.61.1",
+      "grc_characters": 422,
+      "source_grc_sha256": "115c5c4bb4beb5a86d9c8b95a50edae457e47084a3758f6707b977679e59dfc6",
+      "modern_greek": "Εκείνοι που συμμετείχαν στην εκστρατεία ήταν οι ακόλουθοι. Οι Πέρσες ήταν εξοπλισμένοι ως εξής: στο κεφάλι φορούσαν μαλακά καλύμματα από πίλημα, που ονομάζονται τιάρες, και στο σώμα πολύχρωμους χιτώνες με μανίκια, […] με όψη σιδερένιων λεπιών που έμοιαζαν με λέπια ψαριού. Στα πόδια φορούσαν αναξυρίδες, δηλαδή παντελόνια, και αντί για ασπίδες είχαν πλεκτές ασπίδες από λυγαριά· από κάτω κρέμονταν οι φαρέτρες τους. Είχαν κοντά δόρατα, μεγάλα τόξα και βέλη από καλάμι, καθώς και εγχειρίδια που κρέμονταν από τη ζώνη δίπλα στον δεξιό μηρό.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_markup": [
+        "TEI note marker 1; gap reason=ellipsis preserved as […] in translation.",
+        "Canonical collation: TEI editorial note numeral excluded; no lexical change."
+      ]
+    },
+    {
+      "ref": "7.61.2",
+      "label": "Ενότητα 7.61.2",
+      "grc_characters": 165,
+      "source_grc_sha256": "9378fee03ff5c8f01687cad6099c4f386f77eb4d2466ee89e31fd38b7a95460b",
+      "modern_greek": "Αρχηγό είχαν τον Οτάνη, πατέρα της Άμηστρης, της συζύγου του Ξέρξη. Παλαιότερα οι Έλληνες τους ονόμαζαν Κηφήνες, ενώ οι ίδιοι και οι γειτονικοί λαοί τούς ονόμαζαν Αρταίους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.61.3",
+      "label": "Ενότητα 7.61.3",
+      "grc_characters": 257,
+      "source_grc_sha256": "0afac750f43c8992598de7ba526404cb952801f3b4984c2902ac4a6c7ca32627",
+      "modern_greek": "Όταν όμως ο Περσέας, γιος της Δανάης και του Δία, έφτασε στον Κηφέα, τον γιο του Βήλου, και πήρε για σύζυγο την κόρη του Ανδρομέδα, απέκτησε έναν γιο, στον οποίο έδωσε το όνομα Πέρσης, και τον άφησε εκεί· γιατί ο Κηφέας δεν είχε αρσενικό απόγονο. Από αυτόν λοιπόν πήραν το όνομά τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.62.1",
+      "label": "Ενότητα 7.62.1",
+      "grc_characters": 332,
+      "source_grc_sha256": "be84dc75a183ebf8dd6ea1a52d71445c1fbd8adedd71e348c7f1fe88a9390709",
+      "modern_greek": "Οι Μήδοι εκστράτευαν με την ίδια ακριβώς ενδυμασία και εξάρτυση· γιατί αυτή είναι μηδική και όχι περσική. Αρχηγό οι Μήδοι είχαν τον Τιγράνη, έναν Αχαιμενίδη. Παλαιότερα όλοι τους ονόμαζαν Αρίους, όταν όμως η Μήδεια από την Κολχίδα έφτασε από την Αθήνα σε αυτούς τους Αρίους, άλλαξαν και αυτοί το όνομά τους. Έτσι μιλούν οι ίδιοι οι Μήδοι για τον εαυτό τους.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.62.2",
+      "label": "Ενότητα 7.62.2",
+      "grc_characters": 246,
+      "source_grc_sha256": "c91937b648a24d78f4a14bf93bfd01213f4c59532e671c84e9677a1d63500d52",
+      "modern_greek": "Οι Κίσσιοι που εκστράτευαν ήταν κατά τα άλλα εξοπλισμένοι όπως οι Πέρσες, αλλά αντί για τα καλύμματα από πίλημα φορούσαν μίτρες. Αρχηγός των Κισσίων ήταν ο Ανάφης, γιος του Οτάνη. Οι Υρκάνιοι ήταν εξοπλισμένοι όπως οι Πέρσες και είχαν αρχηγό τον Μεγάπανο, που αργότερα έγινε διοικητής της Βαβυλώνας.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "7.63.1",
+      "label": "Ενότητα 7.63.1",
+      "grc_characters": 399,
+      "source_grc_sha256": "ef5d84d6b21dde6160a5f0f1df174bb620cfb2886ef475c56028eded9eb76cd7",
+      "modern_greek": "Οι Ασσύριοι που εκστράτευαν φορούσαν στο κεφάλι χάλκινα κράνη και άλλα, πλεγμένα με κάποιον βαρβαρικό τρόπο που δεν είναι εύκολο να περιγραφεί. Είχαν ασπίδες, δόρατα και εγχειρίδια παρόμοια με τα αιγυπτιακά, καθώς και ξύλινα ρόπαλα ενισχυμένα με σιδερένια εξογκώματα και λινά θωράκια. Αυτούς οι Έλληνες τούς ονομάζουν Σύριους, ενώ οι βάρβαροι τους ονόμαζαν Ασσύριους. Ανάμεσά τους βρίσκονταν και οι Χαλδαίοι. Αρχηγός τους ήταν ο Οτάσπης, γιος του Αρταχαίου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "f74d1a36cbe828126475daa77e0efc9dcd603f9e",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-309H-polymnia-sections-056-063-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+      "editorial_markup": [
+        "TEI editorial note marker 1; not part of translated narrative.",
+        "Canonical collation: TEI editorial note numeral excluded; no lexical change."
+      ]
+    }
+  ]
+}
