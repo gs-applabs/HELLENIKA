@@ -62,12 +62,13 @@ jobs:
       - name: Test full silent install and uninstall
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $target=Join-Path $env:TEMP ('Hellenika-production-'+[Guid]::NewGuid().ToString('N'))
           $p=Start-Process (Join-Path $pwd 'dist/HELLENIKA-1.1.2-BETA-Setup.exe') -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw 'Production install failed' }
           if ((Get-FileHash "$target/Data/hellenika-content.zip").Hash.ToLowerInvariant() -ne '77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716') { throw 'Installed corpus mismatch' }
           foreach ($arg in @('--verify-production','--smoke-ui','--smoke-reader')) {
-            $p=Start-Process "$target/HELLENIKA.exe" -ArgumentList $arg -Wait -PassThru
+            $p=Invoke-AppCheck "$target/HELLENIKA.exe" $arg
             if ($p.ExitCode -ne 0) { throw "Installed app failed: $arg" }
           }
           $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru

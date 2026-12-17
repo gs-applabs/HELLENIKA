@@ -52,8 +52,9 @@ jobs:
       - name: Noninteractive corpus smoke test on Windows
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--verify-overlay' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--verify-overlay'
           Write-Host "WPF process exit code: $($result.ExitCode)"
           if (Test-Path "$env:TEMP/Hellenika-WPF-verify-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-verify-success.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-verify-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-verify-error.txt" }
@@ -63,8 +64,9 @@ jobs:
       - name: XAML and window startup smoke test on Windows
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-ui' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--smoke-ui'
           Write-Host "Window smoke exit code: $($result.ExitCode)"
           if (Test-Path "$env:TEMP/Hellenika-WPF-ui-trace.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-trace.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-ui-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-error.txt" }
@@ -73,32 +75,36 @@ jobs:
       - name: Print paginator and polytonic alphabet smoke test on Windows
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-print' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--smoke-print'
           if (Test-Path "$env:TEMP/Hellenika-WPF-print-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-print-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-print-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-print-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-print-success.txt")) { throw 'Print paginator / alphabet smoke failed' }
       - name: Validate TOC and local exports on Windows
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-toc' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--smoke-toc'
           if (Test-Path "$env:TEMP/Hellenika-WPF-toc-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-toc-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-toc-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-toc-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-toc-success.txt")) { throw 'Table-of-contents export test failed' }
       - name: A5 margins, facing pages and all export modes on Windows
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-a5' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--smoke-a5'
           if (Test-Path "$env:TEMP/Hellenika-WPF-a5-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-a5-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-a5-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-a5-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-a5-success.txt")) { throw 'A5 export and facing-page smoke failed' }
       - name: Verify printed page numbering, clickable contents and full back-cover
         shell: pwsh
         run: |
+          . ./tools/app-check.ps1
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
-          $result = Start-Process -FilePath $exe -ArgumentList '--smoke-book-layout' -Wait -PassThru
+          $result = Invoke-AppCheck $exe '--smoke-book-layout'
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt")) { throw 'A5 book layout failed' }
