@@ -47,6 +47,8 @@ public partial class MainWindow : Window
         ThemeButton.Content=ThemeManager.Label;
         ReaderPaper15.SelectedIndex=ThemeManager.ReaderPaperMode;
         FontChoice.SelectedIndex=ThemeManager.ReaderFontChoice;
+        if(ThemeManager.ReaderFontName is string savedFont){var item=FontChoice.Items.OfType<ComboBoxItem>().FirstOrDefault(i=>Equals(i.Content,savedFont));if(item==null&&Fonts.SystemFontFamilies.Any(f=>f.Source==savedFont)){item=new ComboBoxItem{Content=savedFont};FontChoice.Items.Add(item);}if(item!=null)FontChoice.SelectedItem=item;}
+        AlignmentChoice.SelectedIndex=ThemeManager.ReaderAlignment;HyphenationChoice.IsChecked=ThemeManager.ReaderHyphenation;
         MarginChoice.SelectedIndex=ThemeManager.ReaderMarginChoice;
         _readerTypographyReady=true;
         SizeChanged+=(_,e)=>UpdateHeader15(e.NewSize.Width);
@@ -56,8 +58,9 @@ public partial class MainWindow : Window
         LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         RightReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         ThirdReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
+        foreach(var rich in new[]{LeftTypeset,RightTypeset,ThirdTypeset})rich.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
         ReaderTypography_OnChanged(this,new SelectionChangedEventArgs(Selector.SelectionChangedEvent,new List<object>(),new List<object>()));
-        _viewModel.PropertyChanged+=(_,args)=>{if(args.PropertyName==nameof(MainViewModel.TocSelectedIndex)||args.PropertyName==nameof(MainViewModel.SelectedWork))_speech.Stop();};
+        _viewModel.PropertyChanged+=(_,args)=>{if(args.PropertyName==nameof(MainViewModel.TocSelectedIndex)||args.PropertyName==nameof(MainViewModel.SelectedWork))_speech.Stop();if(args.PropertyName==nameof(MainViewModel.ReaderMode))Dispatcher.BeginInvoke(new Action(RefreshTypeset));};
         _viewModel.FindHit+=ShowFindHit;
         _autosave.Tick+=(_,_)=>SaveNow();
         _autosave.Start();
@@ -142,6 +145,12 @@ public partial class MainWindow : Window
             if(pane>=readers.Length||start+length>readers[pane].Text.Length)return;
             foreach(var other in readers)other.SelectionLength=0;
             var box=readers[pane];
+            var rich=new[]{LeftTypeset,RightTypeset,ThirdTypeset}[pane];
+            if(rich.IsVisible&&rich.Document.Blocks.FirstBlock is Paragraph paragraph&&paragraph.Inlines.FirstInline is Run run)
+            {
+                var from=run.ContentStart.GetPositionAtOffset(start);var to=run.ContentStart.GetPositionAtOffset(start+length);
+                if(from!=null&&to!=null){var prior=Keyboard.FocusedElement;rich.Focus();rich.Selection.Select(from,to);rich.UpdateLayout();var rect=from.GetCharacterRect(LogicalDirection.Forward);rich.ScrollToVerticalOffset(Math.Max(0,rich.VerticalOffset+rect.Y-rich.ViewportHeight/3));prior?.Focus();return;}
+            }
             // WPF draws the highlight of a text box only once it has had the keyboard.
             var focused=Keyboard.FocusedElement;
             box.Focus();
@@ -437,14 +446,14 @@ public partial class MainWindow : Window
     private void ToggleToc_OnClick(object sender,RoutedEventArgs e)=>TocPanel.Visibility=TocPanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
     private void ReaderScroll_OnChanged(object sender,ScrollChangedEventArgs e)
     {
-        if(_syncing || SyncScroll.IsChecked!=true || e.VerticalChange==0 || !RightReader.IsVisible || !_focused)return;
-        if(sender is not TextBox source || e.OriginalSource is not ScrollViewer scroll)return;
+        if(_syncing || SyncScroll.IsChecked!=true || e.VerticalChange==0 || !_focused)return;
+        if(sender is not TextBoxBase source || e.OriginalSource is not ScrollViewer scroll)return;
         if(scroll.ScrollableHeight<=0 || !source.IsVisible)return;
         double fraction=Math.Clamp(scroll.VerticalOffset/scroll.ScrollableHeight,0,1);
         _syncing=true;
         try
         {
-            foreach(var target in new[]{LeftReader,RightReader,ThirdReader})
+            foreach(var target in new TextBoxBase[]{LeftReader,RightReader,ThirdReader,LeftTypeset,RightTypeset,ThirdTypeset})
             {
                 if(ReferenceEquals(target,source)||!target.IsVisible)continue;
                 double offset=fraction*Math.Max(0,target.ExtentHeight-target.ViewportHeight);
@@ -893,12 +902,59 @@ public partial class MainWindow : Window
     }
     private void ReaderTypography_OnChanged(object sender,SelectionChangedEventArgs e)
     {
-        if(LeftReader==null||RightReader==null||ThirdReader==null||FontChoice==null||MarginChoice==null)return;
+        if(!_readerTypographyReady||LeftReader==null||RightReader==null||ThirdReader==null||FontChoice==null||MarginChoice==null||AlignmentChoice==null||HyphenationChoice==null)return;
         string family=(FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString()??"Georgia";
         double padding=MarginChoice.SelectedIndex switch{0=>8,2=>36,_=>18};
         foreach(var box in new[]{LeftReader,RightReader,ThirdReader}){box.FontFamily=new FontFamily(family);box.Padding=new Thickness(padding,12,padding,12);}
-        if(_readerTypographyReady&&FontChoice.SelectedIndex>=0&&MarginChoice.SelectedIndex>=0)
-            ThemeManager.SetReaderTypography(FontChoice.SelectedIndex,MarginChoice.SelectedIndex);
+        if(FontChoice.SelectedIndex>=0&&MarginChoice.SelectedIndex>=0)
+        {
+            ThemeManager.SetReaderTypography(Math.Min(FontChoice.SelectedIndex,5),MarginChoice.SelectedIndex);
+            ThemeManager.SetReaderLayout(family,Math.Max(0,AlignmentChoice.SelectedIndex),HyphenationChoice.IsChecked==true);
+        }
+        PolytonicSample.FontFamily=new FontFamily(family);RefreshTypeset();
+    }
+    private ReaderTypography CurrentTypography()=>new((FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString()??"Georgia",_viewModel.ReaderFontSize,Math.Max(0,AlignmentChoice.SelectedIndex),HyphenationChoice.IsChecked==true);
+    private void ReaderHyphenation_OnChanged(object sender,RoutedEventArgs e)=>ReaderTypography_OnChanged(sender,new SelectionChangedEventArgs(Selector.SelectionChangedEvent,new List<object>(),new List<object>()));
+    private void DiscoverPolytonicFonts_OnClick(object sender,RoutedEventArgs e)
+    {
+        string? selected=(FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString();
+        var names=ReaderTypography.PolytonicFonts();
+        foreach(var name in names)if(!FontChoice.Items.OfType<ComboBoxItem>().Any(i=>Equals(i.Content,name)))FontChoice.Items.Add(new ComboBoxItem{Content=name});
+        var panel=new StackPanel{Margin=new Thickness(16)};
+        panel.Children.Add(new TextBlock{Text=$"Εντοπίστηκαν {names.Length} εγκατεστημένες γραμματοσειρές με κάλυψη του ελεγχόμενου πολυτονικού συνόλου. Ελέγξτε την εμφάνιση του δείγματος. Δεν γίνεται εγκατάσταση ή λήψη αρχείων.",TextWrapping=TextWrapping.Wrap});
+        var list=new ComboBox{ItemsSource=names,Margin=new Thickness(0,10,0,8),SelectedIndex=Math.Max(0,Array.IndexOf(names,selected))};panel.Children.Add(list);
+        var sample=new TextBlock{Text="Ἄνδρα μοι ἔννεπε, Μοῦσα, πολύτροπον· ᾧ ᾗ ῥ ᾶ ῗ ὦ",FontSize=22,TextWrapping=TextWrapping.Wrap};panel.Children.Add(sample);
+        void Preview(){if(list.SelectedItem is string name)sample.FontFamily=new FontFamily(name);}list.SelectionChanged+=(_,_)=>Preview();Preview();
+        var apply=new Button{Content="Εφαρμογή γραμματοσειράς",IsEnabled=names.Length>0,Margin=new Thickness(0,12,0,6)};panel.Children.Add(apply);
+        var info=new TextBlock{Text="Για επιπλέον δωρεάν οικογένειες αναζητήστε Gentium Plus, SBL Greek, Noto Serif, GFS Didot ή New Athena Unicode στις επίσημες σελίδες τους. Μετά την εγκατάσταση επαναλάβετε την εύρεση.",TextWrapping=TextWrapping.Wrap};panel.Children.Add(info);
+        TypographyPopup.IsOpen=false;var window=ReferenceWindow("Πολυτονικές γραμματοσειρές",panel,580,420);apply.Click+=(_,_)=>{if(list.SelectedItem is string name){FontChoice.SelectedItem=FontChoice.Items.OfType<ComboBoxItem>().First(i=>Equals(i.Content,name));window.Close();}};window.ShowDialog();
+    }
+    private void RefreshTypeset()
+    {
+        if(!_readerTypographyReady)return;
+        var t=CurrentTypography();bool rich=t.Hyphenation||t.Alignment==TextAlignment.Justify;
+        foreach(var (box,view) in new[]{(LeftReader,LeftTypeset),(RightReader,RightTypeset),(ThirdReader,ThirdTypeset)})
+        {
+            box.TextAlignment=t.Alignment==TextAlignment.Right?TextAlignment.Right:TextAlignment.Left;
+            box.Visibility=rich?Visibility.Hidden:Visibility.Visible;view.Visibility=rich?Visibility.Visible:Visibility.Collapsed;
+            if(!rich)continue;
+            view.Padding=box.Padding;view.FontFamily=new FontFamily(t.Font);
+            var lang=ReaderTypography.Language(ReaderLanguage(box));
+            if(view.Document.Blocks.FirstBlock is not Paragraph p||p.Inlines.FirstInline is not Run run||run.Text!=box.Text)
+            {
+                view.Document=new FlowDocument(new Paragraph(new Run(box.Text)){Margin=new Thickness(0)}){PagePadding=new Thickness(0)};view.ScrollToHome();
+            }
+            view.Document.FontFamily=new FontFamily(t.Font);view.Document.SetBinding(FlowDocument.FontSizeProperty,new System.Windows.Data.Binding(nameof(MainViewModel.ReaderFontSize)){Source=_viewModel});view.Document.SetResourceReference(FlowDocument.ForegroundProperty,"ReaderTextBrush");view.Document.Language=lang;view.Document.TextAlignment=t.Alignment;view.Document.IsHyphenationEnabled=t.Hyphenation;
+        }
+    }
+    private void TypesetSelection_OnChanged(object sender,RoutedEventArgs e)
+    {
+        if(sender is not RichTextBox view||!view.IsVisible||view.Selection.IsEmpty)return;
+        var box=ReferenceEquals(view,ThirdTypeset)?ThirdReader:ReferenceEquals(view,RightTypeset)?RightReader:LeftReader;
+        if(view.Document.Blocks.FirstBlock is not Paragraph p||p.Inlines.FirstInline is not Run run)return;
+        var start=run.ContentStart.GetOffsetToPosition(view.Selection.Start);var length=view.Selection.Start.GetOffsetToPosition(view.Selection.End);
+        if(start<0||length<=0||start+length>box.Text.Length||box.Text.Substring(start,length)!=view.Selection.Text){_selectionReader=null;_selectionQuote="";_selectedWord="";return;}
+        _selectionReader=box;_selectionStart=start;_selectionQuote=box.Text.Substring(start,length);_selectedWord=_selectionQuote.Trim() is {Length:>0 and <=100} word?word:"";
     }
     private void ToggleReaderFocus()
     {
@@ -933,6 +989,7 @@ public partial class MainWindow : Window
         _speech.Stop(); // Do not continue speaking a passage after the reader changes text.
         _selectedWord="";_selectionReader=null;_selectionQuote="";
         if(sender is TextBox box)box.ScrollToHome();
+        if(_readerTypographyReady)Dispatcher.BeginInvoke(new Action(RefreshTypeset));
     }
     // Arrows browse the lists; Enter (or a click on an author) opens.
     private void Library_OnKeyDown(object sender,KeyEventArgs e)
@@ -1037,7 +1094,7 @@ public partial class MainWindow : Window
         try
         {
             if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
-            ReadingExportService.Save(work,book,exportMode,dialog.FileName);
+            ReadingExportService.Save(work,book,exportMode,dialog.FileName,CurrentTypography());
             MessageBox.Show(this,"Το βιβλίο εξήχθη επιτυχώς:\n"+dialog.FileName,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
         }
         catch(Exception ex)
@@ -1119,7 +1176,7 @@ public partial class MainWindow : Window
                 // Short books finish before a progress window would be worth showing.
                 if(!progress.IsVisible&&timer.ElapsedMilliseconds>600)progress.Show();
                 bar.Value=done;status.Text=$"Σελιδοποίηση… {pages:N0} σελίδες ({done:P0})";
-            },cancel.Token);
+            },cancel.Token,CurrentTypography());
         }
         catch(OperationCanceledException){return null;}
         finally{finished=true;if(!_closed.IsCancellationRequested){progress.Close();content.IsEnabled=true;}}

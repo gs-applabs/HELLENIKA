@@ -46,9 +46,10 @@ public static class ReadingExportService
     private static string Anchor(int index)=>$"section-{index+1:D5}";
     private static string ChapterLabel(ReadingSection section,int index)=>
         GreekTypography.UpperTitle(string.IsNullOrWhiteSpace(section.Label)?$"Ενότητα {index+1}":section.Label);
-    public static void Save(WorkRecord work,BookDetail detail,string mode,string path)
+    public static void Save(WorkRecord work,BookDetail detail,string mode,string path,ReaderTypography? typography=null)
     {
         RequireSupportedMode(mode);
+        var type=typography??ReaderTypography.Default;
         var extension=Path.GetExtension(path).ToLowerInvariant();
         if(Entries(detail,mode).Count==0)
             throw new InvalidOperationException("Δεν υπάρχουν διαθέσιμες πλήρεις ενότητες για τη συγκεκριμένη γλώσσα/αντιπαραβολή.");
@@ -59,10 +60,10 @@ public static class ReadingExportService
             switch(extension)
             {
                 case ".txt": SaveText(work,detail,mode,temporary);break;
-                case ".html": SaveHtml(work,detail,mode,temporary);break;
-                case ".epub": SaveEpub(work,detail,mode,temporary);break;
-                case ".docx": SaveDocx(work,detail,mode,temporary);break;
-                case ".pdf": DirectPdfExport.Save(A5BookPrintService.Build(work,detail,mode),work.Title,temporary);break;
+                case ".html": SaveHtml(work,detail,mode,temporary,type);break;
+                case ".epub": SaveEpub(work,detail,mode,temporary,type);break;
+                case ".docx": SaveDocx(work,detail,mode,temporary,type);break;
+                case ".pdf": DirectPdfExport.Save(A5BookPrintService.Build(work,detail,mode,typography:type),work.Title,temporary);break;
                 default:throw new ArgumentException("Μη υποστηριζόμενη μορφή εξαγωγής.");
             }
             File.Move(temporary,full,true);
@@ -170,13 +171,13 @@ public static class ReadingExportService
         }
         return sb.Append('"').ToString();
     }
-    private static void SaveHtml(WorkRecord work,BookDetail detail,string mode,string path)
+    private static void SaveHtml(WorkRecord work,BookDetail detail,string mode,string path,ReaderTypography type)
     {
         string front="data:image/png;base64,"+Convert.ToBase64String(CoverArtworkExport.Front(work));
         string back="data:image/png;base64,"+Convert.ToBase64String(CoverArtworkExport.Back(work,detail));
         var html="<!doctype html><html lang='el'><head><meta charset='utf-8'/><title>"+H(work.Title)+
             "</title><style>"+
-            "*{box-sizing:border-box}body{font:10.6pt/1.42 Georgia,serif;max-width:148mm;margin:0 auto;padding:15mm;background:#fdfaf1;color:#253044}"+
+            "*{box-sizing:border-box}body{"+type.Css+";line-height:1.42;max-width:148mm;margin:0 auto;padding:15mm;background:#fdfaf1;color:#253044}"+
             "h1{font-size:17pt;color:#744e22;text-align:center}h2{font-size:12pt;border-bottom:.3pt solid #bba67f}h3{font-size:10pt}"+
             ".author{font-size:9pt;letter-spacing:.06em}.cover-face{margin:0;break-after:page}.cover-face img{display:block;width:100%;height:auto;object-fit:contain}.backcover{break-before:page}.backcover-text{font-size:10pt}"+
             ".sources{font-size:9pt;overflow-wrap:anywhere}.notes{font-size:9pt;border-top:.3pt solid #bba67f;margin-top:8mm;break-inside:avoid}.spread{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm}"+
@@ -201,7 +202,7 @@ public static class ReadingExportService
     {
         using var stream=zip.CreateEntry(name,CompressionLevel.Optimal).Open();stream.Write(data);
     }
-    private static void SaveEpub(WorkRecord work,BookDetail detail,string mode,string path)
+    private static void SaveEpub(WorkRecord work,BookDetail detail,string mode,string path,ReaderTypography type)
     {
         using var zip=ZipFile.Open(path,ZipArchiveMode.Create);
         Entry(zip,"mimetype","application/epub+zip",CompressionLevel.NoCompression);
@@ -209,7 +210,7 @@ public static class ReadingExportService
         BinaryEntry(zip,"OEBPS/cover.png",CoverArtworkExport.Front(work));
         BinaryEntry(zip,"OEBPS/backcover.png",CoverArtworkExport.Back(work,detail));
         var xhtml="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' lang='el' xml:lang='el'><head><title>"+H(work.Title)+"</title><meta charset='utf-8'/><style type='text/css'>"+
-            "body{font-family:serif;line-height:1.5}.spread{display:block}"+
+            "body{"+type.Css+";line-height:1.5}.spread{display:block}"+
             ".verso{break-before:left}.recto{break-before:right}.notes{font-size:.85em}"+
             "h2{break-after:avoid}.cover-face{margin:0;break-after:page}.cover-face img{max-width:100%;height:auto}.backcover{break-before:page}</style></head><body>"+Body(work,detail,mode,"cover.png","backcover.png")+"</body></html>";
         Entry(zip,"OEBPS/book.xhtml",xhtml);
@@ -234,7 +235,7 @@ public static class ReadingExportService
               outline is { } level?new XElement(ns+"outlineLvl",new XAttribute(ns+"val",level)):new XElement(ns+"jc",new XAttribute(ns+"val","center"))),
             new XElement(ns+"rPr",new XElement(ns+"b"),new XElement(ns+"color",new XAttribute(ns+"val","744E22")),
               new XElement(ns+"sz",new XAttribute(ns+"val",halfPoints))));
-    private static void SaveDocx(WorkRecord work,BookDetail detail,string mode,string path)
+    private static void SaveDocx(WorkRecord work,BookDetail detail,string mode,string path,ReaderTypography type)
     {
         // A minimum-valid OOXML Word package (no third-party dependency or online requirement).
         using var zip=ZipFile.Open(path,ZipArchiveMode.Create);
@@ -266,10 +267,10 @@ public static class ReadingExportService
             BinaryEntry(zip,"word/media/seal.png",png.ToArray());
         }
         Entry(zip,"word/settings.xml",new XDocument(new XElement(ns+"settings",
-          new XElement(ns+"mirrorMargins"),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
+          new XElement(ns+"autoHyphenation",new XAttribute(ns+"val",type.Hyphenation?"true":"false")),new XElement(ns+"mirrorMargins"),new XElement(ns+"updateFields",new XAttribute(ns+"val","true")))).ToString());
         Entry(zip,"word/styles.xml",new XDocument(new XElement(ns+"styles",new XElement(ns+"docDefaults",
-          new XElement(ns+"rPrDefault",new XElement(ns+"rPr",new XElement(ns+"rFonts",new XAttribute(ns+"ascii","Georgia"),new XAttribute(ns+"hAnsi","Georgia"),new XAttribute(ns+"cs","Georgia")),new XElement(ns+"sz",new XAttribute(ns+"val","21")))),
-          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","0"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto"))))),
+          new XElement(ns+"rPrDefault",new XElement(ns+"rPr",new XElement(ns+"rFonts",new XAttribute(ns+"ascii",type.Font),new XAttribute(ns+"hAnsi",type.Font),new XAttribute(ns+"cs",type.Font)),new XElement(ns+"sz",new XAttribute(ns+"val",type.HalfPoints)),new XElement(ns+"lang",new XAttribute(ns+"val",Languages(mode)[0])))),
+          new XElement(ns+"pPrDefault",new XElement(ns+"pPr",new XElement(ns+"spacing",new XAttribute(ns+"after","0"),new XAttribute(ns+"line","341"),new XAttribute(ns+"lineRule","auto")),new XElement(ns+"jc",new XAttribute(ns+"val",type.WordAlignment))))),
           new XElement(ns+"style",new XAttribute(ns+"type","paragraph"),new XAttribute(ns+"default","1"),new XAttribute(ns+"styleId","Normal"),
             new XElement(ns+"name",new XAttribute(ns+"val","Normal")),new XElement(ns+"qFormat")),
           HeadingStyle(ns,"Title","Title",32,null),
@@ -284,11 +285,11 @@ public static class ReadingExportService
             new XElement(ns+"r",new XElement(ns+"t","1")))))).ToString());
         XElement? Style(string? id)=>id==null?null:new XElement(ns+"pPr",new XElement(ns+"pStyle",new XAttribute(ns+"val",id)));
         XElement paragraph(string t,string? style=null)=>new(ns+"p",Style(style),new XElement(ns+"r",new XElement(ns+"t",new XAttribute(XNamespace.Xml+"space","preserve"),t)));
-        XElement bodyText(string text)
+        XElement bodyText(string text,string language)
         {
             var p=paragraph("");
             p.Elements(ns+"r").Remove();
-            var run=new XElement(ns+"r");
+            var run=new XElement(ns+"r",new XElement(ns+"rPr",new XElement(ns+"lang",new XAttribute(ns+"val",language))));
             var lines=text.Replace("\r\n","\n").Replace('\r','\n').Split('\n');
             for(int i=0;i<lines.Length;i++)
             {
@@ -299,7 +300,7 @@ public static class ReadingExportService
         }
         // The editable text, physical page breaks, TOC targets and facing
         // pairs are derived from the exact same measured plan as preview/PDF.
-        var plan=A5BookPrintService.Build(work,detail,mode);
+        var plan=A5BookPrintService.Build(work,detail,mode,typography:type);
         var body=new XElement(ns+"body");
         var front=DocxBookArtwork.Face("rIdFront",1,"ΕΞΩΦΥΛΛΟ",work.DisplayAuthor+" · "+work.DisplayTitle);
         DocxBookArtwork.EndSection(front,false);body.Add(front);
@@ -346,7 +347,7 @@ public static class ReadingExportService
                     }
                     paragraphs.Add(heading);
                 }
-                paragraphs.Add(bodyText(leaf.Body));
+                paragraphs.Add(bodyText(leaf.Body,leaf.IsTranslation?(IsParallelEnglish(mode)?"en":"el"):Languages(mode)[0]));
             }
             else if(page.Tag is string blank&&blank=="blank")paragraphs.Add(paragraph(""));
             else throw new InvalidDataException("Unknown page in shared A5 plan.");

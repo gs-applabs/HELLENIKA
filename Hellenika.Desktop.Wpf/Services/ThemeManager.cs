@@ -18,6 +18,14 @@ public static class ThemeManager
     public static int ReaderPaperMode {get;private set;}
     public static int ReaderFontChoice {get;private set;}
     public static int ReaderMarginChoice {get;private set;}=1;
+    public static string? ReaderFontName {get;private set;}
+    public static int ReaderAlignment {get;private set;}
+    public static bool ReaderHyphenation {get;private set;}
+    public static void SetReaderLayout(string font,int alignment,bool hyphenation)
+    {
+        if(ReaderFontName==font&&ReaderAlignment==alignment&&ReaderHyphenation==hyphenation)return;
+        ReaderFontName=font;ReaderAlignment=Math.Clamp(alignment,0,2);ReaderHyphenation=hyphenation;SavePreferences();
+    }
     public static void SetReaderTypography(int font,int margin)
     {
         font=Math.Clamp(font,0,5);margin=Math.Clamp(margin,0,2);
@@ -52,6 +60,9 @@ public static class ThemeManager
             if(json.RootElement.TryGetProperty("readerPaper",out var paper)&&paper.TryGetInt32(out int p))ReaderPaperMode=Math.Clamp(p,0,3);
             if(json.RootElement.TryGetProperty("readerFontChoice",out var font)&&font.TryGetInt32(out int f))ReaderFontChoice=Math.Clamp(f,0,5);
             if(json.RootElement.TryGetProperty("readerMarginChoice",out var margin)&&margin.TryGetInt32(out int m))ReaderMarginChoice=Math.Clamp(m,0,2);
+            if(json.RootElement.TryGetProperty("readerFontName",out var name)&&name.ValueKind==JsonValueKind.String&&name.GetString() is {Length:>0 and <=200} family)ReaderFontName=family;
+            if(json.RootElement.TryGetProperty("readerAlignment",out var align)&&align.TryGetInt32(out int al))ReaderAlignment=Math.Clamp(al,0,2);
+            if(json.RootElement.TryGetProperty("readerHyphenation",out var hyphen)&&hyphen.ValueKind is JsonValueKind.True or JsonValueKind.False)ReaderHyphenation=hyphen.GetBoolean();
             if(json.RootElement.TryGetProperty("reduceMotion",out var motion)&&motion.ValueKind is JsonValueKind.True or JsonValueKind.False)Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced=motion.GetBoolean();
             int mode=json.RootElement.GetProperty("theme").GetInt32();return Enum.IsDefined(typeof(ThemeMode),mode)?(ThemeMode)mode:ThemeMode.Parchment;
         }}catch{ /* Corrupt preferences should not prevent reading offline books. */ }
@@ -130,7 +141,7 @@ public static class ThemeManager
             {
                 using(var output=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 {
-                    JsonSerializer.Serialize(output,new {theme=(int)Current,readerPaper=ReaderPaperMode,readerFontChoice=ReaderFontChoice,readerMarginChoice=ReaderMarginChoice,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced});
+                    JsonSerializer.Serialize(output,new {theme=(int)Current,readerPaper=ReaderPaperMode,readerFontChoice=ReaderFontChoice,readerMarginChoice=ReaderMarginChoice,readerFontName=ReaderFontName,readerAlignment=ReaderAlignment,readerHyphenation=ReaderHyphenation,reduceMotion=Hellenika.Desktop.Wpf.Views.App15IconMotion.UserReduced});
                     output.Flush(true);
                 }
                 File.Move(temp,PreferencesPath,true);
