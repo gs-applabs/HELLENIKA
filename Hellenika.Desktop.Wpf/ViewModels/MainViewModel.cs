@@ -175,13 +175,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         _repository=repository;
         _state=state??ReaderStateStore.Open();
         _state.StatusChanged+=()=>Changed(nameof(StateWarning));
-        int total=repository.Works.Count;
-        LibraryProgress=[
-            new("Έργα στον κατάλογο",total,4067),
-            new("Πλήρη νέα ελληνικά",repository.Works.Count(w=>w.GreekTotal>0 && w.GreekTranslated>=w.GreekTotal),total),
-            new("Πλήρη αγγλικά",repository.Works.Count(w=>w.EnglishTotal>0 && w.EnglishTranslated>=w.EnglishTotal),total),
-            new("Οπισθόφυλλα με σύνοψη",repository.SynopsisCount,total)
-        ];
+        LibraryProgress=InstalledWorkProgress(repository.Works,repository.SynopsisCount);
         _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.Ordinal)
             .ThenBy(w=>GreekAlphabet.SortKey(w.AuthorName),StringComparer.Ordinal).ToArray();
         GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
@@ -250,12 +244,53 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
     public string SelectionActionLabel=>SelectedWork is { } w&&!string.IsNullOrEmpty(_state.PositionFor(w.Id))?"Συνέχεια ανάγνωσης":"Άνοιγμα βιβλίου";
     public IReadOnlyList<ProgressMetric> LibraryProgress { get; }
+    public string InstalledLibraryCaption=>$"Τοπική βιβλιοθήκη · {TotalWorkCount:N0} καταχωρίσεις";
+    // Catalog and admitted translation overlays belong to this installed build.
+    // Unknown, ambiguous or inconsistent counts do not qualify as complete.
+    internal static IReadOnlyList<ProgressMetric> InstalledWorkProgress(IEnumerable<WorkRecord> source,int? synopsisCount=null)
+    {
+        var all=source.ToArray();
+        var unique=all.Where(w=>!string.IsNullOrWhiteSpace(w.Id)).GroupBy(w=>w.Id,StringComparer.Ordinal)
+            .Where(g=>g.Count()==1).Select(g=>g.Single()).ToArray();
+        bool Greek(WorkRecord w)=>w.GreekTotal>0&&w.GreekTranslated==w.GreekTotal;
+        bool English(WorkRecord w)=>w.EnglishTotal>0&&w.EnglishTranslated==w.EnglishTotal;
+        var metrics=new List<ProgressMetric>
+        {
+            new("Έργα με πλήρη ΝΕ",unique.Count(Greek),all.Length),
+            new("Έργα με πλήρη EN",unique.Count(English),all.Length),
+            new("Πλήρη ΝΕ + EN",unique.Count(w=>Greek(w)&&English(w)),all.Length)
+        };
+        if(synopsisCount is int n)metrics.Add(new("Δίπαραγραφες συνόψεις",n,all.Length));
+        return metrics;
+    }
+    public IReadOnlyList<ProgressMetric> SelectedInstalledProgress
+    {
+        get
+        {
+            var all=_detail?.Sections??Array.Empty<ReadingSection>();
+            var unique=all.Where(s=>!string.IsNullOrWhiteSpace(s.Ref)).GroupBy(s=>s.Ref,StringComparer.Ordinal)
+                .Where(g=>g.Count()==1).Select(g=>g.Single()).ToArray();
+            bool Original(ReadingSection s)=>!string.IsNullOrWhiteSpace(s.Ancient);
+            bool Greek(ReadingSection s)=>Original(s)&&!string.IsNullOrWhiteSpace(s.Modern);
+            bool English(ReadingSection s)=>Original(s)&&!string.IsNullOrWhiteSpace(s.English);
+            return
+            [
+                new("Αρχαίο κείμενο",unique.Count(Original),all.Count),
+                new("Ενότητες ΝΕ",unique.Count(Greek),all.Count),
+                new("Ενότητες EN",unique.Count(English),all.Count),
+                new("ΝΕ + EN",unique.Count(s=>Greek(s)&&English(s)),all.Count)
+            ];
+        }
+    }
 
     public sealed record ProgressMetric(string Label,int Completed,int Total)
     {
-        private double Ratio=>Total>0?Math.Clamp((double)Completed/Total,0,1):0;
-        public string Percent=>Ratio.ToString("P1");
-        public string Counts=>$"{Completed:N0} / {Total:N0}";
+        public bool Known=>Total>0&&Completed>=0&&Completed<=Total;
+        private double Ratio=>Known?(double)Completed/Total:0;
+        // A non-complete value must not round up to a misleading 100%.
+        public string Percent=>!Known?"—":(Math.Floor(Ratio*1000)/1000).ToString("P1",System.Globalization.CultureInfo.GetCultureInfo("el-GR"));
+        public string Counts=>Known?$"{Completed:N0} / {Total:N0}":"Μη διαθέσιμο";
+        public string AccessibleLabel=>$"{Label}: {Percent} · {Counts}";
         public System.Windows.Media.Geometry Ring
         {
             get
@@ -315,7 +350,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 }
                 catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
             }
-            Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
+            Changed(nameof(SelectedInstalledProgress));Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
             Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
             Changed(nameof(BookEditionVisibility));
             Changed(nameof(BookEditionLabels));

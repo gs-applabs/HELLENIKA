@@ -263,6 +263,16 @@ public partial class MainWindow : Window
         filter.KeyDown+=(_,args)=>{if(args.Key==Key.Down&&list.Items.Count>0){list.SelectedIndex=0;list.Focus();args.Handled=true;}};
         dialog.ShowDialog();
     }
+    private FrameworkElement InstalledGaugePanel(IEnumerable<MainViewModel.ProgressMetric> metrics,string caption)
+    {
+        var panel=new StackPanel{Margin=new Thickness(0,6,0,10)};
+        var label=new TextBlock{Text=caption,TextWrapping=TextWrapping.Wrap,FontSize=12,Margin=new Thickness(0,0,0,5)};
+        label.SetResourceReference(TextBlock.ForegroundProperty,"MutedBrush");panel.Children.Add(label);
+        var items=new ItemsControl{ItemsSource=metrics,ItemTemplate=(DataTemplate)FindResource("InstalledCoverageGauge"),
+            ItemsPanel=new ItemsPanelTemplate(new FrameworkElementFactory(typeof(WrapPanel)))};
+        System.Windows.Automation.AutomationProperties.SetName(items,caption);
+        panel.Children.Add(items);return panel;
+    }
     private void WorkDetails15_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.SelectedWork is not { } work)return;
@@ -275,6 +285,7 @@ public partial class MainWindow : Window
             line.SetResourceReference(TextBlock.ForegroundProperty,"ForegroundBrush");panel.Children.Add(line);
         }
         Add(work.Title,26,true);Add(work.AuthorName,19,true);Add(_viewModel.SelectedAuthorMeta);Add(_viewModel.SelectedWorkMeta);
+        panel.Children.Add(InstalledGaugePanel(_viewModel.SelectedInstalledProgress,"Ενότητες του εγκατεστημένου έργου · παρουσία κειμένου, όχι έλεγχος επιμέλειας"));
         var author=new Button{HorizontalAlignment=HorizontalAlignment.Left};
         App15IconMotion.SetButtonCaption(author,"Όλα τα έργα του συγγραφέα","Authors","M12,12 A4,4 0 1 0 12,4 A4,4 0 1 0 12,12 M4,21 V19 Q4,14 12,14 Q20,14 20,19 V21","AccentBrush");
         var dialog=new Window{Owner=this,Title="Στοιχεία έργου",Width=640,Height=580,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto}};
