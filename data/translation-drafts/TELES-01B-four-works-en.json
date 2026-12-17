@@ -1,0 +1,142 @@
+{
+  "format": "HELLENIKA canonical source-bound English translation draft v1",
+  "pass": "TELES-01B",
+  "author_id": "kkk",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_audit_head": "b9dbcf16da3b90fc16072bf25a0b874899427ff3",
+  "reconciled_head": "8f3da35cb5067f6fcfc1220bba427d7b9446eb22",
+  "status": "DRAFT_INDEPENDENT_REVIEW_PENDING_NOT_RUNTIME_INTEGRATED",
+  "counts": {
+    "works": 4,
+    "new_en": 7,
+    "exact_reused_en": 2,
+    "new_el": 0
+  },
+  "works": [
+    {
+      "work_id": "kkk-aa",
+      "bundle": "eulogikon-kkk-aa",
+      "title": "Περὶ συγκρίσεως πενίας καὶ πλούτου",
+      "source_path": "data/library-audit/P861/b9dbcf16da3b/series-kkk-aa-source.json",
+      "source_blob": "5bf58f2cab97d0c2f048bdee90b661a2f89861b2",
+      "entries": [
+        {
+          "ref": "1",
+          "label": "45 (1t)",
+          "source_grc_sha256": "3a65ea7fcdcbead140e8d8cc9a9492381d4a0b580c03a13b26ecb6d1fbb728d8",
+          "source_text": "ΕΚ ΤΩΝ ΤΕΛΗΤΟΣ ΕΠΙΤΟΜΗ Ἡ πενία κωλύει πρὸς τὸ φιλοσοφεῖν, ὁ δὲ πλοῦτος εἰς ταῦτα χρήσιμον.",
+          "english": "An epitome from the works of Teles. Poverty hinders the pursuit of philosophy, whereas wealth is useful for it.",
+          "editorial_note": "Exact source-text and SHA match with kkk-ab; English draft reused, not counted as new translation.",
+          "reused_from": {
+            "work_id": "kkk-ab",
+            "ref": "1",
+            "blob": "456f75b0c7f21d2d728826c64254874c302bd730"
+          }
+        },
+        {
+          "ref": "2",
+          "label": "48",
+          "source_grc_sha256": "ed0b8f234137dd77a29d7e14aeba677226e619def7212144035dfa76eed720d7",
+          "source_text": "**—**\n\nΟὐκ εὖ. πόσους γὰρ οἴει δι’ εὐπορίαν ἢ δι’ ἔνδειαν κωλυθῆναι σχολάζειν; ἢ οὐχ ὁρᾷς ὅτι ὡς ἐπὶ τὸ πολὺ οἱ πτωχότατοι φιλοσοφοῦσιν, οἱ δὲ πλούσιοι διὰ ταῦτ’ αὐτὰ ἐν τῇ πάσῃ ἀσχολίᾳ εἰσίν; οὐ κακῶς δὲ καὶ Θέογνις λέγει πολλῷ τοι πλείους λιμοῦ κόρος ὤλεσεν ἄνδρας. ἐπεὶ ποῦ ἂν δείξειας δι’ ἔνδειαν κεκωλυμένους φιλοσοφεῖν, ὥσπερ διὰ πλοῦτον; ἢ οὐχ ὁρᾷς ὅτι διὰ μὲν ἔνδειαν καρτερεῖν βιάζονται, διὰ δὲ πλοῦτον τὰ ἐναντία; ὅταν γάρ, οἶμαι, τῷ ἀνθρώπῳ προσγένηται εὐχερῶς πορίζεσθαι ὧν ἂν ἐπιθυμῇ, οὐκέτι οὗτος πρὸς τὸ πονεῖν ἢ ζητεῖν τι ἐστίν, ἀλλ’ ἔχων συνεργὸν τὸν πλοῦτον τῇ αὑτοῦ κακίᾳ, οὐδεμιᾶς ἡδονῆς ἀπέχεται. ἢ πάλιν οὐχ ὁρᾷς διότι οἱ μὲν πλούσιοι πλείω πράττοντες κωλύονται τοῦ σχολάζειν, ὁ δὲ πένης οὐκ ἔχων τί πράττῃ, πρὸς τὸ φιλοσοφεῖν γίνεται; Ζήνων ἔφη Κράτητα ἀναγινώσκειν ἐν σκυτείῳ καθήμενον τὸν Ἀριστοτέλους Προτρεπτικόν, ὃν ἔγραψε πρὸς Θεμίσωνα τὸν Κυπρίων βασιλέα λέγων ὅτι οὐδενὶ πλείω ἀγαθὰ ὑπάρχει πρὸς τὸ φιλοσοφῆσαι· πλοῦτόν τε γὰρ πλεῖστον αὐτὸν ἔχειν ὥστε δαπανᾶν εἰς ταῦτα, ἔτι δὲ δόξαν ὑπάρχειν αὐτῷ. ἀναγινώσκοντος δὲ αὐτοῦ τὸν σκυτέα ἔφη προσέχειν ἅμα ῥάπτοντα, καὶ τὸν Κράτητα εἰπεῖν ‘ἐγώ μοι δοκῶ, ὦ Φιλίσκε, γράφειν πρὸς σὲ προτρεπτικόν· πλείω γὰρ ὁρῶ σοι ὑπάρχοντα πρὸς τὸ φιλοσοφῆσαι 〈ἢ〉 ᾧ ἔγραψεν Ἀριστοτέλης.‘ ἢ πάλιν οἰκέται μὲν οἱ τυχόντες αὑτοὺς τρέφουσι καὶ μισθὸν τελοῦσι τοῖς κυρίοις, ἐλεύθερος δὲ ἀνὴρ αὑτὸν τρέφειν οὐ δυνήσεται; ἐπεὶ καὶ τῶν τοιούτων φροντίδων μοι δοκεῖ ὁ ἄβιος λελυμένος πολὺ εὐσχολώτερος εἶναι τῷ μηδὲν ὑπάρχειν. οἷον δήπου ἐν τῷ νῦν πολέμῳ περὶ οὐδενὸς φροντίζει ἢ περὶ αὑτοῦ, ὁ δὲ πλούσιος καὶ περὶ ἑτέρων. οὐ κακῶς οὖν οὐδὲ Σοφοκλῆς πεποίηκε λέγοντα τὸν Οἰδίπουν τὸ μὲν γὰρ ὑμῶν ἄλγος εἰς ἕν’ ἔρχεται, ἐγὼ δ’ ἐμαυτὸν καὶ πόλιν καὶ σὲ στένω. ἀλλ’ ὅμως ταῦθ’ ὁρῶντες γινόμενα οὐδὲν ἧττον κακοδαιμονεῖν οἴονται, κἂν πένητες ὦσι. φασὶ δὲ καὶ ἐν ταῖς πόλεσιν ἐντιμοτέρους εἶναι μᾶλλον τοὺς πλουσίους τῶν πενήτων. οἱ τοιοῦτοι δέ μοι δοκοῦσιν οὐκ ἀκούειν διότι Ἀριστείδης πτωχότατος ὢν πάντων Ἀθηναίων ἐντιμότατος ἦν, καὶ ὅτε τοὺς φόρους ταῖς πόλεσιν ἤθελον τάξαι Ἀθηναῖοι, ἐκεῖνον κατέστησαν, οὐδένα οἰόμενοι δικαιότερ’ ἂν τάξαι· καὶ ὅτι Καλλίας πλουσιώτατος ὢν Ἀθηναίων μᾶλλον προσεποιεῖτο Ἀριστείδου οἰκεῖος εἶναι ἢ Ἀριστείδης Καλλίου, καὶ πολὺ μᾶλλον ᾐσχύνετο Ἀριστείδης ἐπὶ τῷ πλούτῳ 〈τῷ〉 Καλλίου, ἢ Καλλίας ἐπὶ τῇ πενίᾳ τῇ Ἀριστείδου. ἢ πάλιν Λυσάνδρου τοῦ Σπαρτιάτου τίς ἐντιμότερος γέγονεν ἢ τιμῶν πλειόνων ἠξιώθη; καὶ οὗτος τὰς θυγατέρας οὐκ ἐδύνατο ἐκδόσθαι προῖκα δούς. 〈καὶ〉 ἄλλους δὲ ὁπόσους θέλεις ἄν τις εἴποι, οἳ πένητες ὄντες ἐν μείζονι τιμῇ ἐγένοντο τῶν πλουσίων. οὐκ ἀπὸ τρόπου δέ μοι δοκεῖ οὐδ’ ὁ Εὐριπίδης ἐγκωμιάζων λέγειν τὸν Ἐτεοκλέα διότι νεανίας μὲν ἐνδεὴς ἦν, πλείστας δὲ τιμὰς ἔσχ’ ἐν Ἀργείων πόλει.",
+          "english": "— Not so. How many people, do you think, have been prevented from enjoying leisure because of abundance or want? Or do you not see that as a rule the poorest people pursue philosophy, whereas the rich, for that very reason, are wholly occupied? Theognis too is right when he says, ‘Satiety has destroyed far more men than hunger.’ For where could you point to people prevented from philosophising by want, as people are by wealth? Or do you not see that want compels them to practise endurance, whereas wealth drives them towards the opposite? For when a man, I think, comes to be able to procure easily whatever he desires, he is no longer disposed to exert himself or seek anything; instead, having wealth as an accomplice in his own vice, he refrains from no pleasure. Or again, do you not see that rich people are prevented from having leisure because they attend to more affairs, whereas the poor man, having no affair to attend to, turns to philosophy? Zeno said that Crates, sitting in a shoemaker’s shop, was reading Aristotle’s Protrepticus, which Aristotle wrote to Themison, king of the Cypriots, saying that no one possessed more advantages for pursuing philosophy: he had very great wealth to spend on these pursuits and also enjoyed renown. As Crates read, Zeno said, the shoemaker listened attentively while stitching, and Crates said, ‘I think, Philiscus, that I should write a Protrepticus for you; for I see that you possess more advantages for pursuing philosophy than the man to whom Aristotle wrote.’ Or again, ordinary slaves maintain themselves and pay a sum to their masters, but will a free man be unable to maintain himself? Indeed, the man without means, being relieved of such cares, seems to me to have much more leisure precisely because he possesses nothing. For example, in the present war he worries about no one but himself, whereas the rich man worries about others too. So Sophocles too was right to make Oedipus say, ‘Your pain concerns each of you individually, but I lament for myself, the city and you.’ Yet even when they see these things happening, they still think themselves miserable if they are poor. They also say that in cities the rich are held in greater honour than the poor. Such people, however, seem to me not to have heard that Aristides, though exceedingly poor, was the most honoured of all the Athenians, and that when the Athenians wished to assess the tributes of the cities they appointed him, believing that no one could assess them more justly. Nor have they heard that Callias, the richest of the Athenians, was more eager to claim kinship with Aristides than Aristides was with Callias, and that Aristides was much more ashamed of Callias’ wealth than Callias was of Aristides’ poverty. Or again, who was more honoured than Lysander the Spartan, or was deemed worthy of more honours? And yet he could not give his daughters in marriage with dowries. One could name as many others as you wish who, though poor, were held in greater honour than the rich. Nor does Euripides seem to me to speak amiss when, in praise of Eteocles, he says that ‘he was a young man in want, yet gained the greatest honours in the city of the Argives.’",
+          "editorial_note": "Exact source-text and SHA match with kkk-ab; English draft reused, not counted as new translation.",
+          "reused_from": {
+            "work_id": "kkk-ab",
+            "ref": "2",
+            "blob": "456f75b0c7f21d2d728826c64254874c302bd730"
+          }
+        }
+      ]
+    },
+    {
+      "work_id": "kkk-ac",
+      "bundle": "eulogikon-kkk-ac",
+      "title": "Περὶ τοῦ μὴ εἶναι τέλος ἡδονήν",
+      "source_path": "data/library-audit/P861/b9dbcf16da3b/series-kkk-ac-source.json",
+      "source_blob": "bf77d8f6359ba8477698f920f964e6714119737a",
+      "entries": [
+        {
+          "ref": "1",
+          "label": "49 (1t)",
+          "source_grc_sha256": "087b01d95ef66027806d80b451873b018312c2168f684d4185a104fac5dfb775",
+          "source_text": "ΕΚ ΤΩΝ ΤΕΛΗΤΟΣ ΠΕΡΙ ΤΟΥ ΜΗ ΕΙΝΑΙ ΤΕΛΟΣ ΗΔΟΝΗΝ Εἰ δὲ δεῖ τὸν εὐδαίμονα βίον ἐκ τῶν πλεοναζουσῶν ἡδονῶν συγκρῖναι, οὐδείς, φησὶν ὁ Κράτης, εὐδαίμων γεγονὼς ἂν εἴη. ἀλλ’ εἰ θέλει τις ἐκλογίσασθαι ἐν ὅλῳ τῷ βίῳ πάσας τὰς ἡλικίας, εὑρήσει πολλῷ πλείους τὰς ἀλγηδόνας. πρῶτον μὲν γὰρ τοῦ παντὸς χρόνου ὁ ἥμισυς ἀδιάφορος, ἐν ᾧ καθεύδω. εἶθ’ ὁ πρῶτος ὁ κατὰ τὴν παιδοτροφίαν ἐπίπονος.",
+          "english": "From Teles, On Pleasure Not Being the End. If a happy life must be judged by a surplus of pleasures, Crates says, no one could ever have been happy. But if someone is willing to reckon up every stage of life over its whole course, he will find that pains far outnumber pleasures. First, half of the entire time is indifferent, the time in which I sleep. Then the first stage, that of being reared as a child, is full of hardship.",
+          "editorial_note": "τέλος: ultimate end, not temporal cessation; ἀδιάφορος is neutral in the reckoning of pleasure and pain.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "50",
+          "source_grc_sha256": "2487ab0dd8d90b107d5804b8c91ca07b47b14ca0b4acd9a138874dc5b9d64003",
+          "source_text": "πεινᾷ τὸ παιδίον, ἡ δὲ τροφὸς κατακοιμίζει· διψᾷ, ἡ δὲ λούει· κοιμηθῆναι θέλει, ἡ δὲ κρόταλον ἔχουσα ψοφεῖ. εἰ δ’ ἐκπέφευγε τὴν τιτθήν, παρέλαβε πάλιν ὁ παιδαγωγός, παιδοτρίβης, γραμματοδιδάσκαλος, ἁρμονικός, ζωγράφος. προάγει ἡλικία· προσγίνεται ἀριθμητικός, γεωμέτρης, πωλοδάμνης, [ὑπὸ τούτων πάντων μαστιγοῦται]· ὄρθρου ἐγείρεται· σχολάσαι οὐκ ἔστιν. ἔφηβος γέγονεν· ἔμπαλιν τὸν κοσμητὴν φοβεῖται, τὸν παιδοτρίβην, τὸν ὁπλομάχον, τὸν γυμνασίαρχον. ὑπὸ πάντων τούτων μαστιγοῦται, παρατηρεῖται, τραχηλίζεται. ἐξ ἐφήβων ἐστὶ καὶ ἤδη εἴκοσι ἐτῶν· ἔτι φοβεῖται καὶ παρατηρεῖ καὶ γυμνασίαρχον καὶ στρατηγόν. παρακοιτεῖν εἴ που δεῖ, οὗτοι παρακοιτοῦσι· φυλάττειν καὶ ἀγρυπνεῖν, οὗτοι φυλάττουσιν· εἰς τὰ πλοῖα ἐμβαίνειν, οὗτοι ἐμβαίνουσιν. ἀνὴρ γέγονε καὶ ἀκμάζει· στρατεύεται καὶ πρεσβεύει ὑπὲρ τῆς πόλεως, πολιτεύεται, στρατηγεῖ, χορηγεῖ, ἀγωνοθετεῖ· μακαρίζει ἐκεῖνον τὸν βίον, ὃν παῖς ὢν ἐβίωσε. παρήκμασε καὶ ἔρχεται εἰς γῆρας· πάλιν παιδοτροφίαν ὑπομένει καὶ ἐπιποθεῖ τὴν νεότητα. καὶ ἡ νεότης μοι φίλον, τὸ δὲ γῆρας βαρύτερον Αἴτνης.",
+          "english": "The infant is hungry, but the nurse puts it to sleep; it is thirsty, but she bathes it; it wants to sleep, but she makes a noise with her rattle. Once it has escaped its wet nurse, it is taken in hand in turn by the attendant, the physical trainer, the schoolmaster, the music teacher and the painter. As it grows older, there are added the arithmetic teacher, the geometer and the horse trainer; [it is whipped by them all]. It is woken at dawn and has no chance of leisure. It has become an ephebe; again it fears the superintendent of the ephebes, the physical trainer, the instructor in armed combat and the superintendent of the gymnasium. By all these it is whipped, watched closely and manhandled. It has passed out of the ephebes and is now twenty years old; it still fears and keeps a watchful eye on the gymnasium superintendent and the general. If men are required to sleep on duty somewhere, these are the men who do so; if they must stand guard and stay awake, these are the men who stand guard; if they must embark aboard ships, these are the men who embark. He has become a man and is in his prime. He serves in the army, goes on embassies for the city, takes part in public affairs, commands troops, sponsors choruses and presides over contests; he calls blessed the life he lived as a child. He has passed his prime and is approaching old age. Once more he undergoes the treatment of a child and longs for youth. ‘And youth is dear to me, but old age is heavier than Etna.’",
+          "editorial_note": "κοσμητής and γυμνασίαρχος are distinct civic offices; παιδοτροφία is deliberately repeated in the old-age comparison. Bracketed text remains bracketed.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "3",
+          "label": "51",
+          "source_grc_sha256": "c03b1816d055c7210209108584a292ab6653358d1fa270d8c73dc81a0283791d",
+          "source_text": "οὐχ ὁρῶ οὖν, πῶς εὐδαίμονά τις βίον ἔσται βεβιωκώς, εἴπερ δεῖ τῷ πλεονασμῷ τῶν ἡδονῶν ἐκμετρῆσαι.",
+          "english": "I therefore do not see how anyone will have lived a happy life if happiness must be measured by the excess of pleasures.",
+          "editorial_note": "The conclusion refers back to the proposed quantitative criterion, not to a rejection of all pleasure.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "kkk-ad",
+      "bundle": "eulogikon-kkk-ad",
+      "title": "Περὶ τοῦ δοκεῖν καὶ τοῦ εἶναι",
+      "source_path": "data/library-audit/P861/b9dbcf16da3b/series-kkk-ad-source.json",
+      "source_blob": "9bab90bd49585eb67fb6051ee745714cb1948a51",
+      "entries": [
+        {
+          "ref": "1",
+          "label": "3 (1t)",
+          "source_grc_sha256": "8507301e48e114cd3ad5bc9372eeb14ebb34dbc802dbdc0e92f74b232efa38bf",
+          "source_text": "ΕΚ ΤΗΣ ΘΕΟΔΩΡΟΥ ΤΩΝ ΤΕΛΗΤΟΣ ΕΠΙΤΟΜΗΣ ΠΕΡΙ ΤΟΥ ΔΟΚΕΙΝ ΚΑΙ ΤΟΥ ΕΙΝΑΙ Κρεῖττόν φασι τὸ δοκεῖν δίκαιον εἶναι τοῦ εἶναι· μὴ καὶ τὸ δοκεῖν ἀγαθὸν εἶναι τοῦ εἶναι κρεῖττόν ἐστιν;",
+          "english": "From Theodore’s epitome of the works of Teles, On Seeming and Being. They say that it is better to seem just than to be just. Is it likewise better to seem good than to be good?",
+          "editorial_note": "Theodore is identified as the epitomator in the transmitted heading.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "4",
+          "source_grc_sha256": "5f856408299950f0c2a5f959e331b8edeaf67708fe65238b1acbb6b35524bfb7",
+          "source_text": "**—**\n\nἈμέλει. Πότερον οὖν διὰ τὸ δοκεῖν ἀγαθοὶ ὑποκριταὶ εἶναι 〈εὖ〉 ὑποκρίνονται ἢ διὰ τὸ εἶναι; 〈Διὰ τὸ εἶναι. 〉 Κιθαρίζουσι δὲ 〈εὖ〉 πότερον διὰ τὸ δοκεῖν ἀγαθοὶ κιθαρισταὶ 〈εἶναι〉 ἢ διὰ τὸ εἶναι; Διὰ τὸ εἶναι. Τὰ δ’ ἄλλα πάντα ἁπλῶς διὰ τὸ δοκεῖν ἀγαθοὶ 〈εἶναι〉 εὖ πράττουσιν ἢ διὰ τὸ εἶναι; Διὰ τὸ εἶναι. Δι’ ὃ δ’ εὖ βιοῦσι κρεῖττον ἢ δι’ ὃ μή· ὥστε κρεῖττον φαίνοιτ’ ἂν τὸ ἀγαθὸν εἶναι τοῦ δοκεῖν, ὁ γὰρ δίκαιος ἀγαθός, οὐχ ὁ δοκῶν δίκαιος εἶναι. καὶ τί ποτε ἐπὶ τῶν ἄλλων ἀγαθῶν, ὅσα δοκοῦσιν ἄνθρωποι; μᾶλλον ἂν βούλοιο εἶναι ἐν αὐτοῖς 〈ἢ δοκεῖν εἶναι〉 καὶ ἔχειν αὐτὰ μᾶλλον ἢ δοκεῖν ἔχειν; εὐθέως, ὁρᾶν 〈μᾶλλον〉 ἂν βούλοιο ἢ δοκεῖν ὁρᾶν; ὑγιαίνειν μᾶλλον ἢ δοκεῖν; ἰσχύειν μᾶλλον ἢ δοκεῖν; εὔπορος εἶναι, φίλους ἔχειν μᾶλλον ἢ δοκεῖν; ἐπὶ τῶν ψυχικῶν πάλιν, φρονεῖν μᾶλλον ἢ δοκεῖν; ἄλυπος εἶναι μᾶλλον ἢ δοκεῖν; θαρσαλέος εἶναι, ἄφοβος εἶναι, ἀνδρεῖος εἶναι μᾶλλον ἢ δοκεῖν; ἐπὶ τῆς δικαιοσύνης δὲ οὐκέτι δίκαιος εἶναι μᾶλλον ἢ δοκεῖν; Ἀλλὰ καὶ ἀνδρεῖος ἂν μᾶλλον βουλοίμην δοκεῖν ἢ εἶναι. Ἢ οὐχ ὁ ἀνδρεῖος καὶ ἄφοβος καὶ ἄλυπος, οὐχ ὁ δοκῶν; διὰ τί δὲ βούλει ἀνδρεῖος δοκεῖν εἶναι; Τιμήσουσί με. Καὶ γὰρ πρωτοστάτην σε καταστήσουσι καὶ μονομαχεῖν κελεύσουσι καὶ ἵνα λάχῃς μηχανήσονται καὶ λαχόντι σοι ἐπιχαρήσονται καθάπερ τῷ Αἴαντι· εἶτα τί οἴει πείσεσθαι δειλὸς μὲν ὤν, κινδυνεύων δέ; καὶ ἐὰν αἰχμάλωτος γένῃ δοκῶν ἀνδρεῖος εἶναι πέδας ἕξεις μεγάλας καὶ χειροπέδας, καὶ οὐθείς σοι μὴ πιστεύσει, ἀλλὰ καὶ κατακεκλεισμένος ἔσῃ, κἂν βασανίζωσί σε πολλὰς λήψῃ, καὶ λέγων τὴν ἀλήθειαν οὐ μὴ πιστευθήσῃ, ἀλλὰ δόξεις μωκᾶσθαι διὰ τὸ δοκεῖν καρτερικὸς εἶναι, καὶ κελεύσουσί σε δέρειν καὶ ἐπιτείνειν καὶ παροπτᾶν. ὅρα πόσα λήψῃ δοκῶν ἀνδρεῖος εἶναι καὶ καρτερικός· σὺ δὲ ἐκεῖνο μὲν προφέρῃ, ταῦτα δὲ ἀποκρύπτεις, ὥσπερ οἱ ῥήτορες.",
+          "english": "— Certainly. Well then, do actors act well because they seem to be good actors, or because they are? <Because they are.> And do lyre players play well because they seem to be good lyre players, or because they are? Because they are. And in absolutely everything else, do people perform well because they seem to be good at it or because they are? Because they are. And that by which they live well is better than that by which they do not. Consequently, it would seem better to be good than to seem so; for the just person is good, not the person who seems just. And what about the other things people regard as goods? Would you rather actually enjoy them <than seem to enjoy them>, and possess them rather than seem to possess them? To begin with, would you rather see or seem to see? Be healthy or seem to be healthy? Be strong or seem to be strong? Be well provided for and have friends, or seem to? And again, in matters of the soul, would you rather have good sense or seem to? Be free from grief or seem to? Be confident, fearless and brave or seem to be? But in the matter of justice, would you no longer rather be just than seem to be? ‘Why, I would rather seem brave, too, than be brave.’ Is it not the brave man, rather than the man who seems brave, who is fearless and free from grief? And why do you want to seem brave? ‘They will honour me.’ Yes, and they will put you in the front rank and order you to fight in single combat; they will contrive to have the lot fall to you and rejoice when it does, as they did in the case of Ajax. What, then, do you think you will suffer, being a coward and yet facing danger? And if you are taken prisoner while reputed brave, you will wear heavy fetters and manacles; no one will trust you, and you will be kept shut up. If they torture you, you will receive many blows, and even when you tell the truth you will not be believed, but will be thought to be making sport of them because you are reputed capable of endurance; they will order you to be beaten, stretched further and exposed to scorching. See how much you will suffer by seeming brave and capable of endurance! Yet you put forward that one consideration and conceal these others, as the orators do.",
+          "editorial_note": "Angle-bracketed supplements are retained where they supply an entire response or phrase. βασανίζω: torture or interrogation under torture; the final comparison concerns selective argumentation.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    },
+    {
+      "work_id": "kkk-af",
+      "bundle": "eulogikon-kkk-af",
+      "title": "Περὶ περιστάσεων",
+      "source_path": "data/library-audit/P861/b9dbcf16da3b/series-kkk-af-source.json",
+      "source_blob": "1cfb61e5363ac4e9fd0555377fbbf7999f2929b6",
+      "entries": [
+        {
+          "ref": "1",
+          "label": "52 (1t)",
+          "source_grc_sha256": "64a0be5a6c33c2169825f73f173d4fbba8718a5a7c1310fe56a825f8ea9b7467",
+          "source_text": "ΕΚ ΤΩΝ ΤΕΛΗΤΟΣ ΠΕΡΙ ΠΕΡΙΣΤΑΣΕΩΝ Ἡ τύχη ὥσπερ ποιήτριά τις οὖσα παντοδαπὰ ποιεῖ πρόσωπα, ναυαγοῦ, πτωχοῦ, φυγάδος, ἐνδόξου, ἀδόξου. δεῖ οὖν τὸν ἀγαθὸν ἄνδρα πᾶν ὅ τι ἂν αὕτη περιθῇ καλῶς ἀγωνίζεσθαι. ναυαγὸς γέγονας, εὖ τὸν ναυαγόν· πένης ἐξ εὐπόρου, εὖ τὸν πένητα· ἄρμενος ἐν μικροῖσι καὶ ἄρμενος ἐν μεγάλοισιν· ἀρκούμενος καὶ ἐσθῆτι τῇ τυχούσῃ καὶ διαίτῃ καὶ διακονίᾳ, ὥσπερ ὁ Λαέρτης γρηὶ σὺν ἀμφιπόλῳ, ἥ οἱ βρῶσίν τε πόσιν τε παρτίθει· καὶ ἐκοιμᾶτο χαμαὶ ἐπὶ στιβάδος· φύλλων κεκλιμένων χθαμαλαὶ βεβλήατο εὐναί.",
+          "english": "From Teles, On Circumstances. Fortune, like a playwright, creates all manner of roles: shipwrecked man, beggar, exile, man of renown and man of no renown. The good man must therefore play well whatever role she assigns him. Have you been shipwrecked? Play the shipwrecked man well. Have you become poor after being prosperous? Play the poor man well: ‘fitted to small things and fitted to great things,’ content with whatever clothing, food and attendance fall to your lot, like Laertes, ‘with an old serving woman who set food and drink before him’; and he slept on the ground upon a bed of straw: ‘low beds of fallen leaves were spread.’",
+          "editorial_note": "πρόσωπον: dramatic role or mask; τύχη personified as a playwright. Embedded poetic quotations retained.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        },
+        {
+          "ref": "2",
+          "label": "53",
+          "source_grc_sha256": "f7853dcf70a8913097dcb6260946e79764dfab479d5dfb316b8030a84fa3fca0",
+          "source_text": "ἀρκεῖ γὰρ ταῦτα καὶ εἰς τὸ προσηνῶς καὶ εἰς τὸ ὑγιεινῶς, ἐὰν μή τις τρυφᾶν βούληται· οὐ γὰρ ἐν γαστρὸς βορᾷ τὸ χρηστὸν εἶναι οὐδέ γε ἐν χλανίδος κατασκευῇ οὐδὲ ἐν στρωμνῆς μαλακότητι. οὐκ ἀηδῶς γὰρ Εὐριπίδης τρυφῇ δέ τοι πολλῶν ἐδεστῶν μηχανὰς θηρεύομεν· καὶ οὐ μόνον ἐδεστῶν, ἀλλὰ καὶ ὀσφραντῶν καὶ ἀκουστῶν. οὐ δεῖ δὲ τρυφᾶν οὐδὲν τῶν πραγμάτων μὴ φερόντων, ἀλλ’ ὥσπερ οἱ ναυτικοὶ πρὸς τοὺς ἀνέμους καὶ πρὸς τὴν περίστασιν ὁρῶντες· ἐκποιεῖ, χρῆσαι· οὐκ ἐκποιεῖ, παῦσαι. καὶ ὥσπερ ἐπὶ στρατείας ὁ μὲν ἵππον ἔχων ἱππεὺς ἀγωνίζεται, ὁ δὲ ὅπλα ὁπλίτης, ὁ δὲ μηδὲν ἔχων ψιλός, καὶ ὥσπερ ἐκεῖσε ὅταν ἐπικέωνται οἱ πολέμιοι καὶ βάλλωσιν, εἰς τὰ ὅπλα ἀναχωρεῖς ψιλὸς ὤν· οὕτως αὖ δεῦρο ἐπίκειται ἐνίοτε πόλεμος, ἀπορία ἀρρωστία, ἀναχώρει εἰς μονοσιτίαν, εἰς αὐτοδιακονίαν, εἰς τρίβωνα, ἔσχατον εἰς ᾅδου.",
+          "english": "For these things suffice for a pleasant and healthy life, unless someone wants to live luxuriously. Goodness does not consist in feeding the belly, in the workmanship of a fine cloak, or in the softness of a bed. Euripides puts it well: ‘In luxury we hunt for contrivances to obtain many kinds of food’—and not only things to eat, but things to smell and hear as well. One should not indulge in luxury when circumstances do not permit it, but should act like sailors who look to the winds and the situation: if means suffice, use them; if they do not, stop. And just as on campaign the man who has a horse fights as a cavalryman, the man who has heavy armour as a hoplite and the man who has neither as a light-armed soldier, and just as there, when the enemy presses upon you and shoots at you, you retreat, being light-armed, to the heavy-armed troops, so here again war, want or illness sometimes presses upon you. Fall back upon a single meal a day, upon serving yourself, upon a rough cloak, and, as the final resort, upon Hades.",
+          "editorial_note": "ἐκποιεῖ: means suffice; ὅπλα: heavy equipment or troops equipped with it in context; final phrase is an ancient philosophical statement, not an editorial recommendation.",
+          "status": "TRANSLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+        }
+      ]
+    }
+  ]
+}
