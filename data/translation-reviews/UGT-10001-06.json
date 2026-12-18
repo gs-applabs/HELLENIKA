@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 983,
-  "latest_subpackage": 985,
+  "latest_subpackage": 986,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7899,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 2102,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 12544,
+  "new_el_sections": 36,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 4249,
       "qualifying_words": 4249,
       "git_blob": "40f2766ccbd888eec206bd265e6ba0a10ef4ea75"
+    },
+    {
+      "pass": 986,
+      "work_id": "qwm-af",
+      "sections": 12,
+      "words": 4641,
+      "qualifying_words": 4645,
+      "git_blob": "bf033f4b2cd7af06d851948a0af2a2861c50fd2f"
     }
   ],
   "planned_works": [
@@ -42,6 +50,13 @@
       "title": "Πανηγυρικὸς ἐν Κυζίκῳ περὶ τοῦ ναοῦ",
       "source_sections": 12,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ad-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-af",
+      "title": "Λευκτρικὸς Ε.",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-af-source.json",
       "status": "DRAFT_COMMITTED"
     }
   ],
@@ -119,8 +134,73 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg016.perseus-grc2/",
         "https://el.wikisource.org/wiki/Λόγοι/Πανηγυρικός_εν_Κυζίκω_περί_του_ναού"
       ]
+    },
+    {
+      "work_id": "qwm-af",
+      "ref": "6",
+      "label": "470",
+      "source_grc_sha256": "d835fcce38d3d76df11a90370d888703431db25950fe0f03dcb47aed099a3922",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical references and irony require review; exact force of ἀπεῖπον ἐμβάλλοντες.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0284.tlg037.perseus-grc2%3A465-469/",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-NN-00004-00042-B",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-af",
+      "ref": "7",
+      "label": "471",
+      "source_grc_sha256": "fbc88608809f19294b7680f0e513e2037802d2e6a6f54d373e4780290f935d86",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Reciprocal justice; interpret ἀνισοῖ in context; independent review pending.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0284.tlg037.perseus-grc2%3A465-469/",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-NN-00004-00042-B",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-af",
+      "ref": "9",
+      "label": "473",
+      "source_grc_sha256": "456f164196641f3991cf5194e7923745d25061775639a1050e428f2a6d002574",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical names and imperial comparison; direct rendering of the difficult ἄνω τοῦ πολέμου clause.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0284.tlg037.perseus-grc2%3A465-469/",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-NN-00004-00042-B",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-af",
+      "ref": "10",
+      "label": "474",
+      "source_grc_sha256": "7a160085a520b518472d36986420d54a09710b68b3eb6471a656266d3e8fc36e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient examples of Argos and Salamis; preserve historical claims as the speaker's.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0284.tlg037.perseus-grc2%3A465-469/",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-NN-00004-00042-B",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-af",
+      "ref": "12",
+      "label": "476",
+      "source_grc_sha256": "202b4024ec2f038462b44cd47c366eaa30265baf4eb382c9f33e74afe1bec3dd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cadmean victory idiom; concluding admonition.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0284.tlg037.perseus-grc2%3A465-469/",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-NN-00004-00042-B",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
