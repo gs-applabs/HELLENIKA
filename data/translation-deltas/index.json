@@ -23305,10 +23305,27 @@
       "words": 2561,
       "pass": 969,
       "git_blob": "39c9484230f5b600c7622b848a8e0f4f86243555"
+    },
+    {
+      "path": "data/translation-deltas/P970.json",
+      "work_id": "qwm-ai",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "new_el": 7,
+      "words": 2315,
+      "pass": 970,
+      "git_blob": "49ea42402967f2c37ea5a814bb73519fe55dae0e"
     }
   ],
   "effective_counts": {
-    "el": 55533,
+    "el": 55540,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23317,8 +23334,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 124,
-    "remaining_target": 376
+    "completed": 131,
+    "remaining_target": 369
   },
   "next_work": null,
   "next_ref": null,
@@ -28755,6 +28772,16 @@
       "base_refs": 0,
       "delta_refs": 7,
       "completed_at_pass": 969,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-ai": {
+      "title": "Παλινῳδία ἐπὶ Σμύρνῃ καὶ τῷ ταύτης ἀνοικισμῷ",
+      "language": "el",
+      "total": 7,
+      "covered": 7,
+      "base_refs": 0,
+      "delta_refs": 7,
+      "completed_at_pass": 970,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 966,
-  "latest_subpackage": 969,
+  "latest_subpackage": 970,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8212,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 1789,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10527,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 2561,
       "qualifying_words": 2561,
       "git_blob": "39c9484230f5b600c7622b848a8e0f4f86243555"
+    },
+    {
+      "pass": 970,
+      "work_id": "qwm-ai",
+      "sections": 7,
+      "words": 2315,
+      "qualifying_words": 2315,
+      "git_blob": "49ea42402967f2c37ea5a814bb73519fe55dae0e"
     }
   ],
   "planned_works": [
@@ -68,7 +76,7 @@
       "source_tokens_estimate": 1660,
       "source_sections": 7,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ai-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-bv",
@@ -76,7 +84,7 @@
       "source_tokens_estimate": 1510,
       "source_sections": 6,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bv-source.json",
-      "status": "QUEUED"
+      "status": "DEFERRED_NEXT_BATCH"
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
@@ -115,6 +123,22 @@
       "source_references": [
         "https://el.wikisource.org/wiki/Λόγοι/Σμυρναϊκός_πολιτικός"
       ]
+    },
+    {
+      "work_id": "qwm-ai",
+      "ref": "4",
+      "label": "266",
+      "source_grc_sha256": "21f3b7efbd903fdc9edb4e678a854a41649924fafeb8e5c4cf80300254a36a14",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The senate is inferred from οἴκοι βουλή and the following civic metaphor; review the χορῷ phrase.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg021.perseus-grc2%3A263/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://manuscripta.kb.se/ms/100014",
+        "https://topostext.org/work/573"
+      ]
     }
-  ]
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
 }
