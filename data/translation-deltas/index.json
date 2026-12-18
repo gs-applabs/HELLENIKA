@@ -23288,10 +23288,27 @@
       "words": 2754,
       "pass": 968,
       "git_blob": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
+    },
+    {
+      "path": "data/translation-deltas/P969.json",
+      "work_id": "qwm-as",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "new_el": 7,
+      "words": 2561,
+      "pass": 969,
+      "git_blob": "39c9484230f5b600c7622b848a8e0f4f86243555"
     }
   ],
   "effective_counts": {
-    "el": 55526,
+    "el": 55533,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23300,8 +23317,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 117,
-    "remaining_target": 383
+    "completed": 124,
+    "remaining_target": 376
   },
   "next_work": null,
   "next_ref": null,
@@ -28728,6 +28745,16 @@
       "base_refs": 0,
       "delta_refs": 8,
       "completed_at_pass": 968,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-as": {
+      "title": "Σμυρναϊκὸς πολιτικός",
+      "language": "el",
+      "total": 7,
+      "covered": 7,
+      "base_refs": 0,
+      "delta_refs": 7,
+      "completed_at_pass": 969,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

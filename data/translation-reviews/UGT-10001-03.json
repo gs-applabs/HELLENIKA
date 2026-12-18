@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 966,
-  "latest_subpackage": 968,
+  "latest_subpackage": 969,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5651,
-  "new_el_sections": 17,
-  "remaining_minimum_words": 4350,
+  "new_el_words": 8212,
+  "new_el_sections": 24,
+  "remaining_minimum_words": 1789,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 2754,
       "qualifying_words": 2755,
       "git_blob": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
+    },
+    {
+      "pass": 969,
+      "work_id": "qwm-as",
+      "sections": 7,
+      "words": 2561,
+      "qualifying_words": 2561,
+      "git_blob": "39c9484230f5b600c7622b848a8e0f4f86243555"
     }
   ],
   "planned_works": [
@@ -52,7 +60,7 @@
       "source_tokens_estimate": 1855,
       "source_sections": 7,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-as-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-ai",
@@ -95,6 +103,17 @@
       "note": "The plant metaphor and cult of Asclepius retained; difficult ἐξ οὗ τῆς μακαρίας ... phrase flagged.",
       "source_references": [
         "https://el.wikisource.org/wiki/Λόγοι/Απελλά_γενεθλιακός"
+      ]
+    },
+    {
+      "work_id": "qwm-as",
+      "ref": "7",
+      "label": "235",
+      "source_grc_sha256": "b7212d882fec7f89770f8d33a1ae93b7a37755f03a4ba68393bebfede6954839",
+      "status": "OPEN_LEXICAL_REVIEW",
+      "note": "Gulf analogy and closing maritime metaphor retained; πολυκρούνοις requires specialist lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Σμυρναϊκός_πολιτικός"
       ]
     }
   ]
