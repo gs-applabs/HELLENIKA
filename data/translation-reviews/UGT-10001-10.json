@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 999,
-  "latest_subpackage": 1002,
+  "latest_subpackage": 1003,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5387,
-  "new_el_sections": 15,
-  "remaining_minimum_words": 4614,
+  "new_el_words": 7376,
+  "new_el_sections": 21,
+  "remaining_minimum_words": 2625,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 1942,
       "qualifying_words": 1942,
       "git_blob": "3d0e21ee63a8e1ac609919898258f47468ba65f3"
+    },
+    {
+      "pass": 1003,
+      "work_id": "qwm-bs",
+      "sections": 6,
+      "words": 2006,
+      "qualifying_words": 1989,
+      "git_blob": "7a190afc17ea8b5c849c7c4432aeac328ada9edc"
     }
   ],
   "planned_works": [
@@ -51,6 +59,13 @@
       "source_sections": 6,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
       "status": "DRAFT_COMMITTED_TITLE_OVERLAY_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-bs",
+      "title": "Πρὸς Καπίτωνα",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bs-source.json",
+      "status": "PARTIAL_DRAFT_6_OF_16_CI_PENDING"
     }
   ],
   "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
@@ -173,6 +188,61 @@
         "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
         "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
         "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "1",
+      "label": "[20]",
+      "source_grc_sha256": "d40e2c7d90a81b133848335e317e2a5184281d61ef8ba19b1a7994b896a43bec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening matched to Dindorf 47 p.315; ending markers treated as editorial, not prose. The conditional εἰ δὲ μὴ ἐγγὺς needs review; no Greek emendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "2",
+      "label": "316",
+      "source_grc_sha256": "e263c4a064e849bd1d86554d001a361ee75aa2e799b0157b922e85e6690c9bf5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἐκ τρίτων and the pastoral metaphor τὸν αὐτὸν ... βουκολεῖς require independent review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "3",
+      "label": "317",
+      "source_grc_sha256": "a42b6de1c7118d157852dd5040516db80ab3dbdb8caaf0ceee5a67d6aaa15855",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aeschylus shield allusion; uncertain syntax in the mutual goodwill passage and Stesichorus conditional retained conservatively.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "4",
+      "label": "318",
+      "source_grc_sha256": "f4b1b0ec6bd50e999b30ea2442fd036b3a8e6899357dc947f5187051c1c3e190",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Λίωνος in pinned text versus subsequent Δίωνι; rendered as Dion provisionally and flagged, not amended. Bracketed repeated clause retained explicitly; verify against printed edition.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "6",
+      "label": "320",
+      "source_grc_sha256": "d0ac13a4fc5bde06c20c95ea03ef33e944c09cdd98d7605cdc1599cfe172f511",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Plato Laws quotation preserved distinctly; verify against Laws 829a–b before final certification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
       ]
     }
   ],
