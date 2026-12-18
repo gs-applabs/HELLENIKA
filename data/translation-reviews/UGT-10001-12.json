@@ -1,0 +1,210 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-12",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1011,
+  "latest_subpackage": 1013,
+  "scope": "Additional complete catalogue works and testimonia",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2334,
+  "new_el_sections": 13,
+  "remaining_minimum_words": 7667,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 1012,
+      "work_id": "aqo-ak",
+      "sections": 3,
+      "words": 603,
+      "qualifying_words": 604,
+      "git_blob": "9db286fe741b505750a4260a77b418f89379a326"
+    },
+    {
+      "pass": 1013,
+      "work_id": "aqy-ab",
+      "sections": 10,
+      "words": 1784,
+      "qualifying_words": 1730,
+      "git_blob": "317b7f9bca0acd7309aab623934c7643d9bd29e2"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "aqo-ak",
+      "title": "Μῦθοι Λιβανίου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-aqo-ak-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "aqy-ab",
+      "title": "Μαρτυρίαι Β'",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-aqy-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "aqo-ak",
+      "ref": "1",
+      "label": "1 (t)",
+      "source_grc_sha256": "91d66201c3afdb7b322e1722a0b077d165fe43925fee8b6b0aa456f211385c21",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The first fable ends and the second begins in this ref; preserve both headings. Wikisource has a minor variant in the transition to the horse fable.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/aesop-fables-aqo-ak.grc.md",
+        "https://el.wikisource.org/wiki/Προγυμνάσματα"
+      ]
+    },
+    {
+      "work_id": "aqo-ak",
+      "ref": "2",
+      "label": "2 (t)",
+      "source_grc_sha256": "046ca31474222afcfc86dda76b0c257c97da22fda6fdb2eea16c28ebc0838eaa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of horse and tortoise, then opening of jackdaw fable. Preserve unusual horse rather than substituting hare.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/aesop-fables-aqo-ak.grc.md",
+        "https://el.wikisource.org/wiki/Προγυμνάσματα"
+      ]
+    },
+    {
+      "work_id": "aqo-ak",
+      "ref": "3",
+      "label": "3 (t)",
+      "source_grc_sha256": "44a44598de3d2677c98480324572525cdc0c8424d35b2b42d1a73613e3d9b167",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Jackdaw fable ends here; κολοιός rendered κάργια.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/aesop-fables-aqo-ak.grc.md",
+        "https://el.wikisource.org/wiki/Προγυμνάσματα"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "16f0111857cf1f0b4cc25c61c8933a00c8599f04c249d39fbb4f28ee57c92e70",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Diogenes Laertius I 109–115 excerpt; omitted passages and dates are editorial; preserve conflicting ages and traditions.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "2",
+      "label": "1 (50)",
+      "source_grc_sha256": "4b335b7d61b983f4e7e3228c11c81d40f9594496d7956312359cc0d7afc867b6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of A1, not a second independent testimony; German editorial instruction translated.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "3",
+      "label": "2",
+      "source_grc_sha256": "ed4fe06e883ef9d381b25af65c59e15e0ff97e43b1c3980ec6b24088da0b6ec7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Suda account; different chronology and length of sleep preserved, not harmonized.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "4",
+      "label": "3",
+      "source_grc_sha256": "0980b1912dce976d42a8e00d68a3f5f40e1e6b88acedeba0e38a7f3ecab22123",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Strabo X 479; different place of origin retained.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "5",
+      "label": "4",
+      "source_grc_sha256": "2a82387c69a15cda4edacfdf6277184d1342f0655855092add577f80879119ce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristotle Ath. Pol. 1 opening incomplete and Plutarch Solon 12; distinct sources and editorial cross-reference.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "6",
+      "label": "5",
+      "source_grc_sha256": "7d2d47bf4fa08c2638a2964a2de4a0c591797697875f1eb948ee3e3ab30601d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Plato Laws and Plutarch banquet; truncated passages preserved; ancient dietary narrative not advice.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "7",
+      "label": "6",
+      "source_grc_sha256": "2eb33c804db4508bcd5587991bb08b393fe74c597afa73c49a0c2dce9ebc9e5e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theophrastus references; squill is ancient plant identification, not a dietary recommendation.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "8",
+      "label": "6a",
+      "source_grc_sha256": "d9c74d53718fe6a5e72e625654ae7d4d09f7f56b5e8768bbca4eb5e60a09c70f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Latin testimony translated; retain Greek technical terms in translation where needed.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "9",
+      "label": "7",
+      "source_grc_sha256": "a71eb0a1bb81c9e1bc1fca43246a66b2d8f3ff4d2af5ed95f02c910ba30852f0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Clement Protrepticus; personifications capitalized.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    },
+    {
+      "work_id": "aqy-ab",
+      "ref": "10",
+      "label": "8",
+      "source_grc_sha256": "8bfc9ceaf1442fcb409899160df299c59a5e839531e124550ef7f96a01d4762e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pausanias and two editorially appended testimonia; divergent duration preserved.",
+      "source_references": [
+        "https://presocratici.it/frammenti-testimonianze/epimenide",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
