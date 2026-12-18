@@ -23175,10 +23175,30 @@
       "words": 3316,
       "pass": 962,
       "git_blob": "b7a9132160a2fd2e0f2e006c207ceaa610c73f47"
+    },
+    {
+      "path": "data/translation-deltas/P963.json",
+      "work_id": "qwm-bx",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "new_el": 10,
+      "words": 3405,
+      "pass": 963,
+      "git_blob": "f0a1fd033e7932236d17761aa8593b04c01b0ccc"
     }
   ],
   "effective_counts": {
-    "el": 55473,
+    "el": 55483,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23187,8 +23207,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 64,
-    "remaining_target": 436
+    "completed": 74,
+    "remaining_target": 426
   },
   "next_work": null,
   "next_ref": null,
@@ -28555,6 +28575,16 @@
       "base_refs": 0,
       "delta_refs": 9,
       "completed_at_pass": 962,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-bx": {
+      "title": "Εἰς τὸν Σάραπιν",
+      "language": "el",
+      "total": 10,
+      "covered": 10,
+      "base_refs": 0,
+      "delta_refs": 10,
+      "completed_at_pass": 963,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

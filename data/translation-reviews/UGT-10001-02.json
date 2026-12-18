@@ -1,0 +1,83 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-02",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 962,
+  "latest_subpackage": 963,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 3403,
+  "new_el_sections": 10,
+  "remaining_minimum_words": 6598,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 963,
+      "work_id": "qwm-bx",
+      "sections": 10,
+      "words": 3405,
+      "qualifying_words": 3403,
+      "git_blob": "f0a1fd033e7932236d17761aa8593b04c01b0ccc"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bx",
+      "title": "Εἰς τὸν Σάραπιν",
+      "source_tokens_estimate": 2610,
+      "source_sections": 10,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bx-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-cd",
+      "title": "Εἰς Δία",
+      "source_tokens_estimate": 2019,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-cd-source.json",
+      "status": "QUEUED"
+    },
+    {
+      "work_id": "qwm-am",
+      "title": "Πρὸς τοὺς αἰτιωμένους ὅτι μὴ μελετῴη",
+      "source_tokens_estimate": 2231,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-am-source.json",
+      "status": "QUEUED"
+    },
+    {
+      "work_id": "qwm-al",
+      "title": "Συμβουλευτικὸς περὶ τοῦ μὴ δεῖν κωμῳδεῖν",
+      "source_tokens_estimate": 2107,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-al-source.json",
+      "status": "QUEUED"
+    },
+    {
+      "work_id": "qwm-bb",
+      "title": "Ἀπελλᾶ γενεθλιακός",
+      "source_tokens_estimate": 2080,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bb-source.json",
+      "status": "QUEUED"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bx",
+      "ref": "7",
+      "label": "53",
+      "source_grc_sha256": "c494a6e6d568b5e0d1d4c408f128846fe93aa7832e091b3332d048f5fc349435",
+      "status": "OPEN_VARIANT_REVIEW",
+      "note": "The phrase ἐκείνῳ μέλειν ... ἀνάγκης λόγος αἱρεῖ is syntactically difficult; rendering tentative.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg008.perseus-grc2%3A47/",
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_τον_Σάραπιν",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/588/read?version=1183"
+      ]
+    }
+  ]
+}

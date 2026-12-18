@@ -6,7 +6,7 @@
   "baseline_pass": 958,
   "latest_subpackage": 962,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
-  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_VERIFIED_CI_PASSED",
   "new_el_words": 12460,
   "new_el_sections": 36,
   "remaining_minimum_words": 0,
@@ -126,5 +126,13 @@
     }
   ],
   "complete_draft_works": 4,
-  "technical_certification": "PENDING_CURRENT_COMMIT"
+  "technical_certification": "PASS_P962_5_OF_5",
+  "certified_commit": "53f989ec5daf0d8be4f0aad1be75a0c2071185a9",
+  "ci_runs": [
+    50249636074,
+    50249636238,
+    50249636049,
+    50249636040,
+    50249636022
+  ]
 }
