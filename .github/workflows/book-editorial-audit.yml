@@ -16,6 +16,8 @@ on:
       - 'Hellenika.Desktop.Wpf/Editorial/thucydides-editions.json'
       - 'Hellenika.Desktop.Wpf/Editorial/backcovers-*.json'
       - 'data/editorial-corrections/**'
+      - 'data/source-bibliography/**'
+      - 'tools/generate_source_bibliography.py'
       - 'data/english-overlays/**'
       - 'data/english-integration-candidates/**'
       - 'docs/art/thucydides-book-*-cover.webp'
@@ -207,12 +209,15 @@ jobs:
           New-Item -ItemType Directory -Force $stage | Out-Null
           Copy-Item Hellenika.Desktop.Wpf,tests,installer $stage -Recurse
           New-Item -ItemType Directory -Force "$stage/data" | Out-Null
+          python tools/generate_source_bibliography.py --self-test --output data/source-bibliography/generated.json
+          if ($LASTEXITCODE -ne 0) { throw 'Source bibliography generation failed' }
           Copy-Item data/translation-deltas "$stage/data" -Recurse
-          foreach ($dir in @('editorial-corrections','english-overlays','english-integration-candidates')) {
+          foreach ($dir in @('editorial-corrections','english-overlays','english-integration-candidates','source-bibliography')) {
             $source=Join-Path 'data' $dir
             if (-not (Test-Path $source -PathType Container)) { throw "Missing production resource directory: $source" }
             Copy-Item -LiteralPath $source -Destination "$stage/data" -Recurse
           }
+          if (-not (Test-Path "$stage/data/source-bibliography/generated.json" -PathType Leaf)) { throw 'Missing staged source bibliography' }
           if (-not (Test-Path "$stage/data/english-overlays/index.json" -PathType Leaf)) { throw 'Missing staged English overlay index' }
           New-Item -ItemType Directory -Force "$stage/docs/art" | Out-Null
           Copy-Item "docs/art/thucydides-book-*-cover.webp" "$stage/docs/art"

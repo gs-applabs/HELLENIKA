@@ -7,9 +7,9 @@
   "latest_subpackage": 1003,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7376,
+  "new_el_words": 7375,
   "new_el_sections": 21,
-  "remaining_minimum_words": 2625,
+  "remaining_minimum_words": 2626,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -40,9 +40,9 @@
       "pass": 1003,
       "work_id": "qwm-bs",
       "sections": 6,
-      "words": 2006,
-      "qualifying_words": 1989,
-      "git_blob": "7a190afc17ea8b5c849c7c4432aeac328ada9edc"
+      "words": 2005,
+      "qualifying_words": 1988,
+      "git_blob": "06dea34bb50c85a1c9522d9575cb64aa7ec6088e"
     }
   ],
   "planned_works": [
@@ -240,9 +240,11 @@
       "label": "320",
       "source_grc_sha256": "d0ac13a4fc5bde06c20c95ea03ef33e944c09cdd98d7605cdc1599cfe172f511",
       "status": "OPEN_INTERPRETATION_REVIEW",
-      "note": "Plato Laws quotation preserved distinctly; verify against Laws 829a–b before final certification.",
+      "note": "Plato Laws 829a identified and compared with Burnet and UCL digital edition: Aristides quotes μὴ ἀδικεῖν ἄλλους while the consulted Plato text reads μήθ’ ἑαυτοὺς ἀδικεῖν; τελέως ἔχειν vs τελέως σχεῖν also differs. Translate Aristides as transmitted; do not silently harmonize the quotation. Independent review pending.",
       "source_references": [
-        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0059.tlg034.perseus-grc2%3A8/",
+        "https://hodoi.fltr.ucl.ac.be/concordances/platon_lois_08/lecture/2.htm"
       ]
     }
   ],
