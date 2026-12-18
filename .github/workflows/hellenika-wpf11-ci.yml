@@ -113,5 +113,6 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: hellenika-wpf11-CI-FIXTURE-NOT-FULL-LIBRARY
-          path: dist/Hellenika.Desktop.Wpf.exe
+          # Keep the verified shared WPF DLL and runtime files with the test-only executable.
+          path: dist/
           retention-days: 3
