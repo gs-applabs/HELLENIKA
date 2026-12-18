@@ -1,0 +1,43 @@
+{
+  "format": "HELLENIKA retrospective source recovery register v1",
+  "pass": "SOURCE-RECOVERY-R04",
+  "status": "DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "findings": [
+    {
+      "work_id": "rrg-au",
+      "ref": "1",
+      "status": "SOURCE_CROSS_CHECKED_DRAFT_EL_EN",
+      "note": "Editorial heading, not a recovered body-text passage. Title cross-checked against the Berthelot collection catalogue and GREgORI. Ancient text unchanged.",
+      "source_references": [
+        "https://www.theemeraldtablet.com/books/berthelot-alchimistes-grecs-1887/",
+        "https://www.gregoriproject.com/search/GRC"
+      ]
+    },
+    {
+      "work_id": "tyc-bf",
+      "ref": "2",
+      "status": "SOURCE_CROSS_CHECKED_DRAFT_EL_EN",
+      "note": "Closing figure caption, not a complete treatise or recovered diagram. Exact wording is present in Eulogikon tyc-bf; Pinakes identifies Mertens III and manuscript witnesses. The long preceding record and missing figure remain separately open.",
+      "source_references": [
+        "https://eulogikon.org/works/zosimus-panopolis-tribikos-tube-tyc-bf",
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/2970/"
+      ]
+    },
+    {
+      "work_id": "apu-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "status": "VARIANT_REVIEW_REQUIRED",
+      "note": "Digital source confirms damaged P.Oxy. 2357 fragment series; parallel CPP 0586 is a DIFFERENT papyrus. No reconstruction made from an unrelated witness.",
+      "source_references": [
+        "https://ancientlibrary.net/sappho-fragments-addenda/",
+        "https://www.academia.edu/27625851/Notes_to_Sappho_Rayor_Lardinois_2014",
+        "https://relicta.org/cpp/detail.php?CPP=586"
+      ]
+    }
+  ]
+}

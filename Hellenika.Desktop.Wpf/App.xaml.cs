@@ -93,6 +93,18 @@ public partial class App : Application
                                 throw new InvalidDataException("English draft coverage/source flags failed: "+id);
                         }
                     }
+                    if(SourceBibliography.WorkCount==0 || SourceBibliography.ReferenceCount<11)
+                        throw new InvalidDataException("Empty or incomplete source bibliography");
+                    foreach(var id in new[]{"daw-ah","dam-aa","dam-ab"})
+                    {
+                        var bibliography=SourceBibliography.For(id);
+                        var book=repository.ReadBook(repository.Works.Single(w=>w.Id==id));
+                        if(bibliography.Count==0 || bibliography.Any(s=>!book.Sources.Contains(s)))
+                            throw new InvalidDataException("Missing work source bibliography: "+id);
+                        foreach(var mode in new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα"})
+                            if(bibliography.Any(s=>!book.SourcesFor(mode).Contains(s)))
+                                throw new InvalidDataException("Source bibliography absent from export mode: "+id+" "+mode);
+                    }
                     var aristotle=repository.Works.First(w=>w.Id=="hgw-bg");
                     foreach(var sample in new[]{repository.Works[0],aristotle})
                     {
@@ -118,7 +130,7 @@ public partial class App : Application
                     }
                 }
                 File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-verify-success.txt"),
-                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable};translationPass={repository.TranslationPass};integratedTranslations={repository.IntegratedTranslationCount};el={repository.Works.Sum(w=>w.GreekTranslated)};en={repository.Works.Sum(w=>w.EnglishTranslated)};integratedEnglish={repository.IntegratedEnglishCount}");
+                    $"works={repository.Works.Count};overlay={OverlayResources.IsAvailable};translationPass={repository.TranslationPass};integratedTranslations={repository.IntegratedTranslationCount};el={repository.Works.Sum(w=>w.GreekTranslated)};en={repository.Works.Sum(w=>w.EnglishTranslated)};integratedEnglish={repository.IntegratedEnglishCount};bibliographyWorks={SourceBibliography.WorkCount};bibliographyReferences={SourceBibliography.ReferenceCount}");
                 Shutdown(0);
             }
             catch(Exception ex)

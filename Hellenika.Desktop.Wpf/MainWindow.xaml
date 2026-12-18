@@ -360,6 +360,15 @@
          <Expander x:Name="SourcesPanel" Header="Πηγές και άδειες" Foreground="{DynamicResource AccentBrush}" Margin="0,8,0,0" IsExpanded="True">
           <StackPanel>
            <TextBlock Text="Πρωτότυπο, μεταφράσεις, κριτικές εκδόσεις, παράλληλες μαρτυρίες και λεξικά του έργου. Οι βιβλιογραφικές αναφορές διακρίνονται από τις άδειες του ενεργού κειμένου." TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource MutedBrush}" Margin="4,4"/>
+          <ItemsControl ItemsSource="{Binding SourceLinks}" AutomationProperties.Name="Διαδικτυακές πηγές">
+           <ItemsControl.ItemTemplate>
+            <DataTemplate>
+             <Button Content="{Binding Label}" Tag="{Binding Url}" ToolTip="{Binding Url}" Click="OpenSource_OnClick" HorizontalContentAlignment="Left" Margin="0,1" AutomationProperties.Name="{Binding Url}">
+              <Button.ContentTemplate><DataTemplate><TextBlock Text="{Binding}" TextWrapping="Wrap"/></DataTemplate></Button.ContentTemplate>
+             </Button>
+            </DataTemplate>
+           </ItemsControl.ItemTemplate>
+          </ItemsControl>
           <TextBox Text="{Binding SourcesText,Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0" Background="Transparent" FontSize="12" Padding="4,6" AutomationProperties.Name="Πηγές και άδειες"/>
           </StackPanel>
          </Expander>

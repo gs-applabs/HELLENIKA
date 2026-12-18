@@ -17,7 +17,7 @@ FOLDERS = (
     "data/translation-reviews", "data/english-edition-drafts", "data/english-edition-reviews",
     "data/english-integration-candidates", "data/english-overlays",
     "data/herodotus-editorial-reviews", "data/herodotus-audit", "data/thucydides-audit",
-    "data/aristotle-gap-inventory", "Hellenika.Desktop.Wpf/Editorial",
+    "data/aristotle-gap-inventory", "data/library-audit", "Hellenika.Desktop.Wpf/Editorial",
 )
 WORK = re.compile(r"^[a-z]{3}-[a-z]{2}$")
 URL = re.compile(r"https?://[^\s<>\"'\\]+")
@@ -35,7 +35,11 @@ def urls(v):
         return []
     out=[]
     for raw in URL.findall(v):
-        u=raw.rstrip(".,;:)]}")
+        u=raw.rstrip(".,;:")
+        # Preserve balanced parentheses in URLs (e.g. Wikisource titles).
+        for left,right in (("(",")"),("[","]"),("{","}")):
+            while u.endswith(right) and u.count(right)>u.count(left):
+                u=u[:-1]
         try:
             p=urlsplit(u)
             if p.scheme in ("https","http") and p.hostname and not p.username and not p.password and len(u)<=2048:
@@ -129,6 +133,9 @@ def collect(root=ROOT):
             add(wid,e["url"],e,e.get("refs",[]),str(path.relative_to(root)),True)
     for folder in FOLDERS:
         for path in sorted((root/folder).rglob("*.json")):
+            # Raw duplicate source exports are not bibliography records.
+            if folder=="data/library-audit" and path.name.endswith("-source.json"):
+                continue
             doc=json.loads(path.read_text(encoding="utf-8-sig"))
             files+=1
             ws=find_works(doc)
@@ -162,6 +169,8 @@ def self_test():
         assert rows[("abc-de","https://example.org/edition")]["license"]=="CC BY-SA 4.0"
         assert rows[("xyz-ab","https://example.org/other")]["refs"]==["2"]
         assert ("abc-de","https://example.org/other") not in rows
+    assert urls("See https://en.wikisource.org/wiki/Book_(1917).") == ["https://en.wikisource.org/wiki/Book_(1917)"]
+    assert urls("(https://example.org/edition)") == ["https://example.org/edition"]
     print("Source bibliography synthetic tests passed.")
 
 if __name__=="__main__":

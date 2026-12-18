@@ -1,0 +1,34 @@
+name: Work source bibliography audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'tools/generate_source_bibliography.py'
+      - 'Hellenika.Desktop.Wpf/Editorial/**'
+      - '.github/workflows/source-bibliography-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hellenika-bibliography-audit
+  cancel-in-progress: true
+jobs:
+  bibliography:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Generate and verify bibliography
+        run: |
+          python3 tools/generate_source_bibliography.py --self-test --output "$RUNNER_TEMP/bibliography/generated.json"
+          python3 -c 'import json,sys; from pathlib import Path; p=Path(sys.argv[1]); d=json.loads(p.read_bytes()); assert d["reference_count"]==len(d["entries"]); assert len({(e["work_id"],e["url"]) for e in d["entries"]})==len(d["entries"]); assert {"daw-ah","dam-aa","dam-ab","apu-aa","tyc-bf","rrg-au"} <= {e["work_id"] for e in d["entries"]}; summary={k:d[k] for k in ("files_scanned","work_count","reference_count","unmapped_reference_count")}; (p.parent/"summary.json").write_text(json.dumps(summary,indent=2)); print(json.dumps(summary,indent=2))' "$RUNNER_TEMP/bibliography/generated.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve complete bibliography and unmapped queue
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-work-bibliography-audit
+          path: ${{ runner.temp }}/bibliography/
+          if-no-files-found: error
+          retention-days: 30
