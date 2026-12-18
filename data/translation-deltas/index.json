@@ -23099,10 +23099,29 @@
       "words": 399,
       "pass": 958,
       "git_blob": "5321efaf4f092d248d0ec4a633b7e9c99a0ba18e"
+    },
+    {
+      "path": "data/translation-deltas/P959.json",
+      "work_id": "qwm-ac",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "new_el": 9,
+      "words": 2986,
+      "pass": 959,
+      "git_blob": "5cfddea2c5ddc37d8972eee856570d3d164afbe6"
     }
   ],
   "effective_counts": {
-    "el": 55437,
+    "el": 55446,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23111,8 +23130,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 28,
-    "remaining_target": 472
+    "completed": 37,
+    "remaining_target": 463
   },
   "next_work": null,
   "next_ref": null,
@@ -28439,6 +28458,16 @@
       "base_refs": 0,
       "delta_refs": 1,
       "completed_at_pass": 958,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-ac": {
+      "title": "Ὑπὲρ τῆς πρὸς Λακεδαιμονίους εἰρήνης",
+      "language": "el",
+      "total": 9,
+      "covered": 9,
+      "base_refs": 0,
+      "delta_refs": 9,
+      "completed_at_pass": 959,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },
