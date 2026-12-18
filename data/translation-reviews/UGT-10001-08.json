@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 989,
-  "latest_subpackage": 993,
+  "latest_subpackage": 994,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8060,
-  "new_el_sections": 21,
-  "remaining_minimum_words": 1941,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10375,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -43,6 +43,14 @@
       "words": 1903,
       "qualifying_words": 1904,
       "git_blob": "9901ad5010301269f5321e4cf194561a1bb4fd2f"
+    },
+    {
+      "pass": 994,
+      "work_id": "qwm-an",
+      "sections": 6,
+      "words": 2317,
+      "qualifying_words": 2315,
+      "git_blob": "2dacbfe4fd6ff2073fad3ac2da6d53bd89d4fb59"
     }
   ],
   "planned_works": [
@@ -58,7 +66,7 @@
       "title": "Περὶ τοῦ πέμπειν βοήθειαν τοῖς ἐν Σικελίᾳ",
       "source_sections": 13,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-an-source.json",
-      "status": "PENDING"
+      "status": "PARTIAL_DRAFT_6_OF_13"
     },
     {
       "work_id": "qwm-by",
@@ -190,6 +198,42 @@
       "note": "Printed βελουλεῦσθαι likely corruption; final oath and conditional are retained.",
       "source_references": [
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "2",
+      "label": "364",
+      "source_grc_sha256": "d6d2086d9e1e858e4461cc0a9f51901e0a38dce054a4ddb93681c7b9818acfff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult εἰ προῄσθοντο ... ἐξ ἴσου clause; interpretation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "3",
+      "label": "365",
+      "source_grc_sha256": "3e12049ec9f78d73ffce6d1bc5bf4b0dfb4aeb435c0279f0b7b03601c38d9258",
+      "status": "OPEN_SOURCE_LACUNA_REVIEW",
+      "note": "Visible * * lacuna retained explicitly; no invented supplement. Printed text and manuscript collation required.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "6",
+      "label": "368",
+      "source_grc_sha256": "9e507c60e940cc7facfd3e804b63ccb2489e3d2cccbd4dd1442fa4ddb28a8fc2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The speaker's disparaging generalization about enslaved people is contextualized as ancient rhetoric, not endorsed. Difficult ἐξ ἀρχῆς and closing clause merit review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
       ]
     }
