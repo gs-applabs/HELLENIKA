@@ -1,0 +1,250 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-13",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1024,
+  "latest_subpackage": 1028,
+  "scope": "Additional complete catalogue works; Greek philology, rhetoric, patristics and mathematics",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2947,
+  "new_el_sections": 14,
+  "remaining_minimum_words": 7054,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately; untranslated diagram symbols excluded from qualifying count.",
+  "subpackages": [
+    {
+      "pass": 1025,
+      "work_id": "uhs-ay",
+      "sections": 4,
+      "words": 991,
+      "qualifying_words": 988,
+      "git_blob": "d4c988092232dd25a1994b2ae5ffdca0feda13fe"
+    },
+    {
+      "pass": 1026,
+      "work_id": "jho-ad",
+      "sections": 4,
+      "words": 701,
+      "qualifying_words": 701,
+      "git_blob": "377bd99a78a54079f756e31bc7323de13673bb1f"
+    },
+    {
+      "pass": 1027,
+      "work_id": "rhg-ap",
+      "sections": 3,
+      "words": 643,
+      "qualifying_words": 643,
+      "git_blob": "010ef17e747c89c95a07019781051fb416ddcaa8"
+    },
+    {
+      "pass": 1028,
+      "work_id": "tii-aa",
+      "sections": 3,
+      "words": 706,
+      "qualifying_words": 615,
+      "git_blob": "a5013ed499143d177194f0321e520c850792768a"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "uhs-ay",
+      "title": "Πρὸς Γρηγόριον τὸν Θαυματουργόν",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-uhs-ay-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "jho-ad",
+      "title": "Βίος Προκουλέας",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-jho-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-ap",
+      "title": "Σημειῶδες εἰς τὰς εὑρέσεις",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-ap-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tii-aa",
+      "title": "Σχόλια εἰς Εὐκλείδου Δεδομένα καὶ Κατοπτρικά",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tii-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "uhs-ay",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "2ce934087f0c4c6999aea3b03439aff3604222740f211a15297a263dd4afa350",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Original epistolary greeting and Christian appropriation of Greek learning retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "4385601adddadfe87fab8decf32e257f8862e10dce47af26744cc2b9013b64d4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Scriptural allegory preserved as Origen's interpretation, not historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "26eb61d93f6ebb8bd06e0abf60cc99be99e120f611dedf504cc8094dee10599a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ader narrative retained as transmitted; note possible conflation with Jeroboam, not silently corrected.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "2e6a5a74a43fd94c9a353b1242311c69c9492ff021ff6e5217046739637c187e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Biblical quotations translated from pinned Greek rather than imported modern copyrighted translation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "1",
+      "label": "99 (1t)",
+      "source_grc_sha256": "5eb3f7a1561c97828791f991fd4f910059ae920dfa4bca83647df496ab6b8194",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Catalogue title Βίος Προκουλέας is misleading: source explicitly identifies Life of Homer from Proclus; record display-title correction candidate without modifying source metadata.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "2",
+      "label": "100",
+      "source_grc_sha256": "f3b58c016d66e82f4752e2bd01ff798064de83382fc1a8aeae26ab33140315cf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Oracle and death tradition rendered as reported legend.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "3",
+      "label": "101",
+      "source_grc_sha256": "7ed7cb951eddd0e3e074127c5bde402941e860145c70abf18fa84e4218ed242a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronological and genealogical claims preserved as author's inferences.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "4",
+      "label": "102",
+      "source_grc_sha256": "ebaf4229dfd88ede0e784767be97a9c456a624710da251a08bdff739c8c7895f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare work titles retained provisionally; attribution not treated as authentic.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "1",
+      "label": "7.74.(6t)",
+      "source_grc_sha256": "85c25d117d3dca84e6cc62f9ca75801f113236cd9c13c0af024431ee864309ba",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical rhetorical terms retained with modern explanations; πολιτικός denotes public/civic or forensic style.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "2",
+      "label": "7.75",
+      "source_grc_sha256": "b0dee3f5d3c82258114fd689a1aa932f8928629e0554d8946b6e94d7d1651545",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve numerical classification and source author's legal-rhetorical categories.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "3",
+      "label": "7.76",
+      "source_grc_sha256": "9e86438a7b828f7096790d614ce98d8662170b6b815eafb1ae7aebab80d57d85",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve totals 16+9=25; distinguish ancient rhetorical κῶλον/κόμμα from modern punctuation.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "1",
+      "label": "290 (t1)",
+      "source_grc_sha256": "bb13f626cb11d73ef333041b79946aa9f00171a6da72a22a8ffc6b188225626d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Linearized diagram preserved verbatim including suspicious numerical entries; no invented geometry. Combination formulas correspond to n(n−1)/2 and C(n,2)(n−2)/3. Diagram image collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "2",
+      "label": "291",
+      "source_grc_sha256": "0677f316c3be62cec917da653e9bc62917bfaa2aad2fba2678aa6ecdd14df95e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Triangular-number examples independently checked: 7×4=28, 8×4.5=36, 9×4=36, 9×5=45, 12×5.5=66, 12×6.5=78. Ancient optical terminology preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "3",
+      "label": "292",
+      "source_grc_sha256": "eb2771e6be2ab43b47c56dcfc38eeb23b53d38dfa116f4d6e0bf75845f472ec8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient extramission theory attributed to the commentator; law of reflection not conflated with a claim that eyes emit light.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    }
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
