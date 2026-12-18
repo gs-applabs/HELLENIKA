@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1011,
-  "latest_subpackage": 1014,
+  "latest_subpackage": 1016,
   "scope": "Additional complete catalogue works and testimonia",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3797,
-  "new_el_sections": 22,
-  "remaining_minimum_words": 6204,
+  "new_el_words": 4547,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 5454,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,22 @@
       "words": 1530,
       "qualifying_words": 1463,
       "git_blob": "6104778af20d21327a6ca3698aacbb3b18903656"
+    },
+    {
+      "pass": 1015,
+      "work_id": "ueq-aa",
+      "sections": 2,
+      "words": 462,
+      "qualifying_words": 411,
+      "git_blob": "4ac9e7af3e679de84073c6f2c43a058f589ab583"
+    },
+    {
+      "pass": 1016,
+      "work_id": "ttc-aa",
+      "sections": 3,
+      "words": 486,
+      "qualifying_words": 339,
+      "git_blob": "6280b02859826dd7c5d2dfa64ef5e52677030e74"
     }
   ],
   "planned_works": [
@@ -57,6 +73,20 @@
       "title": "Μαρτυρίαι",
       "source_sections": 9,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-brc-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ueq-aa",
+      "title": "Προγυμνάσματα (κεφάλαιον περὶ συγκρίσεως)",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ueq-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ttc-aa",
+      "title": "Εἰσαγωγὴ εἰς τὰ προκαταρκτικὰ τοῦ Ἀφθονίου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ttc-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -326,8 +356,82 @@
         "https://www.sfu.ca/anewradermacher/x--antiphon.html",
         "https://doi.org/10.1093/acrefore/9780199381135.013.526"
       ]
+    },
+    {
+      "work_id": "ueq-aa",
+      "ref": "1",
+      "label": "v",
+      "source_grc_sha256": "0cdfe8469aba94fa5d84799c97d257984f7eb31b4570ab9cb262f0ea9a821c16",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain O/Ac and margin correction; rhetorical terms interpreted conservatively.",
+      "source_references": [
+        "https://eulogikon.org/works/nicolaus-myra-preliminary-exercises-ueq-aa",
+        "https://ancientlibrary.net/nicolaus-of-myra-progymnasmata-excerpts-from-codex-ac/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0014.tlg022.perseus-grc2/",
+        "https://atlas.perseus.tufts.edu/nodes/urn%3Acts%3AGreekLit%3Atlg0012.tlg001.perseus-grc2%3A22.158/"
+      ]
+    },
+    {
+      "work_id": "ueq-aa",
+      "ref": "2",
+      "label": "vi",
+      "source_grc_sha256": "f400c192ab7db413a71754014f78d55746a1561e53995ef635546a26f430d4ae",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ac and Demosthenes 22.1 support Euctemon against εὐκτήριον; Homer Iliad 22.158 verified. Other grammatical anomalies and οὐ left under review; no canonical changes.",
+      "source_references": [
+        "https://eulogikon.org/works/nicolaus-myra-preliminary-exercises-ueq-aa",
+        "https://ancientlibrary.net/nicolaus-of-myra-progymnasmata-excerpts-from-codex-ac/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0014.tlg022.perseus-grc2/",
+        "https://atlas.perseus.tufts.edu/nodes/urn%3Acts%3AGreekLit%3Atlg0012.tlg001.perseus-grc2%3A22.158/"
+      ]
+    },
+    {
+      "work_id": "ttc-aa",
+      "ref": "1",
+      "label": "14.156.(1t)",
+      "source_grc_sha256": "1c679fe1cadd96e8cc2e7ef4061345fcc7ec5b315ad045767f76ab3edb345401",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Traditional account of Hermogenes and Aphthonius retained as author's testimony, not independently established biography.",
+      "source_references": [
+        "https://www.matia.gr/pisth/pdf/pg_migne/Joannes_Argyropoulos_PG_158/Prolegomena_in_Aphthonii_progymnasmata.pdf",
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=J",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0592.tlg001.1st1K-grc1%3A1/"
+      ]
+    },
+    {
+      "work_id": "ttc-aa",
+      "ref": "2",
+      "label": "14.157",
+      "source_grc_sha256": "1f26d7a82291123db5665d6b7001595af45d5c2e2ec293b8d4feb530b196b127",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Greek argument and Latin critical apparatus distinguished; Doxapatres excerpts not restored because this is an editorial reference to selected passages. Text comparison with digital Patrologia available; page image unavailable.",
+      "source_references": [
+        "https://www.matia.gr/pisth/pdf/pg_migne/Joannes_Argyropoulos_PG_158/Prolegomena_in_Aphthonii_progymnasmata.pdf",
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=J",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0592.tlg001.1st1K-grc1%3A1/"
+      ]
+    },
+    {
+      "work_id": "ttc-aa",
+      "ref": "3",
+      "label": "14.158",
+      "source_grc_sha256": "332ad72c9a5571beb8b889c0aecc780ab411d1793396f601a2ae83ad66fadf14",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial apparatus only, not a new ancient literary passage; translated for completeness and excluded from qualifying production word count.",
+      "source_references": [
+        "https://www.matia.gr/pisth/pdf/pg_migne/Joannes_Argyropoulos_PG_158/Prolegomena_in_Aphthonii_progymnasmata.pdf",
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=J",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0592.tlg001.1st1K-grc1%3A1/"
+      ]
     }
   ],
-  "complete_draft_works": 3,
-  "technical_certification": "PENDING_CURRENT_COMMIT"
+  "complete_draft_works": 5,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [
+    {
+      "work_id": "ttc-aa",
+      "ref": "3",
+      "note": "Latin apparatus with Greek boundary quotations; catalogue coverage only, zero qualifying words."
+    }
+  ]
 }
