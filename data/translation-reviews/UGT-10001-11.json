@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1005,
+  "latest_subpackage": 1006,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4048,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 5953,
+  "new_el_words": 9295,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 706,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 4047,
       "qualifying_words": 4048,
       "git_blob": "f61643714cf1f678ff8136e79cc98885623df1d0"
+    },
+    {
+      "pass": 1006,
+      "work_id": "qwm-au",
+      "sections": 15,
+      "words": 5247,
+      "qualifying_words": 5247,
+      "git_blob": "8e157720a212a4f0c46d0d69133f8a76923cc43e"
     }
   ],
   "planned_works": [
@@ -28,6 +36,13 @@
       "source_sections": 12,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bj-source.json",
       "status": "COMPLETE_DRAFT_12_OF_12_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-au",
+      "title": "Ῥοδίοις περὶ ὁμονοίας",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-au-source.json",
+      "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -191,8 +206,66 @@
         "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
         "https://topostext.org/work/577"
       ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "3",
+      "label": "559",
+      "source_grc_sha256": "884624eb0fb32b37d9d4db04eace6f20282d4931a39e9b7ec2d38d49ea7d1b64",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Odyssey 6.181–185 quotation; preserve bracketed phrase of pinned source.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "8",
+      "label": "564",
+      "source_grc_sha256": "40a79d8c4a69d8a2cd2015a201ebf34f9856b48ac6b0aed402da5bf41ef90011",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Athenian amnesty allusion; talant payment not converted; difficult syntax flagged.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "11",
+      "label": "567",
+      "source_grc_sha256": "f020dbc3c9721af56d00d1b434472f26b0a31e804a9656a33de94e47931899fd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cleomenes and Pentheus examples; difficult μισθὸν clause rendered provisionally.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "13",
+      "label": "569",
+      "source_grc_sha256": "96fa7f0dfe5d77caa6220da0208d2cf9fd5d83622a92d77fb24038f3acad8e92",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Iliad 2.655–656, 668–669 allusions; preserve wording of Aristides.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "15",
+      "label": "571",
+      "source_grc_sha256": "efd373eb4ef6ed762ad312882edf6bdd738fb290ad5901174060a23f1f438c0d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pindar and Homer allusions; phrase ἐν ὑμῶν αὐτῶν syntactically difficult, provisional; no silent emendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc1",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/624"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
