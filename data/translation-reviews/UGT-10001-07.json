@@ -1,0 +1,99 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-07",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 986,
+  "latest_subpackage": 987,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 4549,
+  "new_el_sections": 13,
+  "remaining_minimum_words": 5452,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 987,
+      "work_id": "qwm-bc",
+      "sections": 13,
+      "words": 4549,
+      "qualifying_words": 4549,
+      "git_blob": "c1e66a2fe24a131094fef4f8f9ee7f4521753061"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bc",
+      "title": "Πρεσβευτικὸς πρὸς Ἀχιλλέα",
+      "source_sections": 13,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-bc-source.json",
+      "status": "DRAFT_COMMITTED"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bc",
+      "ref": "4",
+      "label": "428",
+      "source_grc_sha256": "db0e9800b1799d357d9c34e36a07ad6d96120e5e8480ce11cbe37928d526c6c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult phrase τὴν σαυτοῦ γνωρίμην requires review; Chryseis/Briseis contrast.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "6",
+      "label": "430",
+      "source_grc_sha256": "811818c93336c74b0e0ee73733e32928654916e968163907514656591e9f984f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Deidameia and the two fates; difficult phrase τὴν μητέρα σου ποιεῖσθαι requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "8",
+      "label": "432",
+      "source_grc_sha256": "ba72fd80d169c94ad419e3c335285a947443952e26710fcef657855f19ef72d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gift and reward versus justice; ambiguous τῶν χειρόνων clause marked for review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "10",
+      "label": "434",
+      "source_grc_sha256": "ec31568ab5ad4d921837b7e4116a0b6bf28183b7d3447b42c4d8804d2d20d7d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Epeius, Thersites, Scyros and Nereids; difficult final irony about Priam and Nestor.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "12",
+      "label": "436",
+      "source_grc_sha256": "cadc4e3c859f6d860f6b449c45449a9115d40c3b70f7d3b07307d10ff46733e1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chiron's moral teaching; pronoun and referent in ὃς τοὺς μὲν ἐχθρούς requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
