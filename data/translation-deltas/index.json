@@ -23213,10 +23213,29 @@
       "words": 2654,
       "pass": 964,
       "git_blob": "d3782c9c6280e4f7aba034472176231f6c36d0ba"
+    },
+    {
+      "path": "data/translation-deltas/P965.json",
+      "work_id": "qwm-am",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "new_el": 9,
+      "words": 3048,
+      "pass": 965,
+      "git_blob": "8586c4b3e59b0867298dc982df89ba1778abf68d"
     }
   ],
   "effective_counts": {
-    "el": 55491,
+    "el": 55500,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23225,8 +23244,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 82,
-    "remaining_target": 418
+    "completed": 91,
+    "remaining_target": 409
   },
   "next_work": null,
   "next_ref": null,
@@ -28613,6 +28632,16 @@
       "base_refs": 0,
       "delta_refs": 8,
       "completed_at_pass": 964,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-am": {
+      "title": "Πρὸς τοὺς αἰτιωμένους ὅτι μὴ μελετῴη",
+      "language": "el",
+      "total": 9,
+      "covered": 9,
+      "base_refs": 0,
+      "delta_refs": 9,
+      "completed_at_pass": 965,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

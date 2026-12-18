@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 962,
-  "latest_subpackage": 964,
+  "latest_subpackage": 965,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6059,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 3942,
+  "new_el_words": 9109,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 892,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 2654,
       "qualifying_words": 2656,
       "git_blob": "d3782c9c6280e4f7aba034472176231f6c36d0ba"
+    },
+    {
+      "pass": 965,
+      "work_id": "qwm-am",
+      "sections": 9,
+      "words": 3048,
+      "qualifying_words": 3050,
+      "git_blob": "8586c4b3e59b0867298dc982df89ba1778abf68d"
     }
   ],
   "planned_works": [
@@ -52,7 +60,7 @@
       "source_tokens_estimate": 2231,
       "source_sections": 9,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-am-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-al",
