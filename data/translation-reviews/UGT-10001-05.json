@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 976,
-  "latest_subpackage": 982,
+  "latest_subpackage": 983,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9335,
-  "new_el_sections": 31,
-  "remaining_minimum_words": 666,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 13085,
+  "new_el_sections": 42,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -59,6 +59,14 @@
       "words": 4227,
       "qualifying_words": 4224,
       "git_blob": "fde75ced131bf1f685702483f250428e69bd2bcf"
+    },
+    {
+      "pass": 983,
+      "work_id": "qwm-ar",
+      "sections": 11,
+      "words": 3749,
+      "qualifying_words": 3750,
+      "git_blob": "dcdf71101d8424ba4d1104db83238491ba4a6582"
     }
   ],
   "planned_works": [
@@ -107,6 +115,13 @@
       "title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
       "source_sections": 12,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ay-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ar",
+      "title": "Ἐπὶ Ἀλεξάνδρῳ ἐπιτάφιος",
+      "source_sections": 11,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ar-source.json",
       "status": "DRAFT_COMMITTED"
     }
   ],
@@ -204,8 +219,64 @@
         "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
         "https://topostext.org/work/568"
       ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "3",
+      "label": "82",
+      "source_grc_sha256": "1b52459a76180b43d2756327e09ac62975b808d0cc5a2c01b82a64d08c0f0289",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initiation metaphor and distinction of philological technique from rhetorical skill.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "7",
+      "label": "86",
+      "source_grc_sha256": "5090b68de8b25ea4169940a9e3d94ee9fb37e3f8d7144ea78250c5f4bfd6d316",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric scholarship, Aesop and Plato allusions; careful review of ὁμοφύλων and the earlier/ later comparison.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "8",
+      "label": "87",
+      "source_grc_sha256": "901309a78c8da26d695ce49241c066cb1b9149cf51e4da17c088a99641c5cfe3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Contrast with Aristotle and Plato is the author's evaluation, not independent historical judgment. The Corinth reference is elliptical.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "10",
+      "label": "89",
+      "source_grc_sha256": "a49870976d91ce76a0f2b1d7dfe1b2622092c3b81eef242e0210da9ef3648b13",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Guardianship of family, ancient civic responsibilities and autobiographical remarks.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
     }
   ],
-  "complete_draft_works": 6,
+  "complete_draft_works": 7,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
