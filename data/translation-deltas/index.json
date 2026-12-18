@@ -23195,10 +23195,28 @@
       "words": 3405,
       "pass": 963,
       "git_blob": "f0a1fd033e7932236d17761aa8593b04c01b0ccc"
+    },
+    {
+      "path": "data/translation-deltas/P964.json",
+      "work_id": "qwm-cd",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 2654,
+      "pass": 964,
+      "git_blob": "d3782c9c6280e4f7aba034472176231f6c36d0ba"
     }
   ],
   "effective_counts": {
-    "el": 55483,
+    "el": 55491,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23207,8 +23225,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 74,
-    "remaining_target": 426
+    "completed": 82,
+    "remaining_target": 418
   },
   "next_work": null,
   "next_ref": null,
@@ -28585,6 +28603,16 @@
       "base_refs": 0,
       "delta_refs": 10,
       "completed_at_pass": 963,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-cd": {
+      "title": "Εἰς Δία",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 964,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },
