@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 994,
-  "latest_subpackage": 995,
+  "latest_subpackage": 996,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2683,
-  "new_el_sections": 7,
-  "remaining_minimum_words": 7318,
+  "new_el_words": 4567,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 5434,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 2700,
       "qualifying_words": 2683,
       "git_blob": "def68496190300bac20bd6ddcb80e2cb4fd75bbb"
+    },
+    {
+      "pass": 996,
+      "work_id": "qwm-by",
+      "sections": 5,
+      "words": 1884,
+      "qualifying_words": 1884,
+      "git_blob": "cf8f551d5cafa4b11f22b1ae512b3d80cd01c8d3"
     }
   ],
   "planned_works": [
@@ -34,7 +42,7 @@
       "title": "Συμμαχικὸς Α.",
       "source_sections": 14,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-by-source.json",
-      "status": "PENDING"
+      "status": "PARTIAL_DRAFT_5_OF_14"
     },
     {
       "work_id": "qwm-aj",
@@ -88,6 +96,45 @@
       "source_references": [
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "2",
+      "label": "478",
+      "source_grc_sha256": "216bee0968e527cda6a470b9fddd9f8ca5081ad8b4fd0cde88444d1b3a74298c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The Olynthian example and Athenian embassy claims belong to the speaker; κατελείπομεν requires further contextual review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "3",
+      "label": "479",
+      "source_grc_sha256": "42e89a7de89c508d8e37d7b5b828f15a5468baa2f58267dcdddcc620c1db4bf0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult construction ἀντὶ ... αὐτοὺς and πλεονεξία passage; preserve canonical text and flag interpretation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "4",
+      "label": "480",
+      "source_grc_sha256": "e70467cae2f29dd0803bc6961a727c698ea3b5cf8c06ee7dbb9432dc754e8d36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult οὔτε ... θαυμάζειν construction; Amphipolis and Pydna claims are rhetorical, not verified historical facts.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
       ]
     }
   ],
