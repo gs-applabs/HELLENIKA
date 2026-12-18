@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 994,
-  "latest_subpackage": 998,
+  "latest_subpackage": 999,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8045,
-  "new_el_sections": 21,
-  "remaining_minimum_words": 1956,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10165,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -43,6 +43,14 @@
       "words": 1409,
       "qualifying_words": 1407,
       "git_blob": "6c8ce2801dadd9834fc0b60c026aaafa9355bf0d"
+    },
+    {
+      "pass": 999,
+      "work_id": "qwm-aj",
+      "sections": 6,
+      "words": 2124,
+      "qualifying_words": 2120,
+      "git_blob": "dc1292ab87eedfb8d9d103a4b94c95b90916f136"
     }
   ],
   "planned_works": [
@@ -65,7 +73,7 @@
       "title": "Συμμαχικὸς Β.",
       "source_sections": 15,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
-      "status": "PENDING"
+      "status": "PARTIAL_DRAFT_6_OF_15"
     },
     {
       "work_id": "qwm-cb",
@@ -229,6 +237,58 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
         "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "2",
+      "label": "491",
+      "source_grc_sha256": "300898695c6c5fecf40c8344c5489c0debc0e59fb9402b045320f601146659cf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult τῆς ... προνοίας ὑμῖν ἄξιον and rhetorical contrast; review pending.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "4",
+      "label": "493",
+      "source_grc_sha256": "fcb716799bb0ed3293a59fe9069aca35b98275b65560d43901c1b0855840e6b1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric and Trojan horse references; difficult ψήφους metaphor rendered as tesserae provisionally.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "5",
+      "label": "494",
+      "source_grc_sha256": "af191ed3d1e9a6714b3991cb67e54a4d5ce70e3b0137dcc2d5f55359cc086d8a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult relative ὃν χρῆν clause; provisional reversal of subject and object requires collation.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "6",
+      "label": "495",
+      "source_grc_sha256": "33551acc66254ea7284a74c308089ae989e9fc267fa52a86c55bdb6fa9f29be4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult final long conditional; rhetorical accusation is not independently established history.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
       ]
     }
   ],
