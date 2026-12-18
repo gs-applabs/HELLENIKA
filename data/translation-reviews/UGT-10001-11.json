@@ -4,11 +4,11 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1010,
+  "latest_subpackage": 1011,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
-  "new_el_words": 24843,
-  "new_el_sections": 76,
+  "new_el_words": 25226,
+  "new_el_sections": 78,
   "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
@@ -59,6 +59,14 @@
       "words": 366,
       "qualifying_words": 308,
       "git_blob": "d5a07f3b43e79ee87628a2680a36ba4c4a37071a"
+    },
+    {
+      "pass": 1011,
+      "work_id": "qnq-ah",
+      "sections": 2,
+      "words": 400,
+      "qualifying_words": 383,
+      "git_blob": "17b256a5b143c88c5189b8c5e3d5fb02e92e43d7"
     }
   ],
   "planned_works": [
@@ -102,6 +110,13 @@
       "title": "Ῥωμαϊκὴ Χρονική",
       "source_sections": 2,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bf-source.json",
+      "status": "COMPLETE_DRAFT_2_OF_2_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-ah",
+      "title": "Περὶ τῶν Διαφθορῶν τοῦ Λόγου",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-ah-source.json",
       "status": "COMPLETE_DRAFT_2_OF_2_CI_PENDING"
     }
   ],
@@ -538,8 +553,26 @@
         "https://www.attalus.org/translate/chronicles.html",
         "https://eulogikon.org/works/anon-hist-frag-roman-chronicle-mmg-bf"
       ]
+    },
+    {
+      "work_id": "qnq-ah",
+      "ref": "1",
+      "label": "73 (1t)",
+      "source_grc_sha256": "3ffbd65f9d884a756a21361d27b22093297e4dad3a81b4fa5beb1b84ad2e7e3f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source heading differs from catalog title; grammatical examples preserved in Greek; authorial prescription not presented as modern linguistic rule; last editorial reference continues in ref 2.",
+      "source_references": []
+    },
+    {
+      "work_id": "qnq-ah",
+      "ref": "2",
+      "label": "74",
+      "source_grc_sha256": "8625203c7884c6ea78d180665b94f2ea0111c1f7d7f1d245afb08287cace6af3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀντικρύ/ἄντικρυς distinction as transmitted; disputed wording about sigma and authorial prescriptions retained for review; citation boundary preserved.",
+      "source_references": []
     }
   ],
-  "complete_draft_works": 6,
+  "complete_draft_works": 7,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
