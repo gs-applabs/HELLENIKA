@@ -1,0 +1,198 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-11",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1004,
+  "latest_subpackage": 1005,
+  "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 4048,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 5953,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 1005,
+      "work_id": "qwm-bj",
+      "sections": 12,
+      "words": 4047,
+      "qualifying_words": 4048,
+      "git_blob": "f61643714cf1f678ff8136e79cc98885623df1d0"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bj",
+      "title": "Ἱεροὶ λόγοι τρίτος",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bj-source.json",
+      "status": "COMPLETE_DRAFT_12_OF_12_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bj",
+      "ref": "1",
+      "label": "[5]",
+      "source_grc_sha256": "f1551228cbf7c0a25c47200755842b9d8428147c31a3185b30fa8fc7d47caa4f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Medical vocabulary σφάκελοι, ἀνεξαίνετο provisional; no retrospective diagnosis.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "2",
+      "label": "310",
+      "source_grc_sha256": "653192133c86decf6630266a03b8587cfe60454a6486f96a18f14d2705651319",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Poetic quotation translated separately; dream narrative distinguished from reported actions; 310 parallel witness agrees at opening.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A310/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "3",
+      "label": "311",
+      "source_grc_sha256": "4e71993dd4776318b5dddacb9b69a4fb2dab309dd4291699abb9dee11331c546",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical therapy only; Ἀμαλθείας κέρας allusion preserved; physician's recommendation contrasted with divine commands.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "4",
+      "label": "312",
+      "source_grc_sha256": "9f03484af7c504b24cb545801ccb3a2cd0bb7cfca8c53f302f3e6cec777e7ab6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "φθόη rendered as historical phthisis, not modern diagnosis; oracle and visions separately marked; νεῦρα may mean tendons/sinews, not necessarily modern nerves.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "5",
+      "label": "313",
+      "source_grc_sha256": "d2579dbfc4f1308f09c437880d40e6eec0cfaea9cb2b8b75458471b5bf884119",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical description of spasm and treatment; no retrospective diagnosis or modern therapeutic recommendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "6",
+      "label": "314",
+      "source_grc_sha256": "f8c1fd49100ea6fd171ca9561dc9e9eece02e3b4a0afc5c9a747de66df3da33c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "χρῆμα interpreted as unspecified substance; κάθαρσις τριῶν and οπός require lexical review; no modern recipe implied.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "7",
+      "label": "315",
+      "source_grc_sha256": "e2ff541f933000b6145905dfdd3d463da992374c66f4692c7b6a2512055a9618",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf p.315 parallel text checked; two forgotten ingredients explicitly not supplied; θηρείου and οἴσυπος historical terms.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "8",
+      "label": "316",
+      "source_grc_sha256": "a3f40c519663a9a988cc621bd03b3c8e1ce3bd9977ab40bcdae51b187c4f5841",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἡμίνα βασιλική and ἡμικοτύλιον preserved without modern volume conversion; title alternative preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "9",
+      "label": "317",
+      "source_grc_sha256": "d04321f8658926ac8261fdecb0900c27f05a1f1502b94d951de28596f5d746b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient diet and dental remedies are historical testimony only; ὀπός and στάχυς Ἰνδικός lexical identification provisional.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "10",
+      "label": "318",
+      "source_grc_sha256": "afb8352d9fa8c63a7804943c7a25f94b6b42a5906974b27251d151ab74f7dce3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Earthquake cessation attributed to deity by narrator, not asserted as causal history; geographical identification of Λάνειον pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "11",
+      "label": "319",
+      "source_grc_sha256": "a9ff04a3466662aeb741f9558ca2e5e48a943e300d33f97628189fe363b61775",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf p.319 parallel text checked; distinction between narrator, reported speech and vision maintained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A319/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "12",
+      "label": "320",
+      "source_grc_sha256": "4823222b2709ec607be2f889473ecb68f1ab5197ab40b8b9da79e1d5a42715c7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Mystery ritual described as narrator's experience; difficult phrase καὶ προσαγαγούσης ἔτι provisional; no source restoration invented.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
