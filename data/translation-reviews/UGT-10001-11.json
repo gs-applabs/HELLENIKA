@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1006,
+  "latest_subpackage": 1007,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9295,
-  "new_el_sections": 27,
-  "remaining_minimum_words": 706,
+  "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 14696,
+  "new_el_sections": 43,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 5247,
       "qualifying_words": 5247,
       "git_blob": "8e157720a212a4f0c46d0d69133f8a76923cc43e"
+    },
+    {
+      "pass": 1007,
+      "work_id": "qwm-br",
+      "sections": 16,
+      "words": 5399,
+      "qualifying_words": 5401,
+      "git_blob": "47c607a0ca316940655cf85a78d25457442ab8c9"
     }
   ],
   "planned_works": [
@@ -43,6 +51,13 @@
       "source_sections": 15,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-au-source.json",
       "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-br",
+      "title": "Εἰς τὸ ἐναντίον",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-br-source.json",
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -264,8 +279,52 @@
         "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc1",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/624"
       ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "3",
+      "label": "378",
+      "source_grc_sha256": "b42deaf6a6a548ab018bc30047cf6b03bb714b41243a6d162274ad07b8dd8cca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Sicilian expedition and Decelea context; τὴν Ἀττικὴν ἀποκρύψαντες provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "6",
+      "label": "381",
+      "source_grc_sha256": "c5b1872c2a75a198b539e3cf5eb32c1faca6c0d4156eaad598884b86b18f78ea",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Nicias' letter, Thucydides 7.8–15 allusion; rhetorical punctuation requires review.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "12",
+      "label": "387",
+      "source_grc_sha256": "587eb651bcb16c78c82dd00f969121fa085eb49590fc6587b119c2c46012cdd7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Achaea and Decelea; οἱ νῦν ἀπελθόντες and comparative syntax provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "15",
+      "label": "390",
+      "source_grc_sha256": "30475343bd012bb8a13a8dccac9b10135d252c05c6d21f31e2b8639cbf932165",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Herms, mysteries, Egyptian expedition; no editorial addition of dates; ἄλλων φωνῶν difficult.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
