@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 983,
-  "latest_subpackage": 984,
+  "latest_subpackage": 985,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3650,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 6351,
+  "new_el_words": 7899,
+  "new_el_sections": 24,
+  "remaining_minimum_words": 2102,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 3653,
       "qualifying_words": 3650,
       "git_blob": "af5875831c7e53439641a9503f3cc4d0a160d310"
+    },
+    {
+      "pass": 985,
+      "work_id": "qwm-ad",
+      "sections": 12,
+      "words": 4249,
+      "qualifying_words": 4249,
+      "git_blob": "40f2766ccbd888eec206bd265e6ba0a10ef4ea75"
     }
   ],
   "planned_works": [
@@ -28,6 +36,13 @@
       "source_sections": 12,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-bu-source.json",
       "status": "DRAFT_COMMITTED_ATTESTED_LACUNA_OPEN"
+    },
+    {
+      "work_id": "qwm-ad",
+      "title": "Πανηγυρικὸς ἐν Κυζίκῳ περὶ τοῦ ναοῦ",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ad-source.json",
+      "status": "DRAFT_COMMITTED"
     }
   ],
   "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
@@ -56,8 +71,56 @@
         "https://el.wikisource.org/wiki/Λόγοι/Εις_βασιλέα_(σπ.)",
         "https://doi.org/10.2307/298934"
       ]
+    },
+    {
+      "work_id": "qwm-ad",
+      "ref": "3",
+      "label": "238",
+      "source_grc_sha256": "3a0de1ec9cf02e5634a42bacaaadbad67e6a603187baa7ed6dd3e295d7fee941",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient island/peninsula analogy and Thucydides reference; awkward μὴ νῆσον clause requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg016.perseus-grc2/",
+        "https://el.wikisource.org/wiki/Λόγοι/Πανηγυρικός_εν_Κυζίκω_περί_του_ναού"
+      ]
+    },
+    {
+      "work_id": "qwm-ad",
+      "ref": "4",
+      "label": "239",
+      "source_grc_sha256": "365ec44c37960eb5801e5cef84070ba67c66f13e00d5d3ca35449abcec46df5d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Religious topography and stone exports; syntactic difficulty τὸ μὴ τῇ συγγενείᾳ χρῆσθαι noted.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg016.perseus-grc2/",
+        "https://el.wikisource.org/wiki/Λόγοι/Πανηγυρικός_εν_Κυζίκω_περί_του_ναού"
+      ]
+    },
+    {
+      "work_id": "qwm-ad",
+      "ref": "5",
+      "label": "240",
+      "source_grc_sha256": "c68858e429f4e289f170022eec4fecde48518e1d418ea19261ce3f5117a7a90c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Architectural claims and rhetorical superlatives, not measured dimensions.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg016.perseus-grc2/",
+        "https://el.wikisource.org/wiki/Λόγοι/Πανηγυρικός_εν_Κυζίκω_περί_του_ναού"
+      ]
+    },
+    {
+      "work_id": "qwm-ad",
+      "ref": "9",
+      "label": "244",
+      "source_grc_sha256": "ab6d0cd73a1140742860dab14ce602bfc78001e46c93a584eccf5098ec0a1eab",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Citizenship and joint imperial power, ancient encomiastic argument.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg016.perseus-grc2/",
+        "https://el.wikisource.org/wiki/Λόγοι/Πανηγυρικός_εν_Κυζίκω_περί_του_ναού"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
