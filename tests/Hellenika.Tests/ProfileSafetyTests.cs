@@ -50,6 +50,16 @@ public sealed class ProfileSafetyTests : IDisposable
     }
 
     [Fact]
+    public void Utf8BomProfileAndSnapshotKeepPolytonicNotes()
+    {
+        File.WriteAllText(State,"{\"LastWork\":\"w\",\"Notes\":{\"w::1\":\"ἀρετή\"}}",new UTF8Encoding(true));
+        var store=Open();Assert.Equal("ἀρετή",store.GetNote("w","1"));Assert.Empty(store.LoadWarning);Assert.Empty(Damaged());
+        var source=Path.Combine(_folder,"bom-snapshot.json");
+        File.WriteAllText(source,"{\"LastWork\":\"w\",\"Notes\":{\"w::2\":\"λόγος\"}}",new UTF8Encoding(true));
+        Assert.True(store.MergeSnapshot(source).Saved);Assert.Equal("ἀρετή",Open().GetNote("w","1"));Assert.Equal("λόγος",Open().GetNote("w","2"));
+    }
+
+    [Fact]
     public void DuplicateSnapshotKeysAreRejectedWithoutChangingNotes()
     {
         var store=Open();store.SaveNote("w","1","keep");

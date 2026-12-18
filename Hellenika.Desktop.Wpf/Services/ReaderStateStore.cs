@@ -79,6 +79,8 @@ public sealed class ReaderStateStore
         catch(IOException){return null;}
         catch(UnauthorizedAccessException){return null;}
     }
+    // Accept older UTF-8 BOM files without changing the exact-byte save lease.
+    private static JsonDocument ParseProfile(byte[] bytes)=>JsonDocument.Parse(bytes.AsMemory(bytes.AsSpan().StartsWith(new byte[]{0xEF,0xBB,0xBF})?3:0));
     private static State? TryLoad(string path,out LoadProblem problem,out string? hash)
     {
         problem=LoadProblem.None;
@@ -99,7 +101,7 @@ public sealed class ReaderStateStore
         catch(UnauthorizedAccessException){problem=LoadProblem.Unreadable;return null;}
         try
         {
-            using var document=JsonDocument.Parse(json);
+            using var document=ParseProfile(json);
             RejectDuplicateProperties(document.RootElement);
             // Do not mistake unrelated JSON for an empty, valid reader profile.
             if(document.RootElement.ValueKind!=JsonValueKind.Object||
@@ -263,7 +265,7 @@ public sealed class ReaderStateStore
         {
             if(input.Length>MaxProfileBytes)throw new IOException("Υπερβολικά μεγάλο αντίγραφο.");
             var bytes=new byte[(int)input.Length];input.ReadExactly(bytes);if(input.ReadByte()!=-1)throw new IOException("Το αντίγραφο άλλαξε κατά την ανάγνωση.");
-            using var doc=JsonDocument.Parse(bytes);
+            using var doc=ParseProfile(bytes);
             RejectDuplicateProperties(doc.RootElement);
             if(doc.RootElement.ValueKind!=JsonValueKind.Object||!doc.RootElement.TryGetProperty("LastWork",out _)||!doc.RootElement.TryGetProperty("Notes",out var notes)||notes.ValueKind!=JsonValueKind.Object)
                 throw new InvalidDataException("Δεν αναγνωρίζεται αντίγραφο HELLENIKA.");
