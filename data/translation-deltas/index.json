@@ -23136,10 +23136,30 @@
       "words": 2622,
       "pass": 960,
       "git_blob": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
+    },
+    {
+      "path": "data/translation-deltas/P961.json",
+      "work_id": "qwm-aa",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "new_el": 10,
+      "words": 3540,
+      "pass": 961,
+      "git_blob": "4cf324adafe732a35081874d000c51a211681367"
     }
   ],
   "effective_counts": {
-    "el": 55454,
+    "el": 55464,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23148,8 +23168,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 45,
-    "remaining_target": 455
+    "completed": 55,
+    "remaining_target": 445
   },
   "next_work": null,
   "next_ref": null,
@@ -28497,6 +28517,16 @@
       "delta_refs": 8,
       "completed_at_pass": 960,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-aa": {
+      "title": "Λευκτρικὸς Γ.",
+      "language": "el",
+      "total": 10,
+      "covered": 10,
+      "base_refs": 0,
+      "delta_refs": 10,
+      "completed_at_pass": 961,
+      "status": "DRAFT_COVERAGE_COMPLETE_SOURCE_LACUNA_OPEN_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },
   "source_duplicate_audit": {

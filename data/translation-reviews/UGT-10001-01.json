@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 958,
-  "latest_subpackage": 960,
+  "latest_subpackage": 961,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5611,
-  "new_el_sections": 17,
-  "remaining_minimum_words": 4390,
+  "new_el_words": 9147,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 854,
   "subpackages": [
     {
       "pass": 959,
@@ -26,6 +26,14 @@
       "words": 2622,
       "qualifying_words": 2624,
       "git_blob": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
+    },
+    {
+      "pass": 961,
+      "work_id": "qwm-aa",
+      "sections": 10,
+      "words": 3540,
+      "qualifying_words": 3536,
+      "git_blob": "4cf324adafe732a35081874d000c51a211681367"
     }
   ],
   "planned_works": [
@@ -51,7 +59,7 @@
       "source_tokens_estimate": 2593,
       "source_sections": 10,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aa-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED_SOURCE_LACUNA_OPEN"
     },
     {
       "work_id": "qwm-ag",
@@ -80,5 +88,21 @@
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
   "independent_philological_certification": "PENDING",
-  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately."
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "source_findings": [
+    {
+      "work_id": "qwm-aa",
+      "ref": "4",
+      "label": "451",
+      "source_grc_sha256": "ef6eaab1c38dd691f036d777fd62e557b0f9248d1a3795173d01347b65a8c84f",
+      "status": "OPEN_UNRECOVERED_LACUNA",
+      "note": "Source contains explicit ** after ἐπὶ τοῖς. Same gap is present in the Eulogikon witness; Dindorf digital page 451 could not be retrieved; other indexed derivative of Dindorf consulted for context. No restoration invented. The surviving text is translated, the lacuna remains OPEN.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg035.perseus-grc2%3A448/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-favor-lacedaemonians-qwm-aa",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/615",
+        "https://reader.humanitext.ai/read/urn%3Acts%3AgreekLit%3Atlg0284.tlg035.humanitext-grc2%3A450-451"
+      ]
+    }
+  ]
 }
