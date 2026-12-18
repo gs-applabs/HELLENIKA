@@ -3,7 +3,7 @@
   "pass": "SOURCE-RECOVERY-R01",
   "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 9,
+  "expected_new_en": 13,
   "works": [
     {
       "work_id": "daw-ah",
@@ -11,6 +11,36 @@
       "expected_total": 76,
       "expected_base_en": 0,
       "entries": [
+        {
+          "ref": "1",
+          "label": "book 1",
+          "source_grc_sha256": "37c24e65e09fd02b88c9a8213893b6bc4c79d504e9720cdddf34c7568548a1f5",
+          "source_language": "grc",
+          "english": "bringing on destitution.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Φώτιος και Λεξικόν Sabbaiticum, λήμμα ἀχηνία: στέρηση των μέσων. Orth, Fragmenta Comica 10.3, p. 125 (digital leaf 129), discusses the variant. Retain the pinned wording; alternative textual tradition is not silently substituted.",
+          "source_references": [
+            "https://ancientlibrary.net/photius-lexicon-alphadelta/4/",
+            "https://eulogikon.org/works/lexicon-sabbaiticum-lexicon-wzs-aa",
+            "https://digi.hadw-bw.de/view/frc10_3/0129"
+          ]
+        },
+        {
+          "ref": "25",
+          "label": "book 20",
+          "source_grc_sha256": "980f6fddaaa3de24483ecdb84c994a86af18cc1a4cdb98854bc8ebe7d7d45da3",
+          "source_language": "grc",
+          "english": "No wonder that I, after dinner, […]",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Bagordo, Aristophanes fr. 591, C+D+E col. I 10, pp. 27, 30, 36. The idiom οὐκ ἔτος means no wonder; the critical edition supplies the continuation μετά δεῖπνον, with editorial brackets and an unfinished clause. Independent review pending.",
+          "source_references": [
+            "https://doi.org/10.11588/diglit.53731#0031",
+            "https://doi.org/10.11588/diglit.53731#0034",
+            "https://doi.org/10.11588/diglit.53731#0040"
+          ]
+        },
         {
           "ref": "26",
           "label": "book 21.1",
@@ -50,6 +80,33 @@
           "requires_philological_review": true,
           "publication_ready": false,
           "editorial_note": "Πελεκάς = πελεκάν· πλατυγίζειν = χτυπώ το νερό με τα φτερά. / Pelican splashing water with its wings, not an axe-worker."
+        },
+        {
+          "ref": "32",
+          "label": "book 24",
+          "source_grc_sha256": "0ff60a9cbcd58f44daa0f2c84b80ddd6703be3dc1d31414f69e6499cda5304af",
+          "source_language": "grc",
+          "english": "Alas, the burning heat! The man stripped me and is running away stooping […]",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Bagordo, fr. 591, C+D+E col. I 19–21, p. 27: the papyrus commentary connects the heat with blows. The relative pronoun and truncated syntax remain uncertain; this is a conservative reading, not a reconstruction of missing words.",
+          "source_references": [
+            "https://doi.org/10.11588/diglit.53731#0031",
+            "https://doi.org/10.11588/diglit.53731#0034"
+          ]
+        },
+        {
+          "ref": "36",
+          "label": "book 27",
+          "source_grc_sha256": "fcfe24c017ed84003e6d7adb10b5cbdfec83bbacf9e8a2383ebcd23ff8943569",
+          "source_language": "grc",
+          "english": "Come here.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Austin, CGFP 1973, Aristophanes papyrus fragments. A simple imperative-like invitation; retain the complete surviving word, without inventing surrounding context.",
+          "source_references": [
+            "https://ancientlibrary.net/aristophanes-papyrus-fragments/"
+          ]
         },
         {
           "ref": "37",
