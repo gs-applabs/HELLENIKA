@@ -1,0 +1,73 @@
+{
+  "pass": "SHORT-051-B / P941–P944",
+  "status": "DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "note": "Read-only source exports; ref, label, recorded source SHA-256 and character length matched to each export. No new base corpus binary materialization or independent philological claim. Explicitly uncertain interpretations and editorial brackets preserved; every entry marked for review. daw-ah 27 excluded rather than fabricating a restoration; gcm-aa 12 and 21 identical source record; gcm-aa 11–12 and 20–21 contain a repeated passage. Counts refer to catalogue records, not unique independent literary texts. Review comedic wordplay, culinary vocabulary, textual lacunae and variant spellings especially.",
+  "works": [
+    {
+      "id": "daw-ah",
+      "title": "Ἀποσπάσματα περὶ Δικαιοσύνης",
+      "pass": 941,
+      "sections": 55,
+      "words": 316,
+      "total": 76,
+      "covered": 75,
+      "source": "data/library-audit/P861/71eb160d80b0/short-daw-ah-source.json",
+      "source_blob": "df485afbcdc965b6fc621b87300df1b5d3d9cc0c",
+      "delta_blob": "3e6fca033cc76c8d5d2749ead5fd0c76d2efbe24",
+      "excluded": [
+        "27"
+      ],
+      "exact_repeated_source_hashes": []
+    },
+    {
+      "id": "evu-aa",
+      "title": "Ἀπόσπασμα",
+      "pass": 942,
+      "sections": 24,
+      "words": 368,
+      "total": 24,
+      "covered": 24,
+      "source": "data/library-audit/P861/71eb160d80b0/short-evu-aa-source.json",
+      "source_blob": "06c0301968a8ccfc9207000f99981fbc0b6c513d",
+      "delta_blob": "46a708926060ef54c27e2de306207364cac234c4",
+      "excluded": [],
+      "exact_repeated_source_hashes": []
+    },
+    {
+      "id": "gcm-aa",
+      "title": "Ἀποσπάσματα περὶ Βίου καὶ Ἡδονῆς",
+      "pass": 943,
+      "sections": 42,
+      "words": 388,
+      "total": 42,
+      "covered": 42,
+      "source": "data/library-audit/P861/71eb160d80b0/short-gcm-aa-source.json",
+      "source_blob": "23b82a3cea5d37eebdf6d78efc190f3b73dd6bd2",
+      "delta_blob": "be3f56a3a6d1cdbf9d66e8ddb7f40372b91b807d",
+      "excluded": [],
+      "exact_repeated_source_hashes": [
+        {
+          "ref": "21",
+          "previous": {
+            "work_id": "gcm-aa",
+            "ref": "12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gtk-aa",
+      "title": "Ἀπόσπασμα",
+      "pass": 944,
+      "sections": 35,
+      "words": 355,
+      "total": 35,
+      "covered": 35,
+      "source": "data/library-audit/P861/71eb160d80b0/short-gtk-aa-source.json",
+      "source_blob": "ec51186c25029804f4d6e2bcff91693519f67070",
+      "delta_blob": "632d9f19c02e03220aab6dbb2532bf79377bd67d",
+      "excluded": [],
+      "exact_repeated_source_hashes": []
+    }
+  ]
+}
