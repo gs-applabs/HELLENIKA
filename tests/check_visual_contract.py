@@ -5,6 +5,8 @@ base=Path(__file__).resolve().parents[1]/'Hellenika.Desktop.Wpf'
 main=(base/'MainWindow.xaml').read_text(encoding='utf-8')
 cover=(base/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
 code=(base/'MainWindow.xaml.cs').read_text(encoding='utf-8')
+# MainWindow event handlers may live in compiled partial-class files.
+handler_code=code+'\n'+'\n'.join(p.read_text(encoding='utf-8-sig') for p in sorted(base.glob('MainWindow.*.cs')) if p.name!='MainWindow.xaml.cs' and 'partial class MainWindow' in p.read_text(encoding='utf-8-sig'))
 ET.fromstring(main);ET.fromstring(cover)
 assert 'Stretch="UniformToFill"' not in main+cover, 'Cover image must never crop'
 assert 'Stretch="Uniform"' in cover, 'Missing full-scene layout'
@@ -90,7 +92,7 @@ for marker in ['ShellHeader','ShellFooter','ReaderTools','ReaderActions','FontCh
 # Verify that named event handlers in XAML actually exist in the code-behind.
 import re
 for event in re.findall(r'(?:Click|KeyDown|SelectionChanged|TextChanged|MouseDoubleClick)="([A-Za-z_][A-Za-z_0-9]*)"',main):
-    assert re.search(r'\b'+re.escape(event)+r'\s*\(',code),event
+    assert re.search(r'\b'+re.escape(event)+r'\s*\(',handler_code),event
 print('PASS: per-work position persistence, reader tabs, favorites, focus and event wiring')
 
 # Triple reading, local collections and installed speech engines.
