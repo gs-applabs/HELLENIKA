@@ -254,7 +254,7 @@ public sealed class LibraryRepository : IDisposable
             });
         }
         var editorial=root.TryGetProperty("editorialNote",out var notes)?GetString(notes,"el")??"":"";
-        return new BookDetail { Sections=sections, BackcoverParagraphs=_backcovers.GetValueOrDefault(work.Id)??[], EditorialNote=editorial, Sources=Credits(root).Concat(_translationDeltas.EnglishCreditsFor(work.Id)).Distinct().ToArray() };
+        return new BookDetail { Sections=sections, BackcoverParagraphs=_backcovers.GetValueOrDefault(work.Id)??[], EditorialNote=editorial, Sources=Credits(root).Concat(_translationDeltas.EnglishCreditsFor(work.Id)).Concat(SourceBibliography.For(work.Id)).Distinct().ToArray() };
     }
     private static bool IsDraft(JsonElement row)=>
         GetString(row,"status")?.Contains("DRAFT",StringComparison.OrdinalIgnoreCase)==true||

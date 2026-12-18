@@ -33,6 +33,7 @@
     <EmbeddedResource Include="..\data\english-overlays\index.json" LogicalName="Hellenika.Translations.English.index.json" />
     <EmbeddedResource Include="..\data\english-integration-candidates\SOURCE-RECOVERY-R01.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R01.json" />
     <EmbeddedResource Include="..\data\english-integration-candidates\SOURCE-RECOVERY-R02.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R02.json" />
+    <EmbeddedResource Include="..\data\source-bibliography\generated.json" LogicalName="Hellenika.SourceBibliography" />
     <EmbeddedResource Include="..\data\source-recovery\*.json">
       <LogicalName>Hellenika.Translations.SourceRecovery.%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>
@@ -108,5 +109,8 @@
   </Target>
   <Target Name="RejectUnpromotedWpfCandidatePublish" BeforeTargets="PrepareForPublish" Condition="'$(OpsisWpfCertification)' == 'true'">
     <Error Text="Candidate certification builds cannot be published. Promote the verified DLL and update the production pin first." />
+  </Target>
+  <Target Name="GenerateWorkSourceBibliography" BeforeTargets="PrepareForBuild" Condition="Exists('$(MSBuildProjectDirectory)/../tools/generate_source_bibliography.py')">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/../tools/generate_source_bibliography.py&quot; --output &quot;$(MSBuildProjectDirectory)/../data/source-bibliography/generated.json&quot;" />
   </Target>
 </Project>
