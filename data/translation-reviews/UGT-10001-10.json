@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 999,
-  "latest_subpackage": 1003,
+  "latest_subpackage": 1004,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7375,
-  "new_el_sections": 21,
-  "remaining_minimum_words": 2626,
+  "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10791,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -43,6 +43,14 @@
       "words": 2005,
       "qualifying_words": 1988,
       "git_blob": "06dea34bb50c85a1c9522d9575cb64aa7ec6088e"
+    },
+    {
+      "pass": 1004,
+      "work_id": "qwm-bs",
+      "sections": 10,
+      "words": 3450,
+      "qualifying_words": 3416,
+      "git_blob": "aef1348b12d62ca13d37235f49c986d535881cdf"
     }
   ],
   "planned_works": [
@@ -65,7 +73,7 @@
       "title": "Πρὸς Καπίτωνα",
       "source_sections": 16,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bs-source.json",
-      "status": "PARTIAL_DRAFT_6_OF_16_CI_PENDING"
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
     }
   ],
   "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
@@ -246,8 +254,67 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0059.tlg034.perseus-grc2%3A8/",
         "https://hodoi.fltr.ucl.ac.be/concordances/platon_lois_08/lecture/2.htm"
       ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "8",
+      "label": "322",
+      "source_grc_sha256": "d24728e61ad1d1549a76d94051194bf3071d85dcbeb0187f53b0678cddcd816d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The sequence οὐ τὸν βίον ... σεμνύνοντος is syntactically difficult: provisional reading explicitly flagged; Pindar citation requires separate source verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "11",
+      "label": "325",
+      "source_grc_sha256": "bdee05c580519180a8e6d071a80065d09729547dd77e5bdd0021aa0d5c3d92ec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Alcibiades I 118c–119a and hypothetical abridgement distinguished from actual quotation; attribution of charges to Socrates is the author's argument.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/",
+        "https://www.openplato.org/alcibiades/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "12",
+      "label": "326",
+      "source_grc_sha256": "f604d855863fdae4b5ba16d76d30780043b40deeb78d5c7819c21949ab7d9b2c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Parmenides 127b; Republic 398a and Book X allusions identified; χελιδόνος τιμή and phrase ἀπὸ τῶν ὀνομάτων require review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "15",
+      "label": "329",
+      "source_grc_sha256": "8ce7f2634d7b896ef04881324555d11b41692b747bf0f7fe3c12cb84e52d2723",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric and Platonic allusions retained; εἰδώλων δὲ πλέον πρόθυρον and πλέον ... συνῄδεσαν interpretive review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "16",
+      "label": "330",
+      "source_grc_sha256": "e2dc7d0686df214fd4844b873b251c0424e90d198f84508ababe9e062b9906f2",
+      "status": "CATALOGUE_END_VERIFIED_INDEPENDENT_REVIEW_PENDING",
+      "note": "Cambridge Trinity O.4.3 catalogue explicitly matches the final clause; Uppsala Gr.14 ends earlier due to lost leaves. No missing ending inferred. Symposium chronological argument rendered as author's claim; indefinite dates retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://manuscripta.se/ms/100014",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/627/read?version=1222"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
