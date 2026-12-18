@@ -1,0 +1,37 @@
+{
+  "pass": "SHORT-050-A",
+  "status": "DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "note": "fdm-aa and fdm-ab transmit parallel material with different segmentation; counts refer to catalogue sections, not distinct texts. Fish names (αὐλωπίας, ὄνους, ἑλεδώνας) and speaker labels require further philological review.",
+  "works": [
+    {
+      "id": "fdm-aa",
+      "title": "Ἀποσπάσματα περὶ Σιτίων καὶ Ποτῶν",
+      "pass": 930,
+      "sections": 29,
+      "words": 291,
+      "source": "data/library-audit/P861/71eb160d80b0/short-next-fdm-aa-source.json",
+      "source_blob": "10138f703c75eee0bfd7ee3fe5980cdf55928c65",
+      "delta_blob": "2883a4a03d6996520c50f98b3a806e1ad1bb60a8"
+    },
+    {
+      "id": "fdm-ab",
+      "title": "Ἀποσπάσματα",
+      "pass": 931,
+      "sections": 29,
+      "words": 291,
+      "source": "data/library-audit/P861/71eb160d80b0/short-next-fdm-ab-source.json",
+      "source_blob": "28972afec439b119493c45bc9aa85fa5fa2659f5",
+      "delta_blob": "3924cf2ac99a85f1718cc365be3215a848fde98e"
+    },
+    {
+      "id": "jtw-ab",
+      "title": "Ἀποσπάσματα",
+      "pass": 932,
+      "sections": 29,
+      "words": 290,
+      "source": "data/library-audit/P861/71eb160d80b0/short-next-jtw-ab-source.json",
+      "source_blob": "3b6bce2f307c72b2cc5d525395919ccdb5a72460",
+      "delta_blob": "6a0b3b474ac35f735ca2d52565a2eb966584048c"
+    }
+  ]
+}
