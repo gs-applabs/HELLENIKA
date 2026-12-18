@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 970,
-  "latest_subpackage": 972,
+  "latest_subpackage": 974,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3797,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 6204,
+  "new_el_words": 7009,
+  "new_el_sections": 22,
+  "remaining_minimum_words": 2992,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,22 @@
       "words": 1738,
       "qualifying_words": 1736,
       "git_blob": "49b44169ec80c5637d4c554c15d006b5fde427f0"
+    },
+    {
+      "pass": 973,
+      "work_id": "qwm-aw",
+      "sections": 5,
+      "words": 1623,
+      "qualifying_words": 1626,
+      "git_blob": "3a91e77b3e98fa6817967c8aebccb0c9046117a5"
+    },
+    {
+      "pass": 974,
+      "work_id": "qwm-bf",
+      "sections": 5,
+      "words": 1586,
+      "qualifying_words": 1586,
+      "git_blob": "9354462e374deb48c6c7691db9a283ac7e870d4a"
     }
   ],
   "planned_works": [
@@ -52,6 +68,22 @@
       "source_tokens_estimate": 1285,
       "source_sections": 6,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aq-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-aw",
+      "title": "Εἰς τὸ φρέαρ τοῦ Ἀσκληπιοῦ",
+      "source_tokens_estimate": 1261,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aw-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bf",
+      "title": "Λαλιὰ εἰς Ἀσκληπιόν",
+      "source_tokens_estimate": 1204,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bf-source.json",
       "status": "DRAFT_COMMITTED"
     }
   ],
@@ -210,8 +242,77 @@
         "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
         "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
       ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "2",
+      "label": "253",
+      "source_grc_sha256": "2e6550a60a7bf8e8bd0d1bf9995693817fd1c4d13304b1ca985e18ba013c7ece",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The passage's physical and mythological comparisons are not modern scientific statements; αὐτόχυτον and ἀντάνεισιν warrant lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "3",
+      "label": "254",
+      "source_grc_sha256": "5bd57ebddae6fac4c7798d390a0b468f7f59b12f804bec329d282b918910a814",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The water and its qualities are the author's historical claims, not tested medical facts.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "4",
+      "label": "255",
+      "source_grc_sha256": "3f333d24bb96190c8afd5dddb28f6eae6b622790e074c8fa7da586923acd8366",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical cultic healing claims, not contemporary clinical advice; ἐξεστηκότων requires lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "2",
+      "label": "37",
+      "source_grc_sha256": "2b18cda9da06fa5cfc18af5b101136b2a875ae946a0296154ba07d49ee52e937",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The identification Zeus–Asclepius is the author's theological reasoning; Plato allusion retained.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "3",
+      "label": "38",
+      "source_grc_sha256": "a35b709af5a1431ba249ed53d1ad1bfc300e0dde9421e28783d40a1a4eea640b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical descriptions of alleged treatments and toxic substances; not modern medical guidance. Lexical review for κατάρρους and κατακλίσεις.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "4",
+      "label": "39",
+      "source_grc_sha256": "4dae8f057c8565d3d11547b9d6067687edd94fe2dfe5074dd472cffdb53d102d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical dream and rhetorical training account.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
