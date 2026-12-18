@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1011,
-  "latest_subpackage": 1016,
+  "latest_subpackage": 1019,
   "scope": "Additional complete catalogue works and testimonia",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4547,
-  "new_el_sections": 27,
-  "remaining_minimum_words": 5454,
+  "new_el_words": 6552,
+  "new_el_sections": 36,
+  "remaining_minimum_words": 3449,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -51,6 +51,30 @@
       "words": 486,
       "qualifying_words": 339,
       "git_blob": "6280b02859826dd7c5d2dfa64ef5e52677030e74"
+    },
+    {
+      "pass": 1017,
+      "work_id": "iru-ad",
+      "sections": 3,
+      "words": 628,
+      "qualifying_words": 616,
+      "git_blob": "dde13fed3d298026436c1a460eaed1c9b5a1ac51"
+    },
+    {
+      "pass": 1018,
+      "work_id": "rhg-ai",
+      "sections": 3,
+      "words": 717,
+      "qualifying_words": 670,
+      "git_blob": "35d603be5591b32a3cc666e16c693118a3c6447f"
+    },
+    {
+      "pass": 1019,
+      "work_id": "vbs-ag",
+      "sections": 3,
+      "words": 722,
+      "qualifying_words": 719,
+      "git_blob": "1e4e906f3092a9b166e854476c1c452de594a0ff"
     }
   ],
   "planned_works": [
@@ -87,6 +111,27 @@
       "title": "Εἰσαγωγὴ εἰς τὰ προκαταρκτικὰ τοῦ Ἀφθονίου",
       "source_sections": 3,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ttc-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "iru-ad",
+      "title": "Περὶ ἐξηγήσεως",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-iru-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-ai",
+      "title": "Σύνοψις τῆς ῥητορικῆς τέχνης",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-ai-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vbs-ag",
+      "title": "Βίος Θεόγνιδος",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ag-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -423,9 +468,123 @@
         "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=J",
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0592.tlg001.1st1K-grc1%3A1/"
       ]
+    },
+    {
+      "work_id": "iru-ad",
+      "ref": "1",
+      "label": "32.(t1)",
+      "source_grc_sha256": "07e6a6427c9f781d14eb7cb74a9657181edde64947c81938e0b0c0cb789acf97",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Heading translated from Latin; ancient observational sphere terminology preserved.",
+      "source_references": [
+        "https://books.google.com/books?id=cL1fAAAAMAAJ",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf"
+      ]
+    },
+    {
+      "work_id": "iru-ad",
+      "ref": "2",
+      "label": "33",
+      "source_grc_sha256": "6f0b47351b4784e5c5d682dbbcaa439d29d06c2d0125c0ae3c8965d6a8a10c44",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terms συνανατέλλειν and ἀντιδύνειν rendered consistently; editorial restoration of ἀρχή retained in sense.",
+      "source_references": [
+        "https://books.google.com/books?id=cL1fAAAAMAAJ",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf"
+      ]
+    },
+    {
+      "work_id": "iru-ad",
+      "ref": "3",
+      "label": "34",
+      "source_grc_sha256": "ab19ace76f01dbba96950bd73d38e879782858ae62aaf8afe7d72fe0234e44c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Variant proems preserved as witnesses, not harmonized. Quotation 752–755 has difficult syntax; historical cycle claim attributed to commentator, not modern astronomical fact. Maass page-level collation pending.",
+      "source_references": [
+        "https://books.google.com/books?id=cL1fAAAAMAAJ",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf"
+      ]
+    },
+    {
+      "work_id": "rhg-ai",
+      "ref": "1",
+      "label": "3.610.(1t)",
+      "source_grc_sha256": "f56db67dea5e4f29040448ad89249d27d897206a4f8648f4af0c2edb5c55015b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical origin and fivefold taxonomy presented as author's account, not independently proven.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/540/",
+        "https://ancientlibrary.net/anonymous-epitome-of-rhetoric-excerpt/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/cote/67530/"
+      ]
+    },
+    {
+      "work_id": "rhg-ai",
+      "ref": "2",
+      "label": "3.611.(1t)",
+      "source_grc_sha256": "3108c8f5100e232fd3bff2a84177f8e5cb75e32eb9158a644535e0cb494c5aef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Latin editorial headings separated; Walz excerpt does not contain omitted chapters. Aristotle definition is the anonymous author's formulation and criticism.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/540/",
+        "https://ancientlibrary.net/anonymous-epitome-of-rhetoric-excerpt/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/cote/67530/"
+      ]
+    },
+    {
+      "work_id": "rhg-ai",
+      "ref": "3",
+      "label": "3.612",
+      "source_grc_sha256": "c3c3820b907d629bbc86cfa8a35779a2ff85ab767ea2a06287cfc80cfad4cdc0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve manuscript folio references and excerpt boundaries; likely ποῦ/τοῦ corruption flagged without source modification; catalogue coverage not full three-book treatise.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/540/",
+        "https://ancientlibrary.net/anonymous-epitome-of-rhetoric-excerpt/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/cote/67530/"
+      ]
+    },
+    {
+      "work_id": "vbs-ag",
+      "ref": "1",
+      "label": "[20]",
+      "source_grc_sha256": "c397af78609fe79545c0a948ce9caea3953acf689bf9c0a0982f4cc1cdc1715a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Heading ΠΡΑ ΗΜΩΝ interpreted as abbreviated πατέρα ἡμῶν, supported by catalogue title; historical place-name transliteration provisional.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13494/",
+        "https://www.biblindex.org/en/work-editions/vita-theognii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://ancientlibrary.net/cyril-of-scythopolis-life-of-theognius/"
+      ]
+    },
+    {
+      "work_id": "vbs-ag",
+      "ref": "2",
+      "label": "242",
+      "source_grc_sha256": "4a5c86021b5575c16d61b72a18a4c0617fa72ccde3ca9d7c1474af445ae8f5bb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hagiographical miracle narrative translated as the author's account. κατὰ πρόσβασιν uncertain; distance retained without modern conversion.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13494/",
+        "https://www.biblindex.org/en/work-editions/vita-theognii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://ancientlibrary.net/cyril-of-scythopolis-life-of-theognius/"
+      ]
+    },
+    {
+      "work_id": "vbs-ag",
+      "ref": "3",
+      "label": "243",
+      "source_grc_sha256": "4504e0d6fe0de8689dce0665da1d7394de1a8b12f6414f20c7f16e64de122152",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate Life by Paul explicitly distinguished from Cyril's shorter work; concluding liturgical phrasing retained.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13494/",
+        "https://www.biblindex.org/en/work-editions/vita-theognii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://ancientlibrary.net/cyril-of-scythopolis-life-of-theognius/"
+      ]
     }
   ],
-  "complete_draft_works": 5,
+  "complete_draft_works": 8,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [
     {
