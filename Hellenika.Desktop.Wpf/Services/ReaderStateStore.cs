@@ -270,25 +270,40 @@ public sealed class ReaderStateStore
             incoming=doc.RootElement.Deserialize<State>()??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
         }
         incoming.Notes??=new();incoming.Positions??=new();incoming.Favorites??=new();incoming.Bookmarks??=new();incoming.Collections??=new();incoming.Highlights??=[];
+        // Stage additive recovery before touching live notes. Two individually
+        // valid profiles may exceed the same 16 MiB limit when combined.
+        var options=new JsonSerializerOptions{WriteIndented=true};
+        var baseline=JsonSerializer.SerializeToUtf8Bytes(_state,options);
+        if(baseline.LongLength>MaxProfileBytes)throw new IOException("Το ενεργό προφίλ υπερβαίνει το όριο μεγέθους.");
+        var staged=JsonSerializer.Deserialize<State>(baseline)??throw new InvalidDataException("Μη αναγνώσιμο ενεργό προφίλ.");
+        staged.Collections=new Dictionary<string,HashSet<string>>(staged.Collections,StringComparer.OrdinalIgnoreCase);
         int added=0,conflicts=0;
         void MergeMap(Dictionary<string,string> target,Dictionary<string,string> from)
         {foreach(var pair in from){if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;if(target.TryAdd(pair.Key,pair.Value))added++;else if(target[pair.Key]!=pair.Value)conflicts++;}}
         void MergeSet(HashSet<string> target,IEnumerable<string> from)
         {foreach(var value in from)if(!string.IsNullOrWhiteSpace(value)&&target.Add(value))added++;}
-        MergeMap(_state.Notes,incoming.Notes);MergeMap(_state.Positions,incoming.Positions);
-        MergeSet(_state.Favorites,incoming.Favorites);MergeSet(_state.Bookmarks,incoming.Bookmarks);
+        MergeMap(staged.Notes,incoming.Notes);MergeMap(staged.Positions,incoming.Positions);
+        MergeSet(staged.Favorites,incoming.Favorites);MergeSet(staged.Bookmarks,incoming.Bookmarks);
         foreach(var pair in incoming.Collections)
         {
             if(string.IsNullOrWhiteSpace(pair.Key)||pair.Value==null)continue;
-            if(!_state.Collections.TryGetValue(pair.Key,out var set)||set==null){_state.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
+            if(!staged.Collections.TryGetValue(pair.Key,out var set)||set==null){staged.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
             MergeSet(set,pair.Value);
         }
         foreach(var mark in incoming.Highlights)
         {
             if(mark==null||string.IsNullOrWhiteSpace(mark.Id))continue;
-            var existing=_state.Highlights.Where(x=>x!=null&&x.Id==mark.Id).Take(2).ToArray();
-            if(existing.Length==0){_state.Highlights.Add(mark);added++;}
+            var existing=staged.Highlights.Where(x=>x!=null&&x.Id==mark.Id).Take(2).ToArray();
+            if(existing.Length==0){staged.Highlights.Add(mark);added++;}
             else if(existing.Length!=1||!Equals(existing[0],mark))conflicts++;
+        }
+        if(JsonSerializer.SerializeToUtf8Bytes(staged,options).LongLength>MaxProfileBytes)
+            throw new IOException("Η συγχώνευση υπερβαίνει το όριο μεγέθους. Δεν εφαρμόστηκε καμία αλλαγή.");
+        if(added>0)
+        {
+            _state.Notes=staged.Notes;_state.Positions=staged.Positions;
+            _state.Favorites=staged.Favorites;_state.Bookmarks=staged.Bookmarks;
+            _state.Collections=staged.Collections;_state.Highlights=staged.Highlights;
         }
         return (added,conflicts,added==0?Flush():Save());
     }

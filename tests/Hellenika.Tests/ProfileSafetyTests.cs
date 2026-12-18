@@ -101,6 +101,25 @@ public sealed class ProfileSafetyTests : IDisposable
     }
 
     [Fact]
+    public void OversizedCombinedSnapshotDoesNotMutateLiveOrDiskNotes()
+    {
+        var store=Open();
+        var note=new string('a',9*1024*1024);
+        Assert.True(store.SaveNote("w","1",note));
+        var before=File.ReadAllBytes(State);
+        var source=Path.Combine(_folder,"incoming.json");
+        File.WriteAllText(source,System.Text.Json.JsonSerializer.Serialize(new
+        {
+            LastWork="w",Notes=new Dictionary<string,string>{{"w::2",note}}
+        }));
+        Assert.Throws<IOException>(()=>store.MergeSnapshot(source));
+        Assert.Equal(note,store.GetNote("w","1"));
+        Assert.Empty(store.GetNote("w","2"));
+        Assert.Equal(before,File.ReadAllBytes(State));
+        Assert.False(store.HasUnsavedChanges);
+    }
+
+    [Fact]
     public void ADamagedFileIsKeptAndTheBackupIsRestored()
     {
         var store = Open();
