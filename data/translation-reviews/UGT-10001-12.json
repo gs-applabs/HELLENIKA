@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1011,
-  "latest_subpackage": 1019,
+  "latest_subpackage": 1021,
   "scope": "Additional complete catalogue works and testimonia",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6552,
-  "new_el_sections": 36,
-  "remaining_minimum_words": 3449,
+  "new_el_words": 8543,
+  "new_el_sections": 46,
+  "remaining_minimum_words": 1458,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -75,6 +75,22 @@
       "words": 722,
       "qualifying_words": 719,
       "git_blob": "1e4e906f3092a9b166e854476c1c452de594a0ff"
+    },
+    {
+      "pass": 1020,
+      "work_id": "iru-aj",
+      "sections": 5,
+      "words": 1038,
+      "qualifying_words": 1013,
+      "git_blob": "96765485a70554f4dacc4b550c349727a9c2452a"
+    },
+    {
+      "pass": 1021,
+      "work_id": "nno-ab",
+      "sections": 5,
+      "words": 978,
+      "qualifying_words": 978,
+      "git_blob": "3c763c28b07c57f7ba19557c399fb929c250da77"
     }
   ],
   "planned_works": [
@@ -132,6 +148,20 @@
       "title": "Βίος Θεόγνιδος",
       "source_sections": 3,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ag-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "iru-aj",
+      "title": "Βίος Ἀράτου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-iru-aj-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "nno-ab",
+      "title": "Ἀποσπάσματα περὶ σχημάτων",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-nno-ab-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -582,9 +612,149 @@
         "https://www.biblindex.org/en/work-editions/vita-theognii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
         "https://ancientlibrary.net/cyril-of-scythopolis-life-of-theognius/"
       ]
+    },
+    {
+      "work_id": "iru-aj",
+      "ref": "1",
+      "label": "6 (t)",
+      "source_grc_sha256": "889ed211bc1e1075530000198d23d113e8a071ee5352cf3085382461dbc999ce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain Tarsus versus Soli and both demonyms; ancient biography not modern factual certification.",
+      "source_references": [
+        "https://www.attalus.org/poetry/lives.html",
+        "https://readsuda.org/alpha/3745",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf#page=153",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.653"
+      ]
+    },
+    {
+      "work_id": "iru-aj",
+      "ref": "2",
+      "label": "7",
+      "source_grc_sha256": "31cf3ef10c1fc58a009a74a1c1189509de5f772c02f7eaf2b6bff7f09a8ea445",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve local demonyms and Solon quotation; Κυπράνωρ naming tradition not silently corrected to Philocyprus.",
+      "source_references": [
+        "https://www.attalus.org/poetry/lives.html",
+        "https://readsuda.org/alpha/3745",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf#page=153",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.653"
+      ]
+    },
+    {
+      "work_id": "iru-aj",
+      "ref": "3",
+      "label": "8",
+      "source_grc_sha256": "b0b18fa3644e947d20b32121efe2a3f188d91ab6cbc9d0490582b2ac73d958f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain historical attribution and the disputed synchronism as the author's argument; 125th Olympiad not altered.",
+      "source_references": [
+        "https://www.attalus.org/poetry/lives.html",
+        "https://readsuda.org/alpha/3745",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf#page=153",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.653"
+      ]
+    },
+    {
+      "work_id": "iru-aj",
+      "ref": "4",
+      "label": "9",
+      "source_grc_sha256": "2a1f1a21925c25f275894e47a48ae636868d6cc9dfe93c46c8d3811e6704198d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Both explicit crux markers recorded; Callimachus interpretation provisional and bracketed editorial additions retained in sense.",
+      "source_references": [
+        "https://www.attalus.org/poetry/lives.html",
+        "https://readsuda.org/alpha/3745",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf#page=153",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.653"
+      ]
+    },
+    {
+      "work_id": "iru-aj",
+      "ref": "5",
+      "label": "10",
+      "source_grc_sha256": "426a64a4e3ff1f371833a3dd9f2fe4522b70cfa05c4a6b1c7f906fb94975b957",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Disputed letter attribution and proper names preserved; independent critical collation pending.",
+      "source_references": [
+        "https://www.attalus.org/poetry/lives.html",
+        "https://readsuda.org/alpha/3745",
+        "https://webspace.science.uu.nl/~gent0113/downloads/hs2/Aratus/Maass%20-%20Commentariorum%20in%20Aratum%20reliquae%20%281898%29.pdf#page=153",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.653"
+      ]
+    },
+    {
+      "work_id": "nno-ab",
+      "ref": "1",
+      "label": "105 (1t)",
+      "source_grc_sha256": "dacbb5f18636ebaf66ac1e15cf669eab909ebd54a8ee7c8bfb31207d852ca9b1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain original inflectional examples alongside translation; exact categorization of πτῶσις and variant proper forms belongs to source author.",
+      "source_references": [
+        "https://ancientlibrary.net/polybius-of-sardis-on-figures/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2374/",
+        "https://books.google.com/books?id=rj0OAAAAYAAJ",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/"
+      ]
+    },
+    {
+      "work_id": "nno-ab",
+      "ref": "2",
+      "label": "106",
+      "source_grc_sha256": "bef7278d593b4adff5fc564bf1e3545e3e980112f9f640c0ae2bcd4777062fdc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terminology and Homeric citations retained; κανών interpreted in weaving context, exact object pending review.",
+      "source_references": [
+        "https://ancientlibrary.net/polybius-of-sardis-on-figures/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2374/",
+        "https://books.google.com/books?id=rj0OAAAAYAAJ",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/"
+      ]
+    },
+    {
+      "work_id": "nno-ab",
+      "ref": "3",
+      "label": "107",
+      "source_grc_sha256": "74038fbeb9a4775758500e6933dcfdabe6b6d0a4a474cf8e37344cf304bd0046",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Keep quotation breaks and ancient comparison taxonomy. μῆτι rendered as skill in the Homeric passage despite unaccented source ambiguity.",
+      "source_references": [
+        "https://ancientlibrary.net/polybius-of-sardis-on-figures/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2374/",
+        "https://books.google.com/books?id=rj0OAAAAYAAJ",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/"
+      ]
+    },
+    {
+      "work_id": "nno-ab",
+      "ref": "4",
+      "label": "108",
+      "source_grc_sha256": "49e9a47c8fba8bf5bd5360439a156dfd4a3ae71e68cb0b428ed23fa3785b32eb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinguish description categories as defined by Polybius, not by modern definitions; rare technical term εἰκασία provisionally rendered.",
+      "source_references": [
+        "https://ancientlibrary.net/polybius-of-sardis-on-figures/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2374/",
+        "https://books.google.com/books?id=rj0OAAAAYAAJ",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/"
+      ]
+    },
+    {
+      "work_id": "nno-ab",
+      "ref": "5",
+      "label": "109",
+      "source_grc_sha256": "c6a1e81938843aa09a91bd1f782fabb8147bce4b0b325924dd08da57f40ccde2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve author's distinction between actual and imaginary places, inverse of some modern usage. Printed page-level collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/polybius-of-sardis-on-figures/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2374/",
+        "https://books.google.com/books?id=rj0OAAAAYAAJ",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/"
+      ]
     }
   ],
-  "complete_draft_works": 8,
+  "complete_draft_works": 10,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [
     {
