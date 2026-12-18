@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 976,
-  "latest_subpackage": 979,
+  "latest_subpackage": 981,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3341,
-  "new_el_sections": 13,
-  "remaining_minimum_words": 6660,
+  "new_el_words": 5111,
+  "new_el_sections": 19,
+  "remaining_minimum_words": 4890,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,22 @@
       "words": 978,
       "qualifying_words": 978,
       "git_blob": "3a40c07aa525f33619199483d827464d12ed6c9f"
+    },
+    {
+      "pass": 980,
+      "work_id": "qwm-bw",
+      "sections": 5,
+      "words": 1303,
+      "qualifying_words": 1303,
+      "git_blob": "a27807ee0909b3e39950a183c6a88ba9de85f1c9"
+    },
+    {
+      "pass": 981,
+      "work_id": "qwm-ae",
+      "sections": 1,
+      "words": 472,
+      "qualifying_words": 467,
+      "git_blob": "bc2eba6a1d194567906556eb3fc1b58a88c8ab3f"
     }
   ],
   "planned_works": [
@@ -61,6 +77,22 @@
       "source_sections": 4,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bp-source.json",
       "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bw",
+      "title": "Ἐλευσίνιος",
+      "source_tokens_estimate": 1015,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bw-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ae",
+      "title": "Πανηγυρικὸς ἐπὶ τῷ ὕδατι ἐν Περγάμῳ",
+      "source_tokens_estimate": 362,
+      "source_sections": 1,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ae-source.json",
+      "status": "DRAFT_COMMITTED_SURVIVING_FRAGMENT_ONLY"
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
@@ -103,8 +135,20 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg004.perseus-grc2%3A29/",
         "https://el.wikisource.org/wiki/Λόγοι/Διόνυσος"
       ]
+    },
+    {
+      "work_id": "qwm-ae",
+      "ref": "1",
+      "label": "[40]",
+      "source_grc_sha256": "f998c2e3ff4fb9a071fdbb78984a066bcc3d64db298a1412f4e061857f3daa55",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Surviving text translated. Final ellipsis attested in Dindorf; independent manuscript review remains open. No conjectural completion.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg055.perseus-grc2/",
+        "https://fgh.perseids.org/read/greekLit/tlg0284/tlg055/perseus-grc2/1"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 5,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
