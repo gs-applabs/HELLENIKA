@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 966,
-  "latest_subpackage": 967,
+  "latest_subpackage": 968,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2896,
-  "new_el_sections": 9,
-  "remaining_minimum_words": 7105,
+  "new_el_words": 5651,
+  "new_el_sections": 17,
+  "remaining_minimum_words": 4350,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 2896,
       "qualifying_words": 2896,
       "git_blob": "8fac3c30d3b31e81915977a8c2438b45b969a6e5"
+    },
+    {
+      "pass": 968,
+      "work_id": "qwm-bb",
+      "sections": 8,
+      "words": 2754,
+      "qualifying_words": 2755,
+      "git_blob": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
     }
   ],
   "planned_works": [
@@ -36,7 +44,7 @@
       "source_tokens_estimate": 2080,
       "source_sections": 8,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bb-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-as",
@@ -76,6 +84,17 @@
       "source_references": [
         "https://el.wikisource.org/wiki/Λόγοι/Αθηνά",
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg002.perseus-grc2%3A9/"
+      ]
+    },
+    {
+      "work_id": "qwm-bb",
+      "ref": "4",
+      "label": "71",
+      "source_grc_sha256": "d1aef219d34c12ba027262f48cfafc18a44aa7de441d2602e0ac5abd7078b897",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The plant metaphor and cult of Asclepius retained; difficult ἐξ οὗ τῆς μακαρίας ... phrase flagged.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Απελλά_γενεθλιακός"
       ]
     }
   ]

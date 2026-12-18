@@ -23270,10 +23270,28 @@
       "words": 2896,
       "pass": 967,
       "git_blob": "8fac3c30d3b31e81915977a8c2438b45b969a6e5"
+    },
+    {
+      "path": "data/translation-deltas/P968.json",
+      "work_id": "qwm-bb",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 2754,
+      "pass": 968,
+      "git_blob": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
     }
   ],
   "effective_counts": {
-    "el": 55518,
+    "el": 55526,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23282,8 +23300,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 109,
-    "remaining_target": 391
+    "completed": 117,
+    "remaining_target": 383
   },
   "next_work": null,
   "next_ref": null,
@@ -28700,6 +28718,16 @@
       "base_refs": 0,
       "delta_refs": 9,
       "completed_at_pass": 967,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-bb": {
+      "title": "Ἀπελλᾶ γενεθλιακός",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 968,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },
