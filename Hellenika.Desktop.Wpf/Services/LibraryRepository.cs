@@ -62,9 +62,9 @@ public sealed class LibraryRepository : IDisposable
             }
             translated += _translationDeltas.CountFor(GetString(work,"id") ?? "");
             works.Add(new WorkRecord {
-                Id = GetString(work, "id") ?? "", Title = GetString(work, "title") ?? "", AuthorId = aid,
+                Id = GetString(work, "id") ?? "", Title = _translationDeltas.TitleFor(GetString(work,"id") ?? "", GetString(work,"title") ?? ""), AuthorId = aid,
                 AuthorName = authors.GetValueOrDefault(aid, aid), Genre = GetString(work, "genre") ?? "",
-                Bundle = GetString(work, "bundle") ?? "", EnglishTitle = GetString(work,"en"), RelatedWorkId = GetString(work,"relatedWork"),
+                Bundle = GetString(work, "bundle") ?? "", EnglishTitle = _translationDeltas.EnglishTitleFor(GetString(work,"id") ?? "",GetString(work,"en")), RelatedWorkId = GetString(work,"relatedWork"),
                 GreekTranslated = translated, GreekTotal = total,
                 EnglishTranslated = GetNestedInt(work, "translationCoverage", "en", "translated") + _translationDeltas.EnglishCountFor(GetString(work,"id") ?? ""),
                 EnglishTotal = GetNestedInt(work, "translationCoverage", "en", "total")

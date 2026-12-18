@@ -28,6 +28,11 @@ internal sealed class TranslationDeltaOverlay
         _recoveredSource.TryGetValue((work,reference),out var value) ? value.Text : original;
     public string RecoveryNoteFor(string work,string reference) =>
         _recoveredSource.TryGetValue((work,reference),out var value) ? value.Note : "";
+    private readonly Dictionary<string,(string Title,string English)> _workTitles = new(StringComparer.Ordinal);
+    public string TitleFor(string work,string original) =>
+        _workTitles.TryGetValue(work,out var value) ? value.Title : original;
+    public string? EnglishTitleFor(string work,string? original) =>
+        _workTitles.TryGetValue(work,out var value) ? value.English : original;
     public int Pass { get; private set; }
     public int Count { get; private set; }
     public int CorrectedCount { get; private set; }
@@ -164,8 +169,42 @@ internal sealed class TranslationDeltaOverlay
         result.LoadEnglish(archive,works,S(index,"base_corpus_sha256"));
         result.LoadBaseCorrections(archive,works,S(index,"base_corpus_sha256"));
         result.LoadSourceRecovery(archive,works,S(index,"base_corpus_sha256"));
+        result.LoadWorkTitles(index,works,bindings);
         result.Pass = last;
         return result;
+    }
+
+    private void LoadWorkTitles(JsonElement index, Dictionary<string,JsonElement> works,
+        Dictionary<(string Work,string Ref),(string Label,string Hash,int Pass,string Blob)> bindings)
+    {
+        if (!index.TryGetProperty("work_title_corrections",out var corrections)) return;
+        foreach (var correction in corrections.EnumerateArray())
+        {
+            string wid = S(correction,"work_id");
+            Require(works.ContainsKey(wid) && !_workTitles.ContainsKey(wid),"duplicate or unknown title correction");
+            var work = works[wid];
+            Require(S(work,"bundle") == S(correction,"bundle") &&
+                S(work,"title") == S(correction,"original_title"),"stale title correction");
+            string title = S(correction,"revised_title"), english = S(correction,"revised_english_title");
+            Require(!string.IsNullOrWhiteSpace(title) && title != S(work,"title") &&
+                !string.IsNullOrWhiteSpace(english),"invalid corrected title");
+            var anchors = correction.GetProperty("source_refs");
+            var refs = new HashSet<string>(StringComparer.Ordinal);
+            Require(anchors.GetArrayLength() > 0 && anchors.GetArrayLength() == Coverage(work,"el","total"),
+                "incomplete title correction anchors");
+            foreach (var anchor in anchors.EnumerateArray())
+            {
+                string reference = S(anchor,"ref");
+                Require(refs.Add(reference) && bindings.TryGetValue((wid,reference),out var binding)
+                    && binding.Label == S(anchor,"label") && binding.Hash == S(anchor,"source_grc_sha256"),
+                    "title correction source mismatch");
+            }
+            var evidence = correction.GetProperty("source_references");
+            Require(evidence.GetArrayLength() > 0 && evidence.EnumerateArray().All(
+                url => (url.GetString() ?? "").StartsWith("https://",StringComparison.Ordinal)),
+                "missing title correction evidence");
+            _workTitles.Add(wid,(title,english));
+        }
     }
 
     private void LoadSourceRecovery(ZipArchive archive, Dictionary<string,JsonElement> works,string baseHash)

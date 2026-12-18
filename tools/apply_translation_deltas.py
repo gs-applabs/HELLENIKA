@@ -127,6 +127,37 @@ def apply_base_corrections(editions, originals, works, document, corpus_hash):
     return len(pending)
 
 
+def apply_work_title_corrections(works, bindings, corrections):
+    """Correct titles only after validating identity against every source-bound draft."""
+    pending = []
+    seen = set()
+    for entry in corrections:
+        wid = entry["work_id"]
+        require(wid not in seen and wid in works, "Duplicate or unknown title correction")
+        seen.add(wid)
+        work = works[wid]
+        require(work["bundle"] == entry["bundle"] and work["title"] == entry["original_title"],
+                "Stale title correction")
+        require(entry["revised_title"].strip() and entry["revised_title"] != entry["original_title"]
+                and entry["revised_english_title"].strip(), "Invalid corrected title")
+        anchors = entry["source_refs"]
+        refs = {a["ref"] for a in anchors}
+        require(len(refs) == len(anchors) == work["translationCoverage"]["el"]["total"]
+                and len(refs) > 0, "Incomplete title correction anchors")
+        for a in anchors:
+            key = (wid, a["ref"])
+            require(key in bindings and bindings[key][0] == "editions/" + entry["bundle"] + ".json"
+                    and bindings[key][1:3] == (a["label"], a["source_grc_sha256"]),
+                    "Title correction source mismatch")
+        require(entry["source_references"] and all(url.startswith("https://") for url in entry["source_references"]),
+                "Missing title correction evidence")
+        pending.append((work, entry))
+    for work, entry in pending:
+        work["title"] = entry["revised_title"]
+        work["en"] = entry["revised_english_title"]
+    return len(pending)
+
+
 def stage(corpus, output, index, verify_only=False):
     require(verify_only or output is not None, "Separate output required")
     require(output is None or (output.resolve() != corpus.resolve() and not output.exists()), "Refusing to overwrite")
@@ -267,6 +298,7 @@ def stage(corpus, output, index, verify_only=False):
                 require(coverage(ed) == prior, "Source recovery changed coverage")
                 changes[name] = encode(ed)
                 recovered.add(key)
+        title_corrected = apply_work_title_corrections(works, bindings, index.get("work_title_corrections", []))
         changes["catalog.json"] = encode(catalog)
         if not verify_only:
             output.parent.mkdir(parents=True, exist_ok=True)
@@ -280,7 +312,7 @@ def stage(corpus, output, index, verify_only=False):
                     for name in names:
                         require(out.read(name) == (changes[name] if name in changes else z.read(name)), "Staged content mismatch: " + name)
                 staged.replace(output)
-    return {"pass":last_pass,"new_el":added,"new_en":new_en,"editorial_corrections":corrected,"base_editorial_corrections":base_corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
+    return {"pass":last_pass,"new_el":added,"new_en":new_en,"editorial_corrections":corrected,"base_editorial_corrections":base_corrected,"work_title_corrections":title_corrected,"effective_counts":totals,"aristotle_el":ar,"output":None if verify_only else str(output),"original_corpus_unchanged":True}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
