@@ -4,9 +4,9 @@
   "source_inventory": "data/library-audit/P861/71eb160d80b0/short-historical-residual-gaps.json",
   "source_inventory_entries": 226,
   "scope": "Historical residual candidates only; not a full corpus census or independent review",
-  "resolved_record_count": 4,
-  "distinct_translations": 3,
-  "remaining_record_count": 222,
+  "resolved_record_count": 7,
+  "distinct_translations": 6,
+  "remaining_record_count": 219,
   "entries": [
     {
       "work_id": "apu-aa",
@@ -664,7 +664,13 @@
       "label": "11.(l1)",
       "source_grc_sha256": "5e91ff96b850695485cc9540e540bb1cdebc7697e69ff9ca04ecc22b2f81d41d",
       "triage": "GREEK_BEARING_REQUIRES_MANUAL_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "BIBLIOGRAPHIC_RECORD_REVIEW_REQUIRED",
+      "note": "Two consecutive source records form one split bibliographic citation to Herodian, Vindob. Hist. gr. 10, fol. 25r, Hunger 1967 p. 10. Not a lost body-text passage. Underlying quotation is separately indexed as ref 3; do not manufacture a new translation from bibliographic text.",
+      "source_references": [
+        "https://www.academia.edu/38738276/Dei_l_ochos_471_",
+        "https://www.oeaw.ac.at/en/byzantine-research/language-text-and-script/book-culture-palaeography-and-palimpsests/vienna-herodian-palimpsest/",
+        "https://www.fwf.ac.at/en/research-radar/10.55776/P31939"
+      ]
     },
     {
       "work_id": "epq-ab",
@@ -672,7 +678,13 @@
       "label": "11.(l1)",
       "source_grc_sha256": "a7b160aaafe8d9073f6af6df58336402caddc912d4522ed303a6e3edcbb46d7a",
       "triage": "NON_GREEK_TEXT_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "BIBLIOGRAPHIC_RECORD_REVIEW_REQUIRED",
+      "note": "Two consecutive source records form one split bibliographic citation to Herodian, Vindob. Hist. gr. 10, fol. 25r, Hunger 1967 p. 10. Not a lost body-text passage. Underlying quotation is separately indexed as ref 3; do not manufacture a new translation from bibliographic text.",
+      "source_references": [
+        "https://www.academia.edu/38738276/Dei_l_ochos_471_",
+        "https://www.oeaw.ac.at/en/byzantine-research/language-text-and-script/book-culture-palaeography-and-palimpsests/vienna-herodian-palimpsest/",
+        "https://www.fwf.ac.at/en/research-radar/10.55776/P31939"
+      ]
     },
     {
       "work_id": "eym-ae",
@@ -728,7 +740,13 @@
       "label": "12b.(l1)",
       "source_grc_sha256": "b1d906d67a220d44715e3b7566b8de43ddc15139f5cfa2fba9aea8e36c435ede",
       "triage": "GREEK_BEARING_REQUIRES_MANUAL_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "BIBLIOGRAPHIC_RECORD_REVIEW_REQUIRED",
+      "note": "Source record is a bibliographic citation (Herodian, Vindob. Hist. gr. 10, fol. 25v, Hunger 1967 p. 11), not the quoted ancient passage. Link to comparative edition; do not substitute the unrelated quotation or count as a new translation.",
+      "source_references": [
+        "https://ancientlibrary.net/lysimachus-of-alexandria-additional-fragments/",
+        "https://www.oeaw.ac.at/en/byzantine-research/language-text-and-script/book-culture-palaeography-and-palimpsests/vienna-herodian-palimpsest/",
+        "https://www.fwf.ac.at/en/research-radar/10.55776/P31939"
+      ]
     },
     {
       "work_id": "gcw-ac",
@@ -896,7 +914,11 @@
       "label": "book 55",
       "source_grc_sha256": "6458585c801e46f59378618c1c57f6417ba301fb7e2abd32f16fe3966fa3ef0d",
       "triage": "GREEK_BEARING_REQUIRES_MANUAL_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "SOURCE_CROSS_CHECKED_DRAFT_EL_EN",
+      "note": "Eustathius, Odyssey VIII, glosses ἀρύταινα as a kind of basin and explicitly cites the compound as a comic insult directed at a woman. The precise force of the coined word is uncertain; the proposed rendering is deliberately approximate. Further review of Teodorsson, Glotta 54 (1976), 235–239 is required; the paper itself has not been consulted. Ancient text unchanged.",
+      "source_references": [
+        "https://eulogikon.org/works/eustathius-thessalonica-commentary-odyssey-book-8-xpw-bj"
+      ]
     },
     {
       "work_id": "kfk-ab",
@@ -904,7 +926,12 @@
       "label": "book 57.1",
       "source_grc_sha256": "29d3911b6be2e5907d6403f8965ff59f60ea5b202467206f83d5a896415f74b4",
       "triage": "GREEK_BEARING_REQUIRES_MANUAL_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "SOURCE_CROSS_CHECKED_DRAFT_EL_EN",
+      "note": "Suetonius, Περὶ βλασφημιῶν, preserves both coffin compounds and separately κύβηκα καὶ τηθῦν in the description of old women. Atticism.eu, τυμβογέρων, B.9 and commentary D, independently discusses com. adesp. fr. *932 and Eustathius Iliad 4.838.2–9. Preserve the catalogue's juxtaposition; do not make a sentence from separate lexical excerpts or identify the disputed literal etymology of κύβηκα.",
+      "source_references": [
+        "https://ancientlibrary.net/suetonius-on-terms-of-abuse/",
+        "https://atticism.eu/corpus/item/view?id=8147f57d-8f45-433f-8065-e2a5033603e5"
+      ]
     },
     {
       "work_id": "kfk-ab",
@@ -912,7 +939,12 @@
       "label": "book 57.2",
       "source_grc_sha256": "8b066d2b5452079341625c9e8cea71a60e3990500d0a2c63e3a3f8f10994e7e0",
       "triage": "GREEK_BEARING_REQUIRES_MANUAL_REVIEW",
-      "status": "PENDING_SOURCE_COLLATION"
+      "status": "SOURCE_CROSS_CHECKED_DRAFT_EL_EN",
+      "note": "Suetonius, Περὶ βλασφημιῶν, explicitly pairs κύβηκα and τηθῦν as terms for an old woman. LSJ s.v. Τηθύς records the mythological figure and her use as a type of extreme old age. Capitalization is explanatory in the translation only; original kept unchanged.",
+      "source_references": [
+        "https://ancientlibrary.net/suetonius-on-terms-of-abuse/",
+        "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n103776/"
+      ]
     },
     {
       "work_id": "kfu-ab",
@@ -1829,5 +1861,6 @@
       "status": "PENDING_SOURCE_COLLATION"
     }
   ],
-  "latest_reconciliation": "SOURCE-RECOVERY-R04"
+  "latest_reconciliation": "SOURCE-RECOVERY-R05",
+  "bibliographic_record_review_count": 3
 }
