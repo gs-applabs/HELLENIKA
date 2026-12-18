@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1011,
-  "latest_subpackage": 1013,
+  "latest_subpackage": 1014,
   "scope": "Additional complete catalogue works and testimonia",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2334,
-  "new_el_sections": 13,
-  "remaining_minimum_words": 7667,
+  "new_el_words": 3797,
+  "new_el_sections": 22,
+  "remaining_minimum_words": 6204,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 1784,
       "qualifying_words": 1730,
       "git_blob": "317b7f9bca0acd7309aab623934c7643d9bd29e2"
+    },
+    {
+      "pass": 1014,
+      "work_id": "brc-aa",
+      "sections": 9,
+      "words": 1530,
+      "qualifying_words": 1463,
+      "git_blob": "6104778af20d21327a6ca3698aacbb3b18903656"
     }
   ],
   "planned_works": [
@@ -42,6 +50,13 @@
       "title": "Μαρτυρίαι Β'",
       "source_sections": 10,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-aqy-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "brc-aa",
+      "title": "Μαρτυρίαι",
+      "source_sections": 9,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-brc-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -203,8 +218,116 @@
         "https://presocratici.it/frammenti-testimonianze/epimenide",
         "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Epimenides%2A.html"
       ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "52deaeef93fe25eeab1b6cb13829e9d04d236157242d34d86a98b91ae0279628",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two Suda entries preserved separately.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "483bce1d8ceb96caa56d4fce88e7ac18f2ca89fb9626048e6878b7c67db8fae6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hermogenes' uncertainty over identity preserved; stylistic terminology provisional; German editorial transitions distinguished.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "364a10df8bb9fe2f60098b28d0d9ed1b66aef4e04392de75c1de19fe88e22ece",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Xenophon Mem. I 6; omitted §§6–9 not silently restored because source is a selected testimony; dialogue and numbered sections retained.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "607d12b1de40ce56dce52d7754ec3d14f03e4f5ea01b3d7a6c8a27c3a77db98d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Adrastus and Hephaestion supplied as editorial names; no resolution of identity.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "77fce5d3254f17c7d599f6d366e1108aa836e60acdcbaef67f8dd899795ceaed",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristotle fragment cited indirectly through Diogenes.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "6",
+      "label": "6",
+      "source_grc_sha256": "b6cfb32fc78adc83d515623c61580581551fff1eb5e4092e17c4a91f0e68230f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical account of consolation; no claim of modern therapy efficacy; attribution unresolved.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "7",
+      "label": "7",
+      "source_grc_sha256": "a1abe7c5552e2e0d1762d3b6bdeabf02d46a9a3f8e8f2b3adcf0e32ee0e521d1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Fictional dream island explicitly indicated.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "8",
+      "label": "8",
+      "source_grc_sha256": "dbca8afd4014091310a53740f878c8c39726ab6d785857e0a466775235cf99e3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Omen anecdote translated as testimony.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
+    },
+    {
+      "work_id": "brc-aa",
+      "ref": "9",
+      "label": "9",
+      "source_grc_sha256": "ec8616f3d8c9d869a79fd0c492da22f1f43ea46161c099b1dcc78d2d27e2d6a3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Repeated tragedy attribution retained as separate witness.",
+      "source_references": [
+        "https://www.sfu.ca/anewradermacher/x--antiphon.html",
+        "https://doi.org/10.1093/acrefore/9780199381135.013.526"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
