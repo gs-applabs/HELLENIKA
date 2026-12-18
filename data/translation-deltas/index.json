@@ -23065,10 +23065,44 @@
       "words": 215,
       "pass": 955,
       "git_blob": "53a21e5be4fb6640c72900558e3bf6678b8d74dc"
+    },
+    {
+      "path": "data/translation-deltas/P956.json",
+      "work_id": "ixo-ak",
+      "refs": [
+        "1",
+        "2"
+      ],
+      "new_el": 2,
+      "words": 362,
+      "pass": 956,
+      "git_blob": "0e67a31e605eda73483f003a29b77dbdac580757"
+    },
+    {
+      "path": "data/translation-deltas/P957.json",
+      "work_id": "qvi-aa",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 331,
+      "pass": 957,
+      "git_blob": "93eb962c3ccf609dda5a79a38a177342a9f5973b"
+    },
+    {
+      "path": "data/translation-deltas/P958.json",
+      "work_id": "qvi-ad",
+      "refs": [
+        "1"
+      ],
+      "new_el": 1,
+      "words": 399,
+      "pass": 958,
+      "git_blob": "5321efaf4f092d248d0ec4a633b7e9c99a0ba18e"
     }
   ],
   "effective_counts": {
-    "el": 55433,
+    "el": 55437,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23077,8 +23111,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 24,
-    "remaining_target": 476
+    "completed": 28,
+    "remaining_target": 472
   },
   "next_work": null,
   "next_ref": null,
@@ -28375,6 +28409,36 @@
       "base_refs": 0,
       "delta_refs": 9,
       "completed_at_pass": 954,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "ixo-ak": {
+      "title": "Βοῦς Πρόβλημα",
+      "language": "el",
+      "total": 2,
+      "covered": 2,
+      "base_refs": 0,
+      "delta_refs": 2,
+      "completed_at_pass": 956,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qvi-aa": {
+      "title": "Βίος Ὀππιανοῦ Ἀναζαρβοῦ",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 957,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qvi-ad": {
+      "title": "Βίτα Ὀππιανοῦ (β)",
+      "language": "el",
+      "total": 1,
+      "covered": 1,
+      "base_refs": 0,
+      "delta_refs": 1,
+      "completed_at_pass": 958,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },
