@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 999,
-  "latest_subpackage": 1001,
+  "latest_subpackage": 1002,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3445,
-  "new_el_sections": 9,
-  "remaining_minimum_words": 6556,
+  "new_el_words": 5387,
+  "new_el_sections": 15,
+  "remaining_minimum_words": 4614,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 1512,
       "qualifying_words": 1497,
       "git_blob": "1fee5d69f23cbbccbff1d045acff8d4ee62b0805"
+    },
+    {
+      "pass": 1002,
+      "work_id": "qwm-cb",
+      "sections": 6,
+      "words": 1942,
+      "qualifying_words": 1942,
+      "git_blob": "3d0e21ee63a8e1ac609919898258f47468ba65f3"
     }
   ],
   "planned_works": [
@@ -39,10 +47,10 @@
     },
     {
       "work_id": "qwm-cb",
-      "title": "Heracles / mislabeled Isthmian",
+      "title": "Ἡρακλῆς",
       "source_sections": 6,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
-      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+      "status": "DRAFT_COMMITTED_TITLE_OVERLAY_CI_PENDING"
     }
   ],
   "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
@@ -125,8 +133,49 @@
         "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
       ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "status": "TITLE_MISMATCH_RESOLVED_IN_CODE_CI_PENDING",
+      "original_title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "revised_title": "Ἡρακλῆς",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ],
+      "note": "Dindorf Or.5 = Keil Or.40; first and last passages and catalogue match. Wrong duplicate title of qwm-ay; qwm-ay is not changed. Canonical Greek and stable work ID preserved."
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "4",
+      "label": "34",
+      "source_grc_sha256": "5647bae3ac44ae443cc66421941ac59f15ff8990bd86c4eed027c7789e1e07bf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult τὴν περιβόητον κλῆσιν construction and epithets; review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "5",
+      "label": "35",
+      "source_grc_sha256": "0b525a65827788693d8551c3e8f6aae0a55e2682318990a2b4053ef79fcba7af",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult imagery of ἀπορροῆς and divine cults; no historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
