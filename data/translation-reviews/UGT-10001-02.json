@@ -1,0 +1,135 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-02",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 962,
+  "latest_subpackage": 966,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 12045,
+  "new_el_sections": 36,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 963,
+      "work_id": "qwm-bx",
+      "sections": 10,
+      "words": 3405,
+      "qualifying_words": 3403,
+      "git_blob": "f0a1fd033e7932236d17761aa8593b04c01b0ccc"
+    },
+    {
+      "pass": 964,
+      "work_id": "qwm-cd",
+      "sections": 8,
+      "words": 2654,
+      "qualifying_words": 2656,
+      "git_blob": "d3782c9c6280e4f7aba034472176231f6c36d0ba"
+    },
+    {
+      "pass": 965,
+      "work_id": "qwm-am",
+      "sections": 9,
+      "words": 3048,
+      "qualifying_words": 3050,
+      "git_blob": "8586c4b3e59b0867298dc982df89ba1778abf68d"
+    },
+    {
+      "pass": 966,
+      "work_id": "qwm-al",
+      "sections": 9,
+      "words": 2945,
+      "qualifying_words": 2936,
+      "git_blob": "35ee0ea100aadad12c45df1c10edf8a0ac546d40"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bx",
+      "title": "Εἰς τὸν Σάραπιν",
+      "source_tokens_estimate": 2610,
+      "source_sections": 10,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bx-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-cd",
+      "title": "Εἰς Δία",
+      "source_tokens_estimate": 2019,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-cd-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-am",
+      "title": "Πρὸς τοὺς αἰτιωμένους ὅτι μὴ μελετῴη",
+      "source_tokens_estimate": 2231,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-am-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-al",
+      "title": "Συμβουλευτικὸς περὶ τοῦ μὴ δεῖν κωμῳδεῖν",
+      "source_tokens_estimate": 2107,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-al-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bb",
+      "title": "Ἀπελλᾶ γενεθλιακός",
+      "source_tokens_estimate": 2080,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bb-source.json",
+      "status": "DEFERRED_NEXT_BATCH"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bx",
+      "ref": "7",
+      "label": "53",
+      "source_grc_sha256": "c494a6e6d568b5e0d1d4c408f128846fe93aa7832e091b3332d048f5fc349435",
+      "status": "OPEN_VARIANT_REVIEW",
+      "note": "The phrase ἐκείνῳ μέλειν ... ἀνάγκης λόγος αἱρεῖ is syntactically difficult; rendering tentative.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg008.perseus-grc2%3A47/",
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_τον_Σάραπιν",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/588/read?version=1183"
+      ]
+    },
+    {
+      "work_id": "qwm-al",
+      "ref": "5",
+      "label": "508",
+      "source_grc_sha256": "0fa3d4bb256be73e1dcb389de2f88f85096113553fb20ec97e0d45834b7bacc3",
+      "status": "OPEN_VARIANT_REVIEW",
+      "note": "The reading σάμων is uncertain; a conservative generic rendering is explicitly marked, no source emendation.",
+      "source_references": [
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/620",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg0284.tlg040.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-al",
+      "ref": "7",
+      "label": "510",
+      "source_grc_sha256": "1b0d0107efcc041ddd43e079c5efc922a846b0f7eebd97accec2cea3a8e3a7d5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The proverbial ἐξ ἀξίου τοῦ ξύλου is difficult; the translation preserves the metaphor and flags its interpretation.",
+      "source_references": [
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/620",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg0284.tlg040.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    }
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

@@ -20,7 +20,7 @@ class StageTests(unittest.TestCase):
             z.writestr("catalog.json", json.dumps(self.catalog))
             z.writestr("editions/b.json", json.dumps(self.ed))
             z.writestr("art/image.bin", b"unchanged")
-        self.pack = {"format": "HELLENIKA English integration candidate v1", "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED", "pass": "test", "base_corpus_sha256": digest(self.base), "expected_new_en": 1, "works": [{"work_id": "w", "bundle": "b", "expected_total": 1, "expected_base_en": 0, "entries": [{"ref": "1", "label": "L", "source_grc_sha256": hashlib.sha256("λόγος".encode()).hexdigest(), "source_language": "grc", "english": "word", "requires_philological_review": True, "publication_ready": False}]}]}
+        self.pack = {"format": "HELLENIKA English integration candidate v1", "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED", "pass": "test", "base_corpus_sha256": digest(self.base), "expected_new_en": 1, "works": [{"work_id": "w", "bundle": "b", "expected_total": 1, "expected_base_en": 0, "entries": [{"ref": "1", "label": "L", "source_grc_sha256": hashlib.sha256("λόγος".encode()).hexdigest(), "source_language": "grc", "english": "word", "editorial_note": "Synthetic draft for staging verification.", "requires_philological_review": True, "publication_ready": False}]}]}
 
     def test_verify_and_stage(self):
         self.assertEqual(stage(self.base, self.pack)["new_en"], 1)
@@ -33,6 +33,7 @@ class StageTests(unittest.TestCase):
             self.assertEqual(ed["directGreek"], self.ed["directGreek"])
             self.assertEqual(ed["views"]["other"], [])
             self.assertTrue(ed["views"]["en"][0]["requires_philological_review"])
+            self.assertEqual(ed["views"]["en"][0]["editorial_note"], "Synthetic draft for staging verification.")
             self.assertEqual(z.read("art/image.bin"), b"unchanged")
             w = json.loads(z.read("catalog.json"))["works"][0]
             self.assertEqual(w["translationCoverage"]["el"], self.catalog["works"][0]["translationCoverage"]["el"])

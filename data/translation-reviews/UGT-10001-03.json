@@ -1,0 +1,144 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-03",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 966,
+  "latest_subpackage": 970,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10527,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 967,
+      "work_id": "qwm-ce",
+      "sections": 9,
+      "words": 2896,
+      "qualifying_words": 2896,
+      "git_blob": "8fac3c30d3b31e81915977a8c2438b45b969a6e5"
+    },
+    {
+      "pass": 968,
+      "work_id": "qwm-bb",
+      "sections": 8,
+      "words": 2754,
+      "qualifying_words": 2755,
+      "git_blob": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
+    },
+    {
+      "pass": 969,
+      "work_id": "qwm-as",
+      "sections": 7,
+      "words": 2561,
+      "qualifying_words": 2561,
+      "git_blob": "39c9484230f5b600c7622b848a8e0f4f86243555"
+    },
+    {
+      "pass": 970,
+      "work_id": "qwm-ai",
+      "sections": 7,
+      "words": 2315,
+      "qualifying_words": 2315,
+      "git_blob": "49ea42402967f2c37ea5a814bb73519fe55dae0e"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ce",
+      "title": "Ἀθηνᾶ",
+      "source_tokens_estimate": 2247,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ce-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bb",
+      "title": "Ἀπελλᾶ γενεθλιακός",
+      "source_tokens_estimate": 2080,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bb-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-as",
+      "title": "Σμυρναϊκὸς πολιτικός",
+      "source_tokens_estimate": 1855,
+      "source_sections": 7,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-as-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ai",
+      "title": "Παλινῳδία ἐπὶ Σμύρνῃ καὶ τῷ ταύτης ἀνοικισμῷ",
+      "source_tokens_estimate": 1660,
+      "source_sections": 7,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ai-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bv",
+      "title": "Ἀσκληπιάδαι",
+      "source_tokens_estimate": 1510,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bv-source.json",
+      "status": "DEFERRED_NEXT_BATCH"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-ce",
+      "ref": "2",
+      "label": "10",
+      "source_grc_sha256": "29e70e35e3eacc741cc6ca23eafa730e43563f6ea5aa4e010ebb952de5c68950",
+      "status": "OPEN_EDITORIAL_ADDITION_REVIEW",
+      "note": "Bracketed Greek editorial addition rendered as part of the transmitted export; its textual standing remains for review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Αθηνά",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg002.perseus-grc2%3A9/"
+      ]
+    },
+    {
+      "work_id": "qwm-bb",
+      "ref": "4",
+      "label": "71",
+      "source_grc_sha256": "d1aef219d34c12ba027262f48cfafc18a44aa7de441d2602e0ac5abd7078b897",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The plant metaphor and cult of Asclepius retained; difficult ἐξ οὗ τῆς μακαρίας ... phrase flagged.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Απελλά_γενεθλιακός"
+      ]
+    },
+    {
+      "work_id": "qwm-as",
+      "ref": "7",
+      "label": "235",
+      "source_grc_sha256": "b7212d882fec7f89770f8d33a1ae93b7a37755f03a4ba68393bebfede6954839",
+      "status": "OPEN_LEXICAL_REVIEW",
+      "note": "Gulf analogy and closing maritime metaphor retained; πολυκρούνοις requires specialist lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Σμυρναϊκός_πολιτικός"
+      ]
+    },
+    {
+      "work_id": "qwm-ai",
+      "ref": "4",
+      "label": "266",
+      "source_grc_sha256": "21f3b7efbd903fdc9edb4e678a854a41649924fafeb8e5c4cf80300254a36a14",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The senate is inferred from οἴκοι βουλή and the following civic metaphor; review the χορῷ phrase.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg021.perseus-grc2%3A263/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://manuscripta.kb.se/ms/100014",
+        "https://topostext.org/work/573"
+      ]
+    }
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

@@ -1,0 +1,248 @@
+{
+  "format": "HELLENIKA translation delta v1",
+  "pass": 917,
+  "base_pass": 110,
+  "base_master_sha256": "7ce0c3d2a280dab99c11f51143e6357e0f00ea04b397673160c08ff479084f8c",
+  "base_commit": "da47fbeed92ed89f1ef08116d222f1ec7afbadcf",
+  "work_id": "elu-aa",
+  "edition_file": "editions/tlg0016.tlg001.json",
+  "source_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "source_pin": "1e99b8f1e81d6477b4231c969201c388a46a4c80",
+  "language": "el",
+  "status": "TRANSLATED_DRAFT_UNREVIEWED",
+  "source_alignment": "EXACT_OR_WHITESPACE_ONLY_CANONICAL_MATCH; AUTHORIAL_REVIEW_ONLY; LEGACY_LOADER_STATUS",
+  "source_provenance": {
+    "edition": "A. D. Godley, Perseus Digital Library, Tufts University",
+    "credit": "https://www.perseus.tufts.edu/",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml"
+  },
+  "proof": {
+    "commit": "13847a969f4989f682c5ded05434161c2d2aa907",
+    "job": 154508226886,
+    "packages": [
+      {
+        "file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+        "count": 18
+      }
+    ]
+  },
+  "entries": [
+    {
+      "ref": "8.51.1",
+      "label": "Ενότητα 8.51.1",
+      "grc_characters": 212,
+      "source_grc_sha256": "1ff748ba581586c84506c90b1449ea78c82ed292842cb7c34b934b7c40f889c9",
+      "modern_greek": "Από τη διάβαση του Ελλησπόντου, όπου οι βάρβαροι άρχισαν την πορεία τους, αφού παρέμειναν εκεί έναν μήνα κατά τον οποίο περνούσαν στην Ευρώπη, μέσα σε άλλους τρεις μήνες έφτασαν στην Αττική, όταν άρχοντας των Αθηναίων ήταν ο Καλλιάδης.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.51.2",
+      "label": "Ενότητα 8.51.2",
+      "grc_characters": 437,
+      "source_grc_sha256": "e03e18a4ef50010cfc3c05bd457b24ac6d2407e1fa94a637df54752f72756e76",
+      "modern_greek": "Κατέλαβαν την έρημη πόλη και βρήκαν λίγους Αθηναίους μέσα στο ιερό, ταμίες του ιερού και φτωχούς ανθρώπους, οι οποίοι, έχοντας φράξει την Ακρόπολη με πόρτες και ξύλα, αμύνονταν εναντίον των επιτιθέμενων. Από τη μια δεν είχαν αποχωρήσει για τη Σαλαμίνα λόγω της φτώχειας τους και από την άλλη νόμιζαν ότι οι ίδιοι είχαν κατανοήσει τον χρησμό της Πυθίας, ότι το ξύλινο τείχος θα έμενε απόρθητο· θεωρούσαν δηλαδή ότι αυτό ακριβώς ήταν το καταφύγιο σύμφωνα με τον χρησμό και όχι τα πλοία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.52.1",
+      "label": "Ενότητα 8.52.1",
+      "grc_characters": 319,
+      "source_grc_sha256": "d575b59b992b8226d0c2602c7fac9f32525ac599d95815ba642e6b6a0c2292fd",
+      "modern_greek": "Οι Πέρσες, παίρνοντας θέση στον λόφο απέναντι από την Ακρόπολη, τον οποίο οι Αθηναίοι ονομάζουν Άρειο Πάγο, την πολιορκούσαν με τον εξής τρόπο: τύλιγαν στουπί γύρω από τα βέλη, το άναβαν και εκτόξευαν τα βέλη προς το φράγμα. Οι πολιορκημένοι Αθηναίοι εξακολουθούσαν ωστόσο να αμύνονται, μολονότι είχαν φτάσει σε έσχατη δυστυχία και το φράγμα τους είχε αποδειχθεί ανεπαρκές.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.52.2",
+      "label": "Ενότητα 8.52.2",
+      "grc_characters": 253,
+      "source_grc_sha256": "283a6e3efd7419ee6e908f22d4bee751f6261b8a5206827ffed39929bedcbbea",
+      "modern_greek": "Ούτε δέχονταν τις προτάσεις των Πεισιστρατιδών για συνθηκολόγηση, αλλά αμυνόμενοι επινοούσαν διάφορα αντίμετρα· μάλιστα, όταν οι βάρβαροι πλησίαζαν στις πύλες, άφηναν να κυλήσουν μεγάλες πέτρες, ώστε ο Ξέρξης για αρκετό χρόνο να βρίσκεται σε αμηχανία, αδυνατώντας να τους κυριεύσει.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.53.1",
+      "label": "Ενότητα 8.53.1",
+      "grc_characters": 400,
+      "source_grc_sha256": "e77e557d5bbbbd2ff626482594a789cc7baebaec43c8ed6f430b2f33ffa35438",
+      "modern_greek": "Με τον καιρό παρουσιάστηκε στους βαρβάρους κάποια διέξοδος από την αμηχανία τους· γιατί σύμφωνα με τον χρησμό έπρεπε ολόκληρη η ηπειρωτική Αττική να περιέλθει στους Πέρσες. Στην μπροστινή πλευρά της Ακρόπολης, πίσω από τις πύλες και την ανάβαση, σε σημείο όπου ούτε κανείς φύλαγε ούτε κανείς θα περίμενε ποτέ να ανεβεί άνθρωπος, ανέβηκαν μερικοί κοντά στο ιερό της Αγλαύρου, κόρης του Κέκροπα, παρόλο που το μέρος ήταν απόκρημνο.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.53.2",
+      "label": "Ενότητα 8.53.2",
+      "grc_characters": 352,
+      "source_grc_sha256": "8bedb81d583d1de80cb06699538d30f1409f93c8ae337ee2fa4c7d479cc10bb0",
+      "modern_greek": "Όταν οι Αθηναίοι τούς είδαν ανεβασμένους στην Ακρόπολη, άλλοι ρίχνονταν κάτω από το τείχος και σκοτώνονταν, ενώ άλλοι κατέφευγαν στο μέγαρο του ναού. Οι Πέρσες που είχαν ανεβεί στράφηκαν πρώτα προς τις πύλες και, αφού τις άνοιξαν, σκότωναν τους ικέτες. Όταν πια τους είχαν καταβάλει όλους, λεηλάτησαν το ιερό και πυρπόλησαν ολόκληρη την Ακρόπολη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.54.1",
+      "label": "Ενότητα 8.54.1",
+      "grc_characters": 435,
+      "source_grc_sha256": "9fa0029b8faf4237ea0180a97ebbd4cb94debc8025dfc5b2ff1b68eb5f008026",
+      "modern_greek": "Όταν ο Ξέρξης κατέλαβε ολοκληρωτικά την Αθήνα, έστειλε στα Σούσα έφιππο αγγελιαφόρο για να αναγγείλει στον Αρτάβανο την επιτυχία του. Τη δεύτερη ημέρα μετά την αποστολή του κήρυκα συγκέντρωσε τους εξόριστους Αθηναίους που τον ακολουθούσαν και τους διέταξε να ανεβούν στην Ακρόπολη και να προσφέρουν θυσίες σύμφωνα με τα δικά τους έθιμα. Είτε είχε δει κάποιο όραμα στον ύπνο του και γι’ αυτό τους έδινε αυτές τις εντολές είτε είχε νιώσει τύψεις επειδή πυρπόλησε το ιερό. Οι εξόριστοι Αθηναίοι εκτέλεσαν όσα τους διατάχθηκαν.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.55.1",
+      "label": "Ενότητα 8.55.1",
+      "grc_characters": 504,
+      "source_grc_sha256": "ef61df429f65b0b892f6a98b112ae7c651bd8df2ccfad9bd1c664bd7136646d1",
+      "modern_greek": "Θα εξηγήσω για ποιον λόγο ανέφερα αυτά τα γεγονότα. Στην Ακρόπολη αυτή υπάρχει ναός του Ερεχθέα, που λέγεται ότι γεννήθηκε από τη γη· μέσα στον ναό υπάρχουν μια ελιά και θαλασσινό νερό, τα οποία, σύμφωνα με την παράδοση των Αθηναίων, ο Ποσειδώνας και η Αθηνά άφησαν ως μαρτυρίες όταν φιλονίκησαν για την κυριαρχία της χώρας. Η ελιά αυτή λοιπόν κάηκε από τους βαρβάρους μαζί με το υπόλοιπο ιερό. Τη δεύτερη ημέρα μετά την πυρπόληση, όταν ανέβηκαν στο ιερό οι Αθηναίοι που είχαν διαταχθεί από τον βασιλιά να θυσιάσουν, είδαν ότι από τον κορμό είχε ξεφυτρώσει βλαστός μήκους περίπου ενός πήχη. Αυτοί λοιπόν ανέφεραν τα παραπάνω.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.56.1",
+      "label": "Ενότητα 8.56.1",
+      "grc_characters": 387,
+      "source_grc_sha256": "423e77765d03161e0333572f71b86bfe47dd01dbf864dbe7bbf834cd8f219d58",
+      "modern_greek": "Οι Έλληνες στη Σαλαμίνα, όταν τους αναγγέλθηκε τι είχε συμβεί στην Ακρόπολη των Αθηνών, περιήλθαν σε τέτοια αναστάτωση ώστε μερικοί από τους στρατηγούς δεν περίμεναν ούτε να επικυρωθεί η πρόταση που συζητούσαν, αλλά έσπευδαν στα πλοία τους και ύψωναν τα πανιά για να φύγουν. Όσοι από αυτούς παρέμειναν επικύρωσαν την απόφαση να ναυμαχήσουν μπροστά στον Ισθμό. Έπεφτε η νύχτα και, όταν διαλύθηκε η σύσκεψη, επιβιβάζονταν στα πλοία.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.57.1",
+      "label": "Ενότητα 8.57.1",
+      "grc_characters": 222,
+      "source_grc_sha256": "e1df82b63c1e7c406b81deebaf3ca3f82d996b21c67a7dc60d13171918929d3c",
+      "modern_greek": "Τότε, όταν ο Θεμιστοκλής έφτασε στο πλοίο του, ένας Αθηναίος, ο Μνησίφιλος, τον ρώτησε τι είχαν αποφασίσει. Όταν πληροφορήθηκε από εκείνον ότι είχε αποφασιστεί να αποπλεύσουν προς τον Ισθμό και να ναυμαχήσουν μπροστά στην Πελοπόννησο, του είπε:",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.57.2",
+      "label": "Ενότητα 8.57.2",
+      "grc_characters": 394,
+      "source_grc_sha256": "f53ca6be5e4151ac5df20129f31efe3ecfbcc9f2bb69359d4675a20b5cc3f3d0",
+      "modern_greek": "«Αν λοιπόν σηκώσουν άγκυρα από τη Σαλαμίνα, δεν θα ναυμαχήσεις πλέον για καμιά πατρίδα. Γιατί ο καθένας θα στραφεί προς την πόλη του και ούτε ο Ευρυβιάδης ούτε κανένας άλλος άνθρωπος θα μπορέσει να τους συγκρατήσει, ώστε να μη διασκορπιστεί ο στόλος. Και η Ελλάδα θα χαθεί από κακές αποφάσεις. Αν όμως υπάρχει κάποιος τρόπος, πήγαινε και προσπάθησε να ανατρέψεις όσα αποφασίστηκαν, μήπως κατορθώσεις να πείσεις τον Ευρυβιάδη να αλλάξει γνώμη και να παραμείνει εδώ».",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.58.1",
+      "label": "Ενότητα 8.58.1",
+      "grc_characters": 220,
+      "source_grc_sha256": "5522546e0ed6a290f05e8b373daa54e3622f2347f32453af088da6da9b3222ae",
+      "modern_greek": "Η συμβουλή άρεσε πάρα πολύ στον Θεμιστοκλή και, χωρίς να απαντήσει τίποτε σε αυτά, πήγε στο πλοίο του Ευρυβιάδη. Όταν έφτασε, είπε ότι ήθελε να συζητήσει μαζί του κάποια υπόθεση κοινού ενδιαφέροντος· εκείνος τον κάλεσε να επιβιβαστεί στο πλοίο και να πει ό,τι ήθελε.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.58.2",
+      "label": "Ενότητα 8.58.2",
+      "grc_characters": 221,
+      "source_grc_sha256": "3e7e6117b3b07d29bee44ce58ae9221fd5085cddb464cb94ea2ba903bf201090",
+      "modern_greek": "Τότε ο Θεμιστοκλής, καθισμένος δίπλα του, του εξέθεσε όλα όσα είχε ακούσει από τον Μνησίφιλο, παρουσιάζοντάς τα ως δικές του σκέψεις και προσθέτοντας πολλά άλλα, ώσπου τον έπεισε με τις παρακλήσεις του να αποβιβαστεί από το πλοίο και να συγκεντρώσει τους στρατηγούς σε σύσκεψη.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.59.1",
+      "label": "Ενότητα 8.59.1",
+      "grc_characters": 357,
+      "source_grc_sha256": "68d2c67036c6ff5adf8d92029b5e095b916dc3e6ae71c5c5e0833783b6a67bbd",
+      "modern_greek": "Όταν συγκεντρώθηκαν, προτού ο Ευρυβιάδης εκθέσει τον λόγο για τον οποίο είχε συγκαλέσει τους στρατηγούς, ο Θεμιστοκλής μιλούσε επίμονα, επειδή τον πίεζε πολύ η ανάγκη. Ενώ μιλούσε, ο Κορίνθιος στρατηγός Αδείμαντος, γιος του Ωκύτου, είπε: «Θεμιστοκλή, στους αγώνες εκείνους που ξεκινούν πριν δοθεί το σήμα τούς ραβδίζουν». Εκείνος αποκρίθηκε για να υπερασπιστεί τον εαυτό του: «Αλλά όσοι μένουν πίσω δεν στεφανώνονται».",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.60.1",
+      "label": "Ενότητα 8.60.1",
+      "grc_characters": 269,
+      "source_grc_sha256": "b5bbf18f36702ce2b49f79bf786a3b16b01ac314d77976ed63864aa477a7a036",
+      "modern_greek": "Τότε απάντησε ήπια στον Κορίνθιο, ενώ στον Ευρυβιάδη δεν ανέφερε πια τίποτε από όσα είχε πει προηγουμένως, ότι δηλαδή, όταν θα απέπλεαν από τη Σαλαμίνα, θα διασκορπίζονταν· γιατί δεν ήταν καθόλου πρέπον να κατηγορεί τους συμμάχους μπροστά τους. Ακολούθησε λοιπόν διαφορετική επιχειρηματολογία, λέγοντας τα εξής:",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.60A.1",
+      "label": "Ενότητα 8.60A.1",
+      "grc_characters": 545,
+      "source_grc_sha256": "e080728aeb7f233b7bd7e3fbaae6180678ee917e1b6ec6cc1dda96d2bd17b91e",
+      "modern_greek": "«Από εσένα εξαρτάται τώρα να σώσεις την Ελλάδα, αν με ακούσεις και παραμείνεις εδώ για να δώσεις τη ναυμαχία, και αν δεν πειστείς από τα λόγια αυτών να μετακινήσεις τα πλοία προς τον Ισθμό. Άκουσε λοιπόν και σύγκρινε τα δύο ενδεχόμενα. Αν συγκρουστείς κοντά στον Ισθμό, θα ναυμαχήσεις σε ανοιχτό πέλαγος, πράγμα που ελάχιστα μας συμφέρει, καθώς έχουμε βαρύτερα και λιγότερα πλοία. Επιπλέον θα χάσεις τη Σαλαμίνα, τα Μέγαρα και την Αίγινα, ακόμη κι αν ευτυχήσουμε σε όλα τα άλλα. Μαζί με τον στόλο τους θα ακολουθήσει και ο πεζικός στρατός τους, και έτσι θα τους οδηγήσεις ο ίδιος εναντίον της Πελοποννήσου και θα θέσεις σε κίνδυνο ολόκληρη την Ελλάδα.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.60B.1",
+      "label": "Ενότητα 8.60B.1",
+      "grc_characters": 521,
+      "source_grc_sha256": "89e6c4707c647a646aff146e8de9476157047ae8441eaa4e4a19e9d9c7174fd0",
+      "modern_greek": "Αν όμως κάνεις όσα σου λέω, θα βρεις σε αυτά τα ακόλουθα πλεονεκτήματα: πρώτα, αν συγκρουστούμε σε στενό χώρο με λίγα πλοία εναντίον πολλών, εφόσον η έκβαση του πολέμου είναι η εύλογη, θα επικρατήσουμε κατά πολύ. Γιατί η ναυμαχία σε στενό χώρο είναι προς όφελός μας, ενώ στον ανοιχτό χώρο προς όφελος εκείνων. Επιπλέον σώζεται η Σαλαμίνα, όπου έχουμε μεταφέρει τα παιδιά και τις γυναίκες μας. Και υπάρχει επίσης το εξής πλεονέκτημα, που σας ενδιαφέρει περισσότερο από όλα: παραμένοντας εδώ θα πολεμήσεις στη θάλασσα για την προστασία της Πελοποννήσου εξίσου όπως και κοντά στον Ισθμό, και, αν κρίνεις σωστά, δεν θα τους οδηγήσεις εναντίον της Πελοποννήσου.",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    },
+    {
+      "ref": "8.60C.1",
+      "label": "Ενότητα 8.60C.1",
+      "grc_characters": 450,
+      "source_grc_sha256": "640c349a864d5326fcbe6792f6e80d92bc74f3274fc0976076465022dd477887",
+      "modern_greek": "Αν μάλιστα συμβούν όσα ελπίζω και νικήσουμε με τα πλοία, οι βάρβαροι ούτε θα φτάσουν στον Ισθμό σας ούτε θα προχωρήσουν πέρα από την Αττική, αλλά θα φύγουν άτακτα, και θα κερδίσουμε τη σωτηρία των Μεγάρων, της Αίγινας και της Σαλαμίνας, για την οποία έχουμε και χρησμό ότι θα υπερισχύσουμε των εχθρών. Όταν οι άνθρωποι καταστρώνουν εύλογα σχέδια, κατά κανόνα τα πράγματα τείνουν να εξελίσσονται ανάλογα· όταν όμως καταστρώνουν παράλογα σχέδια, ούτε ο θεός θέλει να συνταχθεί με τις ανθρώπινες αποφάσεις».",
+      "requires_philological_review": true,
+      "review_status": "SELF_REVIEWED",
+      "candidate_git_blob": "72663479946bad96939f2cf61e271a10b72a62a3",
+      "candidate_file": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "source_git_blob": "1e99b8f1e81d6477b4231c969201c388a46a4c80"
+    }
+  ]
+}

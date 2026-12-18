@@ -1,0 +1,138 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-01",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 958,
+  "latest_subpackage": 962,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_VERIFIED_CI_PASSED",
+  "new_el_words": 12460,
+  "new_el_sections": 36,
+  "remaining_minimum_words": 0,
+  "subpackages": [
+    {
+      "pass": 959,
+      "work_id": "qwm-ac",
+      "sections": 9,
+      "words": 2986,
+      "git_blob": "5cfddea2c5ddc37d8972eee856570d3d164afbe6",
+      "qualifying_words": 2987
+    },
+    {
+      "pass": 960,
+      "work_id": "qwm-ak",
+      "sections": 8,
+      "words": 2622,
+      "qualifying_words": 2624,
+      "git_blob": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
+    },
+    {
+      "pass": 961,
+      "work_id": "qwm-aa",
+      "sections": 10,
+      "words": 3540,
+      "qualifying_words": 3536,
+      "git_blob": "4cf324adafe732a35081874d000c51a211681367"
+    },
+    {
+      "pass": 962,
+      "work_id": "qwm-ag",
+      "sections": 9,
+      "words": 3316,
+      "qualifying_words": 3313,
+      "git_blob": "b7a9132160a2fd2e0f2e006c207ceaa610c73f47"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ac",
+      "title": "Ὑπὲρ τῆς πρὸς Λακεδαιμονίους εἰρήνης",
+      "source_tokens_estimate": 2344,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ac-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ak",
+      "title": "Ὑπὲρ τῆς πρὸς Ἀθηναίους εἰρήνης",
+      "source_tokens_estimate": 2005,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ak-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-aa",
+      "title": "Λευκτρικὸς Γ.",
+      "source_tokens_estimate": 2593,
+      "source_sections": 10,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aa-source.json",
+      "status": "DRAFT_COMMITTED_SOURCE_LACUNA_OPEN"
+    },
+    {
+      "work_id": "qwm-ag",
+      "title": "Λευκτρικὸς Δ.",
+      "source_tokens_estimate": 2442,
+      "source_sections": 9,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ag-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bx",
+      "title": "Εἰς τὸν Σάραπιν",
+      "source_tokens_estimate": 2610,
+      "source_sections": 10,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bx-source.json",
+      "status": "DEFERRED_NEXT_BATCH"
+    },
+    {
+      "work_id": "qwm-cd",
+      "title": "Εἰς Δία",
+      "source_tokens_estimate": 2019,
+      "source_sections": 8,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-cd-source.json",
+      "status": "DEFERRED_NEXT_BATCH"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
+  "independent_philological_certification": "PENDING",
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "source_findings": [
+    {
+      "work_id": "qwm-aa",
+      "ref": "4",
+      "label": "451",
+      "source_grc_sha256": "ef6eaab1c38dd691f036d777fd62e557b0f9248d1a3795173d01347b65a8c84f",
+      "status": "OPEN_UNRECOVERED_LACUNA",
+      "note": "Source contains explicit ** after ἐπὶ τοῖς. Same gap is present in the Eulogikon witness; Dindorf digital page 451 could not be retrieved; other indexed derivative of Dindorf consulted for context. No restoration invented. The surviving text is translated, the lacuna remains OPEN.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg035.perseus-grc2%3A448/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-favor-lacedaemonians-qwm-aa",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/615",
+        "https://reader.humanitext.ai/read/urn%3Acts%3AgreekLit%3Atlg0284.tlg035.humanitext-grc2%3A450-451"
+      ]
+    },
+    {
+      "work_id": "qwm-ag",
+      "ref": "5",
+      "label": "461",
+      "source_grc_sha256": "798d59c12d743ee264c374eedb497ee56b7e5cb14f0b1385f2534e688f6f4b4b",
+      "status": "OPEN_VARIANT_REVIEW",
+      "note": "The pinned reading ἡ μὴ Θηβαίων δύναμις νῦν appears problematic. The contextual sense (current power of Thebes) is rendered tentatively and marked; exact alternative reading not verified. Do not silently modify Greek.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0284.tlg036.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/616"
+      ]
+    }
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PASS_P962_5_OF_5",
+  "certified_commit": "53f989ec5daf0d8be4f0aad1be75a0c2071185a9",
+  "ci_runs": [
+    50249636074,
+    50249636238,
+    50249636049,
+    50249636040,
+    50249636022
+  ]
+}

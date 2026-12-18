@@ -1,0 +1,36 @@
+{
+  "format": "HELLENIKA source recovery overlay v1",
+  "status": "AI_COLLATED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "pass": "SOURCE-RECOVERY-R03",
+  "sources": [
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0031",
+      "edition": "Bagordo, Fragmenta Comica 10.9 (2016), fr. 591, p. 27",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0034",
+      "edition": "Bagordo, fr. 591, p. 30",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0040",
+      "edition": "Bagordo, fr. 591, p. 36",
+      "kind": "critical_commentary"
+    }
+  ],
+  "entries": [
+    {
+      "work_id": "daw-ah",
+      "ref": "25",
+      "label": "book 20",
+      "original_grc": "οὐκ ἐτός",
+      "source_grc_sha256": "980f6fddaaa3de24483ecdb84c994a86af18cc1a4cdb98854bc8ebe7d7d45da3",
+      "restored_grc": "οὐκ ἔτος [ἐ]γὼ μετ[ὰ] δε[ῖ]πνον […]",
+      "requires_philological_review": true,
+      "editorial_note": "Bagordo, Aristophanes fr. 591, C+D+E col. I 10, pp. 27, 30, 36. The idiom οὐκ ἔτος means no wonder; the critical edition supplies the continuation μετά δεῖπνον, with editorial brackets and an unfinished clause. Independent review pending.",
+      "source_url": "https://doi.org/10.11588/diglit.53731#0031"
+    }
+  ]
+}

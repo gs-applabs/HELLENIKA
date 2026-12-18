@@ -1,0 +1,771 @@
+{
+  "base": "bfb8b25d114183dbf2174fbadd5c95edc2cdcc85",
+  "main": "80726049a1c6b69868a261e2a8c70ea3085b6cdd",
+  "mergeBase": "ef1c400869706e813996603e6ef50515378cb7a9",
+  "status": "partial-clean-port-no-main-parent",
+  "clean": [
+    {
+      "path": ".github/workflows/source-bibliography-audit.yml",
+      "sha": "63056fef7b34fcd8c23a3606a04813c19bba74d2"
+    },
+    {
+      "path": ".github/workflows/source-recovery-audit.yml",
+      "sha": "f9804fc63e602de21660b29da92a7726281e8819"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "639747215fcd4a581d93ed70bfbbf650c6ed6846"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/Services/SourceBibliography.cs",
+      "sha": "70fdc8128e26c037eaa809fd496fbd358d10ac70"
+    },
+    {
+      "path": "data/editorial-corrections/SOURCE-RECOVERY-R01.json",
+      "sha": "916af30341d9b72ad5ea543a52b76e3308c52adc"
+    },
+    {
+      "path": "data/editorial-corrections/SOURCE-RECOVERY-R03.json",
+      "sha": "f9539777270e60b41f2c98a884f6d05c738e2578"
+    },
+    {
+      "path": "data/english-integration-candidates/SOURCE-RECOVERY-R01.json",
+      "sha": "4349c341e83c7ab243871001c2194c4397012fe1"
+    },
+    {
+      "path": "data/english-integration-candidates/SOURCE-RECOVERY-R02.json",
+      "sha": "ec2789f0efb448b79335cca107afa48f3bcf43c8"
+    },
+    {
+      "path": "data/english-integration-candidates/SOURCE-RECOVERY-R04.json",
+      "sha": "a042d0318f5873add568dbdcff953b76ed375728"
+    },
+    {
+      "path": "data/english-integration-candidates/SOURCE-RECOVERY-R05.json",
+      "sha": "3e98c8f70de05ffb076fd7ff25be3354037fbcb8"
+    },
+    {
+      "path": "data/english-overlays/index.json",
+      "sha": "6c6c974d009976d5db92778731c650fa4a15203d"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309O-polymnia-sections-131-140-el.json",
+      "sha": "1eadfa291a68c13c0388acb0bdc5697f9b83485a"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309P-polymnia-sections-141-150-el.json",
+      "sha": "aaee78b699044743db18753df78dea62a4fe1437"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309Q-polymnia-sections-151-160-el.json",
+      "sha": "e039f483524ce49a20e299e55ae13964f1fd360f"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309R-polymnia-sections-161-170-el.json",
+      "sha": "649b32f08715785bb2dba594206285efa7e991c4"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309S-polymnia-sections-171-180-el.json",
+      "sha": "534474569c08d15645a7e860443ac68731c96989"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309T-polymnia-sections-181-190-el.json",
+      "sha": "7c05332cb1972db9f9339a1775fd0af1eaf8ba8f"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309U-polymnia-sections-191-200-el.json",
+      "sha": "87b90c987396d2685c4b88f356abb4ddb0791671"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309V-polymnia-sections-201-210-el.json",
+      "sha": "6ea3e23f90c76fe75ab090d9d886f0d8f5d176ef"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309W-polymnia-sections-211-220-el.json",
+      "sha": "2682639c82f488229b6b49045feb50cd56834ae9"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309X-polymnia-sections-221-230-el.json",
+      "sha": "c0b7bc70619e31e66d25213bdf59effd7cb9dcf7"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309Y-polymnia-sections-231-239-el.json",
+      "sha": "56bdf427a4d1d7310b22762c61d443a4c884545f"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-309Z-urania-sections-001-010-el.json",
+      "sha": "e4bfc763cedfcc2a05473ef3575a62a74d64716f"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310A-urania-sections-011-020-el.json",
+      "sha": "0673d323d0cc50e9a3e8e2901016c5ae0d6c31c8"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310B-urania-sections-021-030-el.json",
+      "sha": "3ad2dcc301c84a55d1208abce997c50e1eb276cb"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310C-urania-sections-031-040-el.json",
+      "sha": "3790f1f1db7731fdbc1264dcb0f333362a94b8c7"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310D-urania-sections-041-050-el.json",
+      "sha": "f59123d68c1a75383a64f4bbbfd3c24303cb49f9"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310E-urania-sections-051-060-el.json",
+      "sha": "72663479946bad96939f2cf61e271a10b72a62a3"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310F-urania-sections-061-070-el.json",
+      "sha": "7988f4ffa6ba4573ec8fc608e5d25ac75fca8626"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310G-urania-sections-071-080-el.json",
+      "sha": "fd810c9135ea6d747093c6e757d2178a9d036537"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310H-urania-sections-081-090-el.json",
+      "sha": "ae36d5dbb328384251dff6e52734e421389d2057"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310I-urania-sections-091-100-el.json",
+      "sha": "c2496bab444f8e7affd29264463406c92b2f70a9"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310J-urania-sections-101-110-el.json",
+      "sha": "a162d7ef1132ba742998f28b21a5e613eaf3085e"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310K-urania-sections-111-120-el.json",
+      "sha": "25839ff3568f53d017e28e5d16c5b1840c37c0aa"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310L-urania-sections-121-130-el.json",
+      "sha": "ed9b1062d7a9349a09c0e0ccdb6ca79a4fdbeb3c"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-310M-urania-sections-131-144-el.json",
+      "sha": "26c5485a5a9ae6c6dcb462bf3e1990fb4b30b612"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311A-calliope-sections-001-010-el.json",
+      "sha": "73b8c851fcd64a9e8163ba2f3da59226b518e46d"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311B-calliope-sections-011-020-el.json",
+      "sha": "7c190881dde7e40d05edb3643668933d7619f076"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311C-calliope-sections-021-030-el.json",
+      "sha": "63258a6b7f4107d424d6892d1cff081307664dd4"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311D-calliope-sections-031-040-el.json",
+      "sha": "7b073434c931e70533a426e6ec3d1cf3cd3332b4"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311E-calliope-sections-041-050-el.json",
+      "sha": "fe2f6b1468a888e60580dcb4c9418316512f46f1"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311F-calliope-sections-051-060-el.json",
+      "sha": "3d95bcc3833ef89ef598450bdbd22832a46d3b91"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311G-calliope-sections-061-070-el.json",
+      "sha": "940ca66e8bd17fe4f3f8dd6cc245cb9c65047d30"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311H-calliope-sections-071-080-el.json",
+      "sha": "681fa9d0cac63712c2b215d3d4d6c1c1dbd6f9c0"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311I-calliope-sections-081-090-el.json",
+      "sha": "d0ecc890198ca664583545867964eee789d85207"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311J-calliope-sections-091-100-el.json",
+      "sha": "d2a90c460cd28404df3d7399f0ab9ddb71c21983"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311K-calliope-sections-101-110-el.json",
+      "sha": "227d81e3cf1e8743521062da516f7a7aca3fd087"
+    },
+    {
+      "path": "data/herodotus-editorial-reviews/HER-311L-calliope-sections-111-122-el.json",
+      "sha": "02ffe76f3a290f1c8ea8b99345e1b32adcaa865a"
+    },
+    {
+      "path": "data/source-bibliography/R01-R02.json",
+      "sha": "743957a1278818726cd84292f9ddf5f1033c78b9"
+    },
+    {
+      "path": "data/source-bibliography/R03.json",
+      "sha": "5a6b6906143faace04f9ec0d938ad9b204545931"
+    },
+    {
+      "path": "data/source-bibliography/R04.json",
+      "sha": "8bdae4be38cea8d3ff4bf25ad9dceacee3fe9118"
+    },
+    {
+      "path": "data/source-bibliography/R05.json",
+      "sha": "4f0f4211dc9713d32cf32c5353e84b75d2413e0a"
+    },
+    {
+      "path": "data/source-bibliography/R06.json",
+      "sha": "b7b2a3cad12ceca48513b9eeb9e5317d9f8b38da"
+    },
+    {
+      "path": "data/source-bibliography/R07.json",
+      "sha": "807da2a638bf6678795fd3e537050b3c6045a97d"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-01-A.json",
+      "sha": "bccaf84ea4853409441b0a8a530aefbc609425be"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-01-B.json",
+      "sha": "adbaa24a8dd086cedc8c80d229a895190ae014f0"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-01-C.json",
+      "sha": "df0e025797c2c1c8b126f16772c25328221fce6d"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-01-D.json",
+      "sha": "ad37202a66fc0e87a840d57f50b13f62092938e5"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-02-A.json",
+      "sha": "d5b5a92b02729a62a295b6fbe9a119a7b44f6b9d"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-02-B.json",
+      "sha": "b1a0566c2fe6792f3a1253efc9150e2b57c0859e"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-02-C.json",
+      "sha": "ad9a1e60543a06a7e9c0e6a40c3ac34448a9a728"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-02-D.json",
+      "sha": "64d3f009320fdbe65795b9a5f7edaa3c1ef3ab84"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-03-A.json",
+      "sha": "8bbde2ad097e19e94428478ed9027170acbd011f"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-03-B.json",
+      "sha": "2bf4cc0eb78482abd93d1977475cf26b55bfe8fe"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-03-C.json",
+      "sha": "c6bc5470c5791b54ce9f2ccef83360ae3c1f3ade"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-03-D.json",
+      "sha": "66b319636fd910c0f4037cb0f929a3f95e66c38e"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-A.json",
+      "sha": "f04cfe12481f2e771497fd11939cf3d90919d753"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-B.json",
+      "sha": "97a24c224e3cea40228d89817da172c22119af37"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-C.json",
+      "sha": "950431b3ef1add35225c8c67178785cc1f5d1fdf"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-D.json",
+      "sha": "d9874cf28e56dddc1849dfb3b9225f81216bd28a"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-E.json",
+      "sha": "d10b585efdab42506ac7be8a2d46f4df53d688b2"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-F.json",
+      "sha": "7a320ddf12ef93968a90bf44ef9e639595bf7263"
+    },
+    {
+      "path": "data/source-bibliography/UGT-10001-04-G.json",
+      "sha": "a28b7d9543d5448ff8c8005b5b347cb0574860b9"
+    },
+    {
+      "path": "data/source-recovery/R01.json",
+      "sha": "8df90f2e3fdb8d0ba4fb6921ece1c171405803b6"
+    },
+    {
+      "path": "data/source-recovery/R03.json",
+      "sha": "44b6f389d861ed0d943da16ba93ca0cc614b3056"
+    },
+    {
+      "path": "data/translation-checkpoint.json",
+      "sha": "484bfa3a0128b3cf2c086e1167ce5970559b9d8d"
+    },
+    {
+      "path": "data/translation-deltas/P900.json",
+      "sha": "3081bbbc2aa6154f0f8cad39ed370bf3d45ee7fe"
+    },
+    {
+      "path": "data/translation-deltas/P901.json",
+      "sha": "f1637556518539893cf3a1566cd0ba476643fd1e"
+    },
+    {
+      "path": "data/translation-deltas/P902.json",
+      "sha": "ad6b7dd2a74b3b336f3474f34de6e58d6f6ff522"
+    },
+    {
+      "path": "data/translation-deltas/P903.json",
+      "sha": "13c76a35ae5acadba433d4788ab212e04ec7b58c"
+    },
+    {
+      "path": "data/translation-deltas/P904.json",
+      "sha": "87b47bcd60b6ad7af475762634d12a4d8a6b2db3"
+    },
+    {
+      "path": "data/translation-deltas/P905.json",
+      "sha": "e1763b474b1f37c218d8ed94caaa2b7e85f9f8b5"
+    },
+    {
+      "path": "data/translation-deltas/P906.json",
+      "sha": "90701d04f983d1662f54d4cd20e2afd2ca26b0e9"
+    },
+    {
+      "path": "data/translation-deltas/P907.json",
+      "sha": "7f59e5677ad1361942791cb4cf1d4e320e3fcb01"
+    },
+    {
+      "path": "data/translation-deltas/P908.json",
+      "sha": "532036542c3e0b8fab028ad6195ce2677a2163a3"
+    },
+    {
+      "path": "data/translation-deltas/P909.json",
+      "sha": "6fdb2cce4fa5c586cc72f645af419521cd35b858"
+    },
+    {
+      "path": "data/translation-deltas/P910.json",
+      "sha": "3db0bcd65e4e7c42dd2f4d872648421108f136b1"
+    },
+    {
+      "path": "data/translation-deltas/P911.json",
+      "sha": "fca0464e528d41ac89cc196ee643216cf91820d3"
+    },
+    {
+      "path": "data/translation-deltas/P912.json",
+      "sha": "dced2e72c246e2fd53ed374c1b3516b91b4779bc"
+    },
+    {
+      "path": "data/translation-deltas/P913.json",
+      "sha": "b24ab0223224be7af53cdef94f7ecc54a74b1515"
+    },
+    {
+      "path": "data/translation-deltas/P914.json",
+      "sha": "d2ce3b3ca1142b823b823859a5a36c84fef75f33"
+    },
+    {
+      "path": "data/translation-deltas/P915.json",
+      "sha": "8e5db6b59b2b4521612dc97ee6965a23399a0800"
+    },
+    {
+      "path": "data/translation-deltas/P916.json",
+      "sha": "866b19fecab43df053acaf159f2d22f382440af7"
+    },
+    {
+      "path": "data/translation-deltas/P917.json",
+      "sha": "425a5b14cb13d5cbfa3aeeddefea40da680fe57c"
+    },
+    {
+      "path": "data/translation-deltas/P918.json",
+      "sha": "a431d12882d6d2db7b5b2a9f7b40106a17afc780"
+    },
+    {
+      "path": "data/translation-deltas/P919.json",
+      "sha": "4c1935473d178098fcc5de1aaf99e2b365b8423d"
+    },
+    {
+      "path": "data/translation-deltas/P920.json",
+      "sha": "bd8b72f1658bd395cc3a34c85b7f7d879c6998ba"
+    },
+    {
+      "path": "data/translation-deltas/P921.json",
+      "sha": "39e92c1208f603afd7cfb66fabbadaa8109c8ef2"
+    },
+    {
+      "path": "data/translation-deltas/P922.json",
+      "sha": "a664630cf37a022f0e33d20e89d3d7567610ec00"
+    },
+    {
+      "path": "data/translation-deltas/P923.json",
+      "sha": "3e3f68410f15c0d7d31cdd27b879fdb2bd5e8f39"
+    },
+    {
+      "path": "data/translation-deltas/P924.json",
+      "sha": "752e3bda8cfe3257270a128e584da3df00506ef8"
+    },
+    {
+      "path": "data/translation-deltas/P925.json",
+      "sha": "a27bfe875e91c2ab75f1d7916df0a4d29aa48ebf"
+    },
+    {
+      "path": "data/translation-deltas/P926.json",
+      "sha": "f59f5499e783f9bfbbe3f632d38f9ae83a008390"
+    },
+    {
+      "path": "data/translation-deltas/P927.json",
+      "sha": "9f240ab8c1dc9ce8a5b285de544739f56fb4cef9"
+    },
+    {
+      "path": "data/translation-deltas/P928.json",
+      "sha": "f774c4f10ff62bd567bd70ed0d65b78b14138f94"
+    },
+    {
+      "path": "data/translation-deltas/P929.json",
+      "sha": "ea0630f3719a7d8848a56578dee114cbb1490da9"
+    },
+    {
+      "path": "data/translation-deltas/P930.json",
+      "sha": "2883a4a03d6996520c50f98b3a806e1ad1bb60a8"
+    },
+    {
+      "path": "data/translation-deltas/P931.json",
+      "sha": "3924cf2ac99a85f1718cc365be3215a848fde98e"
+    },
+    {
+      "path": "data/translation-deltas/P932.json",
+      "sha": "6a0b3b474ac35f735ca2d52565a2eb966584048c"
+    },
+    {
+      "path": "data/translation-deltas/P933.json",
+      "sha": "9295606ddd54b030e2e103b1b1d7b1777d987c98"
+    },
+    {
+      "path": "data/translation-deltas/P934.json",
+      "sha": "e6856222cfc60b0f6bcd9790b9555e3667e25fcb"
+    },
+    {
+      "path": "data/translation-deltas/P935.json",
+      "sha": "6f1a2ea22a750655fb6573073fdeea50721b797a"
+    },
+    {
+      "path": "data/translation-deltas/P936.json",
+      "sha": "3ca504267d0e089057cbda9ff618226caa6868e8"
+    },
+    {
+      "path": "data/translation-deltas/P937.json",
+      "sha": "d92e263f8fc3fdfd0cc795180916ab13fce41f0a"
+    },
+    {
+      "path": "data/translation-deltas/P938.json",
+      "sha": "dc3351b00b19d5c3878b2236b0305dcf09396561"
+    },
+    {
+      "path": "data/translation-deltas/P939.json",
+      "sha": "f61cf5fd545b8924d10c92a797c995ebe325838e"
+    },
+    {
+      "path": "data/translation-deltas/P940.json",
+      "sha": "6bf66910985168fc1ebe57abb0e630b68e1c0cd2"
+    },
+    {
+      "path": "data/translation-deltas/P941.json",
+      "sha": "3e6fca033cc76c8d5d2749ead5fd0c76d2efbe24"
+    },
+    {
+      "path": "data/translation-deltas/P942.json",
+      "sha": "46a708926060ef54c27e2de306207364cac234c4"
+    },
+    {
+      "path": "data/translation-deltas/P943.json",
+      "sha": "be3f56a3a6d1cdbf9d66e8ddb7f40372b91b807d"
+    },
+    {
+      "path": "data/translation-deltas/P944.json",
+      "sha": "632d9f19c02e03220aab6dbb2532bf79377bd67d"
+    },
+    {
+      "path": "data/translation-deltas/P945.json",
+      "sha": "591995456098ec12422f49c7b9f0f05feb60dd48"
+    },
+    {
+      "path": "data/translation-deltas/P946.json",
+      "sha": "46dbb38e6aa69f79c22cdfa7d751e4824bf06c61"
+    },
+    {
+      "path": "data/translation-deltas/P947.json",
+      "sha": "ba4f2b0ae54f12017fda79a236e9d4341d8c6eaf"
+    },
+    {
+      "path": "data/translation-deltas/P948.json",
+      "sha": "ad079257775620a2ae75234b6e7f4245c987e85b"
+    },
+    {
+      "path": "data/translation-deltas/P949.json",
+      "sha": "9a713a6cb9da3320f46a4b478e9ba69d1c5a4414"
+    },
+    {
+      "path": "data/translation-deltas/P950.json",
+      "sha": "493bb44161488a0ab33bd85f7a57c8009cdf187c"
+    },
+    {
+      "path": "data/translation-deltas/P951.json",
+      "sha": "8777c4937dff036563f8350978d72bbcd738d957"
+    },
+    {
+      "path": "data/translation-deltas/P952.json",
+      "sha": "fcae358f763b7acf380791d574bfdc78ff7103bc"
+    },
+    {
+      "path": "data/translation-deltas/P953.json",
+      "sha": "43f4cedf245a595285bddcec6af71014b342a9f7"
+    },
+    {
+      "path": "data/translation-deltas/P954.json",
+      "sha": "6391cbad7e087f66626a577802e5fc194bcd65f3"
+    },
+    {
+      "path": "data/translation-deltas/P955.json",
+      "sha": "53a21e5be4fb6640c72900558e3bf6678b8d74dc"
+    },
+    {
+      "path": "data/translation-deltas/P956.json",
+      "sha": "0e67a31e605eda73483f003a29b77dbdac580757"
+    },
+    {
+      "path": "data/translation-deltas/P957.json",
+      "sha": "93eb962c3ccf609dda5a79a38a177342a9f5973b"
+    },
+    {
+      "path": "data/translation-deltas/P958.json",
+      "sha": "5321efaf4f092d248d0ec4a633b7e9c99a0ba18e"
+    },
+    {
+      "path": "data/translation-deltas/P959.json",
+      "sha": "5cfddea2c5ddc37d8972eee856570d3d164afbe6"
+    },
+    {
+      "path": "data/translation-deltas/P960.json",
+      "sha": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
+    },
+    {
+      "path": "data/translation-deltas/P961.json",
+      "sha": "4cf324adafe732a35081874d000c51a211681367"
+    },
+    {
+      "path": "data/translation-deltas/P962.json",
+      "sha": "b7a9132160a2fd2e0f2e006c207ceaa610c73f47"
+    },
+    {
+      "path": "data/translation-deltas/P963.json",
+      "sha": "f0a1fd033e7932236d17761aa8593b04c01b0ccc"
+    },
+    {
+      "path": "data/translation-deltas/P964.json",
+      "sha": "d3782c9c6280e4f7aba034472176231f6c36d0ba"
+    },
+    {
+      "path": "data/translation-deltas/P965.json",
+      "sha": "8586c4b3e59b0867298dc982df89ba1778abf68d"
+    },
+    {
+      "path": "data/translation-deltas/P966.json",
+      "sha": "35ee0ea100aadad12c45df1c10edf8a0ac546d40"
+    },
+    {
+      "path": "data/translation-deltas/P967.json",
+      "sha": "8fac3c30d3b31e81915977a8c2438b45b969a6e5"
+    },
+    {
+      "path": "data/translation-deltas/P968.json",
+      "sha": "0aa96076beb339ac7e326d8490e77ee97f5d9799"
+    },
+    {
+      "path": "data/translation-deltas/P969.json",
+      "sha": "39c9484230f5b600c7622b848a8e0f4f86243555"
+    },
+    {
+      "path": "data/translation-deltas/P970.json",
+      "sha": "49ea42402967f2c37ea5a814bb73519fe55dae0e"
+    },
+    {
+      "path": "data/translation-deltas/P971.json",
+      "sha": "6d6a0dc3dc85a49d0c39448f3126526a27221a20"
+    },
+    {
+      "path": "data/translation-deltas/P972.json",
+      "sha": "49b44169ec80c5637d4c554c15d006b5fde427f0"
+    },
+    {
+      "path": "data/translation-deltas/P973.json",
+      "sha": "3a91e77b3e98fa6817967c8aebccb0c9046117a5"
+    },
+    {
+      "path": "data/translation-deltas/P974.json",
+      "sha": "9354462e374deb48c6c7691db9a283ac7e870d4a"
+    },
+    {
+      "path": "data/translation-deltas/P975.json",
+      "sha": "f53418b28c28adecb48e18e2d9a277ae2ffa5999"
+    },
+    {
+      "path": "data/translation-deltas/P976.json",
+      "sha": "85fe4db482ff0b9d8462ad1b224547941081a09b"
+    },
+    {
+      "path": "data/translation-deltas/index.json",
+      "sha": "039ffcf5d17783c5f907d9b3b804dda9a05887ab"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-050-A-source-register.json",
+      "sha": "ee0d56bc4312d71377f733d92972d5877d4c1c36"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-050-B-source-register.json",
+      "sha": "e6e61579fde037f127aa84586deca0359cf08d00"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-050-C-source-register.json",
+      "sha": "7d655d98c4e2ce86cc51f9ea136b4dfb276c8284"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-051-A-source-register.json",
+      "sha": "1ea3796c9d6230210ff26c4e27ae77cb6f6b0e6a"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-051-B-source-register.json",
+      "sha": "8d84e3292819d18282a2523bd23584347113405f"
+    },
+    {
+      "path": "data/translation-reviews/SHORT-051-C-source-register.json",
+      "sha": "41e41b0c060e9a95f8483a9d73c6ba832ba2d840"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R01-register.json",
+      "sha": "23d465eb3e85922a12d2dfd87bf966329d296dcf"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R02-register.json",
+      "sha": "a7f7cf3a28697e9676741cbcb2e9c6bd87524e52"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R03-register.json",
+      "sha": "578fc3e3a54f3fc55cd5af1e5cbe6a9fce3776a0"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R04-register.json",
+      "sha": "e0261e28ab17d1db759d99852d5d4d64aaf616f2"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R05-register.json",
+      "sha": "fb41ee63276c524371c9c932726e2440e7cfabf1"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R06-register.json",
+      "sha": "5777ace010ac0fdee4717e9a0c0dbd9a040567d6"
+    },
+    {
+      "path": "data/translation-reviews/SOURCE-RECOVERY-R07-register.json",
+      "sha": "c22930cab1724e74407dfafb4369a62d2a6771d1"
+    },
+    {
+      "path": "data/translation-reviews/UGT-10001-01.json",
+      "sha": "617ef1f29f5db379a42f968555a12d6ed0a52087"
+    },
+    {
+      "path": "data/translation-reviews/UGT-10001-02.json",
+      "sha": "9d8a4fa870e1e820bf2793205eb69a5a529734ff"
+    },
+    {
+      "path": "data/translation-reviews/UGT-10001-03.json",
+      "sha": "18ec5b5713e5e17d441e1cea846c86e677bfdd37"
+    },
+    {
+      "path": "data/translation-reviews/UGT-10001-04.json",
+      "sha": "3a5c0eda606d21fcb64a3ea3842150b49609295f"
+    },
+    {
+      "path": "docs/HELLENIKA-BOOK-EDITORIAL-CONTRACT-EL.md",
+      "sha": "311fea3e245b4185fa8c3cf3f6610ec785519724"
+    },
+    {
+      "path": "docs/HELLENIKA-SOURCE-RECOVERY-EL.md",
+      "sha": "fe00a456218265d94c4b4f778b95998f5d5fb7a1"
+    },
+    {
+      "path": "docs/ULTRA-GIGA-TRANSLATION-CONTRACT.md",
+      "sha": "0ecc5e9369479b7320c4ab0f40256c9804f547a2"
+    },
+    {
+      "path": "tools/apply_translation_deltas.py",
+      "sha": "c61f3fec82d48f557e2bcd1a034a59182c9c5ab3"
+    },
+    {
+      "path": "tools/audit_source_recovery.py",
+      "sha": "f0ee37bd68977e62202c72a3330236077be61c16"
+    },
+    {
+      "path": "tools/generate_source_bibliography.py",
+      "sha": "115efbe34a8a4c81bb68867c98e178c228692f80"
+    },
+    {
+      "path": "tools/test_stage_english_candidate.py",
+      "sha": "6ab9624e7d2d20f325630f741e3b575097d91926"
+    }
+  ],
+  "conflicts": [
+    {
+      "path": "Build-Windows.ps1",
+      "base": "51a351dbbb6a0ae90baea1225ef217ed98ca394a",
+      "current": "f2c14196809ed3cf11ef17c439b9ea7174acd718",
+      "incoming": "daae49ed64401a0ce2013a81de10d1da35849e86"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/App.xaml.cs",
+      "base": "7cd7ca0afb9322c0600b1cf3bfb904fda8314a7a",
+      "current": "27e6a0cd2250a483e8bb764d6d6981bc7ec2e898",
+      "incoming": "19ac2ecedd877d46b96b9a35dd78112a868bbcf0"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+      "base": "c45f49b03e372b7e1c3c313f2b546ccee8438516",
+      "current": "6f1f0a8130e3216d68b2f5572395b6712a5fbcc8",
+      "incoming": "f8812181922ed1f97eb7733405dd8003727141e6"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/MainWindow.xaml",
+      "base": "53cc62d06dbd8bbabdfebf802f5015041c89e66c",
+      "current": "f21ead268d622588459789558a79309ac63a1eee",
+      "incoming": "9c1dbd4149d4b8e3291742194135443491f60288"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/MainWindow.xaml.cs",
+      "base": "f1a4f5a5be650db8e9803e389d6cf0f39b188393",
+      "current": "3829d7f454aec703724e8c8ceb4f02669fbe7985",
+      "incoming": "bedd4b5f3879c2f10d23cd830b96d45042971da7"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/Services/LibraryRepository.cs",
+      "base": "54b22f78fa128e8c31a945657962dff9eed3dcb6",
+      "current": "a206da6abb0ef19489cce99b409b97b037480e2e",
+      "incoming": "0cb0d5a94c2953175eafcceda96d354be7f70d0a"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs",
+      "base": "98091b803360f7b71b260c28dd144e155d74502d",
+      "current": "ad5629662b19f489782514cc0522fe6fb8af203e",
+      "incoming": "f95c466854b9e6b94a23826a43e03c4d3e699975"
+    },
+    {
+      "path": "Hellenika.Desktop.Wpf/ViewModels/MainViewModel.cs",
+      "base": "c15726fbccf48126f2993f3f7a2e69d90f0f2b41",
+      "current": "f95cdcd203b8b4c285c3ad512cd79ca04c4925e0",
+      "incoming": "3f5e66370403a198683e44e450a51bf852e83246"
+    }
+  ],
+  "note": "Main source conflicts remain open; exact editorial data and workflow/tool updates ported without rewriting literary content. Do not mark main ancestry or release closed."
+}

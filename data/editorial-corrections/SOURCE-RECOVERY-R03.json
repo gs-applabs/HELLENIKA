@@ -1,0 +1,55 @@
+{
+  "format": "HELLENIKA editorial correction overlay v1",
+  "status": "AI_REVIEWED_DRAFT",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "pass": "SOURCE-RECOVERY-R03",
+  "entries": [
+    {
+      "work_id": "daw-ah",
+      "ref": "1",
+      "label": "book 1",
+      "source_grc_sha256": "37c24e65e09fd02b88c9a8213893b6bc4c79d504e9720cdddf34c7568548a1f5",
+      "delta_pass": 940,
+      "delta_git_blob": "6bf66910985168fc1ebe57abb0e630b68e1c0cd2",
+      "original_el": "φέρνοντας έλλειψη πόρων.",
+      "revised_el": "προκαλώντας ανέχεια.",
+      "editorial_note": "Φώτιος και Λεξικόν Sabbaiticum, λήμμα ἀχηνία: στέρηση των μέσων. Orth, Fragmenta Comica 10.3, p. 125 (digital leaf 129), discusses the variant. Retain the pinned wording; alternative textual tradition is not silently substituted.",
+      "source_references": [
+        "https://ancientlibrary.net/photius-lexicon-alphadelta/4/",
+        "https://eulogikon.org/works/lexicon-sabbaiticum-lexicon-wzs-aa",
+        "https://digi.hadw-bw.de/view/frc10_3/0129"
+      ]
+    },
+    {
+      "work_id": "daw-ah",
+      "ref": "25",
+      "label": "book 20",
+      "source_grc_sha256": "980f6fddaaa3de24483ecdb84c994a86af18cc1a4cdb98854bc8ebe7d7d45da3",
+      "delta_pass": 941,
+      "delta_git_blob": "3e6fca033cc76c8d5d2749ead5fd0c76d2efbe24",
+      "original_el": "Όχι χωρίς λόγο.",
+      "revised_el": "Δεν είναι παράξενο που εγώ μετά το δείπνο […]",
+      "editorial_note": "Bagordo, Aristophanes fr. 591, C+D+E col. I 10, pp. 27, 30, 36. The idiom οὐκ ἔτος means no wonder; the critical edition supplies the continuation μετά δεῖπνον, with editorial brackets and an unfinished clause. Independent review pending.",
+      "source_references": [
+        "https://doi.org/10.11588/diglit.53731#0031",
+        "https://doi.org/10.11588/diglit.53731#0034",
+        "https://doi.org/10.11588/diglit.53731#0040"
+      ]
+    },
+    {
+      "work_id": "daw-ah",
+      "ref": "32",
+      "label": "book 24",
+      "source_grc_sha256": "0ff60a9cbcd58f44daa0f2c84b80ddd6703be3dc1d31414f69e6499cda5304af",
+      "delta_pass": 941,
+      "delta_git_blob": "3e6fca033cc76c8d5d2749ead5fd0c76d2efbe24",
+      "original_el": "Αλίμονο για τη ζέστη, κι αυτός ο άνθρωπος, αφού με έγδυσε, φεύγει σκυφτός…",
+      "revised_el": "Αλίμονο για την κάψα· ο άνθρωπος, αφού με έγδυσε, φεύγει σκυφτός […]",
+      "editorial_note": "Bagordo, fr. 591, C+D+E col. I 19–21, p. 27: the papyrus commentary connects the heat with blows. The relative pronoun and truncated syntax remain uncertain; this is a conservative reading, not a reconstruction of missing words.",
+      "source_references": [
+        "https://doi.org/10.11588/diglit.53731#0031",
+        "https://doi.org/10.11588/diglit.53731#0034"
+      ]
+    }
+  ]
+}

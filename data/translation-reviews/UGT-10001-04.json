@@ -1,0 +1,438 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-04",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 970,
+  "latest_subpackage": 976,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10188,
+  "new_el_sections": 32,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 971,
+      "work_id": "qwm-bv",
+      "sections": 6,
+      "words": 2063,
+      "qualifying_words": 2061,
+      "git_blob": "6d6a0dc3dc85a49d0c39448f3126526a27221a20"
+    },
+    {
+      "pass": 972,
+      "work_id": "qwm-aq",
+      "sections": 6,
+      "words": 1738,
+      "qualifying_words": 1736,
+      "git_blob": "49b44169ec80c5637d4c554c15d006b5fde427f0"
+    },
+    {
+      "pass": 973,
+      "work_id": "qwm-aw",
+      "sections": 5,
+      "words": 1623,
+      "qualifying_words": 1626,
+      "git_blob": "3a91e77b3e98fa6817967c8aebccb0c9046117a5"
+    },
+    {
+      "pass": 974,
+      "work_id": "qwm-bf",
+      "sections": 5,
+      "words": 1586,
+      "qualifying_words": 1586,
+      "git_blob": "9354462e374deb48c6c7691db9a283ac7e870d4a"
+    },
+    {
+      "pass": 975,
+      "work_id": "qwm-bo",
+      "sections": 5,
+      "words": 1620,
+      "qualifying_words": 1618,
+      "git_blob": "f53418b28c28adecb48e18e2d9a277ae2ffa5999"
+    },
+    {
+      "pass": 976,
+      "work_id": "qwm-bm",
+      "sections": 5,
+      "words": 1561,
+      "qualifying_words": 1561,
+      "git_blob": "85fe4db482ff0b9d8462ad1b224547941081a09b"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bv",
+      "title": "Ἀσκληπιάδαι",
+      "source_tokens_estimate": 1510,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bv-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "source_tokens_estimate": 1485,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-cb-source.json",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+    },
+    {
+      "work_id": "qwm-aq",
+      "title": "εἰς Ἐτεωνέα ἐπικήδειος",
+      "source_tokens_estimate": 1285,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aq-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-aw",
+      "title": "Εἰς τὸ φρέαρ τοῦ Ἀσκληπιοῦ",
+      "source_tokens_estimate": 1261,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aw-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bf",
+      "title": "Λαλιὰ εἰς Ἀσκληπιόν",
+      "source_tokens_estimate": 1204,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bf-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bo",
+      "title": "Ἐπιστολὴ περὶ Σμύρνης",
+      "source_tokens_estimate": 1182,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bo-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bm",
+      "title": "Εἰς τὸ Αἰγαῖον πέλαγος",
+      "source_tokens_estimate": 1159,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bm-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ae",
+      "title": "Πανηγυρικὸς ἐπὶ τῷ ὕδατι ἐν Περγάμῳ",
+      "source_tokens_estimate": 362,
+      "source_sections": 1,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ae-source.json",
+      "status": "DEFERRED_ATTESTED_LACUNA"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bv",
+      "ref": "4",
+      "label": "44",
+      "source_grc_sha256": "8d2f23637e6d17067ac18ece42d5fad192aa16890db89304c10caeed2428aa86",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κατέλυσαν and the Egyptian comparison require lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bv",
+      "ref": "5",
+      "label": "45",
+      "source_grc_sha256": "30d05562511fe5bd8aa5c47b95e9fe6b8ade7b68be0bd3509235d2f1d877aac5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κλισιάδες and προσόδων require specialist cult terminology review; ambiguity retained.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bv",
+      "ref": "6",
+      "label": "46",
+      "source_grc_sha256": "71296f9e96e2990a7f1e950dfa9f056596d46364eb8966390296e13355487700",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ἠπιόνη name allusion and comparative phrase require review. Ancient cult claims are historical, not medical advice.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "84db01d5d4b3b8f004a6c98aeb513f16ec4b990fccf961d495d5f3ffaec0a379",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "δύσηρις Θετταλή is obscure; conservative rendering pending specialist review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "4",
+      "label": "78",
+      "source_grc_sha256": "2f4067ed9df2afba6fe022e933efb52609d060cce463b8080b4bccc6141ca658",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Second loss and the tragic metaphor retained; exact historical referent and Pindar quotation pending review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "5",
+      "label": "79",
+      "source_grc_sha256": "c981029260605004f8526a30381e6715b55cfe592e484ce88a9c6352e7f6cbcb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The wording ἀπόντων ... τῶν ἐπαίνων requires syntactic review. The earth gloss is interpretive.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "557fd7286c196eb87900b85ee7b6414838c766364132a3ee6173175bd94b46df",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "2",
+      "label": "32",
+      "source_grc_sha256": "350168768f9fdbd7542ca68eb9f2568015e4811d53e91072aa1f59ec8c1e242b",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "3",
+      "label": "33",
+      "source_grc_sha256": "f566b88d75a4f0b4c7d7a0d6b98d2ad5e05ec3ffaa47b78fd797f5d6f3ef1e31",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "4",
+      "label": "34",
+      "source_grc_sha256": "5647bae3ac44ae443cc66421941ac59f15ff8990bd86c4eed027c7789e1e07bf",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "5",
+      "label": "35",
+      "source_grc_sha256": "0b525a65827788693d8551c3e8f6aae0a55e2682318990a2b4053ef79fcba7af",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "6",
+      "label": "36",
+      "source_grc_sha256": "ddfbdddb966ed5d5e7c94cea8463c199d5c52b9c88459cd0f9e89d2142b09c1d",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "2",
+      "label": "253",
+      "source_grc_sha256": "2e6550a60a7bf8e8bd0d1bf9995693817fd1c4d13304b1ca985e18ba013c7ece",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The passage's physical and mythological comparisons are not modern scientific statements; αὐτόχυτον and ἀντάνεισιν warrant lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "3",
+      "label": "254",
+      "source_grc_sha256": "5bd57ebddae6fac4c7798d390a0b468f7f59b12f804bec329d282b918910a814",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The water and its qualities are the author's historical claims, not tested medical facts.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-aw",
+      "ref": "4",
+      "label": "255",
+      "source_grc_sha256": "3f333d24bb96190c8afd5dddb28f6eae6b622790e074c8fa7da586923acd8366",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical cultic healing claims, not contemporary clinical advice; ἐξεστηκότων requires lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_φρέαρ_του_Ασκληπιού",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg018.perseus-grc2%3A252/"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "2",
+      "label": "37",
+      "source_grc_sha256": "2b18cda9da06fa5cfc18af5b101136b2a875ae946a0296154ba07d49ee52e937",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The identification Zeus–Asclepius is the author's theological reasoning; Plato allusion retained.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "3",
+      "label": "38",
+      "source_grc_sha256": "a35b709af5a1431ba249ed53d1ad1bfc300e0dde9421e28783d40a1a4eea640b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical descriptions of alleged treatments and toxic substances; not modern medical guidance. Lexical review for κατάρρους and κατακλίσεις.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
+    },
+    {
+      "work_id": "qwm-bf",
+      "ref": "4",
+      "label": "39",
+      "source_grc_sha256": "4dae8f057c8565d3d11547b9d6067687edd94fe2dfe5074dd472cffdb53d102d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical dream and rhetorical training account.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
+      ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "3",
+      "label": "514",
+      "source_grc_sha256": "cf61375a5c2c1d1ee8a01897d9430856c4ca6ca2bbf1e5ba91b9f04f7ad97c2d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The Solon anecdote and monuments are historical rhetorical references; ἔξω πυλῶν merits contextual review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "4",
+      "label": "515",
+      "source_grc_sha256": "3bf1a5f89d7a6681b68e1ca9410617ce14c58a4bdca924a554b3b088df22ec68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Nasamones exemplum and Smyrna's historical service to Rome; ἐσθῆτος δεῆσαν transmitted syntax flagged.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "5",
+      "label": "516",
+      "source_grc_sha256": "c43c3483d65b55c62f39ff678ea44a506cb659d3a0df19fdc861947195d68c71",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numerical claims reproduced as author's account, not independently verified.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "3",
+      "label": "249",
+      "source_grc_sha256": "b2e7a615b77bcc8165dec283a331e834e5dd6164a21d64059cc8e6430738b76c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Mythological and maritime imagery preserved; ἐνταῦθα γὰρ δὴ and Νηρῄδων wording warrant stylistic review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "4",
+      "label": "250",
+      "source_grc_sha256": "78bc893ca58bc59bbfac4b7047fcf0cdd29c87bed2991bcf3eba409380a7803a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The image of fishing boats and islands is a rhetorical comparison; τοῖχος means ship's side here.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "5",
+      "label": "251",
+      "source_grc_sha256": "242a107b8197053842bc0965baf2aac5c955e53309643926cb3455c878076ce9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀτρύγετον is an epic epithet with disputed nuances; literal wordplay with harvest preserved.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-ae",
+      "ref": "1",
+      "label": "[40]",
+      "source_grc_sha256": "f998c2e3ff4fb9a071fdbb78984a066bcc3d64db298a1412f4e061857f3daa55",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "The final ellipsis after χειμώνων τε ἐξαισίων is also present in Dindorf Oration 55 p.1, so it is not merely a local export truncation on current evidence. Seek additional edition/manuscript before restoration. No invented text or new translation credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg055.perseus-grc2%3A1/"
+      ]
+    }
+  ],
+  "complete_draft_works": 6,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

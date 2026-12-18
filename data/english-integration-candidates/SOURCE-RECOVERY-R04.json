@@ -1,0 +1,53 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "SOURCE-RECOVERY-R04",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "expected_new_en": 2,
+  "works": [
+    {
+      "work_id": "rrg-au",
+      "bundle": "eulogikon-rrg-au",
+      "expected_total": 3,
+      "expected_base_en": 0,
+      "entries": [
+        {
+          "ref": "1",
+          "label": "1",
+          "source_grc_sha256": "13ff9a81f5c0e7410fb7cac2f14a7e4f14d1ec6ad0756ea721d7c92c14454228",
+          "source_language": "grc",
+          "english": "On the assembly of the philosophers.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Editorial heading, not a recovered body-text passage. Title cross-checked against the Berthelot collection catalogue and GREgORI. Ancient text unchanged.",
+          "source_references": [
+            "https://www.theemeraldtablet.com/books/berthelot-alchimistes-grecs-1887/",
+            "https://www.gregoriproject.com/search/GRC"
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "tyc-bf",
+      "bundle": "eulogikon-tyc-bf",
+      "expected_total": 2,
+      "expected_base_en": 0,
+      "entries": [
+        {
+          "ref": "2",
+          "label": "2",
+          "source_grc_sha256": "e8c4bfc12e72d7ff418f8e1cfe6f65e2730cc865aa58ba19812ce2e6bbe8ff26",
+          "source_language": "grc",
+          "english": "And these are the diagrams.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Closing figure caption, not a complete treatise or recovered diagram. Exact wording is present in Eulogikon tyc-bf; Pinakes identifies Mertens III and manuscript witnesses. The long preceding record and missing figure remain separately open.",
+          "source_references": [
+            "https://eulogikon.org/works/zosimus-panopolis-tribikos-tube-tyc-bf",
+            "https://pinakes.irht.cnrs.fr/notices/oeuvre/2970/"
+          ]
+        }
+      ]
+    }
+  ]
+}
