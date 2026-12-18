@@ -1,0 +1,45 @@
+{
+  "format": "HELLENIKA English integration candidate v1",
+  "pass": "SOURCE-RECOVERY-R02",
+  "status": "AI_REVIEWED_DRAFT_NOT_RUNTIME_ACTIVATED",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "expected_new_en": 2,
+  "works": [
+    {
+      "work_id": "dam-aa",
+      "bundle": "eulogikon-dam-aa",
+      "expected_total": 21,
+      "expected_base_en": 0,
+      "entries": [
+        {
+          "ref": "8",
+          "label": "book 7",
+          "source_grc_sha256": "9a3ae8048540dc502c3cb930813c1960bd67534b56e52f9a5f30193693746097",
+          "source_language": "grc",
+          "english": "and it is strained through perforated moulds.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Φώτιος, Λέξεων συναγωγή, α 453: ἀθέλδεται· διηθεῖται. Παράλληλη μαρτυρία Συναγωγή α 37. Το τύπων αποδίδεται συντηρητικά ως καλουπιών/τύπων. Both corpus records preserve the same fragment, with initial capitalization only differing; one distinct translation, two record bindings. Independent review pending."
+        }
+      ]
+    },
+    {
+      "work_id": "dam-ab",
+      "bundle": "eulogikon-dam-ab",
+      "expected_total": 15,
+      "expected_base_en": 0,
+      "entries": [
+        {
+          "ref": "6",
+          "label": "book 1",
+          "source_grc_sha256": "388b6588bcde40e787f5505827bdeff02340284f1b3e5c47df626bd0834f78a4",
+          "source_language": "grc",
+          "english": "and it is strained through perforated moulds.",
+          "requires_philological_review": true,
+          "publication_ready": false,
+          "editorial_note": "Φώτιος, Λέξεων συναγωγή, α 453: ἀθέλδεται· διηθεῖται. Παράλληλη μαρτυρία Συναγωγή α 37. Το τύπων αποδίδεται συντηρητικά ως καλουπιών/τύπων. Both corpus records preserve the same fragment, with initial capitalization only differing; one distinct translation, two record bindings. Independent review pending."
+        }
+      ]
+    }
+  ]
+}
