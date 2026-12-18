@@ -1,0 +1,57 @@
+name: Retrospective GRC EL EN source recovery audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/translation-deltas/**'
+      - 'data/translation-drafts/**'
+      - 'data/translation-reviews/**'
+      - 'data/editorial-corrections/**'
+      - 'data/editorial-reviews/**'
+      - 'data/editorial-plans/**'
+      - 'data/english-edition-drafts/**'
+      - 'data/english-edition-reviews/**'
+      - 'data/english-integration-candidates/**'
+      - 'data/english-overlays/**'
+      - 'data/herodotus-editorial-reviews/**'
+      - 'data/herodotus-audit/**'
+      - 'data/thucydides-audit/**'
+      - 'data/source-recovery/**'
+      - 'Hellenika.Desktop.Wpf/Editorial/**'
+      - 'tools/audit_source_recovery.py'
+      - 'tools/apply_translation_deltas.py'
+      - '.github/workflows/source-recovery-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hellenika-retrospective-source-audit
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test triage rules
+        run: python3 tools/audit_source_recovery.py --self-test
+      - name: Reconstruct immutable corpus
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+      - name: Validate source restoration and scan all current and historical text
+        run: |
+          python3 tools/audit_source_recovery.py --output "$RUNNER_TEMP/source-audit"
+          echo "## Automated source triage (not independent philological certification)" >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/source-audit/summary.json" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain audit queue and per-work evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-GRC-EL-EN-source-recovery-audit
+          path: ${{ runner.temp }}/source-audit/
+          if-no-files-found: error
+          retention-days: 30

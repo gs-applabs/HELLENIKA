@@ -31,6 +31,10 @@
       <WithCulture>false</WithCulture>
     </EmbeddedResource>
     <EmbeddedResource Include="..\data\english-overlays\index.json" LogicalName="Hellenika.Translations.English.index.json" />
+    <EmbeddedResource Include="..\data\english-integration-candidates\SOURCE-RECOVERY-R01.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R01.json" />
+    <EmbeddedResource Include="..\data\source-recovery\*.json">
+      <LogicalName>Hellenika.Translations.SourceRecovery.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
     <EmbeddedResource Include="..\data\english-integration-candidates\BDQ02-cleostratus.json" LogicalName="Hellenika.Translations.English.Packages.BDQ02-cleostratus.json" />
     <EmbeddedResource Include="..\data\english-integration-candidates\CTE01-andron.json" LogicalName="Hellenika.Translations.English.Packages.CTE01-andron.json" />
     <EmbeddedResource Include="..\data\english-integration-candidates\BIL01-three-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL01-three-authors.json" />

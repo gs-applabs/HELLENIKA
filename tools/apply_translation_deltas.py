@@ -231,6 +231,42 @@ def stage(corpus, output, index, verify_only=False):
             require(coverage(editions[name]) == prior_coverage[name] and editions[name]["sections"] == originals[name]["sections"],
                     "Base editorial correction changed coverage or original")
             changes[name] = encode(editions[name])
+        # A recovered reading is a separate, source-pinned overlay, never a rewrite of the base archive.
+        recovered = set()
+        for path in sorted((ROOT / "data/source-recovery").glob("*.json")):
+            doc = load(path)
+            require(doc["format"] == "HELLENIKA source recovery overlay v1"
+                    and doc["status"] == "AI_COLLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+                    and doc["base_corpus_sha256"] == index["base_corpus_sha256"], "Invalid source recovery")
+            for entry in doc["entries"]:
+                wid, ref = entry["work_id"], entry["ref"]
+                key = (wid, ref)
+                require(key not in recovered and wid in works, "Duplicate or unknown source recovery")
+                name = "editions/" + works[wid]["bundle"] + ".json"
+                require(name in editions, "Recovery requires integrated editions")
+                ed = editions[name]
+                original = json.loads(z.read(name))
+                originals_for_ref = [s for s in original["sections"] if str(s["ref"]) == ref]
+                targets = [s for s in ed["sections"] if str(s["ref"]) == ref]
+                require(len(originals_for_ref) == len(targets) == 1, "Recovery ref mismatch")
+                original_s, target = originals_for_ref[0], targets[0]
+                text = original_s["grc"]
+                require(original_s["label"] == entry["label"] and text == entry["original_grc"]
+                        and sha(text.encode("utf-8")) == entry["source_grc_sha256"]
+                        and target["grc"] == text, "Recovery anchor mismatch")
+                require(entry["restored_grc"].strip() and entry["restored_grc"] != text
+                        and entry["requires_philological_review"] is True
+                        and entry["source_url"].startswith("https://")
+                        and ref in ed["directGreek"]["sections"] and ref in english.get(wid, {}),
+                        "Recovery requires aligned EL and EN drafts")
+                prior = coverage(ed)
+                target["grc"] = entry["restored_grc"]
+                target["source_recovery"] = {"original_grc": text, "source_grc_sha256": entry["source_grc_sha256"],
+                    "source_url": entry["source_url"], "editorial_note": entry["editorial_note"],
+                    "requires_philological_review": True}
+                require(coverage(ed) == prior, "Source recovery changed coverage")
+                changes[name] = encode(ed)
+                recovered.add(key)
         changes["catalog.json"] = encode(catalog)
         if not verify_only:
             output.parent.mkdir(parents=True, exist_ok=True)

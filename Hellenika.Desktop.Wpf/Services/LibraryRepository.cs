@@ -244,11 +244,11 @@ public sealed class LibraryRepository : IDisposable
             string reference=GetString(sec,"ref")??"";
             sections.Add(new ReadingSection {
                 Ref=reference, Label=GetString(sec,"label")??reference,
-                Ancient=GetString(sec,"grc")??"",
+                Ancient=_translationDeltas.AncientFor(work.Id,reference,GetString(sec,"grc")??""),
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
+                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??"",_translationDeltas.RecoveryNoteFor(work.Id,reference)}.Where(x=>!string.IsNullOrWhiteSpace(x))),
                 ModernDraft=greekDrafts.Contains(reference),
                 EnglishDraft=englishDrafts.Contains(reference)
             });

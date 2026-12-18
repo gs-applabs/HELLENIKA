@@ -1,7 +1,7 @@
 {
   "format": "HELLENIKA active English overlay index v1",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 1168,
+  "expected_new_en": 1177,
   "packages": [
     {
       "file": "BDQ02-cleostratus.json",
@@ -77,6 +77,11 @@
       "file": "SOPH02-sophocles.json",
       "git_blob": "ae96970e64a9c366aaa34102dd20283cd4e6f301",
       "new_en": 128
+    },
+    {
+      "file": "SOURCE-RECOVERY-R01.json",
+      "git_blob": "9b4e69ed44078102710922217ed6b3c4a0ae39a6",
+      "new_en": 9
     }
   ],
   "status": "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"

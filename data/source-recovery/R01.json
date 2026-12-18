@@ -1,0 +1,57 @@
+{
+  "format": "HELLENIKA source recovery overlay v1",
+  "status": "AI_COLLATED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "pass": "SOURCE-RECOVERY-R01",
+  "sources": [
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0031",
+      "edition": "Andreas Bagordo, Fragmenta Comica 10.9 (2016), fr. 591, CLGP 28 C+D+E col. I, pp. 27–30",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0034",
+      "edition": "Bagordo 2016, fr. 591, p. 30",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0040",
+      "edition": "Bagordo 2016, fr. 591 commentary, p. 36, fish proverb and pelican",
+      "kind": "critical_commentary"
+    },
+    {
+      "url": "https://ancientlibrary.net/aristophanes-papyrus-fragments/",
+      "edition": "Austin CGFP 1973 no. 63, 63.1·2–63.6·2 and 63.3·3–63.5·3; digital transcription with older variants and lacunae",
+      "kind": "earlier_digital_witness"
+    },
+    {
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n33134/",
+      "edition": "LSJ s.v. ἔκυσα",
+      "kind": "lexicon"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "26",
+      "restored_grc": "ὁρᾷς ἄρ’ ὡς ἐνῆν",
+      "work_id": "daw-ah",
+      "label": "book 21.1",
+      "original_grc": "ὡς ἐνῆν",
+      "source_grc_sha256": "02e3899587882be5be274ddd5a7b4e7b5724644d6336269ef58bdc1d4c1c36cb",
+      "requires_philological_review": true,
+      "editorial_note": "Αριστοφάνης απ. 591, C+D+E, στ. 12–13. Η νεότερη έκδοση αποκαθιστά το ὁρᾷς ἄρ’ και το συμφραζόμενο του επόμενου στίχου. / Aristophanes fr. 591, C+D+E col. I 12–13; restored opening with the following ref.",
+      "source_url": "https://doi.org/10.11588/diglit.53731#0031"
+    },
+    {
+      "ref": "27",
+      "restored_grc": "τι κἀν κιθ[ά]ρω[ι] κακόν.",
+      "work_id": "daw-ah",
+      "label": "book 21.2",
+      "original_grc": "τις ἂν κίς",
+      "source_grc_sha256": "b8b7cd02a902709320fabd06df86070670f84e03b78a0ee500f8003ba1241603",
+      "requires_philological_review": true,
+      "editorial_note": "Το κιθ[ά]ρω[ι] είναι αποκατάσταση κριτικής έκδοσης, όχι η παλαιά ανάγνωση κίς. Ο κίθαρος είναι πλατύψαρο αβέβαιης ακριβούς ταυτοποίησης. / The critical reading is kitharos, an unidentified flatfish, not woodworm; editorial brackets retained.",
+      "source_url": "https://doi.org/10.11588/diglit.53731#0031"
+    }
+  ]
+}

@@ -23,6 +23,11 @@ internal sealed class TranslationDeltaOverlay
         ? credits.OrderBy(c => c.Url,StringComparer.Ordinal).ToArray() : Array.Empty<SourceCredit>();
     public int EnglishCount => _english.Values.Sum(rows => rows.Count);
     public int EnglishCountFor(string work) => _english.TryGetValue(work, out var rows) ? rows.Count : 0;
+    private readonly Dictionary<(string Work,string Ref), (string Text,string Note)> _recoveredSource = new();
+    public string AncientFor(string work,string reference,string original) =>
+        _recoveredSource.TryGetValue((work,reference),out var value) ? value.Text : original;
+    public string RecoveryNoteFor(string work,string reference) =>
+        _recoveredSource.TryGetValue((work,reference),out var value) ? value.Note : "";
     public int Pass { get; private set; }
     public int Count { get; private set; }
     public int CorrectedCount { get; private set; }
@@ -158,8 +163,46 @@ internal sealed class TranslationDeltaOverlay
         result.ApplyEditorialCorrections(S(index,"base_corpus_sha256"),bindings);
         result.LoadEnglish(archive,works,S(index,"base_corpus_sha256"));
         result.LoadBaseCorrections(archive,works,S(index,"base_corpus_sha256"));
+        result.LoadSourceRecovery(archive,works,S(index,"base_corpus_sha256"));
         result.Pass = last;
         return result;
+    }
+
+    private void LoadSourceRecovery(ZipArchive archive, Dictionary<string,JsonElement> works,string baseHash)
+    {
+        const string prefix = Prefix + "SourceRecovery.";
+        foreach (var name in typeof(TranslationDeltaOverlay).Assembly.GetManifestResourceNames()
+            .Where(n => n.StartsWith(prefix,StringComparison.Ordinal)).OrderBy(n => n,StringComparer.Ordinal))
+        {
+            using var doc = JsonDocument.Parse(Resource(name.Substring(Prefix.Length)));
+            var root = doc.RootElement;
+            Require(S(root,"format") == "HELLENIKA source recovery overlay v1"
+                && S(root,"status") == "AI_COLLATED_DRAFT_INDEPENDENT_REVIEW_PENDING"
+                && S(root,"base_corpus_sha256") == baseHash,"invalid source recovery document");
+            foreach (var entry in root.GetProperty("entries").EnumerateArray())
+            {
+                string wid=S(entry,"work_id"), reference=S(entry,"ref");
+                Require(works.ContainsKey(wid),"unknown recovered source work");
+                var key=(wid,reference);
+                Require(!_recoveredSource.ContainsKey(key),"duplicate recovered source");
+                var member=archive.GetEntry("editions/"+S(works[wid],"bundle")+".json")
+                    ?? throw new InvalidDataException("Missing recovery edition");
+                using var stream=member.Open();
+                using var ed=JsonDocument.Parse(stream);
+                var original=ed.RootElement.GetProperty("sections").EnumerateArray()
+                    .Single(s=>S(s,"ref")==reference);
+                string text=S(original,"grc"), restored=S(entry,"restored_grc"), url=S(entry,"source_url");
+                Require(S(original,"label")==S(entry,"label") && text==S(entry,"original_grc")
+                    && Sha(text)==S(entry,"source_grc_sha256"),"recovery source anchor mismatch");
+                Require(!string.IsNullOrWhiteSpace(restored) && restored!=text
+                    && url.StartsWith("https://",StringComparison.Ordinal)
+                    && entry.GetProperty("requires_philological_review").GetBoolean()
+                    && _texts.TryGetValue(wid,out var el) && el.ContainsKey(reference)
+                    && _english.TryGetValue(wid,out var en) && en.ContainsKey(reference),
+                    "recovery requires aligned Greek and English drafts");
+                _recoveredSource.Add(key,(restored,S(entry,"editorial_note")+"\nΑρχική ανάγνωση / Original reading: "+text+"\n"+url));
+            }
+        }
     }
 
     private void ApplyEditorialCorrections(string corpusHash,

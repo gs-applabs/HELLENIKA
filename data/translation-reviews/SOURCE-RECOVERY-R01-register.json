@@ -1,0 +1,83 @@
+{
+  "format": "HELLENIKA retrospective source recovery register v1",
+  "baseline_commit": "401125390bd65fb9e90cece742a2a14358a99f5e",
+  "status": "PARTIAL_RECONCILIATION_CONTINUOUS_AUDIT_REQUIRED",
+  "scope": "all ancient originals, Greek and English translations, editorial reviews; do not treat historical review flags as current defects without reconciliation",
+  "sources": [
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0031",
+      "edition": "Andreas Bagordo, Fragmenta Comica 10.9 (2016), fr. 591, CLGP 28 C+D+E col. I, pp. 27–30",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0034",
+      "edition": "Bagordo 2016, fr. 591, p. 30",
+      "kind": "critical_edition"
+    },
+    {
+      "url": "https://doi.org/10.11588/diglit.53731#0040",
+      "edition": "Bagordo 2016, fr. 591 commentary, p. 36, fish proverb and pelican",
+      "kind": "critical_commentary"
+    },
+    {
+      "url": "https://ancientlibrary.net/aristophanes-papyrus-fragments/",
+      "edition": "Austin CGFP 1973 no. 63, 63.1·2–63.6·2 and 63.3·3–63.5·3; digital transcription with older variants and lacunae",
+      "kind": "earlier_digital_witness"
+    },
+    {
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n33134/",
+      "edition": "LSJ s.v. ἔκυσα",
+      "kind": "lexicon"
+    }
+  ],
+  "findings": [
+    {
+      "work_id": "daw-ah",
+      "refs": [
+        "26",
+        "27"
+      ],
+      "status": "SOURCE_RECOVERY_DRAFT",
+      "note": "Aristophanes fr. 591, CLGP 28 C+D+E I 12–13; earlier digital split misreads the fish proverb. R01 source overlay with EL/EN drafts; independent review pending."
+    },
+    {
+      "work_id": "daw-ah",
+      "refs": [
+        "29",
+        "37",
+        "40",
+        "41"
+      ],
+      "status": "SOURCE_RECOVERY_DRAFT",
+      "note": "Context and lexicon correct pelican, natural kinship, kissed and weaving. Ancient original unchanged for these refs."
+    },
+    {
+      "work_id": "daw-ah",
+      "refs": [
+        "1",
+        "23",
+        "24",
+        "25",
+        "32",
+        "36",
+        "42"
+      ],
+      "status": "VARIANT_REVIEW_REQUIRED",
+      "note": "Other divergent editions and glosses identified, require detailed collation before changing the pinned original. No new count."
+    },
+    {
+      "work_id": "dny-aa",
+      "refs": [
+        "4.47.3",
+        "4.48.1",
+        "4.48.2",
+        "4.48.3",
+        "7.29.2",
+        "7.29.3",
+        "7.29.5"
+      ],
+      "status": "RECONCILED_ALREADY_COVERED",
+      "note": "Historical P267 remaining_partial_refs now present in index; P421 3587/3587. Coverage is not a semantic/independent review."
+    }
+  ]
+}
