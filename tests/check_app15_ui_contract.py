@@ -7,6 +7,9 @@ base = next(root / name for name in ('Hellenika.Desktop.Wpf', 'PGK.Desktop.Wpf')
 h = base.name.startswith('Hellenika')
 main = (base / 'MainWindow.xaml').read_text(encoding='utf-8-sig')
 code = (base / 'MainWindow.xaml.cs').read_text(encoding='utf-8-sig')
+# Event handlers may be split into compile-time partial MainWindow files.
+handler_code = code + '\n' + '\n'.join(text for p in sorted(base.glob('MainWindow.*.cs'))
+    if p.name != 'MainWindow.xaml.cs' and 'partial class MainWindow' in (text := p.read_text(encoding='utf-8-sig')))
 icons = (base / 'Resources/App15Icons.xaml').read_text(encoding='utf-8-sig')
 motion = (base / 'Views/App15IconMotion.cs').read_text(encoding='utf-8-sig')
 theme = (base / ('Services/ThemeManager.cs' if h else 'Services/ThemePalette.cs')).read_text(encoding='utf-8-sig')
@@ -18,7 +21,7 @@ assert len(keys) == len(set(keys)), 'Duplicate icon resources'
 refs = set(re.findall(r'\{StaticResource (App15\w+)\}', main + icons))
 assert refs <= set(keys), refs - set(keys)
 for event in re.findall(r'\s(?:Click|KeyDown|Closing|SelectionChanged|TextChanged|Checked|Unchecked|MouseDoubleClick|ScrollChanged)="(\w+)"', main):
-    assert re.search(r'\b' + re.escape(event) + r'\s*\(', code), event
+    assert re.search(r'\b' + re.escape(event) + r'\s*\(', handler_code), event
 assert 'App15-preview.ico' in project and 'App15-preview.ico' in main
 ico = (base / 'Resources/App15-preview.ico').read_bytes()
 reserved, kind, count = struct.unpack_from('<HHH', ico)
