@@ -147,6 +147,15 @@
   </Target>
   <!-- Installer consumes the exact source pin emitted by a successful non-candidate publish.
        The assembly ABI stays frozen independently of the product version. -->
+  <!-- The installer validates the shared library itself, not an embedded copy.
+       Exclude only the admitted DLL from the single-file bundle. -->
+  <Target Name="KeepOpsisWpfOutsideBundle" BeforeTargets="_ComputeFilesToBundle" Condition="'$(PublishSingleFile)' == 'true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Update="@(ResolvedFileToPublish)" Condition="'%(ResolvedFileToPublish.RelativePath)' == 'Opsis.UI.Wpf.dll'">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      </ResolvedFileToPublish>
+    </ItemGroup>
+  </Target>
   <Target Name="EmitOpsisWpfInstallerPin" AfterTargets="Publish" Condition="'$(OpsisWpfCertification)' != 'true'">
     <Error Condition="!Exists('$(PublishDir)Opsis.UI.Wpf.dll')" Text="Missing WPF library in published payload." />
     <GetFileHash Files="$(PublishDir)Opsis.UI.Wpf.dll" Algorithm="SHA256">
