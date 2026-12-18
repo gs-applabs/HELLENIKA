@@ -23118,10 +23118,28 @@
       "words": 2986,
       "pass": 959,
       "git_blob": "5cfddea2c5ddc37d8972eee856570d3d164afbe6"
+    },
+    {
+      "path": "data/translation-deltas/P960.json",
+      "work_id": "qwm-ak",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "new_el": 8,
+      "words": 2622,
+      "pass": 960,
+      "git_blob": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
     }
   ],
   "effective_counts": {
-    "el": 55446,
+    "el": 55454,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23130,8 +23148,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 37,
-    "remaining_target": 463
+    "completed": 45,
+    "remaining_target": 455
   },
   "next_work": null,
   "next_ref": null,
@@ -28468,6 +28486,16 @@
       "base_refs": 0,
       "delta_refs": 9,
       "completed_at_pass": 959,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-ak": {
+      "title": "Ὑπὲρ τῆς πρὸς Ἀθηναίους εἰρήνης",
+      "language": "el",
+      "total": 8,
+      "covered": 8,
+      "base_refs": 0,
+      "delta_refs": 8,
+      "completed_at_pass": 960,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

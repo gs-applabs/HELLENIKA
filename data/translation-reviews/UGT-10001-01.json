@@ -4,19 +4,28 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 958,
-  "latest_subpackage": 959,
+  "latest_subpackage": 960,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2986,
-  "new_el_sections": 9,
-  "remaining_minimum_words": 7015,
+  "new_el_words": 5611,
+  "new_el_sections": 17,
+  "remaining_minimum_words": 4390,
   "subpackages": [
     {
       "pass": 959,
       "work_id": "qwm-ac",
       "sections": 9,
       "words": 2986,
-      "git_blob": "5cfddea2c5ddc37d8972eee856570d3d164afbe6"
+      "git_blob": "5cfddea2c5ddc37d8972eee856570d3d164afbe6",
+      "qualifying_words": 2987
+    },
+    {
+      "pass": 960,
+      "work_id": "qwm-ak",
+      "sections": 8,
+      "words": 2622,
+      "qualifying_words": 2624,
+      "git_blob": "c8aa5f213bf29bc6b5fd69c73d13ad7f7fff424a"
     }
   ],
   "planned_works": [
@@ -34,7 +43,7 @@
       "source_tokens_estimate": 2005,
       "source_sections": 8,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ak-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-aa",
@@ -70,5 +79,6 @@
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
-  "independent_philological_certification": "PENDING"
+  "independent_philological_certification": "PENDING",
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately."
 }
