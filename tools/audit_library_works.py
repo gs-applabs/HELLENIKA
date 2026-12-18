@@ -150,6 +150,10 @@ def main():
             # Keep the existing source-only exports and their schemas unchanged.
             if aid in {"emo", "buo", "izc", "kkk"}:
                 editorial_sources["series-"+wid]={"work_id":wid,"bundle":w["bundle"],"title":title,"source_sections":total,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
+            # Export all Aristides work records, including covered ones, to reconcile
+            # duplicate titles and source identity before translating larger works.
+            if aid == "qwm":
+                editorial_sources["aristides-"+wid]={"work_id":wid,"bundle":w["bundle"],"author_id":aid,"title":title,"source_sections":total,"el_covered":elc,"el_missing":total-elc,"en_covered":enc,"en_missing":total-enc,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
             if wid in hesiod_ids:
                 editorial_sources[wid]={"work_id":wid,"bundle":w["bundle"],"title":title,"source_sections":total,"base_corpus_sha256":idx["base_corpus_sha256"],"sections":[{"ref":str(x["ref"]),"label":x.get("label",""),"grc":x["grc"],"source_grc_sha256":hashlib.sha256(x["grc"].encode("utf-8")).hexdigest(),"base_greek_blocks":greek.get(str(x["ref"]),[]),"english_view":en.get(str(x["ref"]),{}),"section_english":x.get("en",""),"has_greek_delta":str(x["ref"]) in added} for x in source]}
             if wid in extra_baseline:
