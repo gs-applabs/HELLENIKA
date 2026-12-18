@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 970,
-  "latest_subpackage": 971,
+  "latest_subpackage": 972,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2061,
-  "new_el_sections": 6,
-  "remaining_minimum_words": 7940,
+  "new_el_words": 3797,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 6204,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 2063,
       "qualifying_words": 2061,
       "git_blob": "6d6a0dc3dc85a49d0c39448f3126526a27221a20"
+    },
+    {
+      "pass": 972,
+      "work_id": "qwm-aq",
+      "sections": 6,
+      "words": 1738,
+      "qualifying_words": 1736,
+      "git_blob": "49b44169ec80c5637d4c554c15d006b5fde427f0"
     }
   ],
   "planned_works": [
@@ -28,6 +36,22 @@
       "source_tokens_estimate": 1510,
       "source_sections": 6,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bv-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "source_tokens_estimate": 1485,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-cb-source.json",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+    },
+    {
+      "work_id": "qwm-aq",
+      "title": "εἰς Ἐτεωνέα ἐπικήδειος",
+      "source_tokens_estimate": 1285,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-aq-source.json",
       "status": "DRAFT_COMMITTED"
     }
   ],
@@ -69,8 +93,125 @@
         "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
         "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
       ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "84db01d5d4b3b8f004a6c98aeb513f16ec4b990fccf961d495d5f3ffaec0a379",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "δύσηρις Θετταλή is obscure; conservative rendering pending specialist review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "4",
+      "label": "78",
+      "source_grc_sha256": "2f4067ed9df2afba6fe022e933efb52609d060cce463b8080b4bccc6141ca658",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Second loss and the tragic metaphor retained; exact historical referent and Pindar quotation pending review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-aq",
+      "ref": "5",
+      "label": "79",
+      "source_grc_sha256": "c981029260605004f8526a30381e6715b55cfe592e484ce88a9c6352e7f6cbcb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The wording ἀπόντων ... τῶν ἐπαίνων requires syntactic review. The earth gloss is interpretive.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_Ετεωνέα_επικήδειος",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg011.perseus-grc2%3A75/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "557fd7286c196eb87900b85ee7b6414838c766364132a3ee6173175bd94b46df",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "2",
+      "label": "32",
+      "source_grc_sha256": "350168768f9fdbd7542ca68eb9f2568015e4811d53e91072aa1f59ec8c1e242b",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "3",
+      "label": "33",
+      "source_grc_sha256": "f566b88d75a4f0b4c7d7a0d6b98d2ad5e05ec3ffaa47b78fd797f5d6f3ef1e31",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "4",
+      "label": "34",
+      "source_grc_sha256": "5647bae3ac44ae443cc66421941ac59f15ff8990bd86c4eed027c7789e1e07bf",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "5",
+      "label": "35",
+      "source_grc_sha256": "0b525a65827788693d8551c3e8f6aae0a55e2682318990a2b4053ef79fcba7af",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "6",
+      "label": "36",
+      "source_grc_sha256": "ddfbdddb966ed5d5e7c94cea8463c199d5c52b9c88459cd0f9e89d2142b09c1d",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH",
+      "note": "Pinned export titled Isthmian to Poseidon contains Heracles oration (Dindorf 5, pp.31–36); opening independently identified. No translation or source mutation. Verify canonical mapping and existing Heracles/Poseidon entries before repair; avoid duplicate credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2%3A31/",
+        "https://el.wikisource.org/wiki/Λόγοι/Ηρακλής",
+        "https://el.wikisource.org/wiki/Λόγοι/Ισθμικός_εις_Ποσειδώνα"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
