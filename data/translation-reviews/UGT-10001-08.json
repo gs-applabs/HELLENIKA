@@ -1,0 +1,103 @@
+{
+  "format": "HELLENIKA ultra giga translation review v1",
+  "batch_id": "UGT-10001-08",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 989,
+  "latest_subpackage": 990,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 1875,
+  "new_el_sections": 5,
+  "remaining_minimum_words": 8126,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 990,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1880,
+      "qualifying_words": 1875,
+      "git_blob": "e597df411327998cbdcc9e59f6892c1ca922e600"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ah",
+      "title": "Λευκτρικὸς Β.",
+      "source_sections": 21,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ah-source.json",
+      "status": "PARTIAL_DRAFT_5_OF_21"
+    },
+    {
+      "work_id": "qwm-an",
+      "title": "Περὶ τοῦ πέμπειν βοήθειαν τοῖς ἐν Σικελίᾳ",
+      "source_sections": 13,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-an-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-by",
+      "title": "Συμμαχικὸς Α.",
+      "source_sections": 14,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-by-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-aj",
+      "title": "Συμμαχικὸς Β.",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Heracles / mislabeled Isthmian",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-ah",
+      "ref": "3",
+      "label": "429",
+      "source_grc_sha256": "d7e41f81d91aa40a93c448fb925273a196c3c6696b484b2fd7cce5bfc9d67444",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "The broken-off clause αἷς is rendered as interrupted speech, not reconstructed.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "4",
+      "label": "430",
+      "source_grc_sha256": "2f2b2ce338597c6d00da9d1bac8921df3725aaf5d4b38fd039853f59564ddc86",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed εἰ μὲν treated as variant repetition; final question explicitly retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "5",
+      "label": "431",
+      "source_grc_sha256": "a8c8eacfc900715c3304cf6c2c14d9706bacc5d07e055c6c94f07dfd4aa39459",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed ἡμέρα καὶ καιρὸς not silently interpreted as continuous prose; textual collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    }
+  ],
+  "complete_draft_works": 0,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
