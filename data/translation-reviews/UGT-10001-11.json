@@ -4,11 +4,11 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1007,
+  "latest_subpackage": 1008,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
-  "new_el_words": 14696,
-  "new_el_sections": 43,
+  "new_el_words": 19599,
+  "new_el_sections": 59,
   "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
@@ -35,6 +35,14 @@
       "words": 5399,
       "qualifying_words": 5401,
       "git_blob": "47c607a0ca316940655cf85a78d25457442ab8c9"
+    },
+    {
+      "pass": 1008,
+      "work_id": "qwm-ba",
+      "sections": 16,
+      "words": 4898,
+      "qualifying_words": 4903,
+      "git_blob": "c5c8579fb88c14ccc9631859ab4a095527c7b3c9"
     }
   ],
   "planned_works": [
@@ -57,6 +65,13 @@
       "title": "Εἰς τὸ ἐναντίον",
       "source_sections": 16,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-br-source.json",
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-ba",
+      "title": "Κατὰ τῶν ἐξορχουμένων",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-ba-source.json",
       "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
     }
   ],
@@ -323,8 +338,80 @@
       "source_references": [
         "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
       ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "2",
+      "label": "402",
+      "source_grc_sha256": "c1e3edf1f1faf639aaeca7687dce3b4f9410b50d464d9b9e2fe65a5a154d509d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf 50 p402 parallel passage matches. Pindar and Plato allusions; attribution of quotations based on syntax, independent verification pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg050.perseus-grc2%3A402/",
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/630"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "3",
+      "label": "403",
+      "source_grc_sha256": "d0c0d93c8148a5651736585dc406d86935ddcfbc7fe31745802aa289487a32ff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aesopic and theatrical comparisons; ξυστίς denotes garment, translation provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "9",
+      "label": "409",
+      "source_grc_sha256": "1381c901c842ec0963ea85a0816c7d200ee2040d7aaa95412beb92aabfe8cd68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric Hymn to Apollo quotation; preserve Aristides' wording; line-by-line collation pending.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "12",
+      "label": "412",
+      "source_grc_sha256": "37d68bb09a5f18e11609aea95a40c33b244946622e887613d7570dd2556a92bf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical derogatory comparisons preserved as authorial rhetoric, not editorial endorsement; κόρδαξ historical dance.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "13",
+      "label": "413",
+      "source_grc_sha256": "b722d2cb370f5cf6a9b996c6ad2d572439355d25f956f84e566d41683fdd5bad",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cratinus and tragedy allusion; difficult ἀντὶ τοῦ clause provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "16",
+      "label": "416",
+      "source_grc_sha256": "d94a1ce15928a46b6e56583fa0f3c0e23d66a1e2cbfe325e7dfe9d2f6f07fc80",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Demosthenic counterfeit currency analogy; difficult ending about πανήγυρεις provisional; no silent amendment.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg050.perseus-grc2%3A402/",
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/630"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
