@@ -1,0 +1,63 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-06",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 983,
+  "latest_subpackage": 984,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 3650,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 6351,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 984,
+      "work_id": "qwm-bu",
+      "sections": 12,
+      "words": 3653,
+      "qualifying_words": 3650,
+      "git_blob": "af5875831c7e53439641a9503f3cc4d0a160d310"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bu",
+      "title": "Εἰς βασιλέα",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-bu-source.json",
+      "status": "DRAFT_COMMITTED_ATTESTED_LACUNA_OPEN"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bu",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "678cf9c1d398e7dd7a38cdfb7b6eee103ea1c5d11f60bad8b82ef056eb1c565a",
+      "status": "OPEN_ATTRIBUTION_REVIEW",
+      "note": "Transmitted under Aristides; authenticity disputed. Do not assign an emperor or author as certain. C. P. Jones, JRS 62 (1972), discusses traditional attribution and proposed identification of ruler.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_βασιλέα_(σπ.)",
+        "https://doi.org/10.2307/298934"
+      ]
+    },
+    {
+      "work_id": "qwm-bu",
+      "ref": "5",
+      "label": "60",
+      "source_grc_sha256": "8c65409fca6168519615a4469ee112e3dc76735ba542d66f7786a4f76bb82cb4",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Printed asterisks preserved as lacuna; no conjectural supplement.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_βασιλέα_(σπ.)",
+        "https://doi.org/10.2307/298934"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
