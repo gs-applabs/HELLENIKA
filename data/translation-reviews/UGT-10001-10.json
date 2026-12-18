@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 999,
-  "latest_subpackage": 1000,
+  "latest_subpackage": 1001,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 1948,
-  "new_el_sections": 5,
-  "remaining_minimum_words": 8053,
+  "new_el_words": 3445,
+  "new_el_sections": 9,
+  "remaining_minimum_words": 6556,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 1950,
       "qualifying_words": 1948,
       "git_blob": "26c2b7c0932bfe73c2451daabe6daa03eb140af2"
+    },
+    {
+      "pass": 1001,
+      "work_id": "qwm-aj",
+      "sections": 4,
+      "words": 1512,
+      "qualifying_words": 1497,
+      "git_blob": "1fee5d69f23cbbccbff1d045acff8d4ee62b0805"
     }
   ],
   "planned_works": [
@@ -27,7 +35,7 @@
       "title": "Συμμαχικὸς Β.",
       "source_sections": 15,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
-      "status": "PARTIAL_DRAFT_11_OF_15"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-cb",
@@ -78,8 +86,47 @@
         "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
       ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "12",
+      "label": "501",
+      "source_grc_sha256": "5107d538d0f1e0d8dc707339ae366cce9d119741ba6ee2591f7319d0c8c52232",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing δικαίως αὑτῷ καὶ μὴ ποιεῖν phrase difficult; provisional interpretation.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "13",
+      "label": "502",
+      "source_grc_sha256": "7c7c864b8f3e8d53379f842909de8ed715a6271b6b93c98dd05b99aa0dcb1d30",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Preserve bracketed transmitted sentence explicitly; difficult Φίλιππον accusative and conditional syntax flagged; ethnic rhetoric is the speaker's.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "15",
+      "label": "504",
+      "source_grc_sha256": "1dd8032facf78a4f6f8fd6fe7e6554d7e56d84e991e9eb78a54910cfdd5d64d8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening σκέψασθε ... φύσιν appears syntactically irregular; provisional interpretation, no source changes.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
