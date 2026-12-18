@@ -1,0 +1,82 @@
+{
+  "pass": "SHORT-051-C / P945–P948",
+  "status": "DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "note": "Recorded source reference, label, SHA-256 and length checked against pinned source export, unique work/ref pairs, all 153 entries marked for independent review. Exact repeated single-word source hash across two different catalogue records retained. Literary variants, comic wordplay, food vocabulary, named persons and editorial lacunae need philological review; no independent certification claimed. Batch 23 closed; Batch 24 starts with 15 records. Source text and archived base corpus unchanged.",
+  "batch_completed": {
+    "number": 23,
+    "target": 500,
+    "completed": 500,
+    "remaining_target": 0,
+    "completed_at_pass": 948,
+    "completion_ref": "34",
+    "work_id": "jdi-aa"
+  },
+  "active_batch": {
+    "number": 24,
+    "target": 500,
+    "completed": 15,
+    "remaining_target": 485
+  },
+  "works": [
+    {
+      "id": "ggs-aa",
+      "title": "Ἀποσπάσματα περὶ Δείπνων καὶ Ἀκολασίας",
+      "pass": 945,
+      "sections": 42,
+      "words": 396,
+      "total": 42,
+      "covered": 42,
+      "source": "data/library-audit/P861/71eb160d80b0/short-ggs-aa-source.json",
+      "source_blob": "7bc612b63415b3dc8ea27ea48bd9736917cca0f9",
+      "delta_blob": "591995456098ec12422f49c7b9f0f05feb60dd48",
+      "exact_repeated_source_hashes": []
+    },
+    {
+      "id": "gli-aa",
+      "title": "Ἀποσπάσματα",
+      "pass": 946,
+      "sections": 33,
+      "words": 356,
+      "total": 33,
+      "covered": 33,
+      "source": "data/library-audit/P861/71eb160d80b0/short-gli-aa-source.json",
+      "source_blob": "6c16fbd007dbe1e0fe667c4819e888b8f690f586",
+      "delta_blob": "46dbb38e6aa69f79c22cdfa7d751e4824bf06c61",
+      "exact_repeated_source_hashes": []
+    },
+    {
+      "id": "jqk-aa",
+      "title": "Ἀποσπάσματα",
+      "pass": 947,
+      "sections": 29,
+      "words": 408,
+      "total": 29,
+      "covered": 29,
+      "source": "data/library-audit/P861/71eb160d80b0/short-jqk-aa-source.json",
+      "source_blob": "e5565461cbf184f2865a2f7be92f636bfa837b71",
+      "delta_blob": "ba4f2b0ae54f12017fda79a236e9d4341d8c6eaf",
+      "exact_repeated_source_hashes": []
+    },
+    {
+      "id": "jdi-aa",
+      "title": "Ἀποσπάσματα",
+      "pass": 948,
+      "sections": 49,
+      "words": 391,
+      "total": 49,
+      "covered": 49,
+      "source": "data/library-audit/P861/71eb160d80b0/short-jdi-aa-source.json",
+      "source_blob": "416c780a583cbfa842a46496d286bf9a99ee45a6",
+      "delta_blob": "ad079257775620a2ae75234b6e7f4245c987e85b",
+      "exact_repeated_source_hashes": [
+        {
+          "ref": "30",
+          "previous": {
+            "id": "ggs-aa",
+            "ref": "36"
+          }
+        }
+      ]
+    }
+  ]
+}
