@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 970,
-  "latest_subpackage": 974,
+  "latest_subpackage": 976,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7009,
-  "new_el_sections": 22,
-  "remaining_minimum_words": 2992,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10188,
+  "new_el_sections": 32,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -43,6 +43,22 @@
       "words": 1586,
       "qualifying_words": 1586,
       "git_blob": "9354462e374deb48c6c7691db9a283ac7e870d4a"
+    },
+    {
+      "pass": 975,
+      "work_id": "qwm-bo",
+      "sections": 5,
+      "words": 1620,
+      "qualifying_words": 1618,
+      "git_blob": "f53418b28c28adecb48e18e2d9a277ae2ffa5999"
+    },
+    {
+      "pass": 976,
+      "work_id": "qwm-bm",
+      "sections": 5,
+      "words": 1561,
+      "qualifying_words": 1561,
+      "git_blob": "85fe4db482ff0b9d8462ad1b224547941081a09b"
     }
   ],
   "planned_works": [
@@ -85,6 +101,30 @@
       "source_sections": 5,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bf-source.json",
       "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bo",
+      "title": "Ἐπιστολὴ περὶ Σμύρνης",
+      "source_tokens_estimate": 1182,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bo-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bm",
+      "title": "Εἰς τὸ Αἰγαῖον πέλαγος",
+      "source_tokens_estimate": 1159,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bm-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ae",
+      "title": "Πανηγυρικὸς ἐπὶ τῷ ὕδατι ἐν Περγάμῳ",
+      "source_tokens_estimate": 362,
+      "source_sections": 1,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ae-source.json",
+      "status": "DEFERRED_ATTESTED_LACUNA"
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
@@ -311,8 +351,88 @@
       "source_references": [
         "https://el.wikisource.org/wiki/Λόγοι/Λαλιά_εις_Ασκληπιόν"
       ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "3",
+      "label": "514",
+      "source_grc_sha256": "cf61375a5c2c1d1ee8a01897d9430856c4ca6ca2bbf1e5ba91b9f04f7ad97c2d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The Solon anecdote and monuments are historical rhetorical references; ἔξω πυλῶν merits contextual review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "4",
+      "label": "515",
+      "source_grc_sha256": "3bf1a5f89d7a6681b68e1ca9410617ce14c58a4bdca924a554b3b088df22ec68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Nasamones exemplum and Smyrna's historical service to Rome; ἐσθῆτος δεῆσαν transmitted syntax flagged.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bo",
+      "ref": "5",
+      "label": "516",
+      "source_grc_sha256": "c43c3483d65b55c62f39ff678ea44a506cb659d3a0df19fdc861947195d68c71",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numerical claims reproduced as author's account, not independently verified.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg041.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "3",
+      "label": "249",
+      "source_grc_sha256": "b2e7a615b77bcc8165dec283a331e834e5dd6164a21d64059cc8e6430738b76c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Mythological and maritime imagery preserved; ἐνταῦθα γὰρ δὴ and Νηρῄδων wording warrant stylistic review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "4",
+      "label": "250",
+      "source_grc_sha256": "78bc893ca58bc59bbfac4b7047fcf0cdd29c87bed2991bcf3eba409380a7803a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The image of fishing boats and islands is a rhetorical comparison; τοῖχος means ship's side here.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-bm",
+      "ref": "5",
+      "label": "251",
+      "source_grc_sha256": "242a107b8197053842bc0965baf2aac5c955e53309643926cb3455c878076ce9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀτρύγετον is an epic epithet with disputed nuances; literal wordplay with harvest preserved.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Εις_το_Αιγαίον_πέλαγος",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/597"
+      ]
+    },
+    {
+      "work_id": "qwm-ae",
+      "ref": "1",
+      "label": "[40]",
+      "source_grc_sha256": "f998c2e3ff4fb9a071fdbb78984a066bcc3d64db298a1412f4e061857f3daa55",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "The final ellipsis after χειμώνων τε ἐξαισίων is also present in Dindorf Oration 55 p.1, so it is not merely a local export truncation on current evidence. Seek additional edition/manuscript before restoration. No invented text or new translation credit.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg055.perseus-grc2%3A1/"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
