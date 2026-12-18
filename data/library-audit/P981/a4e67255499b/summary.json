@@ -1,0 +1,171 @@
+{
+  "pass": 981,
+  "status": "VERIFIED_DATA_INVENTORY_NOT_VISUAL_CERTIFICATION",
+  "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
+  "index_sha256": "6e2391531cd4e22ca77a943f960f18bf38229fac8027967864d792ef7bafa626",
+  "library": {
+    "works": 4067,
+    "original_records": 735090,
+    "source_sections": 735090,
+    "el": {
+      "covered": 55591,
+      "missing": 679499,
+      "draft_marked": 15372,
+      "phases": {
+        "NOT_STARTED": 2063,
+        "COMPLETE_COVERAGE": 1921,
+        "PARTIAL": 83
+      },
+      "percent": 7.5625
+    },
+    "en": {
+      "covered": 52528,
+      "missing": 682562,
+      "draft_marked": 3505,
+      "phases": {
+        "NOT_STARTED": 2712,
+        "COMPLETE_COVERAGE": 1329,
+        "PARTIAL": 26
+      },
+      "percent": 7.1458
+    },
+    "bilingual_complete": 1323,
+    "front_assets_present": 4067,
+    "portraits": {
+      "SERIES_SEAL": 3371,
+      "AUTHOR_PORTRAIT": 696
+    },
+    "illustrations": {
+      "GENRE": 3832,
+      "THEMATIC": 198,
+      "SPECIFIC": 36,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 1781,
+    "missing_two_paragraphs": 2286,
+    "individually_render_certified": 0
+  },
+  "aristotle": {
+    "works": 56,
+    "original_records": 5754,
+    "source_sections": 5754,
+    "el": {
+      "covered": 5754,
+      "missing": 0,
+      "draft_marked": 2203,
+      "phases": {
+        "COMPLETE_COVERAGE": 56
+      },
+      "percent": 100.0
+    },
+    "en": {
+      "covered": 3291,
+      "missing": 2463,
+      "draft_marked": 2185,
+      "phases": {
+        "PARTIAL": 11,
+        "COMPLETE_COVERAGE": 45
+      },
+      "percent": 57.195
+    },
+    "bilingual_complete": 45,
+    "front_assets_present": 56,
+    "portraits": {
+      "AUTHOR_PORTRAIT": 56
+    },
+    "illustrations": {
+      "GENRE": 37,
+      "THEMATIC": 18,
+      "SPECIFIC": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 56,
+    "missing_two_paragraphs": 0,
+    "individually_render_certified": 0
+  },
+  "distinct_asset_files": 94,
+  "scope": "Actual source/translation text, runtime catalogue counts and resolved asset entries; no image decode, synopsis editorial review or per-book rendered file validation.",
+  "short_untranslated": {
+    "eligible_works": 2063,
+    "exported_works": 100
+  },
+  "short_drafts": {
+    "first_group_total": 100,
+    "first_group_processed": 100,
+    "draft_records": 338,
+    "draft_sections": 2745,
+    "reviewed_integration_candidates": 0,
+    "next_group_exported": 100
+  },
+  "short_extra_rank": {
+    "baseline_pass": 569,
+    "records": 483,
+    "source_sections": 2474,
+    "nonzero_greek_token_records": 483,
+    "exported_sources": 292
+  },
+  "short_historical_residual_gaps": {
+    "works": 73,
+    "records": 218,
+    "triage_counts": {
+      "GREEK_BEARING_REQUIRES_MANUAL_REVIEW": 128,
+      "NON_GREEK_TEXT_REVIEW": 14,
+      "NO_LETTERS_AFTER_MARKER_REMOVAL": 76
+    }
+  },
+  "editorial_queue": {
+    "remaining": 2286,
+    "shard_size": 50,
+    "shards": 46
+  },
+  "translated_works": {
+    "works": 2010,
+    "original_records": 60822,
+    "source_sections": 60822,
+    "el": {
+      "covered": 55591,
+      "missing": 5231,
+      "draft_marked": 15372,
+      "phases": {
+        "COMPLETE_COVERAGE": 1921,
+        "PARTIAL": 83,
+        "NOT_STARTED": 6
+      },
+      "percent": 91.3995
+    },
+    "en": {
+      "covered": 52528,
+      "missing": 8294,
+      "draft_marked": 3505,
+      "phases": {
+        "COMPLETE_COVERAGE": 1329,
+        "NOT_STARTED": 655,
+        "PARTIAL": 26
+      },
+      "percent": 86.3635
+    },
+    "bilingual_complete": 1323,
+    "front_assets_present": 2010,
+    "portraits": {
+      "SERIES_SEAL": 1680,
+      "AUTHOR_PORTRAIT": 330
+    },
+    "illustrations": {
+      "GENRE": 1871,
+      "SPECIFIC": 33,
+      "THEMATIC": 105,
+      "SERIES_FALLBACK": 1
+    },
+    "missing_seal_assets": 0,
+    "missing_portrait_assets": 0,
+    "missing_scene_assets": 0,
+    "two_paragraphs": 965,
+    "missing_two_paragraphs": 1045,
+    "individually_render_certified": 0
+  }
+}

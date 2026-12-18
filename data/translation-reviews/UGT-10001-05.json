@@ -1,0 +1,282 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-05",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 976,
+  "latest_subpackage": 983,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 13085,
+  "new_el_sections": 42,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 977,
+      "work_id": "qwm-bk",
+      "sections": 5,
+      "words": 1394,
+      "qualifying_words": 1388,
+      "git_blob": "ef115eec556854f4ca97a5c61b84ecead690ea2b"
+    },
+    {
+      "pass": 978,
+      "work_id": "qwm-bz",
+      "sections": 4,
+      "words": 978,
+      "qualifying_words": 975,
+      "git_blob": "ea0a3daaf4d95bc8bf00ed525d21ba1a6ceb3992"
+    },
+    {
+      "pass": 979,
+      "work_id": "qwm-bp",
+      "sections": 4,
+      "words": 978,
+      "qualifying_words": 978,
+      "git_blob": "3a40c07aa525f33619199483d827464d12ed6c9f"
+    },
+    {
+      "pass": 980,
+      "work_id": "qwm-bw",
+      "sections": 5,
+      "words": 1303,
+      "qualifying_words": 1303,
+      "git_blob": "a27807ee0909b3e39950a183c6a88ba9de85f1c9"
+    },
+    {
+      "pass": 981,
+      "work_id": "qwm-ae",
+      "sections": 1,
+      "words": 472,
+      "qualifying_words": 467,
+      "git_blob": "bc2eba6a1d194567906556eb3fc1b58a88c8ab3f"
+    },
+    {
+      "pass": 982,
+      "work_id": "qwm-ay",
+      "sections": 12,
+      "words": 4227,
+      "qualifying_words": 4224,
+      "git_blob": "fde75ced131bf1f685702483f250428e69bd2bcf"
+    },
+    {
+      "pass": 983,
+      "work_id": "qwm-ar",
+      "sections": 11,
+      "words": 3749,
+      "qualifying_words": 3750,
+      "git_blob": "dcdf71101d8424ba4d1104db83238491ba4a6582"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bk",
+      "title": "Προσφωνητικός Σμυρναϊκός",
+      "source_tokens_estimate": 1105,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bk-source.json",
+      "status": "DRAFT_COMMITTED_ATTESTED_LACUNA_OPEN"
+    },
+    {
+      "work_id": "qwm-bz",
+      "title": "Διόνυσος",
+      "source_tokens_estimate": 752,
+      "source_sections": 4,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bz-source.json",
+      "status": "DRAFT_COMMITTED_ATTESTED_LACUNA_OPEN"
+    },
+    {
+      "work_id": "qwm-bp",
+      "title": "Μονῳδία ἐπὶ Σμύρνῃ",
+      "source_tokens_estimate": 725,
+      "source_sections": 4,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bp-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-bw",
+      "title": "Ἐλευσίνιος",
+      "source_tokens_estimate": 1015,
+      "source_sections": 5,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bw-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ae",
+      "title": "Πανηγυρικὸς ἐπὶ τῷ ὕδατι ἐν Περγάμῳ",
+      "source_tokens_estimate": 362,
+      "source_sections": 1,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ae-source.json",
+      "status": "DRAFT_COMMITTED_SURVIVING_FRAGMENT_ONLY"
+    },
+    {
+      "work_id": "qwm-ay",
+      "title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ay-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ar",
+      "title": "Ἐπὶ Ἀλεξάνδρῳ ἐπιτάφιος",
+      "source_sections": 11,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ar-source.json",
+      "status": "DRAFT_COMMITTED"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bk",
+      "ref": "2",
+      "label": "270",
+      "source_grc_sha256": "b1b02071d548ebad9cff8b45859f5f2547b70d1e5f9db7fcafe6ac95867f53b1",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Lacuna preserved in translation. Dindorf text contains asterisks; no conjectural words supplied.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg022.perseus-grc2%3A270/",
+        "https://el.wikisource.org/wiki/Λόγοι/Προσφωνητικός_Σμυρναϊκός",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-bk",
+      "ref": "3",
+      "label": "271",
+      "source_grc_sha256": "096ca1c0e5e98b5109a1408dbf6a75e864ac3a188339657206d8939ab6d91776",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Lacuna preserved in translation. Dindorf text contains asterisks; no conjectural words supplied.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg022.perseus-grc2%3A270/",
+        "https://el.wikisource.org/wiki/Λόγοι/Προσφωνητικός_Σμυρναϊκός",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-bz",
+      "ref": "2",
+      "label": "29",
+      "source_grc_sha256": "eff31a2056a9e53e3f00e6c15d3d1a8cf200cdd44a7185c909f0eb38241fba78",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Lacuna preserved in translation. Dindorf text contains asterisks; no conjectural words supplied.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg004.perseus-grc2%3A29/",
+        "https://el.wikisource.org/wiki/Λόγοι/Διόνυσος"
+      ]
+    },
+    {
+      "work_id": "qwm-ae",
+      "ref": "1",
+      "label": "[40]",
+      "source_grc_sha256": "f998c2e3ff4fb9a071fdbb78984a066bcc3d64db298a1412f4e061857f3daa55",
+      "status": "OPEN_ATTESTED_PRINTED_LACUNA",
+      "note": "Surviving text translated. Final ellipsis attested in Dindorf; independent manuscript review remains open. No conjectural completion.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg055.perseus-grc2/",
+        "https://fgh.perseids.org/read/greekLit/tlg0284/tlg055/perseus-grc2/1"
+      ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "5",
+      "label": "21",
+      "source_grc_sha256": "1ed603b49738c2b99dcf48be8bdd9976c6f85e0db5c788d3c4ef326bb32bccd1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Toponyms and mythological allusions require collation, particularly the Leucatas/drepane passage.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "8",
+      "label": "24",
+      "source_grc_sha256": "e37531928840bca8329a652f2beae0edd1650c1877037d67f72c652cdd139be0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient festival chronology and διὰ δυοῖν δὶς εἰς ἓν require specialist review; no modern historical assertion.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "11",
+      "label": "27",
+      "source_grc_sha256": "04f372e2a920d6e422c963ca28ef499d86ed4fd0f81f32cd8753eb834bc283a9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Abrupt transition after dash; the author’s Odyssseus/Leucothea argument and its paradox require philological review.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "3",
+      "label": "82",
+      "source_grc_sha256": "1b52459a76180b43d2756327e09ac62975b808d0cc5a2c01b82a64d08c0f0289",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initiation metaphor and distinction of philological technique from rhetorical skill.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "7",
+      "label": "86",
+      "source_grc_sha256": "5090b68de8b25ea4169940a9e3d94ee9fb37e3f8d7144ea78250c5f4bfd6d316",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric scholarship, Aesop and Plato allusions; careful review of ὁμοφύλων and the earlier/ later comparison.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "8",
+      "label": "87",
+      "source_grc_sha256": "901309a78c8da26d695ce49241c066cb1b9149cf51e4da17c088a99641c5cfe3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Contrast with Aristotle and Plato is the author's evaluation, not independent historical judgment. The Corinth reference is elliptical.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    },
+    {
+      "work_id": "qwm-ar",
+      "ref": "10",
+      "label": "89",
+      "source_grc_sha256": "a49870976d91ce76a0f2b1d7dfe1b2622092c3b81eef242e0210da9ef3648b13",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Guardianship of family, ancient civic responsibilities and autobiographical remarks.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg012.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://el.wikisource.org/wiki/Λόγοι/Επί_Αλεξάνδρω_επιτάφιος"
+      ]
+    }
+  ],
+  "complete_draft_works": 7,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
