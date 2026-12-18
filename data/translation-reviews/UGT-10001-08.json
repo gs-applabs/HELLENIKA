@@ -1,15 +1,15 @@
 {
-  "format": "HELLENIKA ultra giga translation review v1",
+  "format": "HELLENIKA Ultra Giga translation batch v1",
   "batch_id": "UGT-10001-08",
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 989,
-  "latest_subpackage": 990,
+  "latest_subpackage": 991,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 1875,
-  "new_el_sections": 5,
-  "remaining_minimum_words": 8126,
+  "new_el_words": 3847,
+  "new_el_sections": 10,
+  "remaining_minimum_words": 6154,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 1880,
       "qualifying_words": 1875,
       "git_blob": "e597df411327998cbdcc9e59f6892c1ca922e600"
+    },
+    {
+      "pass": 991,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1973,
+      "qualifying_words": 1972,
+      "git_blob": "6c4375da19cbec8dff0f7782630295e08f370145"
     }
   ],
   "planned_works": [
@@ -27,7 +35,7 @@
       "title": "Λευκτρικὸς Β.",
       "source_sections": 21,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ah-source.json",
-      "status": "PARTIAL_DRAFT_5_OF_21"
+      "status": "PARTIAL_DRAFT_10_OF_21"
     },
     {
       "work_id": "qwm-an",
@@ -92,6 +100,18 @@
       "source_grc_sha256": "a8c8eacfc900715c3304cf6c2c14d9706bacc5d07e055c6c94f07dfd4aa39459",
       "status": "OPEN_SOURCE_VARIANT_REVIEW",
       "note": "Bracketed ἡμέρα καὶ καιρὸς not silently interpreted as continuous prose; textual collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "6",
+      "label": "432",
+      "source_grc_sha256": "54e356defde56935eef687b43bc4c0de71b92338ed4f8f75639181be6c68372d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinguish lawful redress from vindictiveness; last participial clause needs independent interpretation review.",
       "source_references": [
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
