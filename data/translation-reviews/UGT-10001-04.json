@@ -1,0 +1,76 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-04",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 970,
+  "latest_subpackage": 971,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2061,
+  "new_el_sections": 6,
+  "remaining_minimum_words": 7940,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 971,
+      "work_id": "qwm-bv",
+      "sections": 6,
+      "words": 2063,
+      "qualifying_words": 2061,
+      "git_blob": "6d6a0dc3dc85a49d0c39448f3126526a27221a20"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bv",
+      "title": "Ἀσκληπιάδαι",
+      "source_tokens_estimate": 1510,
+      "source_sections": 6,
+      "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bv-source.json",
+      "status": "DRAFT_COMMITTED"
+    }
+  ],
+  "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bv",
+      "ref": "4",
+      "label": "44",
+      "source_grc_sha256": "8d2f23637e6d17067ac18ece42d5fad192aa16890db89304c10caeed2428aa86",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κατέλυσαν and the Egyptian comparison require lexical review.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bv",
+      "ref": "5",
+      "label": "45",
+      "source_grc_sha256": "30d05562511fe5bd8aa5c47b95e9fe6b8ade7b68be0bd3509235d2f1d877aac5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κλισιάδες and προσόδων require specialist cult terminology review; ambiguity retained.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bv",
+      "ref": "6",
+      "label": "46",
+      "source_grc_sha256": "71296f9e96e2990a7f1e950dfa9f056596d46364eb8966390296e13355487700",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ἠπιόνη name allusion and comparative phrase require review. Ancient cult claims are historical, not medical advice.",
+      "source_references": [
+        "https://el.wikisource.org/wiki/Λόγοι/Ασκληπιάδαι",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg007.opp-grc1"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
