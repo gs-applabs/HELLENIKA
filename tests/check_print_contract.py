@@ -37,7 +37,9 @@ pdf=(root/'Services/DirectPdfExport.cs').read_text(encoding='utf-8')
 word=(root/'Services/DocxBookArtwork.cs').read_text(encoding='utf-8')
 assert 'TocTarget' in printcode and 'LeafInfo' in printcode
 assert '/Subtype /Link' in pdf and '/Dest [' in pdf and '/ToUnicode' in pdf
-assert 'A5BookPrintService.Build(work,detail,mode)' in export
+# PDF and editable DOCX must both use the same measured plan and the selected typography.
+assert 'DirectPdfExport.Save(A5BookPrintService.Build(work,detail,mode,typography:type)' in export
+assert 'var plan=A5BookPrintService.Build(work,detail,mode,typography:type);' in export
 assert 'word/media/cover.png' in export and 'word/media/backcover.png' in export
 assert 'pageBreakBefore' in word and '5328000' in word and '7560000' in word
 assert 'ExportPdf_OnClick(exportMode)' in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
