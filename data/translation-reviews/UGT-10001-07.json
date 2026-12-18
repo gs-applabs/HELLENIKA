@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 986,
-  "latest_subpackage": 987,
+  "latest_subpackage": 988,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4549,
-  "new_el_sections": 13,
-  "remaining_minimum_words": 5452,
+  "new_el_words": 7585,
+  "new_el_sections": 21,
+  "remaining_minimum_words": 2416,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 4549,
       "qualifying_words": 4549,
       "git_blob": "c1e66a2fe24a131094fef4f8f9ee7f4521753061"
+    },
+    {
+      "pass": 988,
+      "work_id": "qwm-ab",
+      "sections": 8,
+      "words": 3033,
+      "qualifying_words": 3036,
+      "git_blob": "53e578116b83166626b0ed8f264fc6f90ee8daab"
     }
   ],
   "planned_works": [
@@ -28,6 +36,13 @@
       "source_sections": 13,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-bc-source.json",
       "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ab",
+      "title": "Λευκτρικὸς Α.",
+      "source_sections": 20,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ab-source.json",
+      "status": "PARTIAL_DRAFT_8_OF_20"
     }
   ],
   "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
@@ -91,6 +106,50 @@
       "source_references": [
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "2",
+      "label": "408",
+      "source_grc_sha256": "8b30c36ef0a32c12368b8700835c62bee0f589f247d0092a2db0a814daf6911b",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Θηραῖοι in source instead of expected Θηβαῖοι; retain and explicitly mark pending collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "4",
+      "label": "410",
+      "source_grc_sha256": "32779c73d8cfb0ed528b76ae033f954091e69d28beb461d3409c4582ac3f5fba",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Difficult printed ἀφιγαένης: probable corruption, no canonical alteration.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "5",
+      "label": "411",
+      "source_grc_sha256": "0c3030dde1f28a6fe6f44a9b3995bce80f2788328290ee01a82270bf88a2f13e",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Reciprocal justice and limit of retaliation; anomalous τό τις ἢ τὸ ποιήσας requires collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "6",
+      "label": "412",
+      "source_grc_sha256": "1d58a981389d564dc4459d9e23b6757cee2774fea3e3e74dc49e9c9a45fdd340",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "King's Peace and Athenian rhetoric; final clause τὸ γοῦν ἀξίωμα requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
       ]
     }
   ],
