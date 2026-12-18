@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 994,
-  "latest_subpackage": 996,
+  "latest_subpackage": 997,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4567,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 5434,
+  "new_el_words": 6638,
+  "new_el_sections": 17,
+  "remaining_minimum_words": 3363,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 1884,
       "qualifying_words": 1884,
       "git_blob": "cf8f551d5cafa4b11f22b1ae512b3d80cd01c8d3"
+    },
+    {
+      "pass": 997,
+      "work_id": "qwm-by",
+      "sections": 5,
+      "words": 2074,
+      "qualifying_words": 2071,
+      "git_blob": "4e46cc3815eee27f422df70eba9e28e9bf79a671"
     }
   ],
   "planned_works": [
@@ -42,7 +50,7 @@
       "title": "Συμμαχικὸς Α.",
       "source_sections": 14,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-by-source.json",
-      "status": "PARTIAL_DRAFT_5_OF_14"
+      "status": "PARTIAL_DRAFT_10_OF_14"
     },
     {
       "work_id": "qwm-aj",
@@ -131,6 +139,45 @@
       "source_grc_sha256": "e70467cae2f29dd0803bc6961a727c698ea3b5cf8c06ee7dbb9432dc754e8d36",
       "status": "OPEN_INTERPRETATION_REVIEW",
       "note": "Difficult οὔτε ... θαυμάζειν construction; Amphipolis and Pydna claims are rhetorical, not verified historical facts.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "6",
+      "label": "482",
+      "source_grc_sha256": "547819fb96ddc7faef663a28be8373b9768822a352b52c186ec6da9129681fcf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult conditional syntax ἂν δὲ ... εἶναι τὸ εὕρημα; interpretation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "8",
+      "label": "484",
+      "source_grc_sha256": "30eeea0507f8ccdc4c5c83a8b95ef06d434342ab5e16dcdf78bb6fd089323017",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed duplicate variant καὶ ὑμῖν ἀμφοτέρως ... represented once; canonical wording retained; collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/"
+      ]
+    },
+    {
+      "work_id": "qwm-by",
+      "ref": "10",
+      "label": "486",
+      "source_grc_sha256": "8b262a1bbf05f2381442310e9ebf377a9f68177999903ab5b01365b03055b887",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Printed νύκια and difficult ἄνω καταρρακτῶν require collation; Homeric catalogue metaphor preserved.",
       "source_references": [
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg038.perseus-grc2/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
