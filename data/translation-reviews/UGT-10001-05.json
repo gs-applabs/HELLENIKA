@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 976,
-  "latest_subpackage": 981,
+  "latest_subpackage": 982,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5111,
-  "new_el_sections": 19,
-  "remaining_minimum_words": 4890,
+  "new_el_words": 9335,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 666,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -51,6 +51,14 @@
       "words": 472,
       "qualifying_words": 467,
       "git_blob": "bc2eba6a1d194567906556eb3fc1b58a88c8ab3f"
+    },
+    {
+      "pass": 982,
+      "work_id": "qwm-ay",
+      "sections": 12,
+      "words": 4227,
+      "qualifying_words": 4224,
+      "git_blob": "fde75ced131bf1f685702483f250428e69bd2bcf"
     }
   ],
   "planned_works": [
@@ -93,6 +101,13 @@
       "source_sections": 1,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-ae-source.json",
       "status": "DRAFT_COMMITTED_SURVIVING_FRAGMENT_ONLY"
+    },
+    {
+      "work_id": "qwm-ay",
+      "title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ay-source.json",
+      "status": "DRAFT_COMMITTED"
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation.",
@@ -147,8 +162,50 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg055.perseus-grc2/",
         "https://fgh.perseids.org/read/greekLit/tlg0284/tlg055/perseus-grc2/1"
       ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "5",
+      "label": "21",
+      "source_grc_sha256": "1ed603b49738c2b99dcf48be8bdd9976c6f85e0db5c788d3c4ef326bb32bccd1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Toponyms and mythological allusions require collation, particularly the Leucatas/drepane passage.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "8",
+      "label": "24",
+      "source_grc_sha256": "e37531928840bca8329a652f2beae0edd1650c1877037d67f72c652cdd139be0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient festival chronology and διὰ δυοῖν δὶς εἰς ἓν require specialist review; no modern historical assertion.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
+    },
+    {
+      "work_id": "qwm-ay",
+      "ref": "11",
+      "label": "27",
+      "source_grc_sha256": "04f372e2a920d6e422c963ca28ef499d86ed4fd0f81f32cd8753eb834bc283a9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Abrupt transition after dash; the author’s Odyssseus/Leucothea argument and its paradox require philological review.",
+      "source_references": [
+        "https://cts.perseids.org/read/greekLit/tlg0284/tlg003/perseus-grc2/17-28",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg003.opp-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/350/",
+        "https://topostext.org/work/568"
+      ]
     }
   ],
-  "complete_draft_works": 5,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
