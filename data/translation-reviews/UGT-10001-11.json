@@ -4,11 +4,11 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1009,
+  "latest_subpackage": 1010,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
-  "new_el_words": 24535,
-  "new_el_sections": 74,
+  "new_el_words": 24843,
+  "new_el_sections": 76,
   "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
@@ -51,6 +51,14 @@
       "words": 4936,
       "qualifying_words": 4936,
       "git_blob": "57110d9ab155097bda18580ba8a6bf731295417c"
+    },
+    {
+      "pass": 1010,
+      "work_id": "mmg-bf",
+      "sections": 2,
+      "words": 366,
+      "qualifying_words": 308,
+      "git_blob": "d5a07f3b43e79ee87628a2680a36ba4c4a37071a"
     }
   ],
   "planned_works": [
@@ -88,6 +96,13 @@
       "source_sections": 15,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bg-source.json",
       "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bf",
+      "title": "Ῥωμαϊκὴ Χρονική",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bf-source.json",
+      "status": "COMPLETE_DRAFT_2_OF_2_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -499,8 +514,32 @@
       "status": "OPEN_INTERPRETATION_REVIEW",
       "note": "Temple of Plato appears within dream, not historical claim.",
       "source_references": []
+    },
+    {
+      "work_id": "mmg-bf",
+      "ref": "1",
+      "label": "2b,252,F 1",
+      "source_grc_sha256": "e6cb1eb3ed72a18b013d366a61d1a30abb142027fe6cbf46155452fce189a71f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numerals translated as transmitted; (82) is editorial date marker, not ancient count; preserve historical discrepancies and restorations.",
+      "source_references": [
+        "https://www.attalus.org/translate/chronicles.html",
+        "https://eulogikon.org/works/anon-hist-frag-roman-chronicle-mmg-bf"
+      ]
+    },
+    {
+      "work_id": "mmg-bf",
+      "ref": "2",
+      "label": "2b,252,F 2",
+      "source_grc_sha256": "5ee8fc32e83090e5953eed1765ab450b019a82d03e8a92fd741448415386bed0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "All missing chronological numbers marked; υϙ * = 490 plus unresolved unit; no inferred chronology.",
+      "source_references": [
+        "https://www.attalus.org/translate/chronicles.html",
+        "https://eulogikon.org/works/anon-hist-frag-roman-chronicle-mmg-bf"
+      ]
     }
   ],
-  "complete_draft_works": 5,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
