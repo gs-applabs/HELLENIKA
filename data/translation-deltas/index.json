@@ -23232,10 +23232,29 @@
       "words": 3048,
       "pass": 965,
       "git_blob": "8586c4b3e59b0867298dc982df89ba1778abf68d"
+    },
+    {
+      "path": "data/translation-deltas/P966.json",
+      "work_id": "qwm-al",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "new_el": 9,
+      "words": 2945,
+      "pass": 966,
+      "git_blob": "35ee0ea100aadad12c45df1c10edf8a0ac546d40"
     }
   ],
   "effective_counts": {
-    "el": 55500,
+    "el": 55509,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -23244,8 +23263,8 @@
   "active_batch": {
     "number": 24,
     "target": 500,
-    "completed": 91,
-    "remaining_target": 409
+    "completed": 100,
+    "remaining_target": 400
   },
   "next_work": null,
   "next_ref": null,
@@ -28642,6 +28661,16 @@
       "base_refs": 0,
       "delta_refs": 9,
       "completed_at_pass": 965,
+      "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
+    },
+    "qwm-al": {
+      "title": "Συμβουλευτικὸς περὶ τοῦ μὴ δεῖν κωμῳδεῖν",
+      "language": "el",
+      "total": 9,
+      "covered": 9,
+      "base_refs": 0,
+      "delta_refs": 9,
+      "completed_at_pass": 966,
       "status": "DRAFT_COVERAGE_COMPLETE_INDEPENDENT_REVIEW_AND_CI_PENDING"
     }
   },

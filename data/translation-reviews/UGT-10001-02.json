@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 962,
-  "latest_subpackage": 965,
+  "latest_subpackage": 966,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production. Technical subpackages do not constitute a completed Ultra Giga pass.",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9109,
-  "new_el_sections": 27,
-  "remaining_minimum_words": 892,
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 12045,
+  "new_el_sections": 36,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 3048,
       "qualifying_words": 3050,
       "git_blob": "8586c4b3e59b0867298dc982df89ba1778abf68d"
+    },
+    {
+      "pass": 966,
+      "work_id": "qwm-al",
+      "sections": 9,
+      "words": 2945,
+      "qualifying_words": 2936,
+      "git_blob": "35ee0ea100aadad12c45df1c10edf8a0ac546d40"
     }
   ],
   "planned_works": [
@@ -68,7 +76,7 @@
       "source_tokens_estimate": 2107,
       "source_sections": 9,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-al-source.json",
-      "status": "QUEUED"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-bb",
@@ -76,7 +84,7 @@
       "source_tokens_estimate": 2080,
       "source_sections": 8,
       "source_file": "data/library-audit/P861/71eb160d80b0/short-extra-qwm-bb-source.json",
-      "status": "QUEUED"
+      "status": "DEFERRED_NEXT_BATCH"
     }
   ],
   "source_audit": "Pinned ranked export P861; validate active index before every continuation; source token estimates are not translation output.",
@@ -94,6 +102,34 @@
         "https://el.wikisource.org/wiki/Λόγοι/Εις_τον_Σάραπιν",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/588/read?version=1183"
       ]
+    },
+    {
+      "work_id": "qwm-al",
+      "ref": "5",
+      "label": "508",
+      "source_grc_sha256": "0fa3d4bb256be73e1dcb389de2f88f85096113553fb20ec97e0d45834b7bacc3",
+      "status": "OPEN_VARIANT_REVIEW",
+      "note": "The reading σάμων is uncertain; a conservative generic rendering is explicitly marked, no source emendation.",
+      "source_references": [
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/620",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg0284.tlg040.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-al",
+      "ref": "7",
+      "label": "510",
+      "source_grc_sha256": "1b0d0107efcc041ddd43e079c5efc922a846b0f7eebd97accec2cea3a8e3a7d5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The proverbial ἐξ ἀξίου τοῦ ξύλου is difficult; the translation preserves the metaphor and flags its interpretation.",
+      "source_references": [
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/620",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg0284.tlg040.perseus-grc1",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
     }
-  ]
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
 }
