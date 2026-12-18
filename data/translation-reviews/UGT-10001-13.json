@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1024,
-  "latest_subpackage": 1028,
+  "latest_subpackage": 1032,
   "scope": "Additional complete catalogue works; Greek philology, rhetoric, patristics and mathematics",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2947,
-  "new_el_sections": 14,
-  "remaining_minimum_words": 7054,
+  "new_el_words": 6576,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 3425,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately; untranslated diagram symbols excluded from qualifying count.",
   "subpackages": [
     {
@@ -43,6 +43,38 @@
       "words": 706,
       "qualifying_words": 615,
       "git_blob": "a5013ed499143d177194f0321e520c850792768a"
+    },
+    {
+      "pass": 1029,
+      "work_id": "qnq-bv",
+      "sections": 3,
+      "words": 678,
+      "qualifying_words": 622,
+      "git_blob": "25947648c1b0e83c2fb02d73eff7ab535c5e587b"
+    },
+    {
+      "pass": 1030,
+      "work_id": "mmg-aa",
+      "sections": 5,
+      "words": 795,
+      "qualifying_words": 778,
+      "git_blob": "cc6ff1843d216a5324ca3ac98e125d9abe8ba39a"
+    },
+    {
+      "pass": 1031,
+      "work_id": "mmg-af",
+      "sections": 4,
+      "words": 786,
+      "qualifying_words": 769,
+      "git_blob": "e74c8d2e62b80739f4752f46ec71af4e99bfb27f"
+    },
+    {
+      "pass": 1032,
+      "work_id": "piw-aa",
+      "sections": 5,
+      "words": 1463,
+      "qualifying_words": 1460,
+      "git_blob": "f19131ea031b207b698043b74af342049eec7c45"
     }
   ],
   "planned_works": [
@@ -72,6 +104,34 @@
       "title": "Σχόλια εἰς Εὐκλείδου Δεδομένα καὶ Κατοπτρικά",
       "source_sections": 3,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tii-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-bv",
+      "title": "Συμπόσιον",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-bv-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-aa",
+      "title": "Ἀνώνυμος ἐκ τῶν Ἱστοριῶν Πολυβίου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-af",
+      "title": "Περὶ τῆς Ἱστορίας τῶν Διαδόχων",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-af-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "piw-aa",
+      "title": "Ἀλληγορίαι εἰς τὴν Ἰλιάδα τοῦ Ὁμήρου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-piw-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -242,9 +302,223 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
         "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
       ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "1",
+      "label": "[30]",
+      "source_grc_sha256": "658c9dcc791f3b3cb69f04f3cd473465fa3ca91f66207fbbc1e39c21bd681422",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient etymologies and breathing marks preserved as transmitted, not modern linguistic derivations; Lentz reconstruction is provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "2",
+      "label": "3,2 905",
+      "source_grc_sha256": "fb0530e985db291c14b4364cfb2ccd295dae0d4e63da0dd36d2f11e0b8421160",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain source citations and Greek lexical forms; historical anatomical speculation attributed to author.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "3",
+      "label": "3,2 906 (2)",
+      "source_grc_sha256": "39bdaaa8fc1480dab324bbb3d101b3c2d78c3b92fa5451aaae5f5cc5b733718b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare terms γάρρος and ἀμφίθετος provisionally interpreted; source witnesses retained.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "1",
+      "label": "2a,83,T 1",
+      "source_grc_sha256": "1f380a04d7bee5fc3bfdbaca469042ac1faf3b4934bab761c62b0d823a4d3f00",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Testimonium from Polybius about anonymous historiography, not an independently surviving anonymous narrative.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "2",
+      "label": "2a,83,F 1",
+      "source_grc_sha256": "989e2b6fe0f0fa93342777fb7d1db3c09f178b58f3e66ffcde7224067ed87950",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial explanatory parenthesis distinguished from text.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "3",
+      "label": "2a,83,F 2",
+      "source_grc_sha256": "fe52a1ba7f394a25d736516d610bb69d758680d1bb15ca2db6f3792e789e82cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve explicit lacuna and Polybius' polemic.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "4",
+      "label": "2a,83,F 3",
+      "source_grc_sha256": "d9152556bb841bf86e307ce65816ba0c8db64359de618f8d046a8e7d03567099",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Miracle claim attributed to local traditions, not factual endorsement.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "5",
+      "label": "2a,83,F 4",
+      "source_grc_sha256": "4920099ca9ac1f81d5ae270f4f0d49dd5d6c5296a7e0f7d72d1edc6548b49c54",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve distinction between pretext, commencement and cause; ellipsis retained.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "1",
+      "label": "2b,155,F 1",
+      "source_grc_sha256": "1e69a0a24a7c2bd1d237ecd97d11b4fdf41471b87960d93044353045b8a9754e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Heidelberg Epitome FGrHist 155; source's compressed chronology and satrapy assignments retained as ancient testimony.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "2",
+      "label": "2b,155,F 2",
+      "source_grc_sha256": "a1d9eff815338e4a31fe70f4fa69aa8163e70a1a168753a64849ce5677078373",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Deletions and erroneous foundation attribution explicitly distinguished from historical verification.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "3",
+      "label": "2b,155,F 3",
+      "source_grc_sha256": "1ba5c88bc93933d0a78b042f84ff81aa333bf427ef95378c518eef49a9410e10",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source's description of Eumenes and victories preserved, not silently harmonized with other historians.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "4",
+      "label": "2b,155,F 4",
+      "source_grc_sha256": "bfc1da113fed1deb8dd2ae82aaabfdd2e1397dd40a9a583aabe304c6f7de56e2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historically suspect Cleopatra marriage and parentage claims retained with attribution to the epitome; historical collation pending.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "1",
+      "label": "420",
+      "source_grc_sha256": "9565f5258e80ecd4e6d24c77ca045d123eccc54e33ca449f305b2da548cfdf9b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinakes confirms Iohannes Galenus rather than physician Galen; catalogue attribution discrepancy recorded, original title attribution remains qualified.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "2",
+      "label": "421",
+      "source_grc_sha256": "c761682f38f567364cd8c0b3fde17ec579d11a86adf243c76643357d94424343",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theological allegory attributed to author; biblical paraphrase follows transmitted wording.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "3",
+      "label": "422",
+      "source_grc_sha256": "359c6edca4d3fb811285c44788eda850456974e46aedc16f84d603014f12226f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Corrupt repeated phrase εἴτε τινὸς and bracketed duplication not silently reconstructed; theological terms provisional.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "4",
+      "label": "423",
+      "source_grc_sha256": "d675ef05ec1226bf684528bdbd371fb91c41d0bae60faf8a74f88a42d7fd47a7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve moral allegory and its historical interpretive framework.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "5",
+      "label": "424",
+      "source_grc_sha256": "92db64cf3335b4e7b3c3e6840ad84ab64c4df24d6d7d5fd4cd1a213c72aee182",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Three types of allegory preserved.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 8,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
