@@ -22567,10 +22567,40 @@
       "words": 361,
       "pass": 939,
       "git_blob": "f61cf5fd545b8924d10c92a797c995ebe325838e"
+    },
+    {
+      "path": "data/translation-deltas/P940.json",
+      "work_id": "daw-ah",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "new_el": 20,
+      "words": 143,
+      "pass": 940,
+      "git_blob": "6bf66910985168fc1ebe57abb0e630b68e1c0cd2"
     }
   ],
   "effective_counts": {
-    "el": 55095,
+    "el": 55115,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -22579,11 +22609,11 @@
   "active_batch": {
     "number": 23,
     "target": 500,
-    "completed": 186,
-    "remaining_target": 314
+    "completed": 206,
+    "remaining_target": 294
   },
-  "next_work": null,
-  "next_ref": null,
+  "next_work": "daw-ah",
+  "next_ref": "21",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
