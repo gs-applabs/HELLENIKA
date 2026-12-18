@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 989,
-  "latest_subpackage": 992,
+  "latest_subpackage": 993,
   "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6156,
-  "new_el_sections": 16,
-  "remaining_minimum_words": 3845,
+  "new_el_words": 8060,
+  "new_el_sections": 21,
+  "remaining_minimum_words": 1941,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 2311,
       "qualifying_words": 2309,
       "git_blob": "0b52d85fba87f0a31894753708419ed39f0dd361"
+    },
+    {
+      "pass": 993,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1903,
+      "qualifying_words": 1904,
+      "git_blob": "9901ad5010301269f5321e4cf194561a1bb4fd2f"
     }
   ],
   "planned_works": [
@@ -43,7 +51,7 @@
       "title": "Λευκτρικὸς Β.",
       "source_sections": 21,
       "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ah-source.json",
-      "status": "PARTIAL_DRAFT_16_OF_21"
+      "status": "DRAFT_COMMITTED"
     },
     {
       "work_id": "qwm-an",
@@ -148,8 +156,44 @@
         "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
       ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "18",
+      "label": "444",
+      "source_grc_sha256": "c0491dd9a2d34969d590df45a19e6759cd305492c8c507553d33ad43bf4a9007",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Printed μονίζω likely error for νομίζω; preserve canonical text and flag for collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "19",
+      "label": "445",
+      "source_grc_sha256": "36aa6f6bd6a6d4b7ca1f66d7e3c3be9ddb0ae9d11cec8c5c4cd27edecb6b3e30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical and religious claims retain the speaker's voice; difficult ἐκφεύγωσιν clause marked.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "21",
+      "label": "447",
+      "source_grc_sha256": "0b21899561bb53415373a0b80e2f26a20a4d0677edf2d91214eac4273fa036d5",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Printed βελουλεῦσθαι likely corruption; final oath and conditional are retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
