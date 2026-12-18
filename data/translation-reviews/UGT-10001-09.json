@@ -1,0 +1,96 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-09",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 994,
+  "latest_subpackage": 995,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2683,
+  "new_el_sections": 7,
+  "remaining_minimum_words": 7318,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 995,
+      "work_id": "qwm-an",
+      "sections": 7,
+      "words": 2700,
+      "qualifying_words": 2683,
+      "git_blob": "def68496190300bac20bd6ddcb80e2cb4fd75bbb"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-an",
+      "title": "Περὶ τοῦ πέμπειν βοήθειαν τοῖς ἐν Σικελίᾳ",
+      "source_sections": 13,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-an-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-by",
+      "title": "Συμμαχικὸς Α.",
+      "source_sections": 14,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-by-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-aj",
+      "title": "Συμμαχικὸς Β.",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Heracles / mislabeled Isthmian",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-an",
+      "ref": "9",
+      "label": "371",
+      "source_grc_sha256": "38f12a42ebfec830f6cfc3bb5bfbcd5ebf6096fd7e6da04850652cb2670287b9",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed transmitted continuation is explicitly marked as syntactically incomplete; no conjectural reconstruction.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "10",
+      "label": "372",
+      "source_grc_sha256": "fb4796c7d1709047cee7920c10c04bb391bf65b579045b7769e09cac719a7a8d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Myronides and Persian imperial analogy; difficult τοῖς λόγοις ... ἐρρῶσθαι phrase rendered idiomatically, review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "13",
+      "label": "375",
+      "source_grc_sha256": "63dc0cc85b830a3de3a8fdeaaec3ab4501bea5f697bafd16d263619cdcae2cae",
+      "status": "OPEN_SOURCE_LACUNA_REVIEW",
+      "note": "Visible * * lacuna explicitly retained; no invented supplement.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}
