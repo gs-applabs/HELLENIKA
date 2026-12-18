@@ -4,11 +4,11 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1004,
-  "latest_subpackage": 1008,
+  "latest_subpackage": 1009,
   "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
   "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
-  "new_el_words": 19599,
-  "new_el_sections": 59,
+  "new_el_words": 24535,
+  "new_el_sections": 74,
   "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
   "subpackages": [
@@ -43,6 +43,14 @@
       "words": 4898,
       "qualifying_words": 4903,
       "git_blob": "c5c8579fb88c14ccc9631859ab4a095527c7b3c9"
+    },
+    {
+      "pass": 1009,
+      "work_id": "qwm-bg",
+      "sections": 15,
+      "words": 4936,
+      "qualifying_words": 4936,
+      "git_blob": "57110d9ab155097bda18580ba8a6bf731295417c"
     }
   ],
   "planned_works": [
@@ -73,6 +81,13 @@
       "source_sections": 16,
       "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-ba-source.json",
       "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-bg",
+      "title": "Ἱεροὶ λόγοι πέμπτος",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bg-source.json",
+      "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -410,8 +425,82 @@
         "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
         "https://corpus.arkhaion.art/en/thesauros/literature/oratory/630"
       ]
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "3",
+      "label": "349",
+      "source_grc_sha256": "bafaef850a4412a776ca9ec0dcd59d710680f80e7352483169b3a4ee38e22ad0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀνακογχυλιάζειν provisionally interpreted as gargling; lexical review needed.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "5",
+      "label": "351",
+      "source_grc_sha256": "889b9813acd968eb8255b33a50d146874b30c768d27e8bf208c61da136f07231",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ὀρεωκόμος interpretation provisional; distinguish dream and narrated death.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "6",
+      "label": "352",
+      "source_grc_sha256": "920ac270f642ed90c84f324f6e40919e54f2a27185b8e5a05d7b5833dfac3859",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κοιναί, ἐπίβδαι difficult readings; no source emendation; dream of substitution is narrator's belief.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "9",
+      "label": "355",
+      "source_grc_sha256": "15d2e4faa7b95435ceeab4b3c87d226924e9af0f43c87195957be0453f23fecd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κατὰ δέρμα literal provisional; ἐμπίδων interpreted as gnats.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "11",
+      "label": "357",
+      "source_grc_sha256": "35bf02d23d43aa955ef73e0bf9b3cf221610c029fcf81e9f3fca087a3e0c0a1a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Reported dream and attributed Hippocratic statement, not authenticated medical advice.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "12",
+      "label": "358",
+      "source_grc_sha256": "d37fc5944d9415a0510b26272d52adbbde32f049442b16e578f7126cc0150559",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical account of strenuous cold bathing, not recommendation; ancient hours and distance retained.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "13",
+      "label": "359",
+      "source_grc_sha256": "95420d775732e4ce1c4542043a0609da829aede94ec6558ed8f5703f917854fd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Perseus Dindorf 27 p.359 parallel checked; preserve dream frame.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg027.perseus-grc2%3A359/"
+      ]
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "14",
+      "label": "360",
+      "source_grc_sha256": "82da951adb1a33747dcd681a0ceb266d1609688e8831046eb590a73b5436b29b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Temple of Plato appears within dream, not historical claim.",
+      "source_references": []
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 5,
   "technical_certification": "PENDING_CURRENT_COMMIT"
 }
