@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1063,
-  "latest_subpackage": 1066,
+  "latest_subpackage": 1067,
   "scope": "Apsines attributed On Figured Problems and subsequent complete draft records",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7439,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 2562,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10455,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 1941,
       "qualifying_words": 1935,
       "git_blob": "20538a0e65b585109540b8479f6bd17e7becf986"
+    },
+    {
+      "pass": 1067,
+      "work_id": "hhg-ab",
+      "sections": 10,
+      "words": 3027,
+      "qualifying_words": 3016,
+      "git_blob": "04b404f7633ecd33716205275b3fe0cbda88a9ee"
     }
   ],
   "planned_works": [
@@ -64,6 +72,13 @@
       "title": "Ἐπιστολαὶ Ἀμφίβολοι",
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "hhg-ab",
+      "title": "Στοιχεῖα Ῥυθμικὰ",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -431,9 +446,149 @@
         "https://scholarly.romanletters.org/letters/julian_emperor/70/",
         "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
       ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "1",
+      "label": "17 (1t)",
+      "source_grc_sha256": "6c4f6cb9a249cc90aa5a2eb228e9ebc259721de92c6f86d7b976e06dcb557ad5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristoxenus, Elementa rhythmica II, source witness pp.17–26. Parallel digital Greek incipit identified. Distinguish rhythmos and rhythmizomenon; no claim of independent printed-witness collation.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "2",
+      "label": "18",
+      "source_grc_sha256": "27613d8d2626a422b4e95baf66350de8257c3edb05bcd0579af92478373eeb70",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Time and perceptual divisions; rhythm as a specific ordering.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "3",
+      "label": "19",
+      "source_grc_sha256": "3a321c3b8f093d4672197e03630a94ffd4a301347cdb74aefea0eb6c72e57e98",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronos protos is smallest indivisible time in musical performance, not a universal physical constant. Use χρονική διάρκεια for χρόνος, where relevant.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "4",
+      "label": "20",
+      "source_grc_sha256": "162c6de88a63412b715f44b5a87b6bb46dbc9058b91dd77e5bd2a0e3f2db164f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhythmic composition vs rhythm; distinction of first time and uncompounded time. Musical genera retained as technical terms.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "5",
+      "label": "21",
+      "source_grc_sha256": "b3e07a89ccf6cc21543240f8405f8a92cd69118312e0f6907566912fa1c1d869",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Arsis and basis, upper/lower time parts; foot is not necessarily a modern metrical accent. Textual supplement in parentheses rendered as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "6",
+      "label": "22",
+      "source_grc_sha256": "736c3dca9d5d7a11fa256ff07538f28c11a06dce3c1cfb94cf134f50cd888f3c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Algos is not necessarily mathematical irrationality in modern sense; perceptual ratio retained. Technical terminology needs specialist review.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "7",
+      "label": "23",
+      "source_grc_sha256": "e97157448e996506721e298b3a5705eda57af3c165ade355ba02560a61efb047",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetos and alogos in musical/rhythmic practice vs mathematical ratio; list of seven differences preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "8",
+      "label": "24",
+      "source_grc_sha256": "7c009465c13780ccdcda7924dad40295f7127098df0e3d96d933da6ea0a2c5b0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hemiólios translated as 3:2; inclusive original classification retained. Terminological review needed.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "9",
+      "label": "25",
+      "source_grc_sha256": "cc0c9d12e2a95009d0081a0ca1034106398a767da67962eb40909673bb626e48",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristoxenus breaks off after ἐπειδήπερ. Preserve lacuna; Psellus extract 12 separately labeled, not continuation attributed to Aristoxenus.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "10",
+      "label": "26",
+      "source_grc_sha256": "27af2dbb4992e44cf48210e874a9110dca20e6de11fa10438ccd7cbca566a765",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of Psellus 12 and distinct extracts 9, 11, 10, 8. Potential discrepancy with Aristoxenus's earlier classifications preserved. P756 (hhg-aa) includes distinct labels 1–5 and no exact matching hashes; broader excerpt-level overlap not independently ruled out.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
