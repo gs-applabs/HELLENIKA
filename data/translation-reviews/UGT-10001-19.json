@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1067,
-  "latest_subpackage": 1071,
+  "latest_subpackage": 1072,
   "scope": "Epictetus surviving fragments in pinned inventory and subsequent complete draft records",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8353,
-  "new_el_sections": 22,
-  "remaining_minimum_words": 1648,
+  "new_el_words": 9956,
+  "new_el_sections": 29,
+  "remaining_minimum_words": 45,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -43,6 +43,14 @@
       "words": 1772,
       "qualifying_words": 1686,
       "git_blob": "77667d822a131dbe3bae36399e30b516a5d5c30f"
+    },
+    {
+      "pass": 1072,
+      "work_id": "klo-ag",
+      "sections": 7,
+      "words": 1695,
+      "qualifying_words": 1603,
+      "git_blob": "5201a71bdff7acc963c813672fee9e82a6a70929"
     }
   ],
   "planned_works": [
@@ -79,6 +87,13 @@
       "title": "Μονόβιβλον περὶ τοῦ μὴ πάντα τὰ ῥήματα κλίνεσθαι",
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "klo-ag",
+      "title": "Ὀνόματα Ἐποχῶν Ἀποσπάσματα",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -386,9 +401,114 @@
         "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
         "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
       ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "1",
+      "label": "[15]",
+      "source_grc_sha256": "3c004e330fb070da3dd24c7cebe9c41710f7b9b10013165d31cf756eae7569d4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristophanes of Byzantium, Names of Age Groups, Athous excerpt tradition; exact printed source of pp.274–280 still requires collation. Parallel variant from Didymus/Alexion in Lexeis tradition identified. All headwords retained; editorial variants placed in brackets.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "2",
+      "label": "275",
+      "source_grc_sha256": "2dcf69ebc33f360b17a1da995e7c643792bab481c1686f4a143e7c29320d7537",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Age groups and animal ages; preserve ancient terms and gender categories as historical lexical evidence. Crux τὸ πέμπτον ἀμφίβης remains unresolved. End continues next record.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "3",
+      "label": "276",
+      "source_grc_sha256": "37057631dbfc1549184b97bd8877e2f0384e113e8572fa70f04abaec7de5ed37",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Animal nomenclature; ἐλάφων δὲ τὰ μὲν νέα lacks corresponding name, explicitly marked. Several obscure glosses need specialist lexicographic review.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "4",
+      "label": "277",
+      "source_grc_sha256": "da9d324a118d61c1f451ccb6348f970dff13deda89829eff2e5408453d5f8c31",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Kinship and animal names, retained readings and recorded corrections distinguished. Ancient classifications not modern zoology.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "5",
+      "label": "278",
+      "source_grc_sha256": "5abeb9ff65c6743e0f179582e534379d7bbfac32c32f6c534a81947018696587",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Kinship terms and Solonian law as reported by source, not a current legal assertion. Preserve readings and proposed corrections.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "6",
+      "label": "279",
+      "source_grc_sha256": "8363d41490d34061527a91eba2013385823fc8c19a55e10c771780e00c3840a5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Social status and service vocabulary; ancient etymological assertions not modern linguistic consensus.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "klo-ag",
+      "ref": "7",
+      "label": "280",
+      "source_grc_sha256": "7a2d61da67e19959a9bba30603d8b7972babb3bce6379ad2bdab0dcbedf87a69",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical comparison of freedmen, Cretan minotai, Thessalian penestai, Spartan helots is the source's statement and not historical equivalence. Prior five indexed Aristophanes deltas have no exact matching whole-record hashes; overlap with other lexica and witnesses remains possible.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3AEustathios_18",
+        "https://de.wikisource.org/wiki/RE%3AAristophanes_14",
+        "https://atticism.eu/corpus/item/view?id=3452f470-aed8-4cce-b415-7127f1c3c636",
+        "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 5,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
