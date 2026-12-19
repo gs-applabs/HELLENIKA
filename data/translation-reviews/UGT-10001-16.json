@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1052,
-  "latest_subpackage": 1054,
+  "latest_subpackage": 1055,
   "scope": "Synesius astrolabe and anonymous Paris declamation; target cumulative milestone 1M whitespace words",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4196,
-  "new_el_sections": 11,
-  "remaining_minimum_words": 5805,
+  "new_el_words": 5859,
+  "new_el_sections": 18,
+  "remaining_minimum_words": 4142,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 2053,
       "qualifying_words": 2053,
       "git_blob": "a72e10cf793d6c07cee8b2e5a2fb9d9484626bde"
+    },
+    {
+      "pass": 1055,
+      "work_id": "vbs-ab",
+      "sections": 7,
+      "words": 1666,
+      "qualifying_words": 1663,
+      "git_blob": "39ee2b9ca44931b6e9a11d15554d1166059cf0a2"
     }
   ],
   "planned_works": [
@@ -42,6 +50,13 @@
       "title": "Διατριβὴ Πάριδος πρὸς τὴν Τρωικὴν βουλήν",
       "source_sections": 5,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vbs-ab",
+      "title": "Βίος Θεοδοσίου",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -196,9 +211,112 @@
         "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
         "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
       ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "1",
+      "label": "[5]",
+      "source_grc_sha256": "4f0ba4898186013c2185563737138ecaed74acdf0b30ef91a73ae443805c7c69",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Schwartz 1939 pp. 235–241, CPG 7539; incipit and title confirmed by Pinakes. Hagiographic register preserved.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "2",
+      "label": "236",
+      "source_grc_sha256": "56078f12043f018ae883c584edab94a4823ef345d81c7f63e2f7adef95f1f162",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Σπουδαῖοι is a historical ecclesiastical group, retained with contextual gloss. Confessional evaluations are Cyril's.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "3",
+      "label": "237",
+      "source_grc_sha256": "30ee46863193c90b26c70d42fa6d58e9e235612de4766b5efa1a95ae4f7a2f82",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Six σημεῖα interpreted as miles in Late Antique usage; κόκκουμιν/κουκκούμιν vessel terminology provisional. Ascetic practice described historically, not advice.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "4",
+      "label": "238",
+      "source_grc_sha256": "586de83f9be9464eea136b89b36efe81ceff9220cb7c7127eaeaa347e8cae980",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κόδριν rendered as money pouch provisionally; gold donation and office terms retained. Biblical allusion to Joseph preserved.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "5",
+      "label": "239",
+      "source_grc_sha256": "9b5def5feabe45749b654a342eb1db861ead0b2960aa0ccbfe1936d202b02539",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Twenty-second regnal month and seventh indiction retained without modern conversion. Theodore of Petra's distinct longer Life not conflated with Cyril's text.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "6",
+      "label": "240",
+      "source_grc_sha256": "9c08eafd7e90afd44141fa2245dbf90e456475cecbf4226dec320c9d1ab1b73b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Bracketed two months preserved; brackets excluded by UGT counter. Medical episode stated historically without technical details.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ab",
+      "ref": "7",
+      "label": "241",
+      "source_grc_sha256": "fd8554c1d136f8e959cd8f05f50dad5df7bcf0ece7631f56c49fd7303fe0fa23",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hagiographical death prediction presented as narrative. End of pinned Greek record; bibliographic page range agrees, not independent collation of every line.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/oeuvre/13493/",
+        "https://www.biblindex.org/en/work-editions/vita-theodosii/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://www.sabbatismus.com/cirilo-de-escitopolis/vita-theodosii/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/7a8793e2f524fa9929b1323ea187362c4aee6b38/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qay-ab",
+      "status": "DEFERRED_OVERLAP_REVIEW",
+      "note": "Homer biographies and Contest share traditional material (genealogy, names, oracle, riddle, death); check text-level overlap before counting new content."
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
