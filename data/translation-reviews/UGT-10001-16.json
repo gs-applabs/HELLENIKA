@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1052,
-  "latest_subpackage": 1056,
+  "latest_subpackage": 1058,
   "scope": "Synesius astrolabe and anonymous Paris declamation; target cumulative milestone 1M whitespace words",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7092,
-  "new_el_sections": 20,
-  "remaining_minimum_words": 2909,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10010,
+  "new_el_sections": 33,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -43,6 +43,22 @@
       "words": 1255,
       "qualifying_words": 1233,
       "git_blob": "e8cd8a5c115cade4cea1c0c9c2bf0483151dd725"
+    },
+    {
+      "pass": 1057,
+      "work_id": "vbs-ae",
+      "sections": 5,
+      "words": 1231,
+      "qualifying_words": 1227,
+      "git_blob": "8374d7099efb4bb2a4459400f7faab0344f1a54c"
+    },
+    {
+      "pass": 1058,
+      "work_id": "rhg-as",
+      "sections": 8,
+      "words": 1719,
+      "qualifying_words": 1691,
+      "git_blob": "ae5dc3575cc1dc73d2b62e95392a8c598a1c357d"
     }
   ],
   "planned_works": [
@@ -72,6 +88,20 @@
       "title": "Περὶ ἀπαθείας",
       "source_sections": 2,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ag-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vbs-ae",
+      "title": "Βίος Ἀβραμίου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-as",
+      "title": "Περὶ ποιητικῶν τρόπων",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -357,9 +387,183 @@
         "https://attalus.org/greek/teles.html",
         "https://github.com/gs-applabs/HELLENIKA/blob/27ecbd560bcfb44af5cf63b6614a0eff984c6e5f/data/library-audit/P1002/87e704675cbf/short-extra-kkk-ag-source.json"
       ]
+    },
+    {
+      "work_id": "vbs-ae",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "12f991d5ce80c3b99370a16305681e395595fb7ed601c1457eb532ccf116e25c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Schwartz 1939 pp. 243–247; identity verified through Pinakes.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/13342/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/bibliographie/EVBE7ZME/",
+        "https://dapytains.biblindex.org/en/work-editions/vita-abrami/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ae",
+      "ref": "2",
+      "label": "244",
+      "source_grc_sha256": "1cb9e0757d4321c4074b9ece91985dea253bade3e7b7a7d48f3d2935532a6e2c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Offices and indiction preserved; no conversion to modern calendar.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/13342/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/bibliographie/EVBE7ZME/",
+        "https://dapytains.biblindex.org/en/work-editions/vita-abrami/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ae",
+      "ref": "3",
+      "label": "245",
+      "source_grc_sha256": "2cde81b8b9550e61b0969572bd2070d3a16d288c281b58e936b69af82878ac03",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Scholarios is an office designation; distinguish the two Johns.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/13342/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/bibliographie/EVBE7ZME/",
+        "https://dapytains.biblindex.org/en/work-editions/vita-abrami/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ae",
+      "ref": "4",
+      "label": "246",
+      "source_grc_sha256": "858c2da761b96104cf13175d972cff249313fa3104067ed63fc3d4bc989581f5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ecclesiastical suspension and excommunication distinguished; supplied negative retained.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/13342/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/bibliographie/EVBE7ZME/",
+        "https://dapytains.biblindex.org/en/work-editions/vita-abrami/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ae",
+      "ref": "5",
+      "label": "247",
+      "source_grc_sha256": "34a340ed9f55daaa7236fadc6243d71cd8b57b1a2fe11190b17ae141a63e0727",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Greek witness ends mid-sentence. No fabricated conclusion; fuller Arabic tradition not translated here.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/13342/",
+        "https://pinakes-dev.irht.cnrs.fr/notices/bibliographie/EVBE7ZME/",
+        "https://dapytains.biblindex.org/en/work-editions/vita-abrami/texte-und-untersuchungen-zur-geschichte-der-altchristlichen-literatur-49-2",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "1",
+      "label": "3.207.(1t)",
+      "source_grc_sha256": "9140dc4e7c3cebefc3506fb71e6185995ac6a4cc3e3ab531c12755c2f8e18d6e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Spengel III 207–214, anonymous attribution retained; list includes paradeigma not separately treated below.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "2",
+      "label": "3.208.(1t)",
+      "source_grc_sha256": "a0dd0eafe317b1e0cc0a6ad861cd1603a2d698e84d336a0abd17834b5838eedd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient distinction between metaphor and catachresis; examples preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "3",
+      "label": "3.209.(1t)",
+      "source_grc_sha256": "e38f83b1be35a809b42278c55ecf512843ce2f99756dd117aaae396a21e25964",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical distinction of synonymy/homonymy belongs to author; obscure Pythagorean symbols provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "4",
+      "label": "3.210",
+      "source_grc_sha256": "04cb6422db43ad326cc62bf5a62ffcd774a6310aa2565d0a638d29b0a973cee8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source announces twelve categories but enumerates more distinctions; no harmonization; spaced OCR words interpreted.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "5",
+      "label": "3.211.(1t)",
+      "source_grc_sha256": "333b8710a29416a96e6b468567db84280b1c8b5652a6c530863b7381fb3bcaf1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient rhetorical terms and poetic quotations rendered in prose; difficult ἀνθερίκων provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "6",
+      "label": "3.212.(1t)",
+      "source_grc_sha256": "ebcb0ae2e6d8d432b97e2c3a4bf7512f8dd71cfc904277033a8af7af373dd3af",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Biblical quotations translated as cited, not normalized to standard version.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "7",
+      "label": "3.213",
+      "source_grc_sha256": "6f20624be19379da9570b09dacb68cb05430f6c0072337b4d5cc5d997440d8ed",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient categories of irony and illustrative expressions retained.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-as",
+      "ref": "8",
+      "label": "3.214",
+      "source_grc_sha256": "29dc3f04e42576295ed7e737c4996f5f9b6ca8c887e2f1d094b57addce16b08b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Final section ends with stylistic instruction; independent collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-poetic-tropes/",
+        "https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/beschreibungen/cpgraec40.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/e4bd50b84e07ecd943cb96be2fd8484bb76bfb15/data/library-audit/P1002/87e704675cbf/short-extra-rhg-as-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
