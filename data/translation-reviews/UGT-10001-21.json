@@ -1,0 +1,164 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-21",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1077,
+  "latest_subpackage": 1078,
+  "scope": "Complete surviving works and collections in pinned inventory",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 1752,
+  "new_el_sections": 8,
+  "remaining_minimum_words": 8249,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1078,
+      "work_id": "nam-aa",
+      "sections": 8,
+      "words": 1838,
+      "qualifying_words": 1752,
+      "git_blob": "4362cf399a303dcef5ddc287e0f4861cd8c62548"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "nam-aa",
+      "title": "Περὶ Ἀμφιβόλων Ἀναγνώσεων ἐν Πλάτωνι",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vls-aa",
+      "status": "DEFERRED_MODERN_EDITION_RIGHTS_REVIEW"
+    }
+  ],
+  "source_audit": "Pinned P1002 inventory and live index; Miller 1868 pp399–406 identified, later reprint pagination consistent. vls-aa identified in Ebbesen 1980, rights review pending; mkd-aa and ibg-ab remain deferred.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "nam-aa",
+      "ref": "1",
+      "label": "245 (1t)",
+      "source_grc_sha256": "d023737dc453418b0bb9334677ec52afee416c5eb56e407c9621cdf0c7fd4473",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pseudo-Didymus, On puzzling words in Plato; historical edition E. Miller, Mélanges de littérature grecque (1868), pp.399–406, reprinted Latte–Erbse pp.245–252. Export title is not the internal Greek title. Attribution disputed, not Boethus' lost work simply on the basis of title. Ancient headwords retained; printed collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "2",
+      "label": "246",
+      "source_grc_sha256": "d919788117215f8d5d9b983f5ab0d702242014e24e2535afc4f9c3f462bb0866",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source page break within Philebus citation. Preserve lexical senses and alternate readings; exact citations in Plato and quoted authors require independent verification.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "3",
+      "label": "247",
+      "source_grc_sha256": "edde38f03262c504564ffc96f4710c049644530110ff0a4b20c6943ca7eb8a40",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient lexicographic glosses, not necessarily modern accepted meanings; Homeric quotations rendered from pinned source.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "4",
+      "label": "248",
+      "source_grc_sha256": "477c8eb2958d861eedc7f494233bbad055414393f5cdb8f2c82713073f378450",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Possible textual difficulty καλοῦ; Amphidromia claim preserved as transmitted rather than endorsed; section ends inside next headword.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "5",
+      "label": "249",
+      "source_grc_sha256": "3fddf2a6fb4921a71d0153caac4d206248451b8425bb486f3d124116c41234c4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Koureotis continues from previous record. Historical customs and etymology as reported; original critical apparatus retained in source and selected variants in draft. Exact collations pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "6",
+      "label": "250",
+      "source_grc_sha256": "1049b7293be2c198793699dad00980740ec1a5344161f288eb0e1f42c6dbaff8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ker asbolos passage has multiple variants; provisional rendering flagged. Do not silently normalize lexical evidence. Citation and attribution audit pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "7",
+      "label": "251",
+      "source_grc_sha256": "3a6ff48c074d87fb0c3091ef96d6c9b9e671da630b0cf7e3d48270c366f7c6d9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Attic forms retained, including suspicious ἠκήκοον / ἀνεστήκειν. Preserve distinctions in headwords; citation variants and numbers in pinned source require review.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "8",
+      "label": "252",
+      "source_grc_sha256": "9d7b88d39590e6f28ef79ce3fe54a62248ff3ddfd5f6d3435862913200e7b1dc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing remarks included. Difficult καταγωὼς and ἰδεῖν/εὕδειν flagged. Full eight pinned records, not independent review; cross-work overlap with Plato and other lexica not excluded.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
