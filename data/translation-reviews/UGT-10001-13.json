@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1024,
-  "latest_subpackage": 1032,
+  "latest_subpackage": 1036,
   "scope": "Additional complete catalogue works; Greek philology, rhetoric, patristics and mathematics",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6576,
-  "new_el_sections": 31,
-  "remaining_minimum_words": 3425,
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10619,
+  "new_el_sections": 49,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately; untranslated diagram symbols excluded from qualifying count.",
   "subpackages": [
     {
@@ -75,6 +75,38 @@
       "words": 1463,
       "qualifying_words": 1460,
       "git_blob": "f19131ea031b207b698043b74af342049eec7c45"
+    },
+    {
+      "pass": 1033,
+      "work_id": "rfi-ag",
+      "sections": 7,
+      "words": 1271,
+      "qualifying_words": 1263,
+      "git_blob": "f35c25f1d66ba8e4996358a7be868ae7dc3bcdc1"
+    },
+    {
+      "pass": 1034,
+      "work_id": "ndy-ah",
+      "sections": 4,
+      "words": 1005,
+      "qualifying_words": 1002,
+      "git_blob": "b7401fe68323372d8b6636a737c538f836d67e1f"
+    },
+    {
+      "pass": 1035,
+      "work_id": "mmg-bj",
+      "sections": 4,
+      "words": 1113,
+      "qualifying_words": 1077,
+      "git_blob": "0d2b962e40428d1c0591cd73d43e90d1e2d6bb68"
+    },
+    {
+      "pass": 1036,
+      "work_id": "qnq-bq",
+      "sections": 3,
+      "words": 753,
+      "qualifying_words": 701,
+      "git_blob": "58948c1e34047cf0ee0db69753e50f0b7fa327cd"
     }
   ],
   "planned_works": [
@@ -132,6 +164,34 @@
       "title": "Ἀλληγορίαι εἰς τὴν Ἰλιάδα τοῦ Ὁμήρου",
       "source_sections": 5,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-piw-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rfi-ag",
+      "title": "Νέρων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rfi-ag-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ndy-ah",
+      "title": "Περὶ τῶν ἀρχαίων ῥητόρων",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ndy-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bj",
+      "title": "Περὶ τοῦ Νείλου",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bj-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-bq",
+      "title": "Περὶ σχημάτων",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-bq-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -516,9 +576,231 @@
         "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
         "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
       ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "1",
+      "label": "636 (t)",
+      "source_grc_sha256": "546935ea5f2420e1740fbff0612af67eb6b8764b1930f6d4cb7554768fd5e805",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Traditional Philostratus heading retained; pseudo-Lucianic transmission and disputed attribution recorded.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "2",
+      "label": "637",
+      "source_grc_sha256": "f2ab05f01557fb3235ccc0d0c7e9a754bc77bfddceca458a958786989d54ed92",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit lacuna after ψαύουσι δέ πη also present in Kayser digital edition; no invented completion.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "3",
+      "label": "638",
+      "source_grc_sha256": "80b9da438f660f62b7cd11acd9757b34e7908afa93738057602a59dfa69d563d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening lacuna retained; ἑβδόμην καὶ πέμπτην rendered as combined ordinal provisionally; sea-level argument historical.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "4",
+      "label": "640",
+      "source_grc_sha256": "e6cb999ed73614e0bad6824b2f96098b280647cb890d9db231b95284adffd103",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Musical vocabulary and uncertain syntax of the passage concerning performance remain open to review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "5",
+      "label": "641",
+      "source_grc_sha256": "b50773eb5ad652820c39a5f2c580ffa2199ffcf766f5b58e58de4deeeff84bce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Narrative anecdote attributed to dialogue, not independently established historical event.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "6",
+      "label": "642",
+      "source_grc_sha256": "7acff20103611335c3d7757e968d273b67ae778920d3868573b95a1af1f7f337",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lacuna and narrative wording preserved; not a modern historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "7",
+      "label": "643",
+      "source_grc_sha256": "8d72a1f835bf637eef77cd0b9ba2ce50e4ddd64c556546b4867da886acc49763",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing restraint in celebrating death retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "53a2714f6f12a0f6c766097e94a4b36acdbec2aa7423ed04004ed8c2bb51c510",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient author's gendered and ethnic allegory reproduced as historical polemic, not editorial endorsement.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "4ff273f5c3eb96179038b618d5333f0a31ffbf52501c6e94f534ef8a69d170a3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Roman political encomium preserved as author's view.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "59eaa7398d08150de1ad11eeb18ca43e12b7acbe72e181329ade1f420612ae55",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetorical and educational aims preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "f92c27528f914d473021bce487620f4197e225473b33c820a8eac07993a423d7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "This is complete catalogue preface, not all the separately transmitted studies of individual orators.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "1",
+      "label": "3c,647,F 1",
+      "source_grc_sha256": "4396a93202394aadcaeecb98ba467b54dcf54e2cc8f8f820ba4cd6553dc4f2cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Manuscript compilation FGrHist 647; competing ancient theories, not modern hydrology. Explicit crux μηνός retained; full manuscript collation not performed.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "2",
+      "label": "3c,647,F 1 (50)",
+      "source_grc_sha256": "c06e3e9e5fe84fc0ff765db79a4e71277ba0ba224fcd77c3b91e11f160ba77b6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of F1, not a separate fragment; sentence preserved across refs.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "3",
+      "label": "3c,647,F 2",
+      "source_grc_sha256": "168f18a6c44b5ed75d4037eaa7f8580ce8ef64bc1cb5e5463b8e4cd0e90ac297",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aetius parallel testimonia translated independently as distinct source records.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "4",
+      "label": "3c,647,F 3",
+      "source_grc_sha256": "e0e7dee3184a1403c63d351d80ee502dbade955fbdd15f5c78e77cfec7e3e262",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Missing verses and explicit cruxes retained. Variant attributions not harmonized.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "1",
+      "label": "3,2 847 (1t)",
+      "source_grc_sha256": "cc7fa7a0c8499b9a6c741c83c02a880ad85cb6fb15633e6f20216af510e57180",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz fragments 847–849, not the separate pseudo-Herodian rhetorical treatise. Ancient accents and etymologies retained.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "2",
+      "label": "3,2 848",
+      "source_grc_sha256": "6d106f6636dcd2e366aac5ebd672665096d17042323a074f751d383994516ed8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "First word completes preceding page; source spelling and exceptions preserved; technical interpretation of ἀμετάβολον provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "3",
+      "label": "3,2 849",
+      "source_grc_sha256": "d9b0642107057a83fb1d1d1c1983a1b97ab7d548b76120f5dafef7191db38b10",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient derivational rules preserved; no modern correction to examples.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
     }
   ],
-  "complete_draft_works": 8,
+  "complete_draft_works": 12,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
