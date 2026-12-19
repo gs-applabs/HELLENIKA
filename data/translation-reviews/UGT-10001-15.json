@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1046,
-  "latest_subpackage": 1050,
+  "latest_subpackage": 1052,
   "scope": "Teles On Exile and pseudo-Ecphantus On Kingship",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6622,
-  "new_el_sections": 16,
-  "remaining_minimum_words": 3379,
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10047,
+  "new_el_sections": 26,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -43,6 +43,22 @@
       "words": 1332,
       "qualifying_words": 1298,
       "git_blob": "f0c285386fc48a1b0d6bf42bc9d587fe0036ea30"
+    },
+    {
+      "pass": 1051,
+      "work_id": "qko-ab",
+      "sections": 6,
+      "words": 1707,
+      "qualifying_words": 1706,
+      "git_blob": "8335b2dd5397c91e7413437b5a24e03d4cbfd148"
+    },
+    {
+      "pass": 1052,
+      "work_id": "ueq-ac",
+      "sections": 4,
+      "words": 1719,
+      "qualifying_words": 1719,
+      "git_blob": "cd56db10e716f1880e9d0aa26f4d77c2ec1df991"
     }
   ],
   "planned_works": [
@@ -72,6 +88,20 @@
       "title": "Βίος Σεκούνδου",
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-pzk-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qko-ab",
+      "title": "Περὶ ῥητορικῶν ἀφορμῶν",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ueq-ac",
+      "title": "Προγυμνάσματα (κεφάλαια περὶ συγκρίσεως, περὶ ἠθοποιίας, περὶ ἐκφράσεως, περὶ θέσεως, περὶ νόμου)",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -279,9 +309,141 @@
         "https://gedsh.bethmardutho.org/Secundus",
         "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
       ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "1",
+      "label": "1 (1t)",
+      "source_grc_sha256": "b94a1806371ec5d1f0bd755fd062d687606391078b6e4875dc219f3110ee25c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Epitome attributed to Alexander son of Numenius. αὐθένται denotes decision-makers in context.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "71d045f25c279148d7bd45b100082410711cd3f3f58e8556ef219b072b861603",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinctions of κλέος, δόξα and related forms retained; ambiguous pronoun interpretation provisional. Bracketed ἀπόγονοι rendered as transmitted.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "1b5613092aae40ca30aa73c3e77d52e67a5454b39141798bb28a930cc9c86055",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit asterisk marking loss retained as ellipsis. Digital parallel shares the gap; independent manuscript witness not established.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "1fdaeefcb9fcb398d7386b6946783e405771203b2292a18e5bdddd0d24edf987",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetorical and philosophical categories are attributed to author; Homeric quotation translated from supplied text.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "ee6993cb320904f2dc8d404b3a0a8f60647048f8e2e01fe7220e509043e0f321",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient rhetorical stereotypes are part of source, not editorial claims. Several transitions elliptical.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "6",
+      "label": "6",
+      "source_grc_sha256": "d918a6a8dfd2a156e3704cd165ff68db10ca1943790d2d2baa1f7ebb7a5a26f3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "End of pinned epitome record, not full original Rhetoric.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "1",
+      "label": "62.(1,11)",
+      "source_grc_sha256": "3eec0480a51addf28980fb9dc755233454e47ce45625799306c51314e30d56c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Felten, Nicolai progymnasmata, 1913, pp. 60–79, supplementary Ac witness. Repeated Ac labels are editorial sigla, not running authorial text. Homer and Demosthenes quotations rendered as supplied.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "2",
+      "label": "69.(10,6)",
+      "source_grc_sha256": "94ddfab1f0133696dddc734e2cb358e885aa4cd0fb06ca7844a26e215aa5dec3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Comparison, ethopoeia and ekphrasis material follows order of pinned record. Variant φαιδρότητας vs σφοδρότητας noted; adopted main displayed reading. No independent manuscript collation.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "3",
+      "label": "74.(14,5)",
+      "source_grc_sha256": "ebf52b0f3dc63f9a8594b05894770ad412557c0c175dce1347f00f3af9d22a36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Duplicate corrupt apparatus phrase εἶδος ἢ Ac) εἶδος ἢ treated as duplicated editorial matter, not additional Greek text. Other parenthesized variants not incorporated into running translation; main readings provisional.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "4",
+      "label": "79.(15,5)",
+      "source_grc_sha256": "46b501390bcd56852cd3ad23181c83d80d7933c09420744dfa5b3d562d0e2cc0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Main readings adopted; variants preserved in original (μαρτυρῆσαν, λύομεν etc.). Bracketed redundant phrase not repeated. The catalogue extract is not all of Nicolaus' Progymnasmata.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
