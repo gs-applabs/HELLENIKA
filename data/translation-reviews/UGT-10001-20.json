@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1073,
-  "latest_subpackage": 1076,
+  "latest_subpackage": 1077,
   "scope": "Complete surviving works and collections in pinned inventory, starting with Julian Oration VIII",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9097,
-  "new_el_sections": 20,
-  "remaining_minimum_words": 904,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10211,
+  "new_el_sections": 21,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 3200,
       "qualifying_words": 3126,
       "git_blob": "1ca5d816aaec1b04c322d13834c4c5c53329a8c6"
+    },
+    {
+      "pass": 1077,
+      "work_id": "woy-aa",
+      "sections": 1,
+      "words": 1113,
+      "qualifying_words": 1114,
+      "git_blob": "407703d088d062e1094faaf13563291a6f41cd12"
     }
   ],
   "planned_works": [
@@ -57,6 +65,13 @@
       "title": "Κατὰ Ἀφθαρτοδοκητῶν",
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "woy-aa",
+      "title": "Βιβλιοθήκη, κῶδιξ σιβʹ",
+      "source_sections": 1,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-woy-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -336,9 +351,23 @@
         "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
         "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
       ]
+    },
+    {
+      "work_id": "woy-aa",
+      "ref": "1",
+      "label": "cod. 212",
+      "source_grc_sha256": "68de915ef25e3b0390fa9a14cd83d9f910b232113073904c597af673853e681c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Photius Bibliotheca cod. 212, 169b–171a: summary of Aenesidemus' lost eight Pyrrhonian Discourses, not the original eight books. Catalogue and parallel Greek witness identified. Distinguish Photius' own criticism in final paragraphs from reported skeptical position; technical κατάληψις, καταληπτικὴ φαντασία, προηγούμενα/ἀποπροηγούμενα retained or provisionally rendered. Exact edition, independent collation and possible overlap with other corpus witnesses pending.",
+      "source_references": [
+        "https://eulogikon.org/works/photius-bibliotheca-codex-212-woy-aa",
+        "https://www.tertullian.org/fathers/photius_01toc.htm",
+        "https://iep.utm.edu/ancient-greek-skepticism/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f3eb8825aca4c77c5d51b31e11194dffc7aaa752/data/library-audit/P1002/87e704675cbf/short-extra-woy-aa-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
