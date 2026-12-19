@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1036,
-  "latest_subpackage": 1042,
+  "latest_subpackage": 1046,
   "scope": "Complete pinned catalogue records: ancient metrics, patristic fragment and grammatical accentuation",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6724,
-  "new_el_sections": 26,
-  "remaining_minimum_words": 3277,
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10295,
+  "new_el_sections": 39,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately. Greek grammatical exempla retained and counted by existing method, not independently translated words.",
   "subpackages": [
     {
@@ -59,6 +59,38 @@
       "words": 1192,
       "qualifying_words": 1164,
       "git_blob": "d62bf16c4662af0bc2e74c74ab228e86950f6ca0"
+    },
+    {
+      "pass": 1043,
+      "work_id": "mmg-bi",
+      "sections": 5,
+      "words": 1120,
+      "qualifying_words": 1100,
+      "git_blob": "0554ddc5d43980f6d939abb4714e5dc8b0bab008"
+    },
+    {
+      "pass": 1044,
+      "work_id": "tva-ab",
+      "sections": 4,
+      "words": 1039,
+      "qualifying_words": 1032,
+      "git_blob": "32a772cd3daddd326123f72df029be431d9732ae"
+    },
+    {
+      "pass": 1045,
+      "work_id": "taq-aa",
+      "sections": 2,
+      "words": 667,
+      "qualifying_words": 570,
+      "git_blob": "55f5d33e31607ca5b5718ffa751e1d3fc9b57286"
+    },
+    {
+      "pass": 1046,
+      "work_id": "ayq-ad",
+      "sections": 2,
+      "words": 865,
+      "qualifying_words": 869,
+      "git_blob": "377c93b2b3879812dacb2d17dd0937a613e8b207"
     }
   ],
   "planned_works": [
@@ -102,6 +134,34 @@
       "title": "Περὶ τῶν ἰδίων δογμάτων",
       "source_sections": 7,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qmm-at-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bi",
+      "title": "Περὶ Ἁννίβα",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bi-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tva-ab",
+      "title": "Ἐπίδειξις Εὐαγγελική, Ἀποσπάσματα Βιβλίου ΙΕʹ",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tva-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "taq-aa",
+      "title": "Ἐπιστολὴ πρὸς Εὐλόγιον",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-taq-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ayq-ad",
+      "title": "Γνῶμαι",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ayq-ad-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -416,9 +476,173 @@
         "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
         "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
       ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "1",
+      "label": "2b,180,F 1",
+      "source_grc_sha256": "27b1487dc5545a595afdfff421115a403a73afaf98889d7e33ce1f88173074be",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "FGrHist 180 testimony excerpts of Polybius, not independent surviving narrative. Ellipsis between III 6 and III 30 is selection omission, not necessarily lost Greek.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "2",
+      "label": "2b,180,F 2",
+      "source_grc_sha256": "9ca1b61a0bec859f519a4330882380239cf845d259e8dd89be5a2fd14e2c6e8a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Parallel continuous text exists; excerpts preserved as selected. No missing sentences added or counted.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "3",
+      "label": "2b,180,F 3",
+      "source_grc_sha256": "4a9a154c2175d6458017a2539acb2c8eeb330ac724bdc7db0010ed9f43fd51a1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's polemic on historiography; no claim to independent biographical verification.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "4",
+      "label": "2b,180,F 4",
+      "source_grc_sha256": "e6059f33037563235f7d87f3a7e5cd0c21bacee94148ea1e349f6b063db58691",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial parenthetical identification translated; source selection distinct.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "5",
+      "label": "2b,180,F 5",
+      "source_grc_sha256": "26a36f45b1ead29c695597f32084057bd38aaff10daf4b2a216ed5cd1c540ec0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ellipses are excerpt boundaries. Carthage in Iberia denotes New Carthage; source text preserved. Potential overlap with full Polybius editions must be checked before corpus-wide unique word counting.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "d2f39f46b935891d82b5054571ab26f09d3f81971384f0f07d33a8b37f4cdd68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Surviving Book XV fragments only. Interpretive identification of kingdoms is Eusebius' theological reading. Explicit gap at ending retained; no independent Greek collation yet.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "dc32fa031d1be79137a026930f6789fc4bce891436e17b8f4b1257d7f327caa9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initial break preserved; not a reconstructed sentence.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "6f2f0d3e3ef011f3ed6c05a108efac652d9ac666a4d3cada1d9a4bfbf8577819",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Biblical quotations translated directly from supplied Greek, preserving author's citations.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "4",
+      "label": "5",
+      "source_grc_sha256": "da16fac1cddc3d7cee362c8d711b4cc160c35a71a90b54d8c21c32716030ee62",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numbering jumps from label 3 to 5; no missing fragment 4 invented. Theological content attributed to author.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "taq-aa",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "5b540628d29ee7ef570dc7220c444bf0bde42c5a7e6b05c6b988bf120b7f6c5a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dedicatory letter, not entire lexicon; context verified by Iranica and Schmidt catalogue. Bracketed appended instruction marked separately as editorial text.",
+      "source_references": [
+        "https://www.iranicaonline.org/articles/hesychius/",
+        "https://iucat.iu.edu/iub/2907867",
+        "https://eulogikon.org/works/hesychius-alexandria-letter-eulogius-taq-aa"
+      ]
+    },
+    {
+      "work_id": "taq-aa",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "ba2bfa3c57eeaed41f4c30687a2366bc8f0325d675c51ac920e40c7d0b3ba8e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of bracketed instruction, not independently attributed to Hesychius; exclude whole ref from qualifying word count.",
+      "source_references": [
+        "https://www.iranicaonline.org/articles/hesychius/",
+        "https://iucat.iu.edu/iub/2907867",
+        "https://eulogikon.org/works/hesychius-alexandria-letter-eulogius-taq-aa"
+      ]
+    },
+    {
+      "work_id": "ayq-ad",
+      "ref": "1",
+      "label": "215 (1t)",
+      "source_grc_sha256": "6bfeaeca4682ac5419f0ab899bf14ed676b5e4c57b60b1df65057b3cf154eb3a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gnomological anthology; maxims and ancient attributed authorship retained as transmitted. Repetitions within anthology are intentional, not new independent sayings. Historical social prescriptions are not editorial recommendations. Independent edition check pending.",
+      "source_references": []
+    },
+    {
+      "work_id": "ayq-ad",
+      "ref": "2",
+      "label": "216",
+      "source_grc_sha256": "cc22f2f4965a7332c72f796fe983b5d09f9ac0b40b65abb90401f03916d2004b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of Pittacus, then Cleobulus, Chilon, Solon, Thales. Repeated maxims retained in original sequence; independent edition check pending.",
+      "source_references": []
     }
   ],
-  "complete_draft_works": 6,
+  "complete_draft_works": 10,
   "technical_certification": "PENDING_CURRENT_COMMIT",
-  "editorial_only_refs": []
+  "editorial_only_refs": [
+    {
+      "work_id": "taq-aa",
+      "ref": "2",
+      "reason": "Continuation of bracketed editorial instruction; excluded from qualifying word count"
+    }
+  ]
 }
