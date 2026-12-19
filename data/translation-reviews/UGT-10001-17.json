@@ -1,0 +1,289 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-17",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1058,
+  "latest_subpackage": 1060,
+  "scope": "Anonymous Prolegomena to Aphthonius and Synesius Catastases; cumulative one million whitespace-word milestone",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 4089,
+  "new_el_sections": 18,
+  "remaining_minimum_words": 5912,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1059,
+      "work_id": "vng-ab",
+      "sections": 8,
+      "words": 1591,
+      "qualifying_words": 1591,
+      "git_blob": "ad39ab1d66f2297a421bd2b1e6e2f20efa6f8e4c"
+    },
+    {
+      "pass": 1060,
+      "work_id": "sys-ae",
+      "sections": 10,
+      "words": 2515,
+      "qualifying_words": 2498,
+      "git_blob": "9d281852535e7f572dfdfd42864ac65816bf7f22"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "vng-ab",
+      "title": "Προλεγόμενα εἰς Προγυμνάσματα",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "sys-ae",
+      "title": "Καταστάσεις",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "vng-ab",
+      "ref": "1",
+      "label": "14.73.(9t)",
+      "source_grc_sha256": "be5b4a1aeb650332536faa23fd0d9f22257f4239b9c855ed7e4cb19c357dc5e4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rabe XIV pp. 73–80; anonymous prolegomena distinct from Aphthonius' own textbook.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "2",
+      "label": "14.74",
+      "source_grc_sha256": "8de82d1f10d5dc5a854140c2aaa8dce76605502f2cd19a0497613ba5e5538a62",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Tripartite soul and ancient account of anger are the commentator's theoretical framework.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "3",
+      "label": "14.75",
+      "source_grc_sha256": "24872eb02e236da1cdf570e928f17c6080562fd36b0537a19b8acd7729aa96f6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terms χρεία, θέσις, κατασκευή and ἀνασκευή retained or glossed.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "4",
+      "label": "14.76",
+      "source_grc_sha256": "1785184c38951ec53befb6b021d2e9c80676456716043c7497e61f0997030b8a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Wordplay on Aphthonius and sophizō preserved; attribution Plato in square brackets remains provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "5",
+      "label": "14.77",
+      "source_grc_sha256": "2c50eec1818685736adcc12961c0e448c296c8570f4f825984301bcc6c8c9f47",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical contrast between preliminary and advanced exercises; ancient title as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "6",
+      "label": "14.78",
+      "source_grc_sha256": "ad43a87731a94a2c79c80b445fce804ff3218e26f7c7462fdbfe0292a7743967",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Four teaching methods; distinction between analysis and division preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "7",
+      "label": "14.79",
+      "source_grc_sha256": "d9258547639ccf642c299448147c84c5198b8e3f9b684d4e668ea4a905cf36e7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's unusual characterizations of styles preserved rather than normalized.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "8",
+      "label": "14.80",
+      "source_grc_sha256": "7b33772ddda1e7602d9c4e7a7adb0df7f0e45bea5d247bbf1d1a646bcefcb8ed",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Final sentence of pinned record; independent review pending.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "1",
+      "label": "1 t",
+      "source_grc_sha256": "a1ad75a02568e72508d9eb12d0c20f48ea046c2cdf231c2194c5896dff5567e1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "First speech, praise of Anysius; not conflated with later lament.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "2",
+      "label": "1 1",
+      "source_grc_sha256": "7c3fba708d836485e5930dbe6cc8cdd3e95c24d2b04b11a0e241ee2e66c9aeaf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical claims and polemical vocabulary attributed to speaker.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "3",
+      "label": "1 2",
+      "source_grc_sha256": "f43434436890d2b85efcf95b005b1f2ea8b4efc5089e0f770530d5555baf3f66",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical military appeal, not present-day recommendations; ethnonym retained provisionally.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "4",
+      "label": "1 3",
+      "source_grc_sha256": "da8b9ecf95eb376660d5d62b9883a4468da544ec0268f6d14f925a77e95cd1a0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two speeches meet in this record; title boundary retained.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "5",
+      "label": "2 1",
+      "source_grc_sha256": "6c224e176b34571c4a861bb539ee424050799b279e46aabec103819fce989a9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronological and administrative wording provisional; Panegyrical rhetoric not treated as independently verified history.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "6",
+      "label": "2 2",
+      "source_grc_sha256": "5a7ce6545e83b8b82de79c28dc0b3e7e55ca6a5ab763909258f9eb229cf9f837",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical military narrative and comparisons retained as literary material.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "7",
+      "label": "2 3",
+      "source_grc_sha256": "7bc6a85f4eb4ebaf9c34eb298626f99bd31cf26658a95224815ad6e3f81ea8d8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's hostile ethnographic language is historical rhetoric; casualty and captivity claims not independently verified.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "8",
+      "label": "2 4",
+      "source_grc_sha256": "a927715569adeb09015b3d6ed9b0fab4d7b85bfe3f9ff78341ff26ced14a3772",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Place name Cythera and genealogical claim retained.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "9",
+      "label": "2 5",
+      "source_grc_sha256": "5ea24a7107d1fe4fded2c1c4b8095070f4ce71e88cf769b5f7e6bcf4eefd369b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Allusions to Hesiod and liturgical setting preserved; independent review pending.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "10",
+      "label": "2 6",
+      "source_grc_sha256": "8bc2cdfcb829225b7e20e72fc345cdefe95d9856b84e4e99fec2b2777fbe9153",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Bracketed closing address kept separate as transmitted; difficult πτεροφόρος and ἀφυβρίσῃ provisional.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
