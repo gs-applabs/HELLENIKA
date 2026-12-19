@@ -1,0 +1,204 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-16",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1052,
+  "latest_subpackage": 1054,
+  "scope": "Synesius astrolabe and anonymous Paris declamation; target cumulative milestone 1M whitespace words",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 4196,
+  "new_el_sections": 11,
+  "remaining_minimum_words": 5805,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1053,
+      "work_id": "sys-aa",
+      "sections": 6,
+      "words": 2143,
+      "qualifying_words": 2143,
+      "git_blob": "90d4a3d9b9dbc50012d0ef2c1c9b1da92a2af0fb"
+    },
+    {
+      "pass": 1054,
+      "work_id": "rhg-aa",
+      "sections": 5,
+      "words": 2053,
+      "qualifying_words": 2053,
+      "git_blob": "a72e10cf793d6c07cee8b2e5a2fb9d9484626bde"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "sys-aa",
+      "title": "Πρὸς Παίωνιον περὶ Δώρου τοῦ Ἀστρολάβου",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-aa",
+      "title": "Διατριβὴ Πάριδος πρὸς τὴν Τρωικὴν βουλήν",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "sys-aa",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "48efeff061a6c1d54e09eb3dd9a8895b65a348c85a625779f4c4d2f21346ac7c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned Greek begins εὔλογον δέ; opening may be excerpted; full-work completeness not claimed. Homeric quotation translated directly. Parallel digital and historic edition catalogue identified.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-aa",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "2227f54cc1861184060764be7238b733bdb03c7992e0ee4ff3fcc71504b5911d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient historical assertions retained as author's rhetoric, not independently established facts.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-aa",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "9a59b4bd66396df2dd2361ecb972f0b29b802c4f0ab5efc8a94587cd429fba50",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult allusion to Decelea and Cynics; interpretation provisional. Theology is author's own framework.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-aa",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "99106b8f4467b1b888ed29af62160f397ee7d9635a7517693d1e3f62c868d974",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Teacher unnamed in this passage (traditionally Hypatia); no name interpolated. Technical term ἐξάπλωσις rendered development of surface; geometry review pending.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-aa",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "ba94cbffb9d6fbb8e76841a1032be6a74059356f61f433792a4cd5942911b41c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Astronomical and projection terminology provisional, especially ὑπεμβολαίᾳ and διηγάγομεν. Parallel Eulogikon text agrees with exported excerpt, not independent manuscript collation.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-aa",
+      "ref": "6",
+      "label": "5 (50)",
+      "source_grc_sha256": "5ab6ef4b4c024e50483cec9a35739670c39896213fdca53f6b603f1263626606",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two epigrams translated in four and eight lines respectively; no claim to matching original metre. Technical terms ἐποχάς, λοξώσεις and συναναφοράς need specialist review. Source says ἰσημερινόν twice; second occurrence interpreted as meridian on contextual grounds and flagged, not silently corrected in GRC.",
+      "source_references": [
+        "https://eulogikon.org/works/synesius-cyrene-gift-astrolabe-sys-aa",
+        "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe",
+        "https://ub.unibas.ch/cmsdata/spezialkataloge/poeba/poeba-003489997.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-sys-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-aa",
+      "ref": "1",
+      "label": "279 (1t)",
+      "source_grc_sha256": "bd38cf9d76b3704361ea697e4dea9ece6edf6f6d916e70ff7cad42916a038e8b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Anonymous fictional declamation; not historical testimony or authorial endorsement. Digital witnesses match incipit; no independent manuscript comparison.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-declamation-of-paris-to-the-trojan-senate/",
+        "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-aa",
+      "ref": "2",
+      "label": "280",
+      "source_grc_sha256": "e3bb3215a60960b03145c6e4cdb9833c62e7fe9745573a2a2af538ec21b1f2a2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Mythological narrative and contested accusation of coercion rendered as character's speech, not factual adjudication. Final syntax carries into next section.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-declamation-of-paris-to-the-trojan-senate/",
+        "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-aa",
+      "ref": "3",
+      "label": "281",
+      "source_grc_sha256": "6d63b15b6b6ec013a1155d70afe5290b72a1716251f5c9d3ccf3d78663f6ea04",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Argument is Paris' rhetorical self-defense, not validation of consent or divine compulsion. Bracketed textual variant omitted from running prose and retained in original.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-declamation-of-paris-to-the-trojan-senate/",
+        "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-aa",
+      "ref": "4",
+      "label": "282",
+      "source_grc_sha256": "200abfcf5afebddb55d2249173f4965be2909e6e4a5ee1520c82ddc45b29e8ec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient political and military rhetoric translated as literary context, not modern guidance. Difficult city analogy and lacuna-free source syntax provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-declamation-of-paris-to-the-trojan-senate/",
+        "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-aa",
+      "ref": "5",
+      "label": "283",
+      "source_grc_sha256": "f7a52e0417924ec0aad67be6ed8e11c546bd28e713672ffb6880c48b2b333d34",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Repeated ποι[ποι] and [μαι] treated as textual repetitions, not extra semantic content. Final exhortation retained.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-declamation-of-paris-to-the-trojan-senate/",
+        "https://eulogikon.org/works/anon-rhet-treatise-paris-trojan-senate-rhg-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/110878adcf6e990ebd247d42dce1c744204b7354/data/library-audit/P1002/87e704675cbf/short-extra-rhg-aa-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
