@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1063,
-  "latest_subpackage": 1065,
+  "latest_subpackage": 1066,
   "scope": "Apsines attributed On Figured Problems and subsequent complete draft records",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5504,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 4497,
+  "new_el_words": 7439,
+  "new_el_sections": 24,
+  "remaining_minimum_words": 2562,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 3221,
       "qualifying_words": 3158,
       "git_blob": "5475e9802958ddcd8757565b58f6d342e3e76a8d"
+    },
+    {
+      "pass": 1066,
+      "work_id": "sno-ao",
+      "sections": 6,
+      "words": 1941,
+      "qualifying_words": 1935,
+      "git_blob": "20538a0e65b585109540b8479f6bd17e7becf986"
     }
   ],
   "planned_works": [
@@ -50,6 +58,13 @@
       "source_sections": 10,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mkd-aa-source.json",
       "status": "DEFERRED_PROVENANCE_AND_RIGHTS_UNVERIFIED"
+    },
+    {
+      "work_id": "sno-ao",
+      "title": "Ἐπιστολαὶ Ἀμφίβολοι",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -314,9 +329,111 @@
         "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
         "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
       ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "1",
+      "label": "198 (t)",
+      "source_grc_sha256": "b7a688e1c3edb6bb9c652fb542a74ba366366b2feb95d6d49ac564f821eaf205",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Doubtful letters 198–201 in pinned witness; 198 corresponds to Wright 28. Bidez–Cumont reject Julianic attribution; Wright differs. Hesperia study discusses competing attribution and chronology. No claim of historical factuality; opening bracketed heading retained. Ancient penteteris uses inclusive counting.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "2",
+      "label": "198 (50)",
+      "source_grc_sha256": "28f7a425a339e25108a240b8f6dd9277c5d86a796f91684e6f589e3f042f289d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 198 continued. Civic contributions and procedural terminology translated provisionally. Independent Greek collation pending; consulted public-domain English parallel for identification only.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "3",
+      "label": "198 (100)",
+      "source_grc_sha256": "97c09a86a89f7515c95acef5855fdcc6ac5828c51abd400c8d8042c33f112a26",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 198 conclusion; following heading belongs to 199. Boundaries retained exactly as exported.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "4",
+      "label": "199 (t)",
+      "source_grc_sha256": "47b899fb1a2d873ce4915a0a8743ac839b11a3f584d46fd7da9507712b7fd257",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 199, Wright 70; following heading belongs to 200. Catalogue attribution uncertain.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "5",
+      "label": "200 (t)",
+      "source_grc_sha256": "00a2d76a9da0e6af5efe598686af98c45eb09d214558ab7b4ea9e2be8be80d74",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 200, Wright 68; following heading belongs to 201. Phrase 'our father' may refer to a teacher, retained literally.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "6",
+      "label": "201 (t)",
+      "source_grc_sha256": "d2bfbcb72ffd5e5ccd9dad457057c59aa32ed3938f2493faad7e02da93df2aa9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 201, Wright 69. Democritus anecdote is explicitly introduced as a possible story; Homeric reference to Helen and Telemachus retained by allusion. Author's ethnic rhetoric distinguished from editorial voice. Independent Greek collation pending.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
