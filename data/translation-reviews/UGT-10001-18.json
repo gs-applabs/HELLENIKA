@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1063,
-  "latest_subpackage": 1064,
+  "latest_subpackage": 1065,
   "scope": "Apsines attributed On Figured Problems and subsequent complete draft records",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2346,
-  "new_el_sections": 8,
-  "remaining_minimum_words": 7655,
+  "new_el_words": 5504,
+  "new_el_sections": 18,
+  "remaining_minimum_words": 4497,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 2368,
       "qualifying_words": 2346,
       "git_blob": "f3187279bc2f220b37e7ce05a4fc7e959e92e898"
+    },
+    {
+      "pass": 1065,
+      "work_id": "lgi-ai",
+      "sections": 10,
+      "words": 3221,
+      "qualifying_words": 3158,
+      "git_blob": "5475e9802958ddcd8757565b58f6d342e3e76a8d"
     }
   ],
   "planned_works": [
@@ -28,6 +36,20 @@
       "source_sections": 8,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "lgi-ai",
+      "title": "Ὑποθετικά ἢ Ἀπολογία ὑπὲρ Ἰουδαίων",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mkd-aa",
+      "title": "Εὐκράτης ἢ Περὶ τῶν Κοινῶν",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mkd-aa-source.json",
+      "status": "DEFERRED_PROVENANCE_AND_RIGHTS_UNVERIFIED"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
@@ -152,9 +174,149 @@
         "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
         "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
       ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "1",
+      "label": "191 (1t)",
+      "source_grc_sha256": "d6e9971630f4ad32a3f11b23633a35cd7f4fec3f114e69f4767fc25effcebd45",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cohn–Reiter, Philonis Alexandrini opera quae supersunt, editio minor VI, Berlin 1915, pp.191–200. Parallel Greek edition consulted; Eusebius VIII 5.11 and 6.1–2. Distinguish Eusebius's framing from Philo's apologetic argument.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "2",
+      "label": "192",
+      "source_grc_sha256": "359534ffd36eb3df6861d7520f842dac902560e3e47603600a3bcf4368b10020",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 6.3–6. Hypothetical alternatives, not verified historical claims; numbering retained where substantive text begins.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "3",
+      "label": "193",
+      "source_grc_sha256": "bf715e5f861d14f9bc24d3fd74de1bac090bdd0fa8fd2c327814a57cb2b1c611",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 6.7–10 and 7.1–2. Historical legal descriptions and punishments attributed to ancient author, not contemporary norms.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "4",
+      "label": "194",
+      "source_grc_sha256": "ffd4a8a92a7ab359707f66322ad4e60f4233eb30e9bb693a6f5143ffec5ccdce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.3–7. Historical laws and gender hierarchy as described by author; translation not endorsement. Difficult vow terminology requires review.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "5",
+      "label": "195",
+      "source_grc_sha256": "97c4845c4b39d9394e6827a480bcc4eda48a78e71fad0d4ab961633a19fce281",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.7–12. Bouzygian precepts preserved by name; agricultural and ethical terminology requires review.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "6",
+      "label": "196",
+      "source_grc_sha256": "0822df7398badaab27cc289b0b44c1a8045badf41b15e21be08528a13d19cf7b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.13–17. Sabbatical day and seventh year distinguished; historical medical analogy only.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "7",
+      "label": "197",
+      "source_grc_sha256": "070183593517d68d2670224047db397ad237c3bdc1a5b468798bc03445fb3913",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.18–21 and 10.18–19. Eusebius's introduction to second extract identified; parallel overlap with Eusebius corpus possible, not independently ruled out.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "8",
+      "label": "198",
+      "source_grc_sha256": "5b1e1ecbb436bc2d326764c9936a283ff4f2383e3e50efa4e2e1a8faa8b26cdd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.1–9. Essenes, historical account by Philo; communal property terms provisional.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "9",
+      "label": "199",
+      "source_grc_sha256": "9a37882d126280f37c7e95b1ae342a00165ef8f966a4bbd43e551d4f6a1594e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.10–17. Ancient author's generalizations about women conveyed as historical rhetoric, not endorsement; preserve context.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "10",
+      "label": "200",
+      "source_grc_sha256": "0725df1b304427b84bd97cb9040da99df6d812ec9c49eaee8bfafe8a555445c1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.18–19. Closing frame by Eusebius. Both surviving extracts in pinned edition covered, not a reconstruction of lost original work.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
