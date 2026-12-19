@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1052,
-  "latest_subpackage": 1055,
+  "latest_subpackage": 1056,
   "scope": "Synesius astrolabe and anonymous Paris declamation; target cumulative milestone 1M whitespace words",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5859,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 4142,
+  "new_el_words": 7092,
+  "new_el_sections": 20,
+  "remaining_minimum_words": 2909,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 1666,
       "qualifying_words": 1663,
       "git_blob": "39ee2b9ca44931b6e9a11d15554d1166059cf0a2"
+    },
+    {
+      "pass": 1056,
+      "work_id": "kkk-ag",
+      "sections": 2,
+      "words": 1255,
+      "qualifying_words": 1233,
+      "git_blob": "e8cd8a5c115cade4cea1c0c9c2bf0483151dd725"
     }
   ],
   "planned_works": [
@@ -57,6 +65,13 @@
       "title": "Βίος Θεοδοσίου",
       "source_sections": 7,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "kkk-ag",
+      "title": "Περὶ ἀπαθείας",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ag-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -314,9 +329,37 @@
       "work_id": "qay-ab",
       "status": "DEFERRED_OVERLAP_REVIEW",
       "note": "Homer biographies and Contest share traditional material (genealogy, names, oracle, riddle, death); check text-level overlap before counting new content."
+    },
+    {
+      "work_id": "kkk-ag",
+      "ref": "1",
+      "label": "55 (1t)",
+      "source_grc_sha256": "96d232c043e5b7013561ff0801adec5045b06aa92e988a4b14c1e3b0a30ed7b9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense 1909 work identity checked; opening excerpt preserved separately, not continuous with ref 2. Apathēia is philosophical freedom from passions, not modern indifference.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg1699.tlg008/",
+        "https://eulogikon.org/works/teles-megara-impassibility-kkk-ag",
+        "https://attalus.org/greek/teles.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/27ecbd560bcfb44af5cf63b6614a0eff984c6e5f/data/library-audit/P1002/87e704675cbf/short-extra-kkk-ag-source.json"
+      ]
+    },
+    {
+      "work_id": "kkk-ag",
+      "ref": "2",
+      "label": "62",
+      "source_grc_sha256": "e9e0f5cd4b012b904d35df596610dee69f22f6f3d6224121574e198d1dbdd134",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit gaps and supplied words retained. Difficult readings and examples require independent review. Historical Spartan rhetoric is attributed to the author; direct self-harm expression and injury analogies conveyed non-operationally, so this is not a fully literal edition. The surviving excerpt is not the lost original work.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg1699.tlg008/",
+        "https://eulogikon.org/works/teles-megara-impassibility-kkk-ag",
+        "https://attalus.org/greek/teles.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/27ecbd560bcfb44af5cf63b6614a0eff984c6e5f/data/library-audit/P1002/87e704675cbf/short-extra-kkk-ag-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
