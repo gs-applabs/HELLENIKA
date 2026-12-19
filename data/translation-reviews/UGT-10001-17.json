@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1058,
-  "latest_subpackage": 1062,
+  "latest_subpackage": 1063,
   "scope": "Anonymous Prolegomena to Aphthonius and Synesius Catastases; cumulative one million whitespace-word milestone",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8837,
-  "new_el_sections": 37,
-  "remaining_minimum_words": 1164,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10558,
+  "new_el_sections": 43,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -43,6 +43,14 @@
       "words": 2418,
       "qualifying_words": 2407,
       "git_blob": "61af16127f6d403c5dff38a8c70e2fb4a59053de"
+    },
+    {
+      "pass": 1063,
+      "work_id": "tds-aa",
+      "sections": 6,
+      "words": 1720,
+      "qualifying_words": 1721,
+      "git_blob": "0656c274d72c90b3c7ff006c09aa0811b4d7e72f"
     }
   ],
   "planned_works": [
@@ -72,6 +80,13 @@
       "title": "Βίος Γερασίμου",
       "source_sections": 10,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tds-aa",
+      "title": "Ὅτι ὁ Μονογενὴς Υἱὸς ἡμῶν Κύριος Ἰησοῦς Χριστός",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -569,9 +584,87 @@
         "https://www.pravenc.ru/text/1840445.html?reader=1",
         "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
       ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "cd0e68535685200a541794a9f6c7add52a7a04b4be72bec82e3befe9fa5bc94f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theodoret of Cyrus, PG 83, 1433–1440; incipit checked in parallel Greek witness. Biblical quotations translated as transmitted. Technical distinction between divine and human nature preserved.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "2",
+      "label": "83 1436",
+      "source_grc_sha256": "c2dadf3fd614289d55fcc0bd8947bee47b18fbf0019a79a669d8f6647eb9769e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The author's Christology and scriptural interpretations are presented as his own theological argument; no harmonization of quotations.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "3",
+      "label": "83 1436 (50)",
+      "source_grc_sha256": "65a137408147e856dc0d05dc07558224b3d3b8137f2358dfd385afe21cbdbbe6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two opposed Christological positions as characterized by author; no endorsement.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "4",
+      "label": "83 1437",
+      "source_grc_sha256": "9b7e4cb74b84b576d8a9c3a91e971b75b5dce0b42a0e17ac56d507c53a7cc6e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Patristic typological interpretation of Hebrews preserved; supplied punctuation only.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "5",
+      "label": "83 1437 (50)",
+      "source_grc_sha256": "1c65a80794f780ac41a2eac33a042b2d1dd2a4063910aa12863b49e5f2705759",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Imperial chronology retained as author's statement.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "6",
+      "label": "83 1440",
+      "source_grc_sha256": "abc24267e061a9ad719db554e87b4c49a331655fbbf2d94194c86cc78f402465",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Text corresponds to appendix to letter 151 in some editions; no indexed tds deltas found, but base corpus cross-work overlap not independently ruled out. Cyprian's death by fire is as transmitted, historically problematic (normally recorded as beheading); do not silently correct. Independent review pending.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 4,
+  "complete_draft_works": 5,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
