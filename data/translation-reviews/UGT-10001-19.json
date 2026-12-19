@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1067,
-  "latest_subpackage": 1070,
+  "latest_subpackage": 1071,
   "scope": "Epictetus surviving fragments in pinned inventory and subsequent complete draft records",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6667,
-  "new_el_sections": 16,
-  "remaining_minimum_words": 3334,
+  "new_el_words": 8353,
+  "new_el_sections": 22,
+  "remaining_minimum_words": 1648,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -35,6 +35,14 @@
       "words": 3034,
       "qualifying_words": 2994,
       "git_blob": "d50999376ed72a7634a4f1e058797289df6c6c57"
+    },
+    {
+      "pass": 1071,
+      "work_id": "qnq-ac",
+      "sections": 6,
+      "words": 1772,
+      "qualifying_words": 1686,
+      "git_blob": "77667d822a131dbe3bae36399e30b516a5d5c30f"
     }
   ],
   "planned_works": [
@@ -65,6 +73,13 @@
       "source_sections": 8,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tds-ae-source.json",
       "status": "DEFERRED_KNOWN_CROSS_WORK_OVERLAP"
+    },
+    {
+      "work_id": "qnq-ac",
+      "title": "Μονόβιβλον περὶ τοῦ μὴ πάντα τὰ ῥήματα κλίνεσθαι",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory and live index; Schenkl 1916 edition identification and initial comparison.",
@@ -287,9 +302,93 @@
         "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
         "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
       ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "1a652e2c2eb35b0e08b8c795edaa0404e20fd284f6ed6856cabf54505c37ed50",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Herodian, Lentz, Grammatici Graeci III.2 (1868), pp.779–784, fragments via Choeroboscus and Anecdota Oxoniensia. Preserve Greek inflection examples exactly as pinned; ancient grammatical assertions not modern universal rules. Callimachus quotation requires punctuation review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "2",
+      "label": "3,2 780",
+      "source_grc_sha256": "96dd1df4240ba8fbc2affb749e59a8d1e902d887403ac1fbfe96ca19ae936920",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz p.780; hypothetical unacceptable forms retained without normalizing; ὑπερβιβασμός translated as transposition.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "3",
+      "label": "3,2 781",
+      "source_grc_sha256": "0d8c1277c0099adb9737306f47611f5288152bea3fcb44a9b171988ba0324344",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz p.781; contradictory accent examples as pinned, no normalization; verify ἐὰν πηγῶ vs ἐὰν πηγνῶ and technical term κλιτικὴ ἔκτασις. An. at end belongs to next citation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "4",
+      "label": "3,2 782 (2)",
+      "source_grc_sha256": "eb6162a01fb98a0bc703b24befee84f78ed71e582bcd2f2b8dea44a4b701ee44",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz p.782; Anecdota Oxoniensia IV 338. Ancient source classification, lexical forms and exceptions preserved; specialist review required.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "5",
+      "label": "3,2 783",
+      "source_grc_sha256": "78735710303b270516531a67290f250245fa2e1399426bc128d49f5a26574b14",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz p.783. Pindar citation continues into ref 6 as in source. Ancient term ἀμετάβολον preserved; ἔγρω etc. retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "qnq-ac",
+      "ref": "6",
+      "label": "3,2 784",
+      "source_grc_sha256": "3100e054b111cd94cb2bbdbb42787c31f277cdfa1403dbd40a9494756048fb8f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz p.784. End of available excerpt; citation continues ref 5. No reconstruction of lost monograph.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A2/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0087.tlg018.1st1K-grc1%3A3/",
+        "https://ancientlibrary.net/aelius-herodian-on-verbs-not-conjugated-in-all-tenses-fragments/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3e1c6a2e45db9fe55787dd64baee9081c3b22f00/data/library-audit/P1002/87e704675cbf/short-extra-qnq-ac-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
