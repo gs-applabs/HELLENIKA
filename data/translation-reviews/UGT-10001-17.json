@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1058,
-  "latest_subpackage": 1060,
+  "latest_subpackage": 1062,
   "scope": "Anonymous Prolegomena to Aphthonius and Synesius Catastases; cumulative one million whitespace-word milestone",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4089,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 5912,
+  "new_el_words": 8837,
+  "new_el_sections": 37,
+  "remaining_minimum_words": 1164,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,22 @@
       "words": 2515,
       "qualifying_words": 2498,
       "git_blob": "9d281852535e7f572dfdfd42864ac65816bf7f22"
+    },
+    {
+      "pass": 1061,
+      "work_id": "rhg-ad",
+      "sections": 9,
+      "words": 2341,
+      "qualifying_words": 2341,
+      "git_blob": "ab7edb67c22aaf2cbe4ffd051a9d3aed943dcd84"
+    },
+    {
+      "pass": 1062,
+      "work_id": "vbs-ad",
+      "sections": 10,
+      "words": 2418,
+      "qualifying_words": 2407,
+      "git_blob": "61af16127f6d403c5dff38a8c70e2fb4a59053de"
     }
   ],
   "planned_works": [
@@ -42,6 +58,20 @@
       "title": "Καταστάσεις",
       "source_sections": 10,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-ad",
+      "title": "Εἰσαγωγὴ εἰς τὴν ῥητορικὴν τέχνην",
+      "source_sections": 9,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vbs-ad",
+      "title": "Βίος Γερασίμου",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -281,9 +311,267 @@
         "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
         "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
       ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "1",
+      "label": "6.33.(1t)",
+      "source_grc_sha256": "a1ddeea1e91b393b5a9b8df5d3c4b1e75f116c8755030c6fe7e40a73767bd323",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Walz, Rhetores Graeci VI 33–41; title and incipit verified in parallel digital witness derived from same corpus.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "2",
+      "label": "6.34",
+      "source_grc_sha256": "982e7331bccbceacfdea8b64793a2aabd7f9548ca46e8f54cb31cb950510e57a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric quotations rendered in prose; technical distinction between paradigm and comparison preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "3",
+      "label": "6.35",
+      "source_grc_sha256": "0c7178d440a9d1e2423aa4fbc22a2ded8b9b54f6d8aab42383f0d1f35b6dc951",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hypokrisis denotes rhetorical delivery, not modern hypocrisy.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "4",
+      "label": "6.36",
+      "source_grc_sha256": "b028b28d759e5cf582d3a006bb2f53856a78aec9a5a5dc22012740aabb24360d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient rhetorical advice translated as author's account; symmetry means proportion to subject.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "5",
+      "label": "6.37",
+      "source_grc_sha256": "4d6d738440294ac709bb56cef92a06dab80e43dd4c231425b67f60b6de22fe9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient zoological and biographical assertions retained as arguments, not modern scientific facts.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "6",
+      "label": "6.38",
+      "source_grc_sha256": "d00070d1ba543f5f5a8d51c0ed3799b28e8f519aed5010d8bce0b3c2bd5dbdd6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The medical analogy is historical, not clinical advice; conclusion of preceding quotation retained.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "7",
+      "label": "6.39",
+      "source_grc_sha256": "0966b25a5d143cd7706696bc30014eaf841b81ffd7f2248226263932784f225c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hermogenes' biography is an ancient tradition, not independently established.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "8",
+      "label": "6.40",
+      "source_grc_sha256": "ea59de0c73b741b1d21800ce7dd1b92b121d5d3200b25da855971f030304299d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stasis denotes issue or point of dispute; distinction between potential and actual preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "9",
+      "label": "6.41",
+      "source_grc_sha256": "7610ab4adbc97ccc8b1ccf3d34a231d378b7a0b94d492273baa816a22373acb1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Concluding distinction between constitution and production retained; independent collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "1",
+      "label": "175 (t1)",
+      "source_grc_sha256": "0c58d7456e73c60ce66c5e82094ce96b67edb0749bf374d19b1c86f1915410d7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Papadopoulos-Kerameus pp. 175–184; Patmos 188. Attribution to Cyril disputed by H. Grégoire (1904); preserve catalogue attribution only.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "2",
+      "label": "176",
+      "source_grc_sha256": "f157e6c5a6b31bea0da920946066eaef627138d03fe03d2967cdc7e771400fb3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Confessional descriptions attributed to hagiographer. Ascetic regimen is historical, not dietary advice.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "3",
+      "label": "177",
+      "source_grc_sha256": "3249581b771e51cf8d8a462cf60a7f8ca3051e54b8133ec16af3a25d9b5067b0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Material culture terms provisional: κιλικήσιον, κεντώνιον, ἐμβρίμιον, μαλάκια.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "4",
+      "label": "178",
+      "source_grc_sha256": "26575e975aee820d758929ff1ea38ded5408f7e63c43a10f56a0eff815203e9e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ascetic fasting described as hagiographical tradition, not advice or independently verified claim.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "5",
+      "label": "179",
+      "source_grc_sha256": "e976f27cdba94ca940e8ebbfd63dd521ff2a3e46c4884e0c16c6ddf3e2605ecf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Narrative attributed to Cyriacus; ancient hours not converted.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "6",
+      "label": "180",
+      "source_grc_sha256": "4ba677245a74dd4bce78519d1b628f1f305d854b8fda0c239e5286afd3748d58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Vision presented as reported religious narrative; lion story overlaps John Moschus Spiritual Meadow ch. 107; unique corpus words not certified.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "7",
+      "label": "181",
+      "source_grc_sha256": "5f1d382ce9fb588a6730923f54f5367af429f545dfafed446196732084d57940",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical animal treatment, not veterinary advice. Technical term for halter in following section provisional.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "8",
+      "label": "182",
+      "source_grc_sha256": "e368cbea5ed24f1189ea7aefec7f0c5daa45d0a478810da1900d64850b5b3e99",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lion narrative parallel tradition; no independent corpus-wide uniqueness claim.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "9",
+      "label": "183",
+      "source_grc_sha256": "9d42bc1706e7e2cf5faa848ed24a4b699472424c7ac9970dfbd3340193a62694",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Miraculous narrative and theological explanation retained as author's account.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "10",
+      "label": "184",
+      "source_grc_sha256": "5abea3e271d4b77baf43fc5ee0c31d6bc5be3a427403eb8ba4a5063ef7cbd0fc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Indiction chronology preserved; authorship remains disputed; editorial and witness review pending.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
