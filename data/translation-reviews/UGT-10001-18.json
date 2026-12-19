@@ -1,0 +1,160 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-18",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1063,
+  "latest_subpackage": 1064,
+  "scope": "Apsines attributed On Figured Problems and subsequent complete draft records",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2346,
+  "new_el_sections": 8,
+  "remaining_minimum_words": 7655,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1064,
+      "work_id": "rlm-aa",
+      "sections": 8,
+      "words": 2368,
+      "qualifying_words": 2346,
+      "git_blob": "f3187279bc2f220b37e7ce05a4fc7e959e92e898"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "rlm-aa",
+      "title": "Περὶ τῶν ἐσχηματισμένων προβλημάτων",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "rlm-aa",
+      "ref": "1",
+      "label": "407 (1t)",
+      "source_grc_sha256": "4ad4d36349d4caa0e6b3d2054d86d25e8e25d3fc27807378a60105f1d3b35921",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Spengel Rhetores Graeci I (1853) pp.407–414; manuscript catalogue identity checked. Opening bracketed passage reproduced as a quoted block; bracket status belongs to edition. Attribution traditional, not certified. Hypothetical rhetorical cases not historical assertions.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "2",
+      "label": "408",
+      "source_grc_sha256": "f1b7bc314f4747ce456a23428d1ebb3a36889a97f3ecfc2eb13c42089b0f992f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hypothetical declamations and death penalties presented as historical rhetorical teaching, not advice. Direct and indirect speech shifts retained.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "3",
+      "label": "409",
+      "source_grc_sha256": "edb63005c4d144e5526b806ee7c036fedee22c4a281f382f2dc6a78474d8d3f3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Defective syntax at δεῖ σε ἑαυτῷ; parallel digital witness has same reading. Gap marked, surviving words translated provisionally. Printed witness collation needed.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "4",
+      "label": "410",
+      "source_grc_sha256": "3e67c29fdcb8611066d89bdd1bb4ddbe6ffe2189fc3bb1cf4fc77e7a523f2e11",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Sicilian expedition, Mytilene, and Philip scenarios are rhetorical exercises, not verified historical events. Difficult syntax translated provisionally.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "5",
+      "label": "411",
+      "source_grc_sha256": "07de6bc0e1994a886b6c6ddc9f4c577ddd116179482c8a4d688cb88f25ddf3eb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient civic status terminology and rhetorical examples preserved; historical attribution not certified.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "6",
+      "label": "412",
+      "source_grc_sha256": "f633a3179f6fccb410b14d910d95397c277505635c5dddc825252cbb6df0e5d2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit source corruption at καὶ Δημοσθένει οὐκ ἔστι τὸν αὐτὶ τὴν πολιτείαν * σατε; gap marked without reconstruction. Opening sentence likewise uncertain.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "7",
+      "label": "413",
+      "source_grc_sha256": "39fe88df5d6b5263692a25c6e86fdd8450bd4fef35bffb1c04c2400cbc54c7df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult final hypothetical example; ambiguity kept rather than inventing missing context.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "8",
+      "label": "414",
+      "source_grc_sha256": "57185ec64f2af183cb7372dc0af7406d237c9a8046c77c13e46dde2a0d1f21a6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit end formula preserved; independent collation pending.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
