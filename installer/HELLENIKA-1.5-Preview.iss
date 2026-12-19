@@ -32,13 +32,15 @@
   #error Shared WPF library does not match the publish pin
 #endif
 #define ProductID "GSAppLabs.HELLENIKA.Preview15"
+#define PreviewVersion "1.5.0-alpha.15"
 [Setup]
 AppId={#ProductID}
 AppName=HELLENIKA 1.5 Preview
-AppVersion=1.5.0-alpha.15
+AppVersion={#PreviewVersion}
 AppPublisher=GS App Labs
 DefaultDirName={localappdata}\Programs\{#ProductID}
 DisableDirPage=yes
+DisableWelcomePage=no
 UsePreviousAppDir=no
 DefaultGroupName={#ProductID}
 DisableProgramGroupPage=yes
@@ -59,6 +61,11 @@ SetupIconFile=..\Hellenika.Desktop.Wpf\Resources\App15-preview.ico
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "greek"; MessagesFile: "languages\Greek.isl"
+[CustomMessages]
+english.RepairWelcome=The same preview version is installed. Setup will reinstall the preview program files. Your personal library profile is retained.
+greek.RepairWelcome=Η ίδια έκδοση Preview είναι εγκατεστημένη. Το Setup θα επανεγκαταστήσει τα αρχεία της εφαρμογής. Το προσωπικό προφίλ βιβλιοθήκης διατηρείται.
+english.RepairVersionRequired=Repair requires the same installed preview version and its isolated installation directory.
+greek.RepairVersionRequired=Η επιδιόρθωση απαιτεί την ίδια εγκατεστημένη έκδοση Preview και τον απομονωμένο φάκελό της.
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 [Files]
@@ -71,9 +78,40 @@ Name: "{autodesktop}\HELLENIKA 1.5 Preview"; Filename: "{app}\{#PreviewExe}"; Ta
 Filename: "{app}\{#PreviewExe}"; Parameters: "--play-preview-intro"; Description: "Play the approved HELLENIKA introduction"; Flags: postinstall skipifsilent unchecked nowait runasoriginaluser
 #endif
 [Code]
+// Explicit /REPAIR=1 never silently becomes a fresh install or downgrade.
+// Same-version normal setup also presents the existing reinstall path.
+function PreviewRepairRequested: Boolean;
+begin
+  Result := ExpandConstant('{param:REPAIR|0}') = '1';
+end;
+
+function ExactPreviewInstalled: Boolean;
+var
+  Version, Location, Key: String;
+begin
+  Key := 'Software\Microsoft\Windows\CurrentVersion\Uninstall\{#ProductID}_is1';
+  Result := False;
+  if not RegQueryStringValue(HKCU, Key, 'DisplayVersion', Version) then Exit;
+  if Version <> '{#PreviewVersion}' then Exit;
+  if not RegQueryStringValue(HKCU, Key, 'InstallLocation', Location) then Exit;
+  Result := CompareText(RemoveBackslashUnlessRoot(Location),
+    RemoveBackslashUnlessRoot(ExpandConstant('{localappdata}\Programs\{#ProductID}'))) = 0;
+end;
+
+procedure InitializeWizard;
+begin
+  if ExactPreviewInstalled then
+    WizardForm.WelcomeLabel2.Caption := CustomMessage('RepairWelcome');
+end;
+
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 begin
   Result := '';
+  if PreviewRepairRequested and not ExactPreviewInstalled then
+  begin
+    Result := CustomMessage('RepairVersionRequired');
+    Exit;
+  end;
   if CompareText(ExpandConstant('{app}'), ExpandConstant('{localappdata}\Programs\{#ProductID}')) <> 0 then
     Result := 'Preview must use its isolated installation directory.';
 end;
