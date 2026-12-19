@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1046,
-  "latest_subpackage": 1048,
+  "latest_subpackage": 1050,
   "scope": "Teles On Exile and pseudo-Ecphantus On Kingship",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3424,
-  "new_el_sections": 8,
-  "remaining_minimum_words": 6577,
+  "new_el_words": 6622,
+  "new_el_sections": 16,
+  "remaining_minimum_words": 3379,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,22 @@
       "words": 1839,
       "qualifying_words": 1834,
       "git_blob": "1213a305037824acf625d2ac4becb20f92c90767"
+    },
+    {
+      "pass": 1049,
+      "work_id": "kkk-ae",
+      "sections": 2,
+      "words": 1927,
+      "qualifying_words": 1900,
+      "git_blob": "a2efff7805d3f6e6fd9cf9051b1403ab53ecaa61"
+    },
+    {
+      "pass": 1050,
+      "work_id": "pzk-aa",
+      "sections": 6,
+      "words": 1332,
+      "qualifying_words": 1298,
+      "git_blob": "f0c285386fc48a1b0d6bf42bc9d587fe0036ea30"
     }
   ],
   "planned_works": [
@@ -42,6 +58,20 @@
       "title": "Περὶ βασιλείας",
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-gqs-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "kkk-ae",
+      "title": "Περὶ αὐταρκείας",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "pzk-aa",
+      "title": "Βίος Σεκούνδου",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-pzk-aa-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -155,9 +185,103 @@
         "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
         "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
       ]
+    },
+    {
+      "work_id": "kkk-ae",
+      "ref": "1",
+      "label": "13",
+      "source_grc_sha256": "bbe17ee72ca208c372fffb7b02b22fe928d9ca0aeba670fbdbc872322f4f0c3c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense 1909, pp. 5–13, opening and internal page markers checked against Attalus; the explicit internal gap is retained. The source's snake analogy is paraphrased without practical handling directions; source remains unchanged. Historical claims about poverty are not editorial advice.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html"
+      ]
+    },
+    {
+      "work_id": "kkk-ae",
+      "ref": "2",
+      "label": "20",
+      "source_grc_sha256": "67f797b0d0cc1dc61f84cb4142a546ab3d685e2067328bf2371fcc4332062df4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense pp. 14–20; includes philosophical discussion of death and traditional Socratic anecdotes, attributed to the author; several gaps preserved. Explicit editorial note distinguishes historical views from contemporary guidance. Some phrasing is contextual paraphrase; independent review pending.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "1",
+      "label": "68 (t)",
+      "source_grc_sha256": "c7bf5beb3b82da8699f35d8e0bb7cc00ca7ac9c79dc0fdbacf1236e8ea4e9a51",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Anonymous literary Life, not verified historical biography; misogynistic premise belongs to the ancient narrative. Greek source monetary notation ν = 50.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "2",
+      "label": "70",
+      "source_grc_sha256": "4ec03dc305290ec1cd724f47b6ade2876c7992a0779bef68586c81a7f588e6df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit source ellipsis preserved; sensitive episode rendered non-graphically and without added sexual detail.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "3",
+      "label": "72",
+      "source_grc_sha256": "559858059c5300a14cf38de172aa361bb5a6cb36af45601a51688e09cd304dfd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical narrative of imperial test; execution threat paraphrased without procedural detail.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "4",
+      "label": "74",
+      "source_grc_sha256": "c5371bdc76b18f3cf95448c7c612dd5f6d6a09ac0ea8d74463df6335dc2fae6b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Threat scene rendered in non-graphic condensed form; source unchanged. The introductory answer is present, not the subsequent full question-and-answer collection.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "5",
+      "label": "76",
+      "source_grc_sha256": "32c5b98da613cad0e3d00c2ddd8cf80d5c4c97c2784b7696fb3831e0c00ff3e7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source explicitly marks a substantial crux; provisional reading of the restored words and difficult syntax, not claimed as recovered. External reference establishes work identity only.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "6",
+      "label": "78",
+      "source_grc_sha256": "c796dabe5fee6993d5336eeba03d4f1b6fd900bf71bb6230696af5675d69343c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Catalogue excerpt ends before full question-answer section. No completion of absent answers claimed.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 4,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
