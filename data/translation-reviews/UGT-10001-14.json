@@ -1,0 +1,220 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-14",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1036,
+  "latest_subpackage": 1039,
+  "scope": "Complete pinned catalogue records: ancient metrics, patristic fragment and grammatical accentuation",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 3495,
+  "new_el_sections": 13,
+  "remaining_minimum_words": 6506,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately. Greek grammatical exempla retained and counted by existing method, not independently translated words.",
+  "subpackages": [
+    {
+      "pass": 1037,
+      "work_id": "ppu-aa",
+      "sections": 6,
+      "words": 1175,
+      "qualifying_words": 1164,
+      "git_blob": "cfe440a019cb0fe6ecea1f5eb9be908d1e9072f2"
+    },
+    {
+      "pass": 1038,
+      "work_id": "qsg-bx",
+      "sections": 3,
+      "words": 1431,
+      "qualifying_words": 1421,
+      "git_blob": "7abb791c0d65d91419bac6811c8fb1e95ecf8d9d"
+    },
+    {
+      "pass": 1039,
+      "work_id": "vdq-ah",
+      "sections": 4,
+      "words": 920,
+      "qualifying_words": 910,
+      "git_blob": "238bab467d2ab8ce6c5048749b5b8860c57d7b5f"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "ppu-aa",
+      "title": "Κεφάλαια εἰς τὴν Προοίμιον Σχολίων εἰς Πινδάρου",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ppu-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qsg-bx",
+      "title": "Περὶ τοῦ Κόσμου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qsg-bx-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vdq-ah",
+      "title": "Περὶ τόνου",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "ppu-aa",
+      "ref": "1",
+      "label": "306 (12t)",
+      "source_grc_sha256": "f63f6fa61d9132f0b0270e1e52abfd6727daf52204ea0a232a782c58276ea1c9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Capitula a–b; ancient cosmological explanation retained. Chapter b and c give different directions of movement; do not harmonize.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "2",
+      "label": "307",
+      "source_grc_sha256": "c9d9d2bdc2c77e2f18cc0cfeff715a57e868f11397339fae8befdfb9b0171d36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Capitula c–d; 4+8+16=28; source's account of chorus movement differs from b.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "3",
+      "label": "308",
+      "source_grc_sha256": "a453b4ecf9e17f9a8dad1eb0fe5d44cf1e7f0a30380f1da44212f9addfe4aa8f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Digital metrical signs lack many breves. Translation follows explicit verbal descriptions, not invented source symbols. Original examples retained; choriamb clause uncertain.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "4",
+      "label": "309",
+      "source_grc_sha256": "309900dea139600a39b32e5dcde8cac8c1aebc88a928dcd67dc33e3200671c0b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Complete 16 tetrasyllabic feet with 4 epitrites and dispondee; arithmetic ratio 4:3 preserved.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "5",
+      "label": "310",
+      "source_grc_sha256": "d0c0697646892fd83b85589e7af2f9fc15977b462c40344addf071b69d7fc6bc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve source's eight-name list and subsequent mention of Sappho without silently adding her to list.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "6",
+      "label": "311",
+      "source_grc_sha256": "7196c886ca6d37aef2dcb2800866f10e887ac037ea99a9cf0a636f3792673c55",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Syntax of opening definition difficult; provisional interpretation. Ptolemy's identity disputed; Montanari discusses transmission.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "78a13c2f4aaa9ccd5fc3755ec6ee892d64241a76092428eedd28bd4191186ed7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Complete pinned catalogue fragment only; not entire lost De universo. Traditionally ascribed to Hippolytus, also transmitted under Josephus; authorship uncertain. Migne/ANF parallel identification. Source pronoun inconsistency explicitly marked.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "6e245fdc48dfeb25221a4e20077c21dbc484905b7bdbbc8020612d9429d9309a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical Christian eschatological argument translated as author's theological position. ANF shorter witness does not establish full collation of this longer Greek version; disputed syntax retained.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "3",
+      "label": "(100)",
+      "source_grc_sha256": "a1d27ee6c6497bd8462092acf13a0476f4934c8eb08f72c47c25e174711b6856",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing biblical paraphrase follows pinned Greek; no modern copyrighted translation imported.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "1",
+      "label": "198 (1t)",
+      "source_grc_sha256": "13dea345db27635e59a753aa5b64920fbbac8f29cfdbbc2368cccb3714071c3a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source heading identifies Theodosius Alexandrinus; manuscript reference as transmitted. Original grammatical forms retained as examples, not modern vocabulary.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "2",
+      "label": "199",
+      "source_grc_sha256": "1b6fe1ad1de0f8bca6dfbf1c1700830c30160b22956fc8857ccca0afba2951f1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical accent rules; source sic readings and examples kept, independent witness still to be verified.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "3",
+      "label": "200",
+      "source_grc_sha256": "6c4f20d6d4670a564b1aa02ef657949032138f97663c1de3dd74144123caf2a3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare example διΐ preserved as transmitted; historical terminology.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "4",
+      "label": "201",
+      "source_grc_sha256": "02b90504be43d7f7b14207b0d2a6b5ec203d85f06aa0bf0b20f96f7b108a2138",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinguish optative and infinitive; source's exceptions retained, independent collation pending.",
+      "source_references": []
+    }
+  ],
+  "complete_draft_works": 3,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
