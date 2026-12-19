@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1073,
-  "latest_subpackage": 1075,
+  "latest_subpackage": 1076,
   "scope": "Complete surviving works and collections in pinned inventory, starting with Julian Oration VIII",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5971,
-  "new_el_sections": 14,
-  "remaining_minimum_words": 4030,
+  "new_el_words": 9097,
+  "new_el_sections": 20,
+  "remaining_minimum_words": 904,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 2074,
       "qualifying_words": 1968,
       "git_blob": "bff4beab9d9c5b4747806c1e1b47290866fa5d13"
+    },
+    {
+      "pass": 1076,
+      "work_id": "uxw-ah",
+      "sections": 6,
+      "words": 3200,
+      "qualifying_words": 3126,
+      "git_blob": "1ca5d816aaec1b04c322d13834c4c5c53329a8c6"
     }
   ],
   "planned_works": [
@@ -42,6 +50,13 @@
       "title": "Ἀναφορικός",
       "source_sections": 4,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-lao-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "uxw-ah",
+      "title": "Κατὰ Ἀφθαρτοδοκητῶν",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -243,9 +258,87 @@
         "https://mathshistory.st-andrews.ac.uk/Biographies/Hypsicles/",
         "https://github.com/gs-applabs/HELLENIKA/blob/bb50812bc114320cb1348dc3520d61aaee51a4b1/data/library-audit/P1002/87e704675cbf/short-extra-lao-ab-source.json"
       ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "ad7e5ebd18b83c39e25dd1a517ec91bd4d7fd4dc5754e3f6dcb3fffdee62a55b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "John of Caesarea, Adversus Aphthartodocetas, CPG 6857, CCG 1 (1977). Bibliographic identity and initial Greek parallel identified; not independent collation. Retain historical polemical voice; φθαρτός/ἄφθαρτος are theological categories.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "9ce7e195957dff434667ca044782b62c7881202c7c4feaeb025614bac042678c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinction between corruptibility and actual dissolution; quotations of biblical and patristic texts rendered from pinned witness. Justin attribution is transmitted, not authenticated.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "3",
+      "label": "(100)",
+      "source_grc_sha256": "08ebe2e7f5730229faa1842504e5a080d8d5a94422f42e2a0853db2b961b6741",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Patristic anthology; exact source and attribution of individual quotations pending. Do not equate reported quotations with critically established authorship.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "4",
+      "label": "(150)",
+      "source_grc_sha256": "fad3f776eafc7f9463cc4e86831505f7f4a4a08d4345bb0690935c93f668512e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cyril and Chrysostom citations, editorial crux πρᾶττόν τε noted; numbering 20 continues in next record.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "5",
+      "label": "(200)",
+      "source_grc_sha256": "cc5f68b0ca9efef0c7dcf205582045021424c038cbe58357419609b8d43a8c6b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Multiple senses of incorruptibility; crux ὡς κατὰ γνώμην unresolved, no silent conjectural emendation. Historical physiology not modern medical advice.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-ah",
+      "ref": "6",
+      "label": "(250)",
+      "source_grc_sha256": "8aaa4438b81c89a3a2fdfacea6929fb365fe18fcd5b87c274adc76fbb84fd36e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Multiple damaged and supplied readings; Hippolytus quotation lacuna, Gregory passage incomplete, final sentence cut off in source. No reconstruction beyond available readings. No identical whole-record hashes with P331/P797/P1070; cross-author patristic excerpt overlap remains possible and must be reviewed.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/aduersus-aphthartodocetas/corpus-christianorum-series-graeca-1",
+        "https://catholiclibrary.org/library/view?docId=%2FFathers-Synchronized-EN%2FJoannis_Presbyter__Adversus_Aphthartodocetas.en.html%3Bchunk.id%3D00000003",
+        "https://github.com/gs-applabs/HELLENIKA/blob/3d285283c747d5aa5e6bfaf536428c1c8de0e063/data/library-audit/P1002/87e704675cbf/short-extra-uxw-ah-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
