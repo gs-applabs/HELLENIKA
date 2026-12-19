@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1077,
-  "latest_subpackage": 1078,
+  "latest_subpackage": 1079,
   "scope": "Complete surviving works and collections in pinned inventory",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 1752,
-  "new_el_sections": 8,
-  "remaining_minimum_words": 8249,
+  "new_el_words": 4522,
+  "new_el_sections": 15,
+  "remaining_minimum_words": 5479,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -19,6 +19,14 @@
       "words": 1838,
       "qualifying_words": 1752,
       "git_blob": "4362cf399a303dcef5ddc287e0f4861cd8c62548"
+    },
+    {
+      "pass": 1079,
+      "work_id": "vdq-ab",
+      "sections": 7,
+      "words": 3102,
+      "qualifying_words": 2770,
+      "git_blob": "f54750480d6c50984dc6d23a65edf8fb227d19c3"
     }
   ],
   "planned_works": [
@@ -32,6 +40,13 @@
     {
       "work_id": "vls-aa",
       "status": "DEFERRED_MODERN_EDITION_RIGHTS_REVIEW"
+    },
+    {
+      "work_id": "vdq-ab",
+      "title": "Περὶ κλίσεως τῶν εἰς ων βαρυτόνων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
   "source_audit": "Pinned P1002 inventory and live index; Miller 1868 pp399–406 identified, later reprint pagination consistent. vls-aa identified in Ebbesen 1980, rights review pending; mkd-aa and ibg-ab remain deferred.",
@@ -156,9 +171,93 @@
         "https://de.wikisource.org/wiki/RE%3ADidymos_8",
         "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
       ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "1",
+      "label": "16 (12t)",
+      "source_grc_sha256": "d0e21203fc4bfa3d744a2e7d339d9defd1817cdc476035f42c52e34837e12129",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theodosius Alexandrinus, Peri kliseos ton eis on barytonon, Hilgard 1887, GG IV.1, pp.16–22; bibliographic locator confirmed via Dickey, independent print collation pending. Greek paradigms retained; ancient quantitative rules are reported, not modern prescriptions.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "2",
+      "label": "17",
+      "source_grc_sha256": "e63c1c0d4231d38506c865707a0b62b46a837dd9416efe41849c39f35011a33f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical term παρώνυμα retained; ancient etymological derivations not necessarily historically valid. Mark alternate accents and bracketed forms via pinned Greek.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "3",
+      "label": "18",
+      "source_grc_sha256": "42f4cace7c56b37c26d4ef385c6b0aa46c337ae9eb49b21936b7efa5c8e364f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain participial and compound declensions, poetic alternatives; source references preserved in Greek witness. Verify κνώδων and proper-name glosses.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "4",
+      "label": "19",
+      "source_grc_sha256": "fe9952a8216960f6ef8d5e4a1e01c823deb68fbec8d1e0b289e6fcfb7451e964",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve distinction of διπλά, δασέα, ψιλά; ancient categories not modern phonetic descriptions. Uncertain glosses of Γράσων and mythological names require review.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "5",
+      "label": "20",
+      "source_grc_sha256": "03796a6192e1da03fd49ed89e45b2b994d7b9c507d6b41f9681717ccf538e6e0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀμετάβολα rendered as traditional grammatical category, not phonological analysis. Greek examples retained, including Λάκων exception.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "6",
+      "label": "21",
+      "source_grc_sha256": "1a436135361bb450c369f75ddac7ab4d236e3b0290c6a75d744ac458b595db94",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Printed citation of Myrtilus and Plato and individual paradigms require specialist collation. Preserve traditional etymology as source claim.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "7",
+      "label": "22",
+      "source_grc_sha256": "af4ddcc68a21fb1614fc9e32b29ae63a313af3f940330467b249771064dd31bb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Full seven pinned records. Previous Theodosius P1039 distinct labels and no matching entire-record hashes. Cross-corpus quotation overlap unverified.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
