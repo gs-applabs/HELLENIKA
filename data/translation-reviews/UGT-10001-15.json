@@ -1,0 +1,163 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-15",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1046,
+  "latest_subpackage": 1048,
+  "scope": "Teles On Exile and pseudo-Ecphantus On Kingship",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 3424,
+  "new_el_sections": 8,
+  "remaining_minimum_words": 6577,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1047,
+      "work_id": "kkk-ah",
+      "sections": 2,
+      "words": 1593,
+      "qualifying_words": 1590,
+      "git_blob": "5f9ce3657176cba8994099818b11d4b85d40c3af"
+    },
+    {
+      "pass": 1048,
+      "work_id": "gqs-aa",
+      "sections": 6,
+      "words": 1839,
+      "qualifying_words": 1834,
+      "git_blob": "1213a305037824acf625d2ac4becb20f92c90767"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "kkk-ah",
+      "title": "Περὶ φυγῆς",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "gqs-aa",
+      "title": "Περὶ βασιλείας",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-gqs-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "kkk-ah",
+      "ref": "1",
+      "label": "23",
+      "source_grc_sha256": "4ffe847ed4b253b25534dbe9e881d2938b9b0776ac51fae6c6447f41e6b59227",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Attalus Greek text, Hense pp. 21–23, aligned at opening and end. Historical philosophical argument; allusions retained.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah30426"
+      ]
+    },
+    {
+      "work_id": "kkk-ah",
+      "ref": "2",
+      "label": "32",
+      "source_grc_sha256": "edbdd3f9ae93794e321f0d50eda512d33983ff9f1e745a5b2e10789a981657b9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense pp. 24–32 are present inside this record despite terminal label 32. Both explicit lacunae near the end agree with Attalus lines 92 and 97; no conjectural text added. Dialogue punctuation supplied editorially; some difficult syntax and the marked crux remain for independent review.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah30426"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "1",
+      "label": "79 (1t)",
+      "source_grc_sha256": "d88c33f409321b9bb2195747cfeeb615fcf33fe49dbc1780cc780c95cde36b4a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 6.22 and IV 7.64; pseudo-Pythagorean attribution and dating debated, as documented in Ktema 45. Doric source preserved; lacuna in cosmic hierarchy not supplied.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "2",
+      "label": "80",
+      "source_grc_sha256": "76638f56af7703a481df0e169792eaa48318c72ec1c9b4f19b5955a918a28f9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult Doric syntax translated provisionally; no manuscript-level restoration claimed.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "3",
+      "label": "81",
+      "source_grc_sha256": "6f282f9374610e504fe2405dd2357da808312b88662254e8cab00f384a8460f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Political analogy reflects author’s ideal of monarchy; not an editorial endorsement. Distinguish κοινωνία from simple association.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "4",
+      "label": "82",
+      "source_grc_sha256": "4c000fde41fb55fb6401dcd995aef9e78c212249c4c5bba72cc6ce51e95d3860",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 7.65 begins within record. Terms self-sufficiency, imitation and benevolence maintained consistently.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "5",
+      "label": "83",
+      "source_grc_sha256": "a015fe634ddaddab7eb8d4724444544dfe87eabed3afae465910c52040118d51",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 7.66 starts within record. Bracketed conjectural sentence translated as supplied; textual uncertainty pending review.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "6",
+      "label": "84",
+      "source_grc_sha256": "97793180c37c8395e56e40790afc38bfeb33275f3ac0db19d513cdf558e1b5d6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing Thesleff p. 84 fragment. Full catalogue record translated, not a reconstruction of any lost original.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
