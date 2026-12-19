@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1067,
-  "latest_subpackage": 1072,
+  "latest_subpackage": 1073,
   "scope": "Epictetus surviving fragments in pinned inventory and subsequent complete draft records",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9956,
-  "new_el_sections": 29,
-  "remaining_minimum_words": 45,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10270,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -51,6 +51,14 @@
       "words": 1695,
       "qualifying_words": 1603,
       "git_blob": "5201a71bdff7acc963c813672fee9e82a6a70929"
+    },
+    {
+      "pass": 1073,
+      "work_id": "mmg-bd",
+      "sections": 2,
+      "words": 461,
+      "qualifying_words": 314,
+      "git_blob": "e76663859b0ffcdb79d360ef03b09950b913e524"
     }
   ],
   "planned_works": [
@@ -94,6 +102,13 @@
       "title": "Ὀνόματα Ἐποχῶν Ἀποσπάσματα",
       "source_sections": 7,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bd",
+      "title": "Ὀλυμπιονῖκαι",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bd-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -506,9 +521,37 @@
         "https://ancientlibrary.net/aristophanes-of-byzantium-lexeis-fragments/",
         "https://github.com/gs-applabs/HELLENIKA/blob/874434a443e8a96f93dd2a5d148a65690d9465dc/data/library-audit/P1002/87e704675cbf/short-extra-klo-ag-source.json"
       ]
+    },
+    {
+      "work_id": "mmg-bd",
+      "ref": "1",
+      "label": "3b,415,F 1",
+      "source_grc_sha256": "965c3861a363b654a98c47ad8991d900c952be7648b69f0eceded4a36145875d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Anonymous Olympic victors list, P.Oxy. II 222, British Library Papyrus 1185 verso; Grenfell and Hunt 1899 pp.85–95; CPP 325. Column I Olympiads 75–78. Source supplements in names indicated by brackets; some reconstructed toponyms retain source uncertainty. No facsimile collation. keles rendered as horse race, hoplite race as hoplitodromia; uncertain marginal annotations retained. Names and places not independently verified.",
+      "source_references": [
+        "https://searcharchives.bl.uk/catalog/040-002105276",
+        "https://relicta.org/cpp/detail.php?CPP=325",
+        "https://searcharchives.bl.uk/catalog/040-003616323",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff4a677af9527524d423520279f4bffca48c140f/data/library-audit/P1002/87e704675cbf/short-extra-mmg-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "mmg-bd",
+      "ref": "2",
+      "label": "3b,415,F 2",
+      "source_grc_sha256": "fa94e3fde4a55d9e06164cee9c92c2bff4581e560a5451f90af8bb4ea87c9168",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Column II Olympiads 81–83; bracketed reconstructed events and origins retained as supplements, not counted as certain papyrus text. The 96th Olympiad fragment Papyrus 2932 is a separate witness and not translated here. Two pinned records covered; independent papyrological collation pending.",
+      "source_references": [
+        "https://searcharchives.bl.uk/catalog/040-002105276",
+        "https://relicta.org/cpp/detail.php?CPP=325",
+        "https://searcharchives.bl.uk/catalog/040-003616323",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff4a677af9527524d423520279f4bffca48c140f/data/library-audit/P1002/87e704675cbf/short-extra-mmg-bd-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 5,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
