@@ -1,0 +1,70 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-19",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1067,
+  "latest_subpackage": 1068,
+  "scope": "Epictetus surviving fragments in pinned inventory and subsequent complete draft records",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2432,
+  "new_el_sections": 2,
+  "remaining_minimum_words": 7569,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1068,
+      "work_id": "ojw-aa",
+      "sections": 2,
+      "words": 2462,
+      "qualifying_words": 2432,
+      "git_blob": "b89d1a2ce82c6836315b88a7ee2935c8fc2567c9"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "ojw-aa",
+      "title": "Ἀποσπάσματα Διατριβῶν Ἐπικτήτου",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ojw-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory and live index; Schenkl 1916 edition identification and initial comparison.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "ojw-aa",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "fe715d565ad2049eeccba61d44298dd45e7b03c7b1e1d0123174e84cd8d03866",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Schenkl, Teubner 1916, Dissertationum Epictetearum fragmenta; compare Perseus 1. Heading marked crux περὶ οὐσίας; provisional translation. Pinned export splits fragment 1 across refs 1 and 2; retain this boundary.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0557.tlg003.perseus-grc2/",
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0557.tlg003.perseus-grc2%3A1-5/",
+        "https://el.wikisource.org/wiki/Αποσπάσματα_(Επίκτητος)",
+        "https://eulogikon.org/works/epictetus-fragments-ojw-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f1d80e77dbe7863dfbac3562328bde5ef9136de9/data/library-audit/P1002/87e704675cbf/short-extra-ojw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "ojw-aa",
+      "ref": "2",
+      "label": "36",
+      "source_grc_sha256": "a758b0e9e3a761898bbf9786159a190793d90ea0dd1be6a3ac6b412074622777",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned record label 36 aggregates remainder of fragment 1 and subsequent fragments through 36, not a single fragment. Preserve all transmitted attribution headings, including Rufus, Arrian, and variant Epikletos; no conjectural restoration of lacunae. Several corrupt or unclear readings (εὐλογίστω, δίχα νοῦ καὶ ψόγου, beginning of final mortality anecdote) require collation. Ancient philosophical claims are not medical or personal advice. P550 and P650 checked for obvious overlap, corpus-wide overlap remains unverified. Modern Greek is a new draft from pinned source; external ancient Greek editions used for identification and initial comparison, not full independent collation.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0557.tlg003.perseus-grc2/",
+        "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AGreekLit%3Atlg0557.tlg003.perseus-grc2%3A1-5/",
+        "https://el.wikisource.org/wiki/Αποσπάσματα_(Επίκτητος)",
+        "https://eulogikon.org/works/epictetus-fragments-ojw-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f1d80e77dbe7863dfbac3562328bde5ef9136de9/data/library-audit/P1002/87e704675cbf/short-extra-ojw-aa-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
