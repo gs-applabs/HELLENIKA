@@ -1,0 +1,180 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-20",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1073,
+  "latest_subpackage": 1074,
+  "scope": "Complete surviving works and collections in pinned inventory, starting with Julian Oration VIII",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 4003,
+  "new_el_sections": 10,
+  "remaining_minimum_words": 5998,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1074,
+      "work_id": "sno-ab",
+      "sections": 10,
+      "words": 4001,
+      "qualifying_words": 4003,
+      "git_blob": "6854f4af6d243f5d29db92591fa7dc3bcd1a1fef"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "sno-ab",
+      "title": "Ἐπὶ τῇ ἐξόδῳ τοῦ ἀγαθωτάτου Σαλουστίου",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory and live index; Wright 1913 catalogue and parallel Greek incipit compared. Already translated rlm-aa excluded.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "sno-ab",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "93c034d5c35aee59ec32cae95deca427266c203f2e6afe973f82c53900a00bc1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Julian, Consolation to Himself on Departure of Sallust, Oration VIII in Wright; Greek parallel incipit identified. Pinned παιωνικὸν retained; parallel variant παιώνιον. Homeric nepenthes allusion; translate source, not existing English translation.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "1b8e5e76ce6f36d7bdb4829839ae08efb3ecf32545c37eb7ebfe8892f870a295",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric Iliad allusions; Plato Epistle VII quotation preserved as quoted by Julian. The source invokes Socrates then Plato; do not harmonize.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "e8b8693de7ed5d2cac5ca6c5dace6cc1404feabcac711d38ba54cfde2310ae08",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric allusion and Charmides 156–157; textual supplement ἀλλά rendered. Preserve imperial religious rhetoric as historical author voice.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "e9fc687772ad61cbd68a9fd8216e124a8409fdf6d5a47eeee75f481ab84eaedd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Scipio and Laelius example; Hesiod Works and Days 293 and Zeno adaptation; historical anecdote not independently certified. Pericles' imagined speech begins here.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "a893f8e34e0abd9acdd76fd30b9ad143056d006c20c79d7ff841c75cae00949d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Imagined Periclean speech continues; Epicharmus/Sicilian maxim and Homeric allusion. Philosophical claims are author voice, not modern science.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "6",
+      "label": "5 (50)",
+      "source_grc_sha256": "b353f515ca22544dea956db8714a45dfaea43b16c6ba3e9485f0ca0691d567fd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "End of imagined speech, return to Julian's voice. Preserve distinction between perception and intellect.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "7",
+      "label": "6",
+      "source_grc_sha256": "7c2f414d04ca55880ac9008d2edfb6cdbe93b9f5032cbfdbed4448a4e42d00df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric and Socratic religious examples; Megarian allusion requires specialist review. Pinned φόβων retained against parallel πόνων.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "8",
+      "label": "6 (50)",
+      "source_grc_sha256": "b1e97e50e7fcdde968d9585f19cb8805e31500387bc615d9d6da6d7797ff4aab",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric epithet and Spartan oracle; boundary within chapter 6 retained.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "9",
+      "label": "7",
+      "source_grc_sha256": "8e9c368f1c4624cb1158a8c6a3a774b30eb1adea9442ed1db6e165caa3069d24",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Alexander and Homer; supplied ἐφίεσθαι and μή translated as in pinned witness. Historical generalizations retained as author voice.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ab",
+      "ref": "10",
+      "label": "8",
+      "source_grc_sha256": "1a9a9c02a593118ea86eebc0f3f8f1cc5a7c765a824aed1310bddb532e3e3d92",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Farewell prayer and verse quotation. Complete coverage of ten pinned records; exact edition underlying export, full printed collation, and independent review remain pending. No identical record hashes with P554/P758/P1066; broader passage overlap unverified.",
+      "source_references": [
+        "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AGreekLit%3Atlg2003.tlg004.perseus-grc1",
+        "https://www.gutenberg.org/ebooks/48768",
+        "https://alb-lang.org/library/read/48768",
+        "https://github.com/gs-applabs/HELLENIKA/blob/6eb12bae50e8ae2274795316c07b1199b465739f/data/library-audit/P1002/87e704675cbf/short-extra-sno-ab-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}
