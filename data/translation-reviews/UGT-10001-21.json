@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1077,
-  "latest_subpackage": 1079,
+  "latest_subpackage": 1080,
   "scope": "Complete surviving works and collections in pinned inventory",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4522,
-  "new_el_sections": 15,
-  "remaining_minimum_words": 5479,
+  "new_el_words": 6673,
+  "new_el_sections": 21,
+  "remaining_minimum_words": 3328,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 3102,
       "qualifying_words": 2770,
       "git_blob": "f54750480d6c50984dc6d23a65edf8fb227d19c3"
+    },
+    {
+      "pass": 1080,
+      "work_id": "usw-ab",
+      "sections": 6,
+      "words": 2177,
+      "qualifying_words": 2151,
+      "git_blob": "a2317b69551fd491a8b9eadc5729d868c1569358"
     }
   ],
   "planned_works": [
@@ -46,6 +54,13 @@
       "title": "Περὶ κλίσεως τῶν εἰς ων βαρυτόνων",
       "source_sections": 7,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "usw-ab",
+      "title": "Κανόνες καθολικοὶ περὶ συντάξεως",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -255,9 +270,87 @@
         "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
         "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
       ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "1",
+      "label": "239 (14t)",
+      "source_grc_sha256": "0322ed16cb868c2d17840728d2070686da42423a09f92dac2727c710b053f379",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Timotheus of Gaza, Cramer, Anecdota Graeca e codd. manuscriptis bibliothecae regiae Parisiensis IV (1841), pp.239–244. σύνταξις here denotes combination of letters/syllables, not sentence syntax. Greek examples retained; original print collation pending.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "2",
+      "label": "240",
+      "source_grc_sha256": "09cdca9975b1a16ef4bdbb5240586656b1c000a96be659f7deb119be935d453b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient syllabification categories σύλληψις/διάστασις, ἄφωνα and ἀμετάβολα retained. εὔεργος gender claim as source, not generalized.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "3",
+      "label": "241",
+      "source_grc_sha256": "a46fb8f573dfe37400946452a7f9f01bb1e9023a70af0f47131bbc949467db4f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve examples, including ἑλκύσαι reversing order of κ and λ; likely source anomaly or context-dependent, not silently corrected.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "4",
+      "label": "242",
+      "source_grc_sha256": "4be1c300c005927d3d25bdd9d5646fad580cfbe1975522625d8abc8cf124d673",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Traditional groups ψιλά/δασέα/μέσα retained; do not identify with modern pronunciation. Author references Dionysius' Techne.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "5",
+      "label": "243",
+      "source_grc_sha256": "f6eee48f846ed751f21978620bec3f1e2780dc375b8799245d35cbefdfabb178",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source says γ καὶ β of second conjugation; κ would fit λακπάτητον. Conjecture marked, not inserted into original. Rare glosses require specialist review.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "6",
+      "label": "244",
+      "source_grc_sha256": "5bd7d3791258e2630bed65c5b5e7a7d7529c05c8b7ad520e6ff4cb810c08ed81",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "All six pinned records covered. Historic definition of semivowels retained; spelling and syllabification claims belong to ancient grammatical tradition. Full independent collation and overlap with other grammarians pending.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
