@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1036,
-  "latest_subpackage": 1039,
+  "latest_subpackage": 1042,
   "scope": "Complete pinned catalogue records: ancient metrics, patristic fragment and grammatical accentuation",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3495,
-  "new_el_sections": 13,
-  "remaining_minimum_words": 6506,
+  "new_el_words": 6724,
+  "new_el_sections": 26,
+  "remaining_minimum_words": 3277,
   "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately. Greek grammatical exempla retained and counted by existing method, not independently translated words.",
   "subpackages": [
     {
@@ -35,6 +35,30 @@
       "words": 920,
       "qualifying_words": 910,
       "git_blob": "238bab467d2ab8ce6c5048749b5b8860c57d7b5f"
+    },
+    {
+      "pass": 1040,
+      "work_id": "jho-ac",
+      "sections": 3,
+      "words": 1194,
+      "qualifying_words": 1193,
+      "git_blob": "276021d2aad1da3f4ef6560c87ecf9dce8579e45"
+    },
+    {
+      "pass": 1041,
+      "work_id": "rhg-au",
+      "sections": 3,
+      "words": 872,
+      "qualifying_words": 872,
+      "git_blob": "3dd74e208d33c77e02db56c8a7a9fb3a7bd3a203"
+    },
+    {
+      "pass": 1042,
+      "work_id": "qmm-at",
+      "sections": 7,
+      "words": 1192,
+      "qualifying_words": 1164,
+      "git_blob": "d62bf16c4662af0bc2e74c74ab228e86950f6ca0"
     }
   ],
   "planned_works": [
@@ -57,6 +81,27 @@
       "title": "Περὶ τόνου",
       "source_sections": 4,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "jho-ac",
+      "title": "Βίος Πλουτάρχου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-jho-ac-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-au",
+      "title": "Περὶ σχημάτων",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-au-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qmm-at",
+      "title": "Περὶ τῶν ἰδίων δογμάτων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qmm-at-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
     }
   ],
@@ -212,9 +257,168 @@
       "status": "OPEN_INTERPRETATION_REVIEW",
       "note": "Distinguish optative and infinitive; source's exceptions retained, independent collation pending.",
       "source_references": []
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "145566ef10c1397faed1a0cd255a0be21b0cec917aeef840c4d45259f76a5dff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Title Βίος Πλουτάρχου is a catalogue ambiguity: the text is Pseudo-Plutarch's Life of Homer. Allen and Durham identify the tradition. jho-aj substantially overlaps refs 1–2 and is not counted here a second time.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "2",
+      "label": "1 (50)",
+      "source_grc_sha256": "a2b1f4e58c655047a080eee1c599e7e4d6fc3e172d53785259d9edcdc25bd86a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Second half of oracle and variants of Homeric death/attribution as transmitted; literary traditions not verified biography.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "3",
+      "label": "2",
+      "source_grc_sha256": "07b50f0efd1bbeb2a21f0cdcd1b4faa76151f03b7bdaa1f2b56d866b37e57081",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate opening of the second pseudo-Plutarchan Life; full catalogue record, not full De Homero II. Chronological tension retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "1",
+      "label": "3.171.(1t)",
+      "source_grc_sha256": "f6d33d91b776dc08a687222c218aadbb5e0fc1341220bf01450e59dc50d36394",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Spengel RhG III 171–173, not Herodian P1036. Syntactic examples retain source forms where modern Greek could erase the phenomenon; classification as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "2",
+      "label": "3.172",
+      "source_grc_sha256": "69baf2226e3889ac27d30473bc088ad2cbf0a0aa8a410f01390d1be0c6342f98",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Greek agreement and zeugma examples deliberately retain grammatical disagreement; unusual rendering provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "3",
+      "label": "3.173",
+      "source_grc_sha256": "3a71232c395756ba0ac427e5cc6f5346ebfa7ab56e9eb206989adaa88c2f1f9d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terminology distinguished from contemporary rhetorical taxonomy. The supplied record covers the eight syntax figures only.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "1",
+      "label": "1 (t)",
+      "source_grc_sha256": "e57256d70d2b5a777c854e676cb6e9560e03822057818a3ba0b2260e7dbec812",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Fragment record, not complete recovered treatise. Ancient innate heat theory, not current medicine.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "8efd908602514cc7ac1b6f459a7fc33748217dca8fa0e6cf1c506f74f70a4fb9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial restorations in angle brackets rendered as supplied; no independent witness established.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "3",
+      "label": "4",
+      "source_grc_sha256": "a75d2578b32982b18c8a4d7340e0f24f554df1f6721031ded92fb9e72c05c416",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Discontinuous numbering of fragments retained; no missing chapter invented.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "4",
+      "label": "6",
+      "source_grc_sha256": "8c8091f33602fc6bf5191da3355c623f55e30dd4e5bbc8165ebfb33c0aa2337b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical physiology, not medical guidance.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "5",
+      "label": "7",
+      "source_grc_sha256": "b34c6b5f1f88051d5faaf8db9c4037a87f7bd13777a6fa653213c2ec091f3ab8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initial lacuna and internal gap preserved. Historical surgical claims are not valid medical instructions; no restoration claimed.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "6",
+      "label": "8",
+      "source_grc_sha256": "5896672d5c656534c388eea7b63ff95ca7c7a0547bf9381a316a674ac60d27ad",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient pharmacological and physiological claims preserved as historical text, not treatment recommendations. Crux τοῖσδ’ flagged. Matching digital collection checked; modern edition not used as translation source.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "7",
+      "label": "9",
+      "source_grc_sha256": "c02dec4a363d2b52bf254b150caaf23d17b10c382c1e3d875db1aab9bdba6891",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gap in embryological argument retained. Full modern critical-edition alignment not established.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 6,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
