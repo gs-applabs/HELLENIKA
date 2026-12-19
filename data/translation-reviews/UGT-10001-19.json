@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1067,
-  "latest_subpackage": 1069,
+  "latest_subpackage": 1070,
   "scope": "Epictetus surviving fragments in pinned inventory and subsequent complete draft records",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3673,
-  "new_el_sections": 10,
-  "remaining_minimum_words": 6328,
+  "new_el_words": 6667,
+  "new_el_sections": 16,
+  "remaining_minimum_words": 3334,
   "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
   "subpackages": [
     {
@@ -27,6 +27,14 @@
       "words": 1261,
       "qualifying_words": 1241,
       "git_blob": "fd861c4f6ae2ee445285a26ebe8f83b9b8d437bd"
+    },
+    {
+      "pass": 1070,
+      "work_id": "uxw-aa",
+      "sections": 6,
+      "words": 3034,
+      "qualifying_words": 2994,
+      "git_blob": "d50999376ed72a7634a4f1e058797289df6c6c57"
     }
   ],
   "planned_works": [
@@ -43,6 +51,20 @@
       "source_sections": 8,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-iru-ac-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "uxw-aa",
+      "title": "Ἀπολογία τῆς Συνόδου τῆς Χαλκηδόνος",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tds-ae",
+      "title": "Βιβλίον Κατὰ Νεστορίου πρὸς Σποράκιον",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tds-ae-source.json",
+      "status": "DEFERRED_KNOWN_CROSS_WORK_OVERLAP"
     }
   ],
   "source_audit": "Pinned P1002 per-work inventory and live index; Schenkl 1916 edition identification and initial comparison.",
@@ -181,9 +203,93 @@
         "https://ancientlibrary.net/scholia-scholia-on-aratus-phaenomena/3/",
         "https://github.com/gs-applabs/HELLENIKA/blob/eaa5829b45f9c3a917e34e071507174187bfb90d/data/library-audit/P1002/87e704675cbf/short-extra-iru-ac-source.json"
       ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "932d363a3d39c439ec249ab137091a478b7c8782d66767f3939be7289771d0c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "John of Caesarea, Apologia concilii Chalcedonensis (Greek fragments), transmitted under Eulogius of Alexandria in Diekamp, Doctrina Patrum. BiblIndex identifies CCG 1 and PG 86 editions; exact line-by-line printed collation pending. Preserve transmitted Eulogius headings and numbering; distinguish author attribution from transmission. Technical ousia/physis/hypostasis terminology needs specialist review.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "063c5e7b89e0f0e998efc11ff1df23cec170831860be9914036fcb033ad429a9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation III.1–2 and IV.1. Preserve distinction of personal hypostasis and substance; rendering of δύο ὁμοούσια as two relations of consubstantiality provisional.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "3",
+      "label": "(100)",
+      "source_grc_sha256": "91098efb2a0da30807d2b19cc55f5537e9e21bff0c6d2cf1551a93644f0a8954",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "IV.1–2. Historical polemical terminology retained. Patristic quotations translated from pinned Greek, not from modern copyrighted translations.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "4",
+      "label": "(150)",
+      "source_grc_sha256": "4158e7b04207fd50c55dee64225e2cc64690163ae1ea7375c4ed7d5f3dfef308",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "IV.2–5. Apparent corrupt Πᾶσαι γὰρ ἕνωσιν rendered provisionally as 'every union'; exact printed reading pending. Cyril third anathema and Athanasius letter to Africans retained as author quotes.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "5",
+      "label": "(200)",
+      "source_grc_sha256": "a08427639b0446bbc4e8caf8ee76c8b05a101668bf3d8b3ccd11b55ac14fa129",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "IV.6–VI. Preserve distinction of ἄλλος and ἄλλο through person versus thing; no harmonization of original doctrinal argument. Source ending continues next record.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "uxw-aa",
+      "ref": "6",
+      "label": "(250)",
+      "source_grc_sha256": "752b1ecf8663f7233d27c0376e41656855eda8fa3da021d8c2d95c0e37b38548",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VI conclusion of surviving Greek excerpt collection in pinned inventory, not claim entire lost original survives. All doctrinal and polemical statements are historical author voice.",
+      "source_references": [
+        "https://dapytains.biblindex.org/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/corpus-christianorum-series-graeca-1",
+        "https://www.biblindex.org/index.php/en/work-editions/apologia-concilii-chalcedonensis-fragmenta-/patrologia-graeca-86",
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FJoannis_Presbyter__Apologia_concilii_Chalcedonensis.en.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/401efa8d5a43790454b2f475be50fd9a6102b0d9/data/library-audit/P1002/87e704675cbf/short-extra-uxw-aa-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 2,
+  "complete_draft_works": 3,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": []
 }
