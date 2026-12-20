@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1101,
-  "latest_subpackage": 1103,
+  "latest_subpackage": 1104,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5828,
-  "new_el_sections": 17,
-  "remaining_minimum_words": 4173,
+  "new_el_words": 8653,
+  "new_el_sections": 24,
+  "remaining_minimum_words": 1348,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -49,6 +49,24 @@
         430,
         257
       ],
+      "commit": "a35409855ef3322146885b5694e4437c4cb54f40"
+    },
+    {
+      "pass": 1104,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2860,
+      "qualifying_words": 2825,
+      "git_blob": "51c71341643e0e3c6f30deae8484d321f4bbd2a7",
+      "qualifying_by_ref": [
+        314,
+        445,
+        506,
+        351,
+        418,
+        434,
+        357
+      ],
       "commit": null
     }
   ],
@@ -59,6 +77,13 @@
       "source_sections": 33,
       "source_file": "editions/eulogikon-qwm-at.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-ca",
+      "title": "Αἰγύπτιος",
+      "source_sections": 34,
+      "source_file": "editions/eulogikon-qwm-ca.json",
+      "status": "PARTIAL_DRAFT_7_OF_34_SOURCE_GAP_REF_4"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -250,6 +275,85 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "1",
+      "label": "331",
+      "source_grc_sha256": "053ae1d0388a30720b065b749dc46672133d2f8240b472275c21d46f152c017b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "2",
+      "label": "332",
+      "source_grc_sha256": "312127611dd70c71aec255ae09b7ffdadb87bead0b80ec280817deeffbdd5ffa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "3",
+      "label": "333",
+      "source_grc_sha256": "6ae15edb8d0fa66836f56a7414ebbc67b416edec134659e1241a9fc8f4d0eb30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "4",
+      "label": "334",
+      "source_grc_sha256": "d6891116f448e1fa7f88b8c8eb482c2a2138043687193730696fb3c4d8cf42e6",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Two explicit ** lacuna markers in the digital source, both preserved as brackets in EL. Eulogikon public mirror matches; Hellas digital text omits the markers but supplies no words; not independent print collation. Keil 1898 candidate edition identified; recovery unresolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json",
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/aristides-orator-egyptian-qwm-ca.grc.md",
+        "https://hellas.bab2min.pe.kr/text/Aristi/Oration/48/0/004?hl=e%29ce%2Frreon"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "5",
+      "label": "335",
+      "source_grc_sha256": "656e6210ffb5703327b45c47982b13f8af8cd7f78eb66ab5a602477095bf23e4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "6",
+      "label": "336",
+      "source_grc_sha256": "924bab5d793f9fd2b1b94522edafe0f5b87d690131c78717f7d2b21e928e1dec",
+      "status": "OPEN_NUMERAL_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Transmitted numeral τέτταρας ἢ πεντεκαίδεκα rendered literally (four or fifteen); possible corruption, review against independent printed edition.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "7",
+      "label": "337",
+      "source_grc_sha256": "a58d00dbaccf0cc4dc08f0f364857506b11b39c4d257ff6a0251769284ce6564",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -257,8 +361,8 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-26.",
   "verification": {
-    "source_sections": 17,
-    "qualifying_recount": 5828,
+    "source_sections": 24,
+    "qualifying_recount": 8653,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
