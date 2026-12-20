@@ -1,0 +1,51 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-30",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1112,
+  "latest_subpackage": 1113,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 1505,
+  "new_el_sections": 5,
+  "remaining_minimum_words": 8496,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
+  "subpackages": [
+    {
+      "pass": 1113,
+      "work_id": "qwm-bl",
+      "sections": 5,
+      "words": 1960,
+      "qualifying_words": 1505,
+      "git_blob": "ed51a02f33d7ae6f27c0302d43cee75274127d45",
+      "qualifying_by_ref": [
+        303,
+        346,
+        320,
+        281,
+        255
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bl",
+      "title": "Περὶ τοῦ παραφθέγματος",
+      "source_sections": 37,
+      "source_file": "editions/eulogikon-qwm-bl.json",
+      "status": "PARTIAL_DRAFT_11_OF_37"
+    }
+  ],
+  "complete_draft_works": [],
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "independent_philological_certification": "PENDING",
+  "verification": {
+    "source_sections": 5,
+    "qualifying_recount": 1505,
+    "threshold_met": false,
+    "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
+  },
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
+}
