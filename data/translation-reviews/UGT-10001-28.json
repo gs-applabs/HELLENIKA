@@ -1,0 +1,134 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-28",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1105,
+  "latest_subpackage": 1106,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2854,
+  "new_el_sections": 7,
+  "remaining_minimum_words": 7147,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1106,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2854,
+      "qualifying_words": 2854,
+      "git_blob": "00d4b7902d9bcc90d0697b93ef7a118160016538",
+      "qualifying_by_ref": [
+        327,
+        439,
+        391,
+        448,
+        384,
+        445,
+        420
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ca",
+      "title": "Αἰγύπτιος",
+      "source_sections": 34,
+      "source_file": "editions/eulogikon-qwm-ca.json",
+      "status": "PARTIAL_DRAFT_21_OF_34_SOURCE_GAP_REFS_4_14"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-ca",
+      "ref": "15",
+      "label": "345",
+      "source_grc_sha256": "632f28e4b2978b9117f8d0381be4640fb76ec1904cea6d67f2bc26560eb959b0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "16",
+      "label": "346",
+      "source_grc_sha256": "e8399ba46399c4b95425b8753bd5d8add30354154ac48c24405aa3cd3d5be618",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "17",
+      "label": "347",
+      "source_grc_sha256": "aa61cd37c3a1340ad9d7f080e7bd6de4242233eee2fe2af70d660141075f2331",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "18",
+      "label": "348",
+      "source_grc_sha256": "85456e07190ac7b507393b51bb6bb6994cafae3bfc2b2bac3f40831f78923df6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "19",
+      "label": "349",
+      "source_grc_sha256": "14d3c8910ef1842169551ad206daa8f681479548a4ecd2bf20444931682c0df9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "20",
+      "label": "350",
+      "source_grc_sha256": "7aa3c244634f3983d4a88f7313c00a12ceba1eddc4e4a4c23e899cc4eaf6d16a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "21",
+      "label": "351",
+      "source_grc_sha256": "2eb038b8dcee771bbc1d36dd5e7c04dc005a941ee253f11f009928cb57e6111d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review historical geography, ethnonyms, transmitted measurements, and uncertain reading in ref 18 (Ἑρμῆς). Prior digital gaps in refs 4 and 14 remain unresolved; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 0,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No carryover from UGT-27.",
+  "verification": {
+    "source_sections": 7,
+    "qualifying_recount": 2854,
+    "threshold_met": false,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}
