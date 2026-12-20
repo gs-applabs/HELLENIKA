@@ -1,0 +1,122 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-24",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1087,
+  "latest_subpackage": 1088,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2338,
+  "new_el_sections": 6,
+  "remaining_minimum_words": 7663,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1088,
+      "work_id": "qwm-cc",
+      "sections": 6,
+      "words": 2341,
+      "qualifying_words": 2338,
+      "git_blob": "f06e98173c481256fb4e415a15dec3dd61860fd4",
+      "qualifying_by_ref": [
+        385,
+        390,
+        378,
+        422,
+        369,
+        394
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-cc",
+      "title": "Ῥοδιακός",
+      "source_sections": 19,
+      "source_file": "editions/eulogikon-qwm-cc.json",
+      "status": "PARTIAL_DRAFT_13_OF_19"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-cc",
+      "ref": "8",
+      "label": "546",
+      "source_grc_sha256": "afa4de5891d9a7ac5a0b583acac8f71f3d2366bca847f0918fed89cb979a62ca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "9",
+      "label": "547",
+      "source_grc_sha256": "0a6ba3302d138af0166a21b7a98f3ca384881dabcb18db97c2fa9b5a5e886f34",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "10",
+      "label": "548",
+      "source_grc_sha256": "1e329c05f2007aaf645f95bee964d6c882cc444f95937966aa7210565cac9671",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "11",
+      "label": "549",
+      "source_grc_sha256": "dc9cbc1dc1c34ef24251c173dbbf9b3bb95d5ef3edee1c4cb266ca2172a77803",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "12",
+      "label": "550",
+      "source_grc_sha256": "1ba36e9a48a8bdf62b47f317a799514ce4bfe498b6af8900da0b07423bfeee18",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "13",
+      "label": "551",
+      "source_grc_sha256": "41ee2cf6fede3022c92365c6b9c169df5df79fe94357cff6bde3de6f36be1b9e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 0,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
+  "verification": {
+    "source_sections": 6,
+    "qualifying_recount": 2338,
+    "threshold_met": false,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}
