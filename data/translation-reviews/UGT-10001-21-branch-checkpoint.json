@@ -1,6 +1,6 @@
 {
   "main": "3bb366bf57dd4fe4a06fab8355f9d33fb1018aa3",
-  "parent": "c4236aa8c848cbac502dc341a7f905bd943343bb",
+  "parent": "9ee259eb09148fa36340a902a2652d358cda6c00",
   "scope": "Branch drafts only. Main through P1114 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
@@ -309,12 +309,39 @@
         "8",
         "9"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/pyq-ac.json",
+      "words": 9369,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/sno-am.json",
+      "words": 8263,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
     }
   ],
-  "words": 59200,
-  "sections": 161,
+  "words": 76832,
+  "sections": 176,
   "remaining": 0,
-  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4.",
+  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main.",
-  "resume": "Check pyq-ac and sno-am for coverage. Reconcile main before integration."
+  "resume": "Check cto-al and remaining short-extra-ranked-index works. Reconcile main before integration."
 }
