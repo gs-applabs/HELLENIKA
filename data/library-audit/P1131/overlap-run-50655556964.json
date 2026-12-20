@@ -1,0 +1,47 @@
+{
+  "format": "HELLENIKA overlap run evidence summary v1",
+  "head": "9581b8900003644c2c5db07de84b593a39b32fbb",
+  "run_id": 50655556964,
+  "job_id": 156306564220,
+  "artifact_id": 17378013246,
+  "artifact_sha256": "7268bc3cf252b2050a90bb47f2c9f471aba3e26c85f3da3bb999f3abd35f36ff",
+  "status": "SCAN_SUCCESS_CANDIDATES_UNREVIEWED",
+  "scope": "P1125 materialized snapshot",
+  "minimum_exact_words": 12,
+  "shared_span_words": 32,
+  "languages": {
+    "grc": {
+      "sections": 735090,
+      "empty": 1713,
+      "words": 45093889,
+      "shorter_than_12": 264530,
+      "duplicate_keys": 0,
+      "exact_duplicate_groups": 6279,
+      "partial_fingerprint_groups": 127456
+    },
+    "el": {
+      "sections": 57096,
+      "empty": 5,
+      "words": 6096330,
+      "shorter_than_12": 6529,
+      "duplicate_keys": 0,
+      "exact_duplicate_groups": 478,
+      "partial_fingerprint_groups": 4606
+    },
+    "en": {
+      "sections": 52528,
+      "empty": 6,
+      "words": 6007244,
+      "shorter_than_12": 4096,
+      "duplicate_keys": 0,
+      "exact_duplicate_groups": 163,
+      "partial_fingerprint_groups": 1752
+    }
+  },
+  "notes": [
+    "Counts extracted from successful job logs, not inspection of individual group evidence.",
+    "English materialized count includes English overlays; differs from base delta index count.",
+    "Fingerprint groups are not duplicate passages or distinct pairs. Do not delete quotations, parallels or duplicate editions automatically.",
+    "Short sections below 12 words excluded from exact grouping. Need fresh scan after P1131 and editorial corrections."
+  ]
+}

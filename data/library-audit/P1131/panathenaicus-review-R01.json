@@ -1,0 +1,49 @@
+{
+  "format": "HELLENIKA editorial audit v1",
+  "audited_head": "71a9a3fcc366ae0517d9bdccbf13888648468d57",
+  "work_id": "qwm-bt",
+  "coverage": 106,
+  "corrected_refs": [
+    "68",
+    "71",
+    "79",
+    "81",
+    "89",
+    "91",
+    "100",
+    "101",
+    "104",
+    "106"
+  ],
+  "changes": 12,
+  "overlay": "data/editorial-corrections/P1131-PANATHENAICUS-R01.json",
+  "status": "AI_REVIEWED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "external_witnesses": [
+    {
+      "source": "James H. Oliver (1968), The Civilizing Power, Transactions APS 58(1)",
+      "url": "https://topostext.org/work/766",
+      "status": "SELECTED_ENGLISH_TRANSLATION_COMPARISON_ONLY"
+    },
+    {
+      "source": "Trinity College MS O.4.3",
+      "url": "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+      "status": "CATALOGUE_EXPLICIT_CHECKED_MATCHES_REF106_NOT_FULL_MANUSCRIPT_COLLATION"
+    },
+    {
+      "source": "Pinakes TLG 0284.013",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/11335/",
+      "status": "79_CATALOGUED_WITNESSES_NOT_COLLATION"
+    },
+    {
+      "source": "Samuel Jebb 1722, vol 1",
+      "url": "https://play.google.com/store/books/details/Publius_Aelius_Aristides_Aelii_Aristidis_Opera_omn?id=uexdAAAAcAAJ",
+      "status": "CATALOGUED_NOT_COLLATED"
+    },
+    {
+      "source": "Lenz–Behr 1976 Oratio 1",
+      "url": "https://books.google.com/books/about/P_Aelii_Aristidis_Opera_quae_exstant_omn.html?id=XozhAAAAMAAJ",
+      "status": "CATALOGUED_NOT_COLLATED"
+    }
+  ],
+  "remaining": "Independent Greek critical edition full collation; ambiguous ref89 ethnonym and ref103 spelling; source lacuna qwm-ao ref69; review all other flagged passages; fresh materialization and overlap audit."
+}
