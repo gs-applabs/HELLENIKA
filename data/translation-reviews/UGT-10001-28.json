@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1105,
-  "latest_subpackage": 1107,
+  "latest_subpackage": 1108,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5776,
-  "new_el_sections": 14,
-  "remaining_minimum_words": 4225,
+  "new_el_words": 7985,
+  "new_el_sections": 20,
+  "remaining_minimum_words": 2016,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -46,6 +46,23 @@
         457,
         464
       ],
+      "commit": "cebb1a08e10066969377d136ea87d3cf06fb53ce"
+    },
+    {
+      "pass": 1108,
+      "work_id": "qwm-ca",
+      "sections": 6,
+      "words": 2242,
+      "qualifying_words": 2209,
+      "git_blob": "946e50c1da207459c1a0810fa607d4e76aa9b6e2",
+      "qualifying_by_ref": [
+        337,
+        426,
+        329,
+        461,
+        391,
+        265
+      ],
       "commit": null
     }
   ],
@@ -55,7 +72,7 @@
       "title": "Αἰγύπτιος",
       "source_sections": 34,
       "source_file": "editions/eulogikon-qwm-ca.json",
-      "status": "PARTIAL_DRAFT_28_OF_34_SOURCE_GAP_REFS_4_14_27"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING_SOURCE_GAP_REFS_4_14_27_31_33"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -214,15 +231,81 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "29",
+      "label": "359",
+      "source_grc_sha256": "258232f1c2a7ce6ba28bf540007474b6df44fc3fea3e3cc08f18b41ca04eca89",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Review geographic, cult and poetic terminology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "30",
+      "label": "360",
+      "source_grc_sha256": "f7ddab4a8bdc5a1719332c76808c5a51bd08ef4825d1d15bb389ad8a33fd86d2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Review geographic, cult and poetic terminology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "31",
+      "label": "361",
+      "source_grc_sha256": "e5695d419cfeef09dc40364985f05e7be313e745696f4d38b7e4e770adde88b5",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Explicit digital ** gap preserved; ref 31 additionally unclear transmitted phrase χῶν μὲν οὐ τῇ φύσει τῆς χώρας retained in editorial brackets, excluded from word count; no conjectural restoration.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "32",
+      "label": "362",
+      "source_grc_sha256": "f8c612ea467be17f6775776db0af78e3c142392b7eba7880901553ad0e84eec3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Review geographic, cult and poetic terminology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "33",
+      "label": "363",
+      "source_grc_sha256": "88c1fabe09e05d51837c64cec3670ba4cbf2f3edd5b8f43cf6319cb9454256e4",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Explicit digital ** gap preserved; ref 31 additionally unclear transmitted phrase χῶν μὲν οὐ τῇ φύσει τῆς χώρας retained in editorial brackets, excluded from word count; no conjectural restoration.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "34",
+      "label": "364",
+      "source_grc_sha256": "37b867cf8ef59a1dbb6cf4e9ea1768fe1a5c9dfd622f719c2eaccb0d86fe6aa1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and religious narrative, not modern geography, hydrology or medical guidance. Pinned source. Review geographic, cult and poetic terminology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-27.",
   "verification": {
-    "source_sections": 14,
-    "qualifying_recount": 5776,
+    "source_sections": 20,
+    "qualifying_recount": 7985,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
