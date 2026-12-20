@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1083,
-  "latest_subpackage": 1086,
+  "latest_subpackage": 1087,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8043,
-  "new_el_sections": 22,
-  "remaining_minimum_words": 1958,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10700,
+  "new_el_sections": 29,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -65,6 +65,24 @@
         349,
         333
       ],
+      "commit": "cc5ba06ff9626d6d21fb2140cc6e377e5c84a8a2"
+    },
+    {
+      "pass": 1087,
+      "work_id": "qwm-cc",
+      "sections": 7,
+      "words": 2666,
+      "qualifying_words": 2657,
+      "git_blob": "96a0dd1aa69b67a0abd36ca7c3ac494380f75cca",
+      "qualifying_by_ref": [
+        317,
+        375,
+        411,
+        431,
+        370,
+        432,
+        321
+      ],
       "commit": null
     }
   ],
@@ -75,6 +93,13 @@
       "source_sections": 22,
       "source_file": "editions/eulogikon-qwm-av.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-cc",
+      "title": "Ῥοδιακός",
+      "source_sections": 19,
+      "source_file": "editions/eulogikon-qwm-cc.json",
+      "status": "PARTIAL_DRAFT_7_OF_19"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -321,6 +346,83 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "1",
+      "label": "539",
+      "source_grc_sha256": "b671e931f9318309932d795cd0e89b7e0b13b624b364da6a30806d67a665f0da",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "2",
+      "label": "540",
+      "source_grc_sha256": "52f40c8f50cdae8d3a128fe892bed93e1b5dd9b876232270082e07c63c0cb6ad",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "3",
+      "label": "541",
+      "source_grc_sha256": "ab2f32e7e0d3be406b457280824fa87760af84efcabb00b2fc937aa4f0a7f220",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "4",
+      "label": "542",
+      "source_grc_sha256": "82c1fb627ee43cd9d8ed3f4976ae58ed978097f593b1e8572a167194204819fb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "5",
+      "label": "543",
+      "source_grc_sha256": "11dedfb584ff14d2b1fa9ec376a2fb8641b887f72aeee03b19875165a3f504a7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "6",
+      "label": "544",
+      "source_grc_sha256": "e153cec4dca5979b9c8b19fad1474431c1fd50692dae4b59a18bee5d3af95f40",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "7",
+      "label": "545",
+      "source_grc_sha256": "7e539d29372a997fffc2e015b2e005b5c813f254c5fd9f3b3cc01e32f6272f1c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Ancient description of the Rhodian earthquake translated as reported. Independent collation pending; technical naval terminology, rhetorical expressions and ambiguous readings (ἀμφοτέρων εἰκόνων, ὄρος ἄωρον, κῶμος τοῦ τότε ἀρίστου) require review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -328,9 +430,9 @@
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-22. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 22,
-    "qualifying_recount": 8043,
-    "threshold_met": false,
+    "source_sections": 29,
+    "qualifying_recount": 10700,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
