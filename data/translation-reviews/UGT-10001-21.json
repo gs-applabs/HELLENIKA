@@ -4,37 +4,107 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1077,
-  "latest_subpackage": 1080,
-  "scope": "Complete surviving works and collections in pinned inventory",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6673,
-  "new_el_sections": 21,
-  "remaining_minimum_words": 3328,
-  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "latest_subpackage": 1082,
+  "scope": "Complete draft works in pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10557,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Count Unicode letter runs in modern_greek after removing square brackets and their contents. Exclude polytonic tokens and contiguous verbatim source pairs in grammatical works, specified parallel passages and source headings. No credit for apparatus, previous translations or repeated entries. Whitespace counts separate.",
   "subpackages": [
     {
       "pass": 1078,
       "work_id": "nam-aa",
       "sections": 8,
       "words": 1838,
-      "qualifying_words": 1752,
-      "git_blob": "4362cf399a303dcef5ddc287e0f4861cd8c62548"
+      "qualifying_words": 1659,
+      "git_blob": "4362cf399a303dcef5ddc287e0f4861cd8c62548",
+      "letter_words_without_brackets": 1750,
+      "qualifying_by_ref": [
+        132,
+        166,
+        91,
+        182,
+        267,
+        253,
+        266,
+        302
+      ],
+      "commit": "f111522ac8e59eb48da3e29374c91a3e2a63ab76"
     },
     {
       "pass": 1079,
       "work_id": "vdq-ab",
       "sections": 7,
       "words": 3102,
-      "qualifying_words": 2770,
-      "git_blob": "f54750480d6c50984dc6d23a65edf8fb227d19c3"
+      "qualifying_words": 2109,
+      "git_blob": "f54750480d6c50984dc6d23a65edf8fb227d19c3",
+      "letter_words_without_brackets": 2770,
+      "qualifying_by_ref": [
+        232,
+        398,
+        330,
+        384,
+        395,
+        356,
+        14
+      ],
+      "commit": "24ad96f9ca64b5933525031e4efce761b46f12a5"
     },
     {
       "pass": 1080,
       "work_id": "usw-ab",
       "sections": 6,
       "words": 2177,
-      "qualifying_words": 2151,
-      "git_blob": "a2317b69551fd491a8b9eadc5729d868c1569358"
+      "qualifying_words": 1905,
+      "git_blob": "a2317b69551fd491a8b9eadc5729d868c1569358",
+      "letter_words_without_brackets": 2151,
+      "qualifying_by_ref": [
+        202,
+        339,
+        300,
+        411,
+        346,
+        307
+      ],
+      "commit": "cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9"
+    },
+    {
+      "pass": 1081,
+      "work_id": "nie-aa",
+      "sections": 9,
+      "words": 3843,
+      "qualifying_words": 3415,
+      "git_blob": "8d409536f957613c92c3b8708af35352f990623b",
+      "letter_words_without_brackets": 3829,
+      "qualifying_by_ref": [
+        577,
+        357,
+        568,
+        602,
+        604,
+        324,
+        213,
+        137,
+        33
+      ],
+      "commit": "6618d01643b2d278385a22dfc14949f252e2cc27"
+    },
+    {
+      "pass": 1082,
+      "work_id": "uqy-am",
+      "sections": 4,
+      "words": 1475,
+      "qualifying_words": 1469,
+      "git_blob": "dd2e068e80ea740b003817f3f0e34f02c138e587",
+      "letter_words_without_brackets": 1477,
+      "qualifying_by_ref": [
+        368,
+        445,
+        415,
+        241
+      ],
+      "commit": null
     }
   ],
   "planned_works": [
@@ -62,9 +132,23 @@
       "source_sections": 6,
       "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json",
       "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "nie-aa",
+      "title": "Ἀποσπάσματα περὶ τῆς ἐν Σαλαμῖνι Ναυμαχίας",
+      "source_sections": 9,
+      "source_file": "editions/eulogikon-nie-aa.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "uqy-am",
+      "title": "Περὶ θυσίας καὶ μαγείας",
+      "source_sections": 4,
+      "source_file": "editions/eulogikon-uqy-am.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
-  "source_audit": "Pinned P1002 inventory and live index; Miller 1868 pp399–406 identified, later reprint pagination consistent. vls-aa identified in Ebbesen 1980, rights review pending; mkd-aa and ibg-ab remain deferred.",
+  "source_audit": "Original sections extracted from E drive P110 parts. Inner corpus SHA256 77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716. Checked work/ref, label, character length, exact source hash, unique translation IDs and index blobs. Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review. Screening of all 4067 edition files from E: exact 75-character samples at offset 30 in each new section matched only the expected edition. This test does not detect all partial or variant parallels.",
   "independent_philological_certification": "PENDING",
   "source_findings": [
     {
@@ -348,9 +432,175 @@
         "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
         "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
       ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "1",
+      "label": "2a,104,F 1",
+      "source_grc_sha256": "d82e4b1d09e4ba4d624af1bc4c4c9395f7d7f32c227cf708df872505deae45f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Paris suppl. gr. 607. Attribution disputed. Preserve Parnes and transmitted numbers. Mardonius episode continues across boundary and parallels P563 (nie-ab), a different witness.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "2",
+      "label": "2a,104,F 1 (50)",
+      "source_grc_sha256": "fbae75765fd3882d20d38461233a54e9361d333c452f69d0a9755a0aa84e4da3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "P563 parallel through the change of formation. Distance δ (?) suspect. Aristodemus is a combatant here. Preserve lacuna and transition to the Pentecontaetia.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "3",
+      "label": "2a,104,F 1 (100)",
+      "source_grc_sha256": "c6b764fe1ccb2fa97ff033bdd0116afa6bc2beaf711e3b5b3c486b94e34aa429",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pausanias and the rebuilding of Athens. Amount from Delos missing.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "4",
+      "label": "2a,104,F 1 (150)",
+      "source_grc_sha256": "fa3ca8785574bbb7175b569686b79c20e43fffdcee7c838caef2da1730fdc654",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Coronides interpreted as the father. Narrative continues across section boundary.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "5",
+      "label": "2a,104,F 1 (200)",
+      "source_grc_sha256": "56bafd7b2786cbe582c0e222faa20b4225728bdccf8907313328bfc0c6c6cdf0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve six ships and the stated Athenian victory at Tanagra pending collation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "6",
+      "label": "2a,104,F 1 (250)",
+      "source_grc_sha256": "4945c9483f8cafdd8422f298eea677646e452b19d9be83257dc8b40013c0bb88",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Check geography and chronology. Embedded Aristophanes, Peace 603ff and Acharnians 524ff, independently translated here.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "7",
+      "label": "2a,104,F 1 (300)",
+      "source_grc_sha256": "25638b62830b7f46be3b30bcf093a0f419d908c701fb9f1b7338f73361c46ecd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Fragment breaks off at the fourth cause.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "8",
+      "label": "2a,104,F 2",
+      "source_grc_sha256": "397b9babbdaf5095fa96d03d655e6bce17feb81fe9b2c884b13d530b717b81dd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate Hermogenes scholium, Walz V 387. Anachronistic Pericles retained as transmitted.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "9",
+      "label": "2a,104,F 3",
+      "source_grc_sha256": "bf4a435785411fa7d38efa128a2c2f0f7be099c1c57be9f8e3d0b10f63aec7ef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate Hermogenes scholium, Walz V 378. Preserve horse.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "1",
+      "label": "148 (1t)",
+      "source_grc_sha256": "1af67e6414f16ab2a492cd60ae69870433704dcc1d6e786ec38acaf77d6d7166",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "2",
+      "label": "149",
+      "source_grc_sha256": "d52bc91efd94f8c9ab5f75aec6c808e6ac2d45d4b20028fc9492b86fd33e2441",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "3",
+      "label": "150",
+      "source_grc_sha256": "2548592368018fc7aadffcce6497b318fa5bf6891124809c12287161690361f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "4",
+      "label": "151",
+      "source_grc_sha256": "015e719f9d2bde2eac6d8fd09e4d2a8d988bf45fbda56ac6dfb7df58d1b3f720",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
     }
   ],
-  "complete_draft_works": 3,
+  "complete_draft_works": 5,
   "technical_certification": "PENDING_CURRENT_COMMIT",
-  "editorial_only_refs": []
+  "editorial_only_refs": [],
+  "audit_note": "Supersedes preliminary 6673. P1078 recount 1750 before source exclusions. P1081 removes from Μόλις τους πήρε through the text preceding Στρατηγός in ref 2 (P563), from Το επιβεβαιώνει to before Λένε ακόμη in ref 6 (Aristophanes), first sentence of refs 8 and 9. P1082 excludes heading. No carry-over. P1078 refs 4–5 form one bracketed correction across the boundary. Deduct one additional word from each ref.",
+  "verification": {
+    "source_sections": 34,
+    "qualifying_recount": 10557,
+    "threshold_met": true,
+    "local_only_passes": [
+      1082
+    ],
+    "pin": "7d48c302772ebf2fbcebce205b66588810cfc4f4"
+  }
 }

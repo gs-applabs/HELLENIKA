@@ -1,0 +1,470 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-22",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1082,
+  "latest_subpackage": 1083,
+  "scope": "Complete draft works in pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 12217,
+  "new_el_sections": 32,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Unique work/ref, full section and hash checks. Whitespace counts separate.",
+  "subpackages": [
+    {
+      "pass": 1083,
+      "work_id": "qwm-bn",
+      "sections": 32,
+      "words": 12280,
+      "qualifying_words": 12217,
+      "git_blob": "7bb1eaffdb48751c7b2d123c98f04983beb376b7",
+      "letter_words_without_brackets": 12298,
+      "qualifying_by_ref": [
+        144,
+        461,
+        310,
+        443,
+        339,
+        392,
+        323,
+        359,
+        435,
+        369,
+        459,
+        423,
+        452,
+        274,
+        442,
+        381,
+        372,
+        408,
+        444,
+        382,
+        368,
+        399,
+        392,
+        435,
+        406,
+        454,
+        399,
+        330,
+        418,
+        510,
+        223,
+        271
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bn",
+      "title": "Ῥώμης ἐγκώμιον",
+      "source_sections": 32,
+      "source_file": "editions/eulogikon-qwm-bn.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    }
+  ],
+  "source_audit": "Original sections extracted from E drive P110 parts. Inner corpus SHA256 77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716. Checked work/ref, label, character length, exact source hash, unique translation IDs and index blobs. Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Screening of all 4067 edition files from E: exact 75-character samples at offset 30 in each new section matched only the expected edition. This test does not detect all partial or variant parallels.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bn",
+      "ref": "1",
+      "label": "[25]",
+      "source_grc_sha256": "7ff7dd5066105a046774c1d660db12772859686db7247de90f86b730a9217c96",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "2",
+      "label": "198",
+      "source_grc_sha256": "e51a60542a2ef8f61d49a47eac7b31550bcf1d5c5aaf2971bd9b0a01ed8597ef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "3",
+      "label": "199",
+      "source_grc_sha256": "a5673aff0095cbcf0a982cf49d7b029dbd95e2ef467d555728cfdb6e37690e28",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "4",
+      "label": "200",
+      "source_grc_sha256": "6bbda7f77c9ffaedaa20dd11a8da6dfe72d2f5739d4658b05b8b3fbfac097009",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "5",
+      "label": "201",
+      "source_grc_sha256": "686ae60b64cf43f173bec8d79ebbb3c79940d3211ba772755fe0e3c3fedbfb5c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "6",
+      "label": "202",
+      "source_grc_sha256": "e65fe35b26fb349464bb6be345c55db877cd925a5bcd7f2562c3d26d904f3702",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "7",
+      "label": "203",
+      "source_grc_sha256": "f71e1198ad8d9fe90da76a23a23645dd3a2ed54c98278500f7b3bbcd7ad9899c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "8",
+      "label": "204",
+      "source_grc_sha256": "d11005e27badd0360d51b8564f14fb8ee080a2d0ec8002023494d015cf9d9b11",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "9",
+      "label": "205",
+      "source_grc_sha256": "53e8258b465a3462827f698fd24fdf106c82c634bb555fb61ec64f47faf82e85",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "10",
+      "label": "206",
+      "source_grc_sha256": "6ee47d2b1023eae41d75824203b8a9e8992030ed6bcf5f247a23f77472846193",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "11",
+      "label": "207",
+      "source_grc_sha256": "ff63c63fb481eecfdf1340e471b75c852231fc42b3f3ab896d7b3337e8114994",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "12",
+      "label": "208",
+      "source_grc_sha256": "671887da7f99e31d0a4ccc3dca3373bc65c034915dfe56bf1f9dae7eb61db688",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Transmitted syntax or reading requires collation.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "13",
+      "label": "209",
+      "source_grc_sha256": "42d5f799594fef5a30908fbacbd1498f6a5989b32799c7f8d6841389ce18d622",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "14",
+      "label": "210",
+      "source_grc_sha256": "2ea85c8bcfacb5969df81125365d25750e003bfef4b8167d3912e5278f99db81",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "15",
+      "label": "211",
+      "source_grc_sha256": "e84d54000a5f11cb7b5a30045a450b7626effb7d0d3f83ded19eba24e25ead26",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "16",
+      "label": "212",
+      "source_grc_sha256": "c52f9ad1f3301b3ca1d98cbbbc38fe97f3de7937aa33ee26a1a8235cbf526c67",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "17",
+      "label": "213",
+      "source_grc_sha256": "9004e4310798dfa39b49f363056f039c8bd312483d2628944152d0bf549064ab",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "18",
+      "label": "214",
+      "source_grc_sha256": "346f900a31e1d19b056a4b59fba87f86f2cab6dd4bac369211996cb077fa2501",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "19",
+      "label": "215",
+      "source_grc_sha256": "97ed133b0d182618ae9394a60d03e61e7d5d01bbccaaffaf4eec17fc6cb66466",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Transmitted syntax or reading requires collation.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "20",
+      "label": "216",
+      "source_grc_sha256": "caa47e2d801ae5e8da74a8eee218fd1a5e1211476ffcff653af57e789a2c2260",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "21",
+      "label": "217",
+      "source_grc_sha256": "6759b218db7c443f97109e4737bf4771a1d5ae3b68c1d967a822884f8b4d16af",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "22",
+      "label": "218",
+      "source_grc_sha256": "db5849c98ecbc28cb96e03fd62fb283a4409fbdc517421ed8d6c95e8013878df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Transmitted syntax or reading requires collation.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "23",
+      "label": "219",
+      "source_grc_sha256": "b09016cbed1ed5a7f2670ea372bd4ce7e0baa5221f20037b21e721cd1221e25f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "24",
+      "label": "220",
+      "source_grc_sha256": "30a8df81232b22be9ea281b04b2722d1418a16a69f8887ca800d0f38908c963d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "25",
+      "label": "221",
+      "source_grc_sha256": "d785bf1df44291727d719b7ea4c16ddf9f8edfb0d07c0d7def72bf2bf2f3f64b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Transmitted syntax or reading requires collation.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "26",
+      "label": "222",
+      "source_grc_sha256": "bdb0040f7526150ee27b9b1b6bff892a2f29e29281c1bb6bc88fe41026c5d633",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "27",
+      "label": "223",
+      "source_grc_sha256": "fca335fac1233ed911012bad2d67d7d38f127fc569fd840c69a493b25b0c0b1f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "28",
+      "label": "224",
+      "source_grc_sha256": "9008a2418fa2b4e63c4d16030cbe8157462a296614ffa1ed0765b552508e6886",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "29",
+      "label": "225",
+      "source_grc_sha256": "24ed1e66698043c85041c8d730e334d7a723e8eb77a44df87f004d8229557bb9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "30",
+      "label": "226",
+      "source_grc_sha256": "11735dc6f6656ed036549d4b9297c7faf9e4ac8b419a5051610cdcc42fd2e433",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "31",
+      "label": "227",
+      "source_grc_sha256": "01060a4811f580f3f993cd1259ad182873a23c8ff779e8bcd16dea760d56e186",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    },
+    {
+      "work_id": "qwm-bn",
+      "ref": "32",
+      "label": "228",
+      "source_grc_sha256": "2035b7d84ffc3974a03d73fce45eef05ef6202dd71aeed775490abe546d5717b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aelius Aristides, Encomium of Rome. Pinned segmentation preserved. Parallel text consulted for identification. Rhetorical claims and transmitted numbers retained. Independent collation pending. Transmitted syntax or reading requires collation.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/aristides-orator-encomium-rome-qwm-bn.grc.md",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%A1%CF%8E%CE%BC%CE%B7%CF%82_%CE%B5%CE%B3%CE%BA%CF%8E%CE%BC%CE%B9%CE%BF%CE%BD"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No balance transferred from UGT-21. All text in guillemets excluded conservatively, including embedded poetry and individual quoted terms. Labels and bracketed line markers excluded. Check syntax against print at refs 12, 19, 22, 25 and 32.",
+  "verification": {
+    "source_sections": 32,
+    "qualifying_recount": 12217,
+    "threshold_met": true,
+    "local_only_passes": [
+      1083
+    ],
+    "pin": "7d48c302772ebf2fbcebce205b66588810cfc4f4"
+  }
+}
