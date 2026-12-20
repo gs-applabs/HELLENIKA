@@ -1,0 +1,42 @@
+name: HELLENIKA full production overlap candidates
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit_translation_text_overlaps.py'
+      - '.github/workflows/full-overlap-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hellenika-full-overlap-audit
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Algorithm self-test
+        run: python3 tools/audit_translation_text_overlaps.py --self-test
+      - name: Reconstruct and verify immutable production base
+        run: |
+          python3 tools/join_offline_parts.py
+          python3 tools/import_release_data.py HELLENIKA-P110-offline-data.zip
+          python3 tools/verify_consolidated.py
+      - name: Materialize all current overlays with full source hash and identity checks
+        run: python3 tools/apply_translation_deltas.py --output "$RUNNER_TEMP/hellenika-overlap-corpus.zip"
+      - name: Scan complete ancient Greek, modern Greek and English content
+        run: |
+          python3 tools/audit_translation_text_overlaps.py --corpus "$RUNNER_TEMP/hellenika-overlap-corpus.zip" --output "$RUNNER_TEMP/overlap-evidence"
+          cat "$RUNNER_TEMP/overlap-evidence/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain overlap evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-full-overlap-evidence
+          path: ${{ runner.temp }}/overlap-evidence
+          if-no-files-found: warn
+          retention-days: 30

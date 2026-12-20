@@ -1,0 +1,105 @@
+{
+  "format": "HELLENIKA cross-edition source and index audit v1",
+  "audited_head": "5baa7620cfacf9e35cad82147622ffdc635e40ed",
+  "latest_translation_pass": 1125,
+  "scope": "Source comparisons and delta index audit; distinct critical edition collation pending.",
+  "delta_index": {
+    "packages": 1015,
+    "unique_work_ref_keys": 16095,
+    "duplicate_keys": 0,
+    "duplicate_blobs": 0,
+    "count_mismatches": 0,
+    "status": "PASS_INDEX_ONLY"
+  },
+  "external_source": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+    "editor": "Wilhelm Dindorf",
+    "year": 1829,
+    "license": "CC BY-SA 4.0; preserve attribution; consult original edition for corrections",
+    "note": "Independent digital retrieval, not independent critical edition or proof of independence from Eulogikon."
+  },
+  "method": "Concatenate Jebb_page text in document order, remove TEI notes/tags and bracketed line markers, tokenize Unicode letters, normalize NFC and elision marks; compare positional tokens with and without accents/case. Different segmentation prevents page-label equality. No source text modified.",
+  "results": [
+    {
+      "work_id": "qwm-bt",
+      "title": "Παναθηναϊκός",
+      "source_refs": 106,
+      "perseus_pages": 107,
+      "matching_labels": 106,
+      "identical_normalized_page_texts": 0,
+      "source_words": 28660,
+      "perseus_words": 28660,
+      "accent_case_sensitive_equal": 28597,
+      "accent_case_insensitive_equal": 28659,
+      "other_blob": "573e8a77639e8ad0b89838528d00399152eff863",
+      "reading_candidates": [
+        {
+          "ref": "103",
+          "label": "194",
+          "source": "ἐδεῖν",
+          "perseus": "ἰδεῖν",
+          "normalized_position_zero_based": 27930,
+          "decision": "Use the grammatically expected sense of seeing only with an explicit textual note when translating this ref; retain pinned source until independent printed edition review."
+        }
+      ],
+      "translation_coverage": "48/106 draft"
+    },
+    {
+      "work_id": "qwm-ao",
+      "title": "Πρὸς Λεπτίνην ὑπὲρ ἀτελείας",
+      "source_refs": 86,
+      "perseus_pages": 93,
+      "matching_labels": 86,
+      "identical_normalized_page_texts": 0,
+      "source_words": 10899,
+      "perseus_words": 10899,
+      "accent_case_sensitive_equal": 10852,
+      "accent_case_insensitive_equal": 10899,
+      "other_blob": "2af3e03b20fb30b00aec7c3f688956a47f99face",
+      "reading_candidates": [
+        {
+          "ref": "69",
+          "label": "148",
+          "perseus_Jebb_page": "150",
+          "source": "***",
+          "perseus": "***",
+          "decision": "Both digital texts preserve the lacuna. This supports an inherited gap in the common textual source, not a local download failure. Independent printed edition or manuscript collation required before restoring."
+        }
+      ],
+      "translation_coverage": "86/86 draft"
+    }
+  ],
+  "independent_edition_candidates": [
+    {
+      "editor": "Samuel Jebb",
+      "year": 1722,
+      "title": "Aelii Aristidis Opera omnia",
+      "url": "https://play.google.com/store/books/details/Publius_Aelius_Aristides_Aelii_Aristidis_Opera_omn?id=uexdAAAAcAAJ",
+      "status": "CATALOGUED_NOT_COLLATED"
+    },
+    {
+      "editor": "F. W. Lenz / C. A. Behr",
+      "year": 1976,
+      "title": "P. Aelii Aristidis Opera quae exstant omnia",
+      "url": "https://openlibrary.org/show-records/ia%3Apaeliiaristidiso0000aris",
+      "status": "CATALOGUED_NOT_COLLATED"
+    },
+    {
+      "manuscript": "Uppsala University Library Gr. 14",
+      "url": "https://manuscripta.se/ms/100014",
+      "status": "CATALOGUED_PARTIAL_WITNESS_NOT_COLLATED"
+    }
+  ],
+  "local_library": {
+    "root": "E:\\HELLENIKA-LIBRARY",
+    "status": "NOT_ACCESSIBLE_FROM_THIS_SESSION",
+    "note": "The existing HELLENIKA repository clone is not proof of local acquisition of all external sources. No local download or receipt has been observed."
+  },
+  "full_overlap": {
+    "status": "WORKFLOW_ADDED_NOT_YET_CERTIFIED",
+    "script": "tools/audit_translation_text_overlaps.py",
+    "workflow": ".github/workflows/full-overlap-audit.yml",
+    "note": "Exact duplicate and shared fingerprint candidates require review; short sections below 12 words excluded from exact duplicate grouping. Full overlap results are not inferred from the index audit."
+  }
+}
