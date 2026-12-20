@@ -1,6 +1,6 @@
 {
   "main": "7d48c302772ebf2fbcebce205b66588810cfc4f4",
-  "parent": "17b960f0100692918ab9fec2b57a3887fbe577c2",
+  "parent": "545eeb63ed47555e707de93ab7c7a0e07afc6750",
   "scope": "Work branch drafts only. Main P1078–1081 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
@@ -113,12 +113,100 @@
         "10"
       ],
       "count_note": "Join supplied parts across angle marks; exclude uppercase diagram letters and chapter numerals."
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/oyw-ac.json",
+      "words": 837,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/qmm-dp.json",
+      "words": 727,
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/umi-ak.json",
+      "words": 4945,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/umi-ao.json",
+      "words": 2966,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/qnq-ai.json",
+      "words": 642,
+      "refs": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/qnq-aj.json",
+      "words": 1055,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/bww-bx.json",
+      "words": 1086,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
     }
   ],
-  "words": 15350,
-  "sections": 55,
+  "words": 27608,
+  "sections": 101,
   "remaining": 0,
-  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch.",
+  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main.",
-  "resume": "vdg-ab 10/10 exported records drafted. Last equality incomplete. Check edition and diagrams. Select next uncovered work."
+  "resume": "Check last indexed refs against source totals before selecting further unrepresented sections. Preserve gaps in bww-bx labels."
 }
