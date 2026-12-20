@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1105,
-  "latest_subpackage": 1108,
+  "latest_subpackage": 1109,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7985,
-  "new_el_sections": 20,
-  "remaining_minimum_words": 2016,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10199,
+  "new_el_sections": 26,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -63,6 +63,23 @@
         391,
         265
       ],
+      "commit": "34526d7c48ad749d822e95d800ad411d094c9594"
+    },
+    {
+      "pass": 1109,
+      "work_id": "qwm-bl",
+      "sections": 6,
+      "words": 2370,
+      "qualifying_words": 2214,
+      "git_blob": "9dea02564bf9fdf7d2804a398e0314a740e149ed",
+      "qualifying_by_ref": [
+        385,
+        516,
+        335,
+        304,
+        363,
+        311
+      ],
       "commit": null
     }
   ],
@@ -73,6 +90,13 @@
       "source_sections": 34,
       "source_file": "editions/eulogikon-qwm-ca.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING_SOURCE_GAP_REFS_4_14_27_31_33"
+    },
+    {
+      "work_id": "qwm-bl",
+      "title": "Περὶ τοῦ παραφθέγματος",
+      "source_sections": 37,
+      "source_file": "editions/eulogikon-qwm-bl.json",
+      "status": "PARTIAL_DRAFT_6_OF_37"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -297,6 +321,72 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "1",
+      "label": "365",
+      "source_grc_sha256": "b55fd97c8d88b3a237ff73ab6e70868b6da8683b93dd04326dfb70902683d0e5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "2",
+      "label": "366",
+      "source_grc_sha256": "00ec66c00b4df44ea211bf0a37c6a9503e966fcd734ace15eb83114bd86032d1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "3",
+      "label": "367",
+      "source_grc_sha256": "1afa99c1297f81704233506ae4648ab0fb718845cfc3db3a47748e0b06053faf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "4",
+      "label": "368",
+      "source_grc_sha256": "15a61e73a0e6802e890fc0e78713f39cf0d79ddb0ef40c6357aa37d4a2a02445",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "5",
+      "label": "369",
+      "source_grc_sha256": "2236ce525081175edfcffd74b73820d3531adea71cfe5eff681d72b87fca80fa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bl",
+      "ref": "6",
+      "label": "370",
+      "source_grc_sha256": "2fcba4d25cf6354c6346c8d5709c977c1ed3054c4e097e9ce700037eb3308bf5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned rhetorical self-defense. Review poetic quotations, allusions, irony, difficult opening idiom and transmitted bracketed passage in ref 6. Quotations and bracketed material excluded from qualifying word count; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bl-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -304,9 +394,9 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-27.",
   "verification": {
-    "source_sections": 20,
-    "qualifying_recount": 7985,
-    "threshold_met": false,
+    "source_sections": 26,
+    "qualifying_recount": 10199,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
