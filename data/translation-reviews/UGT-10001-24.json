@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1087,
-  "latest_subpackage": 1089,
+  "latest_subpackage": 1090,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4370,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 5631,
+  "new_el_words": 6418,
+  "new_el_sections": 18,
+  "remaining_minimum_words": 3583,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -44,6 +44,23 @@
         269,
         85
       ],
+      "commit": "5547e4abb2232eb555c8f9c173949de528561363"
+    },
+    {
+      "pass": 1090,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2067,
+      "qualifying_words": 2048,
+      "git_blob": "685ecf854db8810f318e637084ac1a3483540ed9",
+      "qualifying_by_ref": [
+        66,
+        361,
+        420,
+        402,
+        381,
+        418
+      ],
       "commit": null
     }
   ],
@@ -54,6 +71,13 @@
       "source_sections": 19,
       "source_file": "editions/eulogikon-qwm-cc.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-bh",
+      "title": "Ἱεροὶ λόγοι πρῶτος",
+      "source_sections": 18,
+      "source_file": "editions/eulogikon-qwm-bh.json",
+      "status": "PARTIAL_DRAFT_6_OF_18"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -190,6 +214,72 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "1",
+      "label": "[30]",
+      "source_grc_sha256": "3a7a613ede8f4646d4eaa1779974ef43791fd9456a5a006773927ec43254f196",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "2",
+      "label": "274",
+      "source_grc_sha256": "92f426ee1db76000d9fb7686f940b84e51819eecb3e37723ce61f04a41d6d809",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "3",
+      "label": "275",
+      "source_grc_sha256": "6ce51c6681435a7334d59658d5cd6dfba413000fb2cb2b03004e395bf416cbbe",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "4",
+      "label": "276",
+      "source_grc_sha256": "19c10606aad946466a14a4efc1da0bf606f0e7100feeaac54d3900a51bdc8a69",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "5",
+      "label": "277",
+      "source_grc_sha256": "05b96321c29d6e44142b966142a506f1ebfb9b097d806078c5c2630aacf534d4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "6",
+      "label": "278",
+      "source_grc_sha256": "93a3488180a5f80ee1579e9f7a7b3a75c98613f1e2d5e66e975b1b94c6c9152e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -197,8 +287,8 @@
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 12,
-    "qualifying_recount": 4370,
+    "source_sections": 18,
+    "qualifying_recount": 6418,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
