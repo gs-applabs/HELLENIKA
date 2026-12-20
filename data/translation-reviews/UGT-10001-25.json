@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1092,
-  "latest_subpackage": 1094,
+  "latest_subpackage": 1095,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4585,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 5416,
+  "new_el_words": 7001,
+  "new_el_sections": 19,
+  "remaining_minimum_words": 3000,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -44,6 +44,24 @@
         362,
         403
       ],
+      "commit": "e453dc491417713e59f1198a8f6bc522b7e18f99"
+    },
+    {
+      "pass": 1095,
+      "work_id": "qwm-be",
+      "sections": 7,
+      "words": 2426,
+      "qualifying_words": 2416,
+      "git_blob": "234633578c1699032390a3eb2afb4e37826f7b81",
+      "qualifying_by_ref": [
+        344,
+        453,
+        296,
+        356,
+        386,
+        373,
+        208
+      ],
       "commit": null
     }
   ],
@@ -53,7 +71,7 @@
       "title": "Ἱεροὶ λόγοι δεύτερος",
       "source_sections": 19,
       "source_file": "editions/eulogikon-qwm-be.json",
-      "status": "PARTIAL_DRAFT_12_OF_19"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -190,15 +208,92 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "13",
+      "label": "303",
+      "source_grc_sha256": "f7204c609e17172b44df3c0dbebe8d379409508570fcb07d91ff2c46c9202ce6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "14",
+      "label": "304",
+      "source_grc_sha256": "9eebf027b5a5b9ce1868b5629d11d9eb52d58601e5fa79cc2fdaefb51a22d4b3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "15",
+      "label": "305",
+      "source_grc_sha256": "12ff761324a6dc307e70b497ac9aa77c1bab03845f52862c61b8e8666ded2320",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "16",
+      "label": "306",
+      "source_grc_sha256": "ffe4d8e37e0c3fa23bcd6b685c23ca3cf4c534cdadb7b48819168f2b46fc1466",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "17",
+      "label": "307",
+      "source_grc_sha256": "aec7f680696bd7ff59dd55290a65ccdf30c25250a7659e5843f91028a1a1ccfc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "18",
+      "label": "308",
+      "source_grc_sha256": "37a9e3833292ae739e6c81ebfb67c134ac624692bb65a42b7eda4ec8546b48b2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "19",
+      "label": "309",
+      "source_grc_sha256": "cc781aeab9fea1769348aca7aa759835ffcc0e400d09ef512652f89e4d3acda2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; descriptions of risky ancient therapies are not medical advice. Pinned text. Independent printed collation pending; check medical terms ῥεῦμα, ἐλατήριον, σικύαι, toponyms Δέσσα/Κορεσσός, the hexameter and ritual terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-24. All guillemet text excluded conservatively.",
   "verification": {
-    "source_sections": 12,
-    "qualifying_recount": 4585,
+    "source_sections": 19,
+    "qualifying_recount": 7001,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
