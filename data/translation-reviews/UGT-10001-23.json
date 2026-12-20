@@ -1,0 +1,37 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-23",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1083,
+  "latest_subpackage": 1084,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2926,
+  "new_el_sections": 8,
+  "remaining_minimum_words": 7075,
+  "word_count_method": "Unicode letter sequences with internal apostrophes; bracketed editorial glosses excluded; corpus-wide passage overlap not independently checked",
+  "works": [
+    {
+      "work_id": "qwm-av",
+      "title": "Περὶ ὁμονοίας ταῖς πόλεσιν",
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "source_sections": 22,
+      "source_pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a",
+      "source_path": "data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json",
+      "new_el_words": 2926,
+      "status": "PARTIAL_DRAFT"
+    }
+  ],
+  "independent_review": "PENDING",
+  "technical_ci": "PENDING"
+}
