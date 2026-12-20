@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1096,
-  "latest_subpackage": 1100,
+  "latest_subpackage": 1101,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9421,
-  "new_el_sections": 26,
-  "remaining_minimum_words": 580,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 12236,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -80,6 +80,25 @@
         505,
         295
       ],
+      "commit": "d342bbb9c1ec4688413a411a2d2ff369f5562e35"
+    },
+    {
+      "pass": 1101,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2815,
+      "qualifying_words": 2815,
+      "git_blob": "28790c3847c77aa5a904bff111a2d44996cb52bb",
+      "qualifying_by_ref": [
+        277,
+        442,
+        420,
+        198,
+        330,
+        447,
+        339,
+        362
+      ],
       "commit": null
     }
   ],
@@ -96,7 +115,7 @@
       "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
       "source_sections": 33,
       "source_file": "editions/eulogikon-qwm-at.json",
-      "status": "PARTIAL_DRAFT_8_OF_33"
+      "status": "PARTIAL_DRAFT_16_OF_33"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
@@ -387,6 +406,94 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "9",
+      "label": "9",
+      "source_grc_sha256": "2adca86c5247f59b950b68fa35b54004a2d60e7c053c46f83bf34ee8186ed83b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "10",
+      "label": "10",
+      "source_grc_sha256": "2a88a0ad113fd6f5e02ab842e58a08489973f6cdc2f5db4fbacfa47fff46ab2c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "11",
+      "label": "11",
+      "source_grc_sha256": "0a98bd69b9ee3aeb1437c9eef167b204bb9e8afb6cfe90b610fb63bfc3d984a5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "12",
+      "label": "12",
+      "source_grc_sha256": "4ecb9dfac523f310d9e90e6daaa56ec64ba3c160bd1485613f5bf690b55cbce0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "13",
+      "label": "13",
+      "source_grc_sha256": "791a112bbc8a355b484e30595f1600d16b2ddb03739b1045348d319c6610274c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "14",
+      "label": "14",
+      "source_grc_sha256": "f8aa4350883ff65dd0a2ac470d08bdc72c0d54053e51f12177707d784ab56c41",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "15",
+      "label": "15",
+      "source_grc_sha256": "76d6d4571c733ac0ca03c5dc47c1e7ed9679cf873c36d814b926ce1713ce7efa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "16",
+      "label": "16",
+      "source_grc_sha256": "2a9c0afb0ebecd87eb1cab8bfdd135caafc524c750884f1f4833e4d7b1fd20f5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -394,9 +501,9 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
   "verification": {
-    "source_sections": 26,
-    "qualifying_recount": 9421,
-    "threshold_met": false,
+    "source_sections": 34,
+    "qualifying_recount": 12236,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
