@@ -1,7 +1,7 @@
 {
-  "main": "c82e23dbbb923543266aabaebd1f3c5744660c72",
-  "parent": "f0f32106ebd3a88a0f0b97212d0bb2553a3547c0",
-  "scope": "Branch drafts only. Main through P1109 excluded.",
+  "main": "3bb366bf57dd4fe4a06fab8355f9d33fb1018aa3",
+  "parent": "c4236aa8c848cbac502dc341a7f905bd943343bb",
+  "scope": "Branch drafts only. Main through P1114 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
     {
@@ -283,12 +283,38 @@
         "8",
         "9"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/okg-dp.json",
+      "words": 8076,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/okg-dr.json",
+      "words": 7464,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
     }
   ],
-  "words": 43660,
-  "sections": 147,
+  "words": 59200,
+  "sections": 161,
   "remaining": 0,
-  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome.",
+  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main.",
-  "resume": "Select next uncovered work using short-extra-ranked-index.json. Check pyq-ac and cto-al. Reconcile main before integration."
+  "resume": "Check pyq-ac and sno-am for coverage. Reconcile main before integration."
 }
