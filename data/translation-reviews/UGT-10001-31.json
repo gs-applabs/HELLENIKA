@@ -1,0 +1,66 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-31",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1116,
+  "latest_subpackage": 1117,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2942,
+  "new_el_sections": 20,
+  "remaining_minimum_words": 7059,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
+  "subpackages": [
+    {
+      "pass": 1117,
+      "work_id": "qwm-ao",
+      "sections": 20,
+      "words": 2942,
+      "qualifying_words": 2942,
+      "git_blob": "375bfcc9e99721149e9a08e160ec5c239cf5e905",
+      "qualifying_by_ref": [
+        41,
+        92,
+        84,
+        253,
+        69,
+        176,
+        158,
+        170,
+        207,
+        149,
+        136,
+        143,
+        173,
+        149,
+        171,
+        102,
+        177,
+        262,
+        87,
+        143
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ao",
+      "title": "Πρὸς Λεπτίνην ὑπὲρ ἀτελείας",
+      "source_sections": 86,
+      "source_file": "editions/eulogikon-qwm-ao.json",
+      "status": "PARTIAL_DRAFT_20_OF_86"
+    }
+  ],
+  "complete_draft_works": [],
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "independent_philological_certification": "PENDING",
+  "verification": {
+    "source_sections": 20,
+    "qualifying_recount": 2942,
+    "threshold_met": false,
+    "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
+  },
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending. Even-numbered source labels retained, not evidence that intervening print pages are absent or present."
+}
