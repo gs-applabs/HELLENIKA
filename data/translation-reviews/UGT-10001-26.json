@@ -1,0 +1,122 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-26",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1096,
+  "latest_subpackage": 1097,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 2293,
+  "new_el_sections": 6,
+  "remaining_minimum_words": 7708,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1097,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2340,
+      "qualifying_words": 2293,
+      "git_blob": "c5b7a0981204038c4dad2041340ebf635171b995",
+      "qualifying_by_ref": [
+        418,
+        376,
+        336,
+        358,
+        386,
+        419
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bd",
+      "title": "Ἱεροὶ λόγοι τέταρτος",
+      "source_sections": 26,
+      "source_file": "editions/eulogikon-qwm-bd.json",
+      "status": "PARTIAL_DRAFT_14_OF_26"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bd",
+      "ref": "9",
+      "label": "329",
+      "source_grc_sha256": "e7ccd08d70f6a384a1c4e310b5c0ce5fb3d871804e9382359422f9d0a2ebdf30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "10",
+      "label": "330",
+      "source_grc_sha256": "4aa48793590ffd97cfe784a1b07a9ead6aaffc9b8d7b7867fae48f99819e5a19",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "11",
+      "label": "331",
+      "source_grc_sha256": "0aaca109a3193d517a10991ae92e2202ad7263a17a15a6633ae5f7d91d0ba67b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "12",
+      "label": "332",
+      "source_grc_sha256": "558c276c141d97a6a06deb79dc66d9c0d4da7fde73b1b4aa444692fa9201c4d6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "13",
+      "label": "333",
+      "source_grc_sha256": "a6fefb9bef691a0d06f0605f90c3e4b60c87082ce1ae6e00b6a206d568400c73",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "14",
+      "label": "334",
+      "source_grc_sha256": "cd78a72e597fb8db40c6c06f14cd44b7e9707ecddfb8dcda8fd0a56ab30fccef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 0,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
+  "verification": {
+    "source_sections": 6,
+    "qualifying_recount": 2293,
+    "threshold_met": false,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}
