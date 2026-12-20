@@ -1,0 +1,54 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-33",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "aspirational_minimum_words": 12001,
+  "baseline_pass": 1131,
+  "latest_subpackage": 1132,
+  "scope": "Pinned production corpus",
+  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
+  "new_el_words": 1918,
+  "new_el_sections": 7,
+  "remaining_minimum_words": 8083,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
+  "subpackages": [
+    {
+      "pass": 1132,
+      "work_id": "qwm-ap",
+      "sections": 7,
+      "words": 2315,
+      "qualifying_words": 1918,
+      "git_blob": "5e323da52acd1e8d490e036956c5c57e80996466",
+      "qualifying_by_ref": [
+        236,
+        305,
+        328,
+        349,
+        243,
+        91,
+        366
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ap",
+      "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
+      "source_sections": 200,
+      "source_file": "editions/eulogikon-qwm-ap.json",
+      "status": "PARTIAL_DRAFT_7_OF_200"
+    }
+  ],
+  "complete_draft_works": [],
+  "technical_certification": "P1132_PENDING",
+  "independent_philological_certification": "PENDING",
+  "verification": {
+    "source_sections": 7,
+    "qualifying_recount": 1918,
+    "threshold_met": false,
+    "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
+  },
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
+}
