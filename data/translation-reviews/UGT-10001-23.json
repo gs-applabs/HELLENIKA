@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1083,
-  "latest_subpackage": 1085,
+  "latest_subpackage": 1086,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 5924,
-  "new_el_sections": 16,
-  "remaining_minimum_words": 4077,
+  "new_el_words": 8043,
+  "new_el_sections": 22,
+  "remaining_minimum_words": 1958,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -48,6 +48,23 @@
         349,
         405
       ],
+      "commit": "b88851c304fd958117d3f30f74778806361c173b"
+    },
+    {
+      "pass": 1086,
+      "work_id": "qwm-av",
+      "sections": 6,
+      "words": 2156,
+      "qualifying_words": 2119,
+      "git_blob": "9211a1e220e165599b7f34cd8c0d0835a96388a7",
+      "qualifying_by_ref": [
+        369,
+        371,
+        298,
+        399,
+        349,
+        333
+      ],
       "commit": null
     }
   ],
@@ -57,7 +74,7 @@
       "title": "Περὶ ὁμονοίας ταῖς πόλεσιν",
       "source_sections": 22,
       "source_file": "editions/eulogikon-qwm-av.json",
-      "status": "PARTIAL_DRAFT_16_OF_22"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -238,15 +255,81 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "17",
+      "label": "533",
+      "source_grc_sha256": "6fd127fbb97a12d342aafa2fa4dc6c795c6b08421296d6a4531cfafcf4a83b70",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "18",
+      "label": "534",
+      "source_grc_sha256": "eb4e25c3f461a14343c177b584a8a5c28fd16a4c3575e16ddb0ee156970376ec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "19",
+      "label": "535",
+      "source_grc_sha256": "1223514a79cfe4f981a9b2f668de45a90cfd1dcdfb1929ae2b9777a608d69f7b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "20",
+      "label": "536",
+      "source_grc_sha256": "3162b73cbbb677dba0341951b44e9ec74374e455b5157fab554f0c7b9a0ff75b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "21",
+      "label": "537",
+      "source_grc_sha256": "2dc2f314de66d3f2105bdfb9910f15c7f62c14dc38245e6afcbd5a1c2a08259c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-av",
+      "ref": "22",
+      "label": "538",
+      "source_grc_sha256": "0be260f726f9c407a412295c370bf0d0094980b26130ced8021678a211d349f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Rhetorical and imperial-era claims retained as author's rhetoric. Ref 17 continues the parenthesis in ref 16; ref 18 ambiguous pronoun referents rendered tentatively in brackets; ref 20 quoted tragedy and Demosthenic attribution require independent verification.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-av-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-22. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 16,
-    "qualifying_recount": 5924,
+    "source_sections": 22,
+    "qualifying_recount": 8043,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
