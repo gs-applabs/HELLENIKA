@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1101,
-  "latest_subpackage": 1104,
+  "latest_subpackage": 1105,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8653,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 1348,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 11612,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -67,6 +67,24 @@
         434,
         357
       ],
+      "commit": "c0ea7aec17e8d0340ce0482d773c4bce76643adf"
+    },
+    {
+      "pass": 1105,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2963,
+      "qualifying_words": 2959,
+      "git_blob": "9d22a64acd9918c13dc93ebb4da77615e8c38b11",
+      "qualifying_by_ref": [
+        436,
+        405,
+        443,
+        306,
+        504,
+        352,
+        513
+      ],
       "commit": null
     }
   ],
@@ -83,7 +101,7 @@
       "title": "Αἰγύπτιος",
       "source_sections": 34,
       "source_file": "editions/eulogikon-qwm-ca.json",
-      "status": "PARTIAL_DRAFT_7_OF_34_SOURCE_GAP_REF_4"
+      "status": "PARTIAL_DRAFT_14_OF_34_SOURCE_GAP_REFS_4_14"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -354,6 +372,83 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "8",
+      "label": "338",
+      "source_grc_sha256": "5cbad29c8622de793ab4d3f5aa0020296cbbe59e43a0122f9a432aefebdb5dc9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "9",
+      "label": "339",
+      "source_grc_sha256": "e001d62892ab3c4335a070350474cf2f7cc4dda837e6bff80a3533e5759c2812",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "10",
+      "label": "340",
+      "source_grc_sha256": "7f1958a25fa493616a224c1b19e8f1d821a9feeb3cef4f63c974af01bdbaa173",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "11",
+      "label": "341",
+      "source_grc_sha256": "5c3b20063f56a8faa9f3297791b1d3ea814d79e524b8e22d26045dca31ab8571",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "12",
+      "label": "342",
+      "source_grc_sha256": "cea751ee64c16a3ec7bbce85ab2a1e0213926ee6989af27ec272553930db0d33",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "13",
+      "label": "343",
+      "source_grc_sha256": "88a550970ddb592b9a3aa4ae018c04b5a67376b8cc6a778ebed65222d900a354",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "14",
+      "label": "344",
+      "source_grc_sha256": "5cfb2d1474f048d316f6b95916625312fe45f593ce906ddb13db90071af8f8b3",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Explicit ** gap preserved in translation; independent printed collation required.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -361,9 +456,9 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-26.",
   "verification": {
-    "source_sections": 24,
-    "qualifying_recount": 8653,
-    "threshold_met": false,
+    "source_sections": 31,
+    "qualifying_recount": 11612,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
