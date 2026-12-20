@@ -1,8 +1,8 @@
 {
   "main": "7d48c302772ebf2fbcebce205b66588810cfc4f4",
-  "parent": "95fdec83ea6983f3a10620a0c1488dd7f2d05efb",
+  "parent": "d23fc2a371117e8743e900074e10b8f21f0314a2",
   "scope": "Work branch drafts only. Main P1078–1081 excluded.",
-  "status": "OPEN_DRAFT",
+  "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
     {
       "path": "data/translation-drafts/UGT-10001-21/mmg-av.json",
@@ -80,11 +80,23 @@
         "7",
         "8"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/uxw-ae.json",
+      "words": 3191,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
     }
   ],
-  "words": 7220,
-  "sections": 35,
-  "remaining": 2781,
+  "words": 10411,
+  "sections": 40,
+  "remaining": 0,
   "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch.",
-  "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main."
+  "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main.",
+  "resume": "uxw-ae ref 6 through 10, append to existing draft, §16 continues. Do not recount refs 1–5."
 }
