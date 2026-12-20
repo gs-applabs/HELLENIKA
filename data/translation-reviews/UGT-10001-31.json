@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1116,
-  "latest_subpackage": 1117,
+  "latest_subpackage": 1118,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2942,
-  "new_el_sections": 20,
-  "remaining_minimum_words": 7059,
+  "new_el_words": 6066,
+  "new_el_sections": 40,
+  "remaining_minimum_words": 3935,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
   "subpackages": [
     {
@@ -41,6 +41,37 @@
         87,
         143
       ],
+      "commit": "348aaf4b88e1428d0b797a338ec549485c2f2efb"
+    },
+    {
+      "pass": 1118,
+      "work_id": "qwm-ao",
+      "sections": 20,
+      "words": 3124,
+      "qualifying_words": 3124,
+      "git_blob": "0cb170490020f255923171fa80cf09bf280430e1",
+      "qualifying_by_ref": [
+        270,
+        62,
+        154,
+        75,
+        160,
+        172,
+        200,
+        170,
+        127,
+        271,
+        111,
+        101,
+        94,
+        216,
+        224,
+        77,
+        253,
+        146,
+        134,
+        107
+      ],
       "commit": null
     }
   ],
@@ -50,15 +81,15 @@
       "title": "Πρὸς Λεπτίνην ὑπὲρ ἀτελείας",
       "source_sections": 86,
       "source_file": "editions/eulogikon-qwm-ao.json",
-      "status": "PARTIAL_DRAFT_20_OF_86"
+      "status": "PARTIAL_DRAFT_40_OF_86"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "technical_certification": "P1118_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 20,
-    "qualifying_recount": 2942,
+    "source_sections": 40,
+    "qualifying_recount": 6066,
     "threshold_met": false,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
