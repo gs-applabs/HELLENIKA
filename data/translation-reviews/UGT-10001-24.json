@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1087,
-  "latest_subpackage": 1088,
+  "latest_subpackage": 1089,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2338,
-  "new_el_sections": 6,
-  "remaining_minimum_words": 7663,
+  "new_el_words": 4370,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 5631,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -27,6 +27,23 @@
         369,
         394
       ],
+      "commit": "82104eb55b6b59aca2de0e997d990a420aac784a"
+    },
+    {
+      "pass": 1089,
+      "work_id": "qwm-cc",
+      "sections": 6,
+      "words": 2032,
+      "qualifying_words": 2032,
+      "git_blob": "c45020937ce20fcc4d302f2c2dcc43f8870b9639",
+      "qualifying_by_ref": [
+        390,
+        409,
+        349,
+        530,
+        269,
+        85
+      ],
       "commit": null
     }
   ],
@@ -36,7 +53,7 @@
       "title": "Ῥοδιακός",
       "source_sections": 19,
       "source_file": "editions/eulogikon-qwm-cc.json",
-      "status": "PARTIAL_DRAFT_13_OF_19"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -107,15 +124,81 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "14",
+      "label": "552",
+      "source_grc_sha256": "b1440e0f0f02f960bde7b7ceaad639574d068b4ba958c528cc595a74e2006b2b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "15",
+      "label": "553",
+      "source_grc_sha256": "3718f96f2e3824278d0c6a52093a6a6c8f60ece2e24d891e4385bd4d95c91fe2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "16",
+      "label": "554",
+      "source_grc_sha256": "c9c1224f8240972216fad1f82f65467d4c5262960c258b5061c3d9fa70842398",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "17",
+      "label": "555",
+      "source_grc_sha256": "5b3dea8274ef80ddb90496c9fbcb574304308bac7460beaae281947d8e5de39c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "18",
+      "label": "556",
+      "source_grc_sha256": "4af3c24b156ee3df166cc7e1f56f8a640f41ad3e6bee272ab9ac7c818f7e2356",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "19",
+      "label": "557",
+      "source_grc_sha256": "ed3f2cc69160256e79d83ec6d98c97a09a08c347ee8d3704137a900476cea292",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 6,
-    "qualifying_recount": 2338,
+    "source_sections": 12,
+    "qualifying_recount": 4370,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
