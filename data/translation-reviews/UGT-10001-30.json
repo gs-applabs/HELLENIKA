@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1112,
-  "latest_subpackage": 1113,
+  "latest_subpackage": 1114,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 1505,
-  "new_el_sections": 5,
-  "remaining_minimum_words": 8496,
+  "new_el_words": 4639,
+  "new_el_sections": 15,
+  "remaining_minimum_words": 5362,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
   "subpackages": [
     {
@@ -26,6 +26,27 @@
         281,
         255
       ],
+      "commit": "3722f85513c30cb800b6b4309f3d15fd344a0814"
+    },
+    {
+      "pass": 1114,
+      "work_id": "qwm-bl",
+      "sections": 10,
+      "words": 3993,
+      "qualifying_words": 3134,
+      "git_blob": "83ae5629667b56fbc00fedc4693ced0d7120d80e",
+      "qualifying_by_ref": [
+        346,
+        348,
+        315,
+        377,
+        183,
+        347,
+        323,
+        231,
+        366,
+        298
+      ],
       "commit": null
     }
   ],
@@ -35,15 +56,15 @@
       "title": "Περὶ τοῦ παραφθέγματος",
       "source_sections": 37,
       "source_file": "editions/eulogikon-qwm-bl.json",
-      "status": "PARTIAL_DRAFT_11_OF_37"
+      "status": "PARTIAL_DRAFT_21_OF_37"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "technical_certification": "P1113_5_OF_6_CI_SUCCESS_ONE_RUNNING_P1114_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 5,
-    "qualifying_recount": 1505,
+    "source_sections": 15,
+    "qualifying_recount": 4639,
     "threshold_met": false,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
