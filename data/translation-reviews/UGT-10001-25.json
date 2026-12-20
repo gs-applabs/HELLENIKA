@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1092,
-  "latest_subpackage": 1095,
+  "latest_subpackage": 1096,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7001,
-  "new_el_sections": 19,
-  "remaining_minimum_words": 3000,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10047,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -62,6 +62,25 @@
         373,
         208
       ],
+      "commit": "7cf61f3ca7ba3d994d58337b3c13f33922b68b89"
+    },
+    {
+      "pass": 1096,
+      "work_id": "qwm-bd",
+      "sections": 8,
+      "words": 3079,
+      "qualifying_words": 3046,
+      "git_blob": "11e47dc1101bff4eb0189cabba23250b0c327348",
+      "qualifying_by_ref": [
+        351,
+        363,
+        381,
+        382,
+        434,
+        334,
+        407,
+        394
+      ],
       "commit": null
     }
   ],
@@ -72,6 +91,13 @@
       "source_sections": 19,
       "source_file": "editions/eulogikon-qwm-be.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-bd",
+      "title": "Ἱεροὶ λόγοι τέταρτος",
+      "source_sections": 26,
+      "source_file": "editions/eulogikon-qwm-bd.json",
+      "status": "PARTIAL_DRAFT_8_OF_26"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -285,6 +311,94 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "1",
+      "label": "321",
+      "source_grc_sha256": "8a7af7226a3d759f0a02fcaab3e9a77fb3e0fc39680932bc92826fd11a9604f0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "2",
+      "label": "322",
+      "source_grc_sha256": "9941d7688a10816e13c1122cebb4db509a45d7ccc2d4014d1ca613a993b92e95",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "3",
+      "label": "323",
+      "source_grc_sha256": "547130d40ab9c336e43702332bd8a363bffd93dc3d8ee07e968649da890b68a9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "4",
+      "label": "324",
+      "source_grc_sha256": "4a3e0f0a89388d1a655c4a8fd5209c1aca2daedd84afbf653b7a570aca63d2bf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "5",
+      "label": "325",
+      "source_grc_sha256": "145b1c6347f6695a53d3c024de73d7e7a9d347cdd8ea9dc7c633f246be53124e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "6",
+      "label": "326",
+      "source_grc_sha256": "0201a81fc283c84b229cd9500fa445530d75cb751c17fa40465e52731d33fa91",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "7",
+      "label": "327",
+      "source_grc_sha256": "781e3395324543297c9cd9447cfbeda5a58a435e8014430d90c560e50ed5b95f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned historical autobiographical source; independent collation pending. Check toponyms, cult epithets and rhetoric terminology, especially exercise theme and name equivalence. Ancient medical claims are authorial testimony, not guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "8",
+      "label": "328",
+      "source_grc_sha256": "3a5555e2a90fd4be5d703732553c44863e1a35617edfcba98acc41581e522a57",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Transmitted digital source contains explicit ** gap; marked in translation without conjectural restoration. Independent edition collation and gap classification required. Historical narrative, not medical guidance.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -292,9 +406,9 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-24. All guillemet text excluded conservatively.",
   "verification": {
-    "source_sections": 19,
-    "qualifying_recount": 7001,
-    "threshold_met": false,
+    "source_sections": 27,
+    "qualifying_recount": 10047,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
