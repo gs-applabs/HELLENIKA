@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1096,
-  "latest_subpackage": 1098,
+  "latest_subpackage": 1099,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 4544,
-  "new_el_sections": 12,
-  "remaining_minimum_words": 5457,
+  "new_el_words": 6795,
+  "new_el_sections": 18,
+  "remaining_minimum_words": 3206,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -44,6 +44,23 @@
         364,
         424
       ],
+      "commit": "d9185b061ec8dd7c3e8712eb7b4d5f9137e96d8e"
+    },
+    {
+      "pass": 1099,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2263,
+      "qualifying_words": 2251,
+      "git_blob": "55517758315b5f02b26e79d70067ee91216df11a",
+      "qualifying_by_ref": [
+        347,
+        463,
+        320,
+        406,
+        397,
+        318
+      ],
       "commit": null
     }
   ],
@@ -53,7 +70,7 @@
       "title": "Ἱεροὶ λόγοι τέταρτος",
       "source_sections": 26,
       "source_file": "editions/eulogikon-qwm-bd.json",
-      "status": "PARTIAL_DRAFT_20_OF_26"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING_SOURCE_GAP_REF_8"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
@@ -190,15 +207,81 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "21",
+      "label": "341",
+      "source_grc_sha256": "46d256018bd18491e4c2c760ac799078445ad5ac42427bd534615e254abb42f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "22",
+      "label": "342",
+      "source_grc_sha256": "2476b4e53c9f5d38b4ac9d9ff96b4a917cf5c011e8c195146a389f5ee38ac4b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "23",
+      "label": "343",
+      "source_grc_sha256": "502a5ec7c3c1ceefe492d92befdd0841928cb3a4c8d2912db33f9cdfc5b4826a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "24",
+      "label": "344",
+      "source_grc_sha256": "02f86b253e87dce0e5c152c4f51222f5212f6435d82449ce6ccacf8d9d54598d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "25",
+      "label": "345",
+      "source_grc_sha256": "fda0323e32598e1e3e711a6db38e9c37ebf91e5e3946517230b630515a17ad36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "26",
+      "label": "346",
+      "source_grc_sha256": "5935ac889674be0547497716bad02a811ba5cd5418bf06ef07836dd738d3ca61",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
   "verification": {
-    "source_sections": 12,
-    "qualifying_recount": 4544,
+    "source_sections": 18,
+    "qualifying_recount": 6795,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
