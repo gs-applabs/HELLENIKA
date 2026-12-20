@@ -1,0 +1,158 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-27",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1101,
+  "latest_subpackage": 1102,
+  "scope": "Pinned production corpus",
+  "status": "OPEN_BELOW_THRESHOLD",
+  "new_el_words": 3162,
+  "new_el_sections": 9,
+  "remaining_minimum_words": 6839,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1102,
+      "work_id": "qwm-at",
+      "sections": 9,
+      "words": 3162,
+      "qualifying_words": 3162,
+      "git_blob": "ae8c31762fcc3f83dd1781e4bf2d97311ede3ee8",
+      "qualifying_by_ref": [
+        357,
+        326,
+        409,
+        302,
+        476,
+        279,
+        278,
+        283,
+        452
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-at",
+      "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
+      "source_sections": 33,
+      "source_file": "editions/eulogikon-qwm-at.json",
+      "status": "PARTIAL_DRAFT_25_OF_33"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-at",
+      "ref": "17",
+      "label": "17",
+      "source_grc_sha256": "4bb637a9d8921b93267cb1953862dd6939f7ba4f7d7273187476fca28ed299c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "18",
+      "label": "18",
+      "source_grc_sha256": "3f41c4db1689c18d3db5bac8a4cfc27e26084bdfe84606369cf130769dafb023",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "19",
+      "label": "19",
+      "source_grc_sha256": "711528f9ea9089b36ca2382a28e12124a62595b2c64ec6c5aacba1a14ca37be9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "20",
+      "label": "20",
+      "source_grc_sha256": "58f72687a6e70f9e44cefd491d18d36a4eab14d00196b5d94935a26571192b1f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "21",
+      "label": "21",
+      "source_grc_sha256": "922b1690b682fd409cd71ff501fc1bb6615ee1ffb6c05b197d461f7169c8f11a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "22",
+      "label": "22",
+      "source_grc_sha256": "cc2b2a2102955c368c0f8594575053ecf827589f633a724e1111811e3d1fe8b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "23",
+      "label": "23",
+      "source_grc_sha256": "35de5eda96043f62db8e070fd319eb2392e4465937f9bfe7e40656b97ac6d30e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "24",
+      "label": "24",
+      "source_grc_sha256": "597a7ad99bf6c4f549409cabe9a7479fbc1ea484eaf5cb3989ba5c2f16a7045f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "25",
+      "label": "25",
+      "source_grc_sha256": "45d95fbca65a6d09e1bb8e0cabc54272f87e0900d5ff3189717dd28f0b3af586",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 0,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No carryover from UGT-26.",
+  "verification": {
+    "source_sections": 9,
+    "qualifying_recount": 3162,
+    "threshold_met": false,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}
