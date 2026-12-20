@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1092,
-  "latest_subpackage": 1093,
+  "latest_subpackage": 1094,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2334,
-  "new_el_sections": 6,
-  "remaining_minimum_words": 7667,
+  "new_el_words": 4585,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 5416,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -27,6 +27,23 @@
         421,
         404
       ],
+      "commit": "b15763d96716621aeab755db855c18cfce36ab37"
+    },
+    {
+      "pass": 1094,
+      "work_id": "qwm-be",
+      "sections": 6,
+      "words": 2259,
+      "qualifying_words": 2251,
+      "git_blob": "109a66e6852694d79addd2419821e2864040907a",
+      "qualifying_by_ref": [
+        339,
+        430,
+        360,
+        357,
+        362,
+        403
+      ],
       "commit": null
     }
   ],
@@ -36,7 +53,7 @@
       "title": "Ἱεροὶ λόγοι δεύτερος",
       "source_sections": 19,
       "source_file": "editions/eulogikon-qwm-be.json",
-      "status": "PARTIAL_DRAFT_6_OF_19"
+      "status": "PARTIAL_DRAFT_12_OF_19"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -107,6 +124,72 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "7",
+      "label": "297",
+      "source_grc_sha256": "9c5c1f105164792c75b58d9376e6227780862cd960c1432bf0324e9b3a8207d8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "8",
+      "label": "298",
+      "source_grc_sha256": "9f364d515167eed2dd63491d32d920430e952d7c811a7e079c0af4b686459cae",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "9",
+      "label": "299",
+      "source_grc_sha256": "a6b7e1aa594682c0cb6a864cb858b653abebed296e23cfb97c7d54b283e75d3d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "10",
+      "label": "300",
+      "source_grc_sha256": "426afa39199edd4f2b27e006be346ff28b27b65569f2aba34870efdf3eeb5e02",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "11",
+      "label": "301",
+      "source_grc_sha256": "d931f5a1aec5a07874837bf702ee252f2bcbb45b882e60519d7fd8af4723302d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-be",
+      "ref": "12",
+      "label": "302",
+      "source_grc_sha256": "2b8be1f2a154a4f924ec73ade942f7e2f045af24fac12d4b090fed2fc53be27c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical dream narrative; ritual and medical descriptions are ancient testimony, not instructions. Pinned source. Independent printed collation pending; review σφενδόνη, ἐμβάται, 120 λίτραι (transmitted quantity and interpretation), Αἰγίς, Ἵππων, and cult terminology. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-be-source.json"
+      ]
     }
   ],
   "complete_draft_works": 0,
@@ -114,8 +197,8 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-24. All guillemet text excluded conservatively.",
   "verification": {
-    "source_sections": 6,
-    "qualifying_recount": 2334,
+    "source_sections": 12,
+    "qualifying_recount": 4585,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
