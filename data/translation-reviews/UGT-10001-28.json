@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1105,
-  "latest_subpackage": 1106,
+  "latest_subpackage": 1107,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2854,
-  "new_el_sections": 7,
-  "remaining_minimum_words": 7147,
+  "new_el_words": 5776,
+  "new_el_sections": 14,
+  "remaining_minimum_words": 4225,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -28,6 +28,24 @@
         445,
         420
       ],
+      "commit": "f89efa63f1d3e0047859f9e1b755f29aa32896fa"
+    },
+    {
+      "pass": 1107,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2937,
+      "qualifying_words": 2922,
+      "git_blob": "379a2cd5434c40534b17fa6d7efe96dcb88b4cb0",
+      "qualifying_by_ref": [
+        405,
+        568,
+        250,
+        414,
+        364,
+        457,
+        464
+      ],
       "commit": null
     }
   ],
@@ -37,7 +55,7 @@
       "title": "Αἰγύπτιος",
       "source_sections": 34,
       "source_file": "editions/eulogikon-qwm-ca.json",
-      "status": "PARTIAL_DRAFT_21_OF_34_SOURCE_GAP_REFS_4_14"
+      "status": "PARTIAL_DRAFT_28_OF_34_SOURCE_GAP_REFS_4_14_27"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -119,6 +137,83 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "22",
+      "label": "352",
+      "source_grc_sha256": "9a3d6318d63c2dab110f9ae56b620a85a7d7a9a03e78f9009f5627ec119d56f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "23",
+      "label": "353",
+      "source_grc_sha256": "cade0770f8ccac3cf0eed6c9d85da24bacf837583393696d93b23677f827ad2e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "24",
+      "label": "354",
+      "source_grc_sha256": "6e7ad190092d0b900c0cf85ecb4fc8611d75f70dad9b066ddce1405dae028c17",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "25",
+      "label": "355",
+      "source_grc_sha256": "45fe8d0d75a6d82b192760ccc59aa3a5245f5497a4504939eb379510bdbdcd79",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "26",
+      "label": "356",
+      "source_grc_sha256": "77030130f7cd7a340e3bd783436408b0295b67b99d876dba3695458e51780228",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "27",
+      "label": "357",
+      "source_grc_sha256": "1ae28fa5cabf8c21a295fc850eaadfa22b56d7891b5ceb0167f77b0d8f7f51ca",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Explicit ** gap retained without conjecture; independent printed collation required.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "28",
+      "label": "358",
+      "source_grc_sha256": "2043ad9e31e0d7c9e46a276a829dff52cd1ddfecba59f04633545772e9ed62e9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern geography or science. Pinned source. Review geographic names, uncertain syntax, and poetic allusions; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
     }
   ],
   "complete_draft_works": 0,
@@ -126,8 +221,8 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-27.",
   "verification": {
-    "source_sections": 7,
-    "qualifying_recount": 2854,
+    "source_sections": 14,
+    "qualifying_recount": 5776,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
