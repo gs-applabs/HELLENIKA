@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1087,
-  "latest_subpackage": 1091,
+  "latest_subpackage": 1092,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 8615,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 1386,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10995,
+  "new_el_sections": 30,
+  "remaining_minimum_words": 0,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -78,6 +78,23 @@
         391,
         383
       ],
+      "commit": "5786fea5006ba27a70680ced2ce280e3795a7065"
+    },
+    {
+      "pass": 1092,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2380,
+      "qualifying_words": 2380,
+      "git_blob": "2212362f60540d3b0708f0508c0104ba8bb127bf",
+      "qualifying_by_ref": [
+        399,
+        456,
+        387,
+        345,
+        415,
+        378
+      ],
       "commit": null
     }
   ],
@@ -94,7 +111,7 @@
       "title": "Ἱεροὶ λόγοι πρῶτος",
       "source_sections": 18,
       "source_file": "editions/eulogikon-qwm-bh.json",
-      "status": "PARTIAL_DRAFT_12_OF_18"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -363,16 +380,82 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "13",
+      "label": "285",
+      "source_grc_sha256": "f3cb9be31b433c0ff400dc18fe89669d875d384bf288fd256156d4b5187aa68f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "14",
+      "label": "286",
+      "source_grc_sha256": "b74ac042ce5b7ec0df4ff06dc6d5084fd56bcd643d8780fb5299cd2906af13ca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "15",
+      "label": "287",
+      "source_grc_sha256": "13241562e1622117c18527fc707815daf1c34bf89b4badd2f252b2dedc16fcae",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "16",
+      "label": "288",
+      "source_grc_sha256": "8a54a47239cab0bffefca21713e6444ad06ff17d84e3b8ff9b1c424bf60c5c36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "17",
+      "label": "289",
+      "source_grc_sha256": "d85bec8c33a1cf7c6c5b6abfcd3839732db517ae3378e50ea24c6770be310cbc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "18",
+      "label": "290",
+      "source_grc_sha256": "65849c2e6ce0e8bb1143c75f8719bbb61cbab30feade2ccfe755d925e1dab318",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 1,
+  "complete_draft_works": 2,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 24,
-    "qualifying_recount": 8615,
-    "threshold_met": false,
+    "source_sections": 30,
+    "qualifying_recount": 10995,
+    "threshold_met": true,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
 }
