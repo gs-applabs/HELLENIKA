@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1120,
-  "latest_subpackage": 1122,
+  "latest_subpackage": 1123,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6145,
-  "new_el_sections": 20,
-  "remaining_minimum_words": 3856,
+  "new_el_words": 9727,
+  "new_el_sections": 30,
+  "remaining_minimum_words": 274,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
   "subpackages": [
     {
@@ -53,6 +53,27 @@
         302,
         279
       ],
+      "commit": "52d804ec0116862afc052c80e0d71d830cd0c2a9"
+    },
+    {
+      "pass": 1123,
+      "work_id": "qwm-bt",
+      "sections": 10,
+      "words": 3582,
+      "qualifying_words": 3582,
+      "git_blob": "a189738237a5a6dca43e614de61d21fb48f75608",
+      "qualifying_by_ref": [
+        385,
+        329,
+        361,
+        358,
+        422,
+        348,
+        266,
+        404,
+        392,
+        317
+      ],
       "commit": null
     }
   ],
@@ -62,15 +83,15 @@
       "title": "Παναθηναϊκός",
       "source_sections": 106,
       "source_file": "editions/eulogikon-qwm-bt.json",
-      "status": "PARTIAL_DRAFT_20_OF_106"
+      "status": "PARTIAL_DRAFT_30_OF_106"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1122_PENDING",
+  "technical_certification": "P1123_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 20,
-    "qualifying_recount": 6145,
+    "source_sections": 30,
+    "qualifying_recount": 9727,
     "threshold_met": false,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
