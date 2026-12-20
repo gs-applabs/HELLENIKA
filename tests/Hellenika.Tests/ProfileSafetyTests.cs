@@ -60,6 +60,20 @@ public sealed class ProfileSafetyTests : IDisposable
     }
 
     [Fact]
+    public void InvalidUtf8SnapshotDoesNotReplacePersonalNotes()
+    {
+        var store=Open();Assert.True(store.SaveNote("w","1","ἀρετή"));
+        var before=File.ReadAllBytes(State);
+        var source=Path.Combine(_folder,"invalid-utf8.json");
+        var prefix=Encoding.UTF8.GetBytes("{\"LastWork\":\"w\",\"Notes\":{\"w::2\":\"");
+        File.WriteAllBytes(source,prefix.Concat(new byte[]{0xff}).Concat(Encoding.UTF8.GetBytes("\"}}")).ToArray());
+        Assert.Throws<System.Text.Json.JsonException>(()=>store.MergeSnapshot(source));
+        Assert.Equal(before,File.ReadAllBytes(State));
+        Assert.Equal("ἀρετή",store.GetNote("w","1"));
+        Assert.Empty(store.GetNote("w","2"));
+    }
+
+    [Fact]
     public void DuplicateSnapshotKeysAreRejectedWithoutChangingNotes()
     {
         var store=Open();store.SaveNote("w","1","keep");

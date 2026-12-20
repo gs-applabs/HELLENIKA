@@ -80,7 +80,12 @@ public sealed class ReaderStateStore
         catch(UnauthorizedAccessException){return null;}
     }
     // Accept older UTF-8 BOM files without changing the exact-byte save lease.
-    private static JsonDocument ParseProfile(byte[] bytes)=>JsonDocument.Parse(bytes.AsMemory(bytes.AsSpan().StartsWith(new byte[]{0xEF,0xBB,0xBF})?3:0));
+    private static JsonDocument ParseProfile(byte[] bytes)
+    {
+        int start=bytes.AsSpan().StartsWith(new byte[]{0xEF,0xBB,0xBF})?3:0;
+        try{return JsonDocument.Parse(new System.Text.UTF8Encoding(false,true).GetString(bytes,start,bytes.Length-start));}
+        catch(System.Text.DecoderFallbackException ex){throw new JsonException("Μη έγκυρο UTF-8 στο προφίλ ανάγνωσης.",ex);}
+    }
     private static State? TryLoad(string path,out LoadProblem problem,out string? hash)
     {
         problem=LoadProblem.None;
@@ -292,11 +297,15 @@ public sealed class ReaderStateStore
             if(!staged.Collections.TryGetValue(pair.Key,out var set)||set==null){staged.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
             MergeSet(set,pair.Value);
         }
+        // Index identities once so large personal libraries do not perform
+        // a full highlight scan for every imported annotation.
+        var existingMarks=staged.Highlights.Where(x=>x!=null&&!string.IsNullOrWhiteSpace(x.Id))
+            .GroupBy(x=>x.Id,StringComparer.Ordinal).ToDictionary(g=>g.Key,g=>g.Take(2).ToArray(),StringComparer.Ordinal);
         foreach(var mark in incoming.Highlights)
         {
             if(mark==null||string.IsNullOrWhiteSpace(mark.Id))continue;
-            var existing=staged.Highlights.Where(x=>x!=null&&x.Id==mark.Id).Take(2).ToArray();
-            if(existing.Length==0){staged.Highlights.Add(mark);added++;}
+            if(!existingMarks.TryGetValue(mark.Id,out var existing))
+            {staged.Highlights.Add(mark);existingMarks.Add(mark.Id,new[]{mark});added++;}
             else if(existing.Length!=1||!Equals(existing[0],mark))conflicts++;
         }
         if(JsonSerializer.SerializeToUtf8Bytes(staged,options).LongLength>MaxProfileBytes)
