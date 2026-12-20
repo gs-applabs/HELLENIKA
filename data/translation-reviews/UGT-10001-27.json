@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1101,
-  "latest_subpackage": 1102,
+  "latest_subpackage": 1103,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 3162,
-  "new_el_sections": 9,
-  "remaining_minimum_words": 6839,
+  "new_el_words": 5828,
+  "new_el_sections": 17,
+  "remaining_minimum_words": 4173,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -30,6 +30,25 @@
         283,
         452
       ],
+      "commit": "c694f3f53b7c7335b9ee4374dbebda42b7cccbb5"
+    },
+    {
+      "pass": 1103,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2726,
+      "qualifying_words": 2666,
+      "git_blob": "571feaf7d14c2b7da737f579acfde326c405419b",
+      "qualifying_by_ref": [
+        279,
+        314,
+        415,
+        285,
+        362,
+        324,
+        430,
+        257
+      ],
       "commit": null
     }
   ],
@@ -39,7 +58,7 @@
       "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
       "source_sections": 33,
       "source_file": "editions/eulogikon-qwm-at.json",
-      "status": "PARTIAL_DRAFT_25_OF_33"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
@@ -143,15 +162,103 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "26",
+      "label": "26",
+      "source_grc_sha256": "6fbf114757d0d0e82a75906fb87f7fd4792ce66540c7ae97b513486630ccbae5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "27",
+      "label": "27",
+      "source_grc_sha256": "1c0eb19c0c92b5a61f1b20669f128410c318d70a7d53ff2e54bddbdf452c463a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "28",
+      "label": "28",
+      "source_grc_sha256": "22ac200ea5877e09a462310556483a11f1a0087a91ef25d3ee83f76ecf7acc74",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "29",
+      "label": "29",
+      "source_grc_sha256": "6c7fdc08cea005b9bc0eef0c0835b93c318566542f7a746c853619da973b32cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "30",
+      "label": "30",
+      "source_grc_sha256": "54c7df8a39ac8a00e120ed8c03b7edefa806e030f9f7ddf88dfd97d8705f1dd4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "31",
+      "label": "31",
+      "source_grc_sha256": "1a26f0b682ca8cf427bb68f2a509443cc6f7fc4ba868c25b9ae1b4de7c05ce58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "32",
+      "label": "32",
+      "source_grc_sha256": "16fd8d5db9ba51082c9c4b9e151380c9ed8060565729cb26dc62ab33b48271a2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "33",
+      "label": "33",
+      "source_grc_sha256": "f7868c720b6af0225d2e3d0518425bc72bfb305daccbc917d9029dde138ed7f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
     }
   ],
-  "complete_draft_works": 0,
+  "complete_draft_works": 1,
   "technical_certification": "PENDING_CURRENT_COMMIT",
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-26.",
   "verification": {
-    "source_sections": 9,
-    "qualifying_recount": 3162,
+    "source_sections": 17,
+    "qualifying_recount": 5828,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
