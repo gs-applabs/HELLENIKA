@@ -87,6 +87,10 @@ jobs:
           $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.2-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
           foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe')) {
+            $file = Get-Item -LiteralPath $setup -ErrorAction Stop
+            if ((Get-AuthenticodeSignature -LiteralPath $file.FullName).Status -ne 'NotSigned') { throw "Expected an unsigned fixture installer: $setup" }
+            $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $setup" | Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY
             $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
             $registration='HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\HELLENIKA-CI-TEST_is1'
             if (Test-Path -LiteralPath $registration) { throw 'Existing fixture registration: refusing unrelated installation' }
@@ -123,6 +127,16 @@ jobs:
             if ((Get-FileHash -LiteralPath $marker).Hash -ne $markerHash) { throw 'Uninstall or denied repair changed unmanaged fixture' }
             Remove-Item -LiteralPath $marker
           }
+      - name: Record external setup and bootstrap SHA-256
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $paths = @('external-setup/HELLENIKA-1.1.2-BETA-Setup.exe', 'external-setup/Bootstrap.exe')
+          $paths | ForEach-Object {
+            $file = Get-Item -LiteralPath $_
+            $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($file.Name)"
+          } | Set-Content -LiteralPath external-setup/SHA256SUMS.txt -Encoding ascii
       - name: Preserve external installer only; real data required
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
@@ -130,5 +144,6 @@ jobs:
           path: |
             external-setup/HELLENIKA-1.1.2-BETA-Setup.exe
             external-setup/Bootstrap.exe
+            external-setup/SHA256SUMS.txt
           retention-days: 7
           if-no-files-found: error
