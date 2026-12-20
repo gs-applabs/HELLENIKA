@@ -4,13 +4,13 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1112,
-  "latest_subpackage": 1115,
+  "latest_subpackage": 1116,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 7511,
-  "new_el_sections": 23,
-  "remaining_minimum_words": 2490,
-  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10070,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional. P1116 excludes the open quotation at the end of ref 34 and the continuation closing punctuation at start of ref 35.",
   "subpackages": [
     {
       "pass": 1113,
@@ -66,6 +66,25 @@
         337,
         401
       ],
+      "commit": "986a67b183c3cce7884e3c30a622a51e924f85e8"
+    },
+    {
+      "pass": 1116,
+      "work_id": "qwm-bl",
+      "sections": 8,
+      "words": 2947,
+      "qualifying_words": 2559,
+      "git_blob": "0f524626ce85666c4abd059c604dfcf90512f2f4",
+      "qualifying_by_ref": [
+        502,
+        244,
+        324,
+        198,
+        335,
+        333,
+        346,
+        277
+      ],
       "commit": null
     }
   ],
@@ -75,16 +94,24 @@
       "title": "Περὶ τοῦ παραφθέγματος",
       "source_sections": 37,
       "source_file": "editions/eulogikon-qwm-bl.json",
-      "status": "PARTIAL_DRAFT_29_OF_37"
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
     }
   ],
-  "complete_draft_works": [],
-  "technical_certification": "P1115_PENDING",
+  "complete_draft_works": [
+    {
+      "work_id": "qwm-bl",
+      "title": "Περὶ τοῦ παραφθέγματος",
+      "source_sections": 37,
+      "source_file": "editions/eulogikon-qwm-bl.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    }
+  ],
+  "technical_certification": "P1116_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 23,
-    "qualifying_recount": 7511,
-    "threshold_met": false,
+    "source_sections": 31,
+    "qualifying_recount": 10070,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
   "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
