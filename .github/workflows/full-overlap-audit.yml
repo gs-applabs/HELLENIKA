@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/audit_translation_text_overlaps.py'
+      - 'tools/classify_overlap_candidates.py'
       - '.github/workflows/full-overlap-audit.yml'
   workflow_dispatch:
 permissions:
@@ -20,7 +21,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Algorithm self-test
-        run: python3 tools/audit_translation_text_overlaps.py --self-test
+        run: |
+          python3 tools/audit_translation_text_overlaps.py --self-test
+          python3 tools/classify_overlap_candidates.py --self-test
       - name: Reconstruct and verify immutable production base
         run: |
           python3 tools/join_offline_parts.py
@@ -32,6 +35,10 @@ jobs:
         run: |
           python3 tools/audit_translation_text_overlaps.py --corpus "$RUNNER_TEMP/hellenika-overlap-corpus.zip" --output "$RUNNER_TEMP/overlap-evidence"
           cat "$RUNNER_TEMP/overlap-evidence/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Classify every candidate and prioritize identical translations of different sources
+        run: |
+          python3 tools/classify_overlap_candidates.py --corpus "$RUNNER_TEMP/hellenika-overlap-corpus.zip" --evidence "$RUNNER_TEMP/overlap-evidence" --output "$RUNNER_TEMP/overlap-evidence/classified"
+          cat "$RUNNER_TEMP/overlap-evidence/classified/summary.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Retain overlap evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
