@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1096,
-  "latest_subpackage": 1099,
+  "latest_subpackage": 1100,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6795,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 3206,
+  "new_el_words": 9421,
+  "new_el_sections": 26,
+  "remaining_minimum_words": 580,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -61,6 +61,25 @@
         397,
         318
       ],
+      "commit": "1d83dcb45fb9f188455222b3d355ad5771ed1813"
+    },
+    {
+      "pass": 1100,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2680,
+      "qualifying_words": 2626,
+      "git_blob": "d3e13f1f9aa77bee0234b5be407873665fb3f3ce",
+      "qualifying_by_ref": [
+        186,
+        315,
+        387,
+        248,
+        316,
+        374,
+        505,
+        295
+      ],
       "commit": null
     }
   ],
@@ -71,6 +90,13 @@
       "source_sections": 26,
       "source_file": "editions/eulogikon-qwm-bd.json",
       "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING_SOURCE_GAP_REF_8"
+    },
+    {
+      "work_id": "qwm-at",
+      "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
+      "source_sections": 33,
+      "source_file": "editions/eulogikon-qwm-at.json",
+      "status": "PARTIAL_DRAFT_8_OF_33"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
@@ -273,6 +299,94 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "8c3f0fbbf2c65e20f33d258ebc1a52a5b12bbca97117b56059afe97e90f7f5da",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "7ba5226a5d0389937607c27fcc5245e5d53e76412b0b644ad31f76e13a248232",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "00221bcc4c82498dd6071c0ccfea87a99e35d36ef162e2d9237e711e9ef83ab8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "ecc27d9d77a0c34fb0b4cce38ac358515dc89d412f0fe957e1e98fade6feee23",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "4be305dfe38159d6df028c652ee8ee1dde796aba8747ab04ad12d01540da050a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "6",
+      "label": "6",
+      "source_grc_sha256": "f0c6f287821346f9de19b0dc439c82824e06343c4c0a90d4e8de2b05a8fdbd34",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "7",
+      "label": "7",
+      "source_grc_sha256": "69984e002f271105d3bc503677e098011544408584c88c72229573eeae80db1a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "8",
+      "label": "8",
+      "source_grc_sha256": "c584b53878aa0712706d9b910fbfad08bc6c11af3496c12b4c8e6a9e6cb4ffa3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -280,8 +394,8 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
   "verification": {
-    "source_sections": 18,
-    "qualifying_recount": 6795,
+    "source_sections": 26,
+    "qualifying_recount": 9421,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
