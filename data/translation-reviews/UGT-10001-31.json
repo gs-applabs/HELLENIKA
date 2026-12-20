@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1116,
-  "latest_subpackage": 1119,
+  "latest_subpackage": 1120,
   "scope": "Pinned production corpus",
-  "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 9381,
-  "new_el_sections": 60,
-  "remaining_minimum_words": 620,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 13802,
+  "new_el_sections": 86,
+  "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations and bracketed material. Full corpus overlap audit pending; qualifying totals provisional.",
   "subpackages": [
     {
@@ -103,6 +103,43 @@
         217,
         19
       ],
+      "commit": "d0ddcff9a9fbedd7ed0aad161ff91a65e91a15fe"
+    },
+    {
+      "pass": 1120,
+      "work_id": "qwm-ao",
+      "sections": 26,
+      "words": 4424,
+      "qualifying_words": 4421,
+      "git_blob": "5738b7fb807bbbc5dde7dd5aab8b189079cc8142",
+      "qualifying_by_ref": [
+        234,
+        177,
+        89,
+        244,
+        102,
+        159,
+        159,
+        161,
+        324,
+        142,
+        235,
+        125,
+        192,
+        179,
+        87,
+        141,
+        219,
+        169,
+        87,
+        103,
+        331,
+        231,
+        87,
+        191,
+        60,
+        193
+      ],
       "commit": null
     }
   ],
@@ -112,17 +149,25 @@
       "title": "Πρὸς Λεπτίνην ὑπὲρ ἀτελείας",
       "source_sections": 86,
       "source_file": "editions/eulogikon-qwm-ao.json",
-      "status": "PARTIAL_DRAFT_60_OF_86"
+      "status": "COMPLETE_DRAFT_SOURCE_LACUNA_REF_69_REVIEW_PENDING"
     }
   ],
-  "complete_draft_works": [],
-  "technical_certification": "P1119_PENDING",
+  "complete_draft_works": [
+    {
+      "work_id": "qwm-ao",
+      "title": "Πρὸς Λεπτίνην ὑπὲρ ἀτελείας",
+      "source_sections": 86,
+      "source_file": "editions/eulogikon-qwm-ao.json",
+      "status": "COMPLETE_DRAFT_SOURCE_LACUNA_REF_69_REVIEW_PENDING"
+    }
+  ],
+  "technical_certification": "P1120_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 60,
-    "qualifying_recount": 9381,
-    "threshold_met": false,
+    "source_sections": 86,
+    "qualifying_recount": 13802,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
-  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending. Even-numbered source labels retained, not evidence that intervening print pages are absent or present."
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending. Even-numbered source labels retained, not evidence that intervening print pages are absent or present. Explicit *** in ref 69 preserved as [κενό στο πρωτότυπο]; no conjectural text."
 }
