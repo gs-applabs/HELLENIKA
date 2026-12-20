@@ -164,6 +164,13 @@ public partial class MainWindow : Window
     }
     private void SidePanel_OnClick(object sender,RoutedEventArgs e)=>SidePanel.Visibility=SidePanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
     private void Typography_OnClick(object sender,RoutedEventArgs e)=>TypographyPopup.IsOpen=!TypographyPopup.IsOpen;
+    private void TypographyPopup_OnOpened(object? sender,EventArgs e)=>ReaderPaper15.Focus();
+    private void TypographyPopup_OnKeyDown(object sender,KeyEventArgs e)
+    {
+        if(e.Key!=Key.Escape)return;
+        if(Keyboard.FocusedElement is ComboBox {IsDropDownOpen:true})return;
+        e.Handled=true;TypographyPopup.IsOpen=false;TypographyButton15.Focus();
+    }
     private void ToolsMenu_OnClick(object sender,RoutedEventArgs e)
     {
         var menu=ToolsButton.ContextMenu;
@@ -911,7 +918,12 @@ public partial class MainWindow : Window
             ThemeManager.SetReaderTypography(Math.Min(FontChoice.SelectedIndex,5),MarginChoice.SelectedIndex);
             ThemeManager.SetReaderLayout(family,Math.Max(0,AlignmentChoice.SelectedIndex),HyphenationChoice.IsChecked==true);
         }
-        PolytonicSample.FontFamily=new FontFamily(family);RefreshTypeset();
+        var typography=CurrentTypography();
+        PolytonicSample.FontFamily=new FontFamily(family);
+        PolytonicSample.TextAlignment=typography.Alignment;
+        PolytonicSample.IsHyphenationEnabled=typography.Hyphenation;
+        PolytonicSample.Language=ReaderTypography.Language("grc");
+        RefreshTypeset();
     }
     private ReaderTypography CurrentTypography()=>new((FontChoice.SelectedItem as ComboBoxItem)?.Content?.ToString()??"Georgia",_viewModel.ReaderFontSize,Math.Max(0,AlignmentChoice.SelectedIndex),HyphenationChoice.IsChecked==true);
     private void ReaderHyphenation_OnChanged(object sender,RoutedEventArgs e)=>ReaderTypography_OnChanged(sender,new SelectionChangedEventArgs(Selector.SelectionChangedEvent,new List<object>(),new List<object>()));

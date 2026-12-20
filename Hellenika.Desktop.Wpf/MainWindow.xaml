@@ -286,12 +286,12 @@
                  ScrollViewer.CanContentScroll="True"/>
        <Button Content="A−" ContentTemplate="{StaticResource App15FontMinusContent}" Command="{Binding DecreaseFontCommand}" AutomationProperties.Name="Μικρότερα γράμματα"/>
        <Button Content="A+" ContentTemplate="{StaticResource App15FontPlusContent}" Command="{Binding IncreaseFontCommand}" AutomationProperties.Name="Μεγαλύτερα γράμματα"/>
-       <Button Content="Γραφή ▾" ContentTemplate="{StaticResource App15SettingsContent}" Click="Typography_OnClick" ToolTip="Γραμματοσειρά, περιθώρια και σύγχρονη κύλιση">
+       <Button x:Name="TypographyButton15" Content="Γραφή ▾" ContentTemplate="{StaticResource App15SettingsContent}" Click="Typography_OnClick" AutomationProperties.Name="Εμφάνιση αναγνωστηρίου" ToolTip="Γραμματοσειρά, περιθώρια και σύγχρονη κύλιση">
         <Button.Style><Style TargetType="Button" BasedOn="{StaticResource ReaderButtonStyle}">
          <Style.Triggers><DataTrigger Binding="{Binding IsOpen,ElementName=TypographyPopup}" Value="True"><Setter Property="IsHitTestVisible" Value="False"/></DataTrigger></Style.Triggers></Style></Button.Style>
        </Button>
-       <Popup x:Name="TypographyPopup" StaysOpen="False" Placement="Mouse">
-        <Border Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource AccentBrush}" BorderThickness="1" CornerRadius="6" Padding="10">
+       <Popup x:Name="TypographyPopup" StaysOpen="False" Placement="Bottom" PlacementTarget="{Binding ElementName=TypographyButton15}" Opened="TypographyPopup_OnOpened">
+        <Border Background="{DynamicResource PanelBrush}" BorderBrush="{DynamicResource AccentBrush}" BorderThickness="1" CornerRadius="6" Padding="10" PreviewKeyDown="TypographyPopup_OnKeyDown">
          <ScrollViewer MaxHeight="420" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" CanContentScroll="False">
          <StackPanel Width="300">
           <TextBlock Text="ΕΜΦΑΝΙΣΗ ΑΝΑΓΝΩΣΤΗΡΙΟΥ" FontSize="11" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,6"/>

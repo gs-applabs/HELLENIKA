@@ -55,3 +55,9 @@ for paper, ink in (('#FFFCF6','#34322C'),('#F2E8D1','#514330'),('#20262D','#E8E3
     a,b=sorted((lum(paper),lum(ink)),reverse=True)
     assert (a+.05)/(b+.05)>=4.5
 print('PASS: R4.1 01–05 source contracts — ICO, SVG, exact shared WPF DLL, icon resources, handlers, motion policy, reader paper and adaptive header')
+
+if h:
+    popup = next(e for e in main_xml.iter() if e.get(x+'Name')=='TypographyPopup')
+    assert popup.get('Placement')=='Bottom' and popup.get('PlacementTarget')=='{Binding ElementName=TypographyButton15}'
+    assert 'TypographyPopup_OnOpened' in code and 'TypographyPopup_OnKeyDown' in code
+    assert 'PolytonicSample.TextAlignment=typography.Alignment' in code and 'PolytonicSample.IsHyphenationEnabled=typography.Hyphenation' in code
