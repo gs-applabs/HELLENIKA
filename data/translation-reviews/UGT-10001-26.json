@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1096,
-  "latest_subpackage": 1097,
+  "latest_subpackage": 1098,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 2293,
-  "new_el_sections": 6,
-  "remaining_minimum_words": 7708,
+  "new_el_words": 4544,
+  "new_el_sections": 12,
+  "remaining_minimum_words": 5457,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -27,6 +27,23 @@
         386,
         419
       ],
+      "commit": "bef23f6b6636d4f277f9455b87584910fdfd94ac"
+    },
+    {
+      "pass": 1098,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2260,
+      "qualifying_words": 2251,
+      "git_blob": "032d51426387349987262b1cfb30ce688ba51402",
+      "qualifying_by_ref": [
+        341,
+        354,
+        399,
+        369,
+        364,
+        424
+      ],
       "commit": null
     }
   ],
@@ -36,7 +53,7 @@
       "title": "Ἱεροὶ λόγοι τέταρτος",
       "source_sections": 26,
       "source_file": "editions/eulogikon-qwm-bd.json",
-      "status": "PARTIAL_DRAFT_14_OF_26"
+      "status": "PARTIAL_DRAFT_20_OF_26"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
@@ -107,6 +124,72 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "15",
+      "label": "335",
+      "source_grc_sha256": "830a8b970f066544c947db35607caba78612cab220a8b4ad96b52eb91d431b58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "16",
+      "label": "336",
+      "source_grc_sha256": "9c4b50f1560d0a50ae55145335dac936c955183b40d5eba6145163c8dbc0f20c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "17",
+      "label": "337",
+      "source_grc_sha256": "0944c6f97a36780a9ee581a3ae4b5f6ef73fcd5d6427e678c0600eccb114e148",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "18",
+      "label": "338",
+      "source_grc_sha256": "40cf278b2fb2b105fca0a1294c37cf4bcd5a354992ba5e18299d511f1903c101",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "19",
+      "label": "339",
+      "source_grc_sha256": "d004c4aa9d8734dda17b9db963d39def1f79e55497c06e4af7e06ba38cf899fb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "20",
+      "label": "340",
+      "source_grc_sha256": "be78a4fc001791b865bc916fa9039473e324b79242bb33a5eff4a4180f984c56",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
     }
   ],
   "complete_draft_works": 0,
@@ -114,8 +197,8 @@
   "editorial_only_refs": [],
   "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
   "verification": {
-    "source_sections": 6,
-    "qualifying_recount": 2293,
+    "source_sections": 12,
+    "qualifying_recount": 4544,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
