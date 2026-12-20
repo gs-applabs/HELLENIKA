@@ -4,12 +4,12 @@
   "minimum_exclusive_new_el_words": 10000,
   "minimum_new_el_words": 10001,
   "baseline_pass": 1087,
-  "latest_subpackage": 1090,
+  "latest_subpackage": 1091,
   "scope": "Pinned production corpus",
   "status": "OPEN_BELOW_THRESHOLD",
-  "new_el_words": 6418,
-  "new_el_sections": 18,
-  "remaining_minimum_words": 3583,
+  "new_el_words": 8615,
+  "new_el_sections": 24,
+  "remaining_minimum_words": 1386,
   "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
   "subpackages": [
     {
@@ -61,6 +61,23 @@
         381,
         418
       ],
+      "commit": "155a865de29968bfc8bf9987ad25ee67ab63a1fc"
+    },
+    {
+      "pass": 1091,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2235,
+      "qualifying_words": 2197,
+      "git_blob": "693a898ae567c41652adbec2bb823f40339448b5",
+      "qualifying_by_ref": [
+        319,
+        386,
+        345,
+        373,
+        391,
+        383
+      ],
       "commit": null
     }
   ],
@@ -77,7 +94,7 @@
       "title": "Ἱεροὶ λόγοι πρῶτος",
       "source_sections": 18,
       "source_file": "editions/eulogikon-qwm-bh.json",
-      "status": "PARTIAL_DRAFT_6_OF_18"
+      "status": "PARTIAL_DRAFT_12_OF_18"
     }
   ],
   "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
@@ -280,6 +297,72 @@
       "source_references": [
         "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
       ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "7",
+      "label": "279",
+      "source_grc_sha256": "83f105aa3ccca6a3edf8f97fae96fa18958308294ad399bd288ecb5068a1b2b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "8",
+      "label": "280",
+      "source_grc_sha256": "3e2f1e5fdbcc759e81d7b4998fb02ef5adbcf30c9c55da2cd245aca2dc51cd52",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "9",
+      "label": "281",
+      "source_grc_sha256": "b552a965bdc6d1f97800d9931a9f02ad202603d346638c41157ca582074336d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "10",
+      "label": "282",
+      "source_grc_sha256": "06c55cc9e43b49241612a92ba4439dd13fcc2a8a1969ebe21856f72c073e344d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "11",
+      "label": "283",
+      "source_grc_sha256": "297bf3ec1948aa69d0169ecf75c10be6f0f3b908620476eb4b87cd2c02571398",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "12",
+      "label": "284",
+      "source_grc_sha256": "236bd635f98af18e1c59f140c1889758e7c9c9d641ea2c1f141d5d970563b4f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
     }
   ],
   "complete_draft_works": 1,
@@ -287,8 +370,8 @@
   "editorial_only_refs": [],
   "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
   "verification": {
-    "source_sections": 18,
-    "qualifying_recount": 6418,
+    "source_sections": 24,
+    "qualifying_recount": 8615,
     "threshold_met": false,
     "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
   }
