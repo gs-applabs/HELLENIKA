@@ -37,6 +37,10 @@ jobs:
           if ($p.ExitCode -eq 0) { throw 'Fixture accepted as production' }
           $p=Invoke-AppCheck $app '--verify-corpus'
           if ($p.ExitCode -ne 0) { throw 'Fixture corpus failed' }
+          Remove-Item "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue
+          $p=Invoke-AppCheck $app '--smoke-reader'
+          Get-ChildItem "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue | Get-Content
+          if ($p.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-reader-success.txt")) { throw 'Uninstalled fixture reader failed' }
       - name: Compile fixture only and reject normal preview packaging
         shell: pwsh
         run: |
@@ -76,8 +80,10 @@ jobs:
             if (!$receipt.install) { throw 'Install failed' }
             $expected=(Get-FileHash preview-fixture/Opsis.UI.Wpf.dll).Hash
             if ((Get-FileHash "$target/Opsis.UI.Wpf.dll").Hash -ne $expected) { throw 'Initial DLL mismatch' }
+            Remove-Item "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue
             $p=Invoke-AppCheck "$target/HELLENIKA.exe" '--smoke-reader'
-            $receipt.readerSmoke=$p.ExitCode -eq 0
+            Get-ChildItem "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue | Get-Content
+            $receipt.readerSmoke=$p.ExitCode -eq 0 -and (Test-Path "$env:TEMP/Hellenika-WPF-reader-success.txt")
             if (!$receipt.readerSmoke) { throw 'Installed reader smoke failed' }
             # Corrupt only the CI-owned installed DLL, then exercise the existing exact-version repair.
             [IO.File]::WriteAllText("$target/Opsis.UI.Wpf.dll",'CI repair damage')
@@ -85,8 +91,10 @@ jobs:
             if (!$receipt.repair) { throw 'Same-version repair failed' }
             $receipt.repairHashRestored=(Get-FileHash "$target/Opsis.UI.Wpf.dll").Hash -eq $expected
             if (!$receipt.repairHashRestored) { throw 'Repair did not restore DLL' }
+            Remove-Item "$env:TEMP/Hellenika-WPF-ui-*.txt" -ErrorAction SilentlyContinue
             $p=Invoke-AppCheck "$target/HELLENIKA.exe" '--smoke-ui'
-            $receipt.repairedUiSmoke=$p.ExitCode -eq 0
+            Get-ChildItem "$env:TEMP/Hellenika-WPF-ui-*.txt" -ErrorAction SilentlyContinue | Get-Content
+            $receipt.repairedUiSmoke=$p.ExitCode -eq 0 -and (Test-Path "$env:TEMP/Hellenika-WPF-ui-success.txt")
             if (!$receipt.repairedUiSmoke) { throw 'Repaired UI failed' }
           } finally {
             if (Test-Path "$target/unins000.exe") {

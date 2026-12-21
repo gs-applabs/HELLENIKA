@@ -88,6 +88,15 @@ jobs:
           path: ${{ runner.temp }}/hellenika-ui-fixture-evidence/
           if-no-files-found: warn
           retention-days: 7
+      - name: Reader actions and persistent profile smoke on Windows
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          Remove-Item "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue
+          $result = Invoke-AppCheck $exe '--smoke-reader'
+          Get-ChildItem "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue | Get-Content
+          if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-reader-success.txt")) { throw 'Reader action smoke failed' }
       - name: Print paginator and polytonic alphabet smoke test on Windows
         shell: pwsh
         run: |

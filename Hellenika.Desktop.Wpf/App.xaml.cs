@@ -338,15 +338,18 @@ public partial class App : Application
                 if(!vm.IsTriple||vm.RightVisibility!=Visibility.Visible||vm.ThirdVisibility!=Visibility.Visible)throw new InvalidDataException("Triple reading failed");
                 vm.OpenCurrentTab();
                 if(!vm.OpenTabs.Contains(work))throw new InvalidDataException("Reader tab failed");
+                // R4.1 replaced legacy glyph-prefixed labels with accessible Greek captions.
+                // Verify both the UI state transition and the stored stable-ID flags below.
+                string favoriteBefore=vm.FavoriteLabel,bookmarkBefore=vm.BookmarkButtonLabel;
                 vm.ToggleFavoriteCommand.Execute(null);
-                if(!vm.FavoriteLabel.StartsWith("♥"))throw new InvalidDataException("Favorite failed");
+                if(vm.FavoriteLabel==favoriteBefore||vm.FavoriteLabel!="Στα αγαπημένα")throw new InvalidDataException("Favorite failed");
                 vm.ToggleBookmarkCommand.Execute(null);
-                if(!vm.BookmarkButtonLabel.StartsWith("★"))throw new InvalidDataException("Bookmark failed");
+                if(vm.BookmarkButtonLabel==bookmarkBefore||vm.BookmarkButtonLabel!="Αφαίρεση σελιδοδείκτη")throw new InvalidDataException("Bookmark failed");
                 vm.NoteText="HELLENIKA CI note";vm.SaveNoteCommand.Execute(null);
                 if(!vm.CreateCollection("CI collection")||!vm.ToggleCollectionWork("CI collection")||!vm.InCollection("CI collection"))throw new InvalidDataException("Collection failed");
                 vm.ShowCollection("CI collection");
                 if(vm.PageItems.Count!=1||vm.PageItems[0].Id!=work.Id)throw new InvalidDataException("Collection filter failed");
-                vm.PersistState();
+                if(!vm.PersistState())throw new InvalidDataException("Reader profile flush failed");
                 var state=ReaderStateStore.Open();
                 if(!state.IsFavorite(work.Id)||!state.IsBookmarked(work.Id,vm.CurrentSection!.Ref)||state.GetNote(work.Id,vm.CurrentSection!.Ref)!="HELLENIKA CI note")throw new InvalidDataException("Profile persistence failed");
                 foreach(Services.ThemeMode mode in Enum.GetValues<Services.ThemeMode>())
