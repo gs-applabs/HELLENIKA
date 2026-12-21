@@ -132,7 +132,8 @@ internal sealed class ReleaseUpdateWindow : Window
         ct.ThrowIfCancellationRequested(); if (closed) return;
         offer = candidate;
         status.Text = offer == null ? "Η εφαρμογή είναι ενημερωμένη." : "Νέα έκδοση: " + offer.Tag +
-            (offer.Sha256 == null ? " — Δεν υπάρχει επαληθευμένος installer. Δείτε τις σημειώσεις έκδοσης." : "");
+            (offer.Sha256 == null ? " — Δεν υπάρχει installer με καταγεγραμμένο SHA-256. Δείτε τις σημειώσεις έκδοσης." :
+                " — Διατίθεται SHA-256 για έλεγχο ακεραιότητας. Δεν έχει πιστοποιηθεί ψηφιακή υπογραφή εκδότη.");
     }
     private static Offer? ParseRelease(string json, Version installed, bool preview)
     {
@@ -210,7 +211,7 @@ internal sealed class ReleaseUpdateWindow : Window
         using var identity = WindowsIdentity.GetCurrent();
         if (new WindowsPrincipal(identity).IsInRole(WindowsBuiltInRole.Administrator))
             throw new InvalidOperationException("Εκτελέστε την εφαρμογή χωρίς δικαιώματα διαχειριστή για ασφαλή ενημέρωση.");
-        if (MessageBox.Show(this,"Λήψη και εγκατάσταση της έκδοσης " + chosen.Tag + ";","Ενημέρωση",MessageBoxButton.YesNo,MessageBoxImage.Question,MessageBoxResult.No)!=MessageBoxResult.Yes) return;
+        if (MessageBox.Show(this,"Λήψη και εγκατάσταση της έκδοσης " + chosen.Tag + ";\n\nΘα ελεγχθεί το SHA-256 του πακέτου από τα μεταδεδομένα του GitHub. Ο έλεγχος αυτός δεν πιστοποιεί ψηφιακή υπογραφή εκδότη.","Ενημέρωση",MessageBoxButton.YesNo,MessageBoxImage.Question,MessageBoxResult.No)!=MessageBoxResult.Yes) return;
         string folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"GSAppLabs",Repo,"updates",Guid.NewGuid().ToString("N"));
         string file = Path.Combine(folder,chosen.Asset); bool launched = false,created = false;
         using var deadline = CancellationTokenSource.CreateLinkedTokenSource(ct);
