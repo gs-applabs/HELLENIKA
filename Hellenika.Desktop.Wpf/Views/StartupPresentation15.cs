@@ -11,8 +11,37 @@ namespace Hellenika.Desktop.Wpf;
 internal sealed class StartupPresentation15
 {
  public bool Splash {get;set;}=true;
+ // Legacy bool stays readable and writable so existing 1.5 preview preferences migrate.
  public bool IntroAtStartup {get;set;}
+ public string? IntroMode {get;set;}
+ public bool IntroCompleted {get;set;}
+ public double IntroVolume {get;set;}=0.65;
+ public bool IntroMuted {get;set;}
  public string IntroLanguage {get;set;}="greek";
+ internal string EffectiveMode=>IntroMode switch
+ {
+  "never"=>"never","once"=>"once","always"=>"always",
+  null=>IntroAtStartup?"always":"never",
+  _=>"never"
+ };
+ internal bool ShouldPlayAtStartup=>EffectiveMode=="always"||(EffectiveMode=="once"&&!IntroCompleted);
+ internal void Normalize()
+ {
+  IntroMode=EffectiveMode;
+  IntroAtStartup=IntroMode!="never";
+  IntroVolume=double.IsFinite(IntroVolume)?Math.Clamp(IntroVolume,0,1):0.65;
+  IntroLanguage=IntroLanguage=="english"?"english":"greek";
+ }
+ internal void SetMode(string mode)
+ {
+  if(mode!="never"&&mode!="once"&&mode!="always")throw new ArgumentOutOfRangeException(nameof(mode));
+  if(EffectiveMode!=mode&&mode=="once")IntroCompleted=false;
+  IntroMode=mode;IntroAtStartup=mode!="never";
+ }
+ internal void RecordCompletedPlayback(bool completed)
+ {
+  if(completed&&EffectiveMode=="once")IntroCompleted=true;
+ }
  static string SettingsPath=>ProfilePaths.IsTest
   ?Path.Combine(ProfilePaths.Root,"startup-presentation.json")
   :Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","startup-presentation.json");
@@ -25,7 +54,7 @@ internal sealed class StartupPresentation15
    var bytes=new byte[(int)input.Length];input.ReadExactly(bytes);
    if(input.ReadByte()!=-1)return new();
    var settings=JsonSerializer.Deserialize<StartupPresentation15>(bytes)??new();
-   settings.IntroLanguage=settings.IntroLanguage=="english"?"english":"greek";
+   settings.Normalize();
    // Preserve the saved opt-in if the original asset is temporarily unavailable.
    return settings;
   }
@@ -33,6 +62,7 @@ internal sealed class StartupPresentation15
  }
  internal void Save()
  {
+  Normalize();
   string path=SettingsPath;Directory.CreateDirectory(Path.GetDirectoryName(path)!);string tmp=path+"."+Guid.NewGuid().ToString("N")+".tmp";
   try
   {
@@ -64,20 +94,45 @@ internal sealed class StartupPresentation15
  {
   var settings=Load();bool introAvailable=IntroAvailable;var panel=new StackPanel{Margin=new Thickness(18)};
   var splash=new CheckBox{Content="Εμφάνιση splash screen κατά την εκκίνηση",IsChecked=settings.Splash,Margin=new Thickness(0,4,0,12)};
-  var intro=new CheckBox{Content="Προβολή εισαγωγικού βίντεο κατά την εκκίνηση",IsChecked=settings.IntroAtStartup,IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
-  panel.Children.Add(splash);panel.Children.Add(intro);
+  var intro=new ComboBox{IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
+  intro.Items.Add(new ComboBoxItem{Content="Ποτέ",Tag="never"});
+  intro.Items.Add(new ComboBoxItem{Content="Μία φορά (μέχρι πλήρη προβολή)",Tag="once"});
+  intro.Items.Add(new ComboBoxItem{Content="Σε κάθε εκκίνηση",Tag="always"});
+  intro.SelectedIndex=settings.EffectiveMode=="once"?1:settings.EffectiveMode=="always"?2:0;
+  System.Windows.Automation.AutomationProperties.SetName(intro,"Συχνότητα προβολής εισαγωγής");
+  panel.Children.Add(splash);
+  panel.Children.Add(new TextBlock{Text="Εισαγωγικό βίντεο",FontWeight=FontWeights.SemiBold});
+  panel.Children.Add(intro);
   panel.Children.Add(new TextBlock{Text=introAvailable?"Χρησιμοποιείται το εγκεκριμένο τοπικό βίντεο της εφαρμογής. Η αυτόματη αναπαραγωγή σέβεται τη μειωμένη κίνηση και την υψηλή αντίθεση.":"Δεν υπάρχει εγκεκριμένο βίντεο στον παρόντα κλάδο. Η ρύθμιση παραμένει ανενεργή.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,12)});
   var language=new ComboBox{ItemsSource=new[]{"greek","english"},SelectedItem=settings.IntroLanguage=="english"?"english":"greek",IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
   System.Windows.Automation.AutomationProperties.SetName(language,"Γλώσσα χειριστηρίων εισαγωγής");panel.Children.Add(language);
+  var mute=new CheckBox{Content="Σίγαση εισαγωγής",IsChecked=settings.IntroMuted,IsEnabled=introAvailable,Margin=new Thickness(0,4,0,4)};
+  var volume=new Slider{Minimum=0,Maximum=100,Value=settings.IntroVolume*100,TickFrequency=5,SmallChange=5,LargeChange=10,IsEnabled=introAvailable&&!settings.IntroMuted,Margin=new Thickness(0,4,0,8)};
+  System.Windows.Automation.AutomationProperties.SetName(volume,"Ένταση εισαγωγικού βίντεο");
+  var volumeLabel=new TextBlock{Text=$"Ένταση: {volume.Value:0}%"};
+  volume.ValueChanged+=(_,_)=>volumeLabel.Text=$"Ένταση: {volume.Value:0}%";
+  mute.Checked+=(_,_)=>volume.IsEnabled=false;
+  mute.Unchecked+=(_,_)=>volume.IsEnabled=introAvailable;
+  panel.Children.Add(mute);panel.Children.Add(volumeLabel);panel.Children.Add(volume);
   var actions=new WrapPanel();var save=new Button{Content="Αποθήκευση",IsDefault=true};var cancel=new Button{Content="Ακύρωση",IsCancel=true};actions.Children.Add(save);actions.Children.Add(cancel);panel.Children.Add(actions);
-  var dialog=new Window{Owner=owner,Title="Ρυθμίσεις εισαγωγής και εκκίνησης",Width=520,MinWidth=360,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
+  var scroll=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled};
+  var dialog=new Window{Owner=owner,Title="Ρυθμίσεις εισαγωγής και εκκίνησης",Width=520,MinWidth=360,MaxHeight=Math.Max(240,SystemParameters.WorkArea.Height-40),SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=scroll};
   dialog.SetResourceReference(Window.BackgroundProperty,"ShellBrush");
   dialog.SetResourceReference(Window.ForegroundProperty,"ForegroundBrush");
   dialog.SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(dialog);
   
   var replay=new Button{Content="Προβολή τώρα",IsEnabled=introAvailable};actions.Children.Add(replay);
-  replay.Click+=(_,_)=>{try{ApprovedIntro15.Play(language.SelectedItem as string??"greek",dialog);}catch(Exception ex){MessageBox.Show(dialog,"Η εισαγωγή δεν είναι διαθέσιμη: "+ex.Message);}};
-  save.Click+=(_,_)=>{try{settings.Splash=splash.IsChecked==true;if(introAvailable){settings.IntroAtStartup=intro.IsChecked==true;settings.IntroLanguage=language.SelectedItem as string??"greek";}settings.Save();dialog.DialogResult=true;}catch(Exception ex){MessageBox.Show(dialog,"Αποτυχία αποθήκευσης: "+ex.Message);}};
+  replay.Click+=(_,_)=>{try{ApprovedIntro15.Play(language.SelectedItem as string??"greek",dialog,volume:volume.Value/100,muted:mute.IsChecked==true);}catch(Exception ex){MessageBox.Show(dialog,"Η εισαγωγή δεν είναι διαθέσιμη: "+ex.Message);}};
+  save.Click+=(_,_)=>{try{
+   settings.Splash=splash.IsChecked==true;
+   if(introAvailable)
+   {
+    settings.SetMode((intro.SelectedItem as ComboBoxItem)?.Tag as string??"never");
+    settings.IntroLanguage=language.SelectedItem as string??"greek";
+    settings.IntroVolume=volume.Value/100;settings.IntroMuted=mute.IsChecked==true;
+   }
+   settings.Save();dialog.DialogResult=true;
+  }catch(Exception ex){MessageBox.Show(dialog,"Αποτυχία αποθήκευσης: "+ex.Message);}};
   dialog.ShowDialog();
  }
 }

@@ -420,11 +420,19 @@ public partial class App : Application
         {
             ShutdownMode=ShutdownMode.OnExplicitShutdown;
             var presentation=StartupPresentation15.Load();
-            if(presentation.IntroAtStartup)
+            if(presentation.ShouldPlayAtStartup)
             {
                 // Load the reader's reduced-motion preference before showing media.
                 ThemeManager.Load();
-                try{ApprovedIntro15.Play(presentation.IntroLanguage,automatic:true);}
+                try
+                {
+                    bool completed=ApprovedIntro15.Play(presentation.IntroLanguage,automatic:true,volume:presentation.IntroVolume,muted:presentation.IntroMuted);
+                    if(completed&&presentation.EffectiveMode=="once")
+                    {
+                        presentation.RecordCompletedPlayback(true);
+                        presentation.Save();
+                    }
+                }
                 catch(Exception ex){UiTrace("INTRO: "+ex.Message);}
             }
             var splash=StartupPresentation15.ShowSplash(presentation);
