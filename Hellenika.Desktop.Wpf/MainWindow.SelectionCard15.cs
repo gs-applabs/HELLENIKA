@@ -51,7 +51,7 @@ public partial class MainWindow
     }
 
     // Only the isolated --smoke-ui route calls this; no user screenshots or profile data.
-    internal void CaptureVisualEvidence15(string folder, string file)
+    internal void CaptureVisualEvidence15(string folder, string file, double? renderScale=null)
     {
         if (!ProfilePaths.IsTest) throw new InvalidOperationException("Visual evidence requires isolated smoke profile");
         UpdateLayout();
@@ -62,10 +62,14 @@ public partial class MainWindow
         if (Content is not FrameworkElement surface || surface.ActualWidth <= 0 || surface.ActualHeight <= 0)
             throw new InvalidOperationException("Visual evidence surface has no layout");
         var dpi = VisualTreeHelper.GetDpi(surface);
-        int width = checked((int)Math.Ceiling(surface.ActualWidth * dpi.DpiScaleX));
-        int height = checked((int)Math.Ceiling(surface.ActualHeight * dpi.DpiScaleY));
+        double sx=renderScale??dpi.DpiScaleX, sy=renderScale??dpi.DpiScaleY;
+        if(!double.IsFinite(sx)||!double.IsFinite(sy)||sx<=0||sy<=0||sx>4||sy>4)
+            throw new InvalidOperationException("Invalid evidence scale");
+        int width = checked((int)Math.Ceiling(surface.ActualWidth * sx));
+        int height = checked((int)Math.Ceiling(surface.ActualHeight * sy));
         if (width > 8192 || height > 8192) throw new InvalidOperationException("Visual evidence exceeds bounds");
-        var bitmap = new RenderTargetBitmap(width, height, dpi.PixelsPerInchX, dpi.PixelsPerInchY, PixelFormats.Pbgra32);
+        // Render-scale overrides exercise raster output, not Windows per-monitor DPI changes.
+        var bitmap = new RenderTargetBitmap(width, height, sx*96, sy*96, PixelFormats.Pbgra32);
         bitmap.Render(surface);
         var encoder = new PngBitmapEncoder();
         encoder.Frames.Add(BitmapFrame.Create(bitmap));

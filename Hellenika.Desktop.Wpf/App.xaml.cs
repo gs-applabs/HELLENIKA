@@ -415,6 +415,8 @@ public partial class App : Application
                         if(!string.IsNullOrWhiteSpace(visualFolder))
                             main.CaptureVisualEvidence15(visualFolder,"02-reader-compact-triple.png");
                         main.VerifyPanelLayout15(visualFolder);
+                        if(!string.IsNullOrWhiteSpace(visualFolder))
+                            main.CaptureThemeMatrix15(visualFolder);
                         if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
                         UiTrace($"reader height at minimum size: {readerHeight:0}");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
