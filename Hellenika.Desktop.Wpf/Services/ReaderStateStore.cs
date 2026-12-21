@@ -14,6 +14,7 @@ public sealed class ReaderStateStore
         public string LastSection { get; set; } = "";
         public string Mode { get; set; } = "Παράλληλα";
         public double FontSize { get; set; } = 20;
+        public ReaderPanelLayout15 PanelLayout15 { get; set; } = new();
         public Dictionary<string,string> Positions { get; set; } = new(StringComparer.Ordinal);
         public Dictionary<string,HashSet<string>> Collections { get; set; } = new(StringComparer.OrdinalIgnoreCase);
         public List<ReadingHighlight> Highlights { get; set; } = [];
@@ -125,6 +126,7 @@ public sealed class ReaderStateStore
                 parsed.Bookmarks ??= new(StringComparer.Ordinal);
                 parsed.Notes ??= new(StringComparer.Ordinal);
                 parsed.FontSize = double.IsFinite(parsed.FontSize) ? Math.Clamp(parsed.FontSize,12,48) : 20;
+                parsed.PanelLayout15=(parsed.PanelLayout15??new()).Normalize();
                 if(!string.IsNullOrEmpty(parsed.LastWork) && !string.IsNullOrEmpty(parsed.LastSection))
                     parsed.Positions.TryAdd(parsed.LastWork,parsed.LastSection);
                 return parsed;
@@ -207,6 +209,14 @@ public sealed class ReaderStateStore
         var matches=_state.Highlights.Where(h=>h!=null&&h.Id==id).Take(2).ToArray();
         if(matches.Length!=1)return;
         _state.Highlights.Remove(matches[0]);Save();
+    }
+    internal ReaderPanelLayout15 PanelLayout15=>_state.PanelLayout15;
+    internal void SetPanelLayout15(ReaderPanelLayout15 layout)
+    {
+        layout=layout.Normalize();
+        if(_state.PanelLayout15==layout)return;
+        _state.PanelLayout15=layout;
+        _dirty=true;
     }
     public string Mode => _state.Mode;
     public double FontSize => _state.FontSize;

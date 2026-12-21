@@ -430,6 +430,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public void BrowseAuthor(string authorId)=>SelectAuthor(authorId);
     /// <summary>Saves the typed note and any buffered reading position. False when something could not be written.</summary>
     public bool PersistState(){bool note=CommitNote();return _state.Flush()&&note;}
+    internal ReaderPanelLayout15 PanelLayout15=>_state.PanelLayout15;
+    internal void SetPanelLayout15(ReaderPanelLayout15 layout)=>_state.SetPanelLayout15(layout);
     public void ExportReaderSnapshot(string destination)
     {
         // CommitNote puts the current text in memory even if writing the live profile fails.

@@ -31,10 +31,9 @@ public partial class MainWindow : Window
     private bool _syncing;
     private bool _distractionFree;
     private bool _readerTypographyReady;
-    private Visibility _oldTocVisibility;
-    private Visibility _oldSideVisibility;
+    private ReaderPanelLayout15 _panelLayout15=new();
     private readonly System.Windows.Threading.DispatcherTimer _autosave=new(){Interval=TimeSpan.FromSeconds(2)};
-    private GridLength _navigationWidth=new(222);
+    private GridLength _navigationWidth=new(212);
     private GridLength[]? _previousWidths;
     public MainWindow()
     {
@@ -43,6 +42,7 @@ public partial class MainWindow : Window
         _repository=new LibraryRepository(resourceStream);
         _viewModel=new MainViewModel(_repository);
         DataContext=_viewModel;
+        RestorePanelLayout15();
         ThemeManager.Apply(ThemeManager.Load());
         ThemeButton.Content=ThemeManager.Label;
         ReaderPaper15.SelectedIndex=ThemeManager.ReaderPaperMode;
@@ -90,7 +90,12 @@ public partial class MainWindow : Window
         if(Dispatcher.CheckAccess())Refresh();
         else _=Dispatcher.InvokeAsync(Refresh);
     }
-    internal bool SaveNow()=>_viewModel.PersistState();
+    internal bool SaveNow()
+    {
+        RememberNavigationWidth15();
+        _viewModel.SetPanelLayout15(_panelLayout15);
+        return _viewModel.PersistState();
+    }
     /// <summary>Installed releases compare either sidecar or appended library with its audited hash, without delaying the start.</summary>
     private async void CheckLibraryFile()
     {
@@ -162,7 +167,12 @@ public partial class MainWindow : Window
             focused?.Focus();
         }));
     }
-    private void SidePanel_OnClick(object sender,RoutedEventArgs e)=>SidePanel.Visibility=SidePanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
+    private void SidePanel_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_distractionFree)return;
+        _panelLayout15=_panelLayout15.ToggleSide(ActualWidth);
+        ApplyReaderPanels15(ActualWidth);
+    }
     private void Typography_OnClick(object sender,RoutedEventArgs e)=>TypographyPopup.IsOpen=!TypographyPopup.IsOpen;
     private void TypographyPopup_OnOpened(object? sender,EventArgs e)=>ReaderPaper15.Focus();
     private void TypographyPopup_OnKeyDown(object sender,KeyEventArgs e)
@@ -190,6 +200,7 @@ public partial class MainWindow : Window
     }
     private void UpdateHeader15(double width)
     {
+        ApplyReaderPanels15(width);
         bool compact=width<1180, compactReader=compact&&_focused;
         bool stacked=compact&&!_focused;
         Grid.SetColumnSpan(HeaderBrand15,stacked?2:1);
@@ -444,13 +455,16 @@ public partial class MainWindow : Window
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
     {
         if(_focused)return;
-        bool hide=NavColumn.Width.Value>0;
-        if(hide)_navigationWidth=NavColumn.Width;
-        NavColumn.Width=hide?new GridLength(0):_navigationWidth;
-        LeftSplitterColumn.Width=new GridLength(hide?0:6);
-        NavigationPanel.Visibility=hide?Visibility.Collapsed:Visibility.Visible;
+        RememberNavigationWidth15();
+        _panelLayout15=_panelLayout15 with {NavigationOpen=!_panelLayout15.NavigationOpen};
+        ApplyNavigation15();
     }
-    private void ToggleToc_OnClick(object sender,RoutedEventArgs e)=>TocPanel.Visibility=TocPanel.Visibility==Visibility.Visible?Visibility.Collapsed:Visibility.Visible;
+    private void ToggleToc_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(_distractionFree)return;
+        _panelLayout15=_panelLayout15.ToggleToc(ActualWidth);
+        ApplyReaderPanels15(ActualWidth);
+    }
     private void ReaderScroll_OnChanged(object sender,ScrollChangedEventArgs e)
     {
         if(_syncing || SyncScroll.IsChecked!=true || e.VerticalChange==0 || !_focused)return;
@@ -901,8 +915,7 @@ public partial class MainWindow : Window
     {
         if(!_focused)return;
         _distractionFree=!_distractionFree;
-        if(_distractionFree){_oldTocVisibility=TocPanel.Visibility;_oldSideVisibility=SidePanel.Visibility;TocPanel.Visibility=SidePanel.Visibility=Visibility.Collapsed;}
-        else{TocPanel.Visibility=_oldTocVisibility;SidePanel.Visibility=_oldSideVisibility;}
+        ApplyReaderPanels15(ActualWidth);
         foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderToolsScroll15,ReaderActionsScroll15})
             element.Visibility=_distractionFree?Visibility.Collapsed:Visibility.Visible;
         if(_distractionFree)LeftReader.Focus();
@@ -983,7 +996,9 @@ public partial class MainWindow : Window
         if(!_focused)
         {
             if(!_viewModel.CanExport)return;
+            RememberNavigationWidth15();
             _previousWidths=columns.Select(c=>c.Width).ToArray();
+            NavColumn.MinWidth=0;
             for(int i=0;i<4;i++)columns[i].Width=new GridLength(0);
             ReaderColumn.Width=new GridLength(1,GridUnitType.Star);
         }
@@ -993,7 +1008,8 @@ public partial class MainWindow : Window
         if(_focused)_viewModel.OpenCurrentTab();
         ReaderPanel.Visibility=_focused?Visibility.Visible:Visibility.Collapsed;
         LibraryPanel.Visibility=_focused?Visibility.Collapsed:Visibility.Visible;
-        NavigationPanel.Visibility=!_focused && NavColumn.Width.Value>0?Visibility.Visible:Visibility.Collapsed;
+        if(!_focused)ApplyNavigation15();
+        else NavigationPanel.Visibility=Visibility.Collapsed;
         NavigationButton.IsEnabled=!_focused;
         FocusButton.Content=_focused?"Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
         UpdateHeader15(ActualWidth);
