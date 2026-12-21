@@ -13,10 +13,11 @@
 #if !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.dll") || !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.deps.json") || !FileExists(PayloadDir + "\Hellenika.Desktop.Wpf.runtimeconfig.json") || !FileExists(PayloadDir + "\coreclr.dll") || !FileExists(PayloadDir + "\Opsis.UI.Wpf.dll")
   #error Preview payload must be a self-contained non-single-file publish with the shared WPF DLL
 #endif
-#if GetFileVersion(PayloadDir + "\Hellenika.Desktop.Wpf.dll") != "1.5.0.0"
+#if GetVersionNumbersString(PayloadDir + "\Hellenika.Desktop.Wpf.dll") != "1.5.0.0"
   #error Wrong application file version; preview 1.5 required
 #endif
-#define WpfPinFile ExpandFileName(PayloadDir + "\opsis-wpf-pin.ini")
+; PayloadDir is an absolute publish directory supplied by the build caller.
+#define WpfPinFile (PayloadDir + "\opsis-wpf-pin.ini")
 #if !FileExists(WpfPinFile)
   #error Missing canonical WPF publish pin
 #endif
@@ -25,7 +26,7 @@
 #if WpfPinnedVersion == "" || Len(WpfPinnedHash) != 64
   #error Incomplete WPF publish pin
 #endif
-#if GetFileVersion(PayloadDir + "\Opsis.UI.Wpf.dll") != WpfPinnedVersion
+#if GetVersionNumbersString(PayloadDir + "\Opsis.UI.Wpf.dll") != WpfPinnedVersion
   #error Wrong shared WPF library product version
 #endif
 #if LowerCase(GetSHA256OfFile(PayloadDir + "\Opsis.UI.Wpf.dll")) != LowerCase(WpfPinnedHash)

@@ -47,8 +47,10 @@ jobs:
             $iscc = @('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
           }
           if (!$iscc) { throw 'ISCC not found' }
-          & $iscc /DPayloadDir="$pwd/preview-fixture" /O"$pwd/preview-setup" installer/HELLENIKA-1.5-Preview.iss
-          if ($LASTEXITCODE -eq 0) { throw 'Normal preview accepted fixture marker' }
+          $rejected = & $iscc /DPayloadDir="$pwd/preview-fixture" /O"$pwd/preview-setup" installer/HELLENIKA-1.5-Preview.iss 2>&1
+          $exit = $LASTEXITCODE
+          $rejected | Out-Host
+          if ($exit -eq 0 -or ($rejected -join "`n") -notmatch 'CI fixture cannot enter the normal preview installer') { throw 'Expected explicit fixture rejection, not an unrelated compiler error' }
           & $iscc /DPreviewFixture /DPayloadDir="$pwd/preview-fixture" /O"$pwd/preview-setup" installer/HELLENIKA-1.5-Preview.iss
           if ($LASTEXITCODE -ne 0) { throw 'Fixture setup compile failed' }
       - name: Exercise install, repair, rejected paths and uninstall
