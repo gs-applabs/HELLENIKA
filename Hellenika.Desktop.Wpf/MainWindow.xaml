@@ -326,6 +326,7 @@
           <MenuItem Header="Παράγραφοι EL/EN…" Click="ParagraphComparison_OnClick" ToolTip="Αντιπαραβολή παραγράφων όπου υπάρχει κοινή μεταφραστική βάση"/>
           <MenuItem Header="Επισημάνσεις…" Click="Highlights_OnClick" ToolTip="Αποθήκευση επιλεγμένου χωρίου και προβολή χρωματικών επισημάνσεων"/>
           <MenuItem Header="Αντιγραφή παραπομπής χωρίου" Click="CopyCitation15_OnClick"/>
+          <MenuItem Header="Τεκμηρίωση χωρίου και εκδόσεων…" Click="PassageEvidence15_OnClick" ToolTip="Διαχωρίζει την ενεργή πηγή από τις καταγεγραμμένες βιβλιογραφικές αναφορές"/>
           <MenuItem Header="Γλωσσάρι / χωρία…" Click="Reference_OnClick" ToolTip="Εισαγωγικό γλωσσάρι και αναζήτηση τύπου λέξης στο αρχαίο κείμενο"/>
           <MenuItem x:Name="RelatedWorkItem" Header="Σχετικό έργο" Click="RelatedWork_OnClick"/>
           <MenuItem Header="Διάταξη αναγνωστηρίου">

@@ -619,7 +619,7 @@ public partial class MainWindow : Window
     private void CopyCitation15_OnClick(object sender,RoutedEventArgs e)
     {
         if(_viewModel.SelectedWork is not { } work || _viewModel.CurrentSection is not { } section)return;
-        var citation=$"{work.AuthorName}, {work.Title}, {section.Label} (HELLENIKA: {work.Id} / {section.Ref})";
+        var citation=SourceBibliography.PassageCitation(work,section);
         if(!string.IsNullOrWhiteSpace(_viewModel.SourcesText))citation+=Environment.NewLine+_viewModel.SourcesText;
         try{Clipboard.SetText(citation);MessageBox.Show(this,citation,"Παραπομπή χωρίου");}
         catch(System.Runtime.InteropServices.ExternalException){MessageBox.Show(this,"Το πρόχειρο δεν είναι διαθέσιμο.","Παραπομπή");}

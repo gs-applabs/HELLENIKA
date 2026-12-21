@@ -24,6 +24,11 @@
     <Resource Include="Resources\Hellenika.ico" />
     <Resource Include="Resources\App15-preview.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
+    <!-- Curated, recorded consultation references; never substitute for active edition licences. -->
+    <EmbeddedResource Include="..\data\source-bibliography\*.json" Exclude="..\data\source-bibliography\generated.json">
+      <LogicalName>Hellenika.Bibliography.Seed.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
     <!-- Git is the canonical translation store; each build embeds the indexed text deltas. -->
     <EmbeddedResource Include="..\data\translation-deltas\*.json">
       <LogicalName>Hellenika.Translations.%(Filename)%(Extension)</LogicalName>
