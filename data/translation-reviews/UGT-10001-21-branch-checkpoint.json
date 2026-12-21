@@ -1,6 +1,6 @@
 {
   "main": "2a315b585ce19ba3e05d91cd76287690255e132d",
-  "parent": "55446523540137b39bece982b339ea55d25ff97d",
+  "parent": "264bb9f82875b20ee2f35a608ac94f92017405ed",
   "scope": "Branch drafts only. Main through P1132 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
@@ -456,10 +456,36 @@
         "6",
         "7"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/cto-al.json",
+      "words": 971,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/bww-ap.json",
+      "words": 2187,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
     }
   ],
-  "words": 92410,
-  "sections": 241,
+  "words": 95568,
+  "sections": 255,
   "remaining": 0,
   "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7. P1132 snapshot batch excludes parentheses, repeated eight-token runs, tqu-as ref 2 offsets 256–451, ref 4 from offset 1724, ref 5, tss-aa refs 3–4, lvi-ab refs 5,7 and start of 8, quoted examples and iaw-aa diagram labels. Following 5544652 exclude parentheses, repeated eight-token runs, jho-af 1 and 5, cto-al 3 and 6–9, nxe-aa 6–7, oba-aa opening 100 characters and bracketed restorations conservatively.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main. tds-ae excluded pending CPG 6286 overlap reconciliation per main index.",
