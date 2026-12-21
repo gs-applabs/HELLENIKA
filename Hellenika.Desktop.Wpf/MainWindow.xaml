@@ -136,7 +136,8 @@
    <Grid x:Name="LibraryPanel" Grid.Column="2" Margin="16,10,16,10">
     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
     <Border Grid.Row="0" Style="{StaticResource OpsisCardStyle}" Background="{DynamicResource PanelAltBrush}" Margin="0,0,0,12" Padding="16,12">
-     <Grid>
+     <Grid x:Name="SelectionCardGrid15" SizeChanged="SelectionCard15_OnSizeChanged">
+      <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
       <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
       <Border Width="66" Height="88" CornerRadius="5" Background="{DynamicResource PanelBrush}" Margin="0,0,14,0">
        <Image Source="{Binding SelectedWork.CoverImage}" Stretch="Uniform" AutomationProperties.Name="Εξώφυλλο επιλεγμένου έργου"/>
@@ -147,7 +148,7 @@
        <TextBlock Text="{Binding SelectedAuthor}" ToolTip="{Binding SelectedAuthor}" Foreground="{DynamicResource ForegroundBrush}" FontSize="14" TextTrimming="CharacterEllipsis"/>
        <TextBlock Text="{Binding SelectedWorkMeta}" ToolTip="{Binding SelectedWorkMeta}" Foreground="{DynamicResource MutedBrush}" FontSize="12" TextTrimming="CharacterEllipsis" Margin="0,5,0,0"/>
       </StackPanel>
-      <StackPanel Grid.Column="2" VerticalAlignment="Center" Margin="8,0,0,0">
+      <WrapPanel x:Name="SelectionCardActions15" Grid.Column="2" Orientation="Vertical" VerticalAlignment="Center" Margin="8,0,0,0">
        <Button Style="{StaticResource MainActionButtonStyle}" Click="ExpandReader_OnClick" IsEnabled="{Binding CanExport}" ToolTip="Άνοιγμα στο αναγνωστήριο (Enter ή διπλό κλικ)" AutomationProperties.Name="Άνοιγμα ή συνέχεια ανάγνωσης">
         <StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,8,0" IsHitTestVisible="False" motion:App15IconMotion.Mode="Book"><Canvas Width="24" Height="24"><Path Data="{StaticResource App15Icon11}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType={x:Type Button}}}" StrokeThickness="1.8" StrokeLineJoin="Round"/></Canvas></Viewbox><TextBlock Text="{Binding SelectionActionLabel}"/></StackPanel>
        </Button>
@@ -155,7 +156,7 @@
        <Button Content="Πρόσφατα έργα" ContentTemplate="{StaticResource App15DocumentContent}" Click="RecentWorks15_OnClick"/>
        <Button Content="Πλήρες κείμενο" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick" ToolTip="Αναζήτηση φράσης ή τμήματος λέξης"/>
        <Button Content="Ακριβής λέξη" ContentTemplate="{StaticResource App15SearchContent}" Click="SearchLibrary15_OnClick" Tag="word" ToolTip="Πολυτονική αναζήτηση ολόκληρης λέξης με ανεστραμμένο ευρετήριο"/>
-      </StackPanel>
+      </WrapPanel>
      </Grid>
     </Border>
     <StackPanel Grid.Row="1">

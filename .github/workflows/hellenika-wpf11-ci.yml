@@ -66,6 +66,7 @@ jobs:
         shell: pwsh
         run: |
           . ./tools/app-check.ps1
+          $env:HELLENIKA_UI_EVIDENCE_DIR = Join-Path $env:RUNNER_TEMP 'hellenika-ui-fixture-evidence'
           $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
           $result = Invoke-AppCheck $exe '--smoke-ui'
           Write-Host "Window smoke exit code: $($result.ExitCode)"
@@ -73,6 +74,18 @@ jobs:
           if (Test-Path "$env:TEMP/Hellenika-WPF-ui-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-ui-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-ui-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-ui-success.txt")) { throw 'UI startup smoke test failed' }
+          foreach ($name in @('01-catalogue-wide.png','02-reader-compact-triple.png')) {
+            $image = Join-Path $env:HELLENIKA_UI_EVIDENCE_DIR $name
+            if (!(Test-Path $image) -or (Get-Item $image).Length -lt 100) { throw "Missing native WPF evidence: $name" }
+          }
+      - name: Preserve native WPF fixture visual evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: hellenika-wpf-ui-FIXTURE-NOT-PRODUCTION
+          path: ${{ runner.temp }}/hellenika-ui-fixture-evidence/
+          if-no-files-found: warn
+          retention-days: 7
       - name: Print paginator and polytonic alphabet smoke test on Windows
         shell: pwsh
         run: |

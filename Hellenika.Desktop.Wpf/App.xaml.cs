@@ -374,7 +374,13 @@ public partial class App : Application
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
                         ReleaseUpdateWindow.VerifyContract();
                         main.VerifyApp15Chrome();
+                        main.VerifySelectionCard15();
+                        string? visualFolder=Environment.GetEnvironmentVariable("HELLENIKA_UI_EVIDENCE_DIR");
+                        if(!string.IsNullOrWhiteSpace(visualFolder))
+                            main.CaptureVisualEvidence15(visualFolder,"01-catalogue-wide.png");
                         var readerHeight=main.ReaderHeightAtMinimumSize();
+                        if(!string.IsNullOrWhiteSpace(visualFolder))
+                            main.CaptureVisualEvidence15(visualFolder,"02-reader-compact-triple.png");
                         if (readerHeight<180) throw new InvalidOperationException($"Reader text is only {readerHeight:0} px high at the minimum window size");
                         UiTrace($"reader height at minimum size: {readerHeight:0}");
                         File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-success.txt"),
