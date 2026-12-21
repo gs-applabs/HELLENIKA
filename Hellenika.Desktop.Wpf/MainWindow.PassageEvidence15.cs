@@ -79,6 +79,7 @@ public partial class MainWindow
         copy.Click+=(_,_)=>Copy(citation+"\n"+SourceBibliography.TranslationStatus(section));
         copySource.Click+=(_,_)=>{if(list.SelectedItem is SourceBibliography.Reference selected)Copy(citation+"\n\n"+selected.Detail);};
         compare.Click+=(_,_)=>{dialog.Close();ParagraphComparison_OnClick(compare,new RoutedEventArgs());};
-        dialog.ShowDialog();
+        ShowEvidenceDialog15(dialog,("20-passage-active-sources.png",null),
+            ("21-passage-consultation.png",()=>tabs.SelectedIndex=1));
     }
 }

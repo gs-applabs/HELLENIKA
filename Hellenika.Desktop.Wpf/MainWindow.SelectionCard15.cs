@@ -51,15 +51,18 @@ public partial class MainWindow
     }
 
     // Only the isolated --smoke-ui route calls this; no user screenshots or profile data.
-    internal void CaptureVisualEvidence15(string folder, string file, double? renderScale=null)
+    internal void CaptureVisualEvidence15(string folder, string file, double? renderScale=null)=>
+        CaptureWindowVisualEvidence15(this,folder,file,renderScale);
+
+    private static void CaptureWindowVisualEvidence15(Window window,string folder,string file,double? renderScale=null)
     {
         if (!ProfilePaths.IsTest) throw new InvalidOperationException("Visual evidence requires isolated smoke profile");
-        UpdateLayout();
+        window.UpdateLayout();
         var frame = new DispatcherFrame();
-        Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() => frame.Continue = false));
+        window.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() => frame.Continue = false));
         Dispatcher.PushFrame(frame);
-        UpdateLayout();
-        if (Content is not FrameworkElement surface || surface.ActualWidth <= 0 || surface.ActualHeight <= 0)
+        window.UpdateLayout();
+        if (window.Content is not FrameworkElement surface || surface.ActualWidth <= 0 || surface.ActualHeight <= 0)
             throw new InvalidOperationException("Visual evidence surface has no layout");
         var dpi = VisualTreeHelper.GetDpi(surface);
         double sx=renderScale??dpi.DpiScaleX, sy=renderScale??dpi.DpiScaleY;

@@ -70,6 +70,7 @@ public partial class MainWindow
             Refresh();
             status.Text=SaveNow()?"Η διάταξη διαγράφηκε.":"Η αλλαγή παραμένει στη μνήμη· δεν αποθηκεύτηκε στο προφίλ.";
         };
-        Refresh();dialog.ShowDialog();
+        Refresh();
+        ShowEvidenceDialog15(dialog,("22-named-layouts.png",()=>rows.SelectedIndex=0));
     }
 }
