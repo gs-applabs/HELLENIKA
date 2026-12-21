@@ -1,7 +1,7 @@
 name: R5 cumulative continuity
 on:
   push:
-    branches: ['integration/r41-reader-main-reconciled']
+    branches: [main, 'integration/r41-reader-main-reconciled']
   pull_request:
 permissions:
   contents: read
