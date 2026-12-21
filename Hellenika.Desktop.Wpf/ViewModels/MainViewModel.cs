@@ -432,6 +432,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public bool PersistState(){bool note=CommitNote();return _state.Flush()&&note;}
     internal ReaderPanelLayout15 PanelLayout15=>_state.PanelLayout15;
     internal void SetPanelLayout15(ReaderPanelLayout15 layout)=>_state.SetPanelLayout15(layout);
+    internal IReadOnlyList<NamedReaderLayout15> NamedLayouts15=>_state.NamedLayouts15;
+    internal bool StoreNamedLayout15(string name,ReaderPanelLayout15 layout,bool replaceExisting)=>_state.StoreNamedLayout15(name,layout,replaceExisting);
+    internal bool RemoveNamedLayout15(string name)=>_state.RemoveNamedLayout15(name);
     public void ExportReaderSnapshot(string destination)
     {
         // CommitNote puts the current text in memory even if writing the live profile fails.

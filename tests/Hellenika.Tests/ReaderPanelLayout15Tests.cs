@@ -72,6 +72,58 @@ public sealed class ReaderPanelLayout15Tests : IDisposable
         Assert.Equal("keep",reopened.GetNote("w","1"));
     }
     [Fact]
+    public void NamedLayoutsRoundTripAndRequireExplicitReplacement()
+    {
+        string path=Path.Combine(folder,"reader-state.json");
+        var store=ReaderStateStore.Open(path);
+        Assert.True(store.SaveNote("w","1","keep"));
+        var layout=new ReaderPanelLayout15(280,false,true,true,true);
+        Assert.True(store.StoreNamedLayout15(" Study ",layout,false));
+        Assert.False(store.StoreNamedLayout15("study",new(),false));
+        Assert.True(store.Flush());
+        var reopened=ReaderStateStore.Open(path);
+        Assert.Equal(new NamedReaderLayout15("Study",layout),Assert.Single(reopened.NamedLayouts15));
+        Assert.True(reopened.StoreNamedLayout15("study",new(),true));
+        Assert.True(reopened.RemoveNamedLayout15("STUDY"));
+        Assert.True(reopened.Flush());
+        Assert.Empty(ReaderStateStore.Open(path).NamedLayouts15);
+        Assert.Equal("keep",ReaderStateStore.Open(path).GetNote("w","1"));
+    }
+
+    [Fact]
+    public void NamedLayoutsBoundAndValidateNames()
+    {
+        var store=ReaderStateStore.Open(Path.Combine(folder,"reader-state.json"));
+        Assert.False(store.StoreNamedLayout15(" ",new(),false));
+        Assert.False(store.StoreNamedLayout15("a\nb",new(),false));
+        Assert.False(store.StoreNamedLayout15(new string('x',65),new(),false));
+        for(int i=0;i<NamedReaderLayout15.Maximum;i++)
+            Assert.True(store.StoreNamedLayout15("L"+i,new(),false));
+        Assert.False(store.StoreNamedLayout15("extra",new(),false));
+        Assert.True(store.StoreNamedLayout15("L0",new(300),true));
+    }
+
+    [Fact]
+    public void NamedLayoutBackupMergeIsAdditive()
+    {
+        string live=Path.Combine(folder,"live","reader-state.json");
+        string source=Path.Combine(folder,"source","reader-state.json");
+        var a=ReaderStateStore.Open(live);
+        var b=ReaderStateStore.Open(source);
+        Assert.True(a.StoreNamedLayout15("Study",new(280),false));
+        Assert.True(a.SaveNote("w","1","live"));
+        Assert.True(b.StoreNamedLayout15("study",new(300),false));
+        Assert.True(b.StoreNamedLayout15("Other",new(250),false));
+        Assert.True(b.Flush());
+        var result=a.MergeSnapshot(source);
+        Assert.Equal(1,result.Added);Assert.Equal(1,result.Conflicts);Assert.True(result.Saved);
+        var reopened=ReaderStateStore.Open(live);
+        Assert.Equal(2,reopened.NamedLayouts15.Count);
+        Assert.Equal(280,reopened.NamedLayouts15.Single(x=>x.Name=="Study").Layout.NavigationWidth);
+        Assert.Equal("live",reopened.GetNote("w","1"));
+    }
+
+    [Fact]
     public void ConcurrentNoteWriterIsNotOverwrittenByLayout()
     {
         string path=Path.Combine(folder,"reader-state.json");

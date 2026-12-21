@@ -32,3 +32,27 @@ internal sealed record ReaderPanelLayout15(double NavigationWidth=212,bool Navig
         return this with {SideOpen=open,PreferSide=open};
     }
 }
+
+// User-named snapshots of panel intent, not copies of books or personal notes.
+internal sealed record NamedReaderLayout15(string Name,ReaderPanelLayout15 Layout)
+{
+    internal const int Maximum=24;
+    internal static string? ValidName(string? name)
+    {
+        name=name?.Trim();
+        return name is {Length:>0 and <=64}&&!name.Any(char.IsControl)?name:null;
+    }
+    internal static List<NamedReaderLayout15> Normalize(IEnumerable<NamedReaderLayout15>? entries)
+    {
+        var result=new List<NamedReaderLayout15>();
+        var names=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach(var entry in entries??[])
+        {
+            if(entry==null||ValidName(entry.Name) is not string name||entry.Layout==null||
+                !names.Add(name)||result.Count>=Maximum)
+                throw new System.IO.InvalidDataException("Μη έγκυρες ή διπλές ονομασίες διατάξεων.");
+            result.Add(new(name,entry.Layout.Normalize()));
+        }
+        return result;
+    }
+}

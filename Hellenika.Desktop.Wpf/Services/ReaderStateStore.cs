@@ -15,6 +15,7 @@ public sealed class ReaderStateStore
         public string Mode { get; set; } = "Παράλληλα";
         public double FontSize { get; set; } = 20;
         public ReaderPanelLayout15 PanelLayout15 { get; set; } = new();
+        public List<NamedReaderLayout15> NamedLayouts15 { get; set; } = [];
         public Dictionary<string,string> Positions { get; set; } = new(StringComparer.Ordinal);
         public Dictionary<string,HashSet<string>> Collections { get; set; } = new(StringComparer.OrdinalIgnoreCase);
         public List<ReadingHighlight> Highlights { get; set; } = [];
@@ -127,6 +128,7 @@ public sealed class ReaderStateStore
                 parsed.Notes ??= new(StringComparer.Ordinal);
                 parsed.FontSize = double.IsFinite(parsed.FontSize) ? Math.Clamp(parsed.FontSize,12,48) : 20;
                 parsed.PanelLayout15=(parsed.PanelLayout15??new()).Normalize();
+                parsed.NamedLayouts15=NamedReaderLayout15.Normalize(parsed.NamedLayouts15);
                 if(!string.IsNullOrEmpty(parsed.LastWork) && !string.IsNullOrEmpty(parsed.LastSection))
                     parsed.Positions.TryAdd(parsed.LastWork,parsed.LastSection);
                 return parsed;
@@ -211,6 +213,25 @@ public sealed class ReaderStateStore
         _state.Highlights.Remove(matches[0]);Save();
     }
     internal ReaderPanelLayout15 PanelLayout15=>_state.PanelLayout15;
+    internal IReadOnlyList<NamedReaderLayout15> NamedLayouts15=>_state.NamedLayouts15.ToArray();
+    internal bool StoreNamedLayout15(string name,ReaderPanelLayout15 layout,bool replaceExisting)
+    {
+        if(NamedReaderLayout15.ValidName(name) is not string valid)return false;
+        int index=_state.NamedLayouts15.FindIndex(x=>StringComparer.OrdinalIgnoreCase.Equals(x.Name,valid));
+        if(index>=0&&!replaceExisting)return false;
+        if(index<0&&_state.NamedLayouts15.Count>=NamedReaderLayout15.Maximum)return false;
+        var entry=new NamedReaderLayout15(valid,layout.Normalize());
+        if(index>=0)_state.NamedLayouts15[index]=entry;
+        else _state.NamedLayouts15.Add(entry);
+        _dirty=true;
+        return true;
+    }
+    internal bool RemoveNamedLayout15(string name)
+    {
+        int index=_state.NamedLayouts15.FindIndex(x=>StringComparer.OrdinalIgnoreCase.Equals(x.Name,name));
+        if(index<0)return false;
+        _state.NamedLayouts15.RemoveAt(index);_dirty=true;return true;
+    }
     internal void SetPanelLayout15(ReaderPanelLayout15 layout)
     {
         layout=layout.Normalize();
@@ -287,6 +308,7 @@ public sealed class ReaderStateStore
             incoming=doc.RootElement.Deserialize<State>()??throw new InvalidDataException("Μη αναγνώσιμο αντίγραφο.");
         }
         incoming.Notes??=new();incoming.Positions??=new();incoming.Favorites??=new();incoming.Bookmarks??=new();incoming.Collections??=new();incoming.Highlights??=[];
+        incoming.NamedLayouts15=NamedReaderLayout15.Normalize(incoming.NamedLayouts15);
         // Stage additive recovery before touching live notes. Two individually
         // valid profiles may exceed the same 16 MiB limit when combined.
         var options=new JsonSerializerOptions{WriteIndented=true};
@@ -307,6 +329,18 @@ public sealed class ReaderStateStore
             if(!staged.Collections.TryGetValue(pair.Key,out var set)||set==null){staged.Collections[pair.Key]=set=new(StringComparer.Ordinal);added++;}
             MergeSet(set,pair.Value);
         }
+        // Layout names are case-insensitive, existing settings always win.
+        foreach(var layout in incoming.NamedLayouts15)
+        {
+            var existing=staged.NamedLayouts15.FirstOrDefault(x=>StringComparer.OrdinalIgnoreCase.Equals(x.Name,layout.Name));
+            if(existing!=null)
+            {
+                if(existing.Layout!=layout.Layout)conflicts++;
+            }
+            else if(staged.NamedLayouts15.Count<NamedReaderLayout15.Maximum)
+            {staged.NamedLayouts15.Add(layout);added++;}
+            else conflicts++;
+        }
         // Index identities once so large personal libraries do not perform
         // a full highlight scan for every imported annotation.
         var existingMarks=staged.Highlights.Where(x=>x!=null&&!string.IsNullOrWhiteSpace(x.Id))
@@ -325,6 +359,7 @@ public sealed class ReaderStateStore
             _state.Notes=staged.Notes;_state.Positions=staged.Positions;
             _state.Favorites=staged.Favorites;_state.Bookmarks=staged.Bookmarks;
             _state.Collections=staged.Collections;_state.Highlights=staged.Highlights;
+            _state.NamedLayouts15=staged.NamedLayouts15;
         }
         return (added,conflicts,added==0?Flush():Save());
     }

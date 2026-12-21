@@ -333,6 +333,8 @@
            <MenuItem Header="Μόνο κείμενο" Tag="text" Click="ReaderLayoutPreset15_OnClick" ToolTip="Κρύβει τα δύο πλαϊνά πάνελ χωρίς απόκρυψη εργαλείων"/>
            <MenuItem Header="Μελέτη με περιεχόμενα και σημειώσεις" Tag="study" Click="ReaderLayoutPreset15_OnClick"/>
            <MenuItem Header="Επαναφορά προεπιλεγμένης διάταξης" Tag="default" Click="ReaderLayoutPreset15_OnClick"/>
+           <Separator/>
+           <MenuItem Header="Αποθηκευμένες διατάξεις…" Click="NamedLayouts15_OnClick"/>
           </MenuItem>
           <Separator/>
           <MenuItem Header="Εκφώνηση νέων ελληνικών" Tag="el" Click="Speak_OnClick"/>
