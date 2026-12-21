@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1131,
-  "latest_subpackage": 1134,
+  "latest_subpackage": 1135,
   "scope": "Pinned production corpus",
-  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
-  "new_el_words": 7418,
-  "new_el_sections": 24,
-  "remaining_minimum_words": 2583,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10274,
+  "new_el_sections": 33,
+  "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
     {
@@ -68,6 +68,26 @@
         517,
         270
       ],
+      "commit": "9181d3c2ecf4c9b5daf9e900602dce186e8be60e"
+    },
+    {
+      "pass": 1135,
+      "work_id": "qwm-ap",
+      "sections": 9,
+      "words": 2866,
+      "qualifying_words": 2856,
+      "git_blob": "17dbf110d7d47dc2950218df7cecae6d37f64438",
+      "qualifying_by_ref": [
+        268,
+        244,
+        372,
+        294,
+        350,
+        317,
+        412,
+        273,
+        326
+      ],
       "commit": null
     }
   ],
@@ -77,16 +97,16 @@
       "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
       "source_sections": 200,
       "source_file": "editions/eulogikon-qwm-ap.json",
-      "status": "PARTIAL_DRAFT_24_OF_200"
+      "status": "PARTIAL_DRAFT_33_OF_200"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1134_PENDING",
+  "technical_certification": "P1135_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 24,
-    "qualifying_recount": 7418,
-    "threshold_met": false,
+    "source_sections": 33,
+    "qualifying_recount": 10274,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
   "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
