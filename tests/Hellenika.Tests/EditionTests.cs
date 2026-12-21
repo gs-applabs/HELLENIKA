@@ -109,6 +109,80 @@ public sealed class EditionTests
     });
 
     [Fact]
+    public void BibliographyMatchesOnlyExportedPassages()
+    {
+        var credit=new SourceCredit("grc","Κριτική έκδοση","Edition","","https://example.org/edition","","");
+        var references=new SourceBibliography.Reference[]{
+            new("abc-de",credit,["1","2"],"first.json"),
+            new("abc-de",credit,["1","3"],"second.json"),
+            new("abc-de",credit,["4"],"excluded.json"),
+            new("abc-de",credit,[],"unknown.json"),
+            new("xyz-ab",credit,["1"],"other-work.json")
+        };
+        var exported=new[]{new ReadingSection{Ref="1",Ancient="λόγος"}};
+        var rows=SourceBibliography.EditionAppendix("abc-de",exported,references);
+        Assert.Equal(2,rows.Length);
+        Assert.Contains("όχι ενεργές πηγές",rows[0]);
+        Assert.Contains("HELLENIKA: abc-de / 1",rows[1]);
+        Assert.Contains("first.json; second.json",rows[1]);
+        Assert.DoesNotContain("excluded.json",rows[1]);
+        Assert.DoesNotContain("unknown.json",rows[1]);
+        Assert.DoesNotContain("other-work.json",rows[1]);
+        Assert.Empty(SourceBibliography.EditionAppendix("abc-de",Array.Empty<ReadingSection>(),references));
+    }
+
+    [Theory]
+    [InlineData("txt",null)]
+    [InlineData("html",null)]
+    [InlineData("epub","OEBPS/book.xhtml")]
+    [InlineData("docx","word/document.xml")]
+    public void EditionExportsCarryActualScopedBibliography(string format,string? part)=>OnUiThread(()=>
+    {
+        // Synthetic text, actual recorded bibliography.
+        var work=new WorkRecord{Id="daw-ah",Title="Δοκιμή",AuthorName="Α",AuthorId="a",Genre="",Bundle="b"};
+        var detail=new BookDetail{Sections=[
+            new ReadingSection{Ref="26",Label="26",Ancient="λόγος",Modern="λόγος",ModernDraft=true},
+            new ReadingSection{Ref="27",Label="27",Ancient="ἄλλος λόγος"}
+        ],Sources=[new SourceCredit("grc","Ενεργή πηγή","Source","TestLicence","https://example.org/original","","")]};
+        string path=Path.Combine(Path.GetTempPath(),"HellenikaBibliography-"+Guid.NewGuid().ToString("N")+"."+format);
+        try
+        {
+            ReadingExportService.Save(work,detail,"Νέα ελληνικά",path);
+            string content;
+            if(part==null)content=File.ReadAllText(path);
+            else
+            {
+                using var zip=ZipFile.OpenRead(path);
+                using var reader=new StreamReader(zip.GetEntry(part)!.Open());
+                content=reader.ReadToEnd();
+                System.Xml.Linq.XDocument.Parse(content);
+            }
+            Assert.Contains(SourceBibliography.EditionAppendixHeading,content);
+            // A5 pagination can split a line into multiple runs; join visible text.
+            if(format=="docx")
+                content=string.Join(" ",System.Xml.Linq.XDocument.Parse(content).Descendants().Where(x=>x.Name.LocalName=="t").Select(x=>x.Value));
+            Assert.Contains("HELLENIKA: daw-ah / 26",content);
+            Assert.DoesNotContain("HELLENIKA: daw-ah / 26, 27",content);
+            Assert.Contains("TestLicence",content);
+            Assert.Contains("Πρόχειρη μετάφραση",content);
+        }
+        finally{File.Delete(path);}
+    });
+
+    [Fact]
+    public void SharedA5PlanContainsBibliographyBeforeBackcover()=>OnUiThread(()=>
+    {
+        var work=new WorkRecord{Id="daw-ah",Title="Δοκιμή",AuthorName="Α",AuthorId="a",Genre="",Bundle="b"};
+        var detail=new BookDetail{Sections=[new ReadingSection{Ref="26",Label="26",Ancient="λόγος"}]};
+        var plan=A5BookPrintService.Build(work,detail,"Αρχαίο");
+        var appendix=plan.Pages.Select(p=>p.Child.Tag).OfType<A5BookPrintService.LeafInfo>()
+            .Where(p=>p.Label==SourceBibliography.EditionAppendixHeading).ToArray();
+        Assert.NotEmpty(appendix);
+        Assert.Contains("HELLENIKA: daw-ah / 26",string.Join(" ",appendix.Select(p=>p.Body)));
+        Assert.Equal("backcover",plan.Pages[plan.Pages.Count-1].Child.Tag);
+    });
+
+    [Fact]
     public void PaginationKeepsEveryWordAndTheSlicedBuildGivesTheSameBook() => OnUiThread(() =>
     {
         var words = Enumerable.Range(0, 6000).Select(i => "λέξη" + i).ToArray();

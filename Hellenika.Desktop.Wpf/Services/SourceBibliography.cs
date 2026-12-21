@@ -79,6 +79,30 @@ internal static class SourceBibliography
         return rows.GroupBy(r=>r.WorkId,StringComparer.Ordinal).ToDictionary(g=>g.Key,g=>g.ToArray(),StringComparer.Ordinal);
     }
 
+    internal const string EditionAppendixHeading="ΒΙΒΛΙΟΓΡΑΦΙΚΕΣ ΑΝΑΦΟΡΕΣ ΧΩΡΙΩΝ";
+    internal const string EditionAppendixNotice="Καταγεγραμμένες αναφορές μελέτης· όχι ενεργές πηγές, άδεια αναδημοσίευσης ή πιστοποίηση ανεξάρτητης αντιπαραβολής.";
+    internal static string[] EditionAppendix(string work,IEnumerable<ReadingSection> exported)=>
+        EditionAppendix(work,exported,ReferencesFor(work));
+
+    // Unscoped references must not be assigned to an exported passage.
+    internal static string[] EditionAppendix(string work,IEnumerable<ReadingSection> exported,IEnumerable<Reference> references)
+    {
+        var order=exported.Select(s=>s.Ref).Where(r=>!string.IsNullOrWhiteSpace(r)).Distinct(StringComparer.Ordinal).ToArray();
+        if(order.Length==0)return [];
+        var result=new List<string>();
+        foreach(var group in references.Where(r=>r.WorkId==work).GroupBy(r=>r.Credit))
+        {
+            var known=group.SelectMany(r=>r.Refs).ToHashSet(StringComparer.Ordinal);
+            var matched=order.Where(known.Contains).ToArray();
+            if(matched.Length==0)continue;
+            var matching=matched.ToHashSet(StringComparer.Ordinal);
+            var records=group.Where(r=>r.Refs.Any(matching.Contains)).Select(r=>r.Record).Distinct(StringComparer.Ordinal);
+            result.Add(group.Key.Text+"\nHELLENIKA: "+work+" / "+string.Join(", ",matched)+
+                "\nΜητρώα: "+string.Join("; ",records));
+        }
+        return result.Count==0?[]:[EditionAppendixNotice,..result];
+    }
+
     internal static string PassageCitation(WorkRecord work,ReadingSection section)=>
         $"{work.AuthorName}, {work.Title}, {section.Label} (HELLENIKA: {work.Id} / {section.Ref})";
 

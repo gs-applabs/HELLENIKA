@@ -399,6 +399,9 @@ public static class A5BookPrintService
         var credits=detail.SourcesText(mode);
         if(credits.Length>0)
             foreach(var _ in AddPageText(document,work,BookDetail.SourcesHeading,credits,type,"el"))yield return 1;
+        var bibliography=SourceBibliography.EditionAppendix(work.Id,sections.Select(x=>x.section));
+        if(bibliography.Length>0)
+            foreach(var _ in AddPageText(document,work,SourceBibliography.EditionAppendixHeading,string.Join("\n\n",bibliography),type,"el"))yield return 1;
         AddBackcover(document,work,detail);
         foreach(var pair in tocPageText)
         {

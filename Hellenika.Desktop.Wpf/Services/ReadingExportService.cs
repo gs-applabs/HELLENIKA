@@ -89,6 +89,9 @@ public static class ReadingExportService
                 sb.AppendLine("ΣΗΜΕΙΩΣΕΙΣ · ΕΠΕΞΗΓΗΣΕΙΣ").AppendLine(section.Explanation).AppendLine();
         }
         if(detail.SourcesFor(mode).Count>0)sb.AppendLine(BookDetail.SourcesHeading).AppendLine().AppendLine(detail.SourcesText(mode)).AppendLine();
+        var bibliography=SourceBibliography.EditionAppendix(work.Id,sections.Select(row=>row.section));
+        if(bibliography.Length>0)sb.AppendLine(SourceBibliography.EditionAppendixHeading).AppendLine()
+            .AppendLine(string.Join("\n\n",bibliography)).AppendLine();
         sb.AppendLine("ΟΠΙΣΘΟΦΥΛΛΟ").AppendLine();
         foreach(var paragraph in detail.BackcoverParagraphs.Take(2))sb.AppendLine(paragraph).AppendLine();
         if(detail.BackcoverParagraphs.Count<2)sb.AppendLine("Εκκρεμεί η τεκμηριωμένη σύνοψη δύο παραγράφων.");
@@ -152,6 +155,15 @@ public static class ReadingExportService
             sb.Append("<section class='sources'><h2>").Append(BookDetail.SourcesHeading).Append("</h2>");
             foreach(var source in detail.SourcesFor(mode))
                 sb.Append("<p>").Append(Linked(source.Text)).Append("</p>");
+            sb.Append("</section>");
+        }
+        var bibliography=SourceBibliography.EditionAppendix(work.Id,Entries(detail,mode).Select(row=>row.section));
+        if(bibliography.Length>0)
+        {
+            sb.Append("<section class='sources bibliography' lang='el' xml:lang='el'><h2>")
+                .Append(SourceBibliography.EditionAppendixHeading).Append("</h2>");
+            foreach(var reference in bibliography)
+                sb.Append("<p>").Append(Linked(reference)).Append("</p>");
             sb.Append("</section>");
         }
         // The summary already belongs to the composed backcover. Keep it
