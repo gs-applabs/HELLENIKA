@@ -215,13 +215,22 @@ public sealed class LibraryRepository : IDisposable
     // The global archive hash and assembly MVID are intentionally not part of
     // this key: unrelated edits must not invalidate an unchanged edition.
     private const string SearchProjectionVersion="hellenika-search-projection-v2";
+    // Each repository owns one read-only archive. Shared bundles need one hash,
+    // but different work IDs and overlay fingerprints must remain distinct.
+    private readonly Dictionary<string,string> _editionFingerprints=new(StringComparer.Ordinal);
+    internal int EditionFingerprintCount=>_editionFingerprints.Count;
     internal string SearchProjectionKey(WorkRecord work,CancellationToken token)
     {
         token.ThrowIfCancellationRequested();
-        var entry=_archive.GetEntry("editions/"+work.Bundle+".json")
-            ??throw new InvalidDataException("Missing edition: "+work.Bundle);
-        using var stream=entry.Open();
-        string edition=App15DiskTextIndex.Fingerprint(stream,token);
+        if(!_editionFingerprints.TryGetValue(work.Bundle,out string? edition))
+        {
+            var entry=_archive.GetEntry("editions/"+work.Bundle+".json")
+                ??throw new InvalidDataException("Missing edition: "+work.Bundle);
+            using var stream=entry.Open();
+            edition=App15DiskTextIndex.Fingerprint(stream,token);
+            token.ThrowIfCancellationRequested();
+            _editionFingerprints.Add(work.Bundle,edition);
+        }
         token.ThrowIfCancellationRequested();
         string overlay=_translationDeltas.SearchProjectionFingerprint(work.Id);
         // JSON string tuple preserves exact boundaries even for unusual identifiers.

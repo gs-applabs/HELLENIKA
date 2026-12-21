@@ -109,6 +109,25 @@ public sealed class EditionTests
     });
 
     [Fact]
+    public void ProjectionMemoizesBundleHashButKeepsWorkIdentityAndCancellation()
+    {
+        using var repository=Library();
+        var first=repository.Works[0];
+        var second=new WorkRecord{Id="w1",Title="Other",AuthorId="a",AuthorName="Α",Genre="",Bundle=first.Bundle};
+        string one=repository.SearchProjectionKey(first,CancellationToken.None);
+        string two=repository.SearchProjectionKey(second,CancellationToken.None);
+        Assert.NotEqual(one,two);
+        Assert.Equal(one,repository.SearchProjectionKey(first,CancellationToken.None));
+        Assert.Equal(1,repository.EditionFingerprintCount);
+        var a=System.Text.Json.JsonSerializer.Deserialize<string[]>(one)!;
+        var b=System.Text.Json.JsonSerializer.Deserialize<string[]>(two)!;
+        Assert.Equal(a[3],b[3]);
+        using var cancel=new CancellationTokenSource();
+        cancel.Cancel();
+        Assert.Throws<OperationCanceledException>(()=>repository.SearchProjectionKey(first,cancel.Token));
+    }
+
+    [Fact]
     public void BibliographyMatchesOnlyExportedPassages()
     {
         var credit=new SourceCredit("grc","Κριτική έκδοση","Edition","","https://example.org/edition","","");

@@ -394,7 +394,9 @@ public partial class MainWindow : Window
                 using var repo=new LibraryRepository(source);
                 var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
                 var hits=new App15TopResults<LibraryHit15>(300);int done=0,failed=0,cached=0;
-                var scopedWorks=repo.Works.Where(scope.Includes).OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,GreekAlphabet.Words(query))).ToArray();
+                var queryWords=GreekAlphabet.Words(query);
+                var scopedWorks=repo.Works.Where(scope.Includes).OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,queryWords)).ToArray();
+                var progressClock=System.Diagnostics.Stopwatch.StartNew();
                 foreach(var work in scopedWorks)
                 {
                     stop.Token.ThrowIfCancellationRequested();
@@ -437,7 +439,14 @@ public partial class MainWindow : Window
                         }
                     }
                     catch(Exception ex) when(ex is IOException or System.Text.Json.JsonException){failed++;}
-                    ((IProgress<(int Done,int Total)>)report).Report((++done,scopedWorks.Length));
+                    done++;
+                    // Keep the dispatcher responsive: a final report is always sent,
+                    // but a rapid scan need not enqueue thousands of UI updates.
+                    if(done==scopedWorks.Length||progressClock.ElapsedMilliseconds>=80)
+                    {
+                        ((IProgress<(int Done,int Total)>)report).Report((done,scopedWorks.Length));
+                        progressClock.Restart();
+                    }
                 }
                 return (Hits:hits.Ranked(),Matches:hits.Total,Done:done,Total:scopedWorks.Length,Failed:failed,Cached:cached);
             },stop.Token);
