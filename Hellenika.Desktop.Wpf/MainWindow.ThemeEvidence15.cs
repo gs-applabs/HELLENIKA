@@ -20,7 +20,7 @@ public partial class MainWindow
         {
             ThemeManager.SetReducedMotion(true);
             ThemeManager.SetReaderPaper(0);
-            foreach(var mode in Enum.GetValues<ThemeMode>())
+            foreach(var mode in Enum.GetValues<Services.ThemeMode>())
             {
                 ThemeManager.Apply(mode);
                 ThemeButton.Content=ThemeManager.Label;
@@ -34,7 +34,7 @@ public partial class MainWindow
                     nativeDpiX=dpi.PixelsPerInchX,nativeDpiY=dpi.PixelsPerInchY,
                     reducedMotion=App15IconMotion.UserReduced});
             }
-            ThemeManager.Apply(ThemeMode.Parchment);
+            ThemeManager.Apply(Services.ThemeMode.Parchment);
             ThemeButton.Content=ThemeManager.Label;
             ThemeManager.ApplyTitleBar(this);
             foreach(double scale in new[]{1.0,1.25,1.5,1.75,2.0})
