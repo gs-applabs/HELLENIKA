@@ -1,6 +1,6 @@
 {
   "main": "c4e226b8a92c2fedc80d473a2bc126307a53301b",
-  "parent": "efcc91d6a4e21fceeaf7f4e579ee616536e3776c",
+  "parent": "95db1336a8ea65491377f305a671d5a52d9dda1b",
   "scope": "Branch drafts only. Main through P1135 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
@@ -691,12 +691,50 @@
         "7",
         "8"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/owe-aa.json",
+      "words": 2130,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/phs-ak.json",
+      "words": 1545,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/qnq-be.json",
+      "words": 1259,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
     }
   ],
-  "words": 121454,
-  "sections": 368,
+  "words": 126388,
+  "sections": 388,
   "remaining": 0,
-  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7. P1132 snapshot batch excludes parentheses, repeated eight-token runs, tqu-as ref 2 offsets 256–451, ref 4 from offset 1724, ref 5, tss-aa refs 3–4, lvi-ab refs 5,7 and start of 8, quoted examples and iaw-aa diagram labels. Following 5544652 exclude parentheses, repeated eight-token runs, jho-af 1 and 5, cto-al 3 and 6–9, nxe-aa 6–7, oba-aa opening 170 characters and bracketed restorations conservatively. Following b5f42d0 exclude parentheses, repeated eight-token runs, qek-aa, mmg-aq 1,7,8 and restorations, pcs-ad and vta-aa 2, quoted grammar examples and isolated letters in logic, mmg and grammar.",
+  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7. P1132 snapshot batch excludes parentheses, repeated eight-token runs, tqu-as ref 2 offsets 256–451, ref 4 from offset 1724, ref 5, tss-aa refs 3–4, lvi-ab refs 5,7 and start of 8, quoted examples and iaw-aa diagram labels. Following 5544652 exclude parentheses, repeated eight-token runs, jho-af 1 and 5, cto-al 3 and 6–9, nxe-aa 6–7, oba-aa opening 170 characters and bracketed restorations conservatively. Following b5f42d0 exclude parentheses, repeated eight-token runs, qek-aa, mmg-aq 1,7,8 and restorations, pcs-ad and vta-aa 2, quoted grammar examples and isolated letters in logic, mmg and grammar. P1135 batch excludes parentheses, repeated eight-token runs, pcs-ad and vta-aa ref 2, quoted grammar examples, isolated letters in grammar and capital diagram labels in phs-ak and qnq-be ref 1 due to partial repetition.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main. tds-ae excluded pending CPG 6286 overlap reconciliation per main index.",
   "resume": "Review remaining short-extra-ranked-index works against main and branch checkpoint."
 }
