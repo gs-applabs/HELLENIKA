@@ -95,6 +95,8 @@ public static class ThemeManager
     private static Color C(string hex)=>(Color)ColorConverter.ConvertFromString(hex);
     private static Color Blend(Color from,Color to,double amount)=>Color.FromRgb(
         (byte)Math.Round(from.R+(to.R-from.R)*amount),(byte)Math.Round(from.G+(to.G-from.G)*amount),(byte)Math.Round(from.B+(to.B-from.B)*amount));
+    // Text accent is already contrast-adjusted against all shell surfaces.
+    public static Color FocusOutline(ThemeMode mode)=>Palette(mode).Accent;
     public static double Contrast(Color a,Color b)
     {
         static double Channel(byte v){var s=v/255.0;return s<=0.04045?s/12.92:Math.Pow((s+0.055)/1.055,2.4);}
@@ -125,6 +127,7 @@ public static class ThemeManager
         Set("ShellBrush",p.Shell);Set("PanelBrush",p.Panel);Set("PanelAltBrush",p.PanelAlt);Set("ReaderBrush",reader.Paper);
         Set("ReaderTextBrush",reader.Ink);Set("ForegroundBrush",p.Foreground);Set("MutedBrush",p.Muted);Set("AccentBrush",p.Accent);
         Set("StrokeBrush",p.Stroke);Set("AccentFillBrush",p.AccentFill);Set("OnAccentBrush",p.OnAccent);Set("HoverBrush",p.Hover);Set("SelectionBrush",p.Selection);
+        Set("FocusOutlineBrush",FocusOutline(mode));
         Set("OpsisBackgroundBrush",p.Shell);Set("OpsisSurfaceBrush",p.Panel);Set("OpsisBorderBrush",p.Stroke);
         Set("OpsisTextBrush",p.Foreground);Set("OpsisTextMutedBrush",p.Muted);Set("OpsisAccentBrush",p.AccentFill);
         // A find result stays marked while the keyboard is still in the search box.
