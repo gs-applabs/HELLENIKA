@@ -1,0 +1,46 @@
+name: Hellenika portable source feasibility (not Linux reader)
+on:
+  push:
+    branches: ['integration/r41-reader-main-reconciled']
+    paths:
+      - 'tests/Hellenika.PortableFeasibility/**'
+      - '.github/workflows/portable-source-feasibility.yml'
+      - 'Hellenika.Desktop.Wpf/Services/GreekAlphabet.cs'
+      - 'Hellenika.Desktop.Wpf/Services/TextSearch.cs'
+      - 'Hellenika.Desktop.Wpf/Services/App15WordIndex.cs'
+      - 'Hellenika.Desktop.Wpf/Services/App15SearchRanking.cs'
+      - 'Hellenika.Desktop.Wpf/Services/App15DiskTextIndex.cs'
+      - 'Hellenika.Desktop.Wpf/Services/ReaderPanelLayout15.cs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Compile exact shared source and run portable checks
+        shell: pwsh
+        run: |
+          dotnet build tests/Hellenika.PortableFeasibility/Hellenika.PortableFeasibility.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Portable build failed' }
+          $receipt=Join-Path $env:RUNNER_TEMP 'portable-feasibility.json'
+          dotnet tests/Hellenika.PortableFeasibility/bin/Release/net11.0/Hellenika.PortableFeasibility.dll | Set-Content $receipt -Encoding utf8
+          if ($LASTEXITCODE -ne 0) { throw 'Portable checks failed' }
+          $data=Get-Content $receipt -Raw | ConvertFrom-Json
+          if ($data.scope -notlike 'PORTABLE SOURCE FEASIBILITY ONLY*' -or $data.checks -ne 16) { throw 'Incomplete portable receipt' }
+          Get-Content $receipt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hellenika-portable-feasibility-${{ matrix.os }}-NOT-A-RELEASE
+          path: ${{ runner.temp }}/portable-feasibility.json
+          if-no-files-found: error
+          retention-days: 7

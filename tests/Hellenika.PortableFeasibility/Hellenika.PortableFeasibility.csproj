@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Feasibility only: compile existing platform-neutral source, do not fork
+       the search engine, add a UI dependency or ship a Linux reader. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/GreekAlphabet.cs" Link="Existing/GreekAlphabet.cs" />
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/TextSearch.cs" Link="Existing/TextSearch.cs" />
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/App15WordIndex.cs" Link="Existing/App15WordIndex.cs" />
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/App15SearchRanking.cs" Link="Existing/App15SearchRanking.cs" />
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/App15DiskTextIndex.cs" Link="Existing/App15DiskTextIndex.cs" />
+    <Compile Include="../../Hellenika.Desktop.Wpf/Services/ReaderPanelLayout15.cs" Link="Existing/ReaderPanelLayout15.cs" />
+  </ItemGroup>
+</Project>
