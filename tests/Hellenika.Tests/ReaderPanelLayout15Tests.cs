@@ -37,6 +37,21 @@ public sealed class ReaderPanelLayout15Tests : IDisposable
         Assert.Equal((false,true),layout.VisiblePanels(960,false));
     }
     [Fact]
+    public void PresetsRetainNavigationAndAdaptWithoutLosingStudyIntent()
+    {
+        var initial=new ReaderPanelLayout15(280,false);
+        var study=initial.ApplyPreset("study");
+        Assert.Equal(280,study.NavigationWidth);
+        Assert.False(study.NavigationOpen);
+        Assert.Equal((true,true),study.VisiblePanels(1600,false));
+        Assert.Equal((true,false),study.VisiblePanels(960,false));
+        var text=study.ApplyPreset("text");
+        Assert.Equal((false,false),text.VisiblePanels(1600,false));
+        Assert.Equal(280,text.NavigationWidth);
+        Assert.Equal(new ReaderPanelLayout15(),study.ApplyPreset("default"));
+        Assert.Equal(study,study.ApplyPreset("unknown"));
+    }
+    [Fact]
     public void FocusModeDoesNotConsumePanelPreferences()
     {
         var layout=new ReaderPanelLayout15(TocOpen:true,SideOpen:true);

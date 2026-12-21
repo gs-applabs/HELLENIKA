@@ -14,6 +14,13 @@ internal sealed record ReaderPanelLayout15(double NavigationWidth=212,bool Navig
         if(width<CompactWidth&&TocOpen&&SideOpen)return(!PreferSide,PreferSide);
         return(TocOpen,SideOpen);
     }
+    internal ReaderPanelLayout15 ApplyPreset(string preset)=>preset switch
+    {
+        "text"=>this with {TocOpen=false,SideOpen=false,PreferSide=false},
+        "study"=>this with {TocOpen=true,SideOpen=true,PreferSide=false},
+        "default"=>new(),
+        _=>this
+    };
     internal ReaderPanelLayout15 ToggleToc(double width)
     {
         bool open=!VisiblePanels(width,false).Toc;

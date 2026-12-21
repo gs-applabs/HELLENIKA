@@ -38,6 +38,15 @@
    <Setter Property="Cursor" Value="Hand"/>
    <Setter Property="Template" Value="{StaticResource OpsisButtonTemplate}"/>
   </Style>
+  <!-- Existing button template and keyboard focus ring; persistent visible panel state. -->
+  <Style x:Key="ReaderPanelToggle15Style" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Style.Triggers>
+    <Trigger Property="Tag" Value="open">
+     <Setter Property="Background" Value="{DynamicResource SelectionBrush}"/>
+     <Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}"/>
+    </Trigger>
+   </Style.Triggers>
+  </Style>
   <!-- The one main action of an area. -->
   <Style x:Key="MainActionButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
    <Setter Property="Background" Value="{DynamicResource AccentFillBrush}"/>
