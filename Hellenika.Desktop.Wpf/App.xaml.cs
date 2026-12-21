@@ -352,6 +352,21 @@ public partial class App : Application
             }
             return;
         }
+        if(e.Args.Length==1&&e.Args[0]=="--smoke-performance")
+        {
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            try
+            {
+                PerformanceEvidence15.Run(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-performance.json"));
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-performance-error.txt"),ex.ToString());
+                Shutdown(9);
+            }
+            return;
+        }
         if (e.Args.Any(x=>x.Equals("--smoke-ui",StringComparison.OrdinalIgnoreCase)))
         {
             var clock=System.Diagnostics.Stopwatch.StartNew();
@@ -360,9 +375,14 @@ public partial class App : Application
             {
                 UiTrace("before ctor");
                 var main=new MainWindow();
+                long ctorMs=clock.ElapsedMilliseconds;
                 UiTrace("after ctor");
                 MainWindow=main;
                 main.Show();
+                long showMs=clock.ElapsedMilliseconds;
+                using var process=System.Diagnostics.Process.GetCurrentProcess();
+                var cpuAtShow=process.TotalProcessorTime;
+                long observationStart=clock.ElapsedMilliseconds;
                 UiTrace("after Show");
                 var timer=new DispatcherTimer { Interval=TimeSpan.FromMilliseconds(1200) };
                 timer.Tick+=(_,_)=>
@@ -371,6 +391,19 @@ public partial class App : Application
                     UiTrace("timer firing");
                     try
                     {
+                        using var measured=System.Diagnostics.Process.GetCurrentProcess();
+                        measured.Refresh();
+                        var startupReceipt=new
+                        {
+                            scope="native UI smoke; process-local timings, not OS cold startup",
+                            constructorMs=ctorMs,showCompletedMs=showMs,
+                            dispatcherObservationMs=clock.ElapsedMilliseconds-observationStart,
+                            observedCpuMs=(measured.TotalProcessorTime-cpuAtShow).TotalMilliseconds,
+                            workingSetBytes=measured.WorkingSet64,privateBytes=measured.PrivateMemorySize64,
+                            handles=measured.HandleCount,threads=measured.Threads.Count
+                        };
+                        File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-ui-performance.json"),
+                            System.Text.Json.JsonSerializer.Serialize(startupReceipt));
                         if (!main.IsLoaded || !main.IsVisible) throw new InvalidOperationException("Window failed to load");
                         ReleaseUpdateWindow.VerifyContract();
                         main.VerifyApp15Chrome();

@@ -122,6 +122,30 @@ jobs:
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt")) { throw 'A5 book layout failed' }
+      - name: Measure bounded fixture search and startup
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $exe = Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $receipt = Join-Path $env:TEMP 'Hellenika-WPF-performance.json'
+          $uiReceipt = Join-Path $env:TEMP 'Hellenika-WPF-ui-performance.json'
+          Remove-Item $receipt -ErrorAction SilentlyContinue
+          $result = Invoke-AppCheck $exe '--smoke-performance'
+          if (Test-Path "$env:TEMP/Hellenika-WPF-performance-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-performance-error.txt" }
+          if ($result.ExitCode -ne 0 -or !(Test-Path $receipt) -or !(Test-Path $uiReceipt)) { throw 'Performance evidence missing' }
+          $data = Get-Content $receipt -Raw | ConvertFrom-Json
+          if ($data.scope -notlike 'SYNTHETIC*' -or $data.firstMatches -ne $data.repeatMatches -or $data.fingerprints -ne $data.distinctBundles) { throw 'Performance evidence contract failed' }
+          $folder = Join-Path $env:RUNNER_TEMP 'hellenika-performance'
+          New-Item $folder -ItemType Directory -Force | Out-Null
+          Copy-Item $receipt,$uiReceipt -Destination $folder
+          Get-Content $receipt,$uiReceipt
+      - name: Preserve measured fixture performance evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hellenika-performance-FIXTURE-NOT-PRODUCTION
+          path: ${{ runner.temp }}/hellenika-performance/
+          if-no-files-found: error
+          retention-days: 7
       - name: Preserve test-only build
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
