@@ -31,11 +31,25 @@
 #if LowerCase(GetSHA256OfFile(PayloadDir + "\Opsis.UI.Wpf.dll")) != LowerCase(WpfPinnedHash)
   #error Shared WPF library does not match the publish pin
 #endif
-#define ProductID "GSAppLabs.HELLENIKA.Preview15"
+#ifdef PreviewFixture
+  #define ProductID "GSAppLabs.HELLENIKA.Preview15.CIFixture"
+  #define ProductName "HELLENIKA 1.5 CI FIXTURE - NOT PRODUCTION"
+  #define SetupName "HELLENIKA-1.5-CI-FIXTURE-Setup-x64"
+  #if !FileExists(PayloadDir + "\ci-fixture-only.txt")
+    #error Explicit CI fixture marker missing
+  #endif
+#else
+  #define ProductID "GSAppLabs.HELLENIKA.Preview15"
+  #define ProductName "HELLENIKA 1.5 Preview"
+  #define SetupName "HELLENIKA-1.5-Preview-Setup-x64"
+  #if FileExists(PayloadDir + "\ci-fixture-only.txt")
+    #error CI fixture cannot enter the normal preview installer
+  #endif
+#endif
 #define PreviewVersion "1.5.0-alpha.15"
 [Setup]
 AppId={#ProductID}
-AppName=HELLENIKA 1.5 Preview
+AppName={#ProductName}
 AppVersion={#PreviewVersion}
 AppPublisher=GS App Labs
 DefaultDirName={localappdata}\Programs\{#ProductID}
@@ -49,7 +63,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0.17763
 OutputDir={#OutputFolder}
-OutputBaseFilename=HELLENIKA-1.5-Preview-Setup-x64
+OutputBaseFilename={#SetupName}
 Compression=lzma2
 SolidCompression=yes
 UninstallDisplayIcon={app}\{#PreviewExe}
@@ -70,12 +84,14 @@ greek.RepairVersionRequired=Η επιδιόρθωση απαιτεί την ίδ
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 [Files]
 Source: "{#PayloadDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+#ifndef PreviewFixture
 [Icons]
 Name: "{autoprograms}\HELLENIKA 1.5 Preview"; Filename: "{app}\{#PreviewExe}"
 Name: "{autodesktop}\HELLENIKA 1.5 Preview"; Filename: "{app}\{#PreviewExe}"; Tasks: desktopicon
 #if FileExists(PayloadDir + "\assets\intro\hellenika-intro.mp4")
 [Run]
 Filename: "{app}\{#PreviewExe}"; Parameters: "--play-preview-intro"; Description: "Play the approved HELLENIKA introduction"; Flags: postinstall skipifsilent unchecked nowait runasoriginaluser
+#endif
 #endif
 [Code]
 // Explicit /REPAIR=1 never silently becomes a fresh install or downgrade.

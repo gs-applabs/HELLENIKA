@@ -14,6 +14,7 @@
     <FileVersion>1.5.0.0</FileVersion>
     <Product>HELLENIKA BETA</Product>
     <DefineConstants Condition="'$(HellenikaProduction)' == 'true'">$(DefineConstants);HELLENIKA_PRODUCTION</DefineConstants>
+    <DefineConstants Condition="'$(HellenikaInstallerFixture)' == 'true'">$(DefineConstants);HELLENIKA_INSTALLER_FIXTURE</DefineConstants>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <ApplicationIcon>Resources\App15-preview.ico</ApplicationIcon>
   </PropertyGroup>

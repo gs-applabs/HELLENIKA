@@ -48,6 +48,15 @@ public partial class App : Application
     }
     protected override void OnStartup(StartupEventArgs e)
     {
+        #if HELLENIKA_INSTALLER_FIXTURE
+        // Explicit installer test builds may run only existing isolated smoke and integrity checks.
+        if(e.Args.Length!=1 || !(e.Args[0].StartsWith("--smoke-",StringComparison.Ordinal)
+            || e.Args[0] is "--verify-corpus" or "--verify-production"))
+        {
+            Shutdown(10);
+            return;
+        }
+        #endif
         // Setup-only playback: no corpus load, reader profile, or production updater.
         if(e.Args.Length==1&&e.Args[0]=="--play-preview-intro")
         {
