@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1151,
-  "latest_subpackage": 1160,
+  "latest_subpackage": 1161,
   "scope": "Pinned production corpus",
   "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
-  "new_el_words": 8284,
-  "new_el_sections": 103,
-  "remaining_minimum_words": 1717,
+  "new_el_words": 9420,
+  "new_el_sections": 112,
+  "remaining_minimum_words": 581,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
     {
@@ -213,6 +213,26 @@
         105,
         433
       ],
+      "commit": "2f4f9f47695d801b97ec12bf54c7ee5b0d279c7b"
+    },
+    {
+      "pass": 1161,
+      "work_id": "qwm-ax",
+      "sections": 9,
+      "words": 1394,
+      "qualifying_words": 1136,
+      "git_blob": "4610ef9a7fed6d8c5ec549b208ba7fdeb20a0c6e",
+      "qualifying_by_ref": [
+        345,
+        4,
+        93,
+        93,
+        82,
+        100,
+        216,
+        105,
+        98
+      ],
       "commit": null
     }
   ],
@@ -222,15 +242,15 @@
       "title": "Περὶ πολιτικοῦ λόγου",
       "source_sections": 195,
       "source_file": "editions/eulogikon-qwm-ax.json",
-      "status": "PARTIAL_DRAFT_103_OF_195"
+      "status": "PARTIAL_DRAFT_112_OF_195"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1160_PENDING",
+  "technical_certification": "P1161_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 103,
-    "qualifying_recount": 8284,
+    "source_sections": 112,
+    "qualifying_recount": 9420,
     "threshold_met": false,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
