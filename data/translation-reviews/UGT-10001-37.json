@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1168,
-  "latest_subpackage": 1172,
+  "latest_subpackage": 1173,
   "scope": "Pinned production corpus",
-  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
-  "new_el_words": 8264,
-  "new_el_sections": 32,
-  "remaining_minimum_words": 1737,
+  "status": "DRAFT_THRESHOLD_MET",
+  "new_el_words": 10591,
+  "new_el_sections": 40,
+  "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
     {
@@ -87,6 +87,25 @@
         344,
         358
       ],
+      "commit": "e699c81bdf8bd8c82b1d8540f89e520830d44be8"
+    },
+    {
+      "pass": 1173,
+      "work_id": "qwm-az",
+      "sections": 8,
+      "words": 2484,
+      "qualifying_words": 2327,
+      "git_blob": "5faaeafe28f1b86028bc3febe1be20a6dd04c379",
+      "qualifying_by_ref": [
+        303,
+        336,
+        220,
+        288,
+        275,
+        325,
+        294,
+        286
+      ],
       "commit": null
     }
   ],
@@ -96,16 +115,16 @@
       "title": "Πρὸς Πλάτωνα περὶ ῥητορικῆς",
       "source_sections": 115,
       "source_file": "editions/eulogikon-qwm-az.json",
-      "status": "PARTIAL_DRAFT_32_OF_115"
+      "status": "PARTIAL_DRAFT_40_OF_115"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1172_PENDING",
+  "technical_certification": "P1173_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 32,
-    "qualifying_recount": 8264,
-    "threshold_met": false,
+    "source_sections": 40,
+    "qualifying_recount": 10591,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
   "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
