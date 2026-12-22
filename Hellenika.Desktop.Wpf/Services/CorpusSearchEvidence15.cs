@@ -14,12 +14,15 @@ internal static class CorpusSearchEvidence15
         var sample=repo.Works.Where(repo.HasInstalledEdition).Take(128).ToArray();
         if(sample.Length!=128)throw new InvalidDataException("Incomplete search sample");
         var ids=sample.Select(w=>w.Id).ToHashSet(StringComparer.Ordinal);
-        string query=fixture?"δοκιμή":"λόγος";
+        string greekQuery=fixture?"δοκιμή":"λόγος";
         var snapshots=sample.Select(w=>(Work:w,Sections:repo.ReadBook(w).Sections)).ToArray();
         var rows=new List<object>();
         foreach(bool word in new[]{false,true})
         foreach(string language in new[]{"Όλες οι γλώσσες","Αρχαίο","Νέα ελληνικά","English"})
         {
+            // An English-only case must exercise actual English matches, not
+            // merely demonstrate that Greek words are absent from English.
+            string query=language=="English"?(fixture?"test":"the"):greekQuery;
             bool Included(string lang)=>language=="Όλες οι γλώσσες"||language==lang;
             var expected=new HashSet<(string,string)>();
             foreach(var item in snapshots)
@@ -35,6 +38,8 @@ internal static class CorpusSearchEvidence15
                 }
                 if(found)expected.Add((item.Work.Id,section.Ref));
             }
+            if(language=="English"&&expected.Count==0)
+                throw new InvalidDataException("English sample has no positive matches");
             var timer=Stopwatch.StartNew();
             var first=CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,query,word,w=>ids.Contains(w.Id),Included,CancellationToken.None);
             long firstMs=timer.ElapsedMilliseconds;timer.Restart();

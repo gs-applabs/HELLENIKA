@@ -10,6 +10,7 @@ on:
       - 'Hellenika.Desktop.Wpf/Services/CorpusScanner15.cs'
       - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
       - 'Hellenika.Desktop.Wpf/Services/PerformanceEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/RealPassageEvidence15.cs'
   workflow_dispatch:
     inputs:
       corpus_owner:
@@ -148,6 +149,21 @@ jobs:
           Copy-Item "$env:TEMP/Hellenika-WPF-performance.json","$env:TEMP/Hellenika-WPF-ui-performance.json","$env:TEMP/Hellenika-WPF-search-evidence.json" $receiptDir
           $search | ConvertTo-Json -Depth 6 | Out-Host
           $performance | ConvertTo-Json | Out-Host
+      - name: Verify recovered readings, title corrections and actual passage exports
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $exe=Join-Path $env:RUNNER_TEMP 'real-reader/Hellenika.Desktop.Wpf.exe'
+          $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
+          $p=Invoke-AppCheck $exe '--smoke-real-passage' -TimeoutSeconds 900
+          if ($p.ExitCode -ne 0) {
+            Get-Content "$env:TEMP/Hellenika-WPF-real-passage-error.txt" -ErrorAction SilentlyContinue
+            throw 'Real passage acceptance failed'
+          }
+          $receipt=Get-Content "$env:TEMP/Hellenika-WPF-real-passage.json" -Raw | ConvertFrom-Json
+          if ($receipt.recovered -lt 1 -or $receipt.formats -ne (5*$receipt.recovered)) { throw 'Incomplete real passage receipt' }
+          Copy-Item "$env:TEMP/Hellenika-WPF-real-passage.json" $receiptDir
+          $receipt | ConvertTo-Json -Depth 6 | Out-Host
       - name: Preserve numeric verification receipts only
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

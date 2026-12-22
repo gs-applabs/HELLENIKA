@@ -24,6 +24,7 @@ internal static class SourceBibliography
     internal static IReadOnlyList<SourceCredit> For(string work)=>ReferencesFor(work).Select(r=>r.Credit).Distinct().ToArray();
     internal static int WorkCount=>Entries.Value.Count;
     internal static int ReferenceCount=>Entries.Value.Values.Sum(rows=>rows.Length);
+    internal static IEnumerable<string> ReferencedWorkIds=>Entries.Value.Keys.OrderBy(id=>id,StringComparer.Ordinal);
     internal static bool IsWebAddress(string value)=>
         Uri.TryCreate(value,UriKind.Absolute,out var uri) &&
         (uri.Scheme=="https"||uri.Scheme=="http") && !string.IsNullOrWhiteSpace(uri.Host)

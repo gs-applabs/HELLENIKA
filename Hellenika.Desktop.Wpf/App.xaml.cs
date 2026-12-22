@@ -364,6 +364,21 @@ public partial class App : Application
             }
             return;
         }
+        if(e.Args.Length==1&&e.Args[0]=="--smoke-real-passage")
+        {
+            ShutdownMode=ShutdownMode.OnExplicitShutdown;
+            try
+            {
+                RealPassageEvidence15.Run(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-real-passage.json"));
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-real-passage-error.txt"),ex.ToString());
+                Shutdown(12);
+            }
+            return;
+        }
         if(e.Args.Length==1&&e.Args[0]=="--smoke-edition-evidence")
         {
             try
