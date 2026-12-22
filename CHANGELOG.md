@@ -81,3 +81,7 @@
 ## AUDIT01 — translation correction
 - hgw-an 45, 76, 77, 83, 84, 87, 88, 90, 93, 94, 96: condensed EL and EN renderings retranslated in full (AI draft, not independently certified).
 <!-- R5-CONTINUITY {"id":"R5-HEL-AUDIT01-MAIN","baseline":"5eace209","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"claude/app-closure ce64cfa1","delta":"Base editorial correction file copied to main.","paths":["data/editorial-corrections/AUDIT01-DIVISIONES-base.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only.","limitations":"Independent human review pending."} -->
+
+## AUDIT02 — typography
+- ffk-at 408, 418: restored two missing spaces in the English text.
+<!-- R5-CONTINUITY {"id":"R5-HEL-AUDIT02","baseline":"e16a3901","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"e16a3901","delta":"Two English typographic corrections.","paths":["data/editorial-corrections/AUDIT02-CRATYLUS-base.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only.","limitations":"Typography only."} -->
