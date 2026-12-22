@@ -43,7 +43,7 @@ if os.environ.get('HELLENIKA_PRODUCTION')=='1':
 print('PASS: A-Z author/work browsing, full backcover, running heads, section notes, redesigned icon')
 # Reading-first WPF layout and shared Opsis resources.
 app=(base/'App.xaml').read_text(encoding='utf-8')
-# Opsis.UI 0.6.1 uses assembly pack URIs, not the old generated 0.6.0 token dictionary.
+# Opsis.UI 0.7.0 preserves the 0.6.1 ABI and existing assembly pack URIs.
 # Check the actual XAML merge order and pinned DLL, rather than expecting a retired URI.
 import json
 app_xml=ET.fromstring(app)
@@ -53,21 +53,30 @@ sources=[entry.get('Source') for entry in merged]
 required=['/Opsis.UI.Wpf;component/Themes/opsis-ui6-light.xaml',
           '/Opsis.UI.Wpf;component/Themes/Controls.xaml',
           'Resources/OpsisControls.xaml']
-assert all(uri in sources for uri in required), f'Missing Opsis WPF 0.6.1 resources: {sources}'
+assert all(uri in sources for uri in required), f'Missing Opsis WPF resources: {sources}'
 assert [sources.index(uri) for uri in required]==sorted(sources.index(uri) for uri in required), 'Opsis theme must precede controls and local overrides'
 assert 'Resources/OpsisUI.xaml' not in sources, 'Legacy 0.6.0 dictionary must not replace the certified WPF library'
 ET.parse(base/'Resources/OpsisControls.xaml')
 manifest=json.loads((base/'libs/Opsis.UI.Wpf.manifest.json').read_text(encoding='utf-8-sig'))
 dll=base/'libs/Opsis.UI.Wpf.dll'
-assert manifest['version']=='0.6.1' and manifest['assemblyVersion']=='0.6.1.0' and manifest['targetFramework']=='net11.0-windows', 'Wrong Opsis WPF manifest'
+pin=ET.parse(base/'OpsisWpfPin.props').getroot().find('PropertyGroup')
+assert manifest['version']=='0.7.0' and manifest['fileVersion']=='0.7.0.0' and manifest['assemblyVersion']=='0.6.1.0' and manifest['targetFramework']=='net11.0-windows', 'Wrong Opsis WPF manifest'
 digest=hashlib.sha256(dll.read_bytes()).hexdigest()
-assert digest==manifest['sha256'].lower()=='7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab', 'Opsis WPF DLL hash mismatch'
+assert digest==manifest['sha256'].lower()==pin.findtext('OpsisWpfPinnedSha256').lower()=='308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590', 'Opsis WPF DLL hash mismatch'
+assert pin.findtext('OpsisWpfPinnedFileVersion')==manifest['fileVersion']
+assert pin.findtext('OpsisWpfPinnedSource')==manifest['source']
+admission=json.loads((base/'libs/Opsis.UI.Wpf.admission.json').read_text(encoding='utf-8'))
+assert admission['fileVersion']==manifest['fileVersion'] and admission['sha256']==digest
+assert admission['producerCommit']==manifest['source'] and str(admission['producerRun'])==str(manifest['run'])
+assert admission['transferCommit']==pin.findtext('OpsisWpfPinnedDeliveryCommit')
+assert admission['scope']=='HELLENIKA normal build only; no upstream release'
+assert hashlib.sha1(f'blob {dll.stat().st_size}\0'.encode()+dll.read_bytes()).hexdigest()==admission['gitBlob']
 project=(base/'Hellenika.Desktop.Wpf.csproj').read_text(encoding='utf-8')
 project_xml=ET.fromstring(project)
 references=project_xml.findall('./ItemGroup/Reference')
 assert any(r.get('Include') in ('Opsis.UI.Wpf','$(OpsisWpfDll)') and r.findtext('HintPath')=='$(OpsisWpfDll)' and r.findtext('Private')=='true' for r in references), 'Missing exact pinned assembly reference'
 targets={t.get('Name'):t for t in project_xml.findall('Target')}
-assert 'RequireOpsisWpf061' in targets and 'VerifyDeployedOpsisWpf' in targets and 'VerifyOpsisWpf070ProductVersion' in targets, 'Missing WPF admission or deployed verification'
+assert 'RequirePinnedOpsisWpf' in targets and 'VerifyDeployedOpsisWpf' in targets and 'VerifyOpsisWpf070ProductVersion' in targets, 'Missing WPF admission or deployed verification'
 for marker in ['OpsisWpfPinnedSha256','OpsisWpfExpectedSha256','GetAssemblyIdentity','_OpsisWpfActualHash','_OpsisWpfDeployedHash','0.7.0.0','RejectUnpromotedWpfCandidatePublish']:
     assert marker in project, marker
 for fragment in ['OpsisPrimaryButtonStyle','#263A40','#C6AD81','#F5F2EB','#F2E8D1']:

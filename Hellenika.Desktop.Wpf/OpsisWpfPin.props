@@ -1,11 +1,13 @@
 <Project>
-  <!-- One current non-candidate deployment identity. Change these fields together
-       only after independent exact 0.7.0 producer approval. This preserves the
-       existing pinned 0.6.1 binary; it does not approve any new distribution. -->
+  <!-- HELLENIKA's normal build pin. Exact producer candidate bytes accepted
+       for this consumer after explicit owner approval and 128/128 + native QA.
+       DeliveryCommit identifies the local verified artifact transfer, not an
+       upstream public release. The ABI remains 0.6.1.0; file version is 0.7.0.0.
+       See libs/Opsis.UI.Wpf.admission.json for upstream and rollback provenance. -->
   <PropertyGroup>
-    <OpsisWpfPinnedFileVersion>0.6.1.0</OpsisWpfPinnedFileVersion>
-    <OpsisWpfPinnedSha256>7DBA792BC8721780EF1F405CE485A4E7798D7AE316D3DFBFE58B5049A9C086AB</OpsisWpfPinnedSha256>
-    <OpsisWpfPinnedSource>86e34e326175d818b8e9de756c2bc2a84fe741b6</OpsisWpfPinnedSource>
-    <OpsisWpfPinnedDeliveryCommit>55271412f29883642949f5391263da029aaf33c5</OpsisWpfPinnedDeliveryCommit>
+    <OpsisWpfPinnedFileVersion>0.7.0.0</OpsisWpfPinnedFileVersion>
+    <OpsisWpfPinnedSha256>308DC500B729CBDAC19B126D841D52DDEDC7925AF32B3DA2E138EECBD3E91590</OpsisWpfPinnedSha256>
+    <OpsisWpfPinnedSource>71b99b5e4cdab0fd5bd8091f9e75e1795e966418</OpsisWpfPinnedSource>
+    <OpsisWpfPinnedDeliveryCommit>2ff3d0039ec8f1410bd33821f976e683661e989d</OpsisWpfPinnedDeliveryCommit>
   </PropertyGroup>
 </Project>

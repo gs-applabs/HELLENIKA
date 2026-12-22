@@ -127,7 +127,7 @@
   <ItemGroup>
     <Reference Include="$(OpsisWpfDll)"><HintPath>$(OpsisWpfDll)</HintPath><Private>true</Private></Reference>
   </ItemGroup>
-  <Target Name="RequireOpsisWpf061" BeforeTargets="ResolveReferences">
+  <Target Name="RequirePinnedOpsisWpf" BeforeTargets="ResolveReferences">
     <Error Condition="!Exists('$(OpsisWpfDll)')" Text="Supply the pinned .NET 11 Opsis.UI.Wpf DLL using -p:OpsisWpfDll=path. No WinForms or .NET 10 DLL substitution." />
     <GetFileHash Files="$(OpsisWpfDll)" Algorithm="SHA256"><Output TaskParameter="Hash" PropertyName="_OpsisWpfActualHash"/></GetFileHash>
     <Error Condition="'$(OpsisWpfCertification)' != 'true' And '$(OpsisWpfExpectedSha256)' != ''" Text="An alternative hash is allowed only in explicit candidate certification mode." />
@@ -147,7 +147,7 @@
     <Error Text="Candidate certification builds cannot be published. Promote the verified DLL and update the production pin first." />
   </Target>
   <!-- Validate the actual product version in candidate mode; ABI and exact
-       SHA-256 admission remain separate. Existing certified production pins stay intact. -->
+       SHA-256 admission remain separate. The normal consumer pin is authoritative. -->
   <Target Name="VerifyOpsisWpf070ProductVersion" BeforeTargets="ResolveReferences">
     <PropertyGroup>
       <_OpsisExpectedProductVersion>$(OpsisWpfPinnedFileVersion)</_OpsisExpectedProductVersion>
