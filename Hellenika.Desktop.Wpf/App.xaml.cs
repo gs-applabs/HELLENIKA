@@ -457,6 +457,7 @@ public partial class App : Application
                         if(!string.IsNullOrWhiteSpace(visualFolder))
                             main.CaptureVisualEvidence15(visualFolder,"02-reader-compact-triple.png");
                         main.VerifyPanelLayout15(visualFolder);
+                        main.VerifyKeyboardRegions15(visualFolder);
                         if(!string.IsNullOrWhiteSpace(visualFolder))
                         {
                             main.CaptureThemeMatrix15(visualFolder);

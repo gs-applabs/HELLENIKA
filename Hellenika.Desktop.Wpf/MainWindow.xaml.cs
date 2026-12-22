@@ -466,9 +466,10 @@ public partial class MainWindow : Window
         var window=new Window
         {
             Title=title,Owner=this,Width=width,Height=height,MinWidth=420,MinHeight=320,
-            WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content,
-            Background=(Brush)FindResource("ShellBrush"),Foreground=(Brush)FindResource("ForegroundBrush")
+            WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content
         };
+        window.SetResourceReference(BackgroundProperty,"ShellBrush");
+        window.SetResourceReference(ForegroundProperty,"ForegroundBrush");
         window.SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(window);
         return window;
     }
@@ -876,7 +877,7 @@ public partial class MainWindow : Window
         ApplyReaderPanels15(ActualWidth);
         foreach(var element in new FrameworkElement[]{ShellHeader,ShellFooter,ReaderHeading,ReaderToolsScroll15,ReaderActionsScroll15})
             element.Visibility=_distractionFree?Visibility.Collapsed:Visibility.Visible;
-        if(_distractionFree)LeftReader.Focus();
+        if(_distractionFree)FocusPrimaryReader15();
     }
     private void ReaderTypography_OnChanged(object sender,SelectionChangedEventArgs e)
     {
@@ -971,6 +972,13 @@ public partial class MainWindow : Window
         NavigationButton.IsEnabled=!_focused;
         FocusButton.Content=_focused?"Βιβλιοθήκη":"Συνέχεια ανάγνωσης";
         UpdateHeader15(ActualWidth);
+        // The text box can be hidden when fully typeset mode is active.
+        // Transfer focus after layout to a visible reader or catalogue region.
+        Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Input,new Action(()=>
+        {
+            if(_focused)FocusPrimaryReader15();
+            else if(SearchBox.IsVisible&&SearchBox.IsEnabled)SearchBox.Focus();
+        }));
     }
     private void Library_OnDoubleClick(object sender,MouseButtonEventArgs e)
     {
@@ -989,7 +997,7 @@ public partial class MainWindow : Window
     private void Library_OnKeyDown(object sender,KeyEventArgs e)
     {
         if(e.Key!=Key.Enter||_focused||!_viewModel.CanExport)return;
-        ToggleReaderFocus();LeftReader.Focus();e.Handled=true;
+        ToggleReaderFocus();FocusPrimaryReader15();e.Handled=true;
     }
     private void Authors_OnMouseUp(object sender,MouseButtonEventArgs e)
     {
@@ -1025,7 +1033,10 @@ public partial class MainWindow : Window
     private void ResetFont_OnClick(object sender,RoutedEventArgs e)=>_viewModel.ReaderFontSize=20;
     private void Window_OnKeyDown(object sender,KeyEventArgs e)
     {
-        if(e.Key==Key.F10 && _focused){ToggleDistractionFree();e.Handled=true;}
+        if(e.Key==Key.F1&&Keyboard.Modifiers==ModifierKeys.None){KeyboardHelp15_OnClick(sender,e);e.Handled=true;}
+        else if(e.Key==Key.F6&&(Keyboard.Modifiers==ModifierKeys.None||Keyboard.Modifiers==ModifierKeys.Shift))
+        {CycleKeyboardRegion15(Keyboard.Modifiers==ModifierKeys.Shift);e.Handled=true;}
+        else if(e.Key==Key.F10 && _focused){ToggleDistractionFree();e.Handled=true;}
         else if(e.Key==Key.Escape && _distractionFree){ToggleDistractionFree();e.Handled=true;}
         else if(e.Key==Key.F11 || (e.Key==Key.Escape && _focused))
         {ToggleReaderFocus();e.Handled=true;}

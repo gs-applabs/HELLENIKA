@@ -72,8 +72,9 @@ public partial class MainWindow
             }
             WorkDetails15_OnClick(this,new RoutedEventArgs());
             ParagraphComparison_OnClick(this,new RoutedEventArgs());
+            KeyboardHelp15_OnClick(this,new RoutedEventArgs());
             foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png",
-                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png"})
+                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally
