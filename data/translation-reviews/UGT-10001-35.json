@@ -5,11 +5,11 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1139,
-  "latest_subpackage": 1145,
+  "latest_subpackage": 1146,
   "scope": "Pinned production corpus",
   "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
-  "new_el_words": 20934,
-  "new_el_sections": 67,
+  "new_el_words": 22977,
+  "new_el_sections": 74,
   "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
@@ -144,6 +144,24 @@
         348,
         487
       ],
+      "commit": "5eace209d1bcf9473a1568ed3a56491699dddbee"
+    },
+    {
+      "pass": 1146,
+      "work_id": "qwm-ap",
+      "sections": 7,
+      "words": 2341,
+      "qualifying_words": 2043,
+      "git_blob": "749b68eee2e17d3f17d9b80994a996fd331117db",
+      "qualifying_by_ref": [
+        130,
+        362,
+        216,
+        239,
+        309,
+        328,
+        459
+      ],
       "commit": null
     }
   ],
@@ -153,15 +171,15 @@
       "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
       "source_sections": 200,
       "source_file": "editions/eulogikon-qwm-ap.json",
-      "status": "PARTIAL_DRAFT_148_OF_200"
+      "status": "PARTIAL_DRAFT_155_OF_200"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1145_PENDING",
+  "technical_certification": "P1146_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 67,
-    "qualifying_recount": 20934,
+    "source_sections": 74,
+    "qualifying_recount": 22977,
     "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
