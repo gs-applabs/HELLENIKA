@@ -318,8 +318,11 @@ public partial class MainWindow : Window
         panel.Children.Add(InstalledGaugePanel(_viewModel.SelectedInstalledProgress,"Ενότητες του εγκατεστημένου έργου · παρουσία κειμένου, όχι έλεγχος επιμέλειας"));
         var author=new Button{HorizontalAlignment=HorizontalAlignment.Left};
         App15IconMotion.SetButtonCaption(author,"Όλα τα έργα του συγγραφέα","Authors","M12,12 A4,4 0 1 0 12,4 A4,4 0 1 0 12,12 M4,21 V19 Q4,14 12,14 Q20,14 20,19 V21","AccentBrush");
-        var dialog=new Window{Owner=this,Title="Στοιχεία έργου",Width=640,Height=580,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto}};
-        dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
+        var shell=new DockPanel();
+        var actions=new WrapPanel{HorizontalAlignment=HorizontalAlignment.Right,Margin=new Thickness(12)};
+        DockPanel.SetDock(actions,Dock.Bottom);shell.Children.Add(actions);
+        shell.Children.Add(new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled});
+        var dialog=ReferenceWindow("Στοιχεία έργου",shell,640,580);
         author.Click+=(_,_)=>{dialog.Close();_viewModel.BrowseAuthor(work.AuthorId);};panel.Children.Add(author);
         var authorDetails=new Button{Content="Στοιχεία συγγραφέα",HorizontalAlignment=HorizontalAlignment.Left};
         authorDetails.Click+=(_,_)=>{dialog.Close();ShowAuthorDetails15(work.AuthorId);};
@@ -334,7 +337,7 @@ public partial class MainWindow : Window
         related.MouseDoubleClick+=(_,_)=>OpenRelated();related.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenRelated();args.Handled=true;}};
         panel.Children.Add(related);
         var close=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right};
-        close.Click+=(_,_)=>dialog.Close();panel.Children.Add(close);
+        close.Click+=(_,_)=>dialog.Close();actions.Children.Add(close);
         ShowEvidenceDialog15(dialog,("29-work-details.png",null));
     }
     private void RecentWorks15_OnClick(object sender,RoutedEventArgs e)
@@ -463,10 +466,15 @@ public partial class MainWindow : Window
     }
     private Window ReferenceWindow(string title,object content,double width=720,double height=560)
     {
+        // A margin-free native client root keeps the content's own padding
+        // inside the actual window bounds and the RenderTargetBitmap receipt.
+        var client=new Grid();
+        if(content is UIElement element)client.Children.Add(element);
+        else client.Children.Add(new ContentControl{Content=content});
         var window=new Window
         {
             Title=title,Owner=this,Width=width,Height=height,MinWidth=420,MinHeight=320,
-            WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=content
+            WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=client
         };
         window.SetResourceReference(BackgroundProperty,"ShellBrush");
         window.SetResourceReference(ForegroundProperty,"ForegroundBrush");

@@ -28,6 +28,24 @@ public partial class MainWindow
                     {
                         before?.Invoke();
                         CaptureWindowVisualEvidence15(dialog,folder,file);
+                        // All visible enabled action buttons must fit the
+                        // actual client rectangle, not a cropped child image.
+                        if(dialog.Content is FrameworkElement root)
+                        {
+                            IEnumerable<System.Windows.Controls.Button> Buttons(DependencyObject node)
+                            {
+                                if(node is System.Windows.Controls.Button b)yield return b;
+                                int count=System.Windows.Media.VisualTreeHelper.GetChildrenCount(node);
+                                for(int i=0;i<count;i++)
+                                    foreach(var child in Buttons(System.Windows.Media.VisualTreeHelper.GetChild(node,i)))yield return child;
+                            }
+                            foreach(var b in Buttons(root).Where(b=>b.IsVisible&&b.IsEnabled&&b.Content is string title&&title=="Κλείσιμο"))
+                            {
+                                var rect=b.TransformToAncestor(root).TransformBounds(new Rect(0,0,b.ActualWidth,b.ActualHeight));
+                                if(rect.Left< -1||rect.Top< -1||rect.Right>root.ActualWidth+1||rect.Bottom>root.ActualHeight+1)
+                                    throw new InvalidOperationException("Close action outside native dialog client: "+file);
+                            }
+                        }
                     }
                 }
                 catch(Exception ex){error=ex;}

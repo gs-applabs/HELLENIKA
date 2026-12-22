@@ -126,7 +126,11 @@ public partial class MainWindow
         close.Click+=(_,_)=>dialog.Close();
         Refresh();
         ShowEvidenceDialog15(dialog,
-            ("27-personal-library.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}),
+            ("27-personal-library.png",()=>{
+                var note=list.Items.OfType<MainViewModel.PersonalLibraryRow>().FirstOrDefault(r=>r.Kind=="Σημείωση");
+                if(note!=null)list.SelectedItem=note;
+                else if(list.Items.Count>0)list.SelectedIndex=0;
+            }),
             ("28-personal-library-compact.png",()=>{dialog.Width=560;dialog.Height=620;}));
     }
 }
