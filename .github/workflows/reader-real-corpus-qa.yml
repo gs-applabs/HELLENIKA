@@ -1,0 +1,116 @@
+name: Hellenika reader real-corpus QA (no distribution)
+on:
+  push:
+    branches: ['integration/r41-reader-main-reconciled']
+    paths:
+      - '.github/workflows/reader-real-corpus-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-reader:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Verify the exact candidate corpus and overlays from existing Git sources
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8='1'
+          $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
+          New-Item -ItemType Directory -Force $receiptDir | Out-Null
+          python tools/join_offline_parts.py
+          if ($LASTEXITCODE -ne 0) { throw 'Offline parts verification failed' }
+          $parts=Get-Content data/offline-parts.json -Raw | ConvertFrom-Json
+          python tools/import_release_data.py $parts.filename
+          if ($LASTEXITCODE -ne 0) { throw 'Manifest-pinned data import failed' }
+          python tools/verify_consolidated.py
+          if ($LASTEXITCODE -ne 0) { throw 'Consolidated data verification failed' }
+          python tools/apply_translation_deltas.py --verify-only | Set-Content "$receiptDir/translation-materializer.json" -Encoding utf8
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate translation verification failed' }
+          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          $cp=Get-Content data/translation-checkpoint.json -Raw | ConvertFrom-Json
+          $sum=($index.deltas | Measure-Object -Property new_el -Sum).Sum
+          if ($index.deltas[-1].pass -ne $cp.pending_translation_deltas.latest_pass -or $sum -ne $cp.pending_translation_deltas.committed_sections_el) { throw 'Candidate index/checkpoint mismatch' }
+          [ordered]@{
+            scope='ACTUAL READER-BRANCH SNAPSHOT - INTERNAL QA ONLY - NOT RELEASE OR CURRENT MAIN'
+            sourceCommit=$env:GITHUB_SHA
+            candidatePass=$index.deltas[-1].pass
+            baseCorpusSha256=$index.base_corpus_sha256
+            expectedCounts=$index.effective_counts
+            committedSections=$sum
+          } | ConvertTo-Json -Depth 6 | Set-Content "$receiptDir/candidate.json" -Encoding utf8
+      - name: Build current reader without embedding full data
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8='1'
+          $realData=Join-Path $env:RUNNER_TEMP 'real-corpus-data'
+          New-Item -ItemType Directory $realData | Out-Null
+          Move-Item Hellenika.Desktop.Wpf/Data $realData
+          python tests/make_ci_fixture.py
+          if ($LASTEXITCODE -ne 0) { throw 'Build fixture failed' }
+          $stage=Join-Path $env:RUNNER_TEMP 'real-reader'
+          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o $stage
+          if ($LASTEXITCODE -ne 0) { throw 'Reader build failed' }
+          Copy-Item "$realData/Data" $stage -Recurse
+          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          if ((Get-FileHash "$stage/Data/hellenika-content.zip" -Algorithm SHA256).Hash.ToLowerInvariant() -ne $index.base_corpus_sha256) { throw 'Staged base mismatch' }
+      - name: Read actual works and verify runtime overlay counts
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $stage=Join-Path $env:RUNNER_TEMP 'real-reader'
+          $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
+          $exe=Join-Path $stage 'Hellenika.Desktop.Wpf.exe'
+          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          $english=Get-Content data/english-overlays/index.json -Raw | ConvertFrom-Json
+          $sum=($index.deltas | Measure-Object -Property new_el -Sum).Sum
+          $expectedEn=[int]$index.effective_counts.en+[int]$english.expected_new_en
+          Remove-Item "$env:TEMP/Hellenika-WPF-verify-*.txt" -ErrorAction SilentlyContinue
+          $p=Invoke-AppCheck $exe '--verify-production' -TimeoutSeconds 900
+          if ($p.ExitCode -ne 0) {
+            Get-Content "$env:TEMP/Hellenika-WPF-verify-error.txt" -ErrorAction SilentlyContinue
+            throw 'Actual corpus runtime verification failed'
+          }
+          $receipt=Get-Content "$env:TEMP/Hellenika-WPF-verify-success.txt" -Raw
+          $required="works=4067;overlay=True;translationPass=$($index.deltas[-1].pass);integratedTranslations=$sum;el=$($index.effective_counts.el);en=$expectedEn;integratedEnglish=$($english.expected_new_en)"
+          if ($receipt.Trim() -ne $required) { throw "Runtime coverage mismatch: $receipt" }
+          $receipt | Set-Content "$receiptDir/runtime-coverage.txt" -Encoding utf8
+          Write-Host $receipt
+      - name: Real corpus UI and bounded performance checks
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $stage=Join-Path $env:RUNNER_TEMP 'real-reader'
+          $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
+          $exe=Join-Path $stage 'Hellenika.Desktop.Wpf.exe'
+          # Do not export images, books, profile or the runtime package.
+          Remove-Item Env:HELLENIKA_UI_EVIDENCE_DIR -ErrorAction SilentlyContinue
+          foreach ($check in @(@{Arg='--smoke-ui';Name='ui'},@{Arg='--smoke-reader';Name='reader'},@{Arg='--smoke-performance';Name='performance'})) {
+            Remove-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-*.txt" -ErrorAction SilentlyContinue
+            $p=Invoke-AppCheck $exe $check.Arg -TimeoutSeconds 900
+            if ($p.ExitCode -ne 0) {
+              Get-Content "$env:TEMP/Hellenika-WPF-$($check.Name)-error.txt" -ErrorAction SilentlyContinue
+              throw "Real reader check failed: $($check.Arg)"
+            }
+            if ($check.Name -ne 'performance') {
+              Copy-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-success.txt" $receiptDir
+            }
+          }
+          $performance=Get-Content "$env:TEMP/Hellenika-WPF-performance.json" -Raw | ConvertFrom-Json
+          if ($performance.scope -notlike 'INSTALLED CORPUS*' -or $performance.firstMatches -ne $performance.repeatMatches) { throw 'Invalid actual corpus performance receipt' }
+          Copy-Item "$env:TEMP/Hellenika-WPF-performance.json","$env:TEMP/Hellenika-WPF-ui-performance.json" $receiptDir
+          $performance | ConvertTo-Json | Out-Host
+      - name: Preserve numeric verification receipts only
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hellenika-reader-real-corpus-QA-RECEIPTS-NOT-RELEASE
+          path: ${{ runner.temp }}/real-reader-receipts/
+          if-no-files-found: warn
+          retention-days: 7
