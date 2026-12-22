@@ -83,11 +83,16 @@ jobs:
       - name: Verify the candidate publish prohibition
         shell: pwsh
         run: |
-          $args=@("-p:OpsisWpfDll=$env:CANDIDATE_DLL",'-p:OpsisWpfCertification=true',"-p:OpsisWpfExpectedSha256=$env:CANDIDATE_HASH")
-          $output = & dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release @args -o "$env:RUNNER_TEMP/forbidden-candidate-publish" 2>&1
-          $exit=$LASTEXITCODE
+          # The expected native nonzero exit must not terminate the pwsh step.
+          # Start-Process captures the actual exit and both streams independently.
+          $stdout=Join-Path $env:RUNNER_TEMP 'candidate-publish-stdout.txt'
+          $stderr=Join-Path $env:RUNNER_TEMP 'candidate-publish-stderr.txt'
+          $project='Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
+          $arguments=@('publish',$project,'-c','Release',"`"-p:OpsisWpfDll=$env:CANDIDATE_DLL`"",'-p:OpsisWpfCertification=true',"-p:OpsisWpfExpectedSha256=$env:CANDIDATE_HASH",'-o',"`"$env:RUNNER_TEMP/forbidden-candidate-publish`"")
+          $p=Start-Process dotnet -ArgumentList $arguments -Wait -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+          $output=(Get-Content $stdout,$stderr -Raw) -join "`n"
           $output | Out-Host
-          if ($exit -eq 0 -or ($output -join "`n") -notmatch 'Candidate certification builds cannot be published') { throw 'Expected explicit candidate publish refusal' }
+          if ($p.ExitCode -eq 0 -or $output -notmatch 'Candidate certification builds cannot be published') { throw 'Expected explicit candidate publish refusal' }
           'Candidate publish blocked by explicit existing contract' | Set-Content "$env:RUNNER_TEMP/wpf070-consumer-evidence/publish-refusal.txt"
       - name: Native smoke with exact candidate, without publishing
         shell: pwsh
