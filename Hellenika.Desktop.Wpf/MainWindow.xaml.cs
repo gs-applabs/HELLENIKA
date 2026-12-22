@@ -16,6 +16,14 @@ namespace Hellenika.Desktop.Wpf;
 
 public partial class MainWindow : Window
 {
+    private void OpenSource_OnClick(object sender,RoutedEventArgs e)
+    {
+        if(sender is not Button { Tag: string url }||!SourceBibliography.IsWebAddress(url)) return;
+        try { Process.Start(new ProcessStartInfo(url){UseShellExecute=true}); }
+        catch(Exception ex)
+        { MessageBox.Show("Δεν άνοιξε η πηγή: "+ex.Message,"Πηγές",MessageBoxButton.OK,MessageBoxImage.Warning); }
+    }
+
     private void OpenReleaseUpdates(object sender, RoutedEventArgs e)
     {
         // This isolated reader branch must not install a stable release.

@@ -158,6 +158,7 @@ internal sealed class ReaderWindow : Window
             _headers[i].FontWeight = FontWeight.SemiBold;
             _texts[i].TextWrapping = TextWrapping.Wrap;
             _texts[i].FontFamily = Serif;
+            _texts[i].Margin = new Thickness(0, 0, 18, 0);
             _scrolls[i] = new ScrollViewer { Content = _texts[i] };
             _panes[i] = new Grid { RowDefinitions = new("Auto,*"), Margin = new Thickness(8, 4) };
             _panes[i].Children.Add(_headers[i]);

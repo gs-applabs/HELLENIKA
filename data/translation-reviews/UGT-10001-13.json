@@ -1,0 +1,806 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-13",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1024,
+  "latest_subpackage": 1036,
+  "scope": "Additional complete catalogue works; Greek philology, rhetoric, patristics and mathematics",
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10619,
+  "new_el_sections": 49,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately; untranslated diagram symbols excluded from qualifying count.",
+  "subpackages": [
+    {
+      "pass": 1025,
+      "work_id": "uhs-ay",
+      "sections": 4,
+      "words": 991,
+      "qualifying_words": 988,
+      "git_blob": "d4c988092232dd25a1994b2ae5ffdca0feda13fe"
+    },
+    {
+      "pass": 1026,
+      "work_id": "jho-ad",
+      "sections": 4,
+      "words": 701,
+      "qualifying_words": 701,
+      "git_blob": "377bd99a78a54079f756e31bc7323de13673bb1f"
+    },
+    {
+      "pass": 1027,
+      "work_id": "rhg-ap",
+      "sections": 3,
+      "words": 643,
+      "qualifying_words": 643,
+      "git_blob": "010ef17e747c89c95a07019781051fb416ddcaa8"
+    },
+    {
+      "pass": 1028,
+      "work_id": "tii-aa",
+      "sections": 3,
+      "words": 706,
+      "qualifying_words": 615,
+      "git_blob": "a5013ed499143d177194f0321e520c850792768a"
+    },
+    {
+      "pass": 1029,
+      "work_id": "qnq-bv",
+      "sections": 3,
+      "words": 678,
+      "qualifying_words": 622,
+      "git_blob": "25947648c1b0e83c2fb02d73eff7ab535c5e587b"
+    },
+    {
+      "pass": 1030,
+      "work_id": "mmg-aa",
+      "sections": 5,
+      "words": 795,
+      "qualifying_words": 778,
+      "git_blob": "cc6ff1843d216a5324ca3ac98e125d9abe8ba39a"
+    },
+    {
+      "pass": 1031,
+      "work_id": "mmg-af",
+      "sections": 4,
+      "words": 786,
+      "qualifying_words": 769,
+      "git_blob": "e74c8d2e62b80739f4752f46ec71af4e99bfb27f"
+    },
+    {
+      "pass": 1032,
+      "work_id": "piw-aa",
+      "sections": 5,
+      "words": 1463,
+      "qualifying_words": 1460,
+      "git_blob": "f19131ea031b207b698043b74af342049eec7c45"
+    },
+    {
+      "pass": 1033,
+      "work_id": "rfi-ag",
+      "sections": 7,
+      "words": 1271,
+      "qualifying_words": 1263,
+      "git_blob": "f35c25f1d66ba8e4996358a7be868ae7dc3bcdc1"
+    },
+    {
+      "pass": 1034,
+      "work_id": "ndy-ah",
+      "sections": 4,
+      "words": 1005,
+      "qualifying_words": 1002,
+      "git_blob": "b7401fe68323372d8b6636a737c538f836d67e1f"
+    },
+    {
+      "pass": 1035,
+      "work_id": "mmg-bj",
+      "sections": 4,
+      "words": 1113,
+      "qualifying_words": 1077,
+      "git_blob": "0d2b962e40428d1c0591cd73d43e90d1e2d6bb68"
+    },
+    {
+      "pass": 1036,
+      "work_id": "qnq-bq",
+      "sections": 3,
+      "words": 753,
+      "qualifying_words": 701,
+      "git_blob": "58948c1e34047cf0ee0db69753e50f0b7fa327cd"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "uhs-ay",
+      "title": "Πρὸς Γρηγόριον τὸν Θαυματουργόν",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-uhs-ay-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "jho-ad",
+      "title": "Βίος Προκουλέας",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-jho-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-ap",
+      "title": "Σημειῶδες εἰς τὰς εὑρέσεις",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-ap-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tii-aa",
+      "title": "Σχόλια εἰς Εὐκλείδου Δεδομένα καὶ Κατοπτρικά",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tii-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-bv",
+      "title": "Συμπόσιον",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-bv-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-aa",
+      "title": "Ἀνώνυμος ἐκ τῶν Ἱστοριῶν Πολυβίου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-af",
+      "title": "Περὶ τῆς Ἱστορίας τῶν Διαδόχων",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-af-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "piw-aa",
+      "title": "Ἀλληγορίαι εἰς τὴν Ἰλιάδα τοῦ Ὁμήρου",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-piw-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rfi-ag",
+      "title": "Νέρων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rfi-ag-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ndy-ah",
+      "title": "Περὶ τῶν ἀρχαίων ῥητόρων",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ndy-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bj",
+      "title": "Περὶ τοῦ Νείλου",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bj-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-bq",
+      "title": "Περὶ σχημάτων",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-bq-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "uhs-ay",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "2ce934087f0c4c6999aea3b03439aff3604222740f211a15297a263dd4afa350",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Original epistolary greeting and Christian appropriation of Greek learning retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "4385601adddadfe87fab8decf32e257f8862e10dce47af26744cc2b9013b64d4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Scriptural allegory preserved as Origen's interpretation, not historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "26eb61d93f6ebb8bd06e0abf60cc99be99e120f611dedf504cc8094dee10599a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ader narrative retained as transmitted; note possible conflation with Jeroboam, not silently corrected.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "uhs-ay",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "2e6a5a74a43fd94c9a353b1242311c69c9492ff021ff6e5217046739637c187e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Biblical quotations translated from pinned Greek rather than imported modern copyrighted translation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg2042.tlg019.1st1K-grc1%3Apr.pr/",
+        "https://katholikon.org/origen/philokalia/13"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "1",
+      "label": "99 (1t)",
+      "source_grc_sha256": "5eb3f7a1561c97828791f991fd4f910059ae920dfa4bca83647df496ab6b8194",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Catalogue title Βίος Προκουλέας is misleading: source explicitly identifies Life of Homer from Proclus; record display-title correction candidate without modifying source metadata.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "2",
+      "label": "100",
+      "source_grc_sha256": "f3b58c016d66e82f4752e2bd01ff798064de83382fc1a8aeae26ab33140315cf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Oracle and death tradition rendered as reported legend.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "3",
+      "label": "101",
+      "source_grc_sha256": "7ed7cb951eddd0e3e074127c5bde402941e860145c70abf18fa84e4218ed242a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronological and genealogical claims preserved as author's inferences.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "jho-ad",
+      "ref": "4",
+      "label": "102",
+      "source_grc_sha256": "ebaf4229dfd88ede0e784767be97a9c456a624710da251a08bdff739c8c7895f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare work titles retained provisionally; attribution not treated as authentic.",
+      "source_references": [
+        "https://livingpoets.dur.ac.uk/w/index.php/Proclus%2C_Life_of_Homer",
+        "https://donum.uliege.be/handle/2268.1/13772"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "1",
+      "label": "7.74.(6t)",
+      "source_grc_sha256": "85c25d117d3dca84e6cc62f9ca75801f113236cd9c13c0af024431ee864309ba",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical rhetorical terms retained with modern explanations; πολιτικός denotes public/civic or forensic style.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "2",
+      "label": "7.75",
+      "source_grc_sha256": "b0dee3f5d3c82258114fd689a1aa932f8928629e0554d8946b6e94d7d1651545",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve numerical classification and source author's legal-rhetorical categories.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "rhg-ap",
+      "ref": "3",
+      "label": "7.76",
+      "source_grc_sha256": "9e86438a7b828f7096790d614ce98d8662170b6b815eafb1ae7aebab80d57d85",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve totals 16+9=25; distinguish ancient rhetorical κῶλον/κόμμα from modern punctuation.",
+      "source_references": [
+        "https://pinakes-dev.irht.cnrs.fr/notices/auteur/2438/"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "1",
+      "label": "290 (t1)",
+      "source_grc_sha256": "bb13f626cb11d73ef333041b79946aa9f00171a6da72a22a8ffc6b188225626d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Linearized diagram preserved verbatim including suspicious numerical entries; no invented geometry. Combination formulas correspond to n(n−1)/2 and C(n,2)(n−2)/3. Diagram image collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "2",
+      "label": "291",
+      "source_grc_sha256": "0677f316c3be62cec917da653e9bc62917bfaa2aad2fba2678aa6ecdd14df95e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Triangular-number examples independently checked: 7×4=28, 8×4.5=36, 9×4=36, 9×5=45, 12×5.5=66, 12×6.5=78. Ancient optical terminology preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "tii-aa",
+      "ref": "3",
+      "label": "292",
+      "source_grc_sha256": "eb2771e6be2ab43b47c56dcfc38eeb23b53d38dfa116f4d6e0bf75845f472ec8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient extramission theory attributed to the commentator; law of reflection not conflated with a claim that eyes emit light.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg5022.tlg007.1st1K-grc1%3A1/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg5022.tlg007.opp-grc1"
+      ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "1",
+      "label": "[30]",
+      "source_grc_sha256": "658c9dcc791f3b3cb69f04f3cd473465fa3ca91f66207fbbc1e39c21bd681422",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient etymologies and breathing marks preserved as transmitted, not modern linguistic derivations; Lentz reconstruction is provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "2",
+      "label": "3,2 905",
+      "source_grc_sha256": "fb0530e985db291c14b4364cfb2ccd295dae0d4e63da0dd36d2f11e0b8421160",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain source citations and Greek lexical forms; historical anatomical speculation attributed to author.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "qnq-bv",
+      "ref": "3",
+      "label": "3,2 906 (2)",
+      "source_grc_sha256": "39bdaaa8fc1480dab324bbb3d101b3c2d78c3b92fa5451aaae5f5cc5b733718b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare terms γάρρος and ἀμφίθετος provisionally interpreted; source witnesses retained.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0087.tlg030.1st1K-grc1",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "1",
+      "label": "2a,83,T 1",
+      "source_grc_sha256": "1f380a04d7bee5fc3bfdbaca469042ac1faf3b4934bab761c62b0d823a4d3f00",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Testimonium from Polybius about anonymous historiography, not an independently surviving anonymous narrative.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "2",
+      "label": "2a,83,F 1",
+      "source_grc_sha256": "989e2b6fe0f0fa93342777fb7d1db3c09f178b58f3e66ffcde7224067ed87950",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial explanatory parenthesis distinguished from text.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "3",
+      "label": "2a,83,F 2",
+      "source_grc_sha256": "fe52a1ba7f394a25d736516d610bb69d758680d1bb15ca2db6f3792e789e82cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve explicit lacuna and Polybius' polemic.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "4",
+      "label": "2a,83,F 3",
+      "source_grc_sha256": "d9152556bb841bf86e307ce65816ba0c8db64359de618f8d046a8e7d03567099",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Miracle claim attributed to local traditions, not factual endorsement.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-aa",
+      "ref": "5",
+      "label": "2a,83,F 4",
+      "source_grc_sha256": "4920099ca9ac1f81d5ae270f4f0d49dd5d6c5296a7e0f7d72d1edc6548b49c54",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve distinction between pretext, commencement and cause; ellipsis retained.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/5%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/16%2A.html"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "1",
+      "label": "2b,155,F 1",
+      "source_grc_sha256": "1e69a0a24a7c2bd1d237ecd97d11b4fdf41471b87960d93044353045b8a9754e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Heidelberg Epitome FGrHist 155; source's compressed chronology and satrapy assignments retained as ancient testimony.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "2",
+      "label": "2b,155,F 2",
+      "source_grc_sha256": "a1d9eff815338e4a31fe70f4fa69aa8163e70a1a168753a64849ce5677078373",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Deletions and erroneous foundation attribution explicitly distinguished from historical verification.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "3",
+      "label": "2b,155,F 3",
+      "source_grc_sha256": "1ba5c88bc93933d0a78b042f84ff81aa333bf427ef95378c518eef49a9410e10",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source's description of Eumenes and victories preserved, not silently harmonized with other historians.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "mmg-af",
+      "ref": "4",
+      "label": "2b,155,F 4",
+      "source_grc_sha256": "bfc1da113fed1deb8dd2ae82aaabfdd2e1397dd40a9a583aabe304c6f7de56e2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historically suspect Cleopatra marriage and parentage claims retained with attribution to the epitome; historical collation pending.",
+      "source_references": [
+        "https://www.attalus.org/translate/fgh.html#155",
+        "https://dergipark.org.tr/en/pub/cedrus/article/636988"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "1",
+      "label": "420",
+      "source_grc_sha256": "9565f5258e80ecd4e6d24c77ca045d123eccc54e33ca449f305b2da548cfdf9b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinakes confirms Iohannes Galenus rather than physician Galen; catalogue attribution discrepancy recorded, original title attribution remains qualified.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "2",
+      "label": "421",
+      "source_grc_sha256": "c761682f38f567364cd8c0b3fde17ec579d11a86adf243c76643357d94424343",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theological allegory attributed to author; biblical paraphrase follows transmitted wording.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "3",
+      "label": "422",
+      "source_grc_sha256": "359c6edca4d3fb811285c44788eda850456974e46aedc16f84d603014f12226f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Corrupt repeated phrase εἴτε τινὸς and bracketed duplication not silently reconstructed; theological terms provisional.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "4",
+      "label": "423",
+      "source_grc_sha256": "d675ef05ec1226bf684528bdbd371fb91c41d0bae60faf8a74f88a42d7fd47a7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve moral allegory and its historical interpretive framework.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "piw-aa",
+      "ref": "5",
+      "label": "424",
+      "source_grc_sha256": "92db64cf3335b4e7b3c3e6840ad84ab64c4df24d6d7d5fd4cd1a213c72aee182",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Three types of allegory preserved.",
+      "source_references": [
+        "https://pinakes.irht.cnrs.fr/notices/oeuvre/468/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47163/",
+        "https://eulogikon.org/works/galen-pergamon-allegories-iliad-4-piw-aa"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "1",
+      "label": "636 (t)",
+      "source_grc_sha256": "546935ea5f2420e1740fbff0612af67eb6b8764b1930f6d4cb7554768fd5e805",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Traditional Philostratus heading retained; pseudo-Lucianic transmission and disputed attribution recorded.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "2",
+      "label": "637",
+      "source_grc_sha256": "f2ab05f01557fb3235ccc0d0c7e9a754bc77bfddceca458a958786989d54ed92",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit lacuna after ψαύουσι δέ πη also present in Kayser digital edition; no invented completion.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "3",
+      "label": "638",
+      "source_grc_sha256": "80b9da438f660f62b7cd11acd9757b34e7908afa93738057602a59dfa69d563d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening lacuna retained; ἑβδόμην καὶ πέμπτην rendered as combined ordinal provisionally; sea-level argument historical.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "4",
+      "label": "640",
+      "source_grc_sha256": "e6cb999ed73614e0bad6824b2f96098b280647cb890d9db231b95284adffd103",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Musical vocabulary and uncertain syntax of the passage concerning performance remain open to review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "5",
+      "label": "641",
+      "source_grc_sha256": "b50773eb5ad652820c39a5f2c580ffa2199ffcf766f5b58e58de4deeeff84bce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Narrative anecdote attributed to dialogue, not independently established historical event.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "6",
+      "label": "642",
+      "source_grc_sha256": "7acff20103611335c3d7757e968d273b67ae778920d3868573b95a1af1f7f337",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lacuna and narrative wording preserved; not a modern historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "rfi-ag",
+      "ref": "7",
+      "label": "643",
+      "source_grc_sha256": "8d72a1f835bf637eef77cd0b9ba2ce50e4ddd64c556546b4867da886acc49763",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing restraint in celebrating death retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0638.tlg005.perseus-grc2/",
+        "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/greek-and-roman-in-dialogue-the-pseudolucianic-nero/8D2A90D22383B9230BBB5EABD129FFBA",
+        "https://classicalstudies.org/annual-meeting/155/abstract/musonius%E2%80%99-nero-pseudo-lucianic-dialogue-philosopher-and-tyrant"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "53a2714f6f12a0f6c766097e94a4b36acdbec2aa7423ed04004ed8c2bb51c510",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient author's gendered and ethnic allegory reproduced as historical polemic, not editorial endorsement.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "4ff273f5c3eb96179038b618d5333f0a31ffbf52501c6e94f534ef8a69d170a3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Roman political encomium preserved as author's view.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "59eaa7398d08150de1ad11eeb18ca43e12b7acbe72e181329ade1f420612ae55",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetorical and educational aims preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "ndy-ah",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "f92c27528f914d473021bce487620f4197e225473b33c820a8eac07993a423d7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "This is complete catalogue preface, not all the separately transmitted studies of individual orators.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc2/",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0081.tlg002.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "1",
+      "label": "3c,647,F 1",
+      "source_grc_sha256": "4396a93202394aadcaeecb98ba467b54dcf54e2cc8f8f820ba4cd6553dc4f2cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Manuscript compilation FGrHist 647; competing ancient theories, not modern hydrology. Explicit crux μηνός retained; full manuscript collation not performed.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "2",
+      "label": "3c,647,F 1 (50)",
+      "source_grc_sha256": "c06e3e9e5fe84fc0ff765db79a4e71277ba0ba224fcd77c3b91e11f160ba77b6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of F1, not a separate fragment; sentence preserved across refs.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "3",
+      "label": "3c,647,F 2",
+      "source_grc_sha256": "168f18a6c44b5ed75d4037eaa7f8580ce8ef64bc1cb5e5463b8e4cd0e90ac297",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aetius parallel testimonia translated independently as distinct source records.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "mmg-bj",
+      "ref": "4",
+      "label": "3c,647,F 3",
+      "source_grc_sha256": "e0e7dee3184a1403c63d351d80ee502dbade955fbdd15f5c78e77cfec7e3e262",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Missing verses and explicit cruxes retained. Variant attributions not harmonized.",
+      "source_references": [
+        "https://www.dfhg-project.org/Mueller-Jacoby-Concordance/index.php?what%5B%5D=BNJ_1_author%7CAnonymous+On+the+Nile"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "1",
+      "label": "3,2 847 (1t)",
+      "source_grc_sha256": "cc7fa7a0c8499b9a6c741c83c02a880ad85cb6fb15633e6f20216af510e57180",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lentz fragments 847–849, not the separate pseudo-Herodian rhetorical treatise. Ancient accents and etymologies retained.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "2",
+      "label": "3,2 848",
+      "source_grc_sha256": "6d106f6636dcd2e366aac5ebd672665096d17042323a074f751d383994516ed8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "First word completes preceding page; source spelling and exceptions preserved; technical interpretation of ἀμετάβολον provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
+    },
+    {
+      "work_id": "qnq-bq",
+      "ref": "3",
+      "label": "3,2 849",
+      "source_grc_sha256": "d9b0642107057a83fb1d1d1c1983a1b97ab7d548b76120f5dafef7191db38b10",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient derivational rules preserved; no modern correction to examples.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0087.tlg025/",
+        "https://www.sns.it/en/herodianea-herodian-grammarian-works-manuscripts-heritage",
+        "https://eulogikon.org/works/herodian-alexandria-figures-qnq-bq"
+      ]
+    }
+  ],
+  "complete_draft_works": 12,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}

@@ -1,0 +1,509 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-26",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1096,
+  "latest_subpackage": 1101,
+  "scope": "Pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 12236,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1097,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2340,
+      "qualifying_words": 2293,
+      "git_blob": "c5b7a0981204038c4dad2041340ebf635171b995",
+      "qualifying_by_ref": [
+        418,
+        376,
+        336,
+        358,
+        386,
+        419
+      ],
+      "commit": "bef23f6b6636d4f277f9455b87584910fdfd94ac"
+    },
+    {
+      "pass": 1098,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2260,
+      "qualifying_words": 2251,
+      "git_blob": "032d51426387349987262b1cfb30ce688ba51402",
+      "qualifying_by_ref": [
+        341,
+        354,
+        399,
+        369,
+        364,
+        424
+      ],
+      "commit": "d9185b061ec8dd7c3e8712eb7b4d5f9137e96d8e"
+    },
+    {
+      "pass": 1099,
+      "work_id": "qwm-bd",
+      "sections": 6,
+      "words": 2263,
+      "qualifying_words": 2251,
+      "git_blob": "55517758315b5f02b26e79d70067ee91216df11a",
+      "qualifying_by_ref": [
+        347,
+        463,
+        320,
+        406,
+        397,
+        318
+      ],
+      "commit": "1d83dcb45fb9f188455222b3d355ad5771ed1813"
+    },
+    {
+      "pass": 1100,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2680,
+      "qualifying_words": 2626,
+      "git_blob": "d3e13f1f9aa77bee0234b5be407873665fb3f3ce",
+      "qualifying_by_ref": [
+        186,
+        315,
+        387,
+        248,
+        316,
+        374,
+        505,
+        295
+      ],
+      "commit": "d342bbb9c1ec4688413a411a2d2ff369f5562e35"
+    },
+    {
+      "pass": 1101,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2815,
+      "qualifying_words": 2815,
+      "git_blob": "28790c3847c77aa5a904bff111a2d44996cb52bb",
+      "qualifying_by_ref": [
+        277,
+        442,
+        420,
+        198,
+        330,
+        447,
+        339,
+        362
+      ],
+      "commit": "40bc97206c912742c79917b15ee2dd1cdae3d689"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bd",
+      "title": "Ἱεροὶ λόγοι τέταρτος",
+      "source_sections": 26,
+      "source_file": "editions/eulogikon-qwm-bd.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING_SOURCE_GAP_REF_8"
+    },
+    {
+      "work_id": "qwm-at",
+      "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
+      "source_sections": 33,
+      "source_file": "editions/eulogikon-qwm-at.json",
+      "status": "PARTIAL_DRAFT_16_OF_33"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, prior P1096 refs verified; source raw hash recomputation and independent edition collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bd",
+      "ref": "9",
+      "label": "329",
+      "source_grc_sha256": "e7ccd08d70f6a384a1c4e310b5c0ce5fb3d871804e9382359422f9d0a2ebdf30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "10",
+      "label": "330",
+      "source_grc_sha256": "4aa48793590ffd97cfe784a1b07a9ead6aaffc9b8d7b7867fae48f99819e5a19",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "11",
+      "label": "331",
+      "source_grc_sha256": "0aaca109a3193d517a10991ae92e2202ad7263a17a15a6633ae5f7d91d0ba67b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "12",
+      "label": "332",
+      "source_grc_sha256": "558c276c141d97a6a06deb79dc66d9c0d4da7fde73b1b4aa444692fa9201c4d6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "13",
+      "label": "333",
+      "source_grc_sha256": "a6fefb9bef691a0d06f0605f90c3e4b60c87082ce1ae6e00b6a206d568400c73",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "14",
+      "label": "334",
+      "source_grc_sha256": "cd78a72e597fb8db40c6c06f14cd44b7e9707ecddfb8dcda8fd0a56ab30fccef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned source; independent printed collation pending. Check cult epithets (Λύσιος, Παιάν), poetic fragments, epigram and religious/administrative terminology. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "15",
+      "label": "335",
+      "source_grc_sha256": "830a8b970f066544c947db35607caba78612cab220a8b4ad96b52eb91d431b58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "16",
+      "label": "336",
+      "source_grc_sha256": "9c4b50f1560d0a50ae55145335dac936c955183b40d5eba6145163c8dbc0f20c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "17",
+      "label": "337",
+      "source_grc_sha256": "0944c6f97a36780a9ee581a3ae4b5f6ef73fcd5d6427e678c0600eccb114e148",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "18",
+      "label": "338",
+      "source_grc_sha256": "40cf278b2fb2b105fca0a1294c37cf4bcd5a354992ba5e18299d511f1903c101",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "19",
+      "label": "339",
+      "source_grc_sha256": "d004c4aa9d8734dda17b9db963d39def1f79e55497c06e4af7e06ba38cf899fb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "20",
+      "label": "340",
+      "source_grc_sha256": "be78a4fc001791b865bc916fa9039473e324b79242bb33a5eff4a4180f984c56",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical and dream narrative. Independent edition collation pending; review ancient astrology, legal and administrative vocabulary (ἀτέλεια, ἔκκλητος, σύνδικοι), and Delphic verse. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "21",
+      "label": "341",
+      "source_grc_sha256": "46d256018bd18491e4c2c760ac799078445ad5ac42427bd534615e254abb42f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "22",
+      "label": "342",
+      "source_grc_sha256": "2476b4e53c9f5d38b4ac9d9ff96b4a917cf5c011e8c195146a389f5ee38ac4b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "23",
+      "label": "343",
+      "source_grc_sha256": "502a5ec7c3c1ceefe492d92befdd0841928cb3a4c8d2912db33f9cdfc5b4826a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "24",
+      "label": "344",
+      "source_grc_sha256": "02f86b253e87dce0e5c152c4f51222f5212f6435d82449ce6ccacf8d9d54598d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "25",
+      "label": "345",
+      "source_grc_sha256": "fda0323e32598e1e3e711a6db38e9c37ebf91e5e3946517230b630515a17ad36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bd",
+      "ref": "26",
+      "label": "346",
+      "source_grc_sha256": "5935ac889674be0547497716bad02a811ba5cd5418bf06ef07836dd738d3ca61",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pinned autobiographical narrative. Independent edition collation pending; review Roman provincial administrative and legal terminology (πρεσβευτής, πρυτανεία, ἐκλογεύς, ἀτέλεια), rhetorical time measures, quoted verse, and ambiguous sword idiom in ref 25. Prior explicit source gap ref 8 retained and not resolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bd-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "8c3f0fbbf2c65e20f33d258ebc1a52a5b12bbca97117b56059afe97e90f7f5da",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "7ba5226a5d0389937607c27fcc5245e5d53e76412b0b644ad31f76e13a248232",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "00221bcc4c82498dd6071c0ccfea87a99e35d36ef162e2d9237e711e9ef83ab8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "ecc27d9d77a0c34fb0b4cce38ac358515dc89d412f0fe957e1e98fade6feee23",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "4be305dfe38159d6df028c652ee8ee1dde796aba8747ab04ad12d01540da050a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "6",
+      "label": "6",
+      "source_grc_sha256": "f0c6f287821346f9de19b0dc439c82824e06343c4c0a90d4e8de2b05a8fdbd34",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "7",
+      "label": "7",
+      "source_grc_sha256": "69984e002f271105d3bc503677e098011544408584c88c72229573eeae80db1a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "8",
+      "label": "8",
+      "source_grc_sha256": "c584b53878aa0712706d9b910fbfad08bc6c11af3496c12b4c8e6a9e6cb4ffa3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation responding to Demosthenes; do not read speaker's assertions as independently established historical facts. Pinned source. Review Attic institutional terms ἀτέλεια, λειτουργία, εἰσφορά, γραφὴ παρανόμων; quotation spans refs 5–6 and is closed in ref 5 translation for readability; ref 6 bracketed source phrase preserved and excluded from qualifying count. Independent collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "9",
+      "label": "9",
+      "source_grc_sha256": "2adca86c5247f59b950b68fa35b54004a2d60e7c053c46f83bf34ee8186ed83b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "10",
+      "label": "10",
+      "source_grc_sha256": "2a88a0ad113fd6f5e02ab842e58a08489973f6cdc2f5db4fbacfa47fff46ab2c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "11",
+      "label": "11",
+      "source_grc_sha256": "0a98bd69b9ee3aeb1437c9eef167b204bb9e8afb6cfe90b610fb63bfc3d984a5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "12",
+      "label": "12",
+      "source_grc_sha256": "4ecb9dfac523f310d9e90e6daaa56ec64ba3c160bd1485613f5bf690b55cbce0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "13",
+      "label": "13",
+      "source_grc_sha256": "791a112bbc8a355b484e30595f1600d16b2ddb03739b1045348d319c6610274c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "14",
+      "label": "14",
+      "source_grc_sha256": "f8aa4350883ff65dd0a2ac470d08bdc72c0d54053e51f12177707d784ab56c41",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "15",
+      "label": "15",
+      "source_grc_sha256": "76d6d4571c733ac0ca03c5dc47c1e7ed9679cf873c36d814b926ce1713ce7efa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "16",
+      "label": "16",
+      "source_grc_sha256": "2a9c0afb0ebecd87eb1cab8bfdd135caafc524c750884f1f4833e4d7b1fd20f5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not a factual account of the original trial. Pinned source. Review rhetorical negations, ἀτέλεια/λειτουργία, legal terminology, mythic and historical exempla, and syntactically difficult readings; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No carryover from UGT-25; prior explicit source gap ref 8 remains open.",
+  "verification": {
+    "source_sections": 34,
+    "qualifying_recount": 12236,
+    "threshold_met": true,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}

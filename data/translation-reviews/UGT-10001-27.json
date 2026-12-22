@@ -1,0 +1,464 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-27",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1101,
+  "latest_subpackage": 1105,
+  "scope": "Pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 11612,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1102,
+      "work_id": "qwm-at",
+      "sections": 9,
+      "words": 3162,
+      "qualifying_words": 3162,
+      "git_blob": "ae8c31762fcc3f83dd1781e4bf2d97311ede3ee8",
+      "qualifying_by_ref": [
+        357,
+        326,
+        409,
+        302,
+        476,
+        279,
+        278,
+        283,
+        452
+      ],
+      "commit": "c694f3f53b7c7335b9ee4374dbebda42b7cccbb5"
+    },
+    {
+      "pass": 1103,
+      "work_id": "qwm-at",
+      "sections": 8,
+      "words": 2726,
+      "qualifying_words": 2666,
+      "git_blob": "571feaf7d14c2b7da737f579acfde326c405419b",
+      "qualifying_by_ref": [
+        279,
+        314,
+        415,
+        285,
+        362,
+        324,
+        430,
+        257
+      ],
+      "commit": "a35409855ef3322146885b5694e4437c4cb54f40"
+    },
+    {
+      "pass": 1104,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2860,
+      "qualifying_words": 2825,
+      "git_blob": "51c71341643e0e3c6f30deae8484d321f4bbd2a7",
+      "qualifying_by_ref": [
+        314,
+        445,
+        506,
+        351,
+        418,
+        434,
+        357
+      ],
+      "commit": "c0ea7aec17e8d0340ce0482d773c4bce76643adf"
+    },
+    {
+      "pass": 1105,
+      "work_id": "qwm-ca",
+      "sections": 7,
+      "words": 2963,
+      "qualifying_words": 2959,
+      "git_blob": "9d22a64acd9918c13dc93ebb4da77615e8c38b11",
+      "qualifying_by_ref": [
+        436,
+        405,
+        443,
+        306,
+        504,
+        352,
+        513
+      ],
+      "commit": "f57cd4fe34484bb4c0e31c8e12c8e76ef40b124d"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-at",
+      "title": "Πρὸς Δημοσθένη περὶ ἀτελείας",
+      "source_sections": 33,
+      "source_file": "editions/eulogikon-qwm-at.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-ca",
+      "title": "Αἰγύπτιος",
+      "source_sections": 34,
+      "source_file": "editions/eulogikon-qwm-ca.json",
+      "status": "PARTIAL_DRAFT_14_OF_34_SOURCE_GAP_REFS_4_14"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, prior refs checked by metadata; raw source hash recomputation and independent edition collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-at",
+      "ref": "17",
+      "label": "17",
+      "source_grc_sha256": "4bb637a9d8921b93267cb1953862dd6939f7ba4f7d7273187476fca28ed299c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "18",
+      "label": "18",
+      "source_grc_sha256": "3f41c4db1689c18d3db5bac8a4cfc27e26084bdfe84606369cf130769dafb023",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "19",
+      "label": "19",
+      "source_grc_sha256": "711528f9ea9089b36ca2382a28e12124a62595b2c64ec6c5aacba1a14ca37be9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "20",
+      "label": "20",
+      "source_grc_sha256": "58f72687a6e70f9e44cefd491d18d36a4eab14d00196b5d94935a26571192b1f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "21",
+      "label": "21",
+      "source_grc_sha256": "922b1690b682fd409cd71ff501fc1bb6615ee1ffb6c05b197d461f7169c8f11a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "22",
+      "label": "22",
+      "source_grc_sha256": "cc2b2a2102955c368c0f8594575053ecf827589f633a724e1111811e3d1fe8b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "23",
+      "label": "23",
+      "source_grc_sha256": "35de5eda96043f62db8e070fd319eb2392e4465937f9bfe7e40656b97ac6d30e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "24",
+      "label": "24",
+      "source_grc_sha256": "597a7ad99bf6c4f549409cabe9a7479fbc1ea484eaf5cb3989ba5c2f16a7045f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "25",
+      "label": "25",
+      "source_grc_sha256": "45d95fbca65a6d09e1bb8e0cabc54272f87e0900d5ff3189717dd28f0b3af586",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation; source-bound translation of speaker's claims. Independent edition collation pending. Review legal and civic terminology (ἀτέλεια, λειτουργία), allusions to Demosthenes and poetry, and rhetorical double negatives.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "26",
+      "label": "26",
+      "source_grc_sha256": "6fbf114757d0d0e82a75906fb87f7fd4792ce66540c7ae97b513486630ccbae5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "27",
+      "label": "27",
+      "source_grc_sha256": "1c0eb19c0c92b5a61f1b20669f128410c318d70a7d53ff2e54bddbdf452c463a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "28",
+      "label": "28",
+      "source_grc_sha256": "22ac200ea5877e09a462310556483a11f1a0087a91ef25d3ee83f76ecf7acc74",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "29",
+      "label": "29",
+      "source_grc_sha256": "6c7fdc08cea005b9bc0eef0c0835b93c318566542f7a746c853619da973b32cb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "30",
+      "label": "30",
+      "source_grc_sha256": "54c7df8a39ac8a00e120ed8c03b7edefa806e030f9f7ddf88dfd97d8705f1dd4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "31",
+      "label": "31",
+      "source_grc_sha256": "1a26f0b682ca8cf427bb68f2a509443cc6f7fc4ba868c25b9ae1b4de7c05ce58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "32",
+      "label": "32",
+      "source_grc_sha256": "16fd8d5db9ba51082c9c4b9e151380c9ed8060565729cb26dc62ab33b48271a2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-at",
+      "ref": "33",
+      "label": "33",
+      "source_grc_sha256": "f7868c720b6af0225d2e3d0518425bc72bfb305daccbc917d9029dde138ed7f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical rhetorical declamation, not an independently established factual account. Pinned source. Review Attic legal terminology, metaphors, and Diotima attribution as transmitted (ἐκ Μιλήτου); quotation at refs 27–28 closed at ref 27; ambiguous readings require independent printed collation. No conjectural emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-at-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "1",
+      "label": "331",
+      "source_grc_sha256": "053ae1d0388a30720b065b749dc46672133d2f8240b472275c21d46f152c017b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "2",
+      "label": "332",
+      "source_grc_sha256": "312127611dd70c71aec255ae09b7ffdadb87bead0b80ec280817deeffbdd5ffa",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "3",
+      "label": "333",
+      "source_grc_sha256": "6ae15edb8d0fa66836f56a7414ebbc67b416edec134659e1241a9fc8f4d0eb30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "4",
+      "label": "334",
+      "source_grc_sha256": "d6891116f448e1fa7f88b8c8eb482c2a2138043687193730696fb3c4d8cf42e6",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Two explicit ** lacuna markers in the digital source, both preserved as brackets in EL. Eulogikon public mirror matches; Hellas digital text omits the markers but supplies no words; not independent print collation. Keil 1898 candidate edition identified; recovery unresolved.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json",
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/aristides-orator-egyptian-qwm-ca.grc.md",
+        "https://hellas.bab2min.pe.kr/text/Aristi/Oration/48/0/004?hl=e%29ce%2Frreon"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "5",
+      "label": "335",
+      "source_grc_sha256": "656e6210ffb5703327b45c47982b13f8af8cd7f78eb66ab5a602477095bf23e4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "6",
+      "label": "336",
+      "source_grc_sha256": "924bab5d793f9fd2b1b94522edafe0f5b87d690131c78717f7d2b21e928e1dec",
+      "status": "OPEN_NUMERAL_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Transmitted numeral τέτταρας ἢ πεντεκαίδεκα rendered literally (four or fifteen); possible corruption, review against independent printed edition.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "7",
+      "label": "337",
+      "source_grc_sha256": "a58d00dbaccf0cc4dc08f0f364857506b11b39c4d257ff6a0251769284ce6564",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical argument; claims about Nile hydrology are the author's, not modern science. Pinned source. Review geographic, meteorological and rhetorical terminology; independent edition collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "8",
+      "label": "338",
+      "source_grc_sha256": "5cbad29c8622de793ab4d3f5aa0020296cbbe59e43a0122f9a432aefebdb5dc9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "9",
+      "label": "339",
+      "source_grc_sha256": "e001d62892ab3c4335a070350474cf2f7cc4dda837e6bff80a3533e5759c2812",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "10",
+      "label": "340",
+      "source_grc_sha256": "7f1958a25fa493616a224c1b19e8f1d821a9feeb3cef4f63c974af01bdbaa173",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "11",
+      "label": "341",
+      "source_grc_sha256": "5c3b20063f56a8faa9f3297791b1d3ea814d79e524b8e22d26045dca31ab8571",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "12",
+      "label": "342",
+      "source_grc_sha256": "cea751ee64c16a3ec7bbce85ab2a1e0213926ee6989af27ec272553930db0d33",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "13",
+      "label": "343",
+      "source_grc_sha256": "88a550970ddb592b9a3aa4ae018c04b5a67376b8cc6a778ebed65222d900a354",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Review geographic terms, syntax, Herodotean allusions and historical hydrology; independent printed collation pending.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-ca",
+      "ref": "14",
+      "label": "344",
+      "source_grc_sha256": "5cfb2d1474f048d316f6b95916625312fe45f593ce906ddb13db90071af8f8b3",
+      "status": "OPEN_SOURCE_GAP_COLLATION_REQUIRED",
+      "note": "Historical natural-philosophical and geographical argument, not modern science. Pinned source. Explicit ** gap preserved in translation; independent printed collation required.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-ca-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No carryover from UGT-26.",
+  "verification": {
+    "source_sections": 31,
+    "qualifying_recount": 11612,
+    "threshold_met": true,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}

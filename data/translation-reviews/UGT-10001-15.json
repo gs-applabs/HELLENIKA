@@ -1,0 +1,449 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-15",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1046,
+  "latest_subpackage": 1052,
+  "scope": "Teles On Exile and pseudo-Ecphantus On Kingship",
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10047,
+  "new_el_sections": 26,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1047,
+      "work_id": "kkk-ah",
+      "sections": 2,
+      "words": 1593,
+      "qualifying_words": 1590,
+      "git_blob": "5f9ce3657176cba8994099818b11d4b85d40c3af"
+    },
+    {
+      "pass": 1048,
+      "work_id": "gqs-aa",
+      "sections": 6,
+      "words": 1839,
+      "qualifying_words": 1834,
+      "git_blob": "1213a305037824acf625d2ac4becb20f92c90767"
+    },
+    {
+      "pass": 1049,
+      "work_id": "kkk-ae",
+      "sections": 2,
+      "words": 1927,
+      "qualifying_words": 1900,
+      "git_blob": "a2efff7805d3f6e6fd9cf9051b1403ab53ecaa61"
+    },
+    {
+      "pass": 1050,
+      "work_id": "pzk-aa",
+      "sections": 6,
+      "words": 1332,
+      "qualifying_words": 1298,
+      "git_blob": "f0c285386fc48a1b0d6bf42bc9d587fe0036ea30"
+    },
+    {
+      "pass": 1051,
+      "work_id": "qko-ab",
+      "sections": 6,
+      "words": 1707,
+      "qualifying_words": 1706,
+      "git_blob": "8335b2dd5397c91e7413437b5a24e03d4cbfd148"
+    },
+    {
+      "pass": 1052,
+      "work_id": "ueq-ac",
+      "sections": 4,
+      "words": 1719,
+      "qualifying_words": 1719,
+      "git_blob": "cd56db10e716f1880e9d0aa26f4d77c2ec1df991"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "kkk-ah",
+      "title": "Περὶ φυγῆς",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "gqs-aa",
+      "title": "Περὶ βασιλείας",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-gqs-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "kkk-ae",
+      "title": "Περὶ αὐταρκείας",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-kkk-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "pzk-aa",
+      "title": "Βίος Σεκούνδου",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-pzk-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qko-ab",
+      "title": "Περὶ ῥητορικῶν ἀφορμῶν",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ueq-ac",
+      "title": "Προγυμνάσματα (κεφάλαια περὶ συγκρίσεως, περὶ ἠθοποιίας, περὶ ἐκφράσεως, περὶ θέσεως, περὶ νόμου)",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "kkk-ah",
+      "ref": "1",
+      "label": "23",
+      "source_grc_sha256": "4ffe847ed4b253b25534dbe9e881d2938b9b0776ac51fae6c6447f41e6b59227",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Attalus Greek text, Hense pp. 21–23, aligned at opening and end. Historical philosophical argument; allusions retained.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah30426"
+      ]
+    },
+    {
+      "work_id": "kkk-ah",
+      "ref": "2",
+      "label": "32",
+      "source_grc_sha256": "edbdd3f9ae93794e321f0d50eda512d33983ff9f1e745a5b2e10789a981657b9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense pp. 24–32 are present inside this record despite terminal label 32. Both explicit lacunae near the end agree with Attalus lines 92 and 97; no conjectural text added. Dialogue punctuation supplied editorially; some difficult syntax and the marked crux remain for independent review.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah30426"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "1",
+      "label": "79 (1t)",
+      "source_grc_sha256": "d88c33f409321b9bb2195747cfeeb615fcf33fe49dbc1780cc780c95cde36b4a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 6.22 and IV 7.64; pseudo-Pythagorean attribution and dating debated, as documented in Ktema 45. Doric source preserved; lacuna in cosmic hierarchy not supplied.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "2",
+      "label": "80",
+      "source_grc_sha256": "76638f56af7703a481df0e169792eaa48318c72ec1c9b4f19b5955a918a28f9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult Doric syntax translated provisionally; no manuscript-level restoration claimed.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "3",
+      "label": "81",
+      "source_grc_sha256": "6f282f9374610e504fe2405dd2357da808312b88662254e8cab00f384a8460f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Political analogy reflects author’s ideal of monarchy; not an editorial endorsement. Distinguish κοινωνία from simple association.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "4",
+      "label": "82",
+      "source_grc_sha256": "4c000fde41fb55fb6401dcd995aef9e78c212249c4c5bba72cc6ce51e95d3860",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 7.65 begins within record. Terms self-sufficiency, imitation and benevolence maintained consistently.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "5",
+      "label": "83",
+      "source_grc_sha256": "a015fe634ddaddab7eb8d4724444544dfe87eabed3afae465910c52040118d51",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stobaeus IV 7.66 starts within record. Bracketed conjectural sentence translated as supplied; textual uncertainty pending review.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "gqs-aa",
+      "ref": "6",
+      "label": "84",
+      "source_grc_sha256": "97793180c37c8395e56e40790afc38bfeb33275f3ac0db19d513cdf558e1b5d6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing Thesleff p. 84 fragment. Full catalogue record translated, not a reconstruction of any lost original.",
+      "source_references": [
+        "https://eulogikon.org/works/ecphantus-pythagorean-kingship-gqs-aa",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2673",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2666",
+        "https://www.persee.fr/doc/ktema_0221-5896_2020_num_45_1_2669?pageId=T5_58"
+      ]
+    },
+    {
+      "work_id": "kkk-ae",
+      "ref": "1",
+      "label": "13",
+      "source_grc_sha256": "bbe17ee72ca208c372fffb7b02b22fe928d9ca0aeba670fbdbc872322f4f0c3c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense 1909, pp. 5–13, opening and internal page markers checked against Attalus; the explicit internal gap is retained. The source's snake analogy is paraphrased without practical handling directions; source remains unchanged. Historical claims about poverty are not editorial advice.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html"
+      ]
+    },
+    {
+      "work_id": "kkk-ae",
+      "ref": "2",
+      "label": "20",
+      "source_grc_sha256": "67f797b0d0cc1dc61f84cb4142a546ab3d685e2067328bf2371fcc4332062df4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hense pp. 14–20; includes philosophical discussion of death and traditional Socratic anecdotes, attributed to the author; several gaps preserved. Explicit editorial note distinguishes historical views from contemporary guidance. Some phrasing is contextual paraphrase; independent review pending.",
+      "source_references": [
+        "https://www.attalus.org/greek/teles.html"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "1",
+      "label": "68 (t)",
+      "source_grc_sha256": "c7bf5beb3b82da8699f35d8e0bb7cc00ca7ac9c79dc0fdbacf1236e8ea4e9a51",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Anonymous literary Life, not verified historical biography; misogynistic premise belongs to the ancient narrative. Greek source monetary notation ν = 50.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "2",
+      "label": "70",
+      "source_grc_sha256": "4ec03dc305290ec1cd724f47b6ade2876c7992a0779bef68586c81a7f588e6df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit source ellipsis preserved; sensitive episode rendered non-graphically and without added sexual detail.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "3",
+      "label": "72",
+      "source_grc_sha256": "559858059c5300a14cf38de172aa361bb5a6cb36af45601a51688e09cd304dfd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical narrative of imperial test; execution threat paraphrased without procedural detail.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "4",
+      "label": "74",
+      "source_grc_sha256": "c5371bdc76b18f3cf95448c7c612dd5f6d6a09ac0ea8d74463df6335dc2fae6b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Threat scene rendered in non-graphic condensed form; source unchanged. The introductory answer is present, not the subsequent full question-and-answer collection.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "5",
+      "label": "76",
+      "source_grc_sha256": "32c5b98da613cad0e3d00c2ddd8cf80d5c4c97c2784b7696fb3831e0c00ff3e7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source explicitly marks a substantial crux; provisional reading of the restored words and difficult syntax, not claimed as recovered. External reference establishes work identity only.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "pzk-aa",
+      "ref": "6",
+      "label": "78",
+      "source_grc_sha256": "c796dabe5fee6993d5336eeba03d4f1b6fd900bf71bb6230696af5675d69343c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Catalogue excerpt ends before full question-answer section. No completion of absent answers claimed.",
+      "source_references": [
+        "https://gedsh.bethmardutho.org/Secundus",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781444338386.wbeah30499"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "1",
+      "label": "1 (1t)",
+      "source_grc_sha256": "b94a1806371ec5d1f0bd755fd062d687606391078b6e4875dc219f3110ee25c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Epitome attributed to Alexander son of Numenius. αὐθένται denotes decision-makers in context.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "71d045f25c279148d7bd45b100082410711cd3f3f58e8556ef219b072b861603",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinctions of κλέος, δόξα and related forms retained; ambiguous pronoun interpretation provisional. Bracketed ἀπόγονοι rendered as transmitted.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "1b5613092aae40ca30aa73c3e77d52e67a5454b39141798bb28a930cc9c86055",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit asterisk marking loss retained as ellipsis. Digital parallel shares the gap; independent manuscript witness not established.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "4",
+      "label": "4",
+      "source_grc_sha256": "1fdaeefcb9fcb398d7386b6946783e405771203b2292a18e5bdddd0d24edf987",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetorical and philosophical categories are attributed to author; Homeric quotation translated from supplied text.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "5",
+      "label": "5",
+      "source_grc_sha256": "ee6993cb320904f2dc8d404b3a0a8f60647048f8e2e01fe7220e509043e0f321",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient rhetorical stereotypes are part of source, not editorial claims. Several transitions elliptical.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "qko-ab",
+      "ref": "6",
+      "label": "6",
+      "source_grc_sha256": "d918a6a8dfd2a156e3704cd165ff68db10ca1943790d2d2baa1f7ebb7a5a26f3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "End of pinned epitome record, not full original Rhetoric.",
+      "source_references": [
+        "https://github.com/eulogikon/ancient-greek-texts/blob/main/grc/alexander-numenius-rhetorical-topics-qko-ab.grc.md",
+        "https://ancientlibrary.net/alexander-son-of-numenius-on-rhetorical-starting-points-epitome/",
+        "https://academic.oup.com/edited-volume/61673/chapter-abstract/548066277",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-qko-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "1",
+      "label": "62.(1,11)",
+      "source_grc_sha256": "3eec0480a51addf28980fb9dc755233454e47ce45625799306c51314e30d56c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Felten, Nicolai progymnasmata, 1913, pp. 60–79, supplementary Ac witness. Repeated Ac labels are editorial sigla, not running authorial text. Homer and Demosthenes quotations rendered as supplied.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "2",
+      "label": "69.(10,6)",
+      "source_grc_sha256": "94ddfab1f0133696dddc734e2cb358e885aa4cd0fb06ca7844a26e215aa5dec3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Comparison, ethopoeia and ekphrasis material follows order of pinned record. Variant φαιδρότητας vs σφοδρότητας noted; adopted main displayed reading. No independent manuscript collation.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "3",
+      "label": "74.(14,5)",
+      "source_grc_sha256": "ebf52b0f3dc63f9a8594b05894770ad412557c0c175dce1347f00f3af9d22a36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Duplicate corrupt apparatus phrase εἶδος ἢ Ac) εἶδος ἢ treated as duplicated editorial matter, not additional Greek text. Other parenthesized variants not incorporated into running translation; main readings provisional.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    },
+    {
+      "work_id": "ueq-ac",
+      "ref": "4",
+      "label": "79.(15,5)",
+      "source_grc_sha256": "46b501390bcd56852cd3ad23181c83d80d7933c09420744dfa5b3d562d0e2cc0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Main readings adopted; variants preserved in original (μαρτυρῆσαν, λύομεν etc.). Bracketed redundant phrase not repeated. The catalogue extract is not all of Nicolaus' Progymnasmata.",
+      "source_references": [
+        "https://thegreeklibrary.pages.lisn.upsaclay.fr/library/?initial=N",
+        "https://github.com/gs-applabs/HELLENIKA/blob/2ad9e286a3c3db7ff2bb440fcee2f75d74a0b29d/data/library-audit/P1002/87e704675cbf/short-extra-ueq-ac-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 6,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}

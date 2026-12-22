@@ -1,0 +1,113 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-33",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "aspirational_minimum_words": 12001,
+  "baseline_pass": 1131,
+  "latest_subpackage": 1135,
+  "scope": "Pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10274,
+  "new_el_sections": 33,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
+  "subpackages": [
+    {
+      "pass": 1132,
+      "work_id": "qwm-ap",
+      "sections": 7,
+      "words": 2315,
+      "qualifying_words": 1918,
+      "git_blob": "5e323da52acd1e8d490e036956c5c57e80996466",
+      "qualifying_by_ref": [
+        236,
+        305,
+        328,
+        349,
+        243,
+        91,
+        366
+      ],
+      "commit": "44ce4da0885e5ecdb518c5466a7dbbeb79f39e22"
+    },
+    {
+      "pass": 1133,
+      "work_id": "qwm-ap",
+      "sections": 8,
+      "words": 2519,
+      "qualifying_words": 2488,
+      "git_blob": "b36c13c433646b39ddc53e65b7c3ef747c0716aa",
+      "qualifying_by_ref": [
+        355,
+        334,
+        290,
+        300,
+        316,
+        330,
+        284,
+        279
+      ],
+      "commit": "464cc6a3f266a5c0736bcdab7f43cb7c10e34844"
+    },
+    {
+      "pass": 1134,
+      "work_id": "qwm-ap",
+      "sections": 9,
+      "words": 3071,
+      "qualifying_words": 3012,
+      "git_blob": "954d391199c2e148cc98de9fa71074b9247143bb",
+      "qualifying_by_ref": [
+        341,
+        336,
+        321,
+        334,
+        469,
+        169,
+        255,
+        517,
+        270
+      ],
+      "commit": "9181d3c2ecf4c9b5daf9e900602dce186e8be60e"
+    },
+    {
+      "pass": 1135,
+      "work_id": "qwm-ap",
+      "sections": 9,
+      "words": 2866,
+      "qualifying_words": 2856,
+      "git_blob": "17dbf110d7d47dc2950218df7cecae6d37f64438",
+      "qualifying_by_ref": [
+        268,
+        244,
+        372,
+        294,
+        350,
+        317,
+        412,
+        273,
+        326
+      ],
+      "commit": "c4e226b8a92c2fedc80d473a2bc126307a53301b"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ap",
+      "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
+      "source_sections": 200,
+      "source_file": "editions/eulogikon-qwm-ap.json",
+      "status": "PARTIAL_DRAFT_33_OF_200"
+    }
+  ],
+  "complete_draft_works": [],
+  "technical_certification": "P1135_6_OF_6_WORKFLOWS_SUCCESS",
+  "independent_philological_certification": "PENDING",
+  "verification": {
+    "source_sections": 33,
+    "qualifying_recount": 10274,
+    "threshold_met": true,
+    "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
+  },
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
+}

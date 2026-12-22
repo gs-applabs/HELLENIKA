@@ -1,0 +1,594 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-18",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1063,
+  "latest_subpackage": 1067,
+  "scope": "Apsines attributed On Figured Problems and subsequent complete draft records",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10455,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1064,
+      "work_id": "rlm-aa",
+      "sections": 8,
+      "words": 2368,
+      "qualifying_words": 2346,
+      "git_blob": "f3187279bc2f220b37e7ce05a4fc7e959e92e898"
+    },
+    {
+      "pass": 1065,
+      "work_id": "lgi-ai",
+      "sections": 10,
+      "words": 3221,
+      "qualifying_words": 3158,
+      "git_blob": "5475e9802958ddcd8757565b58f6d342e3e76a8d"
+    },
+    {
+      "pass": 1066,
+      "work_id": "sno-ao",
+      "sections": 6,
+      "words": 1941,
+      "qualifying_words": 1935,
+      "git_blob": "20538a0e65b585109540b8479f6bd17e7becf986"
+    },
+    {
+      "pass": 1067,
+      "work_id": "hhg-ab",
+      "sections": 10,
+      "words": 3027,
+      "qualifying_words": 3016,
+      "git_blob": "04b404f7633ecd33716205275b3fe0cbda88a9ee"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "rlm-aa",
+      "title": "Περὶ τῶν ἐσχηματισμένων προβλημάτων",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "lgi-ai",
+      "title": "Ὑποθετικά ἢ Ἀπολογία ὑπὲρ Ἰουδαίων",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mkd-aa",
+      "title": "Εὐκράτης ἢ Περὶ τῶν Κοινῶν",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mkd-aa-source.json",
+      "status": "DEFERRED_PROVENANCE_AND_RIGHTS_UNVERIFIED"
+    },
+    {
+      "work_id": "sno-ao",
+      "title": "Ἐπιστολαὶ Ἀμφίβολοι",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "hhg-ab",
+      "title": "Στοιχεῖα Ῥυθμικὰ",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "rlm-aa",
+      "ref": "1",
+      "label": "407 (1t)",
+      "source_grc_sha256": "4ad4d36349d4caa0e6b3d2054d86d25e8e25d3fc27807378a60105f1d3b35921",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Spengel Rhetores Graeci I (1853) pp.407–414; manuscript catalogue identity checked. Opening bracketed passage reproduced as a quoted block; bracket status belongs to edition. Attribution traditional, not certified. Hypothetical rhetorical cases not historical assertions.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "2",
+      "label": "408",
+      "source_grc_sha256": "f1b7bc314f4747ce456a23428d1ebb3a36889a97f3ecfc2eb13c42089b0f992f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hypothetical declamations and death penalties presented as historical rhetorical teaching, not advice. Direct and indirect speech shifts retained.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "3",
+      "label": "409",
+      "source_grc_sha256": "edb63005c4d144e5526b806ee7c036fedee22c4a281f382f2dc6a78474d8d3f3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Defective syntax at δεῖ σε ἑαυτῷ; parallel digital witness has same reading. Gap marked, surviving words translated provisionally. Printed witness collation needed.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "4",
+      "label": "410",
+      "source_grc_sha256": "3e67c29fdcb8611066d89bdd1bb4ddbe6ffe2189fc3bb1cf4fc77e7a523f2e11",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Sicilian expedition, Mytilene, and Philip scenarios are rhetorical exercises, not verified historical events. Difficult syntax translated provisionally.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "5",
+      "label": "411",
+      "source_grc_sha256": "07de6bc0e1994a886b6c6ddc9f4c577ddd116179482c8a4d688cb88f25ddf3eb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient civic status terminology and rhetorical examples preserved; historical attribution not certified.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "6",
+      "label": "412",
+      "source_grc_sha256": "f633a3179f6fccb410b14d910d95397c277505635c5dddc825252cbb6df0e5d2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit source corruption at καὶ Δημοσθένει οὐκ ἔστι τὸν αὐτὶ τὴν πολιτείαν * σατε; gap marked without reconstruction. Opening sentence likewise uncertain.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "7",
+      "label": "413",
+      "source_grc_sha256": "39fe88df5d6b5263692a25c6e86fdd8450bd4fef35bffb1c04c2400cbc54c7df",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult final hypothetical example; ambiguity kept rather than inventing missing context.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "rlm-aa",
+      "ref": "8",
+      "label": "414",
+      "source_grc_sha256": "57185ec64f2af183cb7372dc0af7406d237c9a8046c77c13e46dde2a0d1f21a6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Explicit end formula preserved; independent collation pending.",
+      "source_references": [
+        "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_277.html",
+        "https://diglib.hab.de/?catalog=Koehler&db=mss&id=14-gud-graec&lang=en&list=ms",
+        "https://ancientlibrary.net/apsines-on-figured-problems/",
+        "https://eulogikon.org/works/valerius-apsines-gadara-formed-problems-rlm-aa",
+        "https://github.com/gs-applabs/HELLENIKA/blob/1f0b9a15f2d3845cd66b1a182d01da7c1eab0724/data/library-audit/P1002/87e704675cbf/short-extra-rlm-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "1",
+      "label": "191 (1t)",
+      "source_grc_sha256": "d6e9971630f4ad32a3f11b23633a35cd7f4fec3f114e69f4767fc25effcebd45",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cohn–Reiter, Philonis Alexandrini opera quae supersunt, editio minor VI, Berlin 1915, pp.191–200. Parallel Greek edition consulted; Eusebius VIII 5.11 and 6.1–2. Distinguish Eusebius's framing from Philo's apologetic argument.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "2",
+      "label": "192",
+      "source_grc_sha256": "359534ffd36eb3df6861d7520f842dac902560e3e47603600a3bcf4368b10020",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 6.3–6. Hypothetical alternatives, not verified historical claims; numbering retained where substantive text begins.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "3",
+      "label": "193",
+      "source_grc_sha256": "bf715e5f861d14f9bc24d3fd74de1bac090bdd0fa8fd2c327814a57cb2b1c611",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 6.7–10 and 7.1–2. Historical legal descriptions and punishments attributed to ancient author, not contemporary norms.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "4",
+      "label": "194",
+      "source_grc_sha256": "ffd4a8a92a7ab359707f66322ad4e60f4233eb30e9bb693a6f5143ffec5ccdce",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.3–7. Historical laws and gender hierarchy as described by author; translation not endorsement. Difficult vow terminology requires review.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "5",
+      "label": "195",
+      "source_grc_sha256": "97c4845c4b39d9394e6827a480bcc4eda48a78e71fad0d4ab961633a19fce281",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.7–12. Bouzygian precepts preserved by name; agricultural and ethical terminology requires review.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "6",
+      "label": "196",
+      "source_grc_sha256": "0822df7398badaab27cc289b0b44c1a8045badf41b15e21be08528a13d19cf7b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.13–17. Sabbatical day and seventh year distinguished; historical medical analogy only.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "7",
+      "label": "197",
+      "source_grc_sha256": "070183593517d68d2670224047db397ad237c3bdc1a5b468798bc03445fb3913",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 7.18–21 and 10.18–19. Eusebius's introduction to second extract identified; parallel overlap with Eusebius corpus possible, not independently ruled out.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "8",
+      "label": "198",
+      "source_grc_sha256": "5b1e1ecbb436bc2d326764c9936a283ff4f2383e3e50efa4e2e1a8faa8b26cdd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.1–9. Essenes, historical account by Philo; communal property terms provisional.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "9",
+      "label": "199",
+      "source_grc_sha256": "9a37882d126280f37c7e95b1ae342a00165ef8f966a4bbd43e551d4f6a1594e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.10–17. Ancient author's generalizations about women conveyed as historical rhetoric, not endorsement; preserve context.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "lgi-ai",
+      "ref": "10",
+      "label": "200",
+      "source_grc_sha256": "0725df1b304427b84bd97cb9040da99df6d812ec9c49eaee8bfafe8a555445c1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "VIII 11.18–19. Closing frame by Eusebius. Both surviving extracts in pinned edition covered, not a reconstruction of lost original work.",
+      "source_references": [
+        "https://barnascha.narod.ru/books/philo/apol_jug.htm",
+        "https://dapytains.biblindex.org/en/work-editions/hypothetica/griechischen-die-christlichen-schriftsteller-der-ersten-drei-jahrhunderte-43-1",
+        "https://greekdoc.com/DOCUMENTS/eusebius/evangelica-Eng/book-8.html",
+        "https://github.com/gs-applabs/HELLENIKA/blob/d13da5c3231dc99d2ef87c59207c8b8ab7f8b3c8/data/library-audit/P1002/87e704675cbf/short-extra-lgi-ai-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "1",
+      "label": "198 (t)",
+      "source_grc_sha256": "b7a688e1c3edb6bb9c652fb542a74ba366366b2feb95d6d49ac564f821eaf205",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Doubtful letters 198–201 in pinned witness; 198 corresponds to Wright 28. Bidez–Cumont reject Julianic attribution; Wright differs. Hesperia study discusses competing attribution and chronology. No claim of historical factuality; opening bracketed heading retained. Ancient penteteris uses inclusive counting.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "2",
+      "label": "198 (50)",
+      "source_grc_sha256": "28f7a425a339e25108a240b8f6dd9277c5d86a796f91684e6f589e3f042f289d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 198 continued. Civic contributions and procedural terminology translated provisionally. Independent Greek collation pending; consulted public-domain English parallel for identification only.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "3",
+      "label": "198 (100)",
+      "source_grc_sha256": "97c09a86a89f7515c95acef5855fdcc6ac5828c51abd400c8d8042c33f112a26",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 198 conclusion; following heading belongs to 199. Boundaries retained exactly as exported.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "4",
+      "label": "199 (t)",
+      "source_grc_sha256": "47b899fb1a2d873ce4915a0a8743ac839b11a3f584d46fd7da9507712b7fd257",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 199, Wright 70; following heading belongs to 200. Catalogue attribution uncertain.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "5",
+      "label": "200 (t)",
+      "source_grc_sha256": "00a2d76a9da0e6af5efe598686af98c45eb09d214558ab7b4ea9e2be8be80d74",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 200, Wright 68; following heading belongs to 201. Phrase 'our father' may refer to a teacher, retained literally.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "sno-ao",
+      "ref": "6",
+      "label": "201 (t)",
+      "source_grc_sha256": "d2bfbcb72ffd5e5ccd9dad457057c59aa32ed3938f2493faad7e02da93df2aa9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Letter 201, Wright 69. Democritus anecdote is explicitly introduced as a possible story; Homeric reference to Helen and Telemachus retained by allusion. Author's ethnic rhetoric distinguished from editorial voice. Independent Greek collation pending.",
+      "source_references": [
+        "https://tertullian.org/fathers/julian_apostate_letters_1_trans.htm",
+        "https://en.wikisource.org/wiki/The_Works_of_the_Emperor_Julian/Letters/Introduction",
+        "https://www.ascsa.edu.gr/uploads/media/hesperia/148112.pdf",
+        "https://scholarly.romanletters.org/letters/julian_emperor/68/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/69/",
+        "https://scholarly.romanletters.org/letters/julian_emperor/70/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/803f3c342c563276c7f0478cd86aad04bbdf0ab6/data/library-audit/P1002/87e704675cbf/short-extra-sno-ao-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "1",
+      "label": "17 (1t)",
+      "source_grc_sha256": "6c4f6cb9a249cc90aa5a2eb228e9ebc259721de92c6f86d7b976e06dcb557ad5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristoxenus, Elementa rhythmica II, source witness pp.17–26. Parallel digital Greek incipit identified. Distinguish rhythmos and rhythmizomenon; no claim of independent printed-witness collation.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "2",
+      "label": "18",
+      "source_grc_sha256": "27613d8d2626a422b4e95baf66350de8257c3edb05bcd0579af92478373eeb70",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Time and perceptual divisions; rhythm as a specific ordering.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "3",
+      "label": "19",
+      "source_grc_sha256": "3a321c3b8f093d4672197e03630a94ffd4a301347cdb74aefea0eb6c72e57e98",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronos protos is smallest indivisible time in musical performance, not a universal physical constant. Use χρονική διάρκεια for χρόνος, where relevant.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "4",
+      "label": "20",
+      "source_grc_sha256": "162c6de88a63412b715f44b5a87b6bb46dbc9058b91dd77e5bd2a0e3f2db164f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhythmic composition vs rhythm; distinction of first time and uncompounded time. Musical genera retained as technical terms.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "5",
+      "label": "21",
+      "source_grc_sha256": "b3e07a89ccf6cc21543240f8405f8a92cd69118312e0f6907566912fa1c1d869",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Arsis and basis, upper/lower time parts; foot is not necessarily a modern metrical accent. Textual supplement in parentheses rendered as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "6",
+      "label": "22",
+      "source_grc_sha256": "736c3dca9d5d7a11fa256ff07538f28c11a06dce3c1cfb94cf134f50cd888f3c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Algos is not necessarily mathematical irrationality in modern sense; perceptual ratio retained. Technical terminology needs specialist review.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "7",
+      "label": "23",
+      "source_grc_sha256": "e97157448e996506721e298b3a5705eda57af3c165ade355ba02560a61efb047",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rhetos and alogos in musical/rhythmic practice vs mathematical ratio; list of seven differences preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "8",
+      "label": "24",
+      "source_grc_sha256": "7c009465c13780ccdcda7924dad40295f7127098df0e3d96d933da6ea0a2c5b0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hemiólios translated as 3:2; inclusive original classification retained. Terminological review needed.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "9",
+      "label": "25",
+      "source_grc_sha256": "cc0c9d12e2a95009d0081a0ca1034106398a767da67962eb40909673bb626e48",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aristoxenus breaks off after ἐπειδήπερ. Preserve lacuna; Psellus extract 12 separately labeled, not continuation attributed to Aristoxenus.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "hhg-ab",
+      "ref": "10",
+      "label": "26",
+      "source_grc_sha256": "27af2dbb4992e44cf48210e874a9110dca20e6de11fa10438ccd7cbca566a765",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of Psellus 12 and distinct extracts 9, 11, 10, 8. Potential discrepancy with Aristoxenus's earlier classifications preserved. P756 (hhg-aa) includes distinct labels 1–5 and no exact matching hashes; broader excerpt-level overlap not independently ruled out.",
+      "source_references": [
+        "https://ancientlibrary.net/aristoxenus-elements-of-rhythm-book-ii/",
+        "https://eulogikon.org/works/aristoxenus-tarentum-rhythm-hhg-ab",
+        "https://www.academia.edu/11796499/ARISTOXENUS_ELEMENTS_OF_RHYTHM_TEXT_TRANSLATION_AND_COMMENTARY_WITH_A_TRANSLATION_AND_COMMENTARY_ON_POXY_2687",
+        "https://github.com/gs-applabs/HELLENIKA/blob/67ff2fc0db388e6093dd5c40dca4d6998b0a3d0e/data/library-audit/P1002/87e704675cbf/short-extra-hhg-ab-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 4,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}

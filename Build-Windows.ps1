@@ -22,6 +22,8 @@ try {
   Remove-Item "$stage/validated-offline-corpus.zip" -Force
   python "$root/tools/test_stage_english_candidate.py"
   CheckExit 'English staging tests failed'
+  python "$root/tools/generate_source_bibliography.py" --self-test --output "$root/data/source-bibliography/generated.json"
+  CheckExit 'Source bibliography generation failed'
   python "$root/tools/test_english_overlay.py"
   CheckExit 'English overlay tests failed'
   $env:HELLENIKA_PRODUCTION='1'

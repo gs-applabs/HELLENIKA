@@ -17,7 +17,7 @@ assert 'DisplayMemberPath="DisplayLabel"' in (root/'MainWindow.xaml').read_text(
 print('PASS A5 layout, click TOC with page numbers, no continued headings, actual backcover, centered running heads')
 # 2026-11-25 recovered editorial requirements.
 cover=(root/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
-lib=(root/'Services/LibraryRepository.cs').read_text(encoding='utf-8')
+lib=''.join((root/'Services'/name).read_text(encoding='utf-8') for name in ('LibraryRepository.cs','LibraryRepository.Artwork.cs'))
 export=files['ReadingExportService.cs']
 art=(root/'Services/CoverArtworkExport.cs').read_text(encoding='utf-8')
 assert 'SeriesSeal' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' in cover

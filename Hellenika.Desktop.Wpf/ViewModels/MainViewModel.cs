@@ -351,7 +351,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
                 }
                 catch(Exception ex){ReadError="Δεν φορτώθηκε το βιβλίο: "+ex.Message;}
             }
-            Changed(nameof(SelectedInstalledProgress));Changed(nameof(SourcesText));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
+            Changed(nameof(SelectedInstalledProgress));Changed(nameof(SourcesText));Changed(nameof(SourceLinks));Changed(nameof(BackcoverText));Changed(nameof(BackcoverOne));Changed(nameof(BackcoverTwo));Changed(nameof(EditorNote));Changed(nameof(HasBackcover));Changed(nameof(SelectedPortrait));
             Changed(nameof(CanExport));Changed(nameof(RelatedWork));Changed(nameof(HasRelatedWork));
             Changed(nameof(BookEditionVisibility));
             Changed(nameof(BookEditionLabels));
@@ -451,6 +451,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string SelectedTitle=>SelectedWork?.Title??"Επιλέξτε ένα βιβλίο";
     public string SelectedAuthor=>SelectedWork?.AuthorName??"";
     public System.Windows.Media.Imaging.BitmapImage? SelectedPortrait=>SelectedWork==null?null:_repository.PortraitFor(SelectedWork);
+    public IReadOnlyList<SourceCredit> SourceLinks=>_detail?.Sources.Where(s=>SourceBibliography.IsWebAddress(s.Url)).DistinctBy(s=>s.Url).ToArray()??[];
     public string SourcesText=>_detail?.Sources.Count>0?string.Join("\n\n",_detail.Sources.Select(s=>s.Text)):"Δεν έχουν καταχωριστεί στοιχεία πηγής για αυτό το έργο.";
     public string BackcoverText=>_detail?.BackcoverParagraphs.Count>0?string.Join("\n\n",_detail.BackcoverParagraphs):"Δεν έχει καταχωριστεί ακόμη εξακριβωμένο οπισθόφυλλο για αυτό το έργο.";
     public string BackcoverOne=>_detail?.BackcoverParagraphs.FirstOrDefault()??"";

@@ -1,0 +1,31 @@
+{
+  "format": "HELLENIKA editorial overlap review v1",
+  "source_pin": "ab82ce18fff7a6c235fb4a314ab1d5fed8e4f5d4",
+  "records": [
+    "jho-ac",
+    "jho-aj"
+  ],
+  "status": "REVIEW_REQUIRED_NOT_MERGED",
+  "findings": [
+    {
+      "record": "jho-ac",
+      "ref": "1",
+      "overlap": "jho-aj ref 1 through first part of second oracle"
+    },
+    {
+      "record": "jho-ac",
+      "ref": "2",
+      "overlap": "jho-aj refs 1 (end of oracle) and 2 (through attribution of minor poems)"
+    },
+    {
+      "record": "jho-ac",
+      "ref": "3",
+      "overlap": "Opening of second Life, distinct from jho-aj's following Trojan War narrative"
+    }
+  ],
+  "decision": "Translate jho-ac once in P1040. Do not count jho-aj in this pass. Future alignment should preserve variant readings, additional content and distinct source references, reusing translations where appropriate rather than count duplicated words.",
+  "source_files": [
+    "data/library-audit/P1002/87e704675cbf/short-extra-jho-ac-source.json",
+    "data/library-audit/P1002/87e704675cbf/short-extra-jho-aj-source.json"
+  ]
+}

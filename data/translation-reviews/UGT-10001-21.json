@@ -1,0 +1,606 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-21",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1077,
+  "latest_subpackage": 1082,
+  "scope": "Complete draft works in pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10557,
+  "new_el_sections": 34,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Count Unicode letter runs in modern_greek after removing square brackets and their contents. Exclude polytonic tokens and contiguous verbatim source pairs in grammatical works, specified parallel passages and source headings. No credit for apparatus, previous translations or repeated entries. Whitespace counts separate.",
+  "subpackages": [
+    {
+      "pass": 1078,
+      "work_id": "nam-aa",
+      "sections": 8,
+      "words": 1838,
+      "qualifying_words": 1659,
+      "git_blob": "4362cf399a303dcef5ddc287e0f4861cd8c62548",
+      "letter_words_without_brackets": 1750,
+      "qualifying_by_ref": [
+        132,
+        166,
+        91,
+        182,
+        267,
+        253,
+        266,
+        302
+      ],
+      "commit": "f111522ac8e59eb48da3e29374c91a3e2a63ab76"
+    },
+    {
+      "pass": 1079,
+      "work_id": "vdq-ab",
+      "sections": 7,
+      "words": 3102,
+      "qualifying_words": 2109,
+      "git_blob": "f54750480d6c50984dc6d23a65edf8fb227d19c3",
+      "letter_words_without_brackets": 2770,
+      "qualifying_by_ref": [
+        232,
+        398,
+        330,
+        384,
+        395,
+        356,
+        14
+      ],
+      "commit": "24ad96f9ca64b5933525031e4efce761b46f12a5"
+    },
+    {
+      "pass": 1080,
+      "work_id": "usw-ab",
+      "sections": 6,
+      "words": 2177,
+      "qualifying_words": 1905,
+      "git_blob": "a2317b69551fd491a8b9eadc5729d868c1569358",
+      "letter_words_without_brackets": 2151,
+      "qualifying_by_ref": [
+        202,
+        339,
+        300,
+        411,
+        346,
+        307
+      ],
+      "commit": "cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9"
+    },
+    {
+      "pass": 1081,
+      "work_id": "nie-aa",
+      "sections": 9,
+      "words": 3843,
+      "qualifying_words": 3415,
+      "git_blob": "8d409536f957613c92c3b8708af35352f990623b",
+      "letter_words_without_brackets": 3829,
+      "qualifying_by_ref": [
+        577,
+        357,
+        568,
+        602,
+        604,
+        324,
+        213,
+        137,
+        33
+      ],
+      "commit": "6618d01643b2d278385a22dfc14949f252e2cc27"
+    },
+    {
+      "pass": 1082,
+      "work_id": "uqy-am",
+      "sections": 4,
+      "words": 1475,
+      "qualifying_words": 1469,
+      "git_blob": "dd2e068e80ea740b003817f3f0e34f02c138e587",
+      "letter_words_without_brackets": 1477,
+      "qualifying_by_ref": [
+        368,
+        445,
+        415,
+        241
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "nam-aa",
+      "title": "Περὶ Ἀμφιβόλων Ἀναγνώσεων ἐν Πλάτωνι",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vls-aa",
+      "status": "DEFERRED_MODERN_EDITION_RIGHTS_REVIEW"
+    },
+    {
+      "work_id": "vdq-ab",
+      "title": "Περὶ κλίσεως τῶν εἰς ων βαρυτόνων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "usw-ab",
+      "title": "Κανόνες καθολικοὶ περὶ συντάξεως",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "nie-aa",
+      "title": "Ἀποσπάσματα περὶ τῆς ἐν Σαλαμῖνι Ναυμαχίας",
+      "source_sections": 9,
+      "source_file": "editions/eulogikon-nie-aa.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "uqy-am",
+      "title": "Περὶ θυσίας καὶ μαγείας",
+      "source_sections": 4,
+      "source_file": "editions/eulogikon-uqy-am.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    }
+  ],
+  "source_audit": "Original sections extracted from E drive P110 parts. Inner corpus SHA256 77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716. Checked work/ref, label, character length, exact source hash, unique translation IDs and index blobs. Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review. Screening of all 4067 edition files from E: exact 75-character samples at offset 30 in each new section matched only the expected edition. This test does not detect all partial or variant parallels.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "nam-aa",
+      "ref": "1",
+      "label": "245 (1t)",
+      "source_grc_sha256": "d023737dc453418b0bb9334677ec52afee416c5eb56e407c9621cdf0c7fd4473",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pseudo-Didymus, On puzzling words in Plato; historical edition E. Miller, Mélanges de littérature grecque (1868), pp.399–406, reprinted Latte–Erbse pp.245–252. Export title is not the internal Greek title. Attribution disputed, not Boethus' lost work simply on the basis of title. Ancient headwords retained; printed collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "2",
+      "label": "246",
+      "source_grc_sha256": "d919788117215f8d5d9b983f5ab0d702242014e24e2535afc4f9c3f462bb0866",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source page break within Philebus citation. Preserve lexical senses and alternate readings; exact citations in Plato and quoted authors require independent verification.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "3",
+      "label": "247",
+      "source_grc_sha256": "edde38f03262c504564ffc96f4710c049644530110ff0a4b20c6943ca7eb8a40",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient lexicographic glosses, not necessarily modern accepted meanings; Homeric quotations rendered from pinned source.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "4",
+      "label": "248",
+      "source_grc_sha256": "477c8eb2958d861eedc7f494233bbad055414393f5cdb8f2c82713073f378450",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Possible textual difficulty καλοῦ; Amphidromia claim preserved as transmitted rather than endorsed; section ends inside next headword.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "5",
+      "label": "249",
+      "source_grc_sha256": "3fddf2a6fb4921a71d0153caac4d206248451b8425bb486f3d124116c41234c4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Koureotis continues from previous record. Historical customs and etymology as reported; original critical apparatus retained in source and selected variants in draft. Exact collations pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "6",
+      "label": "250",
+      "source_grc_sha256": "1049b7293be2c198793699dad00980740ec1a5344161f288eb0e1f42c6dbaff8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ker asbolos passage has multiple variants; provisional rendering flagged. Do not silently normalize lexical evidence. Citation and attribution audit pending.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "7",
+      "label": "251",
+      "source_grc_sha256": "3a6ff48c074d87fb0c3091ef96d6c9b9e671da630b0cf7e3d48270c366f7c6d9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Attic forms retained, including suspicious ἠκήκοον / ἀνεστήκειν. Preserve distinctions in headwords; citation variants and numbers in pinned source require review.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "nam-aa",
+      "ref": "8",
+      "label": "252",
+      "source_grc_sha256": "9d7b88d39590e6f28ef79ce3fe54a62248ff3ddfd5f6d3435862913200e7b1dc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing remarks included. Difficult καταγωὼς and ἰδεῖν/εὕδειν flagged. Full eight pinned records, not independent review; cross-work overlap with Plato and other lexica not excluded.",
+      "source_references": [
+        "https://ancientlibrary.net/didymus-chalcenterus-on-puzzling-words-in-plato/",
+        "https://www.persee.fr/doc/crai_0065-0536_1865_num_9_1_66995",
+        "https://www.cambridge.org/core/books/melanges-de-litterature-grecque/A26D846301ADE4E0A94CE0311251F4BC",
+        "https://de.wikisource.org/wiki/RE%3ADidymos_8",
+        "https://github.com/gs-applabs/HELLENIKA/blob/4e3c71cfe89daac6c807eb13c047d6f92eed3c15/data/library-audit/P1002/87e704675cbf/short-extra-nam-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "1",
+      "label": "16 (12t)",
+      "source_grc_sha256": "d0e21203fc4bfa3d744a2e7d339d9defd1817cdc476035f42c52e34837e12129",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theodosius Alexandrinus, Peri kliseos ton eis on barytonon, Hilgard 1887, GG IV.1, pp.16–22; bibliographic locator confirmed via Dickey, independent print collation pending. Greek paradigms retained; ancient quantitative rules are reported, not modern prescriptions.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "2",
+      "label": "17",
+      "source_grc_sha256": "e63c1c0d4231d38506c865707a0b62b46a837dd9416efe41849c39f35011a33f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical term παρώνυμα retained; ancient etymological derivations not necessarily historically valid. Mark alternate accents and bracketed forms via pinned Greek.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "3",
+      "label": "18",
+      "source_grc_sha256": "42f4cace7c56b37c26d4ef385c6b0aa46c337ae9eb49b21936b7efa5c8e364f8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Retain participial and compound declensions, poetic alternatives; source references preserved in Greek witness. Verify κνώδων and proper-name glosses.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "4",
+      "label": "19",
+      "source_grc_sha256": "fe9952a8216960f6ef8d5e4a1e01c823deb68fbec8d1e0b289e6fcfb7451e964",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve distinction of διπλά, δασέα, ψιλά; ancient categories not modern phonetic descriptions. Uncertain glosses of Γράσων and mythological names require review.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "5",
+      "label": "20",
+      "source_grc_sha256": "03796a6192e1da03fd49ed89e45b2b994d7b9c507d6b41f9681717ccf538e6e0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀμετάβολα rendered as traditional grammatical category, not phonological analysis. Greek examples retained, including Λάκων exception.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "6",
+      "label": "21",
+      "source_grc_sha256": "1a436135361bb450c369f75ddac7ab4d236e3b0290c6a75d744ac458b595db94",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Printed citation of Myrtilus and Plato and individual paradigms require specialist collation. Preserve traditional etymology as source claim.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vdq-ab",
+      "ref": "7",
+      "label": "22",
+      "source_grc_sha256": "af4ddcc68a21fb1614fc9e32b29ae63a313af3f940330467b249771064dd31bb",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Full seven pinned records. Previous Theodosius P1039 distinct labels and no matching entire-record hashes. Cross-corpus quotation overlap unverified.",
+      "source_references": [
+        "https://five.sh/files/pdf/History/Eleanor%20Dickey%20-%20Ancient%20Greek%20Scholarship.pdf",
+        "https://github.com/gs-applabs/HELLENIKA/blob/f111522ac8e59eb48da3e29374c91a3e2a63ab76/data/library-audit/P1002/87e704675cbf/short-extra-vdq-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "1",
+      "label": "239 (14t)",
+      "source_grc_sha256": "0322ed16cb868c2d17840728d2070686da42423a09f92dac2727c710b053f379",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Timotheus of Gaza, Cramer, Anecdota Graeca e codd. manuscriptis bibliothecae regiae Parisiensis IV (1841), pp.239–244. σύνταξις here denotes combination of letters/syllables, not sentence syntax. Greek examples retained; original print collation pending.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "2",
+      "label": "240",
+      "source_grc_sha256": "09cdca9975b1a16ef4bdbb5240586656b1c000a96be659f7deb119be935d453b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient syllabification categories σύλληψις/διάστασις, ἄφωνα and ἀμετάβολα retained. εὔεργος gender claim as source, not generalized.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "3",
+      "label": "241",
+      "source_grc_sha256": "a46fb8f573dfe37400946452a7f9f01bb1e9023a70af0f47131bbc949467db4f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve examples, including ἑλκύσαι reversing order of κ and λ; likely source anomaly or context-dependent, not silently corrected.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "4",
+      "label": "242",
+      "source_grc_sha256": "4be1c300c005927d3d25bdd9d5646fad580cfbe1975522625d8abc8cf124d673",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Traditional groups ψιλά/δασέα/μέσα retained; do not identify with modern pronunciation. Author references Dionysius' Techne.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "5",
+      "label": "243",
+      "source_grc_sha256": "f6eee48f846ed751f21978620bec3f1e2780dc375b8799245d35cbefdfabb178",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source says γ καὶ β of second conjugation; κ would fit λακπάτητον. Conjecture marked, not inserted into original. Rare glosses require specialist review.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "usw-ab",
+      "ref": "6",
+      "label": "244",
+      "source_grc_sha256": "5bd7d3791258e2630bed65c5b5e7a7d7529c05c8b7ad520e6ff4cb810c08ed81",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "All six pinned records covered. Historic definition of semivowels retained; spelling and syllabification claims belong to ancient grammatical tradition. Full independent collation and overlap with other grammarians pending.",
+      "source_references": [
+        "https://de.wikisource.org/wiki/RE%3ATimotheos_18",
+        "https://eulogikon.org/works/timotheus-gaza-universal-syntax-usw-ab",
+        "https://github.com/gs-applabs/HELLENIKA/blob/24ad96f9ca64b5933525031e4efce761b46f12a5/data/library-audit/P1002/87e704675cbf/short-extra-usw-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "1",
+      "label": "2a,104,F 1",
+      "source_grc_sha256": "d82e4b1d09e4ba4d624af1bc4c4c9395f7d7f32c227cf708df872505deae45f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Paris suppl. gr. 607. Attribution disputed. Preserve Parnes and transmitted numbers. Mardonius episode continues across boundary and parallels P563 (nie-ab), a different witness.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "2",
+      "label": "2a,104,F 1 (50)",
+      "source_grc_sha256": "fbae75765fd3882d20d38461233a54e9361d333c452f69d0a9755a0aa84e4da3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "P563 parallel through the change of formation. Distance δ (?) suspect. Aristodemus is a combatant here. Preserve lacuna and transition to the Pentecontaetia.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "3",
+      "label": "2a,104,F 1 (100)",
+      "source_grc_sha256": "c6b764fe1ccb2fa97ff033bdd0116afa6bc2beaf711e3b5b3c486b94e34aa429",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pausanias and the rebuilding of Athens. Amount from Delos missing.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "4",
+      "label": "2a,104,F 1 (150)",
+      "source_grc_sha256": "fa3ca8785574bbb7175b569686b79c20e43fffdcee7c838caef2da1730fdc654",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Coronides interpreted as the father. Narrative continues across section boundary.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "5",
+      "label": "2a,104,F 1 (200)",
+      "source_grc_sha256": "56bafd7b2786cbe582c0e222faa20b4225728bdccf8907313328bfc0c6c6cdf0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve six ships and the stated Athenian victory at Tanagra pending collation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "6",
+      "label": "2a,104,F 1 (250)",
+      "source_grc_sha256": "4945c9483f8cafdd8422f298eea677646e452b19d9be83257dc8b40013c0bb88",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Check geography and chronology. Embedded Aristophanes, Peace 603ff and Acharnians 524ff, independently translated here.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "7",
+      "label": "2a,104,F 1 (300)",
+      "source_grc_sha256": "25638b62830b7f46be3b30bcf093a0f419d908c701fb9f1b7338f73361c46ecd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Fragment breaks off at the fourth cause.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "8",
+      "label": "2a,104,F 2",
+      "source_grc_sha256": "397b9babbdaf5095fa96d03d655e6bce17feb81fe9b2c884b13d530b717b81dd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate Hermogenes scholium, Walz V 387. Anachronistic Pericles retained as transmitted.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "nie-aa",
+      "ref": "9",
+      "label": "2a,104,F 3",
+      "source_grc_sha256": "bf4a435785411fa7d38efa128a2c2f0f7be099c1c57be9f8e3d0b10f63aec7ef",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate Hermogenes scholium, Walz V 378. Preserve horse.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/cb670ae74589fb61c1d585ccaabe6f84e0fd2fe9/data/library-audit/P857/336b0b577512/short-extra-nie-aa-source.json",
+        "https://www.ledonline.it/index.php/Erga-Logoi/article/view/759"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "1",
+      "label": "148 (1t)",
+      "source_grc_sha256": "1af67e6414f16ab2a492cd60ae69870433704dcc1d6e786ec38acaf77d6d7166",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "2",
+      "label": "149",
+      "source_grc_sha256": "d52bc91efd94f8c9ab5f75aec6c808e6ac2d45d4b20028fc9492b86fd33e2441",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "3",
+      "label": "150",
+      "source_grc_sha256": "2548592368018fc7aadffcce6497b318fa5bf6891124809c12287161690361f7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    },
+    {
+      "work_id": "uqy-am",
+      "ref": "4",
+      "label": "151",
+      "source_grc_sha256": "015e719f9d2bde2eac6d8fd09e4d2a8d988bf45fbda56ac6dfb7df58d1b3f720",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Proclus, On the hieratic art according to the Greeks (catalogue: On sacrifice and magic). Pagination agrees with Bidez, CMAG VI (1928), 148–151. Ancient claims translated as reported. Mineral, plant and ritual terminology needs specialist review.",
+      "source_references": [
+        "https://raw.githubusercontent.com/eulogikon/ancient-greek-texts/3ed7f74a2078969fc238c94be3824c1c2d6387c4/grc/proclus-sacrifice-magic-uqy-am.grc.md",
+        "https://assets.cambridge.org/97805217/61482/frontmatter/9780521761482_frontmatter.pdf#page=10"
+      ]
+    }
+  ],
+  "complete_draft_works": 5,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "Supersedes preliminary 6673. P1078 recount 1750 before source exclusions. P1081 removes from Μόλις τους πήρε through the text preceding Στρατηγός in ref 2 (P563), from Το επιβεβαιώνει to before Λένε ακόμη in ref 6 (Aristophanes), first sentence of refs 8 and 9. P1082 excludes heading. No carry-over. P1078 refs 4–5 form one bracketed correction across the boundary. Deduct one additional word from each ref.",
+  "verification": {
+    "source_sections": 34,
+    "qualifying_recount": 10557,
+    "threshold_met": true,
+    "local_only_passes": [
+      1082
+    ],
+    "pin": "7d48c302772ebf2fbcebce205b66588810cfc4f4"
+  }
+}

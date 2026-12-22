@@ -1,0 +1,461 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-24",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1087,
+  "latest_subpackage": 1092,
+  "scope": "Pinned production corpus",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10995,
+  "new_el_sections": 30,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter runs in modern_greek only, excluding bracketed matter and everything within guillemets. Work/ref and exported hash metadata comparison; corpus-wide passage overlap not independently checked.",
+  "subpackages": [
+    {
+      "pass": 1088,
+      "work_id": "qwm-cc",
+      "sections": 6,
+      "words": 2341,
+      "qualifying_words": 2338,
+      "git_blob": "f06e98173c481256fb4e415a15dec3dd61860fd4",
+      "qualifying_by_ref": [
+        385,
+        390,
+        378,
+        422,
+        369,
+        394
+      ],
+      "commit": "82104eb55b6b59aca2de0e997d990a420aac784a"
+    },
+    {
+      "pass": 1089,
+      "work_id": "qwm-cc",
+      "sections": 6,
+      "words": 2032,
+      "qualifying_words": 2032,
+      "git_blob": "c45020937ce20fcc4d302f2c2dcc43f8870b9639",
+      "qualifying_by_ref": [
+        390,
+        409,
+        349,
+        530,
+        269,
+        85
+      ],
+      "commit": "5547e4abb2232eb555c8f9c173949de528561363"
+    },
+    {
+      "pass": 1090,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2067,
+      "qualifying_words": 2048,
+      "git_blob": "685ecf854db8810f318e637084ac1a3483540ed9",
+      "qualifying_by_ref": [
+        66,
+        361,
+        420,
+        402,
+        381,
+        418
+      ],
+      "commit": "155a865de29968bfc8bf9987ad25ee67ab63a1fc"
+    },
+    {
+      "pass": 1091,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2235,
+      "qualifying_words": 2197,
+      "git_blob": "693a898ae567c41652adbec2bb823f40339448b5",
+      "qualifying_by_ref": [
+        319,
+        386,
+        345,
+        373,
+        391,
+        383
+      ],
+      "commit": "5786fea5006ba27a70680ced2ce280e3795a7065"
+    },
+    {
+      "pass": 1092,
+      "work_id": "qwm-bh",
+      "sections": 6,
+      "words": 2380,
+      "qualifying_words": 2380,
+      "git_blob": "2212362f60540d3b0708f0508c0104ba8bb127bf",
+      "qualifying_by_ref": [
+        399,
+        456,
+        387,
+        345,
+        415,
+        378
+      ],
+      "commit": "c7280edb7ddf557941e10730ab3f1d53ee1c61e1"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-cc",
+      "title": "Ῥοδιακός",
+      "source_sections": 19,
+      "source_file": "editions/eulogikon-qwm-cc.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    },
+    {
+      "work_id": "qwm-bh",
+      "title": "Ἱεροὶ λόγοι πρῶτος",
+      "source_sections": 18,
+      "source_file": "editions/eulogikon-qwm-bh.json",
+      "status": "COMPLETE_DRAFT_INDEPENDENT_REVIEW_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1083 per-work export, no matching existing indexed refs; independently recomputing source SHA-256 and full print collation pending.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-cc",
+      "ref": "8",
+      "label": "546",
+      "source_grc_sha256": "afa4de5891d9a7ac5a0b583acac8f71f3d2366bca847f0918fed89cb979a62ca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "9",
+      "label": "547",
+      "source_grc_sha256": "0a6ba3302d138af0166a21b7a98f3ca384881dabcb18db97c2fa9b5a5e886f34",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "10",
+      "label": "548",
+      "source_grc_sha256": "1e329c05f2007aaf645f95bee964d6c882cc444f95937966aa7210565cac9671",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "11",
+      "label": "549",
+      "source_grc_sha256": "dc9cbc1dc1c34ef24251c173dbbf9b3bb95d5ef3edee1c4cb266ca2172a77803",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "12",
+      "label": "550",
+      "source_grc_sha256": "1ba36e9a48a8bdf62b47f317a799514ce4bfe498b6af8900da0b07423bfeee18",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "13",
+      "label": "551",
+      "source_grc_sha256": "41ee2cf6fede3022c92365c6b9c169df5df79fe94357cff6bde3de6f36be1b9e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological claims are the orator's. Independent collation pending; local cult terminology, δαίμων, and ambiguous phrases including ὑπόψαμμα and μηχανήματα need specialist review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "14",
+      "label": "552",
+      "source_grc_sha256": "b1440e0f0f02f960bde7b7ceaad639574d068b4ba958c528cc595a74e2006b2b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "15",
+      "label": "553",
+      "source_grc_sha256": "3718f96f2e3824278d0c6a52093a6a6c8f60ece2e24d891e4385bd4d95c91fe2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "16",
+      "label": "554",
+      "source_grc_sha256": "c9c1224f8240972216fad1f82f65467d4c5262960c258b5061c3d9fa70842398",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "17",
+      "label": "555",
+      "source_grc_sha256": "5b3dea8274ef80ddb90496c9fbcb574304308bac7460beaae281947d8e5de39c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "18",
+      "label": "556",
+      "source_grc_sha256": "4af3c24b156ee3df166cc7e1f56f8a640f41ad3e6bee272ab9ac7c818f7e2356",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-cc",
+      "ref": "19",
+      "label": "557",
+      "source_grc_sha256": "ed3f2cc69160256e79d83ec6d98c97a09a08c347ee8d3704137a900476cea292",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Draft from pinned catalogue text. Historical and mythological exempla translated as reported by the orator, not modern factual certification. Ref 17 numerical and historical claims (Conon, Phyle) and refs 14–15 urban terminology need independent edition review.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-cc-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "1",
+      "label": "[30]",
+      "source_grc_sha256": "3a7a613ede8f4646d4eaa1779974ef43791fd9456a5a006773927ec43254f196",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "2",
+      "label": "274",
+      "source_grc_sha256": "92f426ee1db76000d9fb7686f940b84e51819eecb3e37723ce61f04a41d6d809",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "3",
+      "label": "275",
+      "source_grc_sha256": "6ce51c6681435a7334d59658d5cd6dfba413000fb2cb2b03004e395bf416cbbe",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "4",
+      "label": "276",
+      "source_grc_sha256": "19c10606aad946466a14a4efc1da0bf606f0e7100feeaac54d3900a51bdc8a69",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "5",
+      "label": "277",
+      "source_grc_sha256": "05b96321c29d6e44142b966142a506f1ebfb9b097d806078c5c2630aacf534d4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "6",
+      "label": "278",
+      "source_grc_sha256": "93a3488180a5f80ee1579e9f7a7b3a75c98613f1e2d5e66e975b1b94c6c9152e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Review chronological sequence and ancient medical/cult terms (ἦτρον, ὀξυσιτία, ἀκοαί, διάβαθρον, ἄνθραξ), and quoted poetic fragments. No emendation of transmitted source.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "7",
+      "label": "279",
+      "source_grc_sha256": "83f105aa3ccca6a3edf8f97fae96fa18958308294ad399bd288ecb5068a1b2b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "8",
+      "label": "280",
+      "source_grc_sha256": "3e2f1e5fdbcc759e81d7b4998fb02ef5adbcf30c9c55da2cd245aca2dc51cd52",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "9",
+      "label": "281",
+      "source_grc_sha256": "b552a965bdc6d1f97800d9931a9f02ad202603d346638c41157ca582074336d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "10",
+      "label": "282",
+      "source_grc_sha256": "06c55cc9e43b49241612a92ba4439dd13fcc2a8a1969ebe21856f72c073e344d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "11",
+      "label": "283",
+      "source_grc_sha256": "297bf3ec1948aa69d0169ecf75c10be6f0f3b908620476eb4b87cd2c02571398",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "12",
+      "label": "284",
+      "source_grc_sha256": "236bd635f98af18e1c59f140c1889758e7c9c9d641ea2c1f141d5d970563b4f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance. Pinned Greek source; independent collation pending. Check chronology, κύφι spelling (κοιφί in source), Μιλύα toponym, ἐγκοιμίσαι, cult epithets and hymnic text. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "13",
+      "label": "285",
+      "source_grc_sha256": "f3cb9be31b433c0ff400dc18fe89669d875d384bf288fd256156d4b5187aa68f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "14",
+      "label": "286",
+      "source_grc_sha256": "b74ac042ce5b7ec0df4ff06dc6d5084fd56bcd643d8780fb5299cd2906af13ca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "15",
+      "label": "287",
+      "source_grc_sha256": "13241562e1622117c18527fc707815daf1c34bf89b4badd2f252b2dedc16fcae",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "16",
+      "label": "288",
+      "source_grc_sha256": "8a54a47239cab0bffefca21713e6444ad06ff17d84e3b8ff9b1c424bf60c5c36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "17",
+      "label": "289",
+      "source_grc_sha256": "d85bec8c33a1cf7c6c5b6abfcd3839732db517ae3378e50ea24c6770be310cbc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    },
+    {
+      "work_id": "qwm-bh",
+      "ref": "18",
+      "label": "290",
+      "source_grc_sha256": "65849c2e6ce0e8bb1143c75f8719bbb61cbab30feade2ccfe755d925e1dab318",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical autobiographical and dream narrative, not medical guidance; therapeutic claims are the author's, not modern medical facts. Pinned Greek source; independent collation pending. Check medical and cult vocabulary including ἦτρον, φύμα, κόλπος, φάρμακον τῶν ἐφημέρων, πτισάνη and the toponym Ἀδριανοῦ θήρα. No source emendation.",
+      "source_references": [
+        "https://github.com/gs-applabs/HELLENIKA/blob/677f28a16a8c0480d0ca0fc21f8236591f9fe85a/data/library-audit/P1083/b581f8b7e7f0/aristides-qwm-bh-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [],
+  "audit_note": "No balance transferred from UGT-23. All text in guillemets excluded conservatively.",
+  "verification": {
+    "source_sections": 30,
+    "qualifying_recount": 10995,
+    "threshold_met": true,
+    "pin": "677f28a16a8c0480d0ca0fc21f8236591f9fe85a"
+  }
+}

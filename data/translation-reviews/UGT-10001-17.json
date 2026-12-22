@@ -1,0 +1,670 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-17",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1058,
+  "latest_subpackage": 1063,
+  "scope": "Anonymous Prolegomena to Aphthonius and Synesius Catastases; cumulative one million whitespace-word milestone",
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 10558,
+  "new_el_sections": 43,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding bracketed editorial glosses; whitespace counts reported separately; not verified corpus-wide unique text.",
+  "subpackages": [
+    {
+      "pass": 1059,
+      "work_id": "vng-ab",
+      "sections": 8,
+      "words": 1591,
+      "qualifying_words": 1591,
+      "git_blob": "ad39ab1d66f2297a421bd2b1e6e2f20efa6f8e4c"
+    },
+    {
+      "pass": 1060,
+      "work_id": "sys-ae",
+      "sections": 10,
+      "words": 2515,
+      "qualifying_words": 2498,
+      "git_blob": "9d281852535e7f572dfdfd42864ac65816bf7f22"
+    },
+    {
+      "pass": 1061,
+      "work_id": "rhg-ad",
+      "sections": 9,
+      "words": 2341,
+      "qualifying_words": 2341,
+      "git_blob": "ab7edb67c22aaf2cbe4ffd051a9d3aed943dcd84"
+    },
+    {
+      "pass": 1062,
+      "work_id": "vbs-ad",
+      "sections": 10,
+      "words": 2418,
+      "qualifying_words": 2407,
+      "git_blob": "61af16127f6d403c5dff38a8c70e2fb4a59053de"
+    },
+    {
+      "pass": 1063,
+      "work_id": "tds-aa",
+      "sections": 6,
+      "words": 1720,
+      "qualifying_words": 1721,
+      "git_blob": "0656c274d72c90b3c7ff006c09aa0811b4d7e72f"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "vng-ab",
+      "title": "Προλεγόμενα εἰς Προγυμνάσματα",
+      "source_sections": 8,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "sys-ae",
+      "title": "Καταστάσεις",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-ad",
+      "title": "Εἰσαγωγὴ εἰς τὴν ῥητορικὴν τέχνην",
+      "source_sections": 9,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vbs-ad",
+      "title": "Βίος Γερασίμου",
+      "source_sections": 10,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tds-aa",
+      "title": "Ὅτι ὁ Μονογενὴς Υἱὸς ἡμῶν Κύριος Ἰησοῦς Χριστός",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "vng-ab",
+      "ref": "1",
+      "label": "14.73.(9t)",
+      "source_grc_sha256": "be5b4a1aeb650332536faa23fd0d9f22257f4239b9c855ed7e4cb19c357dc5e4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rabe XIV pp. 73–80; anonymous prolegomena distinct from Aphthonius' own textbook.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "2",
+      "label": "14.74",
+      "source_grc_sha256": "8de82d1f10d5dc5a854140c2aaa8dce76605502f2cd19a0497613ba5e5538a62",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Tripartite soul and ancient account of anger are the commentator's theoretical framework.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "3",
+      "label": "14.75",
+      "source_grc_sha256": "24872eb02e236da1cdf570e928f17c6080562fd36b0537a19b8acd7729aa96f6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terms χρεία, θέσις, κατασκευή and ἀνασκευή retained or glossed.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "4",
+      "label": "14.76",
+      "source_grc_sha256": "1785184c38951ec53befb6b021d2e9c80676456716043c7497e61f0997030b8a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Wordplay on Aphthonius and sophizō preserved; attribution Plato in square brackets remains provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "5",
+      "label": "14.77",
+      "source_grc_sha256": "2c50eec1818685736adcc12961c0e448c296c8570f4f825984301bcc6c8c9f47",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical contrast between preliminary and advanced exercises; ancient title as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "6",
+      "label": "14.78",
+      "source_grc_sha256": "ad43a87731a94a2c79c80b445fce804ff3218e26f7c7462fdbfe0292a7743967",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Four teaching methods; distinction between analysis and division preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "7",
+      "label": "14.79",
+      "source_grc_sha256": "d9258547639ccf642c299448147c84c5198b8e3f9b684d4e668ea4a905cf36e7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's unusual characterizations of styles preserved rather than normalized.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "vng-ab",
+      "ref": "8",
+      "label": "14.80",
+      "source_grc_sha256": "7b33772ddda1e7602d9c4e7a7adb0df7f0e45bea5d247bbf1d1a646bcefcb8ed",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Final sentence of pinned record; independent review pending.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-aphthonius-progymnasmata/",
+        "https://pinakes.irht.cnrs.fr/notices/cote/52895/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-vng-ab-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "1",
+      "label": "1 t",
+      "source_grc_sha256": "a1ad75a02568e72508d9eb12d0c20f48ea046c2cdf231c2194c5896dff5567e1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "First speech, praise of Anysius; not conflated with later lament.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "2",
+      "label": "1 1",
+      "source_grc_sha256": "7c3fba708d836485e5930dbe6cc8cdd3e95c24d2b04b11a0e241ee2e66c9aeaf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical claims and polemical vocabulary attributed to speaker.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "3",
+      "label": "1 2",
+      "source_grc_sha256": "f43434436890d2b85efcf95b005b1f2ea8b4efc5089e0f770530d5555baf3f66",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical military appeal, not present-day recommendations; ethnonym retained provisionally.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "4",
+      "label": "1 3",
+      "source_grc_sha256": "da8b9ecf95eb376660d5d62b9883a4468da544ec0268f6d14f925a77e95cd1a0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two speeches meet in this record; title boundary retained.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "5",
+      "label": "2 1",
+      "source_grc_sha256": "6c224e176b34571c4a861bb539ee424050799b279e46aabec103819fce989a9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chronological and administrative wording provisional; Panegyrical rhetoric not treated as independently verified history.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "6",
+      "label": "2 2",
+      "source_grc_sha256": "5a7ce6545e83b8b82de79c28dc0b3e7e55ca6a5ab763909258f9eb229cf9f837",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical military narrative and comparisons retained as literary material.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "7",
+      "label": "2 3",
+      "source_grc_sha256": "7bc6a85f4eb4ebaf9c34eb298626f99bd31cf26658a95224815ad6e3f81ea8d8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's hostile ethnographic language is historical rhetoric; casualty and captivity claims not independently verified.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "8",
+      "label": "2 4",
+      "source_grc_sha256": "a927715569adeb09015b3d6ed9b0fab4d7b85bfe3f9ff78341ff26ced14a3772",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Place name Cythera and genealogical claim retained.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "9",
+      "label": "2 5",
+      "source_grc_sha256": "5ea24a7107d1fe4fded2c1c4b8095070f4ce71e88cf769b5f7e6bcf4eefd369b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Allusions to Hesiod and liturgical setting preserved; independent review pending.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "sys-ae",
+      "ref": "10",
+      "label": "2 6",
+      "source_grc_sha256": "8bc2cdfcb829225b7e20e72fc345cdefe95d9856b84e4e99fec2b2777fbe9153",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Bracketed closing address kept separate as transmitted; difficult πτεροφόρος and ἀφυβρίσῃ provisional.",
+      "source_references": [
+        "https://www.livius.org/sources/content/synesius/synesius-catastasis/",
+        "https://www.livius.org/articles/person/synesius-of-cyrene/synesius-of-cyrene-2/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/475a0c86e8cf897c4002d5909a97269d7c61a20a/data/library-audit/P1002/87e704675cbf/short-extra-sys-ae-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "1",
+      "label": "6.33.(1t)",
+      "source_grc_sha256": "a1ddeea1e91b393b5a9b8df5d3c4b1e75f116c8755030c6fe7e40a73767bd323",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Walz, Rhetores Graeci VI 33–41; title and incipit verified in parallel digital witness derived from same corpus.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "2",
+      "label": "6.34",
+      "source_grc_sha256": "982e7331bccbceacfdea8b64793a2aabd7f9548ca46e8f54cb31cb950510e57a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric quotations rendered in prose; technical distinction between paradigm and comparison preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "3",
+      "label": "6.35",
+      "source_grc_sha256": "0c7178d440a9d1e2423aa4fbc22a2ded8b9b54f6d8aab42383f0d1f35b6dc951",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hypokrisis denotes rhetorical delivery, not modern hypocrisy.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "4",
+      "label": "6.36",
+      "source_grc_sha256": "b028b28d759e5cf582d3a006bb2f53856a78aec9a5a5dc22012740aabb24360d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient rhetorical advice translated as author's account; symmetry means proportion to subject.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "5",
+      "label": "6.37",
+      "source_grc_sha256": "4d6d738440294ac709bb56cef92a06dab80e43dd4c231425b67f60b6de22fe9c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient zoological and biographical assertions retained as arguments, not modern scientific facts.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "6",
+      "label": "6.38",
+      "source_grc_sha256": "d00070d1ba543f5f5a8d51c0ed3799b28e8f519aed5010d8bce0b3c2bd5dbdd6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The medical analogy is historical, not clinical advice; conclusion of preceding quotation retained.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "7",
+      "label": "6.39",
+      "source_grc_sha256": "0966b25a5d143cd7706696bc30014eaf841b81ffd7f2248226263932784f225c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Hermogenes' biography is an ancient tradition, not independently established.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "8",
+      "label": "6.40",
+      "source_grc_sha256": "ea59de0c73b741b1d21800ce7dd1b92b121d5d3200b25da855971f030304299d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Stasis denotes issue or point of dispute; distinction between potential and actual preserved.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "rhg-ad",
+      "ref": "9",
+      "label": "6.41",
+      "source_grc_sha256": "7610ab4adbc97ccc8b1ccf3d34a231d378b7a0b94d492273baa816a22373acb1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Concluding distinction between constitution and production retained; independent collation pending.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-prolegomena-to-rhetoric/",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-rhg-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "1",
+      "label": "175 (t1)",
+      "source_grc_sha256": "0c58d7456e73c60ce66c5e82094ce96b67edb0749bf374d19b1c86f1915410d7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Papadopoulos-Kerameus pp. 175–184; Patmos 188. Attribution to Cyril disputed by H. Grégoire (1904); preserve catalogue attribution only.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "2",
+      "label": "176",
+      "source_grc_sha256": "f157e6c5a6b31bea0da920946066eaef627138d03fe03d2967cdc7e771400fb3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Confessional descriptions attributed to hagiographer. Ascetic regimen is historical, not dietary advice.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "3",
+      "label": "177",
+      "source_grc_sha256": "3249581b771e51cf8d8a462cf60a7f8ca3051e54b8133ec16af3a25d9b5067b0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Material culture terms provisional: κιλικήσιον, κεντώνιον, ἐμβρίμιον, μαλάκια.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "4",
+      "label": "178",
+      "source_grc_sha256": "26575e975aee820d758929ff1ea38ded5408f7e63c43a10f56a0eff815203e9e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ascetic fasting described as hagiographical tradition, not advice or independently verified claim.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "5",
+      "label": "179",
+      "source_grc_sha256": "e976f27cdba94ca940e8ebbfd63dd521ff2a3e46c4884e0c16c6ddf3e2605ecf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Narrative attributed to Cyriacus; ancient hours not converted.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "6",
+      "label": "180",
+      "source_grc_sha256": "4ba677245a74dd4bce78519d1b628f1f305d854b8fda0c239e5286afd3748d58",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Vision presented as reported religious narrative; lion story overlaps John Moschus Spiritual Meadow ch. 107; unique corpus words not certified.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "7",
+      "label": "181",
+      "source_grc_sha256": "5f1d382ce9fb588a6730923f54f5367af429f545dfafed446196732084d57940",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical animal treatment, not veterinary advice. Technical term for halter in following section provisional.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "8",
+      "label": "182",
+      "source_grc_sha256": "e368cbea5ed24f1189ea7aefec7f0c5daa45d0a478810da1900d64850b5b3e99",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Lion narrative parallel tradition; no independent corpus-wide uniqueness claim.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "9",
+      "label": "183",
+      "source_grc_sha256": "9d42bc1706e7e2cf5faa848ed24a4b699472424c7ac9970dfbd3340193a62694",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Miraculous narrative and theological explanation retained as author's account.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "vbs-ad",
+      "ref": "10",
+      "label": "184",
+      "source_grc_sha256": "5abea3e271d4b77baf43fc5ee0c31d6bc5be3a427403eb8ba4a5063ef7cbd0fc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Indiction chronology preserved; authorship remains disputed; editorial and witness review pending.",
+      "source_references": [
+        "https://eulogikon.org/works/cyril-scythopolis-gerasimus-vbs-ad",
+        "https://www.persee.fr/doc/rebyz_1146-9447_1904_num_7_47_3549_t1_0239_0000_2",
+        "https://pinakes.irht.cnrs.fr/notices/auteur/843/",
+        "https://www.pravenc.ru/text/1840445.html?reader=1",
+        "https://github.com/gs-applabs/HELLENIKA/blob/ff15d0e33c5ea7ba45a6d31c79dacacb7c4f209d/data/library-audit/P1002/87e704675cbf/short-extra-vbs-ad-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "cd0e68535685200a541794a9f6c7add52a7a04b4be72bec82e3befe9fa5bc94f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Theodoret of Cyrus, PG 83, 1433–1440; incipit checked in parallel Greek witness. Biblical quotations translated as transmitted. Technical distinction between divine and human nature preserved.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "2",
+      "label": "83 1436",
+      "source_grc_sha256": "c2dadf3fd614289d55fcc0bd8947bee47b18fbf0019a79a669d8f6647eb9769e",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The author's Christology and scriptural interpretations are presented as his own theological argument; no harmonization of quotations.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "3",
+      "label": "83 1436 (50)",
+      "source_grc_sha256": "65a137408147e856dc0d05dc07558224b3d3b8137f2358dfd385afe21cbdbbe6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Two opposed Christological positions as characterized by author; no endorsement.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "4",
+      "label": "83 1437",
+      "source_grc_sha256": "9b7e4cb74b84b576d8a9c3a91e971b75b5dce0b42a0e17ac56d507c53a7cc6e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Patristic typological interpretation of Hebrews preserved; supplied punctuation only.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "5",
+      "label": "83 1437 (50)",
+      "source_grc_sha256": "1c65a80794f780ac41a2eac33a042b2d1dd2a4063910aa12863b49e5f2705759",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Imperial chronology retained as author's statement.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    },
+    {
+      "work_id": "tds-aa",
+      "ref": "6",
+      "label": "83 1440",
+      "source_grc_sha256": "abc24267e061a9ad719db554e87b4c49a331655fbbf2d94194c86cc78f402465",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Text corresponds to appendix to letter 151 in some editions; no indexed tds deltas found, but base corpus cross-work overlap not independently ruled out. Cyprian's death by fire is as transmitted, historically problematic (normally recorded as beheading); do not silently correct. Independent review pending.",
+      "source_references": [
+        "https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FTheodoretus_of_Cyrrhus__Quod_unicus_filius_sit_dominus_noster_Jesus_Christus.en.html",
+        "https://www.catena-aurea.com/textos/ingles/theodoret-of-cyrus-letters-of-the-blessed-theodoret",
+        "https://github.com/gs-applabs/HELLENIKA/blob/a26253fba9c2f95dda9f898f16231b76d7d0f2bb/data/library-audit/P1002/87e704675cbf/short-extra-tds-aa-source.json"
+      ]
+    }
+  ],
+  "complete_draft_works": 5,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": []
+}

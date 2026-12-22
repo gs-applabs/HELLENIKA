@@ -1,0 +1,578 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-11",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1004,
+  "latest_subpackage": 1011,
+  "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
+  "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 25226,
+  "new_el_sections": 78,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 1005,
+      "work_id": "qwm-bj",
+      "sections": 12,
+      "words": 4047,
+      "qualifying_words": 4048,
+      "git_blob": "f61643714cf1f678ff8136e79cc98885623df1d0"
+    },
+    {
+      "pass": 1006,
+      "work_id": "qwm-au",
+      "sections": 15,
+      "words": 5247,
+      "qualifying_words": 5247,
+      "git_blob": "8e157720a212a4f0c46d0d69133f8a76923cc43e"
+    },
+    {
+      "pass": 1007,
+      "work_id": "qwm-br",
+      "sections": 16,
+      "words": 5399,
+      "qualifying_words": 5401,
+      "git_blob": "47c607a0ca316940655cf85a78d25457442ab8c9"
+    },
+    {
+      "pass": 1008,
+      "work_id": "qwm-ba",
+      "sections": 16,
+      "words": 4898,
+      "qualifying_words": 4903,
+      "git_blob": "c5c8579fb88c14ccc9631859ab4a095527c7b3c9"
+    },
+    {
+      "pass": 1009,
+      "work_id": "qwm-bg",
+      "sections": 15,
+      "words": 4936,
+      "qualifying_words": 4936,
+      "git_blob": "57110d9ab155097bda18580ba8a6bf731295417c"
+    },
+    {
+      "pass": 1010,
+      "work_id": "mmg-bf",
+      "sections": 2,
+      "words": 366,
+      "qualifying_words": 308,
+      "git_blob": "d5a07f3b43e79ee87628a2680a36ba4c4a37071a"
+    },
+    {
+      "pass": 1011,
+      "work_id": "qnq-ah",
+      "sections": 2,
+      "words": 400,
+      "qualifying_words": 383,
+      "git_blob": "17b256a5b143c88c5189b8c5e3d5fb02e92e43d7"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bj",
+      "title": "Ἱεροὶ λόγοι τρίτος",
+      "source_sections": 12,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bj-source.json",
+      "status": "COMPLETE_DRAFT_12_OF_12_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-au",
+      "title": "Ῥοδίοις περὶ ὁμονοίας",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-au-source.json",
+      "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-br",
+      "title": "Εἰς τὸ ἐναντίον",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-br-source.json",
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-ba",
+      "title": "Κατὰ τῶν ἐξορχουμένων",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-ba-source.json",
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-bg",
+      "title": "Ἱεροὶ λόγοι πέμπτος",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bg-source.json",
+      "status": "COMPLETE_DRAFT_15_OF_15_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bf",
+      "title": "Ῥωμαϊκὴ Χρονική",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bf-source.json",
+      "status": "COMPLETE_DRAFT_2_OF_2_CI_PENDING"
+    },
+    {
+      "work_id": "qnq-ah",
+      "title": "Περὶ τῶν Διαφθορῶν τοῦ Λόγου",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qnq-ah-source.json",
+      "status": "COMPLETE_DRAFT_2_OF_2_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bj",
+      "ref": "1",
+      "label": "[5]",
+      "source_grc_sha256": "f1551228cbf7c0a25c47200755842b9d8428147c31a3185b30fa8fc7d47caa4f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Medical vocabulary σφάκελοι, ἀνεξαίνετο provisional; no retrospective diagnosis.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "2",
+      "label": "310",
+      "source_grc_sha256": "653192133c86decf6630266a03b8587cfe60454a6486f96a18f14d2705651319",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Poetic quotation translated separately; dream narrative distinguished from reported actions; 310 parallel witness agrees at opening.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A310/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "3",
+      "label": "311",
+      "source_grc_sha256": "4e71993dd4776318b5dddacb9b69a4fb2dab309dd4291699abb9dee11331c546",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical therapy only; Ἀμαλθείας κέρας allusion preserved; physician's recommendation contrasted with divine commands.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "4",
+      "label": "312",
+      "source_grc_sha256": "9f03484af7c504b24cb545801ccb3a2cd0bb7cfca8c53f302f3e6cec777e7ab6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "φθόη rendered as historical phthisis, not modern diagnosis; oracle and visions separately marked; νεῦρα may mean tendons/sinews, not necessarily modern nerves.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "5",
+      "label": "313",
+      "source_grc_sha256": "d2579dbfc4f1308f09c437880d40e6eec0cfaea9cb2b8b75458471b5bf884119",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical description of spasm and treatment; no retrospective diagnosis or modern therapeutic recommendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "6",
+      "label": "314",
+      "source_grc_sha256": "f8c1fd49100ea6fd171ca9561dc9e9eece02e3b4a0afc5c9a747de66df3da33c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "χρῆμα interpreted as unspecified substance; κάθαρσις τριῶν and οπός require lexical review; no modern recipe implied.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "7",
+      "label": "315",
+      "source_grc_sha256": "e2ff541f933000b6145905dfdd3d463da992374c66f4692c7b6a2512055a9618",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf p.315 parallel text checked; two forgotten ingredients explicitly not supplied; θηρείου and οἴσυπος historical terms.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "8",
+      "label": "316",
+      "source_grc_sha256": "a3f40c519663a9a988cc621bd03b3c8e1ce3bd9977ab40bcdae51b187c4f5841",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἡμίνα βασιλική and ἡμικοτύλιον preserved without modern volume conversion; title alternative preserved.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "9",
+      "label": "317",
+      "source_grc_sha256": "d04321f8658926ac8261fdecb0900c27f05a1f1502b94d951de28596f5d746b8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient diet and dental remedies are historical testimony only; ὀπός and στάχυς Ἰνδικός lexical identification provisional.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "10",
+      "label": "318",
+      "source_grc_sha256": "afb8352d9fa8c63a7804943c7a25f94b6b42a5906974b27251d151ab74f7dce3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Earthquake cessation attributed to deity by narrator, not asserted as causal history; geographical identification of Λάνειον pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "11",
+      "label": "319",
+      "source_grc_sha256": "a9ff04a3466662aeb741f9558ca2e5e48a943e300d33f97628189fe363b61775",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf p.319 parallel text checked; distinction between narrator, reported speech and vision maintained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2%3A319/"
+      ]
+    },
+    {
+      "work_id": "qwm-bj",
+      "ref": "12",
+      "label": "320",
+      "source_grc_sha256": "4823222b2709ec607be2f889473ecb68f1ab5197ab40b8b9da79e1d5a42715c7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Mystery ritual described as narrator's experience; difficult phrase καὶ προσαγαγούσης ἔτι provisional; no source restoration invented.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg025.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-sacred-words-qwm-bj",
+        "https://topostext.org/work/577"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "3",
+      "label": "559",
+      "source_grc_sha256": "884624eb0fb32b37d9d4db04eace6f20282d4931a39e9b7ec2d38d49ea7d1b64",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Odyssey 6.181–185 quotation; preserve bracketed phrase of pinned source.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "8",
+      "label": "564",
+      "source_grc_sha256": "40a79d8c4a69d8a2cd2015a201ebf34f9856b48ac6b0aed402da5bf41ef90011",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Athenian amnesty allusion; talant payment not converted; difficult syntax flagged.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "11",
+      "label": "567",
+      "source_grc_sha256": "f020dbc3c9721af56d00d1b434472f26b0a31e804a9656a33de94e47931899fd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cleomenes and Pentheus examples; difficult μισθὸν clause rendered provisionally.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "13",
+      "label": "569",
+      "source_grc_sha256": "96fa7f0dfe5d77caa6220da0208d2cf9fd5d83622a92d77fb24038f3acad8e92",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Iliad 2.655–656, 668–669 allusions; preserve wording of Aristides.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-au",
+      "ref": "15",
+      "label": "571",
+      "source_grc_sha256": "efd373eb4ef6ed762ad312882edf6bdd738fb290ad5901174060a23f1f438c0d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Pindar and Homer allusions; phrase ἐν ὑμῶν αὐτῶν syntactically difficult, provisional; no silent emendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg044.perseus-grc1",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/624"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "3",
+      "label": "378",
+      "source_grc_sha256": "b42deaf6a6a548ab018bc30047cf6b03bb714b41243a6d162274ad07b8dd8cca",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Sicilian expedition and Decelea context; τὴν Ἀττικὴν ἀποκρύψαντες provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "6",
+      "label": "381",
+      "source_grc_sha256": "c5b1872c2a75a198b539e3cf5eb32c1faca6c0d4156eaad598884b86b18f78ea",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Nicias' letter, Thucydides 7.8–15 allusion; rhetorical punctuation requires review.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "12",
+      "label": "387",
+      "source_grc_sha256": "587eb651bcb16c78c82dd00f969121fa085eb49590fc6587b119c2c46012cdd7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Achaea and Decelea; οἱ νῦν ἀπελθόντες and comparative syntax provisional.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-br",
+      "ref": "15",
+      "label": "390",
+      "source_grc_sha256": "30475343bd012bb8a13a8dccac9b10135d252c05c6d21f31e2b8639cbf932165",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Herms, mysteries, Egyptian expedition; no editorial addition of dates; ἄλλων φωνῶν difficult.",
+      "source_references": [
+        "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AGreekLit%3Atlg0284.tlg030.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "2",
+      "label": "402",
+      "source_grc_sha256": "c1e3edf1f1faf639aaeca7687dce3b4f9410b50d464d9b9e2fe65a5a154d509d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dindorf 50 p402 parallel passage matches. Pindar and Plato allusions; attribution of quotations based on syntax, independent verification pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg050.perseus-grc2%3A402/",
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/630"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "3",
+      "label": "403",
+      "source_grc_sha256": "d0c0d93c8148a5651736585dc406d86935ddcfbc7fe31745802aa289487a32ff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aesopic and theatrical comparisons; ξυστίς denotes garment, translation provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "9",
+      "label": "409",
+      "source_grc_sha256": "1381c901c842ec0963ea85a0816c7d200ee2040d7aaa95412beb92aabfe8cd68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric Hymn to Apollo quotation; preserve Aristides' wording; line-by-line collation pending.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "12",
+      "label": "412",
+      "source_grc_sha256": "37d68bb09a5f18e11609aea95a40c33b244946622e887613d7570dd2556a92bf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical derogatory comparisons preserved as authorial rhetoric, not editorial endorsement; κόρδαξ historical dance.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "13",
+      "label": "413",
+      "source_grc_sha256": "b722d2cb370f5cf6a9b996c6ad2d572439355d25f956f84e566d41683fdd5bad",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Cratinus and tragedy allusion; difficult ἀντὶ τοῦ clause provisional.",
+      "source_references": [
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2"
+      ]
+    },
+    {
+      "work_id": "qwm-ba",
+      "ref": "16",
+      "label": "416",
+      "source_grc_sha256": "d94a1ce15928a46b6e56583fa0f3c0e23d66a1e2cbfe325e7dfe9d2f6f07fc80",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Demosthenic counterfeit currency analogy; difficult ending about πανήγυρεις provisional; no silent amendment.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg050.perseus-grc2%3A402/",
+        "https://lyceum.quest/read/tlg0284.tlg050.perseus-grc2",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/630"
+      ]
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "3",
+      "label": "349",
+      "source_grc_sha256": "bafaef850a4412a776ca9ec0dcd59d710680f80e7352483169b3a4ee38e22ad0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀνακογχυλιάζειν provisionally interpreted as gargling; lexical review needed.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "5",
+      "label": "351",
+      "source_grc_sha256": "889b9813acd968eb8255b33a50d146874b30c768d27e8bf208c61da136f07231",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ὀρεωκόμος interpretation provisional; distinguish dream and narrated death.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "6",
+      "label": "352",
+      "source_grc_sha256": "920ac270f642ed90c84f324f6e40919e54f2a27185b8e5a05d7b5833dfac3859",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κοιναί, ἐπίβδαι difficult readings; no source emendation; dream of substitution is narrator's belief.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "9",
+      "label": "355",
+      "source_grc_sha256": "15d2e4faa7b95435ceeab4b3c87d226924e9af0f43c87195957be0453f23fecd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "κατὰ δέρμα literal provisional; ἐμπίδων interpreted as gnats.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "11",
+      "label": "357",
+      "source_grc_sha256": "35bf02d23d43aa955ef73e0bf9b3cf221610c029fcf81e9f3fca087a3e0c0a1a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Reported dream and attributed Hippocratic statement, not authenticated medical advice.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "12",
+      "label": "358",
+      "source_grc_sha256": "d37fc5944d9415a0510b26272d52adbbde32f049442b16e578f7126cc0150559",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical account of strenuous cold bathing, not recommendation; ancient hours and distance retained.",
+      "source_references": []
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "13",
+      "label": "359",
+      "source_grc_sha256": "95420d775732e4ce1c4542043a0609da829aede94ec6558ed8f5703f917854fd",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Perseus Dindorf 27 p.359 parallel checked; preserve dream frame.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg027.perseus-grc2%3A359/"
+      ]
+    },
+    {
+      "work_id": "qwm-bg",
+      "ref": "14",
+      "label": "360",
+      "source_grc_sha256": "82da951adb1a33747dcd681a0ceb266d1609688e8831046eb590a73b5436b29b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Temple of Plato appears within dream, not historical claim.",
+      "source_references": []
+    },
+    {
+      "work_id": "mmg-bf",
+      "ref": "1",
+      "label": "2b,252,F 1",
+      "source_grc_sha256": "e6cb1eb3ed72a18b013d366a61d1a30abb142027fe6cbf46155452fce189a71f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numerals translated as transmitted; (82) is editorial date marker, not ancient count; preserve historical discrepancies and restorations.",
+      "source_references": [
+        "https://www.attalus.org/translate/chronicles.html",
+        "https://eulogikon.org/works/anon-hist-frag-roman-chronicle-mmg-bf"
+      ]
+    },
+    {
+      "work_id": "mmg-bf",
+      "ref": "2",
+      "label": "2b,252,F 2",
+      "source_grc_sha256": "5ee8fc32e83090e5953eed1765ab450b019a82d03e8a92fd741448415386bed0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "All missing chronological numbers marked; υϙ * = 490 plus unresolved unit; no inferred chronology.",
+      "source_references": [
+        "https://www.attalus.org/translate/chronicles.html",
+        "https://eulogikon.org/works/anon-hist-frag-roman-chronicle-mmg-bf"
+      ]
+    },
+    {
+      "work_id": "qnq-ah",
+      "ref": "1",
+      "label": "73 (1t)",
+      "source_grc_sha256": "3ffbd65f9d884a756a21361d27b22093297e4dad3a81b4fa5beb1b84ad2e7e3f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source heading differs from catalog title; grammatical examples preserved in Greek; authorial prescription not presented as modern linguistic rule; last editorial reference continues in ref 2.",
+      "source_references": []
+    },
+    {
+      "work_id": "qnq-ah",
+      "ref": "2",
+      "label": "74",
+      "source_grc_sha256": "8625203c7884c6ea78d180665b94f2ea0111c1f7d7f1d245afb08287cace6af3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἀντικρύ/ἄντικρυς distinction as transmitted; disputed wording about sigma and authorial prescriptions retained for review; citation boundary preserved.",
+      "source_references": []
+    }
+  ],
+  "complete_draft_works": 7,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

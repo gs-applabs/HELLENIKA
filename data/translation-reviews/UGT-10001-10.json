@@ -1,0 +1,320 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-10",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 999,
+  "latest_subpackage": 1004,
+  "scope": "Aristides remaining Greek translation gaps, source recovery only with evidence",
+  "status": "WORD_THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10791,
+  "new_el_sections": 31,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 1000,
+      "work_id": "qwm-aj",
+      "sections": 5,
+      "words": 1950,
+      "qualifying_words": 1948,
+      "git_blob": "26c2b7c0932bfe73c2451daabe6daa03eb140af2"
+    },
+    {
+      "pass": 1001,
+      "work_id": "qwm-aj",
+      "sections": 4,
+      "words": 1512,
+      "qualifying_words": 1497,
+      "git_blob": "1fee5d69f23cbbccbff1d045acff8d4ee62b0805"
+    },
+    {
+      "pass": 1002,
+      "work_id": "qwm-cb",
+      "sections": 6,
+      "words": 1942,
+      "qualifying_words": 1942,
+      "git_blob": "3d0e21ee63a8e1ac609919898258f47468ba65f3"
+    },
+    {
+      "pass": 1003,
+      "work_id": "qwm-bs",
+      "sections": 6,
+      "words": 2005,
+      "qualifying_words": 1988,
+      "git_blob": "06dea34bb50c85a1c9522d9575cb64aa7ec6088e"
+    },
+    {
+      "pass": 1004,
+      "work_id": "qwm-bs",
+      "sections": 10,
+      "words": 3450,
+      "qualifying_words": 3416,
+      "git_blob": "aef1348b12d62ca13d37235f49c986d535881cdf"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-aj",
+      "title": "Συμμαχικὸς Β.",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Ἡρακλῆς",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
+      "status": "DRAFT_COMMITTED_TITLE_OVERLAY_CI_PENDING"
+    },
+    {
+      "work_id": "qwm-bs",
+      "title": "Πρὸς Καπίτωνα",
+      "source_sections": 16,
+      "source_file": "data/library-audit/P1002/87e704675cbf/aristides-qwm-bs-source.json",
+      "status": "COMPLETE_DRAFT_16_OF_16_CI_PENDING"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-aj",
+      "ref": "7",
+      "label": "496",
+      "source_grc_sha256": "e495426bdae6958d569d9bd4ef45bd330e35829ed60fc44448e7a0f3fda7ccc0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult τί μεῖζον ... εὑρήσετε construction translated provisionally; no source changes.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "9",
+      "label": "498",
+      "source_grc_sha256": "7f79ad6503409044cc7dfaee08145df5878b505dcadcc73c34e043a3ad56e152",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult final metaphor of advantage and clause εἰς κεφαλήν; rhetorical language retained.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "11",
+      "label": "500",
+      "source_grc_sha256": "591eb8d490e0e3300944581f543e1aced04d24f493cfcbd6ed1194a16bf02471",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult εἰς τὸ δέον and euphemistic parenthesis; provisional rendering, review required.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "12",
+      "label": "501",
+      "source_grc_sha256": "5107d538d0f1e0d8dc707339ae366cce9d119741ba6ee2591f7319d0c8c52232",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing δικαίως αὑτῷ καὶ μὴ ποιεῖν phrase difficult; provisional interpretation.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "13",
+      "label": "502",
+      "source_grc_sha256": "7c7c864b8f3e8d53379f842909de8ed715a6271b6b93c98dd05b99aa0dcb1d30",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Preserve bracketed transmitted sentence explicitly; difficult Φίλιππον accusative and conditional syntax flagged; ethnic rhetoric is the speaker's.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-aj",
+      "ref": "15",
+      "label": "504",
+      "source_grc_sha256": "1dd8032facf78a4f6f8fd6fe7e6554d7e56d84e991e9eb78a54910cfdd5d64d8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening σκέψασθε ... φύσιν appears syntactically irregular; provisional interpretation, no source changes.",
+      "source_references": [
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg039.perseus-grc1",
+        "https://pinakes.irht.cnrs.fr/notices/cote/47137/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/619"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "status": "TITLE_MISMATCH_RESOLVED_IN_CODE_CI_PENDING",
+      "original_title": "Ἰσθμικὸς εἰς Ποσειδῶνα",
+      "revised_title": "Ἡρακλῆς",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ],
+      "note": "Dindorf Or.5 = Keil Or.40; first and last passages and catalogue match. Wrong duplicate title of qwm-ay; qwm-ay is not changed. Canonical Greek and stable work ID preserved."
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "4",
+      "label": "34",
+      "source_grc_sha256": "5647bae3ac44ae443cc66421941ac59f15ff8990bd86c4eed027c7789e1e07bf",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult τὴν περιβόητον κλῆσιν construction and epithets; review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-cb",
+      "ref": "5",
+      "label": "35",
+      "source_grc_sha256": "0b525a65827788693d8551c3e8f6aae0a55e2682318990a2b4053ef79fcba7af",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult imagery of ἀπορροῆς and divine cults; no historical verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc2/",
+        "https://el.wikisource.org/wiki/%CE%9B%CF%8C%CE%B3%CE%BF%CE%B9/%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%AE%CF%82",
+        "https://medieval.lib.cam.ac.uk/catalogue/University%20Library/MS-DD-00004-00016",
+        "https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0284.tlg005.perseus-grc1"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "1",
+      "label": "[20]",
+      "source_grc_sha256": "d40e2c7d90a81b133848335e317e2a5184281d61ef8ba19b1a7994b896a43bec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening matched to Dindorf 47 p.315; ending markers treated as editorial, not prose. The conditional εἰ δὲ μὴ ἐγγὺς needs review; no Greek emendation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "2",
+      "label": "316",
+      "source_grc_sha256": "e263c4a064e849bd1d86554d001a361ee75aa2e799b0157b922e85e6690c9bf5",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "ἐκ τρίτων and the pastoral metaphor τὸν αὐτὸν ... βουκολεῖς require independent review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "3",
+      "label": "317",
+      "source_grc_sha256": "a42b6de1c7118d157852dd5040516db80ab3dbdb8caaf0ceee5a67d6aaa15855",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Aeschylus shield allusion; uncertain syntax in the mutual goodwill passage and Stesichorus conditional retained conservatively.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "4",
+      "label": "318",
+      "source_grc_sha256": "f4b1b0ec6bd50e999b30ea2442fd036b3a8e6899357dc947f5187051c1c3e190",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Λίωνος in pinned text versus subsequent Δίωνι; rendered as Dion provisionally and flagged, not amended. Bracketed repeated clause retained explicitly; verify against printed edition.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "6",
+      "label": "320",
+      "source_grc_sha256": "d0ac13a4fc5bde06c20c95ea03ef33e944c09cdd98d7605cdc1599cfe172f511",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Plato Laws 829a identified and compared with Burnet and UCL digital edition: Aristides quotes μὴ ἀδικεῖν ἄλλους while the consulted Plato text reads μήθ’ ἑαυτοὺς ἀδικεῖν; τελέως ἔχειν vs τελέως σχεῖν also differs. Translate Aristides as transmitted; do not silently harmonize the quotation. Independent review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2%3A315/",
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0059.tlg034.perseus-grc2%3A8/",
+        "https://hodoi.fltr.ucl.ac.be/concordances/platon_lois_08/lecture/2.htm"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "8",
+      "label": "322",
+      "source_grc_sha256": "d24728e61ad1d1549a76d94051194bf3071d85dcbeb0187f53b0678cddcd816d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The sequence οὐ τὸν βίον ... σεμνύνοντος is syntactically difficult: provisional reading explicitly flagged; Pindar citation requires separate source verification.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "11",
+      "label": "325",
+      "source_grc_sha256": "bdee05c580519180a8e6d071a80065d09729547dd77e5bdd0021aa0d5c3d92ec",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Alcibiades I 118c–119a and hypothetical abridgement distinguished from actual quotation; attribution of charges to Socrates is the author's argument.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/",
+        "https://www.openplato.org/alcibiades/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "12",
+      "label": "326",
+      "source_grc_sha256": "f604d855863fdae4b5ba16d76d30780043b40deeb78d5c7819c21949ab7d9b2c",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Parmenides 127b; Republic 398a and Book X allusions identified; χελιδόνος τιμή and phrase ἀπὸ τῶν ὀνομάτων require review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "15",
+      "label": "329",
+      "source_grc_sha256": "8ce7f2634d7b896ef04881324555d11b41692b747bf0f7fe3c12cb84e52d2723",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Homeric and Platonic allusions retained; εἰδώλων δὲ πλέον πρόθυρον and πλέον ... συνῄδεσαν interpretive review pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-bs",
+      "ref": "16",
+      "label": "330",
+      "source_grc_sha256": "e2dc7d0686df214fd4844b873b251c0424e90d198f84508ababe9e062b9906f2",
+      "status": "CATALOGUE_END_VERIFIED_INDEPENDENT_REVIEW_PENDING",
+      "note": "Cambridge Trinity O.4.3 catalogue explicitly matches the final clause; Uppsala Gr.14 ends earlier due to lost leaves. No missing ending inferred. Symposium chronological argument rendered as author's claim; indefinite dates retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg047.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003",
+        "https://manuscripta.se/ms/100014",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/627/read?version=1222"
+      ]
+    }
+  ],
+  "complete_draft_works": 3,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

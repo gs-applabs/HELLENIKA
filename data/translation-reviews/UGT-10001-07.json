@@ -1,0 +1,225 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-07",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 986,
+  "latest_subpackage": 989,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 12297,
+  "new_el_sections": 33,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 987,
+      "work_id": "qwm-bc",
+      "sections": 13,
+      "words": 4549,
+      "qualifying_words": 4549,
+      "git_blob": "c1e66a2fe24a131094fef4f8f9ee7f4521753061"
+    },
+    {
+      "pass": 988,
+      "work_id": "qwm-ab",
+      "sections": 8,
+      "words": 3033,
+      "qualifying_words": 3036,
+      "git_blob": "53e578116b83166626b0ed8f264fc6f90ee8daab"
+    },
+    {
+      "pass": 989,
+      "work_id": "qwm-ab",
+      "sections": 12,
+      "words": 4711,
+      "qualifying_words": 4712,
+      "git_blob": "07e380f50b6e257c5d982bba93d1b8ba486f8454"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-bc",
+      "title": "Πρεσβευτικὸς πρὸς Ἀχιλλέα",
+      "source_sections": 13,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-bc-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-ab",
+      "title": "Λευκτρικὸς Α.",
+      "source_sections": 20,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ab-source.json",
+      "status": "DRAFT_COMMITTED"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-bc",
+      "ref": "4",
+      "label": "428",
+      "source_grc_sha256": "db0e9800b1799d357d9c34e36a07ad6d96120e5e8480ce11cbe37928d526c6c0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult phrase τὴν σαυτοῦ γνωρίμην requires review; Chryseis/Briseis contrast.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "6",
+      "label": "430",
+      "source_grc_sha256": "811818c93336c74b0e0ee73733e32928654916e968163907514656591e9f984f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Deidameia and the two fates; difficult phrase τὴν μητέρα σου ποιεῖσθαι requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "8",
+      "label": "432",
+      "source_grc_sha256": "ba72fd80d169c94ad419e3c335285a947443952e26710fcef657855f19ef72d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gift and reward versus justice; ambiguous τῶν χειρόνων clause marked for review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "10",
+      "label": "434",
+      "source_grc_sha256": "ec31568ab5ad4d921837b7e4116a0b6bf28183b7d3447b42c4d8804d2d20d7d3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Epeius, Thersites, Scyros and Nereids; difficult final irony about Priam and Nestor.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-bc",
+      "ref": "12",
+      "label": "436",
+      "source_grc_sha256": "cadc4e3c859f6d860f6b449c45449a9115d40c3b70f7d3b07307d10ff46733e1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Chiron's moral teaching; pronoun and referent in ὃς τοὺς μὲν ἐχθρούς requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg052.perseus-grc2/",
+        "https://corpus.arkhaion.art/en/thesauros/literature/oratory/632"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "2",
+      "label": "408",
+      "source_grc_sha256": "8b30c36ef0a32c12368b8700835c62bee0f589f247d0092a2db0a814daf6911b",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Θηραῖοι in source instead of expected Θηβαῖοι; retain and explicitly mark pending collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "4",
+      "label": "410",
+      "source_grc_sha256": "32779c73d8cfb0ed528b76ae033f954091e69d28beb461d3409c4582ac3f5fba",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Difficult printed ἀφιγαένης: probable corruption, no canonical alteration.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "5",
+      "label": "411",
+      "source_grc_sha256": "0c3030dde1f28a6fe6f44a9b3995bce80f2788328290ee01a82270bf88a2f13e",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Reciprocal justice and limit of retaliation; anomalous τό τις ἢ τὸ ποιήσας requires collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "6",
+      "label": "412",
+      "source_grc_sha256": "1d58a981389d564dc4459d9e23b6757cee2774fea3e3e74dc49e9c9a45fdd340",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "King's Peace and Athenian rhetoric; final clause τὸ γοῦν ἀξίωμα requires review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "11",
+      "label": "417",
+      "source_grc_sha256": "a3c2575ba200fcd70881548e3c041e79c77dd65cc831df45705a1f971b0de2f4",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Opening conditional has difficult syntax; review exact force of ὀφείλομεν.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-lacedaemonians-qwm-ab"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "15",
+      "label": "421",
+      "source_grc_sha256": "86f0c9149670febeb9bcb203095577829eaf54fe1d285515319459b9cd020889",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Reported claim about Epaminondas distinguished from speaker's conclusion.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-lacedaemonians-qwm-ab"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "18",
+      "label": "424",
+      "source_grc_sha256": "f65ea6139f88dc75062642b680e21bf48570c097d763e6d9e627d4cba3b20028",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Seriphos and ancestral trophies; no historical validation inferred.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-lacedaemonians-qwm-ab"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "19",
+      "label": "425",
+      "source_grc_sha256": "2871fca792e71865ed1d30b0586660a77af8903e0f2c57a34e214affabadfb03",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Marathon inscription and mythic precedents; distinguish rhetorical from epigraphic evidence.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2/",
+        "https://eulogikon.org/works/aristides-orator-leuctrian-lacedaemonians-qwm-ab"
+      ]
+    },
+    {
+      "work_id": "qwm-ab",
+      "ref": "2",
+      "label": "408",
+      "source_grc_sha256": "8b30c36ef0a32c12368b8700835c62bee0f589f247d0092a2db0a814daf6911b",
+      "status": "OPEN_VARIANT_ATTESTED_DIGITAL_EDITION",
+      "note": "Θηραῖοι also appears in Perseus Dindorf digital text, p.408; likely variant/error, independent printed image and critical edition not yet collated. Do not silently normalize.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg033.perseus-grc2%3A408/"
+      ]
+    }
+  ],
+  "complete_draft_works": 2,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

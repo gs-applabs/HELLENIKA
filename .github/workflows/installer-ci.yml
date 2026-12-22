@@ -94,15 +94,40 @@ jobs:
             $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
             "$hash  $setup" | Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY
             $target=Join-Path $env:TEMP ('Hellenika-setup-test-'+[Guid]::NewGuid().ToString('N'))
+            $registration='HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\HELLENIKA-CI-TEST_is1'
+            if (Test-Path -LiteralPath $registration) { throw 'Existing fixture registration: refusing unrelated installation' }
             $p=Start-Process (Join-Path $pwd $setup) -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=""$target""" -Wait -PassThru
             if ($p.ExitCode -ne 0) { throw "Setup failed: $($p.ExitCode)" }
             if ((Get-FileHash "$target/HELLENIKA.exe").Hash -ne (Get-FileHash ci-fixture/HELLENIKA.exe).Hash) { throw 'Installed file mismatch' }
+            $marker=Join-Path $target 'unmanaged-repair-fixture.txt'
+            [IO.File]::WriteAllText($marker,'synthetic unmanaged fixture')
+            $markerHash=(Get-FileHash -LiteralPath $marker).Hash
+            $expected=@{}
+            foreach ($relative in @('HELLENIKA.exe','Opsis.UI.Wpf.dll','Data/hellenika-content.zip','Data/Manuscripts-Volume-A.pdf')) {
+              $expected[$relative]=(Get-FileHash -LiteralPath (Join-Path $target $relative) -Algorithm SHA256).Hash
+            }
+            [IO.File]::AppendAllText((Join-Path $target 'HELLENIKA.exe'),'R41 disposable corruption')
+            Remove-Item -LiteralPath (Join-Path $target 'Opsis.UI.Wpf.dll'),(Join-Path $target 'Data/hellenika-content.zip')
+            foreach ($phase in @('repair','repair-repeat')) {
+              $p=Start-Process (Join-Path $pwd $setup) -ArgumentList '/REPAIR /VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+              if ($p.ExitCode -ne 0) { throw "$phase failed: $($p.ExitCode)" }
+              foreach ($relative in $expected.Keys) {
+                if ((Get-FileHash -LiteralPath (Join-Path $target $relative) -Algorithm SHA256).Hash -ne $expected[$relative]) { throw "$phase payload mismatch: $relative" }
+              }
+              if ((Get-FileHash -LiteralPath $marker).Hash -ne $markerHash) { throw "$phase changed unmanaged fixture" }
+              if ((Get-ItemProperty -LiteralPath $registration).InstallLocation.TrimEnd('\') -ne $target.TrimEnd('\')) { throw "$phase changed registered location" }
+              Write-Host "PASS $setup $phase restored exact tested payload and unmanaged fixture"
+            }
             foreach ($arg in @('--verify-corpus','--smoke-ui','--smoke-reader')) {
               $p=Invoke-AppCheck "$target/HELLENIKA.exe" $arg
               if ($p.ExitCode -ne 0) { throw "Installed app failed: $arg" }
             }
             $p=Start-Process "$target/unins000.exe" -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
-            if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Uninstall failed' }
+            if ($p.ExitCode -ne 0 -or (Test-Path "$target/HELLENIKA.exe") -or (Test-Path -LiteralPath $registration)) { throw 'Uninstall failed' }
+            $p=Start-Process (Join-Path $pwd $setup) -ArgumentList '/REPAIR /VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+            if ($p.ExitCode -eq 0 -or (Test-Path "$target/HELLENIKA.exe") -or (Test-Path -LiteralPath $registration)) { throw 'Absent repair was not refused' }
+            if ((Get-FileHash -LiteralPath $marker).Hash -ne $markerHash) { throw 'Uninstall or denied repair changed unmanaged fixture' }
+            Remove-Item -LiteralPath $marker
           }
       - name: Record external setup and bootstrap SHA-256
         shell: powershell

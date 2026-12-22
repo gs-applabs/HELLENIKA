@@ -1,0 +1,243 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-08",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 989,
+  "latest_subpackage": 994,
+  "scope": "New complete modern Greek translation prose only; no English, metadata, source text, identical duplicated coverage, or notes as production.",
+  "status": "WORD_THRESHOLD_MET_DRAFT_READBACK_AND_CI_PENDING",
+  "new_el_words": 10375,
+  "new_el_sections": 27,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately.",
+  "subpackages": [
+    {
+      "pass": 990,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1880,
+      "qualifying_words": 1875,
+      "git_blob": "e597df411327998cbdcc9e59f6892c1ca922e600"
+    },
+    {
+      "pass": 991,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1973,
+      "qualifying_words": 1972,
+      "git_blob": "6c4375da19cbec8dff0f7782630295e08f370145"
+    },
+    {
+      "pass": 992,
+      "work_id": "qwm-ah",
+      "sections": 6,
+      "words": 2311,
+      "qualifying_words": 2309,
+      "git_blob": "0b52d85fba87f0a31894753708419ed39f0dd361"
+    },
+    {
+      "pass": 993,
+      "work_id": "qwm-ah",
+      "sections": 5,
+      "words": 1903,
+      "qualifying_words": 1904,
+      "git_blob": "9901ad5010301269f5321e4cf194561a1bb4fd2f"
+    },
+    {
+      "pass": 994,
+      "work_id": "qwm-an",
+      "sections": 6,
+      "words": 2317,
+      "qualifying_words": 2315,
+      "git_blob": "2dacbfe4fd6ff2073fad3ac2da6d53bd89d4fb59"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-ah",
+      "title": "Λευκτρικὸς Β.",
+      "source_sections": 21,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-ah-source.json",
+      "status": "DRAFT_COMMITTED"
+    },
+    {
+      "work_id": "qwm-an",
+      "title": "Περὶ τοῦ πέμπειν βοήθειαν τοῖς ἐν Σικελίᾳ",
+      "source_sections": 13,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-an-source.json",
+      "status": "PARTIAL_DRAFT_6_OF_13"
+    },
+    {
+      "work_id": "qwm-by",
+      "title": "Συμμαχικὸς Α.",
+      "source_sections": 14,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-by-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-aj",
+      "title": "Συμμαχικὸς Β.",
+      "source_sections": 15,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-aj-source.json",
+      "status": "PENDING"
+    },
+    {
+      "work_id": "qwm-cb",
+      "title": "Heracles / mislabeled Isthmian",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P981/a4e67255499b/aristides-qwm-cb-source.json",
+      "status": "BLOCKED_SOURCE_TITLE_MISMATCH"
+    }
+  ],
+  "source_audit": "Canonical Aristides full inventory P981/a4e67255499b; check live index on each continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "qwm-ah",
+      "ref": "3",
+      "label": "429",
+      "source_grc_sha256": "d7e41f81d91aa40a93c448fb925273a196c3c6696b484b2fd7cce5bfc9d67444",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "The broken-off clause αἷς is rendered as interrupted speech, not reconstructed.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "4",
+      "label": "430",
+      "source_grc_sha256": "2f2b2ce338597c6d00da9d1bac8921df3725aaf5d4b38fd039853f59564ddc86",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed εἰ μὲν treated as variant repetition; final question explicitly retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "5",
+      "label": "431",
+      "source_grc_sha256": "a8c8eacfc900715c3304cf6c2c14d9706bacc5d07e055c6c94f07dfd4aa39459",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Bracketed ἡμέρα καὶ καιρὸς not silently interpreted as continuous prose; textual collation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "6",
+      "label": "432",
+      "source_grc_sha256": "54e356defde56935eef687b43bc4c0de71b92338ed4f8f75639181be6c68372d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinguish lawful redress from vindictiveness; last participial clause needs independent interpretation review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "14",
+      "label": "440",
+      "source_grc_sha256": "32fbcb4f8f26e184acb656abcfa1ab624140c3fb73d4ec0798204208588420ac",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult κληρονομοῦντες construction; interpretation remains open.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "15",
+      "label": "441",
+      "source_grc_sha256": "24c8be90401db27e5ba4ebc4c8297ffb5a7be916284ec2a393d8544fa650dff7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Myronides and the two Athenian factions; wording of ἀζήμιον merits review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "18",
+      "label": "444",
+      "source_grc_sha256": "c0491dd9a2d34969d590df45a19e6759cd305492c8c507553d33ad43bf4a9007",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Printed μονίζω likely error for νομίζω; preserve canonical text and flag for collation.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "19",
+      "label": "445",
+      "source_grc_sha256": "36aa6f6bd6a6d4b7ca1f66d7e3c3be9ddb0ae9d11cec8c5c4cd27edecb6b3e30",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical and religious claims retain the speaker's voice; difficult ἐκφεύγωσιν clause marked.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-ah",
+      "ref": "21",
+      "label": "447",
+      "source_grc_sha256": "0b21899561bb53415373a0b80e2f26a20a4d0677edf2d91214eac4273fa036d5",
+      "status": "OPEN_SOURCE_VARIANT_REVIEW",
+      "note": "Printed βελουλεῦσθαι likely corruption; final oath and conditional are retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg034.perseus-grc2/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "2",
+      "label": "364",
+      "source_grc_sha256": "d6d2086d9e1e858e4461cc0a9f51901e0a38dce054a4ddb93681c7b9818acfff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Difficult εἰ προῄσθοντο ... ἐξ ἴσου clause; interpretation pending.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "3",
+      "label": "365",
+      "source_grc_sha256": "3e12049ec9f78d73ffce6d1bc5bf4b0dfb4aeb435c0279f0b7b03601c38d9258",
+      "status": "OPEN_SOURCE_LACUNA_REVIEW",
+      "note": "Visible * * lacuna retained explicitly; no invented supplement. Printed text and manuscript collation required.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    },
+    {
+      "work_id": "qwm-an",
+      "ref": "6",
+      "label": "368",
+      "source_grc_sha256": "9e507c60e940cc7facfd3e804b63ccb2489e3d2cccbd4dd1442fa4ddb28a8fc2",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "The speaker's disparaging generalization about enslaved people is contextualized as ancient rhetoric, not endorsed. Difficult ἐξ ἀρχῆς and closing clause merit review.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg0284.tlg029.perseus-grc2%3A363/",
+        "https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-O-00004-00003"
+      ]
+    }
+  ],
+  "complete_draft_works": 1,
+  "technical_certification": "PENDING_CURRENT_COMMIT"
+}

@@ -1,0 +1,648 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-14",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "baseline_pass": 1036,
+  "latest_subpackage": 1046,
+  "scope": "Complete pinned catalogue records: ancient metrics, patristic fragment and grammatical accentuation",
+  "status": "THRESHOLD_MET_DRAFT_CI_PENDING",
+  "new_el_words": 10295,
+  "new_el_sections": 39,
+  "remaining_minimum_words": 0,
+  "word_count_method": "Unicode letter-based word count excluding square-bracket editorial glosses; existing index uses whitespace counts separately. Greek grammatical exempla retained and counted by existing method, not independently translated words.",
+  "subpackages": [
+    {
+      "pass": 1037,
+      "work_id": "ppu-aa",
+      "sections": 6,
+      "words": 1175,
+      "qualifying_words": 1164,
+      "git_blob": "cfe440a019cb0fe6ecea1f5eb9be908d1e9072f2"
+    },
+    {
+      "pass": 1038,
+      "work_id": "qsg-bx",
+      "sections": 3,
+      "words": 1431,
+      "qualifying_words": 1421,
+      "git_blob": "7abb791c0d65d91419bac6811c8fb1e95ecf8d9d"
+    },
+    {
+      "pass": 1039,
+      "work_id": "vdq-ah",
+      "sections": 4,
+      "words": 920,
+      "qualifying_words": 910,
+      "git_blob": "238bab467d2ab8ce6c5048749b5b8860c57d7b5f"
+    },
+    {
+      "pass": 1040,
+      "work_id": "jho-ac",
+      "sections": 3,
+      "words": 1194,
+      "qualifying_words": 1193,
+      "git_blob": "276021d2aad1da3f4ef6560c87ecf9dce8579e45"
+    },
+    {
+      "pass": 1041,
+      "work_id": "rhg-au",
+      "sections": 3,
+      "words": 872,
+      "qualifying_words": 872,
+      "git_blob": "3dd74e208d33c77e02db56c8a7a9fb3a7bd3a203"
+    },
+    {
+      "pass": 1042,
+      "work_id": "qmm-at",
+      "sections": 7,
+      "words": 1192,
+      "qualifying_words": 1164,
+      "git_blob": "d62bf16c4662af0bc2e74c74ab228e86950f6ca0"
+    },
+    {
+      "pass": 1043,
+      "work_id": "mmg-bi",
+      "sections": 5,
+      "words": 1120,
+      "qualifying_words": 1100,
+      "git_blob": "0554ddc5d43980f6d939abb4714e5dc8b0bab008"
+    },
+    {
+      "pass": 1044,
+      "work_id": "tva-ab",
+      "sections": 4,
+      "words": 1039,
+      "qualifying_words": 1032,
+      "git_blob": "32a772cd3daddd326123f72df029be431d9732ae"
+    },
+    {
+      "pass": 1045,
+      "work_id": "taq-aa",
+      "sections": 2,
+      "words": 667,
+      "qualifying_words": 570,
+      "git_blob": "55f5d33e31607ca5b5718ffa751e1d3fc9b57286"
+    },
+    {
+      "pass": 1046,
+      "work_id": "ayq-ad",
+      "sections": 2,
+      "words": 865,
+      "qualifying_words": 869,
+      "git_blob": "377c93b2b3879812dacb2d17dd0937a613e8b207"
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "ppu-aa",
+      "title": "Κεφάλαια εἰς τὴν Προοίμιον Σχολίων εἰς Πινδάρου",
+      "source_sections": 6,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ppu-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qsg-bx",
+      "title": "Περὶ τοῦ Κόσμου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qsg-bx-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "vdq-ah",
+      "title": "Περὶ τόνου",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-vdq-ah-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "jho-ac",
+      "title": "Βίος Πλουτάρχου",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-jho-ac-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "rhg-au",
+      "title": "Περὶ σχημάτων",
+      "source_sections": 3,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-rhg-au-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "qmm-at",
+      "title": "Περὶ τῶν ἰδίων δογμάτων",
+      "source_sections": 7,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-qmm-at-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "mmg-bi",
+      "title": "Περὶ Ἁννίβα",
+      "source_sections": 5,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-mmg-bi-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "tva-ab",
+      "title": "Ἐπίδειξις Εὐαγγελική, Ἀποσπάσματα Βιβλίου ΙΕʹ",
+      "source_sections": 4,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-tva-ab-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "taq-aa",
+      "title": "Ἐπιστολὴ πρὸς Εὐλόγιον",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-taq-aa-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    },
+    {
+      "work_id": "ayq-ad",
+      "title": "Γνῶμαι",
+      "source_sections": 2,
+      "source_file": "data/library-audit/P1002/87e704675cbf/short-extra-ayq-ad-source.json",
+      "status": "COMPLETE_DRAFT_CI_PENDING"
+    }
+  ],
+  "source_audit": "Pinned P1002 per-work inventory; check live index on continuation.",
+  "independent_philological_certification": "PENDING",
+  "source_findings": [
+    {
+      "work_id": "ppu-aa",
+      "ref": "1",
+      "label": "306 (12t)",
+      "source_grc_sha256": "f63f6fa61d9132f0b0270e1e52abfd6727daf52204ea0a232a782c58276ea1c9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Capitula a–b; ancient cosmological explanation retained. Chapter b and c give different directions of movement; do not harmonize.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "2",
+      "label": "307",
+      "source_grc_sha256": "c9d9d2bdc2c77e2f18cc0cfeff715a57e868f11397339fae8befdfb9b0171d36",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Capitula c–d; 4+8+16=28; source's account of chorus movement differs from b.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "3",
+      "label": "308",
+      "source_grc_sha256": "a453b4ecf9e17f9a8dad1eb0fe5d44cf1e7f0a30380f1da44212f9addfe4aa8f",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Digital metrical signs lack many breves. Translation follows explicit verbal descriptions, not invented source symbols. Original examples retained; choriamb clause uncertain.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "4",
+      "label": "309",
+      "source_grc_sha256": "309900dea139600a39b32e5dcde8cac8c1aebc88a928dcd67dc33e3200671c0b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Complete 16 tetrasyllabic feet with 4 epitrites and dispondee; arithmetic ratio 4:3 preserved.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "5",
+      "label": "310",
+      "source_grc_sha256": "d0c0697646892fd83b85589e7af2f9fc15977b462c40344addf071b69d7fc6bc",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Preserve source's eight-name list and subsequent mention of Sappho without silently adding her to list.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "ppu-aa",
+      "ref": "6",
+      "label": "311",
+      "source_grc_sha256": "7196c886ca6d37aef2dcb2800866f10e887ac037ea99a9cf0a636f3792673c55",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Syntax of opening definition difficult; provisional interpretation. Ptolemy's identity disputed; Montanari discusses transmission.",
+      "source_references": [
+        "https://doi.org/10.1515/9783110772371-005",
+        "https://cts.perseids.org/read/greekLit/tlg5034/tlg001d/perseus-grc1/8.26-8.100"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "78a13c2f4aaa9ccd5fc3755ec6ee892d64241a76092428eedd28bd4191186ed7",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Complete pinned catalogue fragment only; not entire lost De universo. Traditionally ascribed to Hippolytus, also transmitted under Josephus; authorship uncertain. Migne/ANF parallel identification. Source pronoun inconsistency explicitly marked.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "6e245fdc48dfeb25221a4e20077c21dbc484905b7bdbbc8020612d9429d9309a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical Christian eschatological argument translated as author's theological position. ANF shorter witness does not establish full collation of this longer Greek version; disputed syntax retained.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "qsg-bx",
+      "ref": "3",
+      "label": "(100)",
+      "source_grc_sha256": "a1d27ee6c6497bd8462092acf13a0476f4934c8eb08f72c47c25e174711b6856",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Closing biblical paraphrase follows pinned Greek; no modern copyrighted translation imported.",
+      "source_references": [
+        "https://mignereadingroom.org/PG/10/hippolyti_adversus_graecos/",
+        "https://ccel.org/ccel/hippolytus/fragments/anf05.iii.iv.ii.iii.html",
+        "https://www.roger-pearse.com/weblog/2024/09/26/pseudo-josephus-a-discourse-to-the-greeks-concerning-hades-an-investigation/",
+        "https://sophiascriptura.com/fathers/hippolytus-contra-graecos/1/?hl=13"
+      ]
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "1",
+      "label": "198 (1t)",
+      "source_grc_sha256": "13dea345db27635e59a753aa5b64920fbbac8f29cfdbbc2368cccb3714071c3a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Source heading identifies Theodosius Alexandrinus; manuscript reference as transmitted. Original grammatical forms retained as examples, not modern vocabulary.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "2",
+      "label": "199",
+      "source_grc_sha256": "1b6fe1ad1de0f8bca6dfbf1c1700830c30160b22956fc8857ccca0afba2951f1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical accent rules; source sic readings and examples kept, independent witness still to be verified.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "3",
+      "label": "200",
+      "source_grc_sha256": "6c4f20d6d4670a564b1aa02ef657949032138f97663c1de3dd74144123caf2a3",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Rare example διΐ preserved as transmitted; historical terminology.",
+      "source_references": []
+    },
+    {
+      "work_id": "vdq-ah",
+      "ref": "4",
+      "label": "201",
+      "source_grc_sha256": "02b90504be43d7f7b14207b0d2a6b5ec203d85f06aa0bf0b20f96f7b108a2138",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Distinguish optative and infinitive; source's exceptions retained, independent collation pending.",
+      "source_references": []
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "145566ef10c1397faed1a0cd255a0be21b0cec917aeef840c4d45259f76a5dff",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Title Βίος Πλουτάρχου is a catalogue ambiguity: the text is Pseudo-Plutarch's Life of Homer. Allen and Durham identify the tradition. jho-aj substantially overlaps refs 1–2 and is not counted here a second time.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "2",
+      "label": "1 (50)",
+      "source_grc_sha256": "a2b1f4e58c655047a080eee1c599e7e4d6fc3e172d53785259d9edcdc25bd86a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Second half of oracle and variants of Homeric death/attribution as transmitted; literary traditions not verified biography.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "jho-ac",
+      "ref": "3",
+      "label": "2",
+      "source_grc_sha256": "07b50f0efd1bbeb2a21f0cdcd1b4faa76151f03b7bdaa1f2b56d866b37e57081",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Separate opening of the second pseudo-Plutarchan Life; full catalogue record, not full De Homero II. Chronological tension retained.",
+      "source_references": [
+        "https://beta.perseus.tufts.edu/urn%3Acts%3AGreekLit%3Atlg1805.tlg002.1st1K-grc1%3A1/",
+        "https://livingpoets.awh.durham.ac.uk/w/index.php/Pseudo-Plutarch%2C_Life_of_Homer_1.1-5"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "1",
+      "label": "3.171.(1t)",
+      "source_grc_sha256": "f6d33d91b776dc08a687222c218aadbb5e0fc1341220bf01450e59dc50d36394",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Spengel RhG III 171–173, not Herodian P1036. Syntactic examples retain source forms where modern Greek could erase the phenomenon; classification as transmitted.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "2",
+      "label": "3.172",
+      "source_grc_sha256": "69baf2226e3889ac27d30473bc088ad2cbf0a0aa8a410f01390d1be0c6342f98",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Greek agreement and zeugma examples deliberately retain grammatical disagreement; unusual rendering provisional.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "rhg-au",
+      "ref": "3",
+      "label": "3.173",
+      "source_grc_sha256": "3a71232c395756ba0ac427e5cc6f5346ebfa7ab56e9eb206989adaa88c2f1f9d",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Technical terminology distinguished from contemporary rhetorical taxonomy. The supplied record covers the eight syntax figures only.",
+      "source_references": [
+        "https://ancientlibrary.net/anonymous-on-figures/",
+        "https://scholarlyeditions.brill.com/sggo/abbrev_ge/",
+        "https://www.digitale-sammlungen.de/en/details/bsb10239489"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "1",
+      "label": "1 (t)",
+      "source_grc_sha256": "e57256d70d2b5a777c854e676cb6e9560e03822057818a3ba0b2260e7dbec812",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Fragment record, not complete recovered treatise. Ancient innate heat theory, not current medicine.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "8efd908602514cc7ac1b6f459a7fc33748217dca8fa0e6cf1c506f74f70a4fb9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial restorations in angle brackets rendered as supplied; no independent witness established.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "3",
+      "label": "4",
+      "source_grc_sha256": "a75d2578b32982b18c8a4d7340e0f24f554df1f6721031ded92fb9e72c05c416",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Discontinuous numbering of fragments retained; no missing chapter invented.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "4",
+      "label": "6",
+      "source_grc_sha256": "8c8091f33602fc6bf5191da3355c623f55e30dd4e5bbc8165ebfb33c0aa2337b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Historical physiology, not medical guidance.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "5",
+      "label": "7",
+      "source_grc_sha256": "b34c6b5f1f88051d5faaf8db9c4037a87f7bd13777a6fa653213c2ec091f3ab8",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initial lacuna and internal gap preserved. Historical surgical claims are not valid medical instructions; no restoration claimed.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "6",
+      "label": "8",
+      "source_grc_sha256": "5896672d5c656534c388eea7b63ff95ca7c7a0547bf9381a316a674ac60d27ad",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ancient pharmacological and physiological claims preserved as historical text, not treatment recommendations. Crux τοῖσδ’ flagged. Matching digital collection checked; modern edition not used as translation source.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "qmm-at",
+      "ref": "7",
+      "label": "9",
+      "source_grc_sha256": "c02dec4a363d2b52bf254b150caaf23d17b10c382c1e3d875db1aab9bdba6891",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gap in embryological argument retained. Full modern critical-edition alignment not established.",
+      "source_references": [
+        "https://ancientlibrary.net/galen-on-my-own-opinions-fragments/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK613947/"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "1",
+      "label": "2b,180,F 1",
+      "source_grc_sha256": "27b1487dc5545a595afdfff421115a403a73afaf98889d7e33ce1f88173074be",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "FGrHist 180 testimony excerpts of Polybius, not independent surviving narrative. Ellipsis between III 6 and III 30 is selection omission, not necessarily lost Greek.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "2",
+      "label": "2b,180,F 2",
+      "source_grc_sha256": "9ca1b61a0bec859f519a4330882380239cf845d259e8dd89be5a2fd14e2c6e8a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Parallel continuous text exists; excerpts preserved as selected. No missing sentences added or counted.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "3",
+      "label": "2b,180,F 3",
+      "source_grc_sha256": "4a9a154c2175d6458017a2539acb2c8eeb330ac724bdc7db0010ed9f43fd51a1",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Author's polemic on historiography; no claim to independent biographical verification.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "4",
+      "label": "2b,180,F 4",
+      "source_grc_sha256": "e6059f33037563235f7d87f3a7e5cd0c21bacee94148ea1e349f6b063db58691",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Editorial parenthetical identification translated; source selection distinct.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "mmg-bi",
+      "ref": "5",
+      "label": "2b,180,F 5",
+      "source_grc_sha256": "26a36f45b1ead29c695597f32084057bd38aaff10daf4b2a216ed5cd1c540ec0",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Ellipses are excerpt boundaries. Carthage in Iberia denotes New Carthage; source text preserved. Potential overlap with full Polybius editions must be checked before corpus-wide unique word counting.",
+      "source_references": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/9%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10%2A.html",
+        "https://penelope.uchicago.edu/thayer/e/roman/texts/polybius/home.html"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "1",
+      "label": "1",
+      "source_grc_sha256": "d2f39f46b935891d82b5054571ab26f09d3f81971384f0f07d33a8b37f4cdd68",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Surviving Book XV fragments only. Interpretive identification of kingdoms is Eusebius' theological reading. Explicit gap at ending retained; no independent Greek collation yet.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "2",
+      "label": "2",
+      "source_grc_sha256": "dc32fa031d1be79137a026930f6789fc4bce891436e17b8f4b1257d7f327caa9",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Initial break preserved; not a reconstructed sentence.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "3",
+      "label": "3",
+      "source_grc_sha256": "6f2f0d3e3ef011f3ed6c05a108efac652d9ac666a4d3cada1d9a4bfbf8577819",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Biblical quotations translated directly from supplied Greek, preserving author's citations.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "tva-ab",
+      "ref": "4",
+      "label": "5",
+      "source_grc_sha256": "da16fac1cddc3d7cee362c8d711b4cc160c35a71a90b54d8c21c32716030ee62",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Numbering jumps from label 3 to 5; no missing fragment 4 invented. Theological content attributed to author.",
+      "source_references": [
+        "https://www.tertullian.org/rpearse/manuscripts/eusebius_demonstratio_evangelica.htm"
+      ]
+    },
+    {
+      "work_id": "taq-aa",
+      "ref": "1",
+      "label": "[45]",
+      "source_grc_sha256": "5b540628d29ee7ef570dc7220c444bf0bde42c5a7e6b05c6b988bf120b7f6c5a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Dedicatory letter, not entire lexicon; context verified by Iranica and Schmidt catalogue. Bracketed appended instruction marked separately as editorial text.",
+      "source_references": [
+        "https://www.iranicaonline.org/articles/hesychius/",
+        "https://iucat.iu.edu/iub/2907867",
+        "https://eulogikon.org/works/hesychius-alexandria-letter-eulogius-taq-aa"
+      ]
+    },
+    {
+      "work_id": "taq-aa",
+      "ref": "2",
+      "label": "(50)",
+      "source_grc_sha256": "ba2bfa3c57eeaed41f4c30687a2366bc8f0325d675c51ac920e40c7d0b3ba8e6",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of bracketed instruction, not independently attributed to Hesychius; exclude whole ref from qualifying word count.",
+      "source_references": [
+        "https://www.iranicaonline.org/articles/hesychius/",
+        "https://iucat.iu.edu/iub/2907867",
+        "https://eulogikon.org/works/hesychius-alexandria-letter-eulogius-taq-aa"
+      ]
+    },
+    {
+      "work_id": "ayq-ad",
+      "ref": "1",
+      "label": "215 (1t)",
+      "source_grc_sha256": "6bfeaeca4682ac5419f0ab899bf14ed676b5e4c57b60b1df65057b3cf154eb3a",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Gnomological anthology; maxims and ancient attributed authorship retained as transmitted. Repetitions within anthology are intentional, not new independent sayings. Historical social prescriptions are not editorial recommendations. Independent edition check pending.",
+      "source_references": []
+    },
+    {
+      "work_id": "ayq-ad",
+      "ref": "2",
+      "label": "216",
+      "source_grc_sha256": "cc22f2f4965a7332c72f796fe983b5d09f9ac0b40b65abb90401f03916d2004b",
+      "status": "OPEN_INTERPRETATION_REVIEW",
+      "note": "Continuation of Pittacus, then Cleobulus, Chilon, Solon, Thales. Repeated maxims retained in original sequence; independent edition check pending.",
+      "source_references": []
+    }
+  ],
+  "complete_draft_works": 10,
+  "technical_certification": "PENDING_CURRENT_COMMIT",
+  "editorial_only_refs": [
+    {
+      "work_id": "taq-aa",
+      "ref": "2",
+      "reason": "Continuation of bracketed editorial instruction; excluded from qualifying word count"
+    }
+  ]
+}

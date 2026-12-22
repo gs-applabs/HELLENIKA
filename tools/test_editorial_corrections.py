@@ -1,7 +1,7 @@
 """Synthetic tests for the editorial overlay; no corpus or Windows required."""
 import copy
 import unittest
-from apply_translation_deltas import apply_editorial_corrections, apply_base_corrections
+from apply_translation_deltas import apply_editorial_corrections, apply_base_corrections, apply_work_title_corrections
 import hashlib
 
 class EditorialOverlayTest(unittest.TestCase):
@@ -92,6 +92,30 @@ class BaseEditorialOverlayTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 apply_base_corrections(self.ed,self.base,self.works,doc,"hash")
             self.assertEqual(self.ed,self.base)
+
+class WorkTitleCorrectionTest(unittest.TestCase):
+    def setUp(self):
+        self.works = {"w":{"title":"Wrong","bundle":"e","en":"Wrong English","translationCoverage":{"el":{"total":1}}}}
+        self.bindings = {("w","1"):("editions/e.json","p","hash",1002,"blob")}
+        self.entry = dict(work_id="w",bundle="e",original_title="Wrong",revised_title="Right",
+                          revised_english_title="Right English",source_refs=[dict(ref="1",label="p",source_grc_sha256="hash")],
+                          source_references=["https://example.org/edition"])
+    def test_title_only(self):
+        self.assertEqual(apply_work_title_corrections(self.works,self.bindings,[self.entry]),1)
+        self.assertEqual(self.works["w"]["title"],"Right")
+        self.assertEqual(self.works["w"]["en"],"Right English")
+        self.assertEqual(self.works["w"]["translationCoverage"],{"el":{"total":1}})
+    def test_reject_stale_duplicate_and_incomplete_atomically(self):
+        for changed in [dict(original_title="Stale"),dict(bundle="other"),dict(source_refs=[]),
+                        dict(source_refs=[dict(ref="1",label="p",source_grc_sha256="bad")]),
+                        dict(source_references=[])]:
+            before = copy.deepcopy(self.works)
+            with self.assertRaises(ValueError):
+                apply_work_title_corrections(self.works,self.bindings,[dict(self.entry,**changed)])
+            self.assertEqual(self.works,before)
+        with self.assertRaises(ValueError):
+            apply_work_title_corrections(self.works,self.bindings,[self.entry,self.entry])
+        self.assertEqual(self.works["w"]["title"],"Wrong")
 
 if __name__ == "__main__":
     unittest.main()
