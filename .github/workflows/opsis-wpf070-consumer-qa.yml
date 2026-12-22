@@ -1,0 +1,104 @@
+name: Hellenika exact OPSIS.UI 0.7.0 candidate acceptance
+on:
+  push:
+    branches: ['integration/r41-reader-main-reconciled']
+    paths:
+      - '.github/workflows/opsis-wpf070-consumer-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  candidate:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Fetch and verify exact successful producer artifact
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $uri='https://api.github.com/repos/gs-applabs/Opsis.UI-public/actions/artifacts/17353442069/zip'
+          $download=Join-Path $env:RUNNER_TEMP 'wpf070-delivery.zip'
+          # Only the exact public producer artifact is accepted. No fallback to a
+          # branch-tip DLL or locally rebuilt bytes when access/hash fails.
+          & curl.exe --fail --location --silent --show-error --max-time 120 -H "Authorization: Bearer $env:GH_TOKEN" -H 'Accept: application/vnd.github+json' -o $download $uri
+          if ($LASTEXITCODE -ne 0) { throw 'Exact public producer artifact not accessible' }
+          if ((Get-FileHash $download -Algorithm SHA256).Hash -ne '7ae206f18f85ebd16451a0cb67d70d0b43c275d1d593698ca53ccc7539415c38') { throw 'Producer artifact hash mismatch' }
+          $delivery=Join-Path $env:RUNNER_TEMP 'wpf070-delivery'
+          Expand-Archive -LiteralPath $download -DestinationPath $delivery
+          $zip=@(Get-ChildItem $delivery -Recurse -File -Filter 'Opsis.UI.Wpf-0.7.0-net11.zip')
+          $sum=@(Get-ChildItem $delivery -Recurse -File -Filter 'Opsis.UI.Wpf-0.7.0-net11.zip.sha256')
+          if ($zip.Count -ne 1 -or $sum.Count -ne 1) { throw 'Unexpected producer package layout' }
+          $zipHash=(Get-FileHash $zip[0].FullName -Algorithm SHA256).Hash
+          if ($zipHash -ne ((Get-Content $sum[0].FullName -Raw).Trim() -split '\s+')[0]) { throw 'Producer package checksum mismatch' }
+          $folder=Join-Path $env:RUNNER_TEMP 'wpf070-candidate'
+          Expand-Archive -LiteralPath $zip[0].FullName -DestinationPath $folder
+          $manifest=Get-Content "$folder/manifest.json" -Raw | ConvertFrom-Json
+          $dll=(Resolve-Path "$folder/Opsis.UI.Wpf.dll").Path
+          $hash=(Get-FileHash $dll -Algorithm SHA256).Hash
+          if ($manifest.source -ne '71b99b5e4cdab0fd5bd8091f9e75e1795e966418' -or
+              [string]$manifest.run -ne '50595698856' -or $manifest.status -ne 'verified-candidate' -or
+              $manifest.targetFramework -ne 'net11.0-windows' -or $manifest.version -ne '0.7.0' -or
+              $manifest.assemblyName -ne 'Opsis.UI.Wpf' -or $manifest.assemblyVersion -ne '0.6.1.0' -or
+              $manifest.fileVersion -ne '0.7.0.0' -or $manifest.sha256 -ne $hash) { throw 'Wrong candidate manifest' }
+          "CANDIDATE_DLL=$dll" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "CANDIDATE_HASH=$hash" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          $receipt=Join-Path $env:RUNNER_TEMP 'wpf070-consumer-evidence'
+          New-Item -ItemType Directory -Force $receipt | Out-Null
+          [ordered]@{scope='EXACT CANDIDATE QA ONLY - NOT A PROMOTION';readerCommit=$env:GITHUB_SHA;producerCommit=$manifest.source;producerRun=$manifest.run;artifactId=17353442069;archiveSha256=(Get-FileHash $download).Hash;packageSha256=$zipHash;dllSha256=$hash} |
+            ConvertTo-Json | Set-Content "$receipt/provenance.json" -Encoding utf8
+      - name: Build current reader and complete existing test suite against exact candidate
+        shell: pwsh
+        run: |
+          $env:PYTHONUTF8='1'
+          python tests/make_ci_fixture.py
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture failed' }
+          $args=@("-p:OpsisWpfDll=$env:CANDIDATE_DLL",'-p:OpsisWpfCertification=true',"-p:OpsisWpfExpectedSha256=$env:CANDIDATE_HASH",'-p:TreatWarningsAsErrors=true')
+          dotnet build Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release @args
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate consumer build failed' }
+          $receipt=Join-Path $env:RUNNER_TEMP 'wpf070-consumer-evidence'
+          dotnet test tests/Hellenika.Tests/Hellenika.Tests.csproj -c Release @args --logger 'trx;LogFileName=consumer.trx' --results-directory $receipt
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate consumer tests failed' }
+          [xml]$trx=Get-Content "$receipt/consumer.trx" -Raw
+          $c=$trx.TestRun.ResultSummary.Counters
+          if ([int]$c.total -lt 126 -or [int]$c.passed -ne [int]$c.total) { throw 'Incomplete candidate test evidence' }
+          foreach($root in @('Hellenika.Desktop.Wpf/bin/Release','tests/Hellenika.Tests/bin/Release')) {
+            $copies=@(Get-ChildItem $root -Recurse -File -Filter 'Opsis.UI.Wpf.dll')
+            if (!$copies.Count) { throw "No deployed candidate DLL: $root" }
+            foreach($copy in $copies) {
+              if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $env:CANDIDATE_HASH) { throw 'Deployed candidate mismatch' }
+            }
+          }
+      - name: Native smoke with exact candidate, without publishing
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $exe=(Get-ChildItem Hellenika.Desktop.Wpf/bin/Release -Recurse -File -Filter Hellenika.Desktop.Wpf.exe | Select-Object -First 1).FullName
+          if (!$exe) { throw 'Missing framework-dependent candidate test executable' }
+          $receipt=Join-Path $env:RUNNER_TEMP 'wpf070-consumer-evidence'
+          $env:HELLENIKA_UI_EVIDENCE_DIR=Join-Path $receipt 'native-fixture'
+          foreach($check in @(@{Arg='--smoke-ui';Name='ui'},@{Arg='--smoke-reader';Name='reader'})) {
+            Remove-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-*.txt" -ErrorAction SilentlyContinue
+            $p=Invoke-AppCheck $exe $check.Arg
+            if ($p.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-$($check.Name)-success.txt")) {
+              Get-Content "$env:TEMP/Hellenika-WPF-$($check.Name)-error.txt" -ErrorAction SilentlyContinue
+              throw 'Candidate native smoke failed'
+            }
+            Copy-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-success.txt" $receipt
+          }
+          if (@(Get-ChildItem $env:HELLENIKA_UI_EVIDENCE_DIR -File -Filter '*.png').Count -ne 22) { throw 'Incomplete candidate visual evidence' }
+      - name: Preserve candidate acceptance evidence only
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hellenika-wpf070-EXACT-CANDIDATE-QA-NOT-RELEASE
+          path: ${{ runner.temp }}/wpf070-consumer-evidence/
+          if-no-files-found: warn
+          retention-days: 7
