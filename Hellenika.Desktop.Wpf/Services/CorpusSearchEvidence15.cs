@@ -55,7 +55,7 @@ internal static class CorpusSearchEvidence15
         }
         using var canceled=new CancellationTokenSource();canceled.Cancel();
         bool observed=false;
-        try{CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,query,false,w=>ids.Contains(w.Id),_=>true,canceled.Token);}
+        try{CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,greekQuery,false,w=>ids.Contains(w.Id),_=>true,canceled.Token);}
         catch(OperationCanceledException){observed=true;}
         if(!observed)throw new InvalidDataException("Search ignored cancellation");
         File.WriteAllText(output,JsonSerializer.Serialize(new{scope=fixture?"SYNTHETIC CI FIXTURE":"REAL CORPUS BOUNDED SAMPLE",
