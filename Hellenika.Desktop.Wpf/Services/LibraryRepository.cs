@@ -62,9 +62,9 @@ public sealed class LibraryRepository : IDisposable
             }
             translated += _translationDeltas.CountFor(GetString(work,"id") ?? "");
             works.Add(new WorkRecord {
-                Id = GetString(work, "id") ?? "", Title = GetString(work, "title") ?? "", AuthorId = aid,
+                Id = GetString(work, "id") ?? "", Title = _translationDeltas.TitleFor(GetString(work,"id") ?? "",GetString(work,"title") ?? ""), AuthorId = aid,
                 AuthorName = authors.GetValueOrDefault(aid, aid), Genre = GetString(work, "genre") ?? "",
-                Bundle = GetString(work, "bundle") ?? "", EnglishTitle = GetString(work,"en"), RelatedWorkId = GetString(work,"relatedWork"),
+                Bundle = GetString(work, "bundle") ?? "", EnglishTitle = _translationDeltas.EnglishTitleFor(GetString(work,"id") ?? "",GetString(work,"en")), RelatedWorkId = GetString(work,"relatedWork"),
                 GreekTranslated = translated, GreekTotal = total,
                 EnglishTranslated = GetNestedInt(work, "translationCoverage", "en", "translated") + _translationDeltas.EnglishCountFor(GetString(work,"id") ?? ""),
                 EnglishTotal = GetNestedInt(work, "translationCoverage", "en", "total")
@@ -270,11 +270,11 @@ public sealed class LibraryRepository : IDisposable
             string reference=GetString(sec,"ref")??"";
             sections.Add(new ReadingSection {
                 Ref=reference, Label=GetString(sec,"label")??reference,
-                Ancient=GetString(sec,"grc")??"",
+                Ancient=_translationDeltas.AncientFor(work.Id,reference,GetString(sec,"grc")??""),
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
+                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??"",_translationDeltas.RecoveryNoteFor(work.Id,reference)}.Where(x=>!string.IsNullOrWhiteSpace(x))),
                 ModernDraft=greekDrafts.Contains(reference),
                 EnglishDraft=englishDrafts.Contains(reference)
             });

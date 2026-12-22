@@ -4,6 +4,9 @@ on:
     branches: ['integration/r41-reader-main-reconciled']
     paths:
       - '.github/workflows/reader-real-corpus-qa.yml'
+      - 'Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs'
+      - 'Hellenika.Desktop.Wpf/Services/LibraryRepository.cs'
+      - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
   workflow_dispatch:
 permissions:
   contents: read
