@@ -580,6 +580,27 @@ public sealed class MainViewModel : INotifyPropertyChanged
     }
     public bool TryNavigateSearchResult(ReaderSearchResult result)=>TryNavigateReference(result.WorkId,result.SectionRef);
 
+    // In-work results use the same live-language match resolver as library
+    // results. Title hits navigate the locus without inventing a text offset.
+    internal bool TryOpenWorkSearchResult(ReaderSearchResult result,string query,
+        out (int Pane,int Start,int Length)? position)
+    {
+        position=null;
+        if(SelectedWork?.Id!=result.WorkId||string.IsNullOrWhiteSpace(query))return false;
+        if(result.Language=="Τίτλος")
+        {
+            var sections=_detail?.Sections.Where(s=>s.Ref==result.SectionRef).Take(2).ToArray();
+            if(sections==null||sections.Length!=1||TextSearch.Find(sections[0].Label,query,0,out _)<0)return false;
+            if(!TryNavigateReference(result.WorkId,result.SectionRef))return false;
+            FindStatus="Εύρημα στον τίτλο · "+SectionCaption;
+            return true;
+        }
+        string language=CorpusScanner15.LanguageCode(result.Language);
+        if(!TryNavigateCorpusHit(new CorpusScanner15.Hit(result.WorkId,result.SectionRef,language,result.Caption),query,false,out var hit))return false;
+        position=hit;FindStatus="Εύρημα στο έργο · "+SectionCaption;
+        return true;
+    }
+
     // Re-resolve the exact stable locus and language against the live edition,
     // before changing the reader. Never trust a cached excerpt or its offset.
     internal bool TryNavigateCorpusHit(CorpusScanner15.Hit hit,string query,bool wordMode,

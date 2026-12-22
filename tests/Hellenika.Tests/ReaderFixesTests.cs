@@ -112,6 +112,24 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
+    public void InWorkSearchOpensActualLanguageAndRejectsStaleHits()
+    {
+        using var repository=Library();
+        var model=Model(repository);
+        model.SelectedWork=repository.Works.Single(w=>w.Id=="soul");
+        model.SetAncientCommand.Execute(null);
+        var result=Assert.Single(model.FindAllInWork("virtue").Where(r=>r.Language=="English"));
+        Assert.True(model.TryOpenWorkSearchResult(result,"virtue",out var position));
+        Assert.Equal("English",model.ReaderMode);
+        Assert.Equal((0,0,6),position!.Value);
+        Assert.Equal("2",model.CurrentSection!.Ref);
+        Assert.False(model.TryOpenWorkSearchResult(result,"missing",out _));
+        Assert.False(model.TryOpenWorkSearchResult(result with{WorkId="republic"},"virtue",out _));
+        Assert.Equal("soul",model.SelectedWork!.Id);
+        Assert.Equal("2",model.CurrentSection!.Ref);
+    }
+
+    [Fact]
     public void FindSaysWhenTheMatchIsInAHiddenLanguage()
     {
         using var repository = Library();

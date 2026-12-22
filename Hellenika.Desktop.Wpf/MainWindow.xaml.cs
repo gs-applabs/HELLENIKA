@@ -258,15 +258,19 @@ public partial class MainWindow : Window
         DockPanel.SetDock(caption,Dock.Top);panel.Children.Add(caption);
         var open=new Button{IsDefault=true,IsEnabled=false};
         App15IconMotion.SetButtonCaption(open,"Μετάβαση στην ενότητα","Next","M9,4 L17,12 L9,20","AccentBrush");
-        DockPanel.SetDock(open,Dock.Bottom);panel.Children.Add(open);
+        var actions=new WrapPanel{HorizontalAlignment=HorizontalAlignment.Right};
+        var close=new Button{Content="Κλείσιμο",IsCancel=true};
+        actions.Children.Add(open);actions.Children.Add(close);
+        DockPanel.SetDock(actions,Dock.Bottom);panel.Children.Add(actions);
         var toolbar=new WrapPanel{Margin=new Thickness(0,0,0,8)};
         var language=new ComboBox{MinWidth=150,ItemsSource=new[]{"Όλες οι γλώσσες","Αρχαίο","Νέα ελληνικά","English","Τίτλος"},SelectedIndex=0};
         var filter=new TextBox{MinWidth=180,MaxLength=150,Margin=new Thickness(8,0,0,0)};
         System.Windows.Automation.AutomationProperties.SetName(language,"Γλώσσα αποτελεσμάτων");
         System.Windows.Automation.AutomationProperties.SetName(filter,"Φίλτρο αποτελεσμάτων");
-        toolbar.Children.Add(language);toolbar.Children.Add(filter);
+        toolbar.Children.Add(LabelledFilter15("Γλώσσα",language));toolbar.Children.Add(LabelledFilter15("Φίλτρο αποσπασμάτων",filter));
         DockPanel.SetDock(toolbar,Dock.Top);panel.Children.Add(toolbar);
-        var list=new ListBox{ItemsSource=rows,DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var list=new ListBox{ItemsSource=rows};
+        ConfigureReferenceList15(list,nameof(MainViewModel.ReaderSearchResult.Caption));
         void RefreshResults()
         {
             string q=ReferenceTools.Normalize(filter.Text);
@@ -275,23 +279,27 @@ public partial class MainWindow : Window
         }
         language.SelectionChanged+=(_,_)=>RefreshResults();filter.TextChanged+=(_,_)=>RefreshResults();
         System.Windows.Automation.AutomationProperties.SetName(list,"Ευρήματα εντός έργου");panel.Children.Add(list);
-        var dialog=new Window{Owner=this,Title="Αποτελέσματα στο έργο",Width=850,Height=510,MinWidth=420,MinHeight=300,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=panel};
-        dialog.SetResourceReference(BackgroundProperty,"ShellBrush");dialog.SetResourceReference(ForegroundProperty,"ForegroundBrush");
+        var dialog=ReferenceWindow("Αποτελέσματα στο έργο",panel,850,510);
+        close.Click+=(_,_)=>dialog.Close();
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(caption,System.Windows.Automation.AutomationLiveSetting.Polite);
         void Go()
         {
             if(list.SelectedItem is not MainViewModel.ReaderSearchResult hit)return;
-            if(!_viewModel.TryNavigateSearchResult(hit))
+            if(!_viewModel.TryOpenWorkSearchResult(hit,query,out var position))
             {
                 caption.Text="Η αναφορά του χωρίου δεν είναι μοναδική ή η έκδοση άλλαξε. Επαναλάβετε την αναζήτηση.";
                 return;
             }
+            if(!_focused)ToggleReaderFocus();
+            if(_distractionFree)ToggleDistractionFree();
             dialog.Close();
+            if(position is { } match)ShowFindHit(match.Pane,match.Start,match.Length);
         }
         list.SelectionChanged+=(_,_)=>open.IsEnabled=list.SelectedItem is MainViewModel.ReaderSearchResult;
         open.Click+=(_,_)=>Go();list.MouseDoubleClick+=(_,_)=>Go();
         list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         filter.KeyDown+=(_,args)=>{if(args.Key==Key.Down&&list.Items.Count>0){list.SelectedIndex=0;list.Focus();args.Handled=true;}};
-        dialog.ShowDialog();
+        ShowEvidenceDialog15(dialog,("34-work-search.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}));
     }
     private FrameworkElement InstalledGaugePanel(IEnumerable<MainViewModel.ProgressMetric> metrics,string caption)
     {
@@ -342,15 +350,23 @@ public partial class MainWindow : Window
     }
     private void RecentWorks15_OnClick(object sender,RoutedEventArgs e)
     {
-        var list=new ListBox{ItemsSource=_viewModel.RecentWorks15,DisplayMemberPath="Title",Margin=new Thickness(10)};
+        var list=new ListBox{ItemsSource=_viewModel.RecentWorks15,Margin=new Thickness(4)};
+        ConfigureReferenceList15(list,nameof(Models.WorkRecord.Title));
         System.Windows.Automation.AutomationProperties.SetName(list,"Πρόσφατα ανοιγμένα έργα");
         var panel=new DockPanel{Margin=new Thickness(12)};
         var note=new TextBlock{Text=list.Items.Count==0?"Δεν υπάρχουν ακόμη πρόσφατα ανοιγμένα έργα.":"Επιλέξτε έργο για συνέχεια από την αποθηκευμένη ενότητα.",TextWrapping=TextWrapping.Wrap};
-        DockPanel.SetDock(note,Dock.Top);panel.Children.Add(note);panel.Children.Add(list);
+        DockPanel.SetDock(note,Dock.Top);panel.Children.Add(note);
+        var actions=new WrapPanel{HorizontalAlignment=HorizontalAlignment.Right};
+        var open=new Button{Content="Συνέχεια ανάγνωσης",IsDefault=true,IsEnabled=false};
+        var close=new Button{Content="Κλείσιμο",IsCancel=true};
+        actions.Children.Add(open);actions.Children.Add(close);
+        DockPanel.SetDock(actions,Dock.Bottom);panel.Children.Add(actions);panel.Children.Add(list);
         var dialog=ReferenceWindow("Πρόσφατη ανάγνωση",panel,620,450);
         void Go(){if(list.SelectedItem is Models.WorkRecord w){dialog.Close();_viewModel.SelectedWork=w;if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();}}
         list.MouseDoubleClick+=(_,_)=>Go();list.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
-        dialog.ShowDialog();
+        list.SelectionChanged+=(_,_)=>open.IsEnabled=list.SelectedItem is Models.WorkRecord;
+        open.Click+=(_,_)=>Go();close.Click+=(_,_)=>dialog.Close();
+        ShowEvidenceDialog15(dialog,("35-recent-reading.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}));
     }
     private async void SearchLibrary15_OnClick(object sender,RoutedEventArgs e)
     {
@@ -604,11 +620,17 @@ public partial class MainWindow : Window
         copyCitation.Click+=(_,args)=>CopyCitation15_OnClick(copyCitation,args);
         var resultStatus=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,6,0,6)};
         System.Windows.Automation.AutomationProperties.SetLiveSetting(resultStatus,System.Windows.Automation.AutomationLiveSetting.Polite);
-        header.Children.Add(query);header.Children.Add(button);header.Children.Add(copyCitation);
+        header.Children.Add(LabelledFilter15("Τύπος λέξης ή όρος",query));
+        var actions=new WrapPanel();actions.Children.Add(button);actions.Children.Add(copyCitation);
+        header.Children.Add(actions);
         header.Children.Add(resultStatus);
         var tabs=new TabControl();
         var definitions=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch};
-        var hits=new ListBox{HorizontalContentAlignment=HorizontalAlignment.Stretch,DisplayMemberPath="Caption"};
+        var hits=new ListBox();
+        ConfigureReferenceList15(hits,nameof(ConcordanceHit.Caption));
+        ScrollViewer.SetHorizontalScrollBarVisibility(definitions,ScrollBarVisibility.Disabled);
+        VirtualizingPanel.SetIsVirtualizing(definitions,true);
+        VirtualizingPanel.SetVirtualizationMode(definitions,VirtualizationMode.Recycling);
         var glossaryTemplate=new DataTemplate(typeof(GlossaryEntry));
         var visual=new FrameworkElementFactory(typeof(TextBlock));
         visual.SetValue(TextBlock.TextWrappingProperty,TextWrapping.Wrap);
@@ -616,11 +638,16 @@ public partial class MainWindow : Window
         binding.Bindings.Add(new System.Windows.Data.Binding("Term"));binding.Bindings.Add(new System.Windows.Data.Binding("Meaning"));
         visual.SetBinding(TextBlock.TextProperty,binding);glossaryTemplate.VisualTree=visual;definitions.ItemTemplate=glossaryTemplate;
         tabs.Items.Add(new TabItem{Header="Γλωσσάρι",Content=definitions});
-        tabs.Items.Add(new TabItem{Header="Χωρία · διπλό κλικ για μετάβαση",Content=hits});layout.Children.Add(tabs);
+        tabs.Items.Add(new TabItem{Header="Χωρία",Content=hits});
+        var footer=new WrapPanel{HorizontalAlignment=HorizontalAlignment.Right};
+        var open=new Button{Content="Άνοιγμα χωρίου",IsEnabled=false};
+        var close=new Button{Content="Κλείσιμο",IsCancel=true};
+        footer.Children.Add(open);footer.Children.Add(close);
+        DockPanel.SetDock(footer,Dock.Bottom);layout.Children.Add(footer);layout.Children.Add(tabs);
         var dialog=ReferenceWindow("Γλωσσάρι και συμφραστική αναζήτηση",layout);
         CancellationTokenSource? activeScan=null;
         dialog.Closed+=(_,_)=>activeScan?.Cancel();
-        async void Search()
+        async Task SearchAsync()
         {
             activeScan?.Cancel();
             var scan=new CancellationTokenSource();activeScan=scan;
@@ -641,8 +668,8 @@ public partial class MainWindow : Window
             catch(Exception ex){if(!scan.IsCancellationRequested&&ReferenceEquals(activeScan,scan))resultStatus.Text="Η αναζήτηση απέτυχε: "+ex.Message;}
             finally{if(ReferenceEquals(activeScan,scan))activeScan=null;scan.Dispose();}
         }
-        button.Click+=(_,_)=>Search();
-        query.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Search();args.Handled=true;}};
+        button.Click+=async (_,_)=>await SearchAsync();
+        query.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter){args.Handled=true;await SearchAsync();}};
         void OpenHit()
         {
             if(hits.SelectedItem is not ConcordanceHit hit)return;
@@ -658,9 +685,20 @@ public partial class MainWindow : Window
         hits.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenHit();args.Handled=true;}};
         System.Windows.Automation.AutomationProperties.SetName(hits,"Χωρία που περιέχουν τον τύπο λέξης");
         System.Windows.Automation.AutomationProperties.SetName(definitions,"Όροι εισαγωγικού γλωσσαρίου");
-        definitions.MouseDoubleClick+=(_,_)=>{if(definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;}};
-        definitions.KeyDown+=(_,args)=>{if(args.Key==Key.Enter&&definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;Search();tabs.SelectedIndex=1;args.Handled=true;}};
-        Search();dialog.ShowDialog();
+        hits.SelectionChanged+=(_,_)=>open.IsEnabled=tabs.SelectedIndex==1&&hits.SelectedItem is ConcordanceHit;
+        tabs.SelectionChanged+=(_,_)=>open.IsEnabled=tabs.SelectedIndex==1&&hits.SelectedItem is ConcordanceHit;
+        open.Click+=(_,_)=>OpenHit();close.Click+=(_,_)=>dialog.Close();
+        definitions.MouseDoubleClick+=async (_,_)=>{if(definitions.SelectedItem is GlossaryEntry entry){query.Text=entry.Term;tabs.SelectedIndex=1;await SearchAsync();}};
+        definitions.KeyDown+=async (_,args)=>{if(args.Key==Key.Enter&&definitions.SelectedItem is GlossaryEntry entry){args.Handled=true;query.Text=entry.Term;tabs.SelectedIndex=1;await SearchAsync();}};
+        if(_specializedEvidenceFolder15!=null)
+        {
+            // Actual glossary values from the same existing lookup. Search
+            // results remain asynchronous; this capture is the glossary tab.
+            query.Text="";definitions.ItemsSource=ReferenceTools.Lookup("").ToArray();
+            resultStatus.Text="Εισαγωγικό γλωσσάρι";
+            ShowEvidenceDialog15(dialog,("37-glossary.png",null));
+        }
+        else{_=SearchAsync();dialog.ShowDialog();}
     }
     private void Chronology_OnClick(object sender,RoutedEventArgs e)
     {
@@ -781,13 +819,20 @@ public partial class MainWindow : Window
     private void RelatedWork_OnClick(object sender,RoutedEventArgs e)=>_viewModel.OpenRelatedWork();
     private void Collections_OnClick(object sender,RoutedEventArgs e)
     {
-        var dialog=ReferenceWindow("Προσωπικές συλλογές",new Grid(),520,460);
-        dialog.MinHeight=360;
         var layout=new DockPanel{Margin=new Thickness(16)};
+        var dialog=ReferenceWindow("Προσωπικές συλλογές",layout,700,560);
+        dialog.MinHeight=420;
+        var header=new TextBlock{Text="Συλλογές και τοπικό αντίγραφο προφίλ",FontSize=18,FontWeight=FontWeights.SemiBold,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)};
+        DockPanel.SetDock(header,Dock.Top);layout.Children.Add(header);
+        var close=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right,Margin=new Thickness(0,6,0,0)};
+        close.Click+=(_,_)=>dialog.Close();DockPanel.SetDock(close,Dock.Bottom);layout.Children.Add(close);
         var controls=new StackPanel();
-        DockPanel.SetDock(controls,Dock.Bottom);
+        var controlScroll=new ScrollViewer{Content=controls,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled,MaxHeight=220};
+        DockPanel.SetDock(controlScroll,Dock.Bottom);
         var name=new TextBox{MaxLength=80,Margin=new Thickness(0,8,0,4),ToolTip="Όνομα νέας συλλογής, αντιγράφου ή μετονομασίας"};
-        var list=new ListBox{ItemsSource=_viewModel.CollectionNames,MinHeight=100,Background=(Brush)FindResource("PanelBrush")};
+        var list=new ListBox{ItemsSource=_viewModel.CollectionNames};
+        ConfigureReferenceList15(list,".");
+        list.SetResourceReference(BackgroundProperty,"PanelBrush");
         var feedback=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
         System.Windows.Automation.AutomationProperties.SetName(name,"Όνομα συλλογής");
         System.Windows.Automation.AutomationProperties.SetName(list,"Προσωπικές συλλογές");
@@ -846,8 +891,9 @@ public partial class MainWindow : Window
             if(_viewModel.RemoveCollection(n)){Reload(null);feedback.Text="Η συλλογή αφαιρέθηκε.";}
         });
         list.SelectionChanged+=(_,_)=>{if(Selected() is { } n)feedback.Text=_viewModel.InCollection(n)?"Το επιλεγμένο βιβλίο ανήκει στη συλλογή.":"Το επιλεγμένο βιβλίο δεν ανήκει στη συλλογή.";};
-        controls.Children.Add(new TextBlock{Text="Νέο όνομα συλλογής"});controls.Children.Add(name);controls.Children.Add(buttons);controls.Children.Add(feedback);
-        layout.Children.Add(controls);layout.Children.Add(list);dialog.Content=layout;dialog.ShowDialog();
+        controls.Children.Add(LabelledFilter15("Νέο όνομα συλλογής",name));controls.Children.Add(buttons);controls.Children.Add(feedback);
+        layout.Children.Add(controlScroll);layout.Children.Add(list);
+        ShowEvidenceDialog15(dialog,("36-collections.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}));
     }
     private async void ShowAnnotationAudit15()
     {

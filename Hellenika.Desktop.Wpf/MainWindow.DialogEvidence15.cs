@@ -92,8 +92,26 @@ public partial class MainWindow
             ParagraphComparison_OnClick(this,new RoutedEventArgs());
             KeyboardHelp15_OnClick(this,new RoutedEventArgs());
             CaptureA5Preview15();
+            string oldFind=_viewModel.FindText;
+            try
+            {
+                _viewModel.FindText="δοκιμή";
+                if(_viewModel.FindAllInWork(_viewModel.FindText).Count==0)throw new InvalidOperationException("In-work fixture search missing");
+                FindAll15_OnClick(this,new RoutedEventArgs());
+            }
+            finally{_viewModel.FindText=oldFind;}
+            RecentWorks15_OnClick(this,new RoutedEventArgs());
+            const string collection="CI — Συνθετική συλλογή";
+            if(!_viewModel.CreateCollection(collection))throw new InvalidOperationException("Collection fixture creation failed");
+            try
+            {
+                if(!_viewModel.ToggleCollectionWork(collection))throw new InvalidOperationException("Collection fixture membership failed");
+                Collections_OnClick(this,new RoutedEventArgs());
+            }
+            finally{_viewModel.RemoveCollection(collection);}
+            Reference_OnClick(this,new RoutedEventArgs());
             foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png",
-                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png"})
+                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png","34-work-search.png","35-recent-reading.png","36-collections.png","37-glossary.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally
