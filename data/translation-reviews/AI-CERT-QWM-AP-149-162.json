@@ -1,0 +1,130 @@
+{
+  "format": "HELLENIKA AI philological certification v1",
+  "work_id": "qwm-ap",
+  "date": "2026-12-22",
+  "reviewer": "Claude (Anthropic AI); same system that drafted the translations, self-review",
+  "independent_human_review": "NOT_PERFORMED",
+  "verdict": "AI_CHECKED_FOR_COMPLETENESS_AGAINST_PINNED_GREEK",
+  "scope": "Pinned Greek followed while preparing both translations; source hashes, closing section markers and length ratios checked mechanically.",
+  "not_covered": [
+    "separate second reading of the finished text",
+    "collation with an independent critical edition",
+    "variant readings",
+    "independent human scholarly review"
+  ],
+  "open_points": {},
+  "sections": [
+    {
+      "ref": "149",
+      "source_grc_sha256": "7b8c2bc7bea85922d0bb60f2f6797077bb1b543a21225a42f64426f949ea1e8f",
+      "el_sha256": "e5a05e1bb0f2f439a942b1f719a18e7c7eeb1071203343c81c22dc25400e0222",
+      "en_sha256": "5e509fe7c8d744b089b4c62b7858b5e0ab11ecf4c1bfab83d9b3adb8a9a5e951",
+      "el_to_grc_words": 1.26,
+      "en_to_grc_words": 1.47
+    },
+    {
+      "ref": "150",
+      "source_grc_sha256": "9530b96cef372bc0e84b9bbc5cb331880726dfd21ceaaf6479ef5331e767ded3",
+      "el_sha256": "e494f8ed3f6aeefaf46d32353cd6c4aaca38a19d7766d73197883d4fc16e58b3",
+      "en_sha256": "ee5a11624b13a53319ae3b716d3ca38d0f425305f6119da4a475c65050010aab",
+      "el_to_grc_words": 1.22,
+      "en_to_grc_words": 1.29
+    },
+    {
+      "ref": "151",
+      "source_grc_sha256": "375c90ac9f5f2e9f57124a29789b0735005dbbe59fa093b1b4659cc98a7b0b90",
+      "el_sha256": "23d1b93b894da22b04c1e9cd60f998d3de2d626a1a75c88aa32849cc7b8d3813",
+      "en_sha256": "12b1a796c637c24919e0d89a7027820ab9b6ab81b08794cdcc49f8c530999375",
+      "el_to_grc_words": 1.13,
+      "en_to_grc_words": 1.32
+    },
+    {
+      "ref": "152",
+      "source_grc_sha256": "27d57f56ed162d765fd8b44f62b0108e4f675c57dfb9cdf52b71f35315167a0f",
+      "el_sha256": "340f327807752a6fefeefb44f20b06b5a5b6447259ee6c9acddc15c5585a17f9",
+      "en_sha256": "4740aa6252aab5f5ad23add1c64df057e1b4677e3c5fc7867ae10c8a15ac1043",
+      "el_to_grc_words": 1.17,
+      "en_to_grc_words": 1.31
+    },
+    {
+      "ref": "153",
+      "source_grc_sha256": "da13118a845add615afff9d194d06eb799b57f0ee9c8352f9b1b262bb2b11133",
+      "el_sha256": "3bc74a18830283be1f10f36daac436323f7aedb64f4433d07a8d2527e83916dc",
+      "en_sha256": "a66179f82c1e9e20b8bbf7779607cfbafc8391f3ac1b11f07fcd4a4d207edfd8",
+      "el_to_grc_words": 1.17,
+      "en_to_grc_words": 1.25
+    },
+    {
+      "ref": "154",
+      "source_grc_sha256": "70e5e7fd0459e38f2edf92452d4d98afd8a04388e28bd9910df5f53c84c3054b",
+      "el_sha256": "e45bb0f9c5db604c1f64f035850e39f6c4d179452a5e84e67f982fb339000be4",
+      "en_sha256": "0b1c01dff5f4b4d6c8163eff5ba29b1e280a787d98c8c46ef9336e17a8c4fe77",
+      "el_to_grc_words": 1.15,
+      "en_to_grc_words": 1.27
+    },
+    {
+      "ref": "155",
+      "source_grc_sha256": "468ef2677d0ca0ab9a54b4c2930c1198b9a34425a06d3f7efd9740af44e3c889",
+      "el_sha256": "4db5044934825985b1639bd54ad75fd8ee682e58b3d898849feeaea152d97761",
+      "en_sha256": "86474158b08305f483b3f93b87465a23cb547f2f7149c7655fedfdef5a04ecfd",
+      "el_to_grc_words": 1.12,
+      "en_to_grc_words": 1.37
+    },
+    {
+      "ref": "156",
+      "source_grc_sha256": "50d7030324ed687b582cd6b5e1f7b2c5c30fb8a96a3b3e04a23f12a31721cc65",
+      "el_sha256": "217bd25c658231cddf71315be23efe068ef97c93ac046eb77caeb26bcc29e4d7",
+      "en_sha256": "f6c640b4fb81890e7ae05d9505820be8330c10adef575b43edf146cf4d271250",
+      "el_to_grc_words": 1.15,
+      "en_to_grc_words": 1.41
+    },
+    {
+      "ref": "157",
+      "source_grc_sha256": "f9a3da7d9f7c9be94760c0bc05170ab748b0be3ccdf3df0b2a6bfa9462a5dfb3",
+      "el_sha256": "6e55753c4e373a0acc5e2b50358cfec4ce2bc8626dd6fec8093ea92734912a26",
+      "en_sha256": "000f5980d2fd4b9a14406264ae6f9d395ca139792110b304307d8a0c8fcf7ff7",
+      "el_to_grc_words": 1.16,
+      "en_to_grc_words": 1.38
+    },
+    {
+      "ref": "158",
+      "source_grc_sha256": "ba12bf37eeccffb1dcf182399376e2ee2a2b449962eeb5cda4088572f567f206",
+      "el_sha256": "4270e3e25221b17846cc2d07847a2a941b25f56f99d827555b862c2b446f3897",
+      "en_sha256": "0b29db45cc9125a0d15b69d435bbbe7b0df195f84cc3525b49a8e635acffab21",
+      "el_to_grc_words": 1.15,
+      "en_to_grc_words": 1.31
+    },
+    {
+      "ref": "159",
+      "source_grc_sha256": "aa64899c416598216ab50a014bbf2aba9d3ea4e389b13deba8bd71a6c878e264",
+      "el_sha256": "1e5e7ce6e1c22fb1f2e57743616e2e51860756d3160d5832bd6094786b13c777",
+      "en_sha256": "02f1ffbcd4600de0f903e56b0293557f135ff3ea203dd6a6def5afd5854d0166",
+      "el_to_grc_words": 1.18,
+      "en_to_grc_words": 1.46
+    },
+    {
+      "ref": "160",
+      "source_grc_sha256": "67bfb19068ee1adabe8be892d489332a0363ddc7d03fb78b90cd559bfcfc3bae",
+      "el_sha256": "1db72bd0e4ef88719401524964e2bb6a7c63e919f8c9a4a73c3dcd090cfe31bb",
+      "en_sha256": "6f5571b2937a945691bd420c5c296c6f62d2b404ee8370b1d2c805c329f08bc9",
+      "el_to_grc_words": 1.17,
+      "en_to_grc_words": 1.41
+    },
+    {
+      "ref": "161",
+      "source_grc_sha256": "2a34257ce69f8730ebc03e284bc1a26d27e2ed9c417e2fc0e7cc72ed4e8c0b22",
+      "el_sha256": "b7cef035ff084853834ed85eb4016729a1f45f6f507cf49c32f0e32389f76e64",
+      "en_sha256": "d5d6de7b19a5f5c283b164b325993081905a11ef02cf71ce39a3f6b658347b08",
+      "el_to_grc_words": 1.19,
+      "en_to_grc_words": 1.45
+    },
+    {
+      "ref": "162",
+      "source_grc_sha256": "826485b43436d08db14f8e6c08c95416611a5a1934a95211c53d81c278df6adc",
+      "el_sha256": "5e749624c45fc04cd72c8b158cf4b5d2af06f4960723a00bdd6010bb7aba1e6b",
+      "en_sha256": "1b33f97272dfc0e166f18831dbd77488d54afe3aa4258fb4c92e67ade050510c",
+      "el_to_grc_words": 1.22,
+      "en_to_grc_words": 1.41
+    }
+  ]
+}
