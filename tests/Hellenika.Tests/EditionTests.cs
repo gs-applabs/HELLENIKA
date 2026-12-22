@@ -128,6 +128,40 @@ public sealed class EditionTests
     }
 
     [Fact]
+    public void RecoveredReadingIsExplicitButRawTextOffsetsStayUnchanged()=>OnUiThread(()=>
+    {
+        var section=new ReadingSection{Ref="1",Label="1",Ancient="ἀρετή",Modern="αρετή",English="virtue",
+            ModernDraft=true,EnglishDraft=true,SourceRecoveryNote="Αρχική ανάγνωση / Original reading: ἀρετ\nhttps://example.org/recovery"};
+        Assert.Equal("ἀρετή",section.Ancient);
+        Assert.True(section.HasRecoveredSource);
+        Assert.StartsWith(ReadingSection.SourceRecoveryNotice,section.AncientForEdition);
+        Assert.Contains("Αρχική ανάγνωση",section.EditionExplanation);
+        Assert.Contains("εκκρεμεί ανεξάρτητος",SourceBibliography.TranslationStatus(section));
+        var ordinary=new ReadingSection{Ancient="λόγος"};
+        Assert.Equal(ordinary.Ancient,ordinary.AncientForEdition);
+        Assert.Empty(ordinary.EditionExplanation);
+        var work=new WorkRecord{Id="recovery-fixture",Title="Δοκιμή",AuthorName="Α",AuthorId="a",Genre="",Bundle="b"};
+        var book=new BookDetail{Sections=[section]};
+        foreach(string mode in new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα · Νέα ελληνικά","Παράλληλα · English"})
+        {
+            var plan=A5BookPrintService.Build(work,book,mode);
+            string body=string.Join(" ",plan.Pages.Select(p=>p.Child.Tag).OfType<A5BookPrintService.LeafInfo>().Select(p=>p.Body));
+            Assert.Contains("Αποκατεστημένη ανάγνωση",body);
+            Assert.Contains("Original reading",body);
+            Assert.Contains("https://example.org/recovery",body);
+            string path=Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N")+".txt");
+            try
+            {
+                ReadingExportService.Save(work,book,mode,path);
+                string txt=File.ReadAllText(path);
+                Assert.Contains(ReadingSection.SourceRecoveryNotice,txt);
+                Assert.Contains(section.SourceRecoveryNote,txt);
+            }
+            finally{File.Delete(path);}
+        }
+    });
+
+    [Fact]
     public void BibliographyMatchesOnlyExportedPassages()
     {
         var credit=new SourceCredit("grc","Κριτική έκδοση","Edition","","https://example.org/edition","","");

@@ -3,6 +3,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using Hellenika.Desktop.Wpf.Services;
+using Hellenika.Desktop.Wpf.Models;
 
 namespace Hellenika.Desktop.Wpf;
 
@@ -51,6 +52,9 @@ public partial class MainWindow
         var details=ReadOnly("Πλήρης βιβλιογραφική αναφορά και προέλευση","");
         Grid.SetRow(details,2);browse.Children.Add(details);
         tabs.Items.Add(new TabItem{Header="Βιβλιογραφικές αναφορές",Content=browse});
+        if(section.HasRecoveredSource)
+            tabs.Items.Add(new TabItem{Header="Αποκατεστημένη ανάγνωση",Content=ReadOnly("Αρχική ανάγνωση και τεκμηρίωση αποκατάστασης",
+                ReadingSection.SourceRecoveryNotice+"\n\n"+section.SourceRecoveryNote)});
         IReadOnlyList<SourceBibliography.Reference> rows=[];
         string? failure=null;
         try{rows=SourceBibliography.ReferencesFor(work.Id);}

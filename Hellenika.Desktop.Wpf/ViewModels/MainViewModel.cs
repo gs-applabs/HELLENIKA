@@ -457,7 +457,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string BackcoverTwo=>_detail?.BackcoverParagraphs.Skip(1).FirstOrDefault()??"";
     public string SelectedTitleUpper=>GreekTypography.UpperTitle(SelectedTitle);
     public string SelectedAuthorUpper=>GreekTypography.UpperTitle(SelectedAuthor);
-    public string SectionExplanation=>Current?.Explanation??"";
+    public string SectionExplanation=>Current?.EditionExplanation??"";
     public bool HasBackcover=>_detail?.BackcoverParagraphs.Count>0;
     public string EditorNote=>_detail?.EditorialNote??"";
     public bool CanExport=>SelectedWork!=null && _detail!=null;
@@ -467,13 +467,13 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public double ReadingProgress=>_detail==null||_detail.Sections.Count==0?0:100.0*(_sectionIndex+1)/_detail.Sections.Count;
     public string ReadingPositionLabel=>$"Θέση στο έργο · {ReadingProgress:0}%";
     public string AnnotationCaption=>$"{CurrentHighlights.Count:N0} επισημάνσεις στην ενότητα · {BookmarkCountText} συνολικά";
-    public string TranslationCaption=>Current==null?"":$"Νέα ελληνικά: {Availability(Current.Modern,Current.ModernDraft)} · English: {Availability(Current.English,Current.EnglishDraft)}";
+    public string TranslationCaption=>Current==null?"":(Current.HasRecoveredSource?"Αρχαία: αποκατεστημένη ανάγνωση · ":"")+$"Νέα ελληνικά: {Availability(Current.Modern,Current.ModernDraft)} · English: {Availability(Current.English,Current.EnglishDraft)}";
     private static string Availability(string text,bool draft)=>string.IsNullOrWhiteSpace(text)?"εκκρεμεί":draft?"πρόχειρη":"διαθέσιμα";
     private const string DraftSuffix=" · ΠΡΟΧΕΙΡΗ (χωρίς φιλολογικό έλεγχο)";
     private string ModernHeader=>"Νεοελληνική απόδοση"+(Current is { ModernDraft:true } s&&!string.IsNullOrWhiteSpace(s.Modern)?DraftSuffix:"");
     private string EnglishHeader=>"English translation"+(Current is { EnglishDraft:true } s&&!string.IsNullOrWhiteSpace(s.English)?" · DRAFT (unreviewed)":"");
     public string ThirdHeader=>EnglishHeader;
-    public string LeftHeader=>_mode switch{"Νέα ελληνικά"=>ModernHeader,"English"=>EnglishHeader,_=>"Αρχαίο πρωτότυπο"};
+    public string LeftHeader=>_mode switch{"Νέα ελληνικά"=>ModernHeader,"English"=>EnglishHeader,_=>Current is { HasRecoveredSource:true }?"Αποκατεστημένη ανάγνωση · ΠΡΟΧΕΙΡΗ":"Αρχαίο πρωτότυπο"};
     public string RightHeader=>_mode=="Παράλληλα · English"?EnglishHeader:ModernHeader;
     public bool IsTriple=>_mode=="Τρεις γλώσσες";
     public Visibility RightVisibility=>IsTriple||_mode.StartsWith("Παράλληλα",StringComparison.Ordinal)?Visibility.Visible:Visibility.Collapsed;

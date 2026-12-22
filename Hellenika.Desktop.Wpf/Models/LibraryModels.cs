@@ -52,6 +52,13 @@ public sealed class ReadingSection
     public string English { get; init; } = "";
     public string EnglishSource { get; init; } = "";
     public string Explanation { get; init; } = "";
+    // Editorial recovery is a draft reading, not the immutable original.
+    public string SourceRecoveryNote { get; init; } = "";
+    public bool HasRecoveredSource => !string.IsNullOrWhiteSpace(SourceRecoveryNote);
+    public const string SourceRecoveryNotice = "[Αποκατεστημένη ανάγνωση · εκκρεμεί ανεξάρτητος φιλολογικός έλεγχος]";
+    public string AncientForEdition => HasRecoveredSource && !string.IsNullOrWhiteSpace(Ancient) ? SourceRecoveryNotice + "\n" + Ancient : Ancient;
+    public string EditionExplanation => string.Join("\n\n",new[]{Explanation,
+        HasRecoveredSource ? SourceRecoveryNotice + "\n" + SourceRecoveryNote : ""}.Where(s=>!string.IsNullOrWhiteSpace(s)));
     /// <summary>The corpus marks these translations as not yet philologically reviewed.</summary>
     public bool ModernDraft { get; init; }
     public bool EnglishDraft { get; init; }

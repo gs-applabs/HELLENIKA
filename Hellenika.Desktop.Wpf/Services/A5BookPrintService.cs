@@ -40,7 +40,7 @@ public static class A5BookPrintService
     {
         "Νέα ελληνικά"=>section.ModernForEdition,
         "English"=>section.EnglishForEdition,
-        _=>section.Ancient
+        _=>section.AncientForEdition
     };
     private static string Label(ReadingSection s,int i)=>string.IsNullOrWhiteSpace(s.Label)?$"Ενότητα {i+1}":s.Label;
     private static TextBlock Text(string text,double size=10.6,bool bold=false,Brush? color=null)
@@ -369,10 +369,10 @@ public static class A5BookPrintService
                 sectionPages[index]=document.Pages.Count+1;
                 var (_,leafWidth)=InnerMargins(2);
                 var leftPages=new List<string>();
-                foreach(var chunk in PaginateText(section.Ancient,leafWidth,Mm(148),type,"grc")){leftPages.Add(chunk);yield return (double)completed/sections.Count;}
+                foreach(var chunk in PaginateText(section.AncientForEdition,leafWidth,Mm(148),type,"grc")){leftPages.Add(chunk);yield return (double)completed/sections.Count;}
                 string targetText=Translation(section,mode);
-                if(!string.IsNullOrWhiteSpace(section.Explanation))
-                    targetText+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
+                if(!string.IsNullOrWhiteSpace(section.EditionExplanation))
+                    targetText+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.EditionExplanation;
                 var rightPages=new List<string>();
                 foreach(var chunk in PaginateText(targetText,leafWidth,Mm(148),type,IsEnglish(mode)?"en":"el")){rightPages.Add(chunk);yield return (double)completed/sections.Count;}
                 for(int i=0;i<Math.Max(leftPages.Count,rightPages.Count);i++)
@@ -390,7 +390,7 @@ public static class A5BookPrintService
             foreach(var (section,index) in sections)
             {
                 var body=SelectText(section,mode);
-                if(!string.IsNullOrWhiteSpace(section.Explanation))body+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.Explanation;
+                if(!string.IsNullOrWhiteSpace(section.EditionExplanation))body+="\n\nΣΗΜΕΙΩΣΕΙΣ – ΕΠΕΞΗΓΗΣΕΙΣ\n"+section.EditionExplanation;
                 sectionPages[index]=document.Pages.Count+1;
                 foreach(var _ in AddPageText(document,work,Label(section,index),body,type,language,index))yield return (double)completed/sections.Count;
                 completed++;

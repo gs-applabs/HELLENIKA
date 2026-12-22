@@ -274,7 +274,8 @@ public sealed class LibraryRepository : IDisposable
                 Modern=greek.GetValueOrDefault(reference)??"",
                 English=english.GetValueOrDefault(reference)??GetString(sec,"en")??"",
                 EnglishSource=englishSources.GetValueOrDefault(reference)??"",
-                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??"",_translationDeltas.RecoveryNoteFor(work.Id,reference)}.Where(x=>!string.IsNullOrWhiteSpace(x))),
+                Explanation=string.Join("\n\n",new[]{NoteText(sec),_sectionEditorialNotes.GetValueOrDefault((work.Id,reference))??englishNotes.GetValueOrDefault(reference)??""}.Where(x=>!string.IsNullOrWhiteSpace(x))),
+                SourceRecoveryNote=_translationDeltas.RecoveryNoteFor(work.Id,reference),
                 ModernDraft=greekDrafts.Contains(reference),
                 EnglishDraft=englishDrafts.Contains(reference)
             });

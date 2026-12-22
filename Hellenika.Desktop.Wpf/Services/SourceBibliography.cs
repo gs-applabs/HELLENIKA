@@ -107,7 +107,8 @@ internal static class SourceBibliography
         $"{work.AuthorName}, {work.Title}, {section.Label} (HELLENIKA: {work.Id} / {section.Ref})";
 
     internal static string TranslationStatus(ReadingSection section)=>
-        "Αρχαία: "+(string.IsNullOrWhiteSpace(section.Ancient)?"μη διαθέσιμο":"διαθέσιμο")+
+        "Αρχαία: "+(string.IsNullOrWhiteSpace(section.Ancient)?"μη διαθέσιμο":section.HasRecoveredSource?
+            "αποκατεστημένη ανάγνωση — εκκρεμεί ανεξάρτητος φιλολογικός έλεγχος":"διαθέσιμο")+
         "\nΝέα ελληνικά: "+Status(section.Modern,section.ModernDraft)+
         "\nEnglish: "+Status(section.English,section.EnglishDraft)+
         (string.IsNullOrWhiteSpace(section.EnglishSource)?"":"\nΔηλωμένη αγγλική προέλευση: "+section.EnglishSource);

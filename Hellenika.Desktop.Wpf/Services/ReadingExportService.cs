@@ -35,8 +35,8 @@ public static class ReadingExportService
         "Νέα ελληνικά"=>s.ModernForEdition,
         "English"=>s.EnglishForEdition,
         _ when IsParallel(mode)=>!string.IsNullOrWhiteSpace(s.Ancient)&&!string.IsNullOrWhiteSpace(Target(s,mode))
-          ?"Αρχαίο πρωτότυπο:\n"+s.Ancient+"\n\n"+(IsParallelEnglish(mode)?"English translation:\n":"Νεοελληνική απόδοση:\n")+Target(s,mode):"",
-        _=>s.Ancient
+          ?"Αρχαίο πρωτότυπο:\n"+s.AncientForEdition+"\n\n"+(IsParallelEnglish(mode)?"English translation:\n":"Νεοελληνική απόδοση:\n")+Target(s,mode):"",
+        _=>s.AncientForEdition
     };
     // Contents are generated from actual edition-section metadata, never guessed chapter names.
     // An export includes only sections having the selected language/text.
@@ -85,8 +85,8 @@ public static class ReadingExportService
         foreach(var (index,section,body) in sections)
         {
             sb.AppendLine($"{index+1}. {ChapterLabel(section,index)}").AppendLine(body).AppendLine();
-            if(!string.IsNullOrWhiteSpace(section.Explanation))
-                sb.AppendLine("ΣΗΜΕΙΩΣΕΙΣ · ΕΠΕΞΗΓΗΣΕΙΣ").AppendLine(section.Explanation).AppendLine();
+            if(!string.IsNullOrWhiteSpace(section.EditionExplanation))
+                sb.AppendLine("ΣΗΜΕΙΩΣΕΙΣ · ΕΠΕΞΗΓΗΣΕΙΣ").AppendLine(section.EditionExplanation).AppendLine();
         }
         if(detail.SourcesFor(mode).Count>0)sb.AppendLine(BookDetail.SourcesHeading).AppendLine().AppendLine(detail.SourcesText(mode)).AppendLine();
         var bibliography=SourceBibliography.EditionAppendix(work.Id,sections.Select(row=>row.section));
@@ -133,7 +133,7 @@ public static class ReadingExportService
             if(IsParallel(mode))
             {
                 sb.Append("<section class='verso'").Append(LangAttributes("grc")).Append("><h3>Αρχαίο πρωτότυπο · αριστερή σελίδα</h3><p>")
-                  .Append(H(sec.Ancient).Replace("\r\n","\n").Replace("\n","<br/>"))
+                  .Append(H(sec.AncientForEdition).Replace("\r\n","\n").Replace("\n","<br/>"))
                   .Append("</p></section><section class='recto'")
                   .Append(LangAttributes(IsParallelEnglish(mode)?"en":"el"))
                   .Append("><h3>").Append(IsParallelEnglish(mode)?"English translation":"Νεοελληνική απόδοση")
@@ -144,9 +144,9 @@ public static class ReadingExportService
             else sb.Append("<p").Append(LangAttributes(Languages(mode)[0])).Append('>')
                    .Append(H(text).Replace("\r\n","\n").Replace("\n","<br/>"))
                    .Append("</p>");
-            if(!string.IsNullOrWhiteSpace(sec.Explanation))
+            if(!string.IsNullOrWhiteSpace(sec.EditionExplanation))
                 sb.Append("<aside class='notes'><h3>Σημειώσεις – επεξηγήσεις</h3><p>")
-                  .Append(H(sec.Explanation).Replace("\r\n","\n").Replace("\n","<br/>"))
+                  .Append(H(sec.EditionExplanation).Replace("\r\n","\n").Replace("\n","<br/>"))
                   .Append("</p></aside>");
             sb.Append("</article>");
         }
