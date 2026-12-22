@@ -4,28 +4,18 @@ on:
     branches: ['integration/r41-reader-main-reconciled']
     paths:
       - '.github/workflows/opsis-wpf070-consumer-qa.yml'
-      - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
-      - 'Hellenika.Desktop.Wpf/Services/RealPassageEvidence15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.xaml'
-      - 'Hellenika.Desktop.Wpf/MainWindow.SelectionCard15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.CatalogueEvidence15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.CorpusResults15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.ReferenceList15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.Keyboard15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.A5Preview15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.PrintA515.cs'
-      - 'Hellenika.Desktop.Wpf/ReleaseUpdateWindow.cs'
-      - 'Hellenika.Desktop.Wpf/Views/StartupPresentation15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.CorpusSearchScope15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.AuthorDetails15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.PersonalLibrary15.cs'
-      - 'Hellenika.Desktop.Wpf/MainWindow.DialogEvidence15.cs'
-      - 'Hellenika.Desktop.Wpf/Services/CorpusScanner15.cs'
-      - 'Hellenika.Desktop.Wpf/ViewModels/MainViewModel.cs'
-      - 'Hellenika.Desktop.Wpf/OpsisWpfPin.props'
-      - 'Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll'
-      - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
+      - 'Hellenika.Desktop.Wpf/**'
+      - 'tests/Hellenika.Tests/**'
+      - 'tests/make_ci_fixture.py'
+      - 'tests/check_app15_ui_contract.py'
+      - 'tests/check_visual_contract.py'
+      - 'tools/app-check.ps1'
   workflow_dispatch:
+    inputs:
+      reverify_producer:
+        description: Independently re-download and compare the original producer archive
+        type: boolean
+        default: false
 permissions:
   contents: read
   actions: read
@@ -40,7 +30,40 @@ jobs:
       - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
         with:
           dotnet-version: '11.0.x'
-      - name: Fetch and verify exact successful producer artifact
+      - name: Verify the exact admitted binary and original manifest
+        shell: pwsh
+        run: |
+          $lib=Join-Path $PWD 'Hellenika.Desktop.Wpf/libs'
+          $dll=(Resolve-Path "$lib/Opsis.UI.Wpf.dll").Path
+          $manifestPath=Join-Path $lib 'Opsis.UI.Wpf.manifest.json'
+          $manifest=Get-Content $manifestPath -Raw | ConvertFrom-Json
+          $admission=Get-Content "$lib/Opsis.UI.Wpf.admission.json" -Raw | ConvertFrom-Json
+          $hash=(Get-FileHash $dll -Algorithm SHA256).Hash
+          if ($hash -ne '308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590' -or
+              (& git hash-object $dll) -ne '2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3' -or
+              (& git hash-object $manifestPath) -ne '25e075a0a35173c01696ab3cd3dd1e85bb44175b') { throw 'Admitted bytes differ from original verified producer bytes' }
+          if ($manifest.sha256 -ne $hash -or $admission.sha256 -ne $hash -or
+              $manifest.source -ne '71b99b5e4cdab0fd5bd8091f9e75e1795e966418' -or
+              $admission.producerCommit -ne $manifest.source -or
+              [string]$manifest.run -ne '50595698856' -or
+              [string]$admission.producerRun -ne [string]$manifest.run -or
+              $admission.producerArtifact -ne 17353442069 -or
+              $admission.transferRun -ne 50973717528 -or
+              $manifest.fileVersion -ne '0.7.0.0' -or
+              $manifest.assemblyVersion -ne '0.6.1.0' -or
+              $admission.artifactSha256 -ne '7ae206f18f85ebd16451a0cb67d70d0b43c275d1d593698ca53ccc7539415c38') { throw 'Admitted provenance mismatch' }
+          $folder=Join-Path $env:RUNNER_TEMP 'wpf070-candidate-local'
+          New-Item -ItemType Directory -Force $folder | Out-Null
+          Copy-Item $dll "$folder/Opsis.UI.Wpf.dll"
+          $copy=(Resolve-Path "$folder/Opsis.UI.Wpf.dll").Path
+          "CANDIDATE_DLL=$copy" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "CANDIDATE_HASH=$hash" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          $receipt=Join-Path $env:RUNNER_TEMP 'wpf070-consumer-evidence'
+          New-Item -ItemType Directory -Force $receipt | Out-Null
+          [ordered]@{scope='EXACT ADMITTED BINARY QA ONLY - NOT A RELEASE';readerCommit=$env:GITHUB_SHA;producerCommit=$manifest.source;producerRun=$manifest.run;artifactId=$admission.producerArtifact;originalArchiveSha256=$admission.artifactSha256;originalTransferRun=$admission.transferRun;dllSha256=$hash;source='vendored exact producer bytes; no archive re-download in this run'} |
+            ConvertTo-Json | Set-Content "$receipt/provenance.json" -Encoding utf8
+      - name: Optional independent verification of the original producer archive
+        if: github.event_name == 'workflow_dispatch' && inputs.reverify_producer
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
@@ -69,12 +92,11 @@ jobs:
               $manifest.targetFramework -ne 'net11.0-windows' -or $manifest.version -ne '0.7.0' -or
               $manifest.assemblyName -ne 'Opsis.UI.Wpf' -or $manifest.assemblyVersion -ne '0.6.1.0' -or
               $manifest.fileVersion -ne '0.7.0.0' -or $manifest.sha256 -ne $hash) { throw 'Wrong candidate manifest' }
-          "CANDIDATE_DLL=$dll" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
-          "CANDIDATE_HASH=$hash" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          if ($hash -ne $env:CANDIDATE_HASH) { throw 'Producer archive and admitted binary disagree' }
           $receipt=Join-Path $env:RUNNER_TEMP 'wpf070-consumer-evidence'
           New-Item -ItemType Directory -Force $receipt | Out-Null
           [ordered]@{scope='EXACT CANDIDATE QA ONLY - NOT A PROMOTION';readerCommit=$env:GITHUB_SHA;producerCommit=$manifest.source;producerRun=$manifest.run;artifactId=17353442069;archiveSha256=(Get-FileHash $download).Hash;packageSha256=$zipHash;dllSha256=$hash} |
-            ConvertTo-Json | Set-Content "$receipt/provenance.json" -Encoding utf8
+            ConvertTo-Json | Set-Content "$receipt/original-archive-reverification.json" -Encoding utf8
       - name: Build current reader and complete existing test suite against exact candidate
         shell: pwsh
         run: |
@@ -89,7 +111,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Candidate consumer tests failed' }
           [xml]$trx=Get-Content "$receipt/consumer.trx" -Raw
           $c=$trx.TestRun.ResultSummary.Counters
-          if ([int]$c.total -lt 126 -or [int]$c.passed -ne [int]$c.total) { throw 'Incomplete candidate test evidence' }
+          if ([int]$c.total -lt 130 -or [int]$c.passed -ne [int]$c.total) { throw 'Incomplete candidate test evidence' }
           foreach($root in @('Hellenika.Desktop.Wpf/bin/Release','tests/Hellenika.Tests/bin/Release')) {
             $copies=@(Get-ChildItem $root -Recurse -File -Filter 'Opsis.UI.Wpf.dll')
             if (!$copies.Count) { throw "No deployed candidate DLL: $root" }
