@@ -8,15 +8,30 @@ on:
       - 'Hellenika.Desktop.Wpf/Services/LibraryRepository.cs'
       - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
   workflow_dispatch:
+    inputs:
+      corpus_owner:
+        description: 'Read-only content snapshot for internal QA'
+        type: choice
+        options: [main, reader]
+        default: main
 permissions:
   contents: read
 jobs:
   real-reader:
     runs-on: windows-latest
     timeout-minutes: 60
+    env:
+      CONTENT_OWNER: ${{ inputs.corpus_owner || 'main' }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
+          persist-credentials: false
+      # Second read-only checkout. No source merge or repository write.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        if: env.CONTENT_OWNER == 'main'
+        with:
+          ref: main
+          path: content-owner
           persist-credentials: false
       - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
         with:
@@ -27,6 +42,11 @@ jobs:
           $env:PYTHONUTF8='1'
           $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
           New-Item -ItemType Directory -Force $receiptDir | Out-Null
+          $owner=if ($env:CONTENT_OWNER -eq 'main') { (Resolve-Path content-owner).Path } else { $pwd.Path }
+          "CORPUS_ROOT=$owner" | Out-File $env:GITHUB_ENV -Encoding utf8 -Append
+          Push-Location $owner
+          $ownerSha=(git rev-parse HEAD).Trim()
+          if ($LASTEXITCODE -ne 0 -or $ownerSha -notmatch '^[0-9a-f]{40}$') { throw 'Cannot resolve content owner commit' }
           python tools/join_offline_parts.py
           if ($LASTEXITCODE -ne 0) { throw 'Offline parts verification failed' }
           $parts=Get-Content data/offline-parts.json -Raw | ConvertFrom-Json
@@ -41,27 +61,40 @@ jobs:
           $sum=($index.deltas | Measure-Object -Property new_el -Sum).Sum
           if ($index.deltas[-1].pass -ne $cp.pending_translation_deltas.latest_pass -or $sum -ne $cp.pending_translation_deltas.committed_sections_el) { throw 'Candidate index/checkpoint mismatch' }
           [ordered]@{
-            scope='ACTUAL READER-BRANCH SNAPSHOT - INTERNAL QA ONLY - NOT RELEASE OR CURRENT MAIN'
-            sourceCommit=$env:GITHUB_SHA
+            scope='ACTUAL CORPUS SNAPSHOT - INTERNAL QA ONLY - NOT RELEASE OR MERGE'
+            readerCommit=$env:GITHUB_SHA
+            contentOwner=$env:CONTENT_OWNER
+            contentCommit=$ownerSha
             candidatePass=$index.deltas[-1].pass
             baseCorpusSha256=$index.base_corpus_sha256
             expectedCounts=$index.effective_counts
             committedSections=$sum
           } | ConvertTo-Json -Depth 6 | Set-Content "$receiptDir/candidate.json" -Encoding utf8
-      - name: Build current reader without embedding full data
+          Pop-Location
+      - name: Build current reader against the separately verified owner snapshot
         shell: pwsh
         run: |
           $env:PYTHONUTF8='1'
-          $realData=Join-Path $env:RUNNER_TEMP 'real-corpus-data'
-          New-Item -ItemType Directory $realData | Out-Null
-          Move-Item Hellenika.Desktop.Wpf/Data $realData
-          python tests/make_ci_fixture.py
+          $src=Join-Path $env:RUNNER_TEMP 'real-reader-src'
+          New-Item -ItemType Directory -Path "$src/data","$src/docs","$src/installer" -Force | Out-Null
+          # Reader sources and assets from this commit; content from owner only.
+          Copy-Item Hellenika.Desktop.Wpf "$src/" -Recurse
+          Copy-Item tests "$src/" -Recurse
+          Copy-Item docs/art "$src/docs/" -Recurse
+          Copy-Item installer/languages "$src/installer/" -Recurse
+          Copy-Item THIRD_PARTY_NOTICES.md,LICENSE "$src/"
+          foreach ($dir in @('translation-deltas','editorial-corrections','english-overlays','english-integration-candidates','source-recovery','source-bibliography')) {
+            Copy-Item -LiteralPath (Join-Path "$env:CORPUS_ROOT/data" $dir) -Destination "$src/data/" -Recurse
+          }
+          # Only the disposable build copy is changed; keep both checkouts intact.
+          if (Test-Path "$src/Hellenika.Desktop.Wpf/Data") { Remove-Item "$src/Hellenika.Desktop.Wpf/Data" -Recurse -Force }
+          python "$src/tests/make_ci_fixture.py"
           if ($LASTEXITCODE -ne 0) { throw 'Build fixture failed' }
           $stage=Join-Path $env:RUNNER_TEMP 'real-reader'
-          dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o $stage
+          dotnet publish "$src/Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj" -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o $stage
           if ($LASTEXITCODE -ne 0) { throw 'Reader build failed' }
-          Copy-Item "$realData/Data" $stage -Recurse
-          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
+          Copy-Item "$env:CORPUS_ROOT/Hellenika.Desktop.Wpf/Data" $stage -Recurse
+          $index=Get-Content "$env:CORPUS_ROOT/data/translation-deltas/index.json" -Raw | ConvertFrom-Json
           if ((Get-FileHash "$stage/Data/hellenika-content.zip" -Algorithm SHA256).Hash.ToLowerInvariant() -ne $index.base_corpus_sha256) { throw 'Staged base mismatch' }
       - name: Read actual works and verify runtime overlay counts
         shell: pwsh
@@ -70,8 +103,8 @@ jobs:
           $stage=Join-Path $env:RUNNER_TEMP 'real-reader'
           $receiptDir=Join-Path $env:RUNNER_TEMP 'real-reader-receipts'
           $exe=Join-Path $stage 'Hellenika.Desktop.Wpf.exe'
-          $index=Get-Content data/translation-deltas/index.json -Raw | ConvertFrom-Json
-          $english=Get-Content data/english-overlays/index.json -Raw | ConvertFrom-Json
+          $index=Get-Content "$env:CORPUS_ROOT/data/translation-deltas/index.json" -Raw | ConvertFrom-Json
+          $english=Get-Content "$env:CORPUS_ROOT/data/english-overlays/index.json" -Raw | ConvertFrom-Json
           $sum=($index.deltas | Measure-Object -Property new_el -Sum).Sum
           $expectedEn=[int]$index.effective_counts.en+[int]$english.expected_new_en
           Remove-Item "$env:TEMP/Hellenika-WPF-verify-*.txt" -ErrorAction SilentlyContinue
