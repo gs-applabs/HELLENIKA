@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1151,
-  "latest_subpackage": 1161,
+  "latest_subpackage": 1162,
   "scope": "Pinned production corpus",
-  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
-  "new_el_words": 9420,
-  "new_el_sections": 112,
-  "remaining_minimum_words": 581,
+  "status": "DRAFT_THRESHOLD_MET",
+  "new_el_words": 10219,
+  "new_el_sections": 120,
+  "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
     {
@@ -233,6 +233,25 @@
         105,
         98
       ],
+      "commit": "b68540fb01fdf7d621560e44d791133a4ecb3285"
+    },
+    {
+      "pass": 1162,
+      "work_id": "qwm-ax",
+      "sections": 8,
+      "words": 1125,
+      "qualifying_words": 799,
+      "git_blob": "2a01f6ef0e28e852564c3ca29c3801974b8ee5cf",
+      "qualifying_by_ref": [
+        78,
+        167,
+        80,
+        75,
+        41,
+        74,
+        206,
+        78
+      ],
       "commit": null
     }
   ],
@@ -242,16 +261,16 @@
       "title": "Περὶ πολιτικοῦ λόγου",
       "source_sections": 195,
       "source_file": "editions/eulogikon-qwm-ax.json",
-      "status": "PARTIAL_DRAFT_112_OF_195"
+      "status": "PARTIAL_DRAFT_120_OF_195"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1161_PENDING",
+  "technical_certification": "P1162_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 112,
-    "qualifying_recount": 9420,
-    "threshold_met": false,
+    "source_sections": 120,
+    "qualifying_recount": 10219,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
   "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
