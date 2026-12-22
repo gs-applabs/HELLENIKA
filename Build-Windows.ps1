@@ -52,7 +52,7 @@ try {
     if ($faces.Count -ne 2) { throw "Missing cover pair for $id" }
     Copy-Item -LiteralPath $faces.FullName -Destination $artStage.FullName
   }
-  Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE" $stage
+  Copy-Item "$root/THIRD_PARTY_NOTICES.md","$root/LICENSE","$root/Hellenika.Content.props" $stage
   New-Item -ItemType Directory -Path "$stage/installer/languages" -Force | Out-Null
   Copy-Item "$root/installer/languages/INNO-LICENSE.txt" "$stage/installer/languages"
   Remove-Item "$stage/Hellenika.Desktop.Wpf/Data" -Recurse -Force

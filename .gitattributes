@@ -13,3 +13,5 @@ data/english-overlays/*.json -text
 # Exact upstream byte identity, including BOM and CRLF, must survive checkout.
 Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll -text
 Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json -text
+*.sh text eol=lf
+*.desktop text eol=lf

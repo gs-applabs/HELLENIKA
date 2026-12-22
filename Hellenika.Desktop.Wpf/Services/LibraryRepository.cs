@@ -2,21 +2,17 @@ using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Text.Json;
-using System.Windows.Media.Imaging;
 using Hellenika.Desktop.Wpf.Models;
 namespace Hellenika.Desktop.Wpf.Services;
 
 /// <summary>Read-only offline archive. No HTTP, background data synchronization, or cloud dependency.</summary>
-public sealed class LibraryRepository : IDisposable
+public sealed partial class LibraryRepository : IDisposable
 {
     private readonly ZipArchive _archive;
     private readonly TranslationDeltaOverlay _translationDeltas;
     public int TranslationPass => _translationDeltas.Pass;
     public int IntegratedTranslationCount => _translationDeltas.Count;
     public int IntegratedEnglishCount => _translationDeltas.EnglishCount;
-    private readonly Dictionary<string, BitmapImage?> _artCache = new(StringComparer.OrdinalIgnoreCase);
-    private readonly LinkedList<string> _artLru = new();
-    private const int MaxCachedArt = 40;
     private string _sealFile="delphic-epsilon-series.jpg";
     private readonly Dictionary<string, string> _specific = new();
     private readonly Dictionary<string, string> _themes = new();
@@ -167,45 +163,6 @@ public sealed class LibraryRepository : IDisposable
     {
         var entry = _archive.GetEntry(name) ?? throw new InvalidDataException("Λείπει αρχείο: " + name);
         using var s=entry.Open(); return JsonDocument.Parse(s);
-    }
-    public BitmapImage? CoverFor(WorkRecord work)
-    {
-        work.SeriesSeal??=ImageByName(_sealFile);
-        work.AuthorPortrait??=PortraitFor(work);
-        bool exact=_specific.ContainsKey(work.Id);
-        bool thematic=_themes.ContainsKey(work.Id)||_editorialScenes.ContainsKey(work.Id);
-        work.IllustrationCaption=exact?"ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΕΡΓΟΥ":thematic?"ΘΕΜΑΤΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ":"ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ";
-        var theme = _specific.GetValueOrDefault(work.Id) ?? _themes.GetValueOrDefault(work.Id) ?? _genres.GetValueOrDefault(work.Genre) ?? "lyceum";
-        var file = _editorialScenes.GetValueOrDefault(work.Id) ?? _scenes.GetValueOrDefault(theme) ?? "lyceum.jpg";
-        return ImageByName(file);
-    }
-    public BitmapImage? PortraitFor(WorkRecord work) => ImageByName(_portraits.GetValueOrDefault(work.AuthorId) ?? _sealFile);
-    private BitmapImage? ImageByName(string file)
-    {
-        if (_artCache.TryGetValue(file,out var cached))
-        {
-            _artLru.Remove(file); _artLru.AddLast(file); return cached;
-        }
-        // Prefer WebP siblings while preserving original source/credit references.
-        var preferred="art/"+Path.ChangeExtension(file,".webp");
-        var entry=_archive.GetEntry(preferred) ?? _archive.GetEntry("art/"+file);
-        BitmapImage? image=null;
-        if(entry!=null)
-        {
-            if(entry.Length<=0 || entry.Length>16*1024*1024) throw new InvalidDataException("Invalid artwork size: "+entry.FullName);
-            using var stream=entry.Open(); using var bytes=new MemoryStream();stream.CopyTo(bytes);
-            if(entry.FullName.EndsWith(".webp",StringComparison.OrdinalIgnoreCase))
-                image=WebPArtwork.Decode(bytes.ToArray());
-            else
-            {
-                bytes.Position=0; image=new BitmapImage();image.BeginInit();image.CacheOption=BitmapCacheOption.OnLoad;
-                image.StreamSource=bytes;image.DecodePixelWidth=1024;image.EndInit();image.Freeze();
-            }
-        }
-        _artCache[file]=image;_artLru.AddLast(file);
-        while(_artCache.Count>MaxCachedArt && _artLru.First is { } first)
-        { _artCache.Remove(first.Value);_artLru.RemoveFirst(); }
-        return image;
     }
     public int SynopsisCount=>Works.Count(work=>_backcovers.TryGetValue(work.Id,out var paragraphs)
         && paragraphs.Length>=2 && paragraphs.Take(2).All(p=>!string.IsNullOrWhiteSpace(p)));

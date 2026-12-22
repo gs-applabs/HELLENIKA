@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Linux reader. It compiles the reader core of the Windows application from
+       the same files (no fork) and adds only its own Avalonia views. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <AssemblyName>hellenika</AssemblyName>
+    <RootNamespace>Hellenika.Linux</RootNamespace>
+    <Version>1.5.0-alpha.15</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <DefineConstants>$(DefineConstants);HELLENIKA_PRODUCTION;HELLENIKA_LINUX</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../Hellenika.Desktop.Wpf/Models/LibraryModels.cs" Link="Core/%(Filename).cs" />
+    <Compile Include="../Hellenika.Desktop.Wpf/Services/LibraryRepository.cs;../Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs;../Hellenika.Desktop.Wpf/Services/SourceBibliography.cs;../Hellenika.Desktop.Wpf/Services/OverlayResources.cs;../Hellenika.Desktop.Wpf/Services/ProfilePaths.cs;../Hellenika.Desktop.Wpf/Services/ReaderStateStore.cs;../Hellenika.Desktop.Wpf/Services/ReadingAnnotations.cs;../Hellenika.Desktop.Wpf/Services/ReaderPanelLayout15.cs;../Hellenika.Desktop.Wpf/Services/GreekAlphabet.cs;../Hellenika.Desktop.Wpf/Services/GreekTypography.cs;../Hellenika.Desktop.Wpf/Services/TextSearch.cs;../Hellenika.Desktop.Wpf/Services/App15WordIndex.cs;../Hellenika.Desktop.Wpf/Services/App15SearchRanking.cs;../Hellenika.Desktop.Wpf/Services/App15DiskTextIndex.cs;../Hellenika.Desktop.Wpf/Services/CorpusScanner15.cs;../Hellenika.Desktop.Wpf/Services/App15ReferenceAudit.cs" Link="Core/%(Filename).cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="../Hellenika.Desktop.Wpf/Resources/App15-preview.ico" Link="Assets/app.ico" />
+  </ItemGroup>
+  <Import Project="../Hellenika.Content.props" />
+  <Target Name="RequireTranslationIndex" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('../data/translation-deltas/index.json')" Text="Missing canonical translation delta index. Build from the complete Git checkout." />
+  </Target>
+  <ItemGroup>
+    <None Include="../Hellenika.Desktop.Wpf/Data/**/*" Link="Data/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="../THIRD_PARTY_NOTICES.md;../LICENSE" Link="licenses/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

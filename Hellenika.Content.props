@@ -1,0 +1,44 @@
+<Project>
+  <!-- Translation, correction and bibliography inputs embedded by every reader build. -->
+  <ItemGroup>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\source-bibliography\*.json" Exclude="$(MSBuildThisFileDirectory)data\source-bibliography\generated.json">
+      <LogicalName>Hellenika.Bibliography.Seed.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\translation-deltas\*.json">
+      <LogicalName>Hellenika.Translations.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\editorial-corrections\*.json">
+      <LogicalName>Hellenika.Translations.Corrections.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-overlays\index.json" LogicalName="Hellenika.Translations.English.index.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOURCE-RECOVERY-R01.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R01.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOURCE-RECOVERY-R02.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R02.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOURCE-RECOVERY-R04.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R04.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOURCE-RECOVERY-R05.json" LogicalName="Hellenika.Translations.English.Packages.SOURCE-RECOVERY-R05.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\source-recovery\*.json">
+      <LogicalName>Hellenika.Translations.SourceRecovery.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BDQ02-cleostratus.json" LogicalName="Hellenika.Translations.English.Packages.BDQ02-cleostratus.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\CTE01-andron.json" LogicalName="Hellenika.Translations.English.Packages.CTE01-andron.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL01-three-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL01-three-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL02-four-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL02-four-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL03-five-catalogue-headings.json" LogicalName="Hellenika.Translations.English.Packages.BIL03-five-catalogue-headings.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL04-four-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL04-four-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL05-six-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL05-six-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL06-six-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL06-six-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\BIL07-five-authors.json" LogicalName="Hellenika.Translations.English.Packages.BIL07-five-authors.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\HES-03-aau-af.json" LogicalName="Hellenika.Translations.English.Packages.HES-03-aau-af.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\HES-04-aau-ae.json" LogicalName="Hellenika.Translations.English.Packages.HES-04-aau-ae.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\AES02-aeschylus.json" LogicalName="Hellenika.Translations.English.Packages.AES02-aeschylus.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SYNC01-herodotus-nine-en.json" LogicalName="Hellenika.Translations.English.Packages.SYNC01-herodotus-nine-en.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOPH01-sophocles.json" LogicalName="Hellenika.Translations.English.Packages.SOPH01-sophocles.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOPH02-sophocles.json" LogicalName="Hellenika.Translations.English.Packages.SOPH02-sophocles.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Hellenika.Desktop.Wpf\Editorial\backcovers-E*.json">
+      <LogicalName>Hellenika.Editorial.%(Filename)%(Extension)</LogicalName>
+      <WithCulture>false</WithCulture>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

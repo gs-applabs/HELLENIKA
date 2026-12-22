@@ -1,7 +1,6 @@
-using System.Windows.Media.Imaging;
 using Hellenika.Desktop.Wpf.Services;
 namespace Hellenika.Desktop.Wpf.Models;
-public sealed class WorkRecord
+public sealed partial class WorkRecord
 {
     public required string Id { get; init; }
     public required string Title { get; init; }
@@ -21,13 +20,6 @@ public sealed class WorkRecord
     public string DisplayTitle => GreekTypography.UpperTitle(Title);
     public string DisplayAuthor => GreekTypography.UpperTitle(AuthorName);
     public string CoverageText => $"EL {(GreekTotal>0?$"{GreekTranslated}/{GreekTotal}":"—")} · EN {(EnglishTotal>0?$"{EnglishTranslated}/{EnglishTotal}":"—")}";
-    private readonly BitmapImage? _frontArtwork;
-    private readonly BitmapImage? _backArtwork;
-    public BitmapImage? FrontArtwork { get => _frontArtwork ?? ThucydidesEditions.StandaloneArt(Id).Front; init => _frontArtwork=value; }
-    public BitmapImage? BackArtwork { get => _backArtwork ?? ThucydidesEditions.StandaloneArt(Id).Back; init => _backArtwork=value; }
-    public BitmapImage? CoverImage { get; set; }
-    public BitmapImage? SeriesSeal { get; set; }
-    public BitmapImage? AuthorPortrait { get; set; }
     public string IllustrationCaption { get; set; } = "";
 }
 public sealed class AuthorIndexItem
