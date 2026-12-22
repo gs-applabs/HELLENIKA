@@ -54,7 +54,8 @@ Summary: Offline library of ancient Greek literature
 License: See /opt/hellenika/licenses
 BuildArch: x86_64
 AutoReqProv: no
-Requires: fontconfig, freetype, libX11, libICE, libSM, libicu
+Requires: libfontconfig.so.1()(64bit), libfreetype.so.6()(64bit), libX11.so.6()(64bit), libICE.so.6()(64bit), libSM.so.6()(64bit)
+Requires: (libicu or libicu78 or libicu77 or libicu76 or libicu75 or libicu74 or libicu73)
 %global __os_install_post %{nil}
 %global debug_package %{nil}
 %global _build_id_links none
