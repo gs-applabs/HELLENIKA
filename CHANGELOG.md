@@ -89,3 +89,7 @@
 ## QWM01 — English and AI check
 - qwm-ap 135–148: 14 English drafts; AI self-review record (not independent human review).
 <!-- R5-CONTINUITY {"id":"R5-HEL-QWM01","baseline":"f3730ec2","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"P1144, P1145 Greek drafts","delta":"English drafts qwm-ap 135-148 and AI self-review record.","paths":["data/english-integration-candidates/QWM01-aristides-135-148.json","data/english-overlays/index.json","data/translation-reviews/AI-CERT-QWM-AP-135-148.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI self-review only; independent human review not performed."} -->
+
+## QWM01 build inclusion
+- Embed the QWM01 English package in the WPF project.
+<!-- R5-CONTINUITY {"id":"R5-HEL-QWM01-BUILD","baseline":"9c6c82ff","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"9c6c82ff","delta":"Add one EmbeddedResource item.","paths":["Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj","CHANGELOG.md"],"preserve":["existing resources"],"design":"Nonvisual.","tests":"CI build.","limitations":"None."} -->
