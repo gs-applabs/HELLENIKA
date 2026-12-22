@@ -16,8 +16,12 @@ namespace Hellenika.Desktop.Wpf;
 
 public partial class MainWindow : Window
 {
-    private void OpenReleaseUpdates(object sender, RoutedEventArgs e) =>
-        MessageBox.Show(this,"Οι ενημερώσεις απενεργοποιούνται στον απομονωμένο κλάδο 1.5 preview. Δεν τροποποιείται η σταθερή εγκατάσταση.","1.5 Preview");
+    private void OpenReleaseUpdates(object sender, RoutedEventArgs e)
+    {
+        // This isolated reader branch must not install a stable release.
+        var window=new ReleaseUpdateWindow(this,SaveNow,readOnlyPreview:true);
+        ShowEvidenceDialog15(window,("42-preview-updates.png",null));
+    }
 
     private readonly LibraryRepository _repository;
     private readonly MainViewModel _viewModel;
@@ -224,7 +228,8 @@ public partial class MainWindow : Window
     {
         if(IsLoaded&&ReaderPaper15.SelectedIndex>=0)ThemeManager.SetReaderPaper(ReaderPaper15.SelectedIndex);
     }
-    private void StartupSettings15_OnClick(object sender,RoutedEventArgs e)=>StartupPresentation15.ShowSettings(this);
+    private void StartupSettings15_OnClick(object sender,RoutedEventArgs e)=>
+        ShowEvidenceDialog15(StartupPresentation15.CreateSettingsWindow(this),("40-startup-settings.png",null));
     private void ThemeButton_OnClick(object sender,RoutedEventArgs e)
     {
         var menu=new ContextMenu{PlacementTarget=ThemeButton,Placement=PlacementMode.Bottom};

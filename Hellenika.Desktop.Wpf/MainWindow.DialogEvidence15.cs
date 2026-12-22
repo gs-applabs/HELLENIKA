@@ -121,8 +121,14 @@ public partial class MainWindow
                     _viewModel.RemoveHighlight(mark.Id);
             }
             SelectCorpusSearchScope15("δοκιμή",false);
+            StartupSettings15_OnClick(this,new RoutedEventArgs());
+            var splash=StartupPresentation15.ShowSplash(new StartupPresentation15{Splash=true})
+                ??throw new InvalidOperationException("Actual startup splash unavailable");
+            try{CaptureWindowVisualEvidence15(splash,folder,"41-startup-splash.png");}
+            finally{splash.Close();}
+            OpenReleaseUpdates(this,new RoutedEventArgs());
             foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png",
-                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png","34-work-search.png","35-recent-reading.png","36-collections.png","37-glossary.png","38-highlights.png","39-search-scope.png"})
+                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png","34-work-search.png","35-recent-reading.png","36-collections.png","37-glossary.png","38-highlights.png","39-search-scope.png","40-startup-settings.png","41-startup-splash.png","42-preview-updates.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally

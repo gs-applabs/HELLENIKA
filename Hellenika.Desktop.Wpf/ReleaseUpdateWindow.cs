@@ -33,6 +33,7 @@ internal sealed class ReleaseUpdateWindow : Window
     private CancellationTokenSource? active;
     private bool closed;
     private readonly Func<bool> saveReader;
+    private readonly bool readOnlyPreview;
     private readonly Button check = new() { Content = "Έλεγχος τώρα", MinWidth = 140 };
     private readonly Button install = new() { Content = "Λήψη και εγκατάσταση", MinWidth = 180, Visibility = Visibility.Collapsed };
     private readonly Button notes = new() { Content = "Τι νέο υπάρχει", MinWidth = 140, Visibility = Visibility.Collapsed };
@@ -44,9 +45,10 @@ internal sealed class ReleaseUpdateWindow : Window
         Http.DefaultRequestHeaders.UserAgent.ParseAdd("GSAppLabs-ReaderUpdater");
         Http.DefaultRequestHeaders.Accept.ParseAdd("application/vnd.github+json");
     }
-    internal ReleaseUpdateWindow(Window owner, Func<bool> saveReader)
+    internal ReleaseUpdateWindow(Window owner, Func<bool> saveReader,bool readOnlyPreview=false)
     {
         this.saveReader = saveReader;
+        this.readOnlyPreview=readOnlyPreview;
         Owner = owner; Title = "Έκδοση και ενημερώσεις"; Width = 620;
         SizeToContent = SizeToContent.Height; WindowStartupLocation = WindowStartupLocation.CenterOwner;
         SetResourceReference(BackgroundProperty,"ShellBrush");
@@ -63,7 +65,19 @@ internal sealed class ReleaseUpdateWindow : Window
         foreach (var b in new[] { check, install, notes, cancel })
         { b.Padding = new Thickness(12,6,12,6); b.Margin = new Thickness(0,0,8,6); buttons.Children.Add(b); }
         panel.Children.Add(buttons); panel.Children.Add(bar); panel.Children.Add(status);
-        Content = panel; status.Text = "Έτοιμο για έλεγχο. Δεν γίνεται αυτόματη λήψη.";
+        var shell=new DockPanel();
+        var close=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right,Margin=new Thickness(12)};
+        close.Click+=(_,_)=>Close();DockPanel.SetDock(close,Dock.Bottom);shell.Children.Add(close);
+        shell.Children.Add(new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled});
+        MaxHeight=Math.Max(260,SystemParameters.WorkArea.Height-40);
+        Content = shell;
+        if(readOnlyPreview)
+        {
+            panel.Children.Insert(2,new TextBlock{Text="Απομονωμένο κανάλι 1.5 Preview",FontWeight=FontWeights.SemiBold,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,8)});
+            status.Text="Οι ενημερώσεις είναι απενεργοποιημένες σε αυτό το κανάλι. Η σταθερή εγκατάσταση και η βιβλιοθήκη παραμένουν ανέπαφες. Δεν γίνεται έλεγχος δικτύου, λήψη ή εγκατάσταση.";
+            check.IsEnabled=false;install.IsEnabled=false;notes.IsEnabled=false;
+        }
+        else status.Text = "Έτοιμο για έλεγχο. Δεν γίνεται αυτόματη λήψη.";
         check.Click += async (_,_) => await Run(CheckAsync);
         install.Click += async (_,_) => await Run(InstallAsync);
         notes.Click += (_,_) => { if (offer != null) try { Process.Start(new ProcessStartInfo(offer.Page) { UseShellExecute = true })?.Dispose(); } catch (Exception ex) { status.Text = ex.Message; } };
@@ -72,7 +86,7 @@ internal sealed class ReleaseUpdateWindow : Window
     }
     private void Refresh()
     {
-        if (closed) return;
+        if (closed||readOnlyPreview) return;
         bool busy = active != null;
         check.IsEnabled = !busy; install.IsEnabled = notes.IsEnabled = !busy;
         install.Visibility = offer?.Sha256 != null && offer.Url != null ? Visibility.Visible : Visibility.Collapsed;
@@ -82,7 +96,7 @@ internal sealed class ReleaseUpdateWindow : Window
     }
     private async Task Run(Func<CancellationToken,Task> action)
     {
-        if (active != null || closed) return;
+        if (active != null || closed || readOnlyPreview) return;
         if (!Operation.Wait(0)) { status.Text = "Μια ενημέρωση εκτελείται ήδη."; return; }
         using var cts = new CancellationTokenSource();
         active = cts; Refresh();

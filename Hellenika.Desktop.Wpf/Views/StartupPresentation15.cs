@@ -84,13 +84,15 @@ internal sealed class StartupPresentation15
    var ink=SystemParameters.HighContrast?SystemColors.WindowTextBrush:Brushes.White;panel.Children.Add(new TextBlock{Text="Ελληνική Γραμματεία",FontSize=26,FontWeight=FontWeights.SemiBold,Foreground=ink,TextAlignment=TextAlignment.Center,TextWrapping=TextWrapping.Wrap});
    panel.Children.Add(new TextBlock{Text="1.5 Preview · GS App Labs",FontSize=13,Foreground=ink,TextAlignment=TextAlignment.Center,Margin=new Thickness(0,8,0,0)});
    panel.Children.Add(new TextBlock{Text="Φόρτωση βιβλιοθήκης…",Foreground=ink,TextAlignment=TextAlignment.Center,Margin=new Thickness(0,18,0,0)});
-   w=new Window{Width=460,Height=280,WindowStyle=WindowStyle.None,ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterScreen,ShowInTaskbar=false,ShowActivated=false,Background=SystemParameters.HighContrast?SystemColors.WindowBrush:new SolidColorBrush(Color.FromRgb(16,27,48)),Content=panel};
+   var shell=new Grid();shell.Children.Add(panel);
+   w=new Window{Width=460,Height=280,WindowStyle=WindowStyle.None,ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterScreen,ShowInTaskbar=false,ShowActivated=false,Background=SystemParameters.HighContrast?SystemColors.WindowBrush:new SolidColorBrush(Color.FromRgb(16,27,48)),Content=shell};
    System.Windows.Automation.AutomationProperties.SetName(w,"HELLENIKA · Φόρτωση βιβλιοθήκης");
    w.Show();w.Dispatcher.Invoke(()=>{},DispatcherPriority.Render);return w;
   }
   catch(Exception){try{w?.Close();}catch(InvalidOperationException){}return null;}
  }
- internal static void ShowSettings(Window owner)
+ internal static void ShowSettings(Window owner)=>CreateSettingsWindow(owner).ShowDialog();
+ internal static Window CreateSettingsWindow(Window owner)
  {
   var settings=Load();bool introAvailable=IntroAvailable;var panel=new StackPanel{Margin=new Thickness(18)};
   var splash=new CheckBox{Content="Εμφάνιση splash screen κατά την εκκίνηση",IsChecked=settings.Splash,Margin=new Thickness(0,4,0,12)};
@@ -100,11 +102,17 @@ internal sealed class StartupPresentation15
   intro.Items.Add(new ComboBoxItem{Content="Σε κάθε εκκίνηση",Tag="always"});
   intro.SelectedIndex=settings.EffectiveMode=="once"?1:settings.EffectiveMode=="always"?2:0;
   System.Windows.Automation.AutomationProperties.SetName(intro,"Συχνότητα προβολής εισαγωγής");
+  panel.Children.Add(new TextBlock{Text="Εμφάνιση κατά την εκκίνηση",FontSize=19,FontWeight=FontWeights.SemiBold,TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,10)});
   panel.Children.Add(splash);
   panel.Children.Add(new TextBlock{Text="Εισαγωγικό βίντεο",FontWeight=FontWeights.SemiBold});
   panel.Children.Add(intro);
   panel.Children.Add(new TextBlock{Text=introAvailable?"Χρησιμοποιείται το εγκεκριμένο τοπικό βίντεο της εφαρμογής. Η αυτόματη αναπαραγωγή σέβεται τη μειωμένη κίνηση και την υψηλή αντίθεση.":"Δεν υπάρχει εγκεκριμένο βίντεο στον παρόντα κλάδο. Η ρύθμιση παραμένει ανενεργή.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,12)});
-  var language=new ComboBox{ItemsSource=new[]{"greek","english"},SelectedItem=settings.IntroLanguage=="english"?"english":"greek",IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
+  var language=new ComboBox{IsEnabled=introAvailable,Margin=new Thickness(0,4,0,12)};
+  language.Items.Add(new ComboBoxItem{Content="Ελληνικά",Tag="greek"});
+  language.Items.Add(new ComboBoxItem{Content="English",Tag="english"});
+  language.SelectedIndex=settings.IntroLanguage=="english"?1:0;
+  string SelectedLanguage()=>(language.SelectedItem as ComboBoxItem)?.Tag as string??"greek";
+  panel.Children.Add(new TextBlock{Text="Γλώσσα χειριστηρίων εισαγωγής",TextWrapping=TextWrapping.Wrap});
   System.Windows.Automation.AutomationProperties.SetName(language,"Γλώσσα χειριστηρίων εισαγωγής");panel.Children.Add(language);
   var mute=new CheckBox{Content="Σίγαση εισαγωγής",IsChecked=settings.IntroMuted,IsEnabled=introAvailable,Margin=new Thickness(0,4,0,4)};
   var volume=new Slider{Minimum=0,Maximum=100,Value=settings.IntroVolume*100,TickFrequency=5,SmallChange=5,LargeChange=10,IsEnabled=introAvailable&&!settings.IntroMuted,Margin=new Thickness(0,4,0,8)};
@@ -114,25 +122,28 @@ internal sealed class StartupPresentation15
   mute.Checked+=(_,_)=>volume.IsEnabled=false;
   mute.Unchecked+=(_,_)=>volume.IsEnabled=introAvailable;
   panel.Children.Add(mute);panel.Children.Add(volumeLabel);panel.Children.Add(volume);
-  var actions=new WrapPanel();var save=new Button{Content="Αποθήκευση",IsDefault=true};var cancel=new Button{Content="Ακύρωση",IsCancel=true};actions.Children.Add(save);actions.Children.Add(cancel);panel.Children.Add(actions);
+  var actions=new WrapPanel();var save=new Button{Content="Αποθήκευση",IsDefault=true};var cancel=new Button{Content="Ακύρωση",IsCancel=true};actions.Children.Add(save);actions.Children.Add(cancel);
+  actions.Margin=new Thickness(12);actions.HorizontalAlignment=HorizontalAlignment.Right;
+  var shell=new DockPanel();DockPanel.SetDock(actions,Dock.Bottom);shell.Children.Add(actions);
   var scroll=new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled};
-  var dialog=new Window{Owner=owner,Title="Ρυθμίσεις εισαγωγής και εκκίνησης",Width=520,MinWidth=360,MaxHeight=Math.Max(240,SystemParameters.WorkArea.Height-40),SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=scroll};
+  shell.Children.Add(scroll);
+  var dialog=new Window{Owner=owner,Title="Ρυθμίσεις εισαγωγής και εκκίνησης",Width=560,MinWidth=360,MaxHeight=Math.Max(240,SystemParameters.WorkArea.Height-40),SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=shell};
   dialog.SetResourceReference(Window.BackgroundProperty,"ShellBrush");
   dialog.SetResourceReference(Window.ForegroundProperty,"ForegroundBrush");
   dialog.SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(dialog);
   
   var replay=new Button{Content="Προβολή τώρα",IsEnabled=introAvailable};actions.Children.Add(replay);
-  replay.Click+=(_,_)=>{try{ApprovedIntro15.Play(language.SelectedItem as string??"greek",dialog,volume:volume.Value/100,muted:mute.IsChecked==true);}catch(Exception ex){MessageBox.Show(dialog,"Η εισαγωγή δεν είναι διαθέσιμη: "+ex.Message);}};
+  replay.Click+=(_,_)=>{try{ApprovedIntro15.Play(SelectedLanguage(),dialog,volume:volume.Value/100,muted:mute.IsChecked==true);}catch(Exception ex){MessageBox.Show(dialog,"Η εισαγωγή δεν είναι διαθέσιμη: "+ex.Message);}};
   save.Click+=(_,_)=>{try{
    settings.Splash=splash.IsChecked==true;
    if(introAvailable)
    {
     settings.SetMode((intro.SelectedItem as ComboBoxItem)?.Tag as string??"never");
-    settings.IntroLanguage=language.SelectedItem as string??"greek";
+    settings.IntroLanguage=SelectedLanguage();
     settings.IntroVolume=volume.Value/100;settings.IntroMuted=mute.IsChecked==true;
    }
    settings.Save();dialog.DialogResult=true;
   }catch(Exception ex){MessageBox.Show(dialog,"Αποτυχία αποθήκευσης: "+ex.Message);}};
-  dialog.ShowDialog();
+  return dialog;
  }
 }
