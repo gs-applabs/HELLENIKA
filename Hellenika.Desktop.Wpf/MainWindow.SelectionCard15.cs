@@ -21,6 +21,14 @@ public partial class MainWindow
         // expand the same coverage panel; resizing never overrides that choice.
         if(ActualHeight<860)InstalledCoverage15.IsExpanded=false;
     }
+    private void CataloguePanel15_OnSizeChanged(object sender, SizeChangedEventArgs e)
+    {
+        if(e.HeightChanged&&CatalogueControls15!=null)
+            // Bound the selection/filter area rather than allowing its Auto row
+            // to consume the result row. The same controls remain scrollable.
+            CatalogueControls15.MaxHeight=Math.Max(0,e.NewSize.Height-Math.Min(160,e.NewSize.Height*0.42));
+    }
+
     private void SelectionCard15_OnSizeChanged(object sender, SizeChangedEventArgs e)
     {
         if (e.WidthChanged && SelectionCardActions15 != null)
@@ -85,16 +93,21 @@ public partial class MainWindow
         // Render the actual window background behind its existing content.
         // Rendering only the root element previously yielded transparent holes
         // where Window.Background was visible in the running application.
+        // Render the live surface exactly once at its actual layout size.
+        // Composite that raster over the real background, avoiding a live
+        // VisualBrush that can use different content bounds or relayout.
+        bitmap.Render(surface);
         var composite=new DrawingVisual();
-        var bounds=new Rect(0,0,surface.ActualWidth,surface.ActualHeight);
+        var bounds=new Rect(0,0,width/sx,height/sy);
         using(var dc=composite.RenderOpen())
         {
             dc.DrawRectangle(window.Background,null,bounds);
-            dc.DrawRectangle(new VisualBrush(surface){Stretch=Stretch.Fill},null,bounds);
+            dc.DrawImage(bitmap,bounds);
         }
-        bitmap.Render(composite);
+        var opaque=new RenderTargetBitmap(width,height,sx*96,sy*96,PixelFormats.Pbgra32);
+        opaque.Render(composite);
         var encoder = new PngBitmapEncoder();
-        encoder.Frames.Add(BitmapFrame.Create(bitmap));
+        encoder.Frames.Add(BitmapFrame.Create(opaque));
         Directory.CreateDirectory(folder);
         using var output = File.Create(Path.Combine(folder, file));
         encoder.Save(output);

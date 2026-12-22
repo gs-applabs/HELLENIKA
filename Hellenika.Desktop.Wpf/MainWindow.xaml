@@ -133,9 +133,11 @@
    </Border>
    <GridSplitter Grid.Column="1" Width="6" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" ResizeBehavior="PreviousAndNext" ShowsPreview="True" Focusable="True" KeyboardIncrement="12" AutomationProperties.Name="Αλλαγή πλάτους πλοήγησης" ToolTip="Αλλαγή πλάτους πλοήγησης"><GridSplitter.Style><Style TargetType="GridSplitter"><Setter Property="Background" Value="{DynamicResource StrokeBrush}"/><Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="Background" Value="{DynamicResource AccentBrush}"/></Trigger></Style.Triggers></Style></GridSplitter.Style></GridSplitter>
    <!-- Library: the selected work, one row of filters, one row of letters, then as many covers as fit. 30 per page. -->
-   <Grid x:Name="LibraryPanel" Grid.Column="2" Margin="16,10,16,10">
-    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
-    <Border Grid.Row="0" Style="{StaticResource OpsisCardStyle}" Background="{DynamicResource PanelAltBrush}" Margin="0,0,0,12" Padding="16,12">
+   <Grid x:Name="LibraryPanel" Grid.Column="2" Margin="16,10,16,10" SizeChanged="CataloguePanel15_OnSizeChanged">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+    <ScrollViewer x:Name="CatalogueControls15" Grid.Row="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" CanContentScroll="False" AutomationProperties.Name="Επιλεγμένο έργο και φίλτρα καταλόγου">
+     <StackPanel>
+    <Border Style="{StaticResource OpsisCardStyle}" Background="{DynamicResource PanelAltBrush}" Margin="0,0,0,12" Padding="16,12">
      <Grid x:Name="SelectionCardGrid15" SizeChanged="SelectionCard15_OnSizeChanged">
       <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
       <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
@@ -159,7 +161,7 @@
       </WrapPanel>
      </Grid>
     </Border>
-    <StackPanel Grid.Row="1">
+    <StackPanel>
      <Expander Header="Πληρότητα επιλεγμένου έργου (τοπικές ενότητες)" IsExpanded="False" Margin="0,0,0,5" AutomationProperties.Name="Πληρότητα επιλεγμένου έργου" ToolTip="Πραγματικά φορτωμένες ενότητες, όχι πιστοποίηση επιμέλειας">
       <ScrollViewer MaxHeight="110" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
        <ItemsControl ItemsSource="{Binding SelectedInstalledProgress}" ItemTemplate="{StaticResource InstalledCoverageGauge}" Margin="0,4,0,0"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel></ItemsControl>
@@ -184,7 +186,9 @@
         Command="{Binding DataContext.FilterLetterCommand,RelativeSource={RelativeSource AncestorType=ItemsControl}}" CommandParameter="{Binding}"/></DataTemplate></ItemsControl.ItemTemplate>
      </ItemsControl>
     </StackPanel>
-    <ListBox x:Name="CatalogueTiles15" Grid.Row="2" AutomationProperties.Name="Έργα βιβλιοθήκης — εξώφυλλα" Visibility="{Binding TilesVisibility}" ItemsSource="{Binding PageItems}" SelectedItem="{Binding SelectedWork,Mode=OneWay}" SelectionChanged="LibrarySelection_OnChanged" MouseDoubleClick="Library_OnDoubleClick" KeyDown="Library_OnKeyDown" BorderThickness="0" Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingPanel.IsVirtualizing="False">
+     </StackPanel>
+    </ScrollViewer>
+    <ListBox x:Name="CatalogueTiles15" Grid.Row="1" AutomationProperties.Name="Έργα βιβλιοθήκης — εξώφυλλα" Visibility="{Binding TilesVisibility}" ItemsSource="{Binding PageItems}" SelectedItem="{Binding SelectedWork,Mode=OneWay}" SelectionChanged="LibrarySelection_OnChanged" MouseDoubleClick="Library_OnDoubleClick" KeyDown="Library_OnKeyDown" BorderThickness="0" Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingPanel.IsVirtualizing="False">
      <ListBox.ItemsPanel><ItemsPanelTemplate><WrapPanel Orientation="Horizontal"/></ItemsPanelTemplate></ListBox.ItemsPanel>
      <ListBox.ItemTemplate>
       <DataTemplate>
@@ -204,7 +208,7 @@
       </DataTemplate>
      </ListBox.ItemTemplate>
     </ListBox>
-    <ListBox x:Name="CatalogueList15" Grid.Row="2" AutomationProperties.Name="Έργα βιβλιοθήκης — λίστα" Visibility="{Binding ListVisibility}" ItemsSource="{Binding PageItems}" SelectedItem="{Binding SelectedWork,Mode=OneWay}" SelectionChanged="LibrarySelection_OnChanged" MouseDoubleClick="Library_OnDoubleClick" KeyDown="Library_OnKeyDown" BorderThickness="0" Background="Transparent" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
+    <ListBox x:Name="CatalogueList15" Grid.Row="1" AutomationProperties.Name="Έργα βιβλιοθήκης — λίστα" Visibility="{Binding ListVisibility}" ItemsSource="{Binding PageItems}" SelectedItem="{Binding SelectedWork,Mode=OneWay}" SelectionChanged="LibrarySelection_OnChanged" MouseDoubleClick="Library_OnDoubleClick" KeyDown="Library_OnKeyDown" BorderThickness="0" Background="Transparent" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
      <ListBox.ItemTemplate><DataTemplate>
       <Border Style="{StaticResource OpsisCardStyle}" Margin="3" Padding="12,8">
        <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="190"/></Grid.ColumnDefinitions>
@@ -214,7 +218,7 @@
       </Border>
      </DataTemplate></ListBox.ItemTemplate>
     </ListBox>
-    <ListBox Grid.Row="2" Visibility="{Binding AuthorsVisibility}" ItemsSource="{Binding AuthorItems}"
+    <ListBox Grid.Row="1" Visibility="{Binding AuthorsVisibility}" ItemsSource="{Binding AuthorItems}"
       MouseLeftButtonUp="Authors_OnMouseUp" KeyDown="Authors_OnKeyDown" AutomationProperties.Name="Συγγραφείς" HorizontalContentAlignment="Stretch" TextSearch.TextPath="Caption" Background="Transparent" BorderThickness="0"
       ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
       <ListBox.ItemTemplate><DataTemplate><Border Margin="3" Padding="12,10" Background="{DynamicResource PanelAltBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" CornerRadius="9">

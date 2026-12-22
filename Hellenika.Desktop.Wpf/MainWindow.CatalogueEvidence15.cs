@@ -31,7 +31,7 @@ public partial class MainWindow
             Settle();
             double collapsed=Available();
             if(collapsed<35||Grid.GetRow(SelectionCardActions15)!=1)
-                throw new InvalidOperationException($"Compact catalogue has no usable results area: {collapsed:F1} DIP");
+                throw new InvalidOperationException($"Compact catalogue has no usable results area: {collapsed:F1} DIP; panel={LibraryPanel.ActualHeight:F1}; controls={CatalogueControls15.ActualHeight:F1}; limit={CatalogueControls15.MaxHeight:F1}; tiles={CatalogueTiles15.Visibility}; list={CatalogueList15.Visibility}");
             if(string.IsNullOrWhiteSpace(InstalledCoverage15.Header as string))
                 throw new InvalidOperationException("Coverage heading is empty");
             foreach(var list in new[]{CatalogueTiles15,CatalogueList15})
