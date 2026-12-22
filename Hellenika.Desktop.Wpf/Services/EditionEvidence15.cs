@@ -41,7 +41,8 @@ internal static class EditionEvidence15
         File.WriteAllText(Path.Combine(folder,"edition-evidence.json"),JsonSerializer.Serialize(new{
             scope="SYNTHETIC CI FIXTURE — NOT PRODUCTION",
             work=work.Id,exportedRefs=new[]{"26"},excludedRefs=new[]{"27"},
-            pageCount=plan.Pages.Count,bibliographyPages=bibliography,files
+            pageCount=plan.Pages.Count,bibliographyPages=bibliography,
+            blankPages=plan.Pages.Select((p,i)=>(p,i)).Where(x=>Equals(x.p.Child.Tag,"blank")).Select(x=>x.i+1).ToArray(),files
         },new JsonSerializerOptions{WriteIndented=true}));
     }
 }

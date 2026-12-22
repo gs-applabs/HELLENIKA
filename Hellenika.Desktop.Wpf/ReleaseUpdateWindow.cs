@@ -216,7 +216,10 @@ internal sealed class ReleaseUpdateWindow : Window
         try
         {
             using var image=new PEReader(stream,PEStreamOptions.LeaveOpen);
-            if(image.PEHeaders.PEHeader==null||image.PEHeaders.IsDll||
+            // Official HELLENIKA installers use the existing native Inno Setup
+            // bootstrapper. A managed application assembly is not that installer,
+            // even when its PE executable characteristic is present.
+            if(image.PEHeaders.PEHeader==null||image.PEHeaders.IsDll||image.PEHeaders.CorHeader!=null||
                (image.PEHeaders.CoffHeader.Characteristics&Characteristics.ExecutableImage)==0)
                 throw new InvalidDataException("Το πακέτο δεν είναι εκτελέσιμο αρχείο Windows.");
         }

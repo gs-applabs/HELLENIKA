@@ -60,7 +60,7 @@ def inspect_pdf(path, receipt):
     need(len(pages) == receipt["pageCount"] and len(set(pages)) == len(pages), "Page count differs from A5 plan")
     all_text = []
     link_count = 0
-    for page in pages:
+    for page_number, page in enumerate(pages, 1):
         obj = objects[page]
         media = re.search(rb"/MediaBox \[0 0 ([\d.]+) ([\d.]+)\]", obj)
         need(media and abs(float(media[1])-148*72/25.4)<.05 and abs(float(media[2])-210*72/25.4)<.05, "Incorrect A5 MediaBox")
@@ -69,7 +69,10 @@ def inspect_pdf(path, receipt):
         width = int(re.search(rb"/Width (\d+)", head)[1])
         height = int(re.search(rb"/Height (\d+)", head)[1])
         need(1000 < width < 1200 and 1500 < height < 1700 and len(pixels)==width*height*3, "Incorrect raster dimensions")
-        need(min(pixels)<max(pixels), "Blank raster page")
+        if page_number not in receipt["blankPages"]:
+            need(min(pixels)<max(pixels), "Unexpected blank raster page")
+        else:
+            need(pixels==pixels[:3]*(width*height), "Intentional blank leaf contains unexpected marks")
         fonts = {}
         for name, font in re.findall(rb"/(F\d+) (\d+) 0 R", obj):
             cmap_id = int(re.search(rb"/ToUnicode (\d+) 0 R", objects[int(font)])[1])
