@@ -33,7 +33,13 @@ try {
   Copy-Item "$root/Hellenika.Desktop.Wpf" $stage -Recurse
   Copy-Item "$root/tests" $stage -Recurse
   New-Item -ItemType Directory -Path "$stage/data" -Force | Out-Null
-  Copy-Item "$root/data/translation-deltas","$root/data/editorial-corrections","$root/data/english-overlays","$root/data/english-integration-candidates" "$stage/data" -Recurse
+  # Stage the exact reader's canonical inputs, including recovery records and
+  # consultation bibliography; never silently drop these in the staged build.
+  foreach($name in @('translation-deltas','editorial-corrections','english-overlays','english-integration-candidates','source-recovery','source-bibliography')) {
+    $source=Join-Path "$root/data" $name
+    if(!(Test-Path -LiteralPath $source -PathType Container)){throw "Missing canonical reader input: $name"}
+    Copy-Item -LiteralPath $source -Destination "$stage/data" -Recurse
+  }
   $artStage=New-Item -ItemType Directory -Path "$stage/docs/art" -Force
   foreach ($series in @(@{Name='thucydides'; Faces=16},@{Name='herodotus'; Faces=18},@{Name='xenophon-anabasis'; Faces=14})) {
     $faces=@(Get-ChildItem "$root/docs/art" -Filter "$($series.Name)-book-*-cover.webp" -File)
