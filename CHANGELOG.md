@@ -1,6 +1,12 @@
 # Ιστορικό
 
 ## Μη δημοσιευμένες αλλαγές
+
+### Έλεγχος μεταφράσεων AUDIT01
+
+- Μηχανικός έλεγχος όλων των αποδόσεων· 11 συμπτυγμένες ενότητες των «Διαιρέσεων Ἀριστοτελικῶν» αποδόθηκαν ξανά πλήρως (ελληνικά και αγγλικά), χωρίς πιστοποίηση.
+
+<!-- R5-CONTINUITY {"id":"R5-HEL-AUDIT01","baseline":"0ea082b2639f378075e4f47521af6ef01cc36624","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"Existing base translations of hgw-an (Divisiones Aristoteleae) and the base editorial correction mechanism.","delta":"Full-corpus length, script, punctuation and repetition scan of 57288 EL and 52528 EN sections; 11 condensed hgw-an sections retranslated in full (EL and EN) as base corrections.","paths":["data/editorial-corrections/AUDIT01-DIVISIONES-base.json","CHANGELOG.md"],"preserve":["original Greek text, work and section IDs","previous translation text recorded as anchor","unreviewed draft status"],"design":"Nonvisual text correction.","tests":"apply_translation_deltas.py --verify-only and 130 unit tests passed.","limitations":"Heuristic scan is not a philological review of the whole corpus; flagged quote imbalance and book-level English alignment remain open; independent scholarly review pending."} -->
 - Κατεστραμμένο αρχείο σημειώσεων διατηρείται στην άκρη και γίνεται επαναφορά από αντίγραφο ασφαλείας (`.bak`)· αρχείο που δεν διαβάζεται δεν αντικαθίσταται.
 - Οι σημειώσεις και η θέση ανάγνωσης αποθηκεύονται αυτόματα· η αποτυχία αποθήκευσης εμφανίζεται και ζητείται επιβεβαίωση πριν το κλείσιμο.
 - Επιτρέπεται ένα μόνο ανοιχτό παράθυρο της εφαρμογής.
