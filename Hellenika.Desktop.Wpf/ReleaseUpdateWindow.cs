@@ -198,6 +198,39 @@ internal sealed class ReleaseUpdateWindow : Window
         }
     }
 
+    // Independently exercise exactly the validation used before launching a download.
+    // SHA-256 binds the bytes to the offered metadata, not to an authenticated publisher.
+    internal static async Task VerifyInstallerPayloadAsync(Stream stream,long expectedSize,string expectedHash,CancellationToken token)
+    {
+        token.ThrowIfCancellationRequested();
+        if(!stream.CanRead||!stream.CanSeek||expectedSize<=0||expectedSize>Maximum||
+            expectedHash.Length!=64||!Regex.IsMatch(expectedHash,@"\A[0-9a-fA-F]{64}\z",RegexOptions.CultureInvariant)||
+            stream.Length!=expectedSize)
+            throw new InvalidDataException("Μη έγκυρο μέγεθος ή αποτύπωμα installer.");
+        stream.Position=0;
+        var actual=await SHA256.HashDataAsync(stream,token);
+        if(!CryptographicOperations.FixedTimeEquals(actual,Convert.FromHexString(expectedHash))||stream.Length!=expectedSize)
+            throw new InvalidDataException("Αποτυχία SHA-256. Δεν εκτελέστηκε installer.");
+        token.ThrowIfCancellationRequested();
+        stream.Position=0;
+        try
+        {
+            using var image=new PEReader(stream,PEStreamOptions.LeaveOpen);
+            if(image.PEHeaders.PEHeader==null||image.PEHeaders.IsDll||
+               (image.PEHeaders.CoffHeader.Characteristics&Characteristics.ExecutableImage)==0)
+                throw new InvalidDataException("Το πακέτο δεν είναι εκτελέσιμο αρχείο Windows.");
+        }
+        catch(BadImageFormatException ex)
+        {
+            throw new InvalidDataException("Μη έγκυρη εκτελέσιμη εικόνα Windows.",ex);
+        }
+        token.ThrowIfCancellationRequested();
+    }
+
+    internal static bool IsTrustedDownloadUri(Uri url)=>
+        url.IsAbsoluteUri&&url.Scheme=="https"&&url.Port==443&&url.UserInfo.Length==0&&
+        (url.Host=="github.com"||url.Host=="release-assets.githubusercontent.com"||url.Host=="objects.githubusercontent.com");
+
     private static void RejectLinks(string path)
     {
         for (string? p = Path.GetFullPath(path); p != null; p = Path.GetDirectoryName(p))
@@ -226,8 +259,7 @@ internal sealed class ReleaseUpdateWindow : Window
             {
                 for (int n=0;n<6;n++)
                 {
-                    if (url.Scheme != "https" || url.Port != 443 || url.UserInfo.Length != 0 ||
-                        !(url.Host == "github.com" || url.Host == "release-assets.githubusercontent.com" || url.Host == "objects.githubusercontent.com"))
+                    if (!IsTrustedDownloadUri(url))
                         throw new InvalidDataException("Μη έμπιστη ανακατεύθυνση.");
                     response = await http.GetAsync(url,HttpCompletionOption.ResponseHeadersRead,deadline.Token);
                     if ((int)response.StatusCode is >= 300 and < 400)
@@ -255,17 +287,7 @@ internal sealed class ReleaseUpdateWindow : Window
             finally { response?.Dispose(); }
             RejectLinks(file);
             using var locked = new FileStream(file,FileMode.Open,FileAccess.Read,FileShare.Read);
-            string actual = Convert.ToHexString(await SHA256.HashDataAsync(locked,deadline.Token));
-            if (locked.Length!=chosen.Size || !actual.Equals(chosen.Sha256,StringComparison.OrdinalIgnoreCase))
-                throw new InvalidDataException("Αποτυχία SHA-256. Δεν εκτελέστηκε installer.");
-            // The digest authenticates the exact offered bytes; also reject a payload
-            // that is not even a Windows executable image. This is not a signature check.
-            locked.Position=0;
-            using(var image=new PEReader(locked,PEStreamOptions.LeaveOpen))
-            {
-                if(image.PEHeaders.PEHeader==null||image.PEHeaders.IsDll)
-                    throw new InvalidDataException("Το πακέτο δεν είναι εκτελέσιμο αρχείο Windows.");
-            }
+            await VerifyInstallerPayloadAsync(locked,chosen.Size,chosen.Sha256,deadline.Token);
             deadline.Token.ThrowIfCancellationRequested();
             // The updater never discards unsaved annotations or reading position.
             if (closed || !saveReader())
