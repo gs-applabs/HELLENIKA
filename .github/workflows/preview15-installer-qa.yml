@@ -7,6 +7,8 @@ on:
       - '.github/workflows/preview15-installer-qa.yml'
       - 'Hellenika.Desktop.Wpf/App.xaml.cs'
       - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
+      - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/RealPassageEvidence15.cs'
   workflow_dispatch:
 permissions:
   contents: read

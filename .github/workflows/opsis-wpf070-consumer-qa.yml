@@ -4,6 +4,10 @@ on:
     branches: ['integration/r41-reader-main-reconciled']
     paths:
       - '.github/workflows/opsis-wpf070-consumer-qa.yml'
+      - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/RealPassageEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/OpsisWpfPin.props'
+      - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
   workflow_dispatch:
 permissions:
   contents: read
@@ -76,6 +80,15 @@ jobs:
               if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $env:CANDIDATE_HASH) { throw 'Deployed candidate mismatch' }
             }
           }
+      - name: Verify the candidate publish prohibition
+        shell: pwsh
+        run: |
+          $args=@("-p:OpsisWpfDll=$env:CANDIDATE_DLL",'-p:OpsisWpfCertification=true',"-p:OpsisWpfExpectedSha256=$env:CANDIDATE_HASH")
+          $output = & dotnet publish Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj -c Release @args -o "$env:RUNNER_TEMP/forbidden-candidate-publish" 2>&1
+          $exit=$LASTEXITCODE
+          $output | Out-Host
+          if ($exit -eq 0 -or ($output -join "`n") -notmatch 'Candidate certification builds cannot be published') { throw 'Expected explicit candidate publish refusal' }
+          'Candidate publish blocked by explicit existing contract' | Set-Content "$env:RUNNER_TEMP/wpf070-consumer-evidence/publish-refusal.txt"
       - name: Native smoke with exact candidate, without publishing
         shell: pwsh
         run: |
