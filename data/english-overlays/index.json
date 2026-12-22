@@ -1,7 +1,7 @@
 {
   "format": "HELLENIKA active English overlay index v1",
   "base_corpus_sha256": "77bb94491158e777335f15506014ffcd6674123799310ecfac900d76bb676716",
-  "expected_new_en": 1188,
+  "expected_new_en": 1581,
   "packages": [
     {
       "file": "BDQ02-cleostratus.json",
@@ -97,6 +97,21 @@
       "file": "SOURCE-RECOVERY-R05.json",
       "git_blob": "3e98c8f70de05ffb076fd7ff25be3354037fbcb8",
       "new_en": 3
+    },
+    {
+      "file": "QWM01-aristides-135-148.json",
+      "git_blob": "6c749aedae519a58f130db8133606168b3277504",
+      "new_en": 14
+    },
+    {
+      "file": "ALIGN01-republic-jowett.json",
+      "git_blob": "9be17846b847a961680059f663eb0d8202fa937f",
+      "new_en": 268
+    },
+    {
+      "file": "ALIGN02-dialogues.json",
+      "git_blob": "a077c2515d06ce869c8f98b81fb434e361020f0d",
+      "new_en": 111
     }
   ],
   "status": "ACTIVE_DRAFTS_INDEPENDENT_REVIEW_PENDING"

@@ -36,6 +36,9 @@
     <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SYNC01-herodotus-nine-en.json" LogicalName="Hellenika.Translations.English.Packages.SYNC01-herodotus-nine-en.json" />
     <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOPH01-sophocles.json" LogicalName="Hellenika.Translations.English.Packages.SOPH01-sophocles.json" />
     <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\SOPH02-sophocles.json" LogicalName="Hellenika.Translations.English.Packages.SOPH02-sophocles.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\QWM01-aristides-135-148.json" LogicalName="Hellenika.Translations.English.Packages.QWM01-aristides-135-148.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\ALIGN01-republic-jowett.json" LogicalName="Hellenika.Translations.English.Packages.ALIGN01-republic-jowett.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)data\english-integration-candidates\ALIGN02-dialogues.json" LogicalName="Hellenika.Translations.English.Packages.ALIGN02-dialogues.json" />
     <EmbeddedResource Include="$(MSBuildThisFileDirectory)Hellenika.Desktop.Wpf\Editorial\backcovers-E*.json">
       <LogicalName>Hellenika.Editorial.%(Filename)%(Extension)</LogicalName>
       <WithCulture>false</WithCulture>

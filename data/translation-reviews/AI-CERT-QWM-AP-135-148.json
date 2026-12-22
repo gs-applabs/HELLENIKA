@@ -1,0 +1,133 @@
+{
+  "format": "HELLENIKA AI philological certification v1",
+  "work_id": "qwm-ap",
+  "date": "2026-12-22",
+  "reviewer": "Claude (Anthropic AI); same system that drafted the translations, self-review",
+  "independent_human_review": "NOT_PERFORMED",
+  "verdict": "AI_CHECKED_FOR_COMPLETENESS_AGAINST_PINNED_GREEK",
+  "scope": "Clause-by-clause rereading of the pinned Greek while preparing the English; source hashes, closing section markers and length ratios checked mechanically.",
+  "not_covered": [
+    "collation with an independent critical edition",
+    "variant readings",
+    "independent human scholarly review"
+  ],
+  "open_points": {
+    "139": "ὥσπερ παῖδες διδάσκαλον ... ὑποχωρῆσαι: Greek EL uses 'υποχωρήσουν'; the sense is 'get out of their way'.",
+    "147": "ὁ μηνυτής taken as the historian reporting the events.",
+    "148": "Closing sentence has compressed syntax; reading offered is provisional."
+  },
+  "sections": [
+    {
+      "ref": "135",
+      "source_grc_sha256": "1a4d841c9bf58225db8b137b5ebf9805043f91428b572f5aaa9626b9faa3c20c",
+      "el_sha256": "7765cd44b11dea95c01f4251b58995d9c55cc5d6d78eacb167e9a19f6c8c4f8e",
+      "en_sha256": "90c6acf2395fc373de9034b8bafc71ef03afd1224378a4f16983a5e8c429328c",
+      "el_to_grc_words": 1.25,
+      "en_to_grc_words": 1.38
+    },
+    {
+      "ref": "136",
+      "source_grc_sha256": "c7db6dd56c3cd41ed60914eac32fc61e3d2548c41699b9c9c08afaff7d646ffa",
+      "el_sha256": "65a043f3bb565f3161727a430e8b9d2d57fff47fa8347dd3b18be813c4478d13",
+      "en_sha256": "1b7ce8708cb503a2ec28e790ef2e53e49c13d434e5f5b6f8d49e424d1132385e",
+      "el_to_grc_words": 1.36,
+      "en_to_grc_words": 1.48
+    },
+    {
+      "ref": "137",
+      "source_grc_sha256": "d25791e852f530dc454c738b4ce6913e5c132fd86e56c68097a4811447739642",
+      "el_sha256": "37fc4d557068048e8c1fd6d6523688970aac0e49591ce38e1b80b49a09490b57",
+      "en_sha256": "3939d28c19bd353e5d2799a65d2888f21576dba56b291c5bcd8703cfbcfccc2f",
+      "el_to_grc_words": 1.21,
+      "en_to_grc_words": 1.33
+    },
+    {
+      "ref": "138",
+      "source_grc_sha256": "712000b36f716caadcdf6040a2c6e37511b7ae427fbbc58051051ac5565c17ed",
+      "el_sha256": "493105a0235f3ec9ec91e429ac37fba44a8f58f064184adf167b8a530e16b4b1",
+      "en_sha256": "eba9ad63b9c4ae5fb22b61bfcca263126d05b53c787319a7109a6ceddc300645",
+      "el_to_grc_words": 1.31,
+      "en_to_grc_words": 1.48
+    },
+    {
+      "ref": "139",
+      "source_grc_sha256": "362139f2faac9a5761574ea23a8a02b13eed719edaedc26d840610e67ae5daa1",
+      "el_sha256": "00936998c5216be12a36636aa94353fc283b330278f7cce66b5cfdfc2ce91b5d",
+      "en_sha256": "ec9e22edfb48e37de31f92ff80309eaa0ff3b43ad0b099ec9d5fae96ea4c6408",
+      "el_to_grc_words": 1.29,
+      "en_to_grc_words": 1.38
+    },
+    {
+      "ref": "140",
+      "source_grc_sha256": "7d8c27ea539a4cfe600af98f86c9db850d670c3e2d467dd71de45cfea3573667",
+      "el_sha256": "fa9257e23eb20f07e6c75991aa1fe36346ff21b3047570c937533bb6dc00428e",
+      "en_sha256": "1f4dc44df33fab638e6c5ca6a90d07b9f7fe99575390e428320256a3267ff997",
+      "el_to_grc_words": 1.15,
+      "en_to_grc_words": 1.23
+    },
+    {
+      "ref": "141",
+      "source_grc_sha256": "018572d1a99bceb37f68a01c4779b38b6692ea9a79a0258450a154283f5013f0",
+      "el_sha256": "45f6f3bbe51b9bfc99cc465345584ab80ffd219906ea89e45a7928cb4acc80b2",
+      "en_sha256": "0081757f2facbd04e4cd687e14e2b6a656baa434fee500817ce4bc36ea80e138",
+      "el_to_grc_words": 1.19,
+      "en_to_grc_words": 1.29
+    },
+    {
+      "ref": "142",
+      "source_grc_sha256": "51b42229034e3cf011bd5b5f20e915f5d8ba262790a0b74cb8607ca3fa640558",
+      "el_sha256": "6134e0e4a545b0ebbedae063bed73f47f18ead2e00d53e2ab057fbdbe373950d",
+      "en_sha256": "80e50b7f5d4254ec3d27fac207da2d5d5d3ea53f4acd214e8da30d6ab45b577e",
+      "el_to_grc_words": 1.23,
+      "en_to_grc_words": 1.24
+    },
+    {
+      "ref": "143",
+      "source_grc_sha256": "7d14ad108c79c3b88a459a7bedf8f5975decf5d350b1b3cdb8f58f45f2bad9fe",
+      "el_sha256": "2bbeb168284290a378465e0a8f04c95951d91e04cb40a912384c8b28ade891f6",
+      "en_sha256": "caab6b55ac753d6d598c0053489e1da0aa7ee559c0263939cdd2e8cc9d233219",
+      "el_to_grc_words": 1.29,
+      "en_to_grc_words": 1.32
+    },
+    {
+      "ref": "144",
+      "source_grc_sha256": "cefa645cc3341b37751372538185aa8d7dc5b11ba244aaa5955f28832e1aa070",
+      "el_sha256": "9e72a18e772af4e35ff7d1ff98a5bdace1d57d271c6c348b0ff7a788dea86082",
+      "en_sha256": "4b72c0362c1eae04bfc21883d3dc5de7b0857de3fef7f23c9d14e4a55ec02044",
+      "el_to_grc_words": 1.24,
+      "en_to_grc_words": 1.33
+    },
+    {
+      "ref": "145",
+      "source_grc_sha256": "fcc3935115ad760cdd755aaef2b53b44c43a494ce899bafc9fe1d577d7e76b8e",
+      "el_sha256": "e1e9ab016ef2090963c9746d18149d15adb76d19949d9d566685b83170aa0145",
+      "en_sha256": "26b3bde2273f3717fc010d6925057b17f7e2a7c5b6638c554d7c5f40eebb942c",
+      "el_to_grc_words": 1.2,
+      "en_to_grc_words": 1.28
+    },
+    {
+      "ref": "146",
+      "source_grc_sha256": "a4c5528255184a7b0bafd8d2feade6ac8c8b536b9b1de9962394b1d17fc13db2",
+      "el_sha256": "e70931162f6304d184cd67cb8e28224d7cbf780ec17ebd5ed9406e27cd5616e9",
+      "en_sha256": "ea5e6907025c4b21c803136f877b1c7d29fe5f023466809d6d8fb436fb2b45b4",
+      "el_to_grc_words": 1.24,
+      "en_to_grc_words": 1.26
+    },
+    {
+      "ref": "147",
+      "source_grc_sha256": "122faf5ab083899daa3425e1477866ed93648c807ce74f9e2b77a72fe77556b5",
+      "el_sha256": "271b152086b134a31aeb024f1ede4f58e6979587cb18dd6cfc180142bba09273",
+      "en_sha256": "c4958c870b774e739032fc1df0bd464002470b8cc9c6235e4e7d3463f55ad080",
+      "el_to_grc_words": 1.23,
+      "en_to_grc_words": 1.36
+    },
+    {
+      "ref": "148",
+      "source_grc_sha256": "b99967c717e53ed055ef9e54f8e3666a0301510ef2ad2275ca38067f69903ab1",
+      "el_sha256": "4e5c0c6dc055ea33f02beb5b3c94a8ec3a84b85efd5b743c93a2d9a02659dc43",
+      "en_sha256": "0b19b7e79635376e464af0947efc1e1646f293c9894f930f3d22cd2e61781ce5",
+      "el_to_grc_words": 1.26,
+      "en_to_grc_words": 1.41
+    }
+  ]
+}
