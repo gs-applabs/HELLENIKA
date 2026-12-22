@@ -52,13 +52,25 @@ public partial class MainWindow
         zoomLabel.SetBinding(TextBlock.TextProperty,new Binding(nameof(DocumentViewer.Zoom)){Source=viewer,StringFormat="{0:0}%"});toolbar.Children.Add(zoomLabel);
         NavigationButton("Πλάτος σελίδας","Search","M4,5 V19 M20,5 V19 M6,12 H18",()=>viewer.FitToWidth());
         var footer=new WrapPanel{HorizontalAlignment=HorizontalAlignment.Right,Margin=new Thickness(8)};
+        var print=new Button{Content="Εκτύπωση Α5…",Margin=new Thickness(2)};
         var close=new Button{Content="Κλείσιμο",Margin=new Thickness(2),IsCancel=true};
-        footer.Children.Add(close);DockPanel.SetDock(footer,Dock.Bottom);previewPanel.Children.Add(footer);
+        footer.Children.Add(print);footer.Children.Add(close);DockPanel.SetDock(footer,Dock.Bottom);previewPanel.Children.Add(footer);
         var controls=new ScrollViewer{Content=toolbar,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled,MaxHeight=156};
         DockPanel.SetDock(controls,Dock.Top);previewPanel.Children.Add(controls);previewPanel.Children.Add(viewer);
         var window=ReferenceWindow("ΠΡΟΕΠΙΣΚΟΠΗΣΗ Α5 · "+GreekTypography.UpperTitle(work.Title),previewPanel,1020,870);
         window.MinWidth=690;window.MinHeight=520;
         close.Click+=(_,_)=>window.Close();
+        string printedTitle=work.Title; // the displayed document, not another tab
+        void Print()=>PrintA5Document15(window,document,printedTitle);
+        print.Click+=(_,_)=>Print();
+        // The native viewer toolbar and Ctrl+P must use the same validated
+        // physical A5 document instead of the default unconstrained print.
+        CommandManager.AddPreviewCanExecuteHandler(window,(_,args)=>{
+            if(args.Command==ApplicationCommands.Print){args.CanExecute=true;args.Handled=true;}
+        });
+        CommandManager.AddPreviewExecutedHandler(window,(_,args)=>{
+            if(args.Command==ApplicationCommands.Print){args.Handled=true;Print();}
+        });
         window.PreviewKeyDown+=(_,key)=>{if(key.Key==Key.Escape){key.Handled=true;window.Close();}};
         return new(window,viewer,jump,feedback,Jump);
     }

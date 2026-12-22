@@ -13,6 +13,8 @@ on:
       - 'Hellenika.Desktop.Wpf/MainWindow.ReferenceList15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.Keyboard15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.A5Preview15.cs'
+      - 'Hellenika.Desktop.Wpf/MainWindow.PrintA515.cs'
+      - 'Hellenika.Desktop.Wpf/MainWindow.CorpusSearchScope15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.AuthorDetails15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.PersonalLibrary15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.DialogEvidence15.cs'
@@ -124,7 +126,7 @@ jobs:
             }
             Copy-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-success.txt" $receipt
           }
-          if (@(Get-ChildItem $env:HELLENIKA_UI_EVIDENCE_DIR -File -Filter '*.png').Count -ne 37) { throw 'Incomplete candidate visual evidence' }
+          if (@(Get-ChildItem $env:HELLENIKA_UI_EVIDENCE_DIR -File -Filter '*.png').Count -ne 39) { throw 'Incomplete candidate visual evidence' }
       - name: Preserve candidate acceptance evidence only
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

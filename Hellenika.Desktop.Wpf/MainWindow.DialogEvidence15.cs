@@ -110,8 +110,19 @@ public partial class MainWindow
             }
             finally{_viewModel.RemoveCollection(collection);}
             Reference_OnClick(this,new RoutedEventArgs());
+            string ancient=_viewModel.TextForLanguage("grc");
+            var originalMarks=_viewModel.CurrentHighlights.Select(h=>h.Id).ToHashSet(StringComparer.Ordinal);
+            if(ancient.Length<8||!_viewModel.AddHighlight("grc",0,8,ancient[..8],"#F7E39C"))
+                throw new InvalidOperationException("Synthetic highlight fixture failed");
+            try{Highlights_OnClick(this,new RoutedEventArgs());}
+            finally
+            {
+                foreach(var mark in _viewModel.CurrentHighlights.Where(h=>!originalMarks.Contains(h.Id)).ToArray())
+                    _viewModel.RemoveHighlight(mark.Id);
+            }
+            SelectCorpusSearchScope15("δοκιμή",false);
             foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png",
-                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png","34-work-search.png","35-recent-reading.png","36-collections.png","37-glossary.png"})
+                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png","31-keyboard-help.png","32-a5-preview-cover.png","33-a5-preview-compact.png","34-work-search.png","35-recent-reading.png","36-collections.png","37-glossary.png","38-highlights.png","39-search-scope.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally

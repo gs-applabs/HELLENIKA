@@ -16,6 +16,18 @@ public sealed class EditionTests
 {
 
     [Fact]
+    public void PrinterTicketMustConfirmA5Portrait()
+    {
+        var a5=new System.Printing.PageMediaSize(System.Printing.PageMediaSizeName.ISOA5);
+        Assert.True(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(a5,System.Printing.PageOrientation.Portrait));
+        Assert.False(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(a5,System.Printing.PageOrientation.Landscape));
+        Assert.False(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(a5,null));
+        Assert.False(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(null,System.Printing.PageOrientation.Portrait));
+        Assert.False(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(new System.Printing.PageMediaSize(System.Printing.PageMediaSizeName.ISOA4),System.Printing.PageOrientation.Portrait));
+        Assert.True(Hellenika.Desktop.Wpf.MainWindow.IsA5Portrait15(new System.Printing.PageMediaSize(A5BookPrintService.Width,A5BookPrintService.Height),System.Printing.PageOrientation.Portrait));
+    }
+
+    [Fact]
     public void RecoveredEnglishCarriesHistoricalCredit()
     {
         using var doc = System.Text.Json.JsonDocument.Parse("""

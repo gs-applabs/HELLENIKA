@@ -553,18 +553,23 @@ public partial class MainWindow : Window
         App15IconMotion.SetButtonCaption(remove,"Διαγραφή επιλεγμένης επισήμανσης","Delete","M5,7 H19 M9,7 V4 H15 V7 M7,7 L8,21 H16 L17,7","AccentBrush");
         System.Windows.Automation.AutomationProperties.SetName(chooser,"Χρώμα επισήμανσης");
         var bar=new WrapPanel();bar.Children.Add(chooser);bar.Children.Add(save);bar.Children.Add(remove);tools.Children.Add(bar);
-        var list=new ListBox{MaxHeight=150,DisplayMemberPath="Caption",Margin=new Thickness(0,8,0,8)};
+        var list=new ListBox{MaxHeight=150,Margin=new Thickness(0,8,0,8)};
+        ConfigureReferenceList15(list,nameof(ReadingHighlight.Caption));
         tools.Children.Add(list);
         System.Windows.Automation.AutomationProperties.SetName(list,"Αποθηκευμένες επισημάνσεις");
         list.SelectionChanged+=(_,_)=>remove.IsEnabled=list.SelectedItem is ReadingHighlight;
         var languageBox=new ComboBox{ItemsSource=new[]{"Αρχαία","Νέα ελληνικά","English"},SelectedIndex=0,Width=180,HorizontalAlignment=HorizontalAlignment.Left,Margin=new Thickness(3)};
         if(_selectionReader!=null)languageBox.SelectedIndex=Array.IndexOf(languages,ReaderLanguage(_selectionReader));
-        tools.Children.Add(languageBox);
+        tools.Children.Add(LabelledFilter15("Γλώσσα προεπισκόπησης",languageBox));
         System.Windows.Automation.AutomationProperties.SetName(languageBox,"Γλώσσα προεπισκόπησης επισήμανσης");
         System.Windows.Automation.AutomationProperties.SetLiveSetting(note,System.Windows.Automation.AutomationLiveSetting.Polite);
         var document=new FlowDocumentScrollViewer{VerticalScrollBarVisibility=ScrollBarVisibility.Auto,IsToolBarVisible=false};
+        var close=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right};
+        DockPanel.SetDock(close,Dock.Bottom);layout.Children.Add(close);
         layout.Children.Add(document);
         var dialog=ReferenceWindow("Χρωματικές επισημάνσεις",layout,820,650);
+        close.Click+=(_,_)=>dialog.Close();
+        System.Windows.Automation.AutomationProperties.SetName(document,"Κείμενο με αποθηκευμένες επισημάνσεις");
         void Render()
         {
             string language=languages[Math.Max(0,languageBox.SelectedIndex)];
@@ -582,7 +587,10 @@ public partial class MainWindow : Window
                 cursor=mark.Start+mark.Length;
             }
             if(cursor<content.Length)para.Inlines.Add(new Run(content[cursor..]));
-            document.Document=new FlowDocument(para){PagePadding=new Thickness(12),Foreground=(Brush)FindResource("ForegroundBrush")};
+            var preview=new FlowDocument(para){PagePadding=new Thickness(12)};
+            preview.SetResourceReference(FlowDocument.ForegroundProperty,"ReaderTextBrush");
+            preview.SetResourceReference(FlowDocument.BackgroundProperty,"ReaderBrush");
+            document.Document=preview;
             list.ItemsSource=all;remove.IsEnabled=list.SelectedItem is ReadingHighlight;
             note.Text=all.Any(h=>h.Language==language&&!AnnotationText.Valid(h,content))?
                 "Ορισμένες επισημάνσεις αφορούν παλαιότερη έκδοση κειμένου. Διατηρούνται στη λίστα χωρίς λανθασμένη χρωματική εφαρμογή.":
@@ -597,7 +605,8 @@ public partial class MainWindow : Window
         };
         remove.Click+=(_,_)=>{if(list.SelectedItem is ReadingHighlight mark){_viewModel.RemoveHighlight(mark.Id);Render();}};
         languageBox.SelectionChanged+=(_,_)=>Render();
-        Render();dialog.ShowDialog();
+        Render();
+        ShowEvidenceDialog15(dialog,("38-highlights.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}));
     }
     private void CopyCitation15_OnClick(object sender,RoutedEventArgs e)
     {
@@ -1250,21 +1259,7 @@ public partial class MainWindow : Window
             // to an unknown printer page size (the former source of clipped margins).
             var document=await BuildBook(work,book,exportMode,null);
             if(document==null)return;
-            var dialog=new PrintDialog();
-            var ticket=dialog.PrintTicket??new PrintTicket();
-            ticket.PageMediaSize=new PageMediaSize(PageMediaSizeName.ISOA5);
-            ticket.PageOrientation=PageOrientation.Portrait;
-            dialog.PrintTicket=ticket;
-            if(dialog.ShowDialog()!=true)return;
-            var media=dialog.PrintTicket?.PageMediaSize;
-            if(media?.Width is double w && media.Height is double h &&
-               (Math.Abs(w-A5BookPrintService.Width)>10 || Math.Abs(h-A5BookPrintService.Height)>10))
-            {
-                MessageBox.Show(this,"Επέλεξε χαρτί ISO A5 (148 × 210 mm) στις ιδιότητες του εκτυπωτή/PDF. Η εξαγωγή ακυρώθηκε για να μη χαλάσουν τα περιθώρια.",
-                    "Έλεγχος μεγέθους χαρτιού",MessageBoxButton.OK,MessageBoxImage.Warning);
-                return;
-            }
-            dialog.PrintDocument(document.DocumentPaginator,"Ἑλληνικὴ Γραμματεία · A5 · "+work.Title);
+            PrintA5Document15(this,document,work.Title);
         }
         catch(Exception ex)
         {MessageBox.Show(this,"Αποτυχία εκτύπωσης/PDF: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);}
