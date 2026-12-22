@@ -504,7 +504,7 @@ public partial class App : Application
         {
             // The stable and preview executables can have the same process name.
             // Do not activate a possibly unrelated stable window.
-            MessageBox.Show("Η δοκιμαστική έκδοση 1.5 είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία · Preview",MessageBoxButton.OK,MessageBoxImage.Information);
+            MessageBox.Show("Η έκδοση 1.5 είναι ήδη ανοιχτή.","Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
             Shutdown(0);
             return;
         }

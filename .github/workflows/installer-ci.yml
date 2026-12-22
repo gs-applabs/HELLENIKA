@@ -1,4 +1,4 @@
-name: Hellenika 1.1.2 BETA installer CI
+name: Hellenika 1.5.0 BETA installer CI
 on:
   push:
     branches: [main, 'fix/gearwin-release-updater']
@@ -86,7 +86,7 @@ jobs:
         shell: pwsh
         run: |
           . ./tools/app-check.ps1
-          $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.1.2-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
+          $bad=Start-Process (Join-Path $pwd 'external-setup/HELLENIKA-1.5.0-BETA-Setup.exe') -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
           if ($bad.ExitCode -eq 0) { throw 'Production installer accepted fixture data' }
           foreach ($setup in @('ci-fixture/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Setup.exe','fixture-setup/HELLENIKA-CI-Wrapped-Setup.exe')) {
             $file = Get-Item -LiteralPath $setup -ErrorAction Stop
@@ -133,7 +133,7 @@ jobs:
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
-          $paths = @('external-setup/HELLENIKA-1.1.2-BETA-Setup.exe', 'external-setup/Bootstrap.exe')
+          $paths = @('external-setup/HELLENIKA-1.5.0-BETA-Setup.exe', 'external-setup/Bootstrap.exe')
           $paths | ForEach-Object {
             $file = Get-Item -LiteralPath $_
             $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
@@ -142,9 +142,9 @@ jobs:
       - name: Preserve external installer only; real data required
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: HELLENIKA-1.1.2-BETA-setup-components-REQUIRE-PINNED-DATA
+          name: HELLENIKA-1.5.0-BETA-setup-components-REQUIRE-PINNED-DATA
           path: |
-            external-setup/HELLENIKA-1.1.2-BETA-Setup.exe
+            external-setup/HELLENIKA-1.5.0-BETA-Setup.exe
             external-setup/Bootstrap.exe
             external-setup/SHA256SUMS.txt
           retention-days: 7

@@ -82,7 +82,7 @@ internal sealed class StartupPresentation15
    var panel=new StackPanel{Margin=new Thickness(30),HorizontalAlignment=HorizontalAlignment.Center,VerticalAlignment=VerticalAlignment.Center};
    var icon=new Image{Width=80,Height=80,Margin=new Thickness(0,0,0,14),Source=new BitmapImage(new Uri("pack://application:,,,/Resources/App15-preview.ico"))};panel.Children.Add(icon);
    var ink=SystemParameters.HighContrast?SystemColors.WindowTextBrush:Brushes.White;panel.Children.Add(new TextBlock{Text="Ελληνική Γραμματεία",FontSize=26,FontWeight=FontWeights.SemiBold,Foreground=ink,TextAlignment=TextAlignment.Center,TextWrapping=TextWrapping.Wrap});
-   panel.Children.Add(new TextBlock{Text="1.5 Preview · GS App Labs",FontSize=13,Foreground=ink,TextAlignment=TextAlignment.Center,Margin=new Thickness(0,8,0,0)});
+   panel.Children.Add(new TextBlock{Text="1.5.0 BETA · GS App Labs",FontSize=13,Foreground=ink,TextAlignment=TextAlignment.Center,Margin=new Thickness(0,8,0,0)});
    panel.Children.Add(new TextBlock{Text="Φόρτωση βιβλιοθήκης…",Foreground=ink,TextAlignment=TextAlignment.Center,Margin=new Thickness(0,18,0,0)});
    var shell=new Grid();shell.Children.Add(panel);
    w=new Window{Width=460,Height=280,WindowStyle=WindowStyle.None,ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterScreen,ShowInTaskbar=false,ShowActivated=false,Background=SystemParameters.HighContrast?SystemColors.WindowBrush:new SolidColorBrush(Color.FromRgb(16,27,48)),Content=shell};
