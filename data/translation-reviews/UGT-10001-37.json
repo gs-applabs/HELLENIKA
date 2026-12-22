@@ -5,11 +5,11 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1168,
-  "latest_subpackage": 1176,
+  "latest_subpackage": 1177,
   "scope": "Pinned production corpus",
   "status": "DRAFT_THRESHOLD_MET",
-  "new_el_words": 17896,
-  "new_el_sections": 64,
+  "new_el_words": 20035,
+  "new_el_sections": 72,
   "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
@@ -163,6 +163,25 @@
         308,
         335
       ],
+      "commit": "c5c728f53f13ff22d10698998c50483d088e227f"
+    },
+    {
+      "pass": 1177,
+      "work_id": "qwm-az",
+      "sections": 8,
+      "words": 2501,
+      "qualifying_words": 2139,
+      "git_blob": "27a73c132ee27490b8ad18e8a9e002837dae819e",
+      "qualifying_by_ref": [
+        188,
+        514,
+        20,
+        166,
+        320,
+        497,
+        118,
+        316
+      ],
       "commit": null
     }
   ],
@@ -172,15 +191,15 @@
       "title": "Πρὸς Πλάτωνα περὶ ῥητορικῆς",
       "source_sections": 115,
       "source_file": "editions/eulogikon-qwm-az.json",
-      "status": "PARTIAL_DRAFT_64_OF_115"
+      "status": "PARTIAL_DRAFT_72_OF_115"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1176_PENDING",
+  "technical_certification": "P1177_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 64,
-    "qualifying_recount": 17896,
+    "source_sections": 72,
+    "qualifying_recount": 20035,
     "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
