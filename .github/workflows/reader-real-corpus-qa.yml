@@ -7,6 +7,9 @@ on:
       - 'Hellenika.Desktop.Wpf/Services/TranslationDeltaOverlay.cs'
       - 'Hellenika.Desktop.Wpf/Services/LibraryRepository.cs'
       - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
+      - 'Hellenika.Desktop.Wpf/Services/CorpusScanner15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/PerformanceEvidence15.cs'
   workflow_dispatch:
     inputs:
       corpus_owner:
@@ -140,7 +143,10 @@ jobs:
           }
           $performance=Get-Content "$env:TEMP/Hellenika-WPF-performance.json" -Raw | ConvertFrom-Json
           if ($performance.scope -notlike 'INSTALLED CORPUS*' -or $performance.firstMatches -ne $performance.repeatMatches) { throw 'Invalid actual corpus performance receipt' }
-          Copy-Item "$env:TEMP/Hellenika-WPF-performance.json","$env:TEMP/Hellenika-WPF-ui-performance.json" $receiptDir
+          $search=Get-Content "$env:TEMP/Hellenika-WPF-search-evidence.json" -Raw | ConvertFrom-Json
+          if ($search.scope -ne 'REAL CORPUS BOUNDED SAMPLE' -or $search.checks -ne 8 -or !$search.cancellation) { throw 'Incomplete actual scanner evidence' }
+          Copy-Item "$env:TEMP/Hellenika-WPF-performance.json","$env:TEMP/Hellenika-WPF-ui-performance.json","$env:TEMP/Hellenika-WPF-search-evidence.json" $receiptDir
+          $search | ConvertTo-Json -Depth 6 | Out-Host
           $performance | ConvertTo-Json | Out-Host
       - name: Preserve numeric verification receipts only
         if: always()

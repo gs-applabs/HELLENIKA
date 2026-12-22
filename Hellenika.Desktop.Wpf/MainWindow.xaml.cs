@@ -364,7 +364,7 @@ public partial class MainWindow : Window
         dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
         void Go()
         {
-            if(rows.SelectedItem is not LibraryHit15 hit)return;
+            if(rows.SelectedItem is not CorpusScanner15.Hit hit)return;
             try
             {
                 var works=_repository.Works.Where(w=>w.Id==hit.WorkId).Take(2).ToArray();
@@ -392,63 +392,8 @@ public partial class MainWindow : Window
                 // The repository validates its canonical corpus and embedded overlay.
                 // Cache keys are now edition-specific, so unchanged books survive a corpus update.
                 using var repo=new LibraryRepository(source);
-                var index=new App15DiskTextIndex(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Hellenika-1.5-preview","SearchIndex"));
-                var hits=new App15TopResults<LibraryHit15>(300);int done=0,failed=0,cached=0;
-                var queryWords=GreekAlphabet.Words(query);
-                var scopedWorks=repo.Works.Where(scope.Includes).OrderByDescending(w=>GreekAlphabet.HasAll(w.SearchKey,queryWords)).ToArray();
-                var progressClock=System.Diagnostics.Stopwatch.StartNew();
-                foreach(var work in scopedWorks)
-                {
-                    stop.Token.ThrowIfCancellationRequested();
-                    try
-                    {
-                        string key=repo.SearchProjectionKey(work,stop.Token);
-                        var sections=index.Read<IndexedSection15[]>(key);
-                        if(sections!=null&&sections.All(s=>s!=null&&s.Ref!=null&&s.Label!=null&&s.Ancient!=null&&s.Modern!=null&&s.English!=null))cached++;
-                        else
-                        {
-                            sections=repo.ReadBook(work).Sections.Select(s=>new IndexedSection15(s.Ref,s.Label,s.Ancient,s.Modern,s.English)).ToArray();
-                            stop.Token.ThrowIfCancellationRequested();index.Write(key,sections);
-                        }
-                        bool title=TextSearch.Find(work.Title,query,0,out _)>=0,author=TextSearch.Find(work.AuthorName,query,0,out _)>=0;
-                        Dictionary<string,int[]>? postings=null;
-                        if(wordMode)
-                        {
-                            string wordKey="word-v1:"+App15WordIndex.Revision+":"+key;
-                            postings=index.Read<Dictionary<string,int[]>>(wordKey);
-                            if(postings==null||!App15WordIndex.Valid(postings,sections.Length))
-                            {
-                                postings=App15WordIndex.Build(sections.Select(s=>new[]{s.Ancient,s.Modern,s.English}),stop.Token);
-                                if(postings!=null){stop.Token.ThrowIfCancellationRequested();index.Write(wordKey,postings);}
-                            }
-                        }
-                        foreach(int i in wordMode?App15WordIndex.Candidates(postings,query,sections.Length):Enumerable.Range(0,sections.Length))
-                        {
-                            stop.Token.ThrowIfCancellationRequested();var s=sections[i];
-                            LibraryHit15? best=null;int bestScore=-1;
-                            foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
-                            {
-                                if(!scope.IncludesLanguage(pair.Item1))continue;
-                                int len;int at=wordMode?App15WordIndex.Find(pair.Item2,query,out len):TextSearch.Find(pair.Item2,query,0,out len);if(at<0||len<=0)continue;
-                                int score=App15SearchRanking.Score(pair.Item2,at,len,title,author,TextSearch.Find(s.Label,query,0,out _)>=0);
-                                if(score<=bestScore)continue;
-                                int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));
-                                best=new LibraryHit15(work.Id,s.Ref,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}");bestScore=score;
-                            }
-                            if(best!=null)hits.Add(best,bestScore);
-                        }
-                    }
-                    catch(Exception ex) when(ex is IOException or System.Text.Json.JsonException){failed++;}
-                    done++;
-                    // Keep the dispatcher responsive: a final report is always sent,
-                    // but a rapid scan need not enqueue thousands of UI updates.
-                    if(done==scopedWorks.Length||progressClock.ElapsedMilliseconds>=80)
-                    {
-                        ((IProgress<(int Done,int Total)>)report).Report((done,scopedWorks.Length));
-                        progressClock.Restart();
-                    }
-                }
-                return (Hits:hits.Ranked(),Matches:hits.Total,Done:done,Total:scopedWorks.Length,Failed:failed,Cached:cached);
+                return CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,query,wordMode,
+                    scope.Includes,scope.IncludesLanguage,stop.Token,report);
             },stop.Token);
             if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Length}/{result.Matches} ευρήματα κατά συνάφεια · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
         }
@@ -459,7 +404,6 @@ public partial class MainWindow : Window
         if(closed)stop.Dispose();else dialog.Closed+=(_,_)=>stop.Dispose();
     }
     internal sealed record IndexedSection15(string Ref,string Label,string Ancient,string Modern,string English);
-    private sealed record LibraryHit15(string WorkId,string SectionRef,string Caption);
     private void ExpandReader_OnClick(object sender,RoutedEventArgs e)=>ToggleReaderFocus();
     private void ToggleNavigation_OnClick(object sender,RoutedEventArgs e)
     {

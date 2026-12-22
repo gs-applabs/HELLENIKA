@@ -160,7 +160,7 @@ jobs:
           $receipt = Join-Path $env:TEMP 'Hellenika-WPF-performance.json'
           $uiReceipt = Join-Path $env:TEMP 'Hellenika-WPF-ui-performance.json'
           Remove-Item $receipt -ErrorAction SilentlyContinue
-          $result = Invoke-AppCheck $exe '--smoke-performance'
+          $result = Invoke-AppCheck $exe '--smoke-performance' -TimeoutSeconds 900
           if (Test-Path "$env:TEMP/Hellenika-WPF-performance-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-performance-error.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path $receipt) -or !(Test-Path $uiReceipt)) { throw 'Performance evidence missing' }
           $data = Get-Content $receipt -Raw | ConvertFrom-Json
@@ -168,6 +168,10 @@ jobs:
           $folder = Join-Path $env:RUNNER_TEMP 'hellenika-performance'
           New-Item $folder -ItemType Directory -Force | Out-Null
           Copy-Item $receipt,$uiReceipt -Destination $folder
+          $searchReceipt = Join-Path $env:TEMP 'Hellenika-WPF-search-evidence.json'
+          $search = Get-Content $searchReceipt -Raw | ConvertFrom-Json
+          if ($search.scope -ne 'SYNTHETIC CI FIXTURE' -or $search.checks -ne 8 -or !$search.cancellation) { throw 'Incomplete fixture scanner evidence' }
+          Copy-Item $searchReceipt $folder
           Get-Content $receipt,$uiReceipt
       - name: Preserve measured fixture performance evidence
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

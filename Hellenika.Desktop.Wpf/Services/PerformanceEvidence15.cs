@@ -69,5 +69,6 @@ internal static class PerformanceEvidence15
             managedBytes=GC.GetTotalMemory(false),handles=process.HandleCount
         };
         File.WriteAllText(output,JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}));
+        CorpusSearchEvidence15.Run(Path.Combine(Path.GetDirectoryName(output)!,"Hellenika-WPF-search-evidence.json"));
     }
 }
