@@ -364,6 +364,20 @@ public partial class App : Application
             }
             return;
         }
+        if(e.Args.Length==1&&e.Args[0]=="--smoke-edition-evidence")
+        {
+            try
+            {
+                EditionEvidence15.Run();
+                Shutdown(0);
+            }
+            catch(Exception ex)
+            {
+                File.WriteAllText(Path.Combine(Path.GetTempPath(),"Hellenika-WPF-edition-evidence-error.txt"),ex.ToString());
+                Shutdown(11);
+            }
+            return;
+        }
         if(e.Args.Length==1&&e.Args[0]=="--smoke-performance")
         {
             ShutdownMode=ShutdownMode.OnExplicitShutdown;

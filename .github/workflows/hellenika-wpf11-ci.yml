@@ -133,6 +133,25 @@ jobs:
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-error.txt" }
           if (Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt") { Get-Content "$env:TEMP/Hellenika-WPF-book-layout-success.txt" }
           if ($result.ExitCode -ne 0 -or !(Test-Path "$env:TEMP/Hellenika-WPF-book-layout-success.txt")) { throw 'A5 book layout failed' }
+      - name: Generate and read back actual synthetic edition files
+        shell: pwsh
+        run: |
+          . ./tools/app-check.ps1
+          $env:PYTHONUTF8='1'
+          $env:HELLENIKA_EDITION_EVIDENCE_DIR=Join-Path $env:RUNNER_TEMP 'hellenika-edition-evidence'
+          $exe=Join-Path (Resolve-Path dist) 'Hellenika-CI-overlay-test.exe'
+          $result=Invoke-AppCheck $exe '--smoke-edition-evidence'
+          if (Test-Path "$env:TEMP/Hellenika-WPF-edition-evidence-error.txt") { Get-Content "$env:TEMP/Hellenika-WPF-edition-evidence-error.txt" }
+          if ($result.ExitCode -ne 0) { throw 'Edition export failed' }
+          python tests/check_edition_evidence.py "$env:HELLENIKA_EDITION_EVIDENCE_DIR"
+          if ($LASTEXITCODE -ne 0) { throw 'Export readback failed' }
+      - name: Preserve actual synthetic edition evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hellenika-edition-FIXTURE-NOT-PRODUCTION
+          path: ${{ runner.temp }}/hellenika-edition-evidence/
+          if-no-files-found: error
+          retention-days: 7
       - name: Measure bounded fixture search and startup
         shell: pwsh
         run: |
