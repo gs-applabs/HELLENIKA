@@ -118,7 +118,7 @@ public sealed class ReaderFixesTests : IDisposable
         var model=Model(repository);
         model.SelectedWork=repository.Works.Single(w=>w.Id=="soul");
         model.SetAncientCommand.Execute(null);
-        var result=Assert.Single(model.FindAllInWork("virtue").Where(r=>r.Language=="English"));
+        var result=Assert.Single(model.FindAllInWork("virtue"),r=>r.Language=="English");
         Assert.True(model.TryOpenWorkSearchResult(result,"virtue",out var position));
         Assert.Equal("English",model.ReaderMode);
         Assert.Equal((0,0,6),position!.Value);
