@@ -327,12 +327,15 @@ public partial class MainWindow : Window
         Add("Σύνοψη",18,true);Add(_viewModel.BackcoverText);Add("Πηγές και άδειες",18,true);Add(_viewModel.SourcesText);
         var works=_repository.Works.Where(w=>w.AuthorId==work.AuthorId).OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.CurrentCulture).ToArray();
         Add($"Κατάλογος συγγραφέα · {works.Length} έργα",18,true);
-        var related=new ListBox{ItemsSource=works,DisplayMemberPath="Title",MaxHeight=220,SelectedItem=work};
+        var related=new ListBox{ItemsSource=works,MaxHeight=220,SelectedItem=work};
+        ConfigureReferenceList15(related,nameof(Models.WorkRecord.Title));
         System.Windows.Automation.AutomationProperties.SetName(related,"Έργα συγγραφέα");
         void OpenRelated(){if(related.SelectedItem is Models.WorkRecord item){dialog.Close();_viewModel.SelectedWork=item;_viewModel.OpenCurrentTab();}}
         related.MouseDoubleClick+=(_,_)=>OpenRelated();related.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){OpenRelated();args.Handled=true;}};
         panel.Children.Add(related);
-        dialog.ShowDialog();
+        var close=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right};
+        close.Click+=(_,_)=>dialog.Close();panel.Children.Add(close);
+        ShowEvidenceDialog15(dialog,("29-work-details.png",null));
     }
     private void RecentWorks15_OnClick(object sender,RoutedEventArgs e)
     {
@@ -477,7 +480,8 @@ public partial class MainWindow : Window
         panel.Children.Add(new TextBlock{Text=comparison.CanPair?
             "Προσωρινή αντιπαραβολή EL/EN ανά σειρά παραγράφου. Η αγγλική απόδοση προέρχεται από τη νεοελληνική· απαιτείται φιλολογική επαλήθευση.":
             "Δεν υπάρχει επαρκής τεκμηρίωση αντιστοίχισης παραγράφων. Τα κείμενα εμφανίζονται χωριστά στην ίδια ενότητα.",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,0,0,12)});
-        var original=new Expander{Header="Αρχαίο πρωτότυπο · πλήρης ενότητα",Content=new TextBlock{Text=section.Ancient,TextWrapping=TextWrapping.Wrap,FontFamily=new FontFamily("Georgia"),FontSize=18},Margin=new Thickness(0,0,0,12)};
+        var original=new Expander{Header=section.HasRecoveredSource?"Αποκατεστημένη ανάγνωση · ΠΡΟΧΕΙΡΗ":"Αρχαίο πρωτότυπο · πλήρης ενότητα",
+            Content=new TextBlock{Text=section.AncientForEdition,TextWrapping=TextWrapping.Wrap,FontFamily=new FontFamily("Georgia"),FontSize=18},Margin=new Thickness(0,0,0,12)};
         panel.Children.Add(original);
         void AddRow(string left,string right,int number)
         {
@@ -494,7 +498,14 @@ public partial class MainWindow : Window
             for(int i=0;i<comparison.Modern.Count;i++)AddRow(comparison.Modern[i],comparison.English[i],i+1);
         else AddRow(string.IsNullOrWhiteSpace(section.Modern)?"[Δεν διατίθεται απόδοση]":section.Modern,
             string.IsNullOrWhiteSpace(section.English)?"[Translation unavailable]":section.English,0);
-        ReferenceWindow("Αντιπαραβολή παραγράφων",new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto},1100,780).ShowDialog();
+        var shell=new DockPanel();
+        var closeComparison=new Button{Content="Κλείσιμο",IsCancel=true,HorizontalAlignment=HorizontalAlignment.Right,Margin=new Thickness(12)};
+        DockPanel.SetDock(closeComparison,Dock.Bottom);shell.Children.Add(closeComparison);
+        shell.Children.Add(new ScrollViewer{Content=panel,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled});
+        var comparisonDialog=ReferenceWindow("Αντιπαραβολή παραγράφων",shell,1100,780);
+        comparisonDialog.MinWidth=600;
+        closeComparison.Click+=(_,_)=>comparisonDialog.Close();
+        ShowEvidenceDialog15(comparisonDialog,("30-paragraph-comparison.png",()=>original.IsExpanded=true));
     }
     private string ReaderLanguage(TextBox reader)
     {

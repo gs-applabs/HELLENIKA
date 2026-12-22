@@ -61,7 +61,9 @@ public partial class MainWindow
         System.Windows.Automation.AutomationProperties.SetName(query,"Αναζήτηση έργων συγγραφέα");
         System.Windows.Automation.AutomationProperties.SetName(genre,"Είδος έργου");
         System.Windows.Automation.AutomationProperties.SetName(language,"Μεταφραστική κάλυψη έργου");
-        filters.Children.Add(query);filters.Children.Add(genre);filters.Children.Add(language);top.Children.Add(filters);
+        filters.Children.Add(LabelledFilter15("Αναζήτηση έργων",query));
+        filters.Children.Add(LabelledFilter15("Είδος",genre));
+        filters.Children.Add(LabelledFilter15("Μεταφραστική κάλυψη",language));top.Children.Add(filters);
         var status=new TextBlock{TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,4,0,6)};
         System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
         top.Children.Add(status);
@@ -73,7 +75,8 @@ public partial class MainWindow
         var close=new Button{Content="Κλείσιμο",IsCancel=true};
         actions.Children.Add(open);actions.Children.Add(catalogue);actions.Children.Add(close);
         DockPanel.SetDock(actions,Dock.Bottom);root.Children.Add(actions);
-        var list=new ListBox{DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var list=new ListBox();
+        ConfigureReferenceList15(list,nameof(AuthorWorkRow15.Caption));
         VirtualizingPanel.SetIsVirtualizing(list,true);VirtualizingPanel.SetVirtualizationMode(list,VirtualizationMode.Recycling);
         ScrollViewer.SetCanContentScroll(list,true);
         System.Windows.Automation.AutomationProperties.SetName(list,"Έργα του συγγραφέα");
@@ -113,6 +116,7 @@ public partial class MainWindow
         open.Click+=(_,_)=>Go();
         catalogue.Click+=(_,_)=>{dialog.Close();if(_focused)ToggleReaderFocus();_viewModel.BrowseAuthor(author.Id);};
         close.Click+=(_,_)=>dialog.Close();
-        Refresh();dialog.ShowDialog();
+        Refresh();
+        ShowEvidenceDialog15(dialog,("26-author-details.png",()=>{if(list.Items.Count>0)list.SelectedIndex=0;}));
     }
 }

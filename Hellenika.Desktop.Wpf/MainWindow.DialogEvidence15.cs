@@ -53,7 +53,27 @@ public partial class MainWindow
             PassageEvidence15_OnClick(this,new RoutedEventArgs());
             NamedLayouts15_OnClick(this,new RoutedEventArgs());
             CaptureCorpusResults15();
-            foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png"})
+            if(_viewModel.SelectedWork is not { } work||!work.Id.StartsWith("ci-",StringComparison.Ordinal))
+                throw new InvalidOperationException("Synthetic specialist fixture required");
+            ShowAuthorDetails15(work.AuthorId);
+            string oldNote=_viewModel.NoteText;
+            try
+            {
+                _viewModel.NoteText="CI — Συνθετική σημείωση για έλεγχο διάταξης, όχι πραγματικό χωρίο.";
+                _viewModel.SaveNoteCommand.Execute(null);
+                if(!_viewModel.PersonalLibraryRows().Any(r=>r.WorkId==work.Id&&r.Kind=="Σημείωση"))
+                    throw new InvalidOperationException("Personal fixture note not saved");
+                PersonalLibrary15_OnClick(this,new RoutedEventArgs());
+            }
+            finally
+            {
+                _viewModel.NoteText=oldNote;
+                _viewModel.SaveNoteCommand.Execute(null);
+            }
+            WorkDetails15_OnClick(this,new RoutedEventArgs());
+            ParagraphComparison_OnClick(this,new RoutedEventArgs());
+            foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png",
+                "26-author-details.png","27-personal-library.png","28-personal-library-compact.png","29-work-details.png","30-paragraph-comparison.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally

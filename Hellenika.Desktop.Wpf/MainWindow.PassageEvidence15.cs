@@ -46,7 +46,8 @@ public partial class MainWindow
         var count=new TextBlock{Margin=new Thickness(8,4,0,4),TextWrapping=TextWrapping.Wrap};
         AutomationProperties.SetLiveSetting(count,AutomationLiveSetting.Polite);
         bar.Children.Add(all);bar.Children.Add(count);browse.Children.Add(bar);
-        var list=new ListBox{DisplayMemberPath="Caption",HorizontalContentAlignment=HorizontalAlignment.Stretch};
+        var list=new ListBox();
+        ConfigureReferenceList15(list,nameof(SourceBibliography.Reference.Caption));
         AutomationProperties.SetName(list,"Καταγεγραμμένες βιβλιογραφικές αναφορές");
         Grid.SetRow(list,1);browse.Children.Add(list);
         var details=ReadOnly("Πλήρης βιβλιογραφική αναφορά και προέλευση","");
@@ -75,6 +76,8 @@ public partial class MainWindow
         actions.Children.Add(copySource);
         list.SelectionChanged+=(_,_)=>copySource.IsEnabled=list.SelectedItem!=null;
         var dialog=ReferenceWindow("Τεκμηρίωση χωρίου και εκδόσεων",layout,900,740);
+        var close=new Button{Content="Κλείσιμο",IsCancel=true};actions.Children.Add(close);
+        close.Click+=(_,_)=>dialog.Close();
         void Copy(string text)
         {
             try{Clipboard.SetText(text);}
