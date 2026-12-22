@@ -274,3 +274,7 @@
 ## QWM06 — English and AI check
 - qwm-ay 1–6: 6 English drafts; AI self-review record (not independent human review).
 <!-- R5-CONTINUITY {"id":"R5-HEL-QWM06-1","baseline":"56ed1c3dd4c1e61ff37d467d21674c9b20505522","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Greek drafts for qwm-ay","delta":"English drafts qwm-ay 1-6 and AI self-review record.","paths":["data/english-integration-candidates/QWM06-aristides-qwm-ay.json","data/english-overlays/index.json","data/translation-reviews/AI-CERT-QWM-AY-1-6.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI self-review only; independent human review not performed."} -->
+
+## QWM06 — English and AI check
+- qwm-ay 7–12: 6 English drafts; AI self-review record (not independent human review).
+<!-- R5-CONTINUITY {"id":"R5-HEL-QWM06-7","baseline":"a1140cc57efcaa151cab4880672a9cea5285ad75","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Greek drafts for qwm-ay","delta":"English drafts qwm-ay 7-12 and AI self-review record.","paths":["data/english-integration-candidates/QWM06-aristides-qwm-ay.json","data/english-overlays/index.json","data/translation-reviews/AI-CERT-QWM-AY-7-12.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI self-review only; independent human review not performed."} -->
