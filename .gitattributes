@@ -10,3 +10,6 @@ HELLENIKA-*-offline-data.zip.part* -text
 data/translation-deltas/*.json -text
 data/english-integration-candidates/*.json -text
 data/english-overlays/*.json -text
+# Exact upstream byte identity, including BOM and CRLF, must survive checkout.
+Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll -text
+Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json -text

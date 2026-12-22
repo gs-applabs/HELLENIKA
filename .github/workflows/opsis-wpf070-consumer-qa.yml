@@ -39,9 +39,15 @@ jobs:
           $manifest=Get-Content $manifestPath -Raw | ConvertFrom-Json
           $admission=Get-Content "$lib/Opsis.UI.Wpf.admission.json" -Raw | ConvertFrom-Json
           $hash=(Get-FileHash $dll -Algorithm SHA256).Hash
+          # Hash literal working-tree bytes, never Git's clean-filter/EOL projection.
+          $dllBlob=(& git hash-object --no-filters -- $dll)
+          if ($LASTEXITCODE -ne 0) { throw 'Cannot hash admitted DLL' }
+          $manifestBlob=(& git hash-object --no-filters -- $manifestPath)
+          if ($LASTEXITCODE -ne 0) { throw 'Cannot hash original manifest' }
+          Write-Host "Exact admitted DLL SHA256: $hash; blob: $dllBlob; manifest blob: $manifestBlob"
           if ($hash -ne '308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590' -or
-              (& git hash-object $dll) -ne '2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3' -or
-              (& git hash-object $manifestPath) -ne '25e075a0a35173c01696ab3cd3dd1e85bb44175b') { throw 'Admitted bytes differ from original verified producer bytes' }
+              $dllBlob -ne '2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3' -or
+              $manifestBlob -ne '25e075a0a35173c01696ab3cd3dd1e85bb44175b') { throw 'Admitted bytes differ from original verified producer bytes' }
           if ($manifest.sha256 -ne $hash -or $admission.sha256 -ne $hash -or
               $manifest.source -ne '71b99b5e4cdab0fd5bd8091f9e75e1795e966418' -or
               $admission.producerCommit -ne $manifest.source -or
