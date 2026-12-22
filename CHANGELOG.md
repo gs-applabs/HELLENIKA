@@ -93,3 +93,7 @@
 ## QWM01 build inclusion
 - Embed the QWM01 English package in the WPF project.
 <!-- R5-CONTINUITY {"id":"R5-HEL-QWM01-BUILD","baseline":"9c6c82ff","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"9c6c82ff","delta":"Add one EmbeddedResource item.","paths":["Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj","CHANGELOG.md"],"preserve":["existing resources"],"design":"Nonvisual.","tests":"CI build.","limitations":"None."} -->
+
+## Continuity baseline note
+- Full-SHA continuity record for the 2026-12-22 corpus corrections and QWM01.
+<!-- R5-CONTINUITY {"id":"R5-HEL-20261222-BASELINE-FIX","baseline":"5576c5ed62c9c6f4885df7997375088fa70e6d6f","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"R5-HEL-AUDIT01-MAIN, R5-HEL-AUDIT02, R5-HEL-QWM01 and R5-HEL-QWM01-BUILD carry abbreviated baseline SHAs and failed the continuity gate.","delta":"Append a record with a full baseline SHA covering those changes; earlier records are kept unchanged (append-only).","paths":["Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj","data/english-overlays/index.json","data/english-integration-candidates/QWM01-aristides-135-148.json","data/editorial-corrections/AUDIT01-DIVISIONES-base.json","data/editorial-corrections/AUDIT02-CRATYLUS-base.json","data/translation-reviews/AI-CERT-QWM-AP-135-148.json","CHANGELOG.md"],"preserve":["earlier continuity records","stable work/ref IDs"],"design":"Journal only.","tests":"Validator rules read from the pinned reusable workflow.","limitations":"The failed run for those pushes stays failed."} -->
