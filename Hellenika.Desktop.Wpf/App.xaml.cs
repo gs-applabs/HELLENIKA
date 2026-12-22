@@ -452,6 +452,7 @@ public partial class App : Application
                         string? visualFolder=Environment.GetEnvironmentVariable("HELLENIKA_UI_EVIDENCE_DIR");
                         if(!string.IsNullOrWhiteSpace(visualFolder))
                             main.CaptureVisualEvidence15(visualFolder,"01-catalogue-wide.png");
+                        main.VerifyCatalogueHeight15(visualFolder);
                         var readerHeight=main.ReaderHeightAtMinimumSize();
                         if(!string.IsNullOrWhiteSpace(visualFolder))
                             main.CaptureVisualEvidence15(visualFolder,"02-reader-compact-triple.png");

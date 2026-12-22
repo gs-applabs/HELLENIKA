@@ -11,7 +11,16 @@ namespace Hellenika.Desktop.Wpf;
 public partial class MainWindow
 {
     // One existing selection card, not a second set of commands or a new visual identity.
-    private const double SelectionCardCompactWidth15 = 620;
+    private const double SelectionCardCompactWidth15 = 900;
+    private bool _catalogueHeightInitialized15;
+    private void InitializeCatalogueHeight15()
+    {
+        if(_catalogueHeightInitialized15)return;
+        _catalogueHeightInitialized15=true;
+        // Reserve room for actual books on shorter displays. The user can
+        // expand the same coverage panel; resizing never overrides that choice.
+        if(ActualHeight<860)InstalledCoverage15.IsExpanded=false;
+    }
     private void SelectionCard15_OnSizeChanged(object sender, SizeChangedEventArgs e)
     {
         if (e.WidthChanged && SelectionCardActions15 != null)
@@ -33,13 +42,13 @@ public partial class MainWindow
     {
         try
         {
-            UpdateSelectionCard15(900);
+            UpdateSelectionCard15(1000);
             if (Grid.GetRow(SelectionCardActions15) != 0 ||
                 Grid.GetColumn(SelectionCardActions15) != 2 ||
                 Grid.GetColumnSpan(SelectionCardActions15) != 1 ||
                 SelectionCardActions15.Orientation != Orientation.Vertical)
                 throw new InvalidOperationException("Wide selection card");
-            UpdateSelectionCard15(500);
+            UpdateSelectionCard15(780);
             if (Grid.GetRow(SelectionCardActions15) != 1 ||
                 Grid.GetColumn(SelectionCardActions15) != 0 ||
                 Grid.GetColumnSpan(SelectionCardActions15) != 3 ||
@@ -73,7 +82,17 @@ public partial class MainWindow
         if (width > 8192 || height > 8192) throw new InvalidOperationException("Visual evidence exceeds bounds");
         // Render-scale overrides exercise raster output, not Windows per-monitor DPI changes.
         var bitmap = new RenderTargetBitmap(width, height, sx*96, sy*96, PixelFormats.Pbgra32);
-        bitmap.Render(surface);
+        // Render the actual window background behind its existing content.
+        // Rendering only the root element previously yielded transparent holes
+        // where Window.Background was visible in the running application.
+        var composite=new DrawingVisual();
+        var bounds=new Rect(0,0,surface.ActualWidth,surface.ActualHeight);
+        using(var dc=composite.RenderOpen())
+        {
+            dc.DrawRectangle(window.Background,null,bounds);
+            dc.DrawRectangle(new VisualBrush(surface){Stretch=Stretch.Fill},null,bounds);
+        }
+        bitmap.Render(composite);
         var encoder = new PngBitmapEncoder();
         encoder.Frames.Add(BitmapFrame.Create(bitmap));
         Directory.CreateDirectory(folder);

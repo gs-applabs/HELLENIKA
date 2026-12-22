@@ -52,7 +52,10 @@ public partial class MainWindow : Window
         MarginChoice.SelectedIndex=ThemeManager.ReaderMarginChoice;
         _readerTypographyReady=true;
         SizeChanged+=(_,e)=>UpdateHeader15(e.NewSize.Width);
-        Loaded+=(_,_)=>UpdateHeader15(ActualWidth);
+        Loaded+=(_,_)=>{
+            UpdateHeader15(ActualWidth);
+            InitializeCatalogueHeight15();
+        };
         SourceInitialized+=(_,_)=>ThemeManager.ApplyTitleBar(this);
         SystemParameters.StaticPropertyChanged+=SystemAppearanceChanged;
         LeftReader.AddHandler(ScrollViewer.ScrollChangedEvent,new ScrollChangedEventHandler(ReaderScroll_OnChanged));
