@@ -353,16 +353,9 @@ public partial class MainWindow : Window
         if(wordMode&&!App15WordIndex.IsWord(query)){MessageBox.Show(this,"Για ακριβή λέξη εισαγάγετε μία μόνο λέξη. Για φράσεις χρησιμοποιήστε το πλήρες κείμενο.");return;}
         var scope=SelectCorpusSearchScope15(query,wordMode);
         if(scope==null)return;
-        var rows=new ListBox{DisplayMemberPath="Caption",Margin=new Thickness(4)};
-        var panel=new DockPanel{Margin=new Thickness(12)};
-        var status=new TextBlock{Text="Αναζήτηση πλήρους κειμένου…",TextWrapping=TextWrapping.Wrap,Margin=new Thickness(4)};
-        var progress=new ProgressBar{Minimum=0,Maximum=1,Height=7,Margin=new Thickness(4)};
-        System.Windows.Automation.AutomationProperties.SetName(rows,"Αποτελέσματα αναζήτησης πλήρους κειμένου");
-        System.Windows.Automation.AutomationProperties.SetName(progress,"Πρόοδος αναζήτησης βιβλιοθήκης");
-        System.Windows.Automation.AutomationProperties.SetLiveSetting(status,System.Windows.Automation.AutomationLiveSetting.Polite);
-        var cancel=new Button{Content="Διακοπή αναζήτησης",Margin=new Thickness(4)};
-        var top=new StackPanel();top.Children.Add(status);top.Children.Add(progress);top.Children.Add(cancel);DockPanel.SetDock(top,Dock.Top);panel.Children.Add(top);panel.Children.Add(rows);
-        var dialog=ReferenceWindow(wordMode?"Ακριβής λέξη · όλη η βιβλιοθήκη":"Αναζήτηση σε όλη τη βιβλιοθήκη",panel,860,560);
+        string author=scope.AuthorId==null?"Όλοι οι συγγραφείς":_viewModel.AllAuthors.FirstOrDefault(a=>a.Id==scope.AuthorId)?.Name??scope.AuthorId;
+        var surface=CreateCorpusResults15(query,scope.Language+" · "+author+" · "+(scope.Genre??"Όλα τα είδη"),wordMode);
+        var (dialog,rows,status,progress,cancel,open)=surface;
         var stop=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);bool closed=false;
         dialog.Closed+=(_,_)=>{closed=true;stop.Cancel();};cancel.Click+=(_,_)=>stop.Cancel();
         void Go()
@@ -370,22 +363,20 @@ public partial class MainWindow : Window
             if(rows.SelectedItem is not CorpusScanner15.Hit hit)return;
             try
             {
-                var works=_repository.Works.Where(w=>w.Id==hit.WorkId).Take(2).ToArray();
-                if(works.Length!=1){status.Text="Το έργο λείπει ή έχει διπλό αναγνωριστικό. Δεν άλλαξε η ανάγνωση.";return;}
-                var w=works[0];
-                // Resolve against the live book before changing the current reading session.
-                var book=ReferenceEquals(w,_viewModel.SelectedWork)?_viewModel.CurrentBook:_repository.ReadBook(w);
-                var matches=book?.Sections.Select((s,i)=>(s,i)).Where(x=>!string.IsNullOrWhiteSpace(hit.SectionRef)&&x.s.Ref==hit.SectionRef).Take(2).ToArray();
-                if(matches==null||matches.Length!=1){status.Text="Το χωρίο λείπει ή έχει διπλή αναφορά. Δεν άλλαξε η ανάγνωση.";return;}
-                _viewModel.SelectedWork=w;
-                if(!_viewModel.TryNavigateReference(hit.WorkId,hit.SectionRef))
-                {status.Text="Η έκδοση άλλαξε. Επαναλάβετε την αναζήτηση.";return;}
+                if(!_viewModel.TryNavigateCorpusHit(hit,query,wordMode,out var position))
+                {status.Text="Το έργο, το χωρίο ή το ακριβές εύρημα άλλαξε. Επαναλάβετε την αναζήτηση.";return;}
                 if(!_focused)ToggleReaderFocus();else _viewModel.OpenCurrentTab();
+                if(_distractionFree)ToggleDistractionFree();
                 dialog.Close();
+                ShowFindHit(position.Pane,position.Start,position.Length);
             }
             catch(Exception ex){status.Text="Αδυναμία μετάβασης στο χωρίο: "+ex.Message;}
         }
-        rows.MouseDoubleClick+=(_,_)=>Go();rows.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
+        open.Click+=(_,_)=>Go();
+        rows.MouseDoubleClick+=(_,args)=>{
+            if(args.OriginalSource is DependencyObject source&&ItemsControl.ContainerFromElement(rows,source) is ListBoxItem)Go();
+        };
+        rows.KeyDown+=(_,args)=>{if(args.Key==Key.Enter){Go();args.Handled=true;}};
         var report=new Progress<(int Done,int Total)>(v=>{if(!closed){progress.Value=v.Total==0?0:(double)v.Done/v.Total;status.Text=$"Ελέγχθηκαν {v.Done:N0}/{v.Total:N0} έργα";}});
         dialog.Show();
         try
@@ -398,7 +389,7 @@ public partial class MainWindow : Window
                 return CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,query,wordMode,
                     scope.Includes,scope.IncludesLanguage,stop.Token,report);
             },stop.Token);
-            if(!closed){rows.ItemsSource=result.Hits;status.Text=$"{result.Hits.Length}/{result.Matches} ευρήματα κατά συνάφεια · {result.Done}/{result.Total} έργα ελέγχθηκαν · {result.Failed} σφάλματα · {result.Cached} από ευρετήριο · όριο 300";cancel.IsEnabled=false;}
+            if(!closed)ShowCorpusResult15(surface,result);
         }
         catch(OperationCanceledException){if(!closed)status.Text="Η αναζήτηση ακυρώθηκε.";}
         catch(Exception ex){if(!closed)status.Text="Αποτυχία αναζήτησης: "+ex.Message;}

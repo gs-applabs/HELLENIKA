@@ -11,6 +11,8 @@ on:
       - 'Hellenika.Desktop.Wpf/Services/CorpusSearchEvidence15.cs'
       - 'Hellenika.Desktop.Wpf/Services/PerformanceEvidence15.cs'
       - 'Hellenika.Desktop.Wpf/Services/RealPassageEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/ViewModels/MainViewModel.cs'
+      - 'Hellenika.Desktop.Wpf/MainWindow.CorpusResults15.cs'
   workflow_dispatch:
     inputs:
       corpus_owner:

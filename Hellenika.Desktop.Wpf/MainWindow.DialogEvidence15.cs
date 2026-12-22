@@ -52,7 +52,8 @@ public partial class MainWindow
         {
             PassageEvidence15_OnClick(this,new RoutedEventArgs());
             NamedLayouts15_OnClick(this,new RoutedEventArgs());
-            foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png"})
+            CaptureCorpusResults15();
+            foreach(string name in new[]{"20-passage-active-sources.png","21-passage-consultation.png","22-named-layouts.png","25-corpus-results.png"})
                 if(!File.Exists(Path.Combine(folder,name)))throw new InvalidOperationException("Missing specialized dialog: "+name);
         }
         finally

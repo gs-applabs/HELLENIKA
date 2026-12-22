@@ -74,6 +74,44 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
+    public void CorpusHitOpensExactLanguageAndPreservesCompatibleMode()
+    {
+        using var repository=Library();
+        var model=Model(repository);
+        model.SelectedWork=repository.Works.Single(w=>w.Id=="soul");
+        model.SetAncientCommand.Execute(null);
+        var english=new CorpusScanner15.Hit("soul","2","en","cached caption is not authoritative");
+        Assert.True(model.TryNavigateCorpusHit(english,"virtue",true,out var hit));
+        Assert.Equal("English",model.ReaderMode);
+        Assert.Equal("2",model.CurrentSection!.Ref);
+        Assert.Equal((0,0,6),hit);
+        model.SetTripleCommand.Execute(null);
+        Assert.True(model.TryNavigateCorpusHit(english,"virtue",true,out hit));
+        Assert.Equal("Τρεις γλώσσες",model.ReaderMode);
+        Assert.Equal((2,0,6),hit);
+    }
+
+    [Fact]
+    public void StaleOrNonExactCorpusHitCannotChangeReadingPosition()
+    {
+        using var repository=Library();
+        var model=Model(repository);
+        model.SelectedWork=repository.Works.Single(w=>w.Id=="soul");
+        model.SetAncientCommand.Execute(null);
+        string before=model.CurrentSection!.Ref;
+        var other=new CorpusScanner15.Hit("republic","2","en","stale");
+        Assert.False(model.TryNavigateCorpusHit(other,"virt",true,out _));
+        Assert.False(model.TryNavigateCorpusHit(other with{SectionRef="missing"},"virtue",true,out _));
+        Assert.False(model.TryNavigateCorpusHit(other with{Language="unknown"},"virtue",true,out _));
+        Assert.Equal("soul",model.SelectedWork!.Id);
+        Assert.Equal(before,model.CurrentSection!.Ref);
+        Assert.Equal("Αρχαίο",model.ReaderMode);
+        Assert.True(model.TryNavigateCorpusHit(other,"virt",false,out var hit));
+        Assert.Equal((0,0,4),hit);
+        Assert.Equal("republic",model.SelectedWork!.Id);
+    }
+
+    [Fact]
     public void FindSaysWhenTheMatchIsInAHiddenLanguage()
     {
         using var repository = Library();

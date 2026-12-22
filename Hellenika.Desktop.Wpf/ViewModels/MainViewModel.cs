@@ -579,6 +579,36 @@ public sealed class MainViewModel : INotifyPropertyChanged
         return results;
     }
     public bool TryNavigateSearchResult(ReaderSearchResult result)=>TryNavigateReference(result.WorkId,result.SectionRef);
+
+    // Re-resolve the exact stable locus and language against the live edition,
+    // before changing the reader. Never trust a cached excerpt or its offset.
+    internal bool TryNavigateCorpusHit(CorpusScanner15.Hit hit,string query,bool wordMode,
+        out (int Pane,int Start,int Length) position)
+    {
+        position=default;
+        if(string.IsNullOrWhiteSpace(query)||string.IsNullOrWhiteSpace(hit.SectionRef)||
+            hit.Language is not ("grc" or "el" or "en")||wordMode&&!App15WordIndex.IsWord(query))return false;
+        var works=_repository.Works.Where(w=>w.Id==hit.WorkId).Take(2).ToArray();
+        if(works.Length!=1)return false;
+        var work=works[0];
+        var book=ReferenceEquals(SelectedWork,work)?_detail:_repository.ReadBook(work);
+        var matches=book?.Sections.Where(s=>s.Ref==hit.SectionRef).Take(2).ToArray();
+        if(matches==null||matches.Length!=1)return false;
+        var section=matches[0];
+        string body=hit.Language switch{"grc"=>section.Ancient,"el"=>section.Modern,_=>section.English};
+        if(CorpusScanner15.FindMatch(body,query,wordMode,out int beforeLength)<0||beforeLength<=0)return false;
+        SelectedWork=work;
+        if(!TryNavigateReference(hit.WorkId,hit.SectionRef))return false;
+        if(!PaneLanguages.Contains(hit.Language,StringComparer.Ordinal))
+            SetMode(hit.Language switch{"grc"=>"Αρχαίο","el"=>"Νέα ελληνικά",_=>"English"});
+        int pane=Array.IndexOf(PaneLanguages,hit.Language);
+        int start=CorpusScanner15.FindMatch(TextForLanguage(hit.Language),query,wordMode,out int length);
+        if(pane<0||start<0||length<=0)return false;
+        position=(pane,start,length);
+        FindStatus=wordMode?"Ακριβής λέξη από τη βιβλιοθήκη · "+SectionCaption:
+            "Εύρημα από τη βιβλιοθήκη · "+SectionCaption;
+        return true;
+    }
     public bool TryNavigateReference(string workId,string reference)
     {
         if(_detail==null||SelectedWork is not { } work||work.Id!=workId||

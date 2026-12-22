@@ -6,7 +6,13 @@ namespace Hellenika.Desktop.Wpf.Services;
 // The same scanner is used by the interactive reader and real-corpus QA.
 internal static class CorpusScanner15
 {
-    internal sealed record Hit(string WorkId,string SectionRef,string Caption);
+    internal sealed record Hit(string WorkId,string SectionRef,string Language,string Caption);
+    internal static int FindMatch(string text,string query,bool wordMode,out int length)=>
+        wordMode?App15WordIndex.Find(text,query,out length):TextSearch.Find(text,query,0,out length);
+    internal static string LanguageCode(string label)=>label switch
+    {
+        "Αρχαίο"=>"grc","Νέα ελληνικά"=>"el","English"=>"en",_=>""
+    };
     internal sealed record Result(Hit[] Hits,long Matches,int Done,int Total,int Failed,int Cached);
     internal static Result Scan(LibraryRepository repo,string cacheRoot,string query,bool wordMode,
         Func<WorkRecord,bool> includeWork,Func<string,bool> includeLanguage,
@@ -52,11 +58,11 @@ internal static class CorpusScanner15
                     foreach(var pair in new[]{("Αρχαίο",s.Ancient),("Νέα ελληνικά",s.Modern),("English",s.English)})
                     {
                         if(!includeLanguage(pair.Item1))continue;
-                        int len;int at=wordMode?App15WordIndex.Find(pair.Item2,query,out len):TextSearch.Find(pair.Item2,query,0,out len);if(at<0||len<=0)continue;
+                        int len;int at=FindMatch(pair.Item2,query,wordMode,out len);if(at<0||len<=0)continue;
                         int score=App15SearchRanking.Score(pair.Item2,at,len,title,author,TextSearch.Find(s.Label,query,0,out _)>=0);
                         if(score<=bestScore)continue;
                         int start=Math.Max(0,at-35),end=Math.Min(pair.Item2.Length,at+Math.Max(len,80));
-                        best=new Hit(work.Id,s.Ref,$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}");bestScore=score;
+                        best=new Hit(work.Id,s.Ref,LanguageCode(pair.Item1),$"{work.Title} · {s.Label} · {pair.Item1} — {pair.Item2[start..end]}");bestScore=score;
                     }
                     if(best!=null)hits.Add(best,bestScore);
                 }

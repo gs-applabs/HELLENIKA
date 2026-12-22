@@ -9,6 +9,9 @@ on:
       - 'Hellenika.Desktop.Wpf/MainWindow.xaml'
       - 'Hellenika.Desktop.Wpf/MainWindow.SelectionCard15.cs'
       - 'Hellenika.Desktop.Wpf/MainWindow.CatalogueEvidence15.cs'
+      - 'Hellenika.Desktop.Wpf/MainWindow.CorpusResults15.cs'
+      - 'Hellenika.Desktop.Wpf/Services/CorpusScanner15.cs'
+      - 'Hellenika.Desktop.Wpf/ViewModels/MainViewModel.cs'
       - 'Hellenika.Desktop.Wpf/OpsisWpfPin.props'
       - 'Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj'
   workflow_dispatch:
@@ -114,7 +117,7 @@ jobs:
             }
             Copy-Item "$env:TEMP/Hellenika-WPF-$($check.Name)-success.txt" $receipt
           }
-          if (@(Get-ChildItem $env:HELLENIKA_UI_EVIDENCE_DIR -File -Filter '*.png').Count -ne 24) { throw 'Incomplete candidate visual evidence' }
+          if (@(Get-ChildItem $env:HELLENIKA_UI_EVIDENCE_DIR -File -Filter '*.png').Count -ne 25) { throw 'Incomplete candidate visual evidence' }
       - name: Preserve candidate acceptance evidence only
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
