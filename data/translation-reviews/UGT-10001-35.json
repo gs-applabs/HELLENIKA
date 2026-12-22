@@ -5,11 +5,11 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1139,
-  "latest_subpackage": 1145,
+  "latest_subpackage": 1151,
   "scope": "Pinned production corpus",
   "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
-  "new_el_words": 20934,
-  "new_el_sections": 67,
+  "new_el_words": 36573,
+  "new_el_sections": 119,
   "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
@@ -144,6 +144,124 @@
         348,
         487
       ],
+      "commit": "5eace209d1bcf9473a1568ed3a56491699dddbee"
+    },
+    {
+      "pass": 1146,
+      "work_id": "qwm-ap",
+      "sections": 7,
+      "words": 2341,
+      "qualifying_words": 2043,
+      "git_blob": "749b68eee2e17d3f17d9b80994a996fd331117db",
+      "qualifying_by_ref": [
+        130,
+        362,
+        216,
+        239,
+        309,
+        328,
+        459
+      ],
+      "commit": "6d7d694cad8b31169f34681bb98f75d14a6893d5"
+    },
+    {
+      "pass": 1147,
+      "work_id": "qwm-ap",
+      "sections": 7,
+      "words": 2193,
+      "qualifying_words": 1947,
+      "git_blob": "8a86a7a91fe390537285bd8547e293fa72094e15",
+      "qualifying_by_ref": [
+        158,
+        305,
+        344,
+        338,
+        287,
+        194,
+        321
+      ],
+      "commit": "cf46d2705b4947b47bb7d6ad9f2f4a01c51c8e37"
+    },
+    {
+      "pass": 1148,
+      "work_id": "qwm-ap",
+      "sections": 8,
+      "words": 2606,
+      "qualifying_words": 2389,
+      "git_blob": "8d348ae697ec4730e24447df89d7c33235748ca7",
+      "qualifying_by_ref": [
+        326,
+        297,
+        436,
+        220,
+        165,
+        303,
+        320,
+        322
+      ],
+      "commit": "3ae8f4f683ba8574839fdab2343e313e17e79ef6"
+    },
+    {
+      "pass": 1149,
+      "work_id": "qwm-ap",
+      "sections": 8,
+      "words": 2726,
+      "qualifying_words": 2661,
+      "git_blob": "acf5297a724c25f98bb1d3488b57262e6fd5c0fc",
+      "qualifying_by_ref": [
+        284,
+        376,
+        327,
+        409,
+        330,
+        513,
+        163,
+        259
+      ],
+      "commit": "908292318ed734b456508b749ee5f93fac2f02d0"
+    },
+    {
+      "pass": 1150,
+      "work_id": "qwm-ap",
+      "sections": 11,
+      "words": 3731,
+      "qualifying_words": 3501,
+      "git_blob": "a242db275c4525995a708e5840ee89ffa68692eb",
+      "qualifying_by_ref": [
+        314,
+        371,
+        307,
+        287,
+        328,
+        137,
+        347,
+        338,
+        458,
+        218,
+        396
+      ],
+      "commit": "79ce79a0f30e9366769b4817bab76219d17b9884"
+    },
+    {
+      "pass": 1151,
+      "work_id": "qwm-ap",
+      "sections": 11,
+      "words": 3109,
+      "qualifying_words": 3098,
+      "git_blob": "02093b7175f593f1ce5f310c1e59be55c97c1979",
+      "qualifying_by_ref": [
+        228,
+        410,
+        239,
+        282,
+        287,
+        289,
+        359,
+        343,
+        312,
+        296,
+        53
+      ],
       "commit": null
     }
   ],
@@ -153,15 +271,15 @@
       "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
       "source_sections": 200,
       "source_file": "editions/eulogikon-qwm-ap.json",
-      "status": "PARTIAL_DRAFT_148_OF_200"
+      "status": "DRAFT_200_OF_200"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1145_PENDING",
+  "technical_certification": "P1151_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 67,
-    "qualifying_recount": 20934,
+    "source_sections": 119,
+    "qualifying_recount": 36573,
     "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
