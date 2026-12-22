@@ -85,3 +85,7 @@
 ## AUDIT02 — typography
 - ffk-at 408, 418: restored two missing spaces in the English text.
 <!-- R5-CONTINUITY {"id":"R5-HEL-AUDIT02","baseline":"e16a3901","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"e16a3901","delta":"Two English typographic corrections.","paths":["data/editorial-corrections/AUDIT02-CRATYLUS-base.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only.","limitations":"Typography only."} -->
+
+## QWM01 — English and AI check
+- qwm-ap 135–148: 14 English drafts; AI self-review record (not independent human review).
+<!-- R5-CONTINUITY {"id":"R5-HEL-QWM01","baseline":"f3730ec2","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"P1144, P1145 Greek drafts","delta":"English drafts qwm-ap 135-148 and AI self-review record.","paths":["data/english-integration-candidates/QWM01-aristides-135-148.json","data/english-overlays/index.json","data/translation-reviews/AI-CERT-QWM-AP-135-148.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI self-review only; independent human review not performed."} -->
