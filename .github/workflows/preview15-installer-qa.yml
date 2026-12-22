@@ -71,6 +71,30 @@ jobs:
             return $p.ExitCode
           }
           $receipt=[ordered]@{scope='SYNTHETIC CI FIXTURE - NOT PRODUCTION';source=$env:GITHUB_SHA}
+          # Fresh disposable hosted runner only: never replace an existing profile.
+          $profile=Join-Path $env:APPDATA 'Hellenika-1.5-preview'
+          if (Test-Path -LiteralPath $profile) { throw 'Expected no existing preview profile on hosted runner' }
+          New-Item -ItemType Directory -Path $profile | Out-Null
+          $state=Join-Path $profile 'reader-state.json'
+          '{"LastWork":"ci-fixture","LastSection":"1","Notes":{"ci-fixture::1":"CI profile retention sentinel"},"Favorites":["ci-fixture"],"NamedLayouts15":[]}' | Set-Content -LiteralPath $state -Encoding utf8
+          $profileHash=(Get-FileHash -LiteralPath $state -Algorithm SHA256).Hash
+          function CheckProfile {
+            if (!(Test-Path -LiteralPath $state) -or (Get-FileHash -LiteralPath $state -Algorithm SHA256).Hash -ne $profileHash) { throw 'Preview profile changed during installer lifecycle' }
+          }
+          $sourceRoot=(Resolve-Path preview-fixture).Path
+          $payload=@(Get-ChildItem -LiteralPath $sourceRoot -File -Recurse | ForEach-Object {
+            [pscustomobject]@{Path=[IO.Path]::GetRelativePath($sourceRoot,$_.FullName);Bytes=$_.Length;Hash=(Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash}
+          })
+          if ($payload.Count -lt 2) { throw 'Empty fixture payload' }
+          $receipt.payloadFiles=$payload.Count
+          function CheckPayload {
+            foreach ($item in $payload) {
+              $installed=Join-Path $target $item.Path
+              if (!(Test-Path -LiteralPath $installed -PathType Leaf) -or (Get-Item -LiteralPath $installed).Length -ne $item.Bytes -or (Get-FileHash -LiteralPath $installed -Algorithm SHA256).Hash -ne $item.Hash) {
+                throw "Installed payload mismatch: $($item.Path)"
+              }
+            }
+          }
           try {
             $receipt.freshRepairRejected=(Setup '/REPAIR=1') -ne 0
             if (!$receipt.freshRepairRejected -or (Test-Path "$target/HELLENIKA.exe")) { throw 'Repair unexpectedly installed fresh' }
@@ -78,6 +102,10 @@ jobs:
             if (!$receipt.wrongDirectoryRejected -or (Test-Path "$wrong/HELLENIKA.exe")) { throw 'Wrong path accepted' }
             $receipt.install=(Setup '') -eq 0
             if (!$receipt.install) { throw 'Install failed' }
+            CheckPayload
+            $receipt.allInstalledFilesMatch=$true
+            CheckProfile
+            $receipt.profileAfterInstall=$true
             $expected=(Get-FileHash preview-fixture/Opsis.UI.Wpf.dll).Hash
             if ((Get-FileHash "$target/Opsis.UI.Wpf.dll").Hash -ne $expected) { throw 'Initial DLL mismatch' }
             Remove-Item "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue
@@ -85,12 +113,27 @@ jobs:
             Get-ChildItem "$env:TEMP/Hellenika-WPF-reader-*.txt" -ErrorAction SilentlyContinue | Get-Content
             $receipt.readerSmoke=$p.ExitCode -eq 0 -and (Test-Path "$env:TEMP/Hellenika-WPF-reader-success.txt")
             if (!$receipt.readerSmoke) { throw 'Installed reader smoke failed' }
-            # Corrupt only the CI-owned installed DLL, then exercise the existing exact-version repair.
+            # Wrong-version repair must refuse rather than silently overwrite.
+            $key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\GSAppLabs.HELLENIKA.Preview15.CIFixture_is1'
+            $version=(Get-ItemProperty -LiteralPath $key -Name DisplayVersion).DisplayVersion
+            try {
+              Set-ItemProperty -LiteralPath $key -Name DisplayVersion -Value '0.0.0-ci-wrong-version'
+              $receipt.wrongVersionRepairRejected=(Setup '/REPAIR=1') -ne 0
+              if (!$receipt.wrongVersionRepairRejected) { throw 'Wrong version repair was accepted' }
+              CheckPayload
+              CheckProfile
+            } finally { Set-ItemProperty -LiteralPath $key -Name DisplayVersion -Value $version }
+            # Corrupt and remove only CI-owned installed files.
             [IO.File]::WriteAllText("$target/Opsis.UI.Wpf.dll",'CI repair damage')
+            Remove-Item -LiteralPath "$target/Hellenika.Desktop.Wpf.runtimeconfig.json" -ErrorAction Stop
             $receipt.repair=(Setup '/REPAIR=1') -eq 0
             if (!$receipt.repair) { throw 'Same-version repair failed' }
             $receipt.repairHashRestored=(Get-FileHash "$target/Opsis.UI.Wpf.dll").Hash -eq $expected
             if (!$receipt.repairHashRestored) { throw 'Repair did not restore DLL' }
+            CheckPayload
+            $receipt.allRepairedFilesMatch=$true
+            CheckProfile
+            $receipt.profileAfterRepair=$true
             Remove-Item "$env:TEMP/Hellenika-WPF-ui-*.txt" -ErrorAction SilentlyContinue
             $p=Invoke-AppCheck "$target/HELLENIKA.exe" '--smoke-ui'
             Get-ChildItem "$env:TEMP/Hellenika-WPF-ui-*.txt" -ErrorAction SilentlyContinue | Get-Content
@@ -101,9 +144,15 @@ jobs:
               $p=Start-Process "$target/unins000.exe" -ArgumentList $opts -Wait -PassThru
               $receipt.uninstall=$p.ExitCode -eq 0 -and !(Test-Path "$target/HELLENIKA.exe")
             }
-            $receipt | ConvertTo-Json | Set-Content "$env:RUNNER_TEMP/preview-installer-qa.json" -Encoding utf8
+            try {
+              CheckProfile
+              $receipt.profileAfterUninstall=$true
+            } finally {
+              $receipt | ConvertTo-Json | Set-Content "$env:RUNNER_TEMP/preview-installer-qa.json" -Encoding utf8
+              $receipt | ConvertTo-Json | Out-Host
+            }
           }
-          if (!$receipt.uninstall) { throw 'Uninstall failed' }
+          if (!$receipt.uninstall -or !$receipt.profileAfterUninstall) { throw 'Uninstall or profile retention failed' }
       - name: Preserve receipt only - never publish fixture installer
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
