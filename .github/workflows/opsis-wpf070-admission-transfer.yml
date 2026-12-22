@@ -1,0 +1,42 @@
+name: Exact public WPF 0.7.0 binary admission transfer
+on:
+  push:
+    branches: ['integration/r41-reader-main-reconciled']
+    paths: ['.github/workflows/opsis-wpf070-admission-transfer.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify and serialize only the approved public library bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --max-time 120 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' -o producer.zip https://api.github.com/repos/gs-applabs/Opsis.UI-public/actions/artifacts/17353442069/zip
+          python - <<'PY'
+          import hashlib, zipfile, io, json, base64
+          raw=open('producer.zip','rb').read()
+          assert hashlib.sha256(raw).hexdigest()=='7ae206f18f85ebd16451a0cb67d70d0b43c275d1d593698ca53ccc7539415c38'
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              inner=z.read('Opsis.UI.Wpf-0.7.0-net11.zip')
+              assert hashlib.sha256(inner).hexdigest()==z.read('Opsis.UI.Wpf-0.7.0-net11.zip.sha256').decode('utf-8-sig').strip().split()[0].lower()
+          with zipfile.ZipFile(io.BytesIO(inner)) as z:
+              dll=z.read('Opsis.UI.Wpf.dll')
+              manifest=z.read('manifest.json')
+          m=json.loads(manifest.decode('utf-8-sig'))
+          assert m['source']=='71b99b5e4cdab0fd5bd8091f9e75e1795e966418' and str(m['run'])=='50595698856'
+          assert m['fileVersion']=='0.7.0.0' and m['assemblyVersion']=='0.6.1.0'
+          assert hashlib.sha256(dll).hexdigest()==m['sha256']=='308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590'
+          assert hashlib.sha1(f'blob {len(dll)}\0'.encode()+dll).hexdigest()=='2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3'
+          # Only public MIT-licensed library bytes, not any environment data.
+          for label,data in [('DLL',dll),('MANIFEST',manifest)]:
+              encoded=base64.b64encode(data).decode('ascii')
+              for i in range(0,len(encoded),2048):
+                  print(f'PUBLIC_WPF_{label}_{i//2048:03d}:'+encoded[i:i+2048])
+          print('VERIFIED_PUBLIC_WPF_TRANSFER')
+          PY
