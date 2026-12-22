@@ -5,12 +5,12 @@
   "minimum_new_el_words": 10001,
   "aspirational_minimum_words": 12001,
   "baseline_pass": 1139,
-  "latest_subpackage": 1141,
+  "latest_subpackage": 1142,
   "scope": "Pinned production corpus",
-  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
-  "new_el_words": 9609,
-  "new_el_sections": 32,
-  "remaining_minimum_words": 392,
+  "status": "THRESHOLD_MET_DRAFT_CI_AND_INDEPENDENT_REVIEW_PENDING",
+  "new_el_words": 13944,
+  "new_el_sections": 46,
+  "remaining_minimum_words": 0,
   "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
   "subpackages": [
     {
@@ -65,6 +65,31 @@
         284,
         394
       ],
+      "commit": "a22b960ca51bba55a5177a0d9b0f86dfea2f0d16"
+    },
+    {
+      "pass": 1142,
+      "work_id": "qwm-ap",
+      "sections": 14,
+      "words": 4486,
+      "qualifying_words": 4335,
+      "git_blob": "21d57f11755ccfb49ee4c3fd1d62494347fa1128",
+      "qualifying_by_ref": [
+        214,
+        461,
+        213,
+        398,
+        287,
+        327,
+        230,
+        328,
+        265,
+        334,
+        283,
+        312,
+        284,
+        399
+      ],
       "commit": null
     }
   ],
@@ -74,16 +99,16 @@
       "title": "Πρὸς Πλάτωνα ὑπὲρ τῶν τεττάρων",
       "source_sections": 200,
       "source_file": "editions/eulogikon-qwm-ap.json",
-      "status": "PARTIAL_DRAFT_113_OF_200"
+      "status": "PARTIAL_DRAFT_127_OF_200"
     }
   ],
   "complete_draft_works": [],
-  "technical_certification": "P1141_PENDING_P1140_5_OF_7_SUCCESS",
+  "technical_certification": "P1142_PENDING",
   "independent_philological_certification": "PENDING",
   "verification": {
-    "source_sections": 32,
-    "qualifying_recount": 9609,
-    "threshold_met": false,
+    "source_sections": 46,
+    "qualifying_recount": 13944,
+    "threshold_met": true,
     "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
   },
   "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
