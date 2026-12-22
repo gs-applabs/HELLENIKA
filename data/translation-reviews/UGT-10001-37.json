@@ -1,0 +1,55 @@
+{
+  "format": "HELLENIKA Ultra Giga translation batch v1",
+  "batch_id": "UGT-10001-37",
+  "minimum_exclusive_new_el_words": 10000,
+  "minimum_new_el_words": 10001,
+  "aspirational_minimum_words": 12001,
+  "baseline_pass": 1168,
+  "latest_subpackage": 1169,
+  "scope": "Pinned production corpus",
+  "status": "IN_PROGRESS_DRAFT_THRESHOLD_NOT_MET",
+  "new_el_words": 1609,
+  "new_el_sections": 8,
+  "remaining_minimum_words": 8392,
+  "word_count_method": "Provisional Unicode letter/mark runs excluding guillemet quotations (including spans across sections) and bracketed material. Full corpus overlap audit pending.",
+  "subpackages": [
+    {
+      "pass": 1169,
+      "work_id": "qwm-az",
+      "sections": 8,
+      "words": 2405,
+      "qualifying_words": 1609,
+      "git_blob": "f196d3e0e12e4f1c4d20f7e6d696496f356ba71c",
+      "qualifying_by_ref": [
+        244,
+        313,
+        254,
+        407,
+        216,
+        49,
+        0,
+        126
+      ],
+      "commit": null
+    }
+  ],
+  "planned_works": [
+    {
+      "work_id": "qwm-az",
+      "title": "Πρὸς Πλάτωνα περὶ ῥητορικῆς",
+      "source_sections": 115,
+      "source_file": "editions/eulogikon-qwm-az.json",
+      "status": "PARTIAL_DRAFT_8_OF_115"
+    }
+  ],
+  "complete_draft_works": [],
+  "technical_certification": "P1169_PENDING",
+  "independent_philological_certification": "PENDING",
+  "verification": {
+    "source_sections": 8,
+    "qualifying_recount": 1609,
+    "threshold_met": false,
+    "pin": "bb6cd672b7d30bc8e3a7b83fe06ebda96e07a536"
+  },
+  "source_audit": "Pinned exported ref/label/hash metadata and missing refs checked; raw hash recomputation, cross-corpus overlap, and printed edition collation pending."
+}
