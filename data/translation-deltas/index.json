@@ -27372,7 +27372,7 @@
       "pass": 1169,
       "path": "data/translation-deltas/P1169.json",
       "git_blob": "f196d3e0e12e4f1c4d20f7e6d696496f356ba71c",
-      "commit": null,
+      "commit": "00e93cdeeca04596a8ac646d8c02068f945c6072",
       "work_id": "qwm-az",
       "refs": [
         "1",
@@ -27386,10 +27386,29 @@
       ],
       "new_el": 8,
       "words": 2405
+    },
+    {
+      "pass": 1170,
+      "path": "data/translation-deltas/P1170.json",
+      "git_blob": "e86fafa026ebbdea72867600ce687a15754fd2fd",
+      "commit": null,
+      "work_id": "qwm-az",
+      "refs": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "new_el": 8,
+      "words": 2542
     }
   ],
   "effective_counts": {
-    "el": 57557,
+    "el": 57565,
     "en": 51340,
     "aristotle_el": 5754,
     "aristotle_en": 3291,
@@ -27398,11 +27417,11 @@
   "active_batch": {
     "number": 27,
     "target": 500,
-    "completed": 648,
-    "remaining_target": -148
+    "completed": 656,
+    "remaining_target": -156
   },
   "next_work": "qwm-az",
-  "next_ref": "9",
+  "next_ref": "17",
   "status": "GIT_TEXT_VERIFIED_NOT_MATERIALIZED_IN_BINARY_CORPUS",
   "storage_policy": "GITHUB_ONLY_COMMITTED_TEXT_DELTAS_NO_NEW_LOCAL_OR_LIBRARY_ZIP",
   "completed_batches": [
