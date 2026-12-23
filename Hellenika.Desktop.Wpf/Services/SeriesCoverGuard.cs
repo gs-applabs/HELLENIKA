@@ -32,6 +32,27 @@ internal static class SeriesCoverGuard
         foreach(string name in new[]{"AuthorText","TitleText"})
             if(face.FindName(name) is not TextBlock text||string.IsNullOrWhiteSpace(text.Text))
                 throw new InvalidDataException("Λείπει τίτλος ή συγγραφέας από τη μακέτα Α5.");
+        if(face is BookBackcoverView)
+        {
+            if(face.FindName("SeriesBackMotif") is not FrameworkElement motif||
+               face.FindName("SynopsisSlot") is not FrameworkElement synopsis)
+                throw new InvalidDataException("Λείπει η εγκεκριμένη διάταξη οπισθοφύλλου Α.");
+            var motifBounds=motif.TransformToAncestor(face).TransformBounds(new Rect(new Point(),motif.RenderSize));
+            var synopsisBounds=synopsis.TransformToAncestor(face).TransformBounds(new Rect(new Point(),synopsis.RenderSize));
+            double mm=96/25.4;
+            // A fixed physical slot is measured independently of the inner Viewbox's
+            // aspect ratio. Permit at most one 96-DPI device pixel of layout variation.
+            const double tolerance=1.0;
+            double gap=motifBounds.Top-synopsisBounds.Bottom;
+            if(!safe.Contains(motifBounds)||!safe.Contains(synopsisBounds)||
+               Math.Abs(motifBounds.Width-18*mm)>tolerance||
+               Math.Abs(motifBounds.Height-19*mm)>tolerance||
+               Math.Abs(motifBounds.Top-162*mm)>tolerance||
+               Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>tolerance||
+               gap<2*mm)
+                throw new InvalidDataException(FormattableString.Invariant(
+                    $"Μη ασφαλής χωροθέτηση του διακοσμητικού αγγείου: x={motifBounds.Left/mm:F3}, y={motifBounds.Top/mm:F3}, w={motifBounds.Width/mm:F3}, h={motifBounds.Height/mm:F3}, gap={gap/mm:F3} mm."));
+        }
         foreach(var node in Descendants(face))
         {
             if(node is not TextBlock text||string.IsNullOrWhiteSpace(text.Text)||

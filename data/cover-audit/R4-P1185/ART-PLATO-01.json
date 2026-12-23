@@ -1,0 +1,53 @@
+{
+  "scope": "CONTENT_BRIEFS_ONLY_NOT_RENDERED_OR_ADMITTED",
+  "inventory": "data/cover-audit/R4-P1185/by-work.csv",
+  "content_commit": "3034ab76f1d973715b6316a173966c5e587704cc",
+  "source_synopsis": {
+    "path": "Hellenika.Desktop.Wpf/Editorial/backcovers-E028.json",
+    "blob": "431c6fb8e99cde11e60c28b4b9ddb02d469aa2aa"
+  },
+  "artwork_contract": {
+    "width_mm": 122,
+    "height_mm": 66,
+    "min_width_px": 1441,
+    "min_height_px": 780,
+    "no_shared_scenes": true,
+    "caption": "ΝΕΑ ΕΚΔΟΤΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ",
+    "status": "REVIEW_REQUIRED",
+    "no_fictitious_portraits": true
+  },
+  "works": [
+    {
+      "id": "ffk-au",
+      "bundle": "eulogikon-ffk-au",
+      "title": "Ἐπιγράμματα",
+      "basis": "E028 synopsis: apple and kiss as motifs of erotic address; attributed collection, not established authorship.",
+      "scene": "A single ripe apple on a pale limestone bench beside a folded papyrus, Mediterranean garden in late afternoon, tactile classical still life; no identifiable historical person, no lettering.",
+      "distinction": "Intimate daylight still life, red apple is the focal point.",
+      "status": "BRIEF_READY_IMAGE_PENDING"
+    },
+    {
+      "id": "ffk-av",
+      "bundle": "eulogikon-ffk-av",
+      "title": "Ἐπιγράμματα",
+      "basis": "E028 synopsis: wish to become sky so as to gaze at beloved, distinct longer collection.",
+      "scene": "Vast ancient Greek night sky dense with stars over a quiet Aegean shoreline, one small anonymous adult figure gazing upward, blue and silver natural light; no apple, no text.",
+      "distinction": "Wide nocturnal landscape, not a variation of ffk-au.",
+      "status": "BRIEF_READY_IMAGE_PENDING"
+    },
+    {
+      "id": "ffk-az",
+      "bundle": "eulogikon-ffk-az",
+      "title": "Νόθοι",
+      "basis": "P1185 source refs 1–6, especially ref 1 Περὶ δικαίου comparison of measure, weights and reasoning; attribution explicitly uncertain.",
+      "source": {
+        "path": "data/library-audit/P1185/4852ebb6e5ec/ffk-az-source.json",
+        "blob": "aa85dcbd1a0e315026373f079ad7f53359751b0b",
+        "ref": "1"
+      },
+      "scene": "Two anonymous adult interlocutors reasoning in a classical Greek stoa, bronze balance and measuring weights on the stone table as the analogy of judgement, natural daylight and realistic drapery; no person identified as Plato, no text.",
+      "distinction": "Human dialogue and instruments, different from both epigram scenes.",
+      "status": "BRIEF_READY_IMAGE_PENDING"
+    }
+  ]
+}

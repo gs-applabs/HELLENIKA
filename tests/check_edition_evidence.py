@@ -3,6 +3,7 @@
 Only this writer's classic xref/stream format is supported. Not PDF/A or viewer certification.
 """
 import hashlib
+import math
 import json
 from pathlib import Path
 import re
@@ -68,7 +69,10 @@ def inspect_pdf(path, receipt):
         head, pixels = stream(img)
         width = int(re.search(rb"/Width (\d+)", head)[1])
         height = int(re.search(rb"/Height (\d+)", head)[1])
-        need(1000 < width < 1200 and 1500 < height < 1700 and len(pixels)==width*height*3, "Incorrect raster dimensions")
+        dpi = 300 if page_number in (1, len(pages)) else 192
+        expected = (math.ceil(148*dpi/25.4), math.ceil(210*dpi/25.4))
+        need((width, height)==expected and len(pixels)==width*height*3,
+             f"Incorrect raster dimensions on page {page_number}: {(width,height)}, expected {expected} at {dpi} DPI")
         if page_number not in receipt["blankPages"]:
             need(min(pixels)<max(pixels), "Unexpected blank raster page")
         else:
