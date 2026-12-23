@@ -1,0 +1,46 @@
+{
+  "format": "HELLENIKA AI philological certification v1",
+  "work_id": "okg-cg",
+  "date": "2026-12-23",
+  "reviewer": "Claude (Anthropic AI); translating subagent, self-review",
+  "independent_human_review": "NOT_PERFORMED",
+  "verdict": "AI_CHECKED_FOR_COMPLETENESS_AGAINST_PINNED_GREEK",
+  "scope": "Source hashes, ref completeness, closing markers and length ratios checked mechanically.",
+  "not_covered": [
+    "separate second reading of the finished text",
+    "collation with an independent critical edition",
+    "independent human scholarly review"
+  ],
+  "sections": [
+    {
+      "ref": "1",
+      "source_grc_sha256": "c382c7fd655d84be56d657dd914bac9627d2568cec1d0f58e2c99e20198f484d",
+      "en_sha256": "04f5bd09b93916c4c3dbc0a5b9a6475a19d55f743c5307ace5ffb645e7ec28e1",
+      "en_to_grc_words": 1.43
+    },
+    {
+      "ref": "2",
+      "source_grc_sha256": "4483dae11ce06167f820fb5455dfb4ff41247261f625cc7af51e7d15a25ef316",
+      "en_sha256": "844e4c8dffd624f4767b857c3be294bf49ed011ae9e79864d313ad13e0e9743b",
+      "en_to_grc_words": 1.49
+    },
+    {
+      "ref": "3",
+      "source_grc_sha256": "402209887624db575d5f66c5fdde738a512cd52ff4a888245e3b43f447b496c8",
+      "en_sha256": "ef7000d1cb276e67ae15b337fb9ad1c1c985f50a93b2e8b6858c1882a2d4e062",
+      "en_to_grc_words": 1.35
+    },
+    {
+      "ref": "4",
+      "source_grc_sha256": "d6e82cd3e6bc1122b68f3cfd752cabe746b319edaa7546793a93da4b64eec741",
+      "en_sha256": "486c461dbec7aef9d851649ddab44beefe4334f234db9d56aba9b341c24de446",
+      "en_to_grc_words": 1.59
+    },
+    {
+      "ref": "5",
+      "source_grc_sha256": "732a21eb2b5cfb0830ec9ebc8bd06dcb8518e447d6cb39076523437f56cbc125",
+      "en_sha256": "f26ecf8b786728b3d202898c4290c1e1af06af612085666ae3bf9766c691ea94",
+      "en_to_grc_words": 1.48
+    }
+  ]
+}
