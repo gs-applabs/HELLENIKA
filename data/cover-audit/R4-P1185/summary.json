@@ -1,0 +1,36 @@
+{
+  "scope": "STRUCTURAL_INVENTORY_NOT_VISUAL_CERTIFICATION",
+  "content_commit": "3034ab76f1d973715b6316a173966c5e587704cc",
+  "reader_commit": "57abdfc2bee9b908ccc6ca63faeeeaa03306371c",
+  "inventory_path": "data/library-audit/P1185/4852ebb6e5ec/works.csv",
+  "inventory_blob": "7f1826a3ffaa5fe72ab22f022afa257509c39c3e",
+  "artwork_mapping_blob": "f17538622f05c3db285073d5171f4258a4ab6f7d",
+  "counts": {
+    "catalogue_records": 4067,
+    "authors_with_works": 1360,
+    "legacy_pairs": 186,
+    "missing_legacy_pairs": 3881,
+    "legacy_volume_pairs": 24,
+    "specific_scene": 36,
+    "thematic_scene": 198,
+    "generic_or_fallback": 3833,
+    "legacy_pair_or_specific_scene": 209,
+    "neither_pair_nor_specific_scene": 3858,
+    "two_paragraph_synopsis": 1841,
+    "missing_two_paragraph_synopsis": 2226,
+    "author_portrait": 696,
+    "no_author_portrait": 3371,
+    "specific_scene_and_synopsis": 36,
+    "authors_with_missing_pairs": 1351,
+    "authors_without_any_pairs": 1266,
+    "authors_all_legacy_pairs": 9,
+    "R4_individually_certified": 0
+  },
+  "limitations": [
+    "Legacy pair means both source WebP paths present and mapped; does not certify unique scene or R4 runtime display.",
+    "Thematic and generic scene categories are the P1185 source inventory, independent of legacy composites.",
+    "Volume pairs counted separately, not added to 4067 catalogue records.",
+    "Absence of portrait is permitted and not a cover failure.",
+    "Two-paragraph presence is not independent editorial certification. No per-book R4 visual or print acceptance."
+  ]
+}
