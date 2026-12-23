@@ -442,3 +442,7 @@
 ## P1187 — Corpus production
 - tlg0007.tlg047 24.3–47.3: 117 new Modern Greek AI draft entries; no reader promotion.
 <!-- R5-CONTINUITY {"id":"R5-HEL-P1187","baseline":"6cf2935991b19cb2af0d09074378693403fdb50f","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Modern Greek drafts tlg0007.tlg047 24.3–47.3.","paths":["data/translation-deltas/P1187.json","data/translation-deltas/index.json","data/translation-checkpoint.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI draft; no second reading; independent review pending."} -->
+
+## P1188 — Corpus production
+- tlg0007.tlg058 30.2–58.2: 119 new Modern Greek AI draft entries; no reader promotion.
+<!-- R5-CONTINUITY {"id":"R5-HEL-P1188","baseline":"adbcb9417e3ab462391baf732904e63c4b23197a","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Modern Greek drafts tlg0007.tlg058 30.2–58.2.","paths":["data/translation-deltas/P1188.json","data/translation-deltas/index.json","data/translation-checkpoint.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI draft; no second reading; independent review pending."} -->
