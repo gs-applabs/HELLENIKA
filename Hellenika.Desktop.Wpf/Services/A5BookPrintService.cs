@@ -235,16 +235,20 @@ public static class A5BookPrintService
     private static void AddCover(FixedDocument doc,WorkRecord work)
     {
         var page=MakePage();page.Tag="cover";
-        At(page,new BookCoverView {DataContext=work,Width=Width,Height=Height},0,0);
+        var face=new BookCoverView {DataContext=work,Width=Width,Height=Height};
+        SeriesCoverGuard.Validate(face);
+        At(page,face,0,0);
         Add(doc,page);
     }
     private static void AddBackcover(FixedDocument doc,WorkRecord work,BookDetail detail)
     {
-        // Same navy-and-gold, A5-ratio user-control as the reader; not a white sheet.
+        // The R4 back face is the same control used in the reader.
         var page=MakePage();page.Tag="backcover";
-        At(page,new BookBackcoverView {
+        var face=new BookBackcoverView {
            Width=Width, Height=Height, DataContext=new BackcoverPrintData(work,detail)
-        },0,0);
+        };
+        SeriesCoverGuard.Validate(face);
+        At(page,face,0,0);
         Add(doc,page);
     }
     private static IEnumerable<int> AddContents(

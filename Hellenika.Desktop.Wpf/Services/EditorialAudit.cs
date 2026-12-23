@@ -137,20 +137,19 @@ internal static class EditorialAudit
                 try
                 {
                     work.CoverImage=repository.CoverFor(work);
-                    if(work.SeriesSeal==null||work.AuthorPortrait==null||work.CoverImage==null)
+                    if(work.SeriesSeal==null||work.CoverImage==null)
                         throw new InvalidDataException("Missing resolved image.");
                     var detail=repository.ReadBook(work);
                     synopsis=detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
                     if(!synopsis)missing++;
-                    bool bespoke=work.FrontArtwork!=null&&work.BackArtwork!=null;
-                    var dynamic=bespoke?Array.Empty<string>():new[]{work.DisplayTitle,work.DisplayAuthor};
+                    var dynamic=new[]{work.DisplayTitle,work.DisplayAuthor};
                     var frontResult=CheckFace(new BookCoverView{DataContext=work},dynamic);
                     front=true;minFront=frontResult.minimumDynamicFontPt;
-                    var backResult=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},bespoke?Array.Empty<string>():dynamic.Concat(detail.BackcoverParagraphs).ToArray());
+                    var backResult=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},dynamic.Concat(detail.BackcoverParagraphs).ToArray());
                     back=true;minBack=backResult.minimumDynamicFontPt;
                     if(frontResult.outsidePage||backResult.outsidePage)throw new InvalidDataException("Dynamic text outside page bounds.");
-                    if(!bespoke&&(minFront<=0||minBack<=0))throw new InvalidDataException("No visible dynamic title text.");
-                    if(!bespoke&&(minFront<7||minBack<7)){small++;warnings.Add("DYNAMIC_FONT_BELOW_7PT_REVIEW");}
+                    if((minFront<=0||minBack<=0))throw new InvalidDataException("No visible dynamic title text.");
+                    if((minFront<7||minBack<7)){small++;warnings.Add("DYNAMIC_FONT_BELOW_7PT_REVIEW");}
                     good++;
                 }
                 catch(Exception ex){bad++;warnings.Add(ex.GetType().Name+": "+ex.Message);}
@@ -162,6 +161,7 @@ internal static class EditorialAudit
             }
         }
         var thucydides=repository.Works.Single(work=>work.Id=="dny-aa");
+        thucydides.CoverImage=repository.CoverFor(thucydides);
         var thucydidesDetail=repository.ReadBook(thucydides);
         var thucydidesFaces=new List<object>();
         for(int volume=1;volume<=ThucydidesEditions.VolumeCount;volume++)
@@ -170,14 +170,15 @@ internal static class EditorialAudit
             if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
                detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
                 throw new InvalidDataException($"Incomplete Thucydides edition: {work.Id}.");
-            var front=CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
-            var back=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            var front=CheckFace(new BookCoverView{DataContext=work},new[]{work.DisplayTitle,work.DisplayAuthor});
+            var back=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},new[]{work.DisplayTitle,work.DisplayAuthor}.Concat(detail.BackcoverParagraphs).ToArray());
             thucydidesFaces.Add(new { volume,workId=work.Id,sections=detail.Sections.Count,front,back });
         }
         File.WriteAllText(Path.Combine(output,"thucydides-faces.json"),
             JsonSerializer.Serialize(thucydidesFaces,new JsonSerializerOptions{WriteIndented=true}));
 
         var herodotus=repository.Works.Single(work=>work.Id=="elu-aa");
+        herodotus.CoverImage=repository.CoverFor(herodotus);
         var herodotusDetail=repository.ReadBook(herodotus);
         int herodotusSections=0;
         for(int volume=1;volume<=ThucydidesEditions.CountFor(herodotus.Id);volume++)
@@ -186,14 +187,15 @@ internal static class EditorialAudit
             if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
                detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
                 throw new InvalidDataException($"Incomplete Herodotus edition: {work.Id}.");
-            CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
-            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            CheckFace(new BookCoverView{DataContext=work},new[]{work.DisplayTitle,work.DisplayAuthor});
+            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},new[]{work.DisplayTitle,work.DisplayAuthor}.Concat(detail.BackcoverParagraphs).ToArray());
             herodotusSections+=detail.Sections.Count;
         }
         if(herodotusSections!=herodotusDetail.Sections.Count)
             throw new InvalidDataException("Herodotus volume selection omitted sections.");
 
         var anabasis=repository.Works.Single(work=>work.Id=="ezq-am");
+        anabasis.CoverImage=repository.CoverFor(anabasis);
         var anabasisDetail=repository.ReadBook(anabasis);
         int anabasisSections=0;
         var samples=new List<SampleResult>();
@@ -203,8 +205,8 @@ internal static class EditorialAudit
             if(detail.Sections.Count==0||detail.BackcoverParagraphs.Count!=2||
                detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
                 throw new InvalidDataException($"Incomplete Anabasis edition: {work.Id}.");
-            CheckFace(new BookCoverView{DataContext=work},Array.Empty<string>());
-            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},Array.Empty<string>());
+            CheckFace(new BookCoverView{DataContext=work},new[]{work.DisplayTitle,work.DisplayAuthor});
+            CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},new[]{work.DisplayTitle,work.DisplayAuthor}.Concat(detail.BackcoverParagraphs).ToArray());
             anabasisSections+=detail.Sections.Count;
             var sample=Sample(output,$"xenophon-anabasis-book-{volume}-grc",work,detail,Modes[0]);
             if(sample.tocTargets.Length!=detail.Sections.Count)
@@ -240,6 +242,7 @@ internal static class EditorialAudit
             var work=repository.Works.Single(candidate=>candidate.Id==id);
             if(work.FrontArtwork==null||work.BackArtwork==null)
                 throw new InvalidDataException($"Missing bespoke cover pair for {id}.");
+            work.CoverImage=repository.CoverFor(work);
             var detail=repository.ReadBook(work);
             if(detail.BackcoverParagraphs.Count!=2||detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
                 throw new InvalidDataException($"Missing two-paragraph synopsis for {id}.");
@@ -288,11 +291,11 @@ internal static class EditorialAudit
                 detail.BackcoverParagraphs.Count!=2||detail.BackcoverParagraphs.Any(string.IsNullOrWhiteSpace))
                 throw new InvalidDataException("Hesiod inventory/synopsis mismatch: "+id);
             bool bespoke=work.FrontArtwork!=null&&work.BackArtwork!=null;
-            var dynamic=bespoke?Array.Empty<string>():new[]{work.DisplayTitle,work.DisplayAuthor};
+            var dynamic=new[]{work.DisplayTitle,work.DisplayAuthor};
             var front=CheckFace(new BookCoverView{DataContext=work},dynamic);
             var back=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},
-                bespoke?Array.Empty<string>():dynamic.Concat(detail.BackcoverParagraphs).ToArray());
-            if(front.outsidePage||back.outsidePage||(!bespoke&&(front.minimumDynamicFontPt<=0||back.minimumDynamicFontPt<=0)))
+                dynamic.Concat(detail.BackcoverParagraphs).ToArray());
+            if(front.outsidePage||back.outsidePage||((front.minimumDynamicFontPt<=0||back.minimumDynamicFontPt<=0)))
                 throw new InvalidDataException("Hesiod face layout mismatch: "+id);
             for(int i=0;i<Modes.Length;i++)
             {

@@ -15,8 +15,7 @@ public sealed class BackcoverPrintData(WorkRecord work, BookDetail detail)
     public string SelectedTitleUpper=>GreekTypography.UpperTitle(work.Title);
     public string SelectedAuthorUpper=>GreekTypography.UpperTitle(work.AuthorName);
     public string BackcoverOne=>detail.BackcoverParagraphs.FirstOrDefault()??"";
-    public string BackcoverTwo=>detail.BackcoverParagraphs.Skip(1).FirstOrDefault()??"";
-    public string BackcoverText=>detail.BackcoverParagraphs.Count<2
-      ?"ΔΕΝ ΕΧΕΙ ΚΑΤΑΧΩΡΙΣΤΕΙ ΑΚΟΜΗ ΤΕΚΜΗΡΙΩΜΕΝΗ ΣΥΝΟΨΗ ΓΙΑ ΑΥΤΟ ΤΟ ΕΡΓΟ.":"";
-    public bool HasBackcover=>detail.BackcoverParagraphs.Count>=2;
+    public string BackcoverTwo=>string.Join("\n\n",detail.BackcoverParagraphs.Skip(1));
+    public string BackcoverText=>HasBackcover?"":"ΕΚΚΡΕΜΕΙ ΕΠΙΜΕΛΕΙΑ ΤΕΚΜΗΡΙΩΜΕΝΗΣ ΣΥΝΟΨΗΣ ΔΥΟ ΠΑΡΑΓΡΑΦΩΝ.";
+    public bool HasBackcover=>detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
 }

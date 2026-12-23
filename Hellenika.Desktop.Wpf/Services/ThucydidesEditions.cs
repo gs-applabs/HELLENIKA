@@ -260,7 +260,9 @@ internal static class ThucydidesEditions
         return (new WorkRecord {
             Id=work.Id+"-"+volume,Title=work.Title+" · "+VolumeName(volume),
             AuthorId=work.AuthorId,AuthorName=work.AuthorName,Genre=work.Genre,Bundle=work.Bundle,
-            SeriesSeal=work.SeriesSeal,FrontArtwork=art.Front,BackArtwork=art.Back
+            SeriesSeal=work.SeriesSeal,AuthorPortrait=work.AuthorPortrait,CoverImage=work.CoverImage,
+            IllustrationCaption=work.CoverImage is null?"":"ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΥΝΟΛΙΚΟΥ ΕΡΓΟΥ",
+            FrontArtwork=art.Front,BackArtwork=art.Back
         },new BookDetail {
             Sections=sections,BackcoverParagraphs=synopses.Value[volume],
             EditorialNote=detail.EditorialNote,Sources=detail.Sources
