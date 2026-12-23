@@ -1174,7 +1174,9 @@ public partial class MainWindow : Window
         if(dialog.ShowDialog(this)!=true)return;
         try
         {
-            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
+            work.CoverImage??=_repository.CoverFor(_viewModel.SelectedWork??work);
+            if(!ReferenceEquals(work,_viewModel.SelectedWork)&&_viewModel.SelectedWork is { } parent)
+            { work.AuthorPortrait??=parent.AuthorPortrait;work.SeriesSeal??=parent.SeriesSeal; }
             ReadingExportService.Save(work,book,exportMode,dialog.FileName,CurrentTypography());
             MessageBox.Show(this,"Το βιβλίο εξήχθη επιτυχώς:\n"+dialog.FileName,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Information);
         }
@@ -1186,7 +1188,9 @@ public partial class MainWindow : Window
         if(_viewModel.EditionWork is not { } work || _viewModel.EditionDetail is not { } detail)return;
         try
         {
-            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
+            work.CoverImage??=_repository.CoverFor(_viewModel.SelectedWork??work);
+            if(!ReferenceEquals(work,_viewModel.SelectedWork)&&_viewModel.SelectedWork is { } parent)
+            { work.AuthorPortrait??=parent.AuthorPortrait;work.SeriesSeal??=parent.SeriesSeal; }
             var viewer=new DocumentViewer();
             // Each TOC entry points to its computed physical page in this viewer.
             // The A5 layout supports up to two languages; triple mode remains a screen-only view.
@@ -1236,7 +1240,9 @@ public partial class MainWindow : Window
         if(dialog.ShowDialog(this)!=true)return;
         try
         {
-            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
+            work.CoverImage??=_repository.CoverFor(_viewModel.SelectedWork??work);
+            if(!ReferenceEquals(work,_viewModel.SelectedWork)&&_viewModel.SelectedWork is { } parent)
+            { work.AuthorPortrait??=parent.AuthorPortrait;work.SeriesSeal??=parent.SeriesSeal; }
             var document=await BuildBook(work,book,exportMode,null);
             if(document==null)return;
             using var cancel=CancellationTokenSource.CreateLinkedTokenSource(_closed.Token);
@@ -1267,7 +1273,9 @@ public partial class MainWindow : Window
         if(book==null||work==null)return;
         try
         {
-            if(work.FrontArtwork==null)work.CoverImage??=_repository.CoverFor(work);
+            work.CoverImage??=_repository.CoverFor(_viewModel.SelectedWork??work);
+            if(!ReferenceEquals(work,_viewModel.SelectedWork)&&_viewModel.SelectedWork is { } parent)
+            { work.AuthorPortrait??=parent.AuthorPortrait;work.SeriesSeal??=parent.SeriesSeal; }
             // Paginate BEFORE showing the printer dialog. Never fit A5 contents
             // to an unknown printer page size (the former source of clipped margins).
             var document=await BuildBook(work,book,exportMode,null);

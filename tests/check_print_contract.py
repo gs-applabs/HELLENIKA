@@ -20,7 +20,7 @@ cover=(root/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
 lib=''.join((root/'Services'/name).read_text(encoding='utf-8') for name in ('LibraryRepository.cs','LibraryRepository.Artwork.cs'))
 export=files['ReadingExportService.cs']
 art=(root/'Services/CoverArtworkExport.cs').read_text(encoding='utf-8')
-assert 'SeriesSeal' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' in cover
+assert 'SeriesEmblem' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' in cover
 assert 'TryGetProperty("seal"' in lib and 'ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ' in lib
 assert 'SeriesSeal' in printcode and 'ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ' in printcode
 assert 'At(page,footer,Mm(19)' in printcode and 'At(page,running,Mm(19)' in printcode
@@ -45,3 +45,35 @@ assert 'pageBreakBefore' in word and '5328000' in word and '7560000' in word
 assert 'ExportPdf_OnClick(exportMode)' in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
 assert "class='backcover-text'" not in export
 print('PASS: shared A5 page plan, direct PDF destinations, editable illustrated OOXML and single synopsis (static)')
+
+# Owner-approved R4 single default layout and optional portrait.
+import hashlib, xml.etree.ElementTree as ET
+ns={'w':'http://schemas.microsoft.com/winfx/2006/xaml/presentation','x':'http://schemas.microsoft.com/winfx/2006/xaml'}
+front=ET.fromstring(cover)
+back=ET.parse(root/'Views/BookBackcoverView.xaml').getroot()
+for face in (front,back):
+    assert face.find(".//w:Image[@x:Name='SeriesEmblem']",ns) is not None
+    assert face.find(".//w:Image[@x:Name='SeriesEmblem']",ns).get('Source') is None
+    assert any(t.get('Text')=='Η ΒΙΒΛΙΟΘΗΚΗ ΤΗΣ ΕΛΛΗΝΙΚΗΣ ΣΚΕΨΗΣ' for t in face.iter('{'+ns['w']+'}TextBlock'))
+    assert 'FrontArtwork' not in ET.tostring(face,encoding='unicode') and 'BackArtwork' not in ET.tostring(face,encoding='unicode')
+artslot=front.find(".//w:Border[@x:Name='IllustrationSlot']",ns)
+assert abs(float(artslot.get('Width'))*148/420-122)<.001
+assert abs(float(artslot.get('Height'))*148/420-66)<.001
+portrait=front.find(".//w:Border[@x:Name='PortraitSlot']",ns)
+assert portrait is not None and 'Collapsed' in ET.tostring(portrait,encoding='unicode')
+assert 'return null;' in lib[lib.index('public BitmapImage? PortraitFor'):lib.index('private BitmapImage? ImageByName')]
+assert hashlib.sha256((root/'Resources/Delphic-E-Globe.jpg').read_bytes()).hexdigest()=='58d0ad2629b7ef1507d16eea5ded8571638ff4d929fe88e770e9e37510207f90'
+assert printcode.count('SeriesCoverGuard.Validate(face)')==2
+assert 'double dpi=300' in art and 'SeriesCoverGuard.Validate(element)' in art
+assert 'page.Tag is "cover" or "backcover"?300:Dpi' in pdf
+assert 'SeriesCoverGuard.VerifyFixture()' in (root/'App.xaml.cs').read_text(encoding='utf-8')
+assert 'if(work.FrontArtwork==null)' not in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
+print('PASS: R4 common cover geometry, portrait absence, asset hash and print/export wiring (static)')
+
+# Assembly-owned image stream must work in the xUnit entry assembly as well as the app.
+assets=(root/'Services/SeriesCoverAssets.cs').read_text(encoding='utf-8')
+assert 'GetManifestResourceStream("Hellenika.SeriesCover.R4.Emblem")' in assets
+assert 'SHA256.HashData' in assets and 'image.Freeze()' in assets
+assert 'LogicalName="Hellenika.SeriesCover.R4.Emblem"' in (root/'Hellenika.Desktop.Wpf.csproj').read_text(encoding='utf-8')
+for name in ('BookCoverView','BookBackcoverView'):
+    assert 'SeriesEmblem.Source=' in (root/f'Views/{name}.xaml.cs').read_text(encoding='utf-8')
