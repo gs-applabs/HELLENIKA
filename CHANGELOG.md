@@ -414,3 +414,7 @@
 ## QWM08 — AI second reading
 - qwm-az English 1–58: 26 sections corrected after a second AI reading.
 <!-- R5-CONTINUITY {"id":"R5-HEL-QWM08-REV1","baseline":"85e261b44bbc6541a4a6678ab705435dccbaef00","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Corrections to English drafts.","paths":["data/english-integration-candidates/QWM08-aristides-qwm-az.json","data/english-overlays/index.json","data/translation-reviews/AI-SECOND-READING-QWM-AZ-1-58.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI reading only; no human review."} -->
+
+## E091 — Back-cover synopses
+- 60 two-paragraph AI draft synopses; review pending.
+<!-- R5-CONTINUITY {"id":"R5-HEL-E091","baseline":"30e4b3aec25b3fe8bd7c2ce2721b4295416f4815","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Two-paragraph synopses.","paths":["Hellenika.Desktop.Wpf/Editorial/backcovers-E091-SYN-AI01.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI drafts; independent review pending."} -->
