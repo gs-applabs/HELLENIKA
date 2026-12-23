@@ -1,0 +1,58 @@
+{
+  "format": "HELLENIKA AI philological certification v1",
+  "work_id": "okg-cc",
+  "date": "2026-12-23",
+  "reviewer": "Claude (Anthropic AI); translating subagent, self-review",
+  "independent_human_review": "NOT_PERFORMED",
+  "verdict": "AI_CHECKED_FOR_COMPLETENESS_AGAINST_PINNED_GREEK",
+  "scope": "Source hashes, ref completeness, closing markers and length ratios checked mechanically.",
+  "not_covered": [
+    "separate second reading of the finished text",
+    "collation with an independent critical edition",
+    "independent human scholarly review"
+  ],
+  "sections": [
+    {
+      "ref": "1",
+      "source_grc_sha256": "db371d910ef0b0f30ba744d43199c2dd9a0c69ef6182762afd04aab6e0efcf0a",
+      "en_sha256": "ca70a471783c4048704e1e5f6f1ead6676c5aac5d04e4f7b1bee3ed1a86194a3",
+      "en_to_grc_words": 1.52
+    },
+    {
+      "ref": "2",
+      "source_grc_sha256": "0d247b64837e63ae45efc79d7a65e52f11245f2d41016a89d8f62a07ec9c876b",
+      "en_sha256": "5a39a26a91b7a2b8db9e2bc96429ec15ce0410beac965fb9c68fddac05693f72",
+      "en_to_grc_words": 1.5
+    },
+    {
+      "ref": "3",
+      "source_grc_sha256": "f37c16dfbc62958c4242e0f0a41d84f069fe832d7ddcd7d378fe1a0535f0e954",
+      "en_sha256": "af92abfa7017051b741b606d4dc8fff8174d6765e544930b48707fb7cbb27041",
+      "en_to_grc_words": 1.44
+    },
+    {
+      "ref": "4",
+      "source_grc_sha256": "dc8bb353c92e927216fcd2887076b06db282796ee47f80dd61746d0741a09f23",
+      "en_sha256": "60678afb1ca765bb14b949c5ec26455a70e67bfdecae9cf7bcfc219d31bba202",
+      "en_to_grc_words": 1.78
+    },
+    {
+      "ref": "5",
+      "source_grc_sha256": "87fda0b89cb8ff9dd203675cf9fa7342fea67382d77e07b5f3e9895ac87dc62d",
+      "en_sha256": "e9af02b236d3a64f628d1ad70c6616cfef68bf27d5e811315dfa629412010056",
+      "en_to_grc_words": 1.53
+    },
+    {
+      "ref": "6",
+      "source_grc_sha256": "3669cc4c85039f2f15d7df32fd05b9e0716088a798f36141f6b883ebe2dfc77c",
+      "en_sha256": "c6e8596205721517554ce386ee0e901c7d48470fa65fb435318d866f562291e9",
+      "en_to_grc_words": 1.43
+    },
+    {
+      "ref": "7",
+      "source_grc_sha256": "839140d220d00d6d89d88c8d3d9f5a61ebf1d8131712a30136a4686527429c9d",
+      "en_sha256": "431875e45d6a9488742111715c85d58b55d3aedf57cd591c5074e4652e2d4f14",
+      "en_to_grc_words": 1.53
+    }
+  ]
+}

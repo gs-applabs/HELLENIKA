@@ -1,0 +1,52 @@
+{
+  "format": "HELLENIKA AI philological certification v1",
+  "work_id": "okg-ea",
+  "date": "2026-12-23",
+  "reviewer": "Claude (Anthropic AI); translating subagent, self-review",
+  "independent_human_review": "NOT_PERFORMED",
+  "verdict": "AI_CHECKED_FOR_COMPLETENESS_AGAINST_PINNED_GREEK",
+  "scope": "Source hashes, ref completeness, closing markers and length ratios checked mechanically.",
+  "not_covered": [
+    "separate second reading of the finished text",
+    "collation with an independent critical edition",
+    "independent human scholarly review"
+  ],
+  "sections": [
+    {
+      "ref": "1",
+      "source_grc_sha256": "9518528c4c83ebe9c1c2d43d7729a313b38c8707f66f8f268c144d228985e5c4",
+      "en_sha256": "3edf09ea01790a52126298f91441ee1b1af621efbf52ee44c0908801f9877d38",
+      "en_to_grc_words": 1.35
+    },
+    {
+      "ref": "2",
+      "source_grc_sha256": "d2770a00a8e358d472469017c3c61727dfa7885cdc409bd089bf077a039bc1fb",
+      "en_sha256": "79b1cab5905eab6420005642e2384c521efa9e33d4b90f11c9e76eceaaa7085c",
+      "en_to_grc_words": 1.52
+    },
+    {
+      "ref": "3",
+      "source_grc_sha256": "00a50f88c319cfa756c038acdc6cf66b734aa2760a0f06bd85f3b239a690ad1c",
+      "en_sha256": "15afe4b75180f50dfbeee7aa749e6ff1e3f5bad264ccf7d47830bbf9c86bea7b",
+      "en_to_grc_words": 1.53
+    },
+    {
+      "ref": "4",
+      "source_grc_sha256": "779f5a90f40b41a1ef65f2a98a6fc7f2651756c0d806a08b2d222002ba5e78cd",
+      "en_sha256": "f511d5ce4652050dd2100189ba3ec5f82c676393542952e285cd51685e875d72",
+      "en_to_grc_words": 1.5
+    },
+    {
+      "ref": "5",
+      "source_grc_sha256": "7b04dead0c736fc70e2cc845576be714961a228a0541a3c790d6946f6d959a23",
+      "en_sha256": "0f77bdfc83eb19a645ed618266f509226c0ab34dbb870d15a70a144987e8e20e",
+      "en_to_grc_words": 1.57
+    },
+    {
+      "ref": "6",
+      "source_grc_sha256": "3512cfd51ad5fdf2845e5d10e1cd67c158d49d6575eed5bf9a9f89994f4764ac",
+      "en_sha256": "0cadc43a8240767d758df40e3fb1acb205a7390bd10e1755a51d44fb9aa33a31",
+      "en_to_grc_words": 1.45
+    }
+  ]
+}
