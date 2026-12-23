@@ -434,3 +434,7 @@
 ## QWM08 — AI second reading
 - qwm-az English 59-86: 17 sections corrected after a second AI reading.
 <!-- R5-CONTINUITY {"id":"R5-HEL-QWM08-REV-59-86","baseline":"070f4051bfe404c9f371fa4c217bbf4aa9ed2313","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Corrections to English drafts.","paths":["data/english-integration-candidates/QWM08-aristides-qwm-az.json","data/english-overlays/index.json","data/translation-reviews/AI-SECOND-READING-QWM-AZ-59-86.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI reading only; no human review."} -->
+
+## QWM08 — AI second reading
+- qwm-az English 87-115: 21 sections corrected after a second AI reading.
+<!-- R5-CONTINUITY {"id":"R5-HEL-QWM08-REV-87-115","baseline":"50f7f4cc0eded46ff6c6dca840f15d12ea064c48","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Corrections to English drafts.","paths":["data/english-integration-candidates/QWM08-aristides-qwm-az.json","data/english-overlays/index.json","data/translation-reviews/AI-SECOND-READING-QWM-AZ-87-115.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI reading only; no human review."} -->
