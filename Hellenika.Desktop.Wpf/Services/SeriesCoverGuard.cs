@@ -32,6 +32,20 @@ internal static class SeriesCoverGuard
         foreach(string name in new[]{"AuthorText","TitleText"})
             if(face.FindName(name) is not TextBlock text||string.IsNullOrWhiteSpace(text.Text))
                 throw new InvalidDataException("Λείπει τίτλος ή συγγραφέας από τη μακέτα Α5.");
+        if(face is BookBackcoverView)
+        {
+            if(face.FindName("SeriesBackMotif") is not FrameworkElement motif||
+               face.FindName("SynopsisSlot") is not FrameworkElement synopsis)
+                throw new InvalidDataException("Λείπει η εγκεκριμένη διάταξη οπισθοφύλλου Α.");
+            var motifBounds=motif.TransformToAncestor(face).TransformBounds(new Rect(new Point(),motif.RenderSize));
+            var synopsisBounds=synopsis.TransformToAncestor(face).TransformBounds(new Rect(new Point(),synopsis.RenderSize));
+            double mm=96/25.4;
+            if(!safe.Contains(motifBounds)||Math.Abs(motifBounds.Width-18*mm)>0.1||
+               Math.Abs(motifBounds.Height-19*mm)>0.1||
+               Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>0.1||
+               synopsisBounds.Bottom>motifBounds.Top-2*mm)
+                throw new InvalidDataException("Μη ασφαλής χωροθέτηση του διακοσμητικού αγγείου.");
+        }
         foreach(var node in Descendants(face))
         {
             if(node is not TextBlock text||string.IsNullOrWhiteSpace(text.Text)||

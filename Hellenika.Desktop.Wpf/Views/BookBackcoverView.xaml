@@ -18,7 +18,7 @@
     <Viewbox Canvas.Left="39.7297" Canvas.Top="170.2703" Width="340.5405" Height="28.3784" Stretch="Uniform" StretchDirection="DownOnly">
      <TextBlock x:Name="AuthorText" Tag="series-min-9" Text="{Binding SelectedAuthorUpper}" Width="340.54" FontSize="11" FontFamily="Georgia" Foreground="#C7A46A" TextAlignment="Center" TextWrapping="Wrap"/>
     </Viewbox>
-    <Viewbox Canvas.Left="45.4054" Canvas.Top="207.1622" Width="329.1892" Height="306.4865" Stretch="Uniform" StretchDirection="DownOnly" VerticalAlignment="Top">
+    <Viewbox Canvas.Left="45.4054" x:Name="SynopsisSlot" Canvas.Top="207.1622" Width="329.1892" Height="244.0" Stretch="Uniform" StretchDirection="DownOnly" VerticalAlignment="Top">
      <StackPanel Width="329.18">
       <TextBlock Tag="series-min-9.5" Text="{Binding BackcoverOne}" FontFamily="Georgia" FontSize="10.75" Foreground="#F5EDDB" LineHeight="15.8" LineStackingStrategy="BlockLineHeight" TextWrapping="Wrap" Margin="0,0,0,10.8"/>
       <TextBlock Tag="series-min-9.5" Text="{Binding BackcoverTwo}" FontFamily="Georgia" FontSize="10.75" Foreground="#F5EDDB" LineHeight="15.8" LineStackingStrategy="BlockLineHeight" TextWrapping="Wrap"/>
@@ -26,6 +26,18 @@
        <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding HasBackcover}" Value="False"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
       </TextBlock>
      </StackPanel>
+    </Viewbox>
+    <!-- Owner-approved option A. Exact original local SVG geometry, not a stock photograph. -->
+    <Viewbox x:Name="SeriesBackMotif" Canvas.Left="184.4594594595" Canvas.Top="459.7297297297" Width="51.0810810811" Height="53.9189189189" Stretch="Uniform" Opacity="0.94" IsHitTestVisible="False" AutomationProperties.Name="Διακοσμητικό αγγείο εκδοτικής σειράς">
+     <Canvas Width="230" Height="242">
+      <Canvas Width="230" Height="242">
+       <Canvas.RenderTransform><TranslateTransform X="-245" Y="-125"/></Canvas.RenderTransform>
+       <Path Data="M303 151Q360 127 417 151L414 169Q407 192 402 205Q445 213 441 255Q437 306 389 336L386 354H334L331 336Q283 306 279 255Q275 213 318 205Q313 190 306 169Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="2.5"/>
+       <Path Data="M316 210Q270 180 260 219Q250 258 282 272M404 210Q450 180 460 219Q470 258 438 272" Stroke="#DFBD83" StrokeThickness="9"/>
+       <Path Data="M305 165H415M313 183H407M294 232Q360 218 426 232M286 273Q360 286 434 273M321 327H399M326 345H394M320 358H400" Stroke="#442E25" StrokeThickness="5"/>
+       <Path Data="M305 246H415M305 255H415" Stroke="#F1D0A1" StrokeThickness="2.5" Opacity="0.45"/>
+      </Canvas>
+     </Canvas>
     </Viewbox>
     <Border Canvas.Left="36.89" Canvas.Top="525" Width="346.22" Height="0.62" Background="#C7A46A"/>
     <StackPanel Canvas.Left="36.8919" Canvas.Top="533" Width="346.2162" Height="38">
