@@ -49,7 +49,7 @@ internal static class SeriesCoverGuard
     // Synthetic geometry fixture: the resource is used as a test bitmap only, never as a production portrait.
     internal static void VerifyFixture()
     {
-        var bitmap=new BitmapImage(new Uri("pack://application:,,,/Resources/Delphic-E-Globe.jpg"));
+        var bitmap=SeriesCoverAssets.Emblem;
         Rect? first=null;
         foreach(bool portrait in new[]{false,true})
         {

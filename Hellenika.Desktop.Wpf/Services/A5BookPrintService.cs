@@ -312,6 +312,7 @@ public static class A5BookPrintService
     public static async Task<FixedDocument> BuildAsync(WorkRecord work,BookDetail detail,string mode,Action<int>? navigate,
         Action<double,int>? progress,CancellationToken cancel,ReaderTypography? typography=null)
     {
+        cancel.ThrowIfCancellationRequested();
         var document=NewDocument();
         var slice=System.Diagnostics.Stopwatch.StartNew();
         foreach(var done in Compose(document,work,detail,mode,navigate,typography??ReaderTypography.Default))

@@ -23,7 +23,7 @@
     <InternalsVisibleTo Include="Hellenika.Tests" />
     <PackageReference Include="Imazen.WebP.NativeRuntime.win-x64" Version="1.6.1" GeneratePathProperty="true" />
     <Resource Include="Resources\Hellenika.ico" />
-    <Resource Include="Resources\Delphic-E-Globe.jpg" />
+    <EmbeddedResource Include="Resources\Delphic-E-Globe.jpg" LogicalName="Hellenika.SeriesCover.R4.Emblem" />
     <Resource Include="Resources\App15-preview.ico" />
     <EmbeddedResource Include="Data\hellenika-content.zip" LogicalName="Hellenika.Content.Zip" />
     <!-- Curated, recorded consultation references; never substitute for active edition licences. -->

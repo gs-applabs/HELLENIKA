@@ -4,7 +4,11 @@ using Hellenika.Desktop.Wpf.Services;
 namespace Hellenika.Desktop.Wpf.Views;
 public partial class BookBackcoverView : UserControl
 {
-    public BookBackcoverView()=>InitializeComponent();
+    public BookBackcoverView()
+    {
+        InitializeComponent();
+        SeriesEmblem.Source=SeriesCoverAssets.Emblem;
+    }
     public const double DesignWidth=420;
     public const double DesignHeight=420.0*210/148;
 }
