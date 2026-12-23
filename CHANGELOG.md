@@ -418,3 +418,7 @@
 ## E091 — Back-cover synopses
 - 60 two-paragraph AI draft synopses; review pending.
 <!-- R5-CONTINUITY {"id":"R5-HEL-E091","baseline":"30e4b3aec25b3fe8bd7c2ce2721b4295416f4815","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Two-paragraph synopses.","paths":["Hellenika.Desktop.Wpf/Editorial/backcovers-E091-SYN-AI01.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI drafts; independent review pending."} -->
+
+## CI — P0 book audit time limit
+- Job timeout raised from 60 to 180 minutes; checks unchanged.
+<!-- R5-CONTINUITY {"id":"R5-HEL-CI-P0-TIMEOUT","baseline":"af83b34749b7cbb834a2a4ebd445256b9206596c","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"P0 book audit stopped at its 60-minute job limit on 4852ebb6 (run 51241452476).","delta":"Raise the audit job timeout to 180 minutes.","paths":[".github/workflows/book-editorial-audit.yml","CHANGELOG.md"],"preserve":["audit steps and assertions unchanged"],"design":"CI limit only.","tests":"Next main run of the workflow.","limitations":"180 minutes is an estimate; the full audit duration on the current corpus is not measured."} -->
