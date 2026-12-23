@@ -1,0 +1,47 @@
+name: Hellenika 1.5 full preview installer build (internal)
+on:
+  push:
+    branches: ['integration/r41-reader-main-reconciled']
+    paths:
+      - 'Build-Preview15.ps1'
+      - '.github/workflows/owner-preview15-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview-build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9
+        with:
+          dotnet-version: '11.0.x'
+      - name: Compile real corpus preview installer, not a fixture
+        shell: pwsh
+        run: |
+          $iscc=@('C:\Program Files (x86)\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 6\ISCC.exe','C:\Program Files\Inno Setup 7\ISCC.exe') | Where-Object {Test-Path $_} | Select-Object -First 1
+          if(!$iscc){
+            choco install innosetup --version=6.7.1 -y --no-progress
+            if($LASTEXITCODE -ne 0){throw 'Inno Setup install failed'}
+          }
+          $root=Join-Path $env:RUNNER_TEMP 'owner-preview-build'
+          ./Build-Preview15.ps1 -WorkRoot $root -ReaderRef $env:GITHUB_SHA -ContentRef main
+          $build=@(Get-ChildItem $root -Directory)
+          if($build.Count -ne 1){throw 'Invalid build root'}
+          $receipt=Join-Path $build[0].FullName 'dist/build-receipt.json'
+          $data=Get-Content $receipt -Raw | ConvertFrom-Json
+          if($data.readerCommit -ne $env:GITHUB_SHA -or $data.bytes -lt 1000000){throw 'Installer receipt mismatch'}
+          if((Get-FileHash -LiteralPath $data.installer -Algorithm SHA256).Hash.ToLowerInvariant() -ne $data.sha256){throw 'Installer hash mismatch'}
+          $data.installer=[IO.Path]::GetFileName($data.installer)
+          $data | ConvertTo-Json | Set-Content "$env:RUNNER_TEMP/preview-build-receipt.json" -Encoding utf8
+          "Preview setup compiled: $($data.bytes) bytes; SHA256 $($data.sha256)" | Add-Content $env:GITHUB_STEP_SUMMARY
+      - name: Preserve build receipt only - no public redistribution of corpus
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: HELLENIKA-1.5-Preview-full-installer-build-receipt
+          path: ${{ runner.temp }}/preview-build-receipt.json
+          if-no-files-found: error
+          retention-days: 7
