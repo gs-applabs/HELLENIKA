@@ -12,14 +12,16 @@ internal static class Program
     [STAThread]
     public static int Main(string[] args)
     {
-        if (args.Contains("--smoke-core")) return Smoke();
+        int smoke = Array.IndexOf(args, "--smoke-core");
+        // An optional second argument keeps the sample PDF for visual inspection.
+        if (smoke >= 0) return Smoke(smoke + 1 < args.Length ? Path.GetFullPath(args[smoke + 1]) : null);
         int shot = Array.IndexOf(args, "--smoke-screenshot");
         if (shot >= 0 && shot + 1 < args.Length) Screenshot = Path.GetFullPath(args[shot + 1]);
         return AppBuilder.Configure<App>().UsePlatformDetect().WithInterFont().StartWithClassicDesktopLifetime(args);
     }
 
     // Headless check of the shipped payload: corpus, embedded translations, search.
-    private static int Smoke()
+    private static int Smoke(string? keepPdf)
     {
         try
         {
@@ -31,6 +33,12 @@ internal static class Program
             var found = CorpusScanner15.Scan(repository, ProfilePaths.SearchIndex, "μῆνιν", false,
                 w => w.AuthorName == work.AuthorName, _ => true, CancellationToken.None);
             if (found.Failed > 0) throw new InvalidDataException("Search failed on " + found.Failed + " editions");
+            using var pdf = new MemoryStream();
+            int pages = PdfBook.Write(pdf, work.AuthorName, work.Title,
+                book.Sections.Take(20).SelectMany(s => new[] { (s.Label, s.Ancient), (s.Label, s.Modern) }));
+            if (pages < 1 || pdf.Length < 1000 || pdf.GetBuffer()[0] != (byte)'%') throw new InvalidDataException("PDF export failed");
+            if (keepPdf != null) File.WriteAllBytes(keepPdf, pdf.ToArray());
+            Console.WriteLine($"pdf_pages={pages} pdf_bytes={pdf.Length}");
             Console.WriteLine($"PASS works={repository.Works.Count} translation_pass={repository.TranslationPass} integrated={repository.IntegratedTranslationCount} searched={found.Done}");
             return 0;
         }

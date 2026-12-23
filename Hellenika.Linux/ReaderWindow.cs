@@ -53,6 +53,9 @@ internal sealed class ReaderWindow : Window
     private readonly Button _searchButton = new() { Content = "Αναζήτηση" };
     private readonly TabControl _tabs = new();
     private CancellationTokenSource? _search;
+    // The corpus scan runs on a worker thread and the repository is not thread
+    // safe, so the scan has its own instance over the same read-only archive.
+    private LibraryRepository? _scanRepository;
 
     private WorkRecord? _work;
     private BookDetail? _book;
@@ -143,9 +146,13 @@ internal sealed class ReaderWindow : Window
             ActualThemeVariant == ThemeVariant.Dark ? ThemeVariant.Light : ThemeVariant.Dark;
         copy.Click += async (_, _) => await Copy();
         export.Click += async (_, _) => await Export();
+        var pdf = new Button { Content = "Εξαγωγή PDF" };
+        var print = new Button { Content = "Εκτύπωση…" };
+        pdf.Click += async (_, _) => await ExportPdf();
+        print.Click += async (_, _) => await Print();
 
         var bar = new WrapPanel { Margin = new Thickness(0, 6), ItemSpacing = 6, LineSpacing = 6 };
-        bar.Children.AddRange([_mode, previous, _section, next, smaller, larger, _favorite, _bookmark, copy, export, theme]);
+        bar.Children.AddRange([_mode, previous, _section, next, smaller, larger, _favorite, _bookmark, copy, export, pdf, print, theme]);
         var heading = new DockPanel();
         var cover = new Border { Child = _cover, Margin = new Thickness(0, 0, 12, 0) };
         DockPanel.SetDock(cover, Dock.Left);
@@ -348,8 +355,12 @@ internal sealed class ReaderWindow : Window
         var progress = new Progress<(int Done, int Total)>(p => _searchStatus.Text = $"Έλεγχος {p.Done:N0} / {p.Total:N0} έργων…");
         try
         {
-            var result = await Task.Run(() => CorpusScanner15.Scan(_repository, ProfilePaths.SearchIndex, query, word,
-                _repository.HasInstalledEdition, _ => true, cancel.Token, progress), cancel.Token);
+            var result = await Task.Run(() =>
+            {
+                var repository = _scanRepository ??= new LibraryRepository(OverlayResources.OpenLibrary());
+                return CorpusScanner15.Scan(repository, ProfilePaths.SearchIndex, query, word,
+                    repository.HasInstalledEdition, _ => true, cancel.Token, progress);
+            }, cancel.Token);
             _hits.ItemsSource = result.Hits;
             _searchStatus.Text = $"{result.Matches:N0} ενότητες με «{query}» · εμφανίζονται {result.Hits.Length} · διπλό κλικ για άνοιγμα"
                 + (result.Failed > 0 ? $" · {result.Failed} έργα δεν διαβάστηκαν" : "");
@@ -361,11 +372,84 @@ internal sealed class ReaderWindow : Window
 
     private void OpenHit()
     {
-        // The repository is not thread safe: wait for a running scan to end.
-        if (_search != null || _hits.SelectedItem is not CorpusScanner15.Hit hit) return;
+        if (_hits.SelectedItem is not CorpusScanner15.Hit hit) return;
         if (_repository.Works.FirstOrDefault(w => w.Id == hit.WorkId) is not { } work) return;
         Open(work, hit.SectionRef);
         _tabs.SelectedIndex = 0;
+    }
+
+    private (string Heading, string Text)[] Pages(BookDetail book)
+    {
+        var blocks = new List<(string, string)>();
+        foreach (var s in book.Sections)
+            foreach (var (header, text) in Panes(s)) blocks.Add((s.Label + " · " + header, text));
+        blocks.Add((BookDetail.SourcesHeading, book.SourcesText(Modes[Math.Max(0, _mode.SelectedIndex)])));
+        return [.. blocks];
+    }
+
+    private async Task ExportPdf()
+    {
+        if (_work == null || _book == null) return;
+        var work = _work; var blocks = Pages(_book);
+        var file = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
+        {
+            SuggestedFileName = work.Id + ".pdf",
+            DefaultExtension = "pdf",
+            FileTypeChoices = [FilePickerFileTypes.Pdf]
+        });
+        if (file == null) return;
+        try
+        {
+            _status.Text = "Δημιουργία PDF…";
+            using var buffer = new MemoryStream();
+            int pages = await Task.Run(() => PdfBook.Write(buffer, work.AuthorName, work.Title, blocks));
+            await using var stream = await file.OpenWriteAsync();
+            buffer.Position = 0;
+            await buffer.CopyToAsync(stream);
+            _status.Text = $"Αποθηκεύτηκε: {file.Name} ({pages} σελίδες Α5)";
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { _status.Text = ex.Message; }
+    }
+
+    private async Task Print()
+    {
+        if (_work == null || _book == null) return;
+        var work = _work; var blocks = Pages(_book);
+        try
+        {
+            var printers = await Printing.Printers();
+            if (printers.Length == 0) { _status.Text = "Δεν βρέθηκε εκτυπωτής στο σύστημα. Η «Εξαγωγή PDF» λειτουργεί χωρίς εκτυπωτή."; return; }
+            var printer = new ComboBox { ItemsSource = printers, SelectedIndex = 0, HorizontalAlignment = HorizontalAlignment.Stretch };
+            var media = new ComboBox { ItemsSource = new[] { "A5", "A4" }, SelectedIndex = 0 };
+            var ok = new Button { Content = "Εκτύπωση", IsDefault = true };
+            var no = new Button { Content = "Άκυρο", IsCancel = true };
+            var dialog = new Window
+            {
+                Title = "Εκτύπωση: " + work.Title, Width = 420, SizeToContent = SizeToContent.Height, CanResize = false,
+                WindowStartupLocation = WindowStartupLocation.CenterOwner,
+                Content = new StackPanel
+                {
+                    Margin = new Thickness(16), Spacing = 10,
+                    Children =
+                    {
+                        new TextBlock { Text = "Εκτυπωτής" }, printer, new TextBlock { Text = "Χαρτί" }, media,
+                        new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8, HorizontalAlignment = HorizontalAlignment.Right, Children = { ok, no } }
+                    }
+                }
+            };
+            ok.Click += (_, _) => dialog.Close(true);
+            no.Click += (_, _) => dialog.Close(false);
+            if (!await dialog.ShowDialog<bool>(this)) return;
+            var path = Path.Combine(Path.GetTempPath(), "hellenika-print-" + Guid.NewGuid().ToString("N") + ".pdf");
+            try
+            {
+                await Task.Run(() => { using var stream = File.Create(path); PdfBook.Write(stream, work.AuthorName, work.Title, blocks); });
+                // lp copies the file into the spool before it returns.
+                _status.Text = "Στάλθηκε στον εκτυπωτή. " + await Printing.Print((string)printer.SelectedItem!, (string)media.SelectedItem!, path);
+            }
+            finally { File.Delete(path); }
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { _status.Text = ex.Message; }
     }
 
     private void Report() => _status.Text = _state.SaveError;

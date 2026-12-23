@@ -6,4 +6,5 @@ Fedora / openSUSE:   sudo dnf install ./hellenika-*.rpm   (ή zypper install)
 
 Χρειάζονται: fontconfig, freetype, libX11, libICE, libSM, libicu και μια
 γραμματοσειρά με πολυτονικό (π.χ. DejaVu ή Noto).
+Για εκτύπωση χρειάζεται CUPS (πακέτο cups-client)· η εξαγωγή PDF όχι.
 Οι σημειώσεις και οι σελιδοδείκτες μένουν στο ~/.config/Hellenika-1.5-preview.

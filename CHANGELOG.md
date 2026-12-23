@@ -1,5 +1,10 @@
 # Ιστορικό
 
+## Συμφιλίωση R5 (23.12.2026, κλάδος claude/r5-reconciled)
+- Ένας κλάδος εργασίας με την εφαρμογή 1.5.0, το integration και τα πρόχειρα νεοελληνικά UGT-21.
+- Linux: εξαγωγή PDF Α5 και εκτύπωση μέσω CUPS· διορθώθηκε η ταυτόχρονη ανάγνωση του αρχείου κατά την αναζήτηση.
+<!-- R5-CONTINUITY {"id":"R5-HEL-RECONCILE01","baseline":"3034ab76f1d973715b6316a173966c5e587704cc","requirements":["HEL-02","HELLENIKA-CORPUS"],"existing":"main@3034ab76, integration/r41-reader-main-reconciled@41ad752a, local claude/app-closure@0fbe88bd (1.5.0 app and Avalonia Linux reader), translation/ugt21-mmg-4e3c71cf@d813f860.","delta":"One working branch: app branch plus the six remaining integration commits and the 69 UGT-21 draft/review files. Linux reader: A5 PDF export and CUPS printing; corpus search uses its own repository instance instead of sharing the UI thread's archive.","paths":["Hellenika.Linux/","installer/linux/","data/translation-drafts/","data/translation-reviews/","data/cover-audit/R4-P1185/","CHANGELOG.md"],"preserve":["stable work and ref IDs","translation deltas identical to main","owner-requested removal of the whole-work illustration caption","drafts stay unreviewed and unapplied"],"design":"Linux adds two toolbar buttons and a small printer dialog; approved R4 back-cover motif A taken from integration.","tests":"Build-Windows.ps1 passed (7 app checks, installer compiled); 131 unit tests; Linux deb smoke-core and screenshot under WSLg on Ubuntu 26.04; no vulnerable NuGet packages.","limitations":"No physical printing, no rpm build, no clean-machine or distro matrix, Windows installer not installed; validate_editorial_artifacts.py and check_edition_evidence.py not run; Linux reader still lacks Windows parity (DOCX/EPUB/HTML export, highlights, collections, book covers in PDF)."} -->
+
 ## Μη δημοσιευμένες αλλαγές
 
 ### Έλεγχος μεταφράσεων AUDIT01

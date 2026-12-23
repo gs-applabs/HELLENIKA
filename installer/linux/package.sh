@@ -36,6 +36,7 @@ Architecture: amd64
 Maintainer: HELLENIKA <noreply@github.com>
 Installed-Size: $(du -sk "$root/opt" | cut -f1)
 Depends: libc6, libfontconfig1, libfreetype6, libx11-6, libice6, libsm6, libicu78 | libicu76 | libicu74 | libicu72 | libicu70 | libicu67 | libicu66, fonts-dejavu-core
+Recommends: cups-client
 Section: education
 Priority: optional
 Description: Offline library of ancient Greek literature
