@@ -79,13 +79,16 @@ for name in ('BookCoverView','BookBackcoverView'):
     assert 'SeriesEmblem.Source=' in (root/f'Views/{name}.xaml.cs').read_text(encoding='utf-8')
 
 # Owner-approved centered back-cover motif A, source SVG reproduced as vector Paths.
-motif=back.find(".//w:Viewbox[@x:Name='SeriesBackMotif']",ns)
-copy=back.find(".//w:Viewbox[@x:Name='SynopsisSlot']",ns)
+motif=back.find(".//w:Border[@x:Name='SeriesBackMotif']",ns)
+copy=back.find(".//w:Border[@x:Name='SynopsisSlot']",ns)
 assert motif is not None and copy is not None
 assert abs(float(motif.get('Width'))*148/420-18)<.001
 assert abs(float(motif.get('Height'))*148/420-19)<.001
 assert abs((float(motif.get('Canvas.Left'))+float(motif.get('Width'))/2)-210)<.001
 assert float(motif.get('Canvas.Top'))-float(copy.get('Canvas.Top'))-float(copy.get('Height'))>=2*420/148
 assert len(list(motif.iter('{'+ns['w']+'}Path')))==4
-assert front.find(".//w:Viewbox[@x:Name='SeriesBackMotif']",ns) is None
+assert front.find(".//*[@x:Name='SeriesBackMotif']",ns) is None
+assert motif.get('ClipToBounds')=='True'
+assert motif.find('w:Viewbox',ns).get('Stretch')=='Uniform'
+assert abs(float(motif.get('Canvas.Top'))*148/420-162)<.001
 print('PASS: centered option A vector motif geometry (static only)')

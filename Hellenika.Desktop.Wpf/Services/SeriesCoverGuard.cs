@@ -40,11 +40,18 @@ internal static class SeriesCoverGuard
             var motifBounds=motif.TransformToAncestor(face).TransformBounds(new Rect(new Point(),motif.RenderSize));
             var synopsisBounds=synopsis.TransformToAncestor(face).TransformBounds(new Rect(new Point(),synopsis.RenderSize));
             double mm=96/25.4;
-            if(!safe.Contains(motifBounds)||Math.Abs(motifBounds.Width-18*mm)>0.1||
-               Math.Abs(motifBounds.Height-19*mm)>0.1||
-               Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>0.1||
-               synopsisBounds.Bottom>motifBounds.Top-2*mm)
-                throw new InvalidDataException("Μη ασφαλής χωροθέτηση του διακοσμητικού αγγείου.");
+            // A fixed physical slot is measured independently of the inner Viewbox's
+            // aspect ratio. Permit at most one 96-DPI device pixel of layout variation.
+            const double tolerance=1.0;
+            double gap=motifBounds.Top-synopsisBounds.Bottom;
+            if(!safe.Contains(motifBounds)||!safe.Contains(synopsisBounds)||
+               Math.Abs(motifBounds.Width-18*mm)>tolerance||
+               Math.Abs(motifBounds.Height-19*mm)>tolerance||
+               Math.Abs(motifBounds.Top-162*mm)>tolerance||
+               Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>tolerance||
+               gap<2*mm)
+                throw new InvalidDataException(FormattableString.Invariant(
+                    $"Μη ασφαλής χωροθέτηση του διακοσμητικού αγγείου: x={motifBounds.Left/mm:F3}, y={motifBounds.Top/mm:F3}, w={motifBounds.Width/mm:F3}, h={motifBounds.Height/mm:F3}, gap={gap/mm:F3} mm."));
         }
         foreach(var node in Descendants(face))
         {
