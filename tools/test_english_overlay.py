@@ -124,5 +124,15 @@ class EnglishOverlayTests(unittest.TestCase):
             self.load()
 
 
+class EmbeddedPackageTests(unittest.TestCase):
+    def test_every_indexed_package_is_embedded(self):
+        root = Path(__file__).resolve().parents[1]
+        index = json.loads((root/"data/english-overlays/index.json").read_text(encoding="utf-8"))
+        project = (root/"Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj").read_text(encoding="utf-8-sig")
+        missing = [p["file"] for p in index["packages"]
+                   if f'"Hellenika.Translations.English.Packages.{p["file"]}"' not in project]
+        self.assertEqual([], missing)
+
+
 if __name__ == "__main__":
     unittest.main()
