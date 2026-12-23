@@ -410,3 +410,7 @@
 ## P1185 — Corpus production
 - tlg0007.tlg058 1.1–30.1: 122 new Modern Greek AI draft entries; no reader promotion.
 <!-- R5-CONTINUITY {"id":"R5-HEL-P1185","baseline":"1db932399640710d33fd4c72a8634dd995be06d3","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Modern Greek drafts tlg0007.tlg058 1.1–30.1.","paths":["data/translation-deltas/P1185.json","data/translation-deltas/index.json","data/translation-checkpoint.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI draft; no second reading; independent review pending."} -->
+
+## QWM08 — AI second reading
+- qwm-az English 1–58: 26 sections corrected after a second AI reading.
+<!-- R5-CONTINUITY {"id":"R5-HEL-QWM08-REV1","baseline":"85e261b44bbc6541a4a6678ab705435dccbaef00","requirements":["HEL-02","R45-LIT-02","HELLENIKA-CORPUS"],"existing":"Pinned base corpus sections.","delta":"Corrections to English drafts.","paths":["data/english-integration-candidates/QWM08-aristides-qwm-az.json","data/english-overlays/index.json","data/translation-reviews/AI-SECOND-READING-QWM-AZ-1-58.json","CHANGELOG.md"],"preserve":["stable work/ref IDs","base corpus binary"],"design":"Corpus only.","tests":"apply_translation_deltas --verify-only; english overlay tests.","limitations":"AI reading only; no human review."} -->
