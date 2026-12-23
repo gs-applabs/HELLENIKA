@@ -16,6 +16,16 @@ public sealed class EditionTests
 {
 
     [Fact]
+    public void R4EmblemAndBothPortraitLayoutsRenderWithoutApplication() => OnUiThread(() =>
+    {
+        var image=SeriesCoverAssets.Emblem;
+        Assert.True(image.IsFrozen);
+        Assert.Equal(256,image.PixelWidth);
+        Assert.Equal(256,image.PixelHeight);
+        SeriesCoverGuard.VerifyFixture();
+    });
+
+    [Fact]
     public void RecoveredEnglishCarriesHistoricalCredit()
     {
         using var doc = System.Text.Json.JsonDocument.Parse("""

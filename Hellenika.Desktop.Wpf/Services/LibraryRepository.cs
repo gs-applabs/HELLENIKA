@@ -179,7 +179,13 @@ public sealed class LibraryRepository : IDisposable
         var file = _editorialScenes.GetValueOrDefault(work.Id) ?? _scenes.GetValueOrDefault(theme) ?? "lyceum.jpg";
         return ImageByName(file);
     }
-    public BitmapImage? PortraitFor(WorkRecord work) => ImageByName(_portraits.GetValueOrDefault(work.AuthorId) ?? _sealFile);
+    public BitmapImage? PortraitFor(WorkRecord work)
+    {
+        if(!_portraits.TryGetValue(work.AuthorId,out var file)||string.IsNullOrWhiteSpace(file)||
+           string.Equals(Path.ChangeExtension(file,null),Path.ChangeExtension(_sealFile,null),StringComparison.OrdinalIgnoreCase))
+            return null;
+        return ImageByName(file);
+    }
     private BitmapImage? ImageByName(string file)
     {
         if (_artCache.TryGetValue(file,out var cached))

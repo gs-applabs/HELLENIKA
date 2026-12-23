@@ -283,6 +283,7 @@ public partial class App : Application
                 if(GreekTypography.UpperTitle("Ἑλληνικὴ Γραμματεία")!="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ" ||
                    GreekTypography.UpperTitle("Περὶ ψυχῆς")!="ΠΕΡΙ ΨΥΧΗΣ")
                     throw new InvalidDataException("Accentless uppercase headings failed");
+                SeriesCoverGuard.VerifyFixture();
                 var work=new Models.WorkRecord {Id="layout-test",Title="Περὶ ψυχῆς",
                     AuthorName="Ἀριστοτέλης",AuthorId="test",Genre="Φιλοσοφία",Bundle="test"};
                 var ancient=string.Join(" ",Enumerable.Repeat("ἀρχαῖος λόγος",460));

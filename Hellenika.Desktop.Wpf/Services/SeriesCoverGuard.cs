@@ -1,0 +1,77 @@
+using System.Globalization;
+using System.IO;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using Hellenika.Desktop.Wpf.Models;
+using Hellenika.Desktop.Wpf.Views;
+
+namespace Hellenika.Desktop.Wpf.Services;
+
+/// <summary>Validate the shared R4 visual at physical A5 size before print or export.</summary>
+internal static class SeriesCoverGuard
+{
+    private static IEnumerable<DependencyObject> Descendants(DependencyObject node)
+    {
+        if(node is UIElement e&&e.Visibility!=Visibility.Visible)yield break;
+        yield return node;
+        for(int i=0;i<VisualTreeHelper.GetChildrenCount(node);i++)
+            foreach(var child in Descendants(VisualTreeHelper.GetChild(node,i)))yield return child;
+    }
+
+    internal static void Validate(FrameworkElement face)
+    {
+        if(face is not BookCoverView&&face is not BookBackcoverView)return;
+        var size=new Size(A5BookPrintService.Width,A5BookPrintService.Height);
+        face.Width=size.Width;face.Height=size.Height;
+        face.Measure(size);face.Arrange(new Rect(new Point(),size));face.UpdateLayout();
+        var safe=new Rect(5*96/25.4,5*96/25.4,size.Width-10*96/25.4,size.Height-10*96/25.4);
+        if(face.FindName("SeriesEmblem") is not Image {Source:BitmapSource emblem}||emblem.PixelWidth<248)
+            throw new InvalidDataException("Λείπει το εγκεκριμένο εκδοτικό έμβλημα R4.");
+        foreach(string name in new[]{"AuthorText","TitleText"})
+            if(face.FindName(name) is not TextBlock text||string.IsNullOrWhiteSpace(text.Text))
+                throw new InvalidDataException("Λείπει τίτλος ή συγγραφέας από τη μακέτα Α5.");
+        foreach(var node in Descendants(face))
+        {
+            if(node is not TextBlock text||string.IsNullOrWhiteSpace(text.Text)||
+               text.Tag is not string tag||!tag.StartsWith("series-min-",StringComparison.Ordinal))continue;
+            var transform=text.TransformToAncestor(face);
+            var from=transform.Transform(new Point(0,0));var to=transform.Transform(new Point(0,text.FontSize));
+            double pt=(to-from).Length*72/96;
+            double minimum=double.Parse(tag.Substring("series-min-".Length),CultureInfo.InvariantCulture);
+            var bounds=transform.TransformBounds(new Rect(new Point(),text.RenderSize));
+            if(pt+0.03<minimum||bounds.Width<=0||bounds.Height<=0||!safe.Contains(bounds))
+                throw new InvalidDataException($"Η μακέτα Α5 δεν χωρά με το ελάχιστο μέγεθος {minimum:0.##} pt. Ελέγξτε τίτλο ή σύνοψη πριν από την εκτύπωση.");
+        }
+    }
+
+    // Synthetic geometry fixture: the resource is used as a test bitmap only, never as a production portrait.
+    internal static void VerifyFixture()
+    {
+        var bitmap=SeriesCoverAssets.Emblem;
+        Rect? first=null;
+        foreach(bool portrait in new[]{false,true})
+        {
+            var work=new WorkRecord{Id="r4-fixture",AuthorId="fixture",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
+                Title="ΔΟΚΙΜΗ ΤΙΤΛΟΥ",Genre="fixture",Bundle="fixture",AuthorPortrait=portrait?bitmap:null,CoverImage=bitmap,
+                IllustrationCaption="ΔΟΚΙΜΑΣΤΙΚΗ ΕΙΚΟΝΑ"};
+            var front=new BookCoverView{DataContext=work};
+            var rendered=CoverArtworkExport.RenderBitmap(front);
+            if(rendered.PixelWidth!=(int)Math.Ceiling(A5BookPrintService.Width*300/96)||
+               rendered.PixelHeight!=(int)Math.Ceiling(A5BookPrintService.Height*300/96))
+                throw new InvalidDataException("Incorrect R4 raster dimensions.");
+            var slot=(FrameworkElement)front.FindName("PortraitSlot");
+            if(slot.Visibility!=(portrait?Visibility.Visible:Visibility.Collapsed))
+                throw new InvalidDataException("R4 portrait did not collapse.");
+            var art=(FrameworkElement)front.FindName("IllustrationSlot");
+            var rect=art.TransformToAncestor(front).TransformBounds(new Rect(new Point(),art.RenderSize));
+            if(Math.Abs(rect.Width-122*96/25.4)>0.1||Math.Abs(rect.Height-66*96/25.4)>0.1||
+               (first is Rect previous&&previous!=rect))
+                throw new InvalidDataException("R4 artwork rectangle changed.");
+            first=rect;
+            var detail=new BookDetail{BackcoverParagraphs=["Πρώτη δοκιμαστική παράγραφος.","Δεύτερη δοκιμαστική παράγραφος."]};
+            _=CoverArtworkExport.RenderBitmap(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)});
+        }
+    }
+}

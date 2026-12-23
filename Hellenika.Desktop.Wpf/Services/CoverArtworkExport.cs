@@ -16,7 +16,7 @@ public static class CoverArtworkExport
 
     public static byte[] Front(WorkRecord work)
     {
-        var key=new { work.FrontArtwork,work.DisplayTitle,work.DisplayAuthor,
+        var key=new { work.DisplayTitle,work.DisplayAuthor,
             work.SeriesSeal,work.AuthorPortrait,work.CoverImage,work.IllustrationCaption };
         if(lastFront is not { } entry||!entry.Key.Equals(key))
             lastFront=(key,Render(new BookCoverView{DataContext=work}));
@@ -26,17 +26,18 @@ public static class CoverArtworkExport
     public static byte[] Back(WorkRecord work,BookDetail detail)
     {
         var data=new BackcoverPrintData(work,detail);
-        var key=new { data.BackArtwork,data.SelectedTitleUpper,data.SelectedAuthorUpper,
+        var key=new { data.SelectedTitleUpper,data.SelectedAuthorUpper,
             data.BackcoverOne,data.BackcoverTwo,data.BackcoverText,data.HasBackcover };
         if(lastBack is not { } entry||!entry.Key.Equals(key))
             lastBack=(key,Render(new BookBackcoverView{DataContext=data}));
         return (byte[])lastBack.Value.Bytes.Clone();
     }
-    internal static RenderTargetBitmap RenderBitmap(FrameworkElement element,double dpi=192)
+    internal static RenderTargetBitmap RenderBitmap(FrameworkElement element,double dpi=300)
     {
         var size=new Size(A5BookPrintService.Width,A5BookPrintService.Height);
         element.Width=size.Width;element.Height=size.Height;
         element.Measure(size);element.Arrange(new Rect(new Point(0,0),size));element.UpdateLayout();
+        SeriesCoverGuard.Validate(element);
         var bitmap=new RenderTargetBitmap((int)Math.Ceiling(size.Width*dpi/96),(int)Math.Ceiling(size.Height*dpi/96),dpi,dpi,PixelFormats.Pbgra32);
         bitmap.Render(element);return bitmap;
     }

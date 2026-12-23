@@ -12,7 +12,7 @@ using System.Windows.Threading;
 namespace Hellenika.Desktop.Wpf.Services;
 
 /// <summary>Portable A5 PDF from the actual WPF page plan, no installed printer.
-/// The visible page is lossless at 192 DPI; a Unicode text layer and internal
+/// The visible page is lossless at 192 DPI (300 DPI for both cover faces); a Unicode text layer and internal
 /// destinations are generated from the same laid-out visuals. No font files
 /// are redistributed. Text selection geometry is approximate.</summary>
 public static class DirectPdfExport
@@ -114,7 +114,8 @@ public static class DirectPdfExport
     {
         var size=new Size(A5BookPrintService.Width,A5BookPrintService.Height);
         page.Measure(size);page.Arrange(new Rect(new Point(),size));page.UpdateLayout();
-        var bitmap=new RenderTargetBitmap((int)Math.Ceiling(size.Width*Dpi/96),(int)Math.Ceiling(size.Height*Dpi/96),Dpi,Dpi,PixelFormats.Pbgra32);
+        double dpi=page.Tag is "cover" or "backcover"?300:Dpi;
+        var bitmap=new RenderTargetBitmap((int)Math.Ceiling(size.Width*dpi/96),(int)Math.Ceiling(size.Height*dpi/96),dpi,dpi,PixelFormats.Pbgra32);
         bitmap.Render(page);
         var rgb=new FormatConvertedBitmap(bitmap,PixelFormats.Rgb24,null,0);
         int stride=checked(rgb.PixelWidth*3);

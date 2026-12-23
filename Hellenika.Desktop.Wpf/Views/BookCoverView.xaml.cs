@@ -9,5 +9,9 @@ public partial class BookCoverView : UserControl
 {
     public const double DesignWidth=420;
     public const double DesignHeight=420.0*210/148;
-    public BookCoverView() => InitializeComponent();
+    public BookCoverView()
+    {
+        InitializeComponent();
+        SeriesEmblem.Source=Services.SeriesCoverAssets.Emblem;
+    }
 }
