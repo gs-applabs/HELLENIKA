@@ -1,24 +1,44 @@
 using System.Diagnostics;
+using System.Text.RegularExpressions;
 
 namespace Hellenika.Linux;
 
 /// <summary>System printers through CUPS. Arguments are passed as a list, never through a shell.</summary>
 internal static class Printing
 {
-    internal static async Task<string[]> Printers()
+    internal static async Task<(string[] Printers, string Default)> Printers()
     {
         var (code, output, _) = await Run("lpstat", ["-e"]);
-        return code == 0 ? output.Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries) : [];
+        var printers = code == 0 ? output.Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries) : [];
+        // "system default destination: name"; the label is localized, the name follows the colon.
+        var (found, standard, _) = await Run("lpstat", ["-d"]);
+        var name = found == 0 && standard.LastIndexOf(':') is var at and >= 0 ? standard[(at + 1)..].Trim() : "";
+        return (printers, printers.Contains(name) ? name : "");
     }
 
-    internal static async Task<string> Print(string printer, string media, string file)
+    /// <summary>"1-3,5" style ranges; empty means every page.</summary>
+    internal static bool ValidRange(string range) =>
+        range.Length == 0 || Regex.IsMatch(range, @"^[1-9]\d{0,4}(-[1-9]\d{0,4})?(,[1-9]\d{0,4}(-[1-9]\d{0,4})?)*$");
+
+    /// <returns>The CUPS request id, or an empty string when it cannot be read.</returns>
+    internal static async Task<string> Print(string printer, string media, bool landscape, int copies, string range, string file)
     {
-        var (code, output, error) = await Run("lp", ["-d", printer, "-o", "media=" + media, "-o", "fit-to-page", "--", file]);
+        List<string> arguments = ["-d", printer, "-n", Math.Clamp(copies, 1, 99).ToString(System.Globalization.CultureInfo.InvariantCulture), "-o", "media=" + media];
+        if (landscape) arguments.AddRange(["-o", "landscape"]);
+        if (range.Length > 0) arguments.AddRange(["-o", "page-ranges=" + range]);
+        arguments.AddRange(["--", file]);
+        var (code, output, error) = await Run("lp", arguments);
         if (code != 0) throw new IOException(error.Trim().Length > 0 ? error.Trim() : "Η εντολή lp απέτυχε (" + code + ").");
-        return output.Trim();
+        return Regex.Match(output, @"\S+-\d+\b").Value;
     }
 
-    private static async Task<(int Code, string Output, string Error)> Run(string command, string[] arguments)
+    internal static async Task Cancel(string request)
+    {
+        var (code, _, error) = await Run("cancel", [request]);
+        if (code != 0) throw new IOException(error.Trim().Length > 0 ? error.Trim() : "Η εργασία δεν ακυρώθηκε.");
+    }
+
+    private static async Task<(int Code, string Output, string Error)> Run(string command, IEnumerable<string> arguments)
     {
         var start = new ProcessStartInfo(command) { RedirectStandardOutput = true, RedirectStandardError = true };
         foreach (var argument in arguments) start.ArgumentList.Add(argument);

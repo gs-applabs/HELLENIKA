@@ -14,7 +14,7 @@ using Hellenika.Desktop.Wpf.Services;
 
 namespace Hellenika.Linux;
 
-internal sealed class ReaderWindow : Window
+internal sealed partial class ReaderWindow : Window
 {
     private static readonly string[] Modes = ["Αρχαίο", "Νέα ελληνικά", "English", "Παράλληλα", "Παράλληλα · English", "Τρεις γλώσσες"];
     private static readonly string[] Scopes = ["Όλα τα έργα", "Αγαπημένα", "Πρόσφατα"];
@@ -25,7 +25,7 @@ internal sealed class ReaderWindow : Window
     private readonly DispatcherTimer _autosave = new() { Interval = TimeSpan.FromSeconds(5) };
 
     private readonly TextBox _filter = new() { PlaceholderText = "Αναζήτηση έργου ή συγγραφέα" };
-    private readonly ComboBox _scope = new() { ItemsSource = Scopes, SelectedIndex = 0, HorizontalAlignment = HorizontalAlignment.Stretch };
+    private readonly ComboBox _scope = new() { HorizontalAlignment = HorizontalAlignment.Stretch };
     private readonly ListBox _works = new();
     private readonly TextBlock _count = new() { Opacity = .7, TextWrapping = TextWrapping.Wrap };
 
@@ -39,6 +39,7 @@ internal sealed class ReaderWindow : Window
     private readonly ColumnDefinitions _columns = new("*,*,*");
     private readonly TextBlock[] _headers = [new(), new(), new()];
     private readonly SelectableTextBlock[] _texts = [new(), new(), new()];
+    private readonly string[] _paneLanguages = ["", "", ""];
     private readonly Grid[] _panes = new Grid[3];
     private readonly ScrollViewer[] _scrolls = new ScrollViewer[3];
     private readonly TextBox _note = new() { PlaceholderText = "Σημείωση για αυτή την ενότητα", AcceptsReturn = true, TextWrapping = TextWrapping.Wrap, MinHeight = 90 };
@@ -90,6 +91,7 @@ internal sealed class ReaderWindow : Window
         {
             new TabItem { Header = "Ανάγνωση", Content = BuildReader() },
             new TabItem { Header = "Αναζήτηση", Content = BuildSearch() },
+            new TabItem { Header = "Μελέτη", Content = BuildStudy() },
             new TabItem { Header = "Έργο & πηγές", Content = new ScrollViewer { Content = new StackPanel { Margin = new Thickness(16), Spacing = 16, Children = { _about, _sources } } } }
         };
 
@@ -100,8 +102,9 @@ internal sealed class ReaderWindow : Window
         Grid.SetColumn(_tabs, 2); root.Children.Add(_tabs);
         Content = root;
 
+        RefreshScopes();
         _filter.TextChanged += (_, _) => Filter();
-        _scope.SelectionChanged += (_, _) => Filter();
+        _scope.SelectionChanged += (_, _) => { if (!_loading) Filter(); };
         _works.SelectionChanged += (_, _) => { if (_works.SelectedItem is WorkRecord w) Open(w, null); };
         _section.SelectionChanged += (_, _) => Render();
         _mode.SelectionChanged += (_, _) => Render();
@@ -114,7 +117,7 @@ internal sealed class ReaderWindow : Window
         _autosave.Tick += (_, _) => { if (!_state.Flush()) Report(); };
         _autosave.Start();
         KeyDown += Shortcuts;
-        Closing += (_, _) => { SaveNote(); _state.Flush(); _search?.Cancel(); };
+        Closing += (_, _) => { SaveNote(); _state.Flush(); _search?.Cancel(); StopSpeech(); };
 
         _loading = true;
         var last = _repository.Works.FirstOrDefault(w => w.Id == _state.LastWork);
@@ -135,24 +138,24 @@ internal sealed class ReaderWindow : Window
         var next = new Button { Content = "Επόμενη ›" };
         var smaller = new Button { Content = "Α−" };
         var larger = new Button { Content = "Α+" };
-        var theme = new Button { Content = "Φωτεινό / σκοτεινό" };
+        var theme = BuildThemeChooser();
         var copy = new Button { Content = "Αντιγραφή με παραπομπή" };
-        var export = new Button { Content = "Εξαγωγή TXT" };
+        var export = new Button { Content = "Εξαγωγή…" };
         previous.Click += (_, _) => Move(-1);
         next.Click += (_, _) => Move(1);
         smaller.Click += (_, _) => Resize(-2);
         larger.Click += (_, _) => Resize(2);
-        theme.Click += (_, _) => Application.Current!.RequestedThemeVariant =
-            ActualThemeVariant == ThemeVariant.Dark ? ThemeVariant.Light : ThemeVariant.Dark;
         copy.Click += async (_, _) => await Copy();
         export.Click += async (_, _) => await Export();
-        var pdf = new Button { Content = "Εξαγωγή PDF" };
         var print = new Button { Content = "Εκτύπωση…" };
-        pdf.Click += async (_, _) => await ExportPdf();
         print.Click += async (_, _) => await Print();
+        var mark = new Button { Content = "Επισήμανση", Focusable = false };
+        mark.Click += (_, _) => AddHighlight();
+        var speak = new Button { Content = "Εκφώνηση" };
+        speak.Click += (_, _) => ToggleSpeech();
 
         var bar = new WrapPanel { Margin = new Thickness(0, 6), ItemSpacing = 6, LineSpacing = 6 };
-        bar.Children.AddRange([_mode, previous, _section, next, smaller, larger, _favorite, _bookmark, copy, export, pdf, print, theme]);
+        bar.Children.AddRange([_mode, previous, _section, next, smaller, larger, _favorite, _bookmark, mark, speak, copy, export, print, theme]);
         var heading = new DockPanel();
         var cover = new Border { Child = _cover, Margin = new Thickness(0, 0, 12, 0) };
         DockPanel.SetDock(cover, Dock.Left);
@@ -205,6 +208,7 @@ internal sealed class ReaderWindow : Window
             1 => _repository.Works.Where(w => _state.IsFavorite(w.Id)),
             2 => _state.PersonalReferences15().Where(p => p.Kind == "Θέση").Select(p => p.Work)
                     .Select(id => _repository.Works.FirstOrDefault(w => w.Id == id)).OfType<WorkRecord>(),
+            >= 3 => _repository.Works.Where(w => _state.CollectionContains((string)_scope.SelectedItem!, w.Id)),
             _ => _repository.Works
         };
         var shown = list.Where(w => GreekAlphabet.HasAll(w.SearchKey, words)).ToArray();
@@ -220,6 +224,7 @@ internal sealed class ReaderWindow : Window
         BookDetail book;
         try { book = _repository.ReadBook(work); }
         catch (Exception ex) when (ex is IOException or System.Text.Json.JsonException) { _status.Text = ex.Message; return; }
+        StopSpeech();
         _loading = true;
         _work = work; _book = book;
         _state.RecordOpened(work.Id);
@@ -244,13 +249,13 @@ internal sealed class ReaderWindow : Window
         if (!_state.SaveNote(_noteKeyWork, _noteKeyRef, _note.Text ?? "")) Report();
     }
 
-    private (string Header, string Text)[] Panes(ReadingSection s)
+    private (string Header, string Text, string Language)[] Panes(ReadingSection s)
     {
-        var greek = (s.HasRecoveredSource ? "Αποκατεστημένη ανάγνωση · ΠΡΟΧΕΙΡΗ" : "Αρχαίο πρωτότυπο", s.Ancient);
+        var greek = (s.HasRecoveredSource ? "Αποκατεστημένη ανάγνωση · ΠΡΟΧΕΙΡΗ" : "Αρχαίο πρωτότυπο", s.Ancient, "grc");
         var modern = ("Νεοελληνική απόδοση" + (s.ModernDraft && s.Modern.Length > 0 ? " · πρόχειρη" : ""),
-            s.Modern.Length > 0 ? s.Modern : "Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα.");
+            s.Modern.Length > 0 ? s.Modern : "Δεν έχει μεταφραστεί στα νέα ελληνικά η συγκεκριμένη ενότητα.", s.Modern.Length > 0 ? "el" : "");
         var english = ("English" + (s.EnglishDraft && s.English.Length > 0 ? " · draft" : ""),
-            s.English.Length > 0 ? s.English : "No English translation for this section yet.");
+            s.English.Length > 0 ? s.English : "No English translation for this section yet.", s.English.Length > 0 ? "en" : "");
         return _mode.SelectedIndex switch
         {
             0 => [greek], 1 => [modern], 2 => [english], 4 => [greek, english], 5 => [greek, modern, english], _ => [greek, modern]
@@ -269,7 +274,8 @@ internal sealed class ReaderWindow : Window
             _panes[i].IsVisible = on;
             if (!on) continue;
             _headers[i].Text = panes[i].Header;
-            _texts[i].Text = panes[i].Text;
+            _paneLanguages[i] = panes[i].Language;
+            ShowText(_texts[i], section, panes[i].Language, panes[i].Text);
             _texts[i].FontSize = _fontSize;
             _scrolls[i].Offset = default;
         }
@@ -297,7 +303,8 @@ internal sealed class ReaderWindow : Window
     private void Shortcuts(object? sender, KeyEventArgs e)
     {
         bool control = e.KeyModifiers.HasFlag(KeyModifiers.Control);
-        if (control && e.Key == Key.F) { _tabs.SelectedIndex = 1; _query.Focus(); }
+        if (e.Key == Key.F11) ToggleFocus();
+        else if (control && e.Key == Key.F) { _tabs.SelectedIndex = 1; _query.Focus(); }
         else if (control && e.Key is Key.Add or Key.OemPlus) Resize(2);
         else if (control && e.Key is Key.Subtract or Key.OemMinus) Resize(-2);
         else if (e.KeyModifiers == KeyModifiers.Alt && e.Key == Key.Left) Move(-1);
@@ -316,31 +323,6 @@ internal sealed class ReaderWindow : Window
         data.Add(DataTransferItem.CreateText(Passage(s)));
         await Clipboard.SetDataAsync(data);
         _status.Text = "Αντιγράφηκε η ενότητα με την παραπομπή και τις πηγές.";
-    }
-
-    private async Task Export()
-    {
-        if (_work == null || _book == null) return;
-        var work = _work; var book = _book;
-        var file = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
-        {
-            SuggestedFileName = work.Id + ".txt",
-            DefaultExtension = "txt",
-            FileTypeChoices = [FilePickerFileTypes.TextPlain]
-        });
-        if (file == null) return;
-        try
-        {
-            var body = new System.Text.StringBuilder($"{work.AuthorName}\n{work.Title}\n");
-            foreach (var s in book.Sections)
-                body.Append('\n').Append(s.Label).Append("\n\n").Append(string.Join("\n\n", Panes(s).Select(p => p.Header + "\n" + p.Text))).Append('\n');
-            body.Append('\n').Append(BookDetail.SourcesHeading).Append("\n\n").Append(book.SourcesText(Modes[Math.Max(0, _mode.SelectedIndex)]));
-            await using var stream = await file.OpenWriteAsync();
-            await using var writer = new StreamWriter(stream);
-            await writer.WriteAsync(body.ToString());
-            _status.Text = "Αποθηκεύτηκε: " + file.Name;
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { _status.Text = ex.Message; }
     }
 
     private async Task Search()
@@ -376,80 +358,6 @@ internal sealed class ReaderWindow : Window
         if (_repository.Works.FirstOrDefault(w => w.Id == hit.WorkId) is not { } work) return;
         Open(work, hit.SectionRef);
         _tabs.SelectedIndex = 0;
-    }
-
-    private (string Heading, string Text)[] Pages(BookDetail book)
-    {
-        var blocks = new List<(string, string)>();
-        foreach (var s in book.Sections)
-            foreach (var (header, text) in Panes(s)) blocks.Add((s.Label + " · " + header, text));
-        blocks.Add((BookDetail.SourcesHeading, book.SourcesText(Modes[Math.Max(0, _mode.SelectedIndex)])));
-        return [.. blocks];
-    }
-
-    private async Task ExportPdf()
-    {
-        if (_work == null || _book == null) return;
-        var work = _work; var blocks = Pages(_book);
-        var file = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
-        {
-            SuggestedFileName = work.Id + ".pdf",
-            DefaultExtension = "pdf",
-            FileTypeChoices = [FilePickerFileTypes.Pdf]
-        });
-        if (file == null) return;
-        try
-        {
-            _status.Text = "Δημιουργία PDF…";
-            using var buffer = new MemoryStream();
-            int pages = await Task.Run(() => PdfBook.Write(buffer, work.AuthorName, work.Title, blocks));
-            await using var stream = await file.OpenWriteAsync();
-            buffer.Position = 0;
-            await buffer.CopyToAsync(stream);
-            _status.Text = $"Αποθηκεύτηκε: {file.Name} ({pages} σελίδες Α5)";
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { _status.Text = ex.Message; }
-    }
-
-    private async Task Print()
-    {
-        if (_work == null || _book == null) return;
-        var work = _work; var blocks = Pages(_book);
-        try
-        {
-            var printers = await Printing.Printers();
-            if (printers.Length == 0) { _status.Text = "Δεν βρέθηκε εκτυπωτής στο σύστημα. Η «Εξαγωγή PDF» λειτουργεί χωρίς εκτυπωτή."; return; }
-            var printer = new ComboBox { ItemsSource = printers, SelectedIndex = 0, HorizontalAlignment = HorizontalAlignment.Stretch };
-            var media = new ComboBox { ItemsSource = new[] { "A5", "A4" }, SelectedIndex = 0 };
-            var ok = new Button { Content = "Εκτύπωση", IsDefault = true };
-            var no = new Button { Content = "Άκυρο", IsCancel = true };
-            var dialog = new Window
-            {
-                Title = "Εκτύπωση: " + work.Title, Width = 420, SizeToContent = SizeToContent.Height, CanResize = false,
-                WindowStartupLocation = WindowStartupLocation.CenterOwner,
-                Content = new StackPanel
-                {
-                    Margin = new Thickness(16), Spacing = 10,
-                    Children =
-                    {
-                        new TextBlock { Text = "Εκτυπωτής" }, printer, new TextBlock { Text = "Χαρτί" }, media,
-                        new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8, HorizontalAlignment = HorizontalAlignment.Right, Children = { ok, no } }
-                    }
-                }
-            };
-            ok.Click += (_, _) => dialog.Close(true);
-            no.Click += (_, _) => dialog.Close(false);
-            if (!await dialog.ShowDialog<bool>(this)) return;
-            var path = Path.Combine(Path.GetTempPath(), "hellenika-print-" + Guid.NewGuid().ToString("N") + ".pdf");
-            try
-            {
-                await Task.Run(() => { using var stream = File.Create(path); PdfBook.Write(stream, work.AuthorName, work.Title, blocks); });
-                // lp copies the file into the spool before it returns.
-                _status.Text = "Στάλθηκε στον εκτυπωτή. " + await Printing.Print((string)printer.SelectedItem!, (string)media.SelectedItem!, path);
-            }
-            finally { File.Delete(path); }
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { _status.Text = ex.Message; }
     }
 
     private void Report() => _status.Text = _state.SaveError;

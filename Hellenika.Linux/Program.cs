@@ -5,7 +5,7 @@ using Hellenika.Desktop.Wpf.Services;
 
 namespace Hellenika.Linux;
 
-internal static class Program
+internal static partial class Program
 {
     internal static string? Screenshot;
 
@@ -33,12 +33,7 @@ internal static class Program
             var found = CorpusScanner15.Scan(repository, ProfilePaths.SearchIndex, "μῆνιν", false,
                 w => w.AuthorName == work.AuthorName, _ => true, CancellationToken.None);
             if (found.Failed > 0) throw new InvalidDataException("Search failed on " + found.Failed + " editions");
-            using var pdf = new MemoryStream();
-            int pages = PdfBook.Write(pdf, work.AuthorName, work.Title,
-                book.Sections.Take(20).SelectMany(s => new[] { (s.Label, s.Ancient), (s.Label, s.Modern) }));
-            if (pages < 1 || pdf.Length < 1000 || pdf.GetBuffer()[0] != (byte)'%') throw new InvalidDataException("PDF export failed");
-            if (keepPdf != null) File.WriteAllBytes(keepPdf, pdf.ToArray());
-            Console.WriteLine($"pdf_pages={pages} pdf_bytes={pdf.Length}");
+            SmokeExports(repository, keepPdf);
             Console.WriteLine($"PASS works={repository.Works.Count} translation_pass={repository.TranslationPass} integrated={repository.IntegratedTranslationCount} searched={found.Done}");
             return 0;
         }

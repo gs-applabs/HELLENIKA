@@ -1,15 +1,20 @@
 using System.Globalization;
+#if !HELLENIKA_LINUX
 using System.Windows;
 using System.Windows.Markup;
 using System.Windows.Media;
+#endif
 namespace Hellenika.Desktop.Wpf.Services;
 public sealed record ReaderTypography(string Font,double Dip,int AlignmentIndex,bool Hyphenation)
 {
     public static ReaderTypography Default {get;}=new("Georgia",10.6*96/72,0,false);
+#if !HELLENIKA_LINUX
     public TextAlignment Alignment=>AlignmentIndex==2?TextAlignment.Justify:AlignmentIndex==1?TextAlignment.Right:TextAlignment.Left;
+#endif
     public string WordAlignment=>AlignmentIndex==2?"both":AlignmentIndex==1?"right":"left";
     public int HalfPoints=>(int)Math.Round(Dip*72/96*2);
     public string Css=>"font-family:'"+string.Concat(Font.Select(c=>c<' '||"'\\<>&\"".Contains(c)?"\\"+((int)c).ToString("x",CultureInfo.InvariantCulture)+" ":c.ToString()))+"',serif;font-size:"+(Dip*72/96).ToString("0.##",CultureInfo.InvariantCulture)+"pt;text-align:"+(AlignmentIndex==2?"justify":WordAlignment)+";hyphens:"+(Hyphenation?"auto":"none");
+#if !HELLENIKA_LINUX
     public static XmlLanguage Language(string code)=>XmlLanguage.GetLanguage(code=="el"?"el-GR":code=="en"?"en-US":"grc");
     // Check an actual regular glyph face, not WPF fallback fonts. Check all
     // assigned letters/marks in Greek Extended plus frequent combining marks.
@@ -28,4 +33,5 @@ public sealed record ReaderTypography(string Font,double Dip,int AlignmentIndex,
         }
         return result.Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(n=>n,StringComparer.CurrentCultureIgnoreCase).ToArray();
     }
+#endif
 }

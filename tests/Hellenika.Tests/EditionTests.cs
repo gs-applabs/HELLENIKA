@@ -294,6 +294,20 @@ public sealed class EditionTests
     }
 
     /// <summary>WPF elements need a single-threaded apartment with a dispatcher.</summary>
+    [Fact]
+    public void PrintPageRangeKeepsOnlyTheChosenPages() => OnUiThread(() =>
+    {
+        var document = new System.Windows.Documents.FlowDocument { PageWidth = 200, PageHeight = 200, ColumnWidth = 200 };
+        for (var i = 0; i < 60; i++)
+            document.Blocks.Add(new System.Windows.Documents.Paragraph(new System.Windows.Documents.Run("γραμμή " + i)));
+        var all = ((System.Windows.Documents.IDocumentPaginatorSource)document).DocumentPaginator;
+        all.ComputePageCount();
+        Assert.True(all.PageCount > 3);
+        Assert.Equal(2, new Hellenika.Desktop.Wpf.MainWindow.PageRangePaginator15(all, 2, 3).PageCount);
+        Assert.Equal(all.PageCount - 1, new Hellenika.Desktop.Wpf.MainWindow.PageRangePaginator15(all, 2, all.PageCount + 9).PageCount);
+        Assert.Throws<ArgumentOutOfRangeException>(() => new Hellenika.Desktop.Wpf.MainWindow.PageRangePaginator15(all, all.PageCount + 1, all.PageCount + 2));
+    });
+
     private static void OnUiThread(Action test)
     {
         Exception? failure = null;

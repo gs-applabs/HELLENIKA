@@ -3,14 +3,16 @@ using System.IO.Compression;
 using System.Net;
 using System.Text;
 using System.Xml.Linq;
+#if !HELLENIKA_LINUX
 using System.Windows.Controls;
 using System.Windows.Media.Imaging;
+#endif
 using Hellenika.Desktop.Wpf.Models;
 
 namespace Hellenika.Desktop.Wpf.Services;
 
 /// <summary>Offline, local-only export. Includes no proprietary translation not present in the source corpus.</summary>
-public static class ReadingExportService
+public static partial class ReadingExportService
 {
     // The existing edition contract is monolingual or facing-page bilingual.
     // Never silently fall back to the original for an unknown or screen-only mode.
@@ -63,7 +65,11 @@ public static class ReadingExportService
                 case ".html": SaveHtml(work,detail,mode,temporary,type);break;
                 case ".epub": SaveEpub(work,detail,mode,temporary,type);break;
                 case ".docx": SaveDocx(work,detail,mode,temporary,type);break;
+#if HELLENIKA_LINUX
+                case ".pdf": SavePdf(work,detail,mode,temporary);break;
+#else
                 case ".pdf": DirectPdfExport.Save(A5BookPrintService.Build(work,detail,mode,typography:type),work.Title,temporary);break;
+#endif
                 default:throw new ArgumentException("Μη υποστηριζόμενη μορφή εξαγωγής.");
             }
             File.Move(temporary,full,true);
@@ -119,7 +125,10 @@ public static class ReadingExportService
     }
     private static string Body(WorkRecord work,BookDetail detail,string mode,string front,string back)
     {
-        var sb=new StringBuilder().Append("<figure class='cover-face'><img src='").Append(H(front)).Append("' alt='").Append(H(GreekTypography.UpperTitle(work.Title))).Append("'/></figure>").Append("<header class='running'><div class='author'>")
+        var sb=new StringBuilder();
+        // The Linux reader has no cover composer yet and passes no artwork.
+        if(front.Length>0)sb.Append("<figure class='cover-face'><img src='").Append(H(front)).Append("' alt='").Append(H(GreekTypography.UpperTitle(work.Title))).Append("'/></figure>");
+        sb.Append("<header class='running'><div class='author'>")
             .Append(H(GreekTypography.UpperTitle(work.AuthorName))).Append("</div><h1>")
             .Append(H(GreekTypography.UpperTitle(work.Title))).Append("</h1></header>");
         sb.Append("<p class='coverage'>Διαθέσιμες ενότητες: ").Append(Entries(detail,mode).Count).Append("/").Append(detail.Sections.Count).Append("</p>");
@@ -168,6 +177,11 @@ public static class ReadingExportService
         }
         // The summary already belongs to the composed backcover. Keep it
         // accessible as the image description, without displaying it twice.
+        if(back.Length==0)
+        {
+            sb.Append("<aside class='backcover'><h2>ΟΠΙΣΘΟΦΥΛΛΟ</h2><p>").Append(H(BackcoverDescription(detail))).Append("</p></aside>");
+            return sb.ToString();
+        }
         sb.Append("<aside class='backcover'><figure class='cover-face'><img src='").Append(H(back))
           .Append("' alt='").Append(H("Οπισθόφυλλο · "+BackcoverDescription(detail)).Replace("'","&#39;"))
           .Append("'/></figure></aside>");
@@ -185,8 +199,12 @@ public static class ReadingExportService
     }
     private static void SaveHtml(WorkRecord work,BookDetail detail,string mode,string path,ReaderTypography type)
     {
+#if HELLENIKA_LINUX
+        string front="",back="";
+#else
         string front="data:image/png;base64,"+Convert.ToBase64String(CoverArtworkExport.Front(work));
         string back="data:image/png;base64,"+Convert.ToBase64String(CoverArtworkExport.Back(work,detail));
+#endif
         var html="<!doctype html><html lang='el'><head><meta charset='utf-8'/><title>"+H(work.Title)+
             "</title><style>"+
             "*{box-sizing:border-box}body{"+type.Css+";line-height:1.42;max-width:148mm;margin:0 auto;padding:15mm;background:#fdfaf1;color:#253044}"+
@@ -219,12 +237,18 @@ public static class ReadingExportService
         using var zip=ZipFile.Open(path,ZipArchiveMode.Create);
         Entry(zip,"mimetype","application/epub+zip",CompressionLevel.NoCompression);
         Entry(zip,"META-INF/container.xml","<?xml version='1.0' encoding='UTF-8'?><container version='1.0' xmlns='urn:oasis:names:tc:opendocument:xmlns:container'><rootfiles><rootfile full-path='OEBPS/content.opf' media-type='application/oebps-package+xml'/></rootfiles></container>");
+#if HELLENIKA_LINUX
+        const string coverFile="",backFile="",coverItems="";
+#else
+        const string coverFile="cover.png",backFile="backcover.png",
+            coverItems="<item id='cover' href='cover.png' media-type='image/png' properties='cover-image'/><item id='backcover' href='backcover.png' media-type='image/png'/>";
         BinaryEntry(zip,"OEBPS/cover.png",CoverArtworkExport.Front(work));
         BinaryEntry(zip,"OEBPS/backcover.png",CoverArtworkExport.Back(work,detail));
+#endif
         var xhtml="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' lang='el' xml:lang='el'><head><title>"+H(work.Title)+"</title><meta charset='utf-8'/><style type='text/css'>"+
             "body{"+type.Css+";line-height:1.5}.spread{display:block}"+
             ".verso{break-before:left}.recto{break-before:right}.notes{font-size:.85em}"+
-            "h2{break-after:avoid}.cover-face{margin:0;break-after:page}.cover-face img{max-width:100%;height:auto}.backcover{break-before:page}</style></head><body>"+Body(work,detail,mode,"cover.png","backcover.png")+"</body></html>";
+            "h2{break-after:avoid}.cover-face{margin:0;break-after:page}.cover-face img{max-width:100%;height:auto}.backcover{break-before:page}</style></head><body>"+Body(work,detail,mode,coverFile,backFile)+"</body></html>";
         Entry(zip,"OEBPS/book.xhtml",xhtml);
         var links=new StringBuilder();
         foreach(var (index,section,_) in Entries(detail,mode))
@@ -233,9 +257,10 @@ public static class ReadingExportService
         var nav="<?xml version='1.0' encoding='UTF-8'?><html xmlns='http://www.w3.org/1999/xhtml' xmlns:epub='http://www.idpf.org/2007/ops' lang='el' xml:lang='el'><head><title>Περιεχόμενα</title></head><body><nav epub:type='toc' id='toc'><h1>Περιεχόμενα</h1><ol>"+links+"</ol></nav></body></html>";
         Entry(zip,"OEBPS/nav.xhtml",nav);
         var id=Guid.NewGuid().ToString("N");
-        var opf="<?xml version='1.0' encoding='UTF-8'?><package xmlns='http://www.idpf.org/2007/opf' version='3.0' unique-identifier='bookid'><metadata xmlns:dc='http://purl.org/dc/elements/1.1/'><dc:identifier id='bookid'>urn:uuid:"+id+"</dc:identifier><dc:title>"+H(work.Title)+"</dc:title><dc:creator>"+H(work.AuthorName)+"</dc:creator>"+string.Concat(Languages(mode).Select(l=>"<dc:language>"+l+"</dc:language>"))+"<meta property='dcterms:modified'>"+DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ")+"</meta></metadata><manifest><item id='cover' href='cover.png' media-type='image/png' properties='cover-image'/><item id='backcover' href='backcover.png' media-type='image/png'/><item id='text' href='book.xhtml' media-type='application/xhtml+xml'/><item id='nav' href='nav.xhtml' media-type='application/xhtml+xml' properties='nav'/></manifest><spine><itemref idref='text'/></spine></package>";
+        var opf="<?xml version='1.0' encoding='UTF-8'?><package xmlns='http://www.idpf.org/2007/opf' version='3.0' unique-identifier='bookid'><metadata xmlns:dc='http://purl.org/dc/elements/1.1/'><dc:identifier id='bookid'>urn:uuid:"+id+"</dc:identifier><dc:title>"+H(work.Title)+"</dc:title><dc:creator>"+H(work.AuthorName)+"</dc:creator>"+string.Concat(Languages(mode).Select(l=>"<dc:language>"+l+"</dc:language>"))+"<meta property='dcterms:modified'>"+DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ")+"</meta></metadata><manifest>"+coverItems+"<item id='text' href='book.xhtml' media-type='application/xhtml+xml'/><item id='nav' href='nav.xhtml' media-type='application/xhtml+xml' properties='nav'/></manifest><spine><itemref idref='text'/></spine></package>";
         Entry(zip,"OEBPS/content.opf",opf);
     }
+#if !HELLENIKA_LINUX
     private static XElement HeadingStyle(XNamespace ns,string id,string name,int halfPoints,int? outline)=>
         new(ns+"style",new XAttribute(ns+"type","paragraph"),new XAttribute(ns+"styleId",id),
             new XElement(ns+"name",new XAttribute(ns+"val",name)),
@@ -373,4 +398,5 @@ public static class ReadingExportService
         var document=new XDocument(new XDeclaration("1.0","UTF-8","yes"),new XElement(ns+"document",new XAttribute(XNamespace.Xmlns+"w",W),body));
         Entry(zip,"word/document.xml",document.ToString(SaveOptions.DisableFormatting));
     }
+#endif
 }

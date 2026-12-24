@@ -29,6 +29,9 @@ public partial class MainWindow
             ticket.PageMediaSize=new PageMediaSize(PageMediaSizeName.ISOA5);
             ticket.PageOrientation=PageOrientation.Portrait;
             dialog.PrintTicket=ticket;
+            dialog.UserPageRangeEnabled=true;
+            dialog.MinPage=1;
+            dialog.MaxPage=(uint)document.Pages.Count;
             // Windows presents the installed system printers, including
             // Microsoft Print to PDF when available. No hardcoded device.
             if(dialog.ShowDialog()!=true)return;
@@ -45,11 +48,34 @@ public partial class MainWindow
                 return;
             }
             dialog.PrintTicket=validated;
-            dialog.PrintDocument(document.DocumentPaginator,"Ἑλληνικὴ Γραμματεία · A5 · "+title);
+            DocumentPaginator pages=dialog.PageRangeSelection==PageRangeSelection.UserPages
+                ?new PageRangePaginator15(document.DocumentPaginator,dialog.PageRange.PageFrom,dialog.PageRange.PageTo)
+                :document.DocumentPaginator;
+            dialog.PrintDocument(pages,"Ἑλληνικὴ Γραμματεία · A5 · "+title);
         }
         catch(Exception ex)
         {
             MessageBox.Show(owner,"Αποτυχία εκτύπωσης: "+ex.Message,"Ἑλληνικὴ Γραμματεία",MessageBoxButton.OK,MessageBoxImage.Error);
         }
+    }
+
+    /// <summary>Prints only the chosen pages of the already measured A5 document.</summary>
+    internal sealed class PageRangePaginator15 : DocumentPaginator
+    {
+        private readonly DocumentPaginator _inner;
+        private readonly int _first,_count;
+        internal PageRangePaginator15(DocumentPaginator inner,int from,int to)
+        {
+            _inner=inner;
+            if(!inner.IsPageCountValid)inner.ComputePageCount();
+            int first=Math.Max(1,Math.Min(from,to)),last=Math.Min(inner.PageCount,Math.Max(from,to));
+            if(first>last)throw new ArgumentOutOfRangeException(nameof(from),"Η περιοχή σελίδων είναι εκτός του βιβλίου.");
+            _first=first-1;_count=last-first+1;
+        }
+        public override DocumentPage GetPage(int pageNumber)=>_inner.GetPage(_first+pageNumber);
+        public override bool IsPageCountValid=>true;
+        public override int PageCount=>_count;
+        public override Size PageSize{get=>_inner.PageSize;set=>_inner.PageSize=value;}
+        public override IDocumentPaginatorSource Source=>_inner.Source;
     }
 }
