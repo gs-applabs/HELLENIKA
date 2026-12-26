@@ -1,6 +1,6 @@
 {
   "main": "3034ab76f1d973715b6316a173966c5e587704cc",
-  "parent": "d0ae3e592d6c5f7b4ad9aca0e164998b323c31a1",
+  "parent": "f71d32f6676c27ebac6cb8d28cface0119d81b8a",
   "scope": "Branch drafts only. Main through P1188 excluded.",
   "status": "DRAFT_WORD_THRESHOLD_MET_REVIEW_PENDING",
   "index": [
@@ -1465,12 +1465,50 @@
         "1",
         "2"
       ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/tme-ac.json",
+      "words": 1726,
+      "refs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/mmg-bh.json",
+      "words": 1049,
+      "refs": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/tyc-ba.json",
+      "words": 15,
+      "refs": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "path": "data/translation-drafts/UGT-10001-21/tyc-bi.json",
+      "words": 315,
+      "refs": [
+        "1",
+        "2"
+      ]
     }
   ],
-  "words": 191488,
-  "sections": 680,
+  "words": 194593,
+  "sections": 694,
   "remaining": 0,
-  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7. P1132 snapshot batch excludes parentheses, repeated eight-token runs, tqu-as ref 2 offsets 256–451, ref 4 from offset 1724, ref 5, tss-aa refs 3–4, lvi-ab refs 5,7 and start of 8, quoted examples and iaw-aa diagram labels. Following 5544652 exclude parentheses, repeated eight-token runs, jho-af 1 and 5, cto-al 3 and 6–9, nxe-aa 6–7, oba-aa opening 170 characters and bracketed restorations conservatively. Following b5f42d0 exclude parentheses, repeated eight-token runs, qek-aa, mmg-aq 1,7,8 and restorations, pcs-ad and vta-aa 2, quoted grammar examples and isolated letters in logic, mmg and grammar. P1135 batch excludes parentheses, repeated eight-token runs, pcs-ad and vta-aa ref 2, quoted grammar examples, isolated letters in grammar and capital diagram labels in phs-ak and qnq-be ref 1 due to partial repetition. After c207f55 exclude parentheses, repeated eight-token runs, quoted examples and single letters in grammar and vjk-ab, tyc-bj 3,5,6, iso-af 4 and vjk-ab 5. Exclude Macrobius and dubious fragment in pyg-aa 7. Also exclude tyc-av 6. Exclude vjk-ab 7,8,10, tmo-aa 4, qnq-ab 6 and marked cruces in grammar. After d813f86 exclude parentheses, marked cruces and repeated eight-token runs. Exclude Latin title in pyg-aa 6. After dc9565c exclude parentheses, marked cruces, repeated eight-token runs, tyc-af 5 and vdg-aa diagram labels. Exclude damaged vdg-aa 6 from offset 3525 and unreadable ref 7. After 1be5683 exclude parentheses, marked cruces, repeated eight-token runs, tyc-be/tyc-ca/jho-al 2, quoted grammar examples and isolated letters, odi-am diagram labels. Exclude tyc-ca 1, rrg-aq 4 and veu-ab 1–2. iso-aa excluded pending segmentation. After 0ab3303 exclude parentheses, marked cruces, repeated eight-token runs, rrg-bd 4, rrg-at 3, tyc-al, tyc-bm 1, quoted examples and isolated letters in cto-ad and umi-aj. Exclude tyc-cp 1, tyc-cd and tyc-aj 3 from offset 1351. Exclude ayq-ae 2 and tyc-aa 1. After d0ae3e5 exclude parentheses, marked cruces, repeated eight-token runs, rrg-cm 2, tyc-ba 2, tyc-bg 1, lsg-aa 4, quoted examples and isolated letters in tme-ac and tqu-at.",
+  "method": "NFC Greek script runs outside square brackets and double deletion marks. Includes headings. Unique source section hashes within branch. For qnq-ai/aj exclude quoted examples and polytonic runs. For qnq-aj also exclude single letters and all tokens present after accent and case folding in the Greek source. Latest batch excludes parentheses, repeated eight-token runs, dialogue labels tyc-at repeated conclusion and vgs-aa refs 4–5 for overlapping epitome. okg-dp/dr exclude parentheses, repeated eight-token runs, bold tags, okg-dr 1,5,9 and okg-dp 4. Music and Saturnalia exclude parentheses, repeated eight-token runs, bold tags, pyq-ac 6, repeated Homer in 8 and sno-am 2 and 7. P1132 snapshot batch excludes parentheses, repeated eight-token runs, tqu-as ref 2 offsets 256–451, ref 4 from offset 1724, ref 5, tss-aa refs 3–4, lvi-ab refs 5,7 and start of 8, quoted examples and iaw-aa diagram labels. Following 5544652 exclude parentheses, repeated eight-token runs, jho-af 1 and 5, cto-al 3 and 6–9, nxe-aa 6–7, oba-aa opening 170 characters and bracketed restorations conservatively. Following b5f42d0 exclude parentheses, repeated eight-token runs, qek-aa, mmg-aq 1,7,8 and restorations, pcs-ad and vta-aa 2, quoted grammar examples and isolated letters in logic, mmg and grammar. P1135 batch excludes parentheses, repeated eight-token runs, pcs-ad and vta-aa ref 2, quoted grammar examples, isolated letters in grammar and capital diagram labels in phs-ak and qnq-be ref 1 due to partial repetition. After c207f55 exclude parentheses, repeated eight-token runs, quoted examples and single letters in grammar and vjk-ab, tyc-bj 3,5,6, iso-af 4 and vjk-ab 5. Exclude Macrobius and dubious fragment in pyg-aa 7. Also exclude tyc-av 6. Exclude vjk-ab 7,8,10, tmo-aa 4, qnq-ab 6 and marked cruces in grammar. After d813f86 exclude parentheses, marked cruces and repeated eight-token runs. Exclude Latin title in pyg-aa 6. After dc9565c exclude parentheses, marked cruces, repeated eight-token runs, tyc-af 5 and vdg-aa diagram labels. Exclude damaged vdg-aa 6 from offset 3525 and unreadable ref 7. After 1be5683 exclude parentheses, marked cruces, repeated eight-token runs, tyc-be/tyc-ca/jho-al 2, quoted grammar examples and isolated letters, odi-am diagram labels. Exclude tyc-ca 1, rrg-aq 4 and veu-ab 1–2. iso-aa excluded pending segmentation. After 0ab3303 exclude parentheses, marked cruces, repeated eight-token runs, rrg-bd 4, rrg-at 3, tyc-al, tyc-bm 1, quoted examples and isolated letters in cto-ad and umi-aj. Exclude tyc-cp 1, tyc-cd and tyc-aj 3 from offset 1351. Exclude ayq-ae 2 and tyc-aa 1. After d0ae3e5 exclude parentheses, marked cruces, repeated eight-token runs, rrg-cm 2, tyc-ba 2, tyc-bg 1, lsg-aa 4, quoted examples and isolated letters in tme-ac and tqu-at. Exclude tme-ac 1,8 and maxims in mmg-bh 1.",
   "pending": "Authorship, printed text and biblical variants, independent review and reconciliation with main. tds-ae excluded pending CPG 6286 overlap reconciliation per main index.",
   "resume": "Review ranked works avoiding kkk-ab (TELES-01A), tqu-aq, tyc-ad/ac/aw/bu/ae/ax/by/bp/bz parallels."
 }
