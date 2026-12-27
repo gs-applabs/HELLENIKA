@@ -43,7 +43,7 @@ svg = ET.parse(base / 'Resources/App15-preview.svg').getroot()
 assert svg.get('viewBox') == '0 0 128 128'
 # HELLENIKA now has an explicitly admitted exact 0.7.0 pin; keep PGK's
 # existing independent contract untouched when this shared check is reused.
-expected = '308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590' if h else '7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab'
+expected = '2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51' if h else '7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab'
 assert hashlib.sha256((base/'libs/Opsis.UI.Wpf.dll').read_bytes()).hexdigest() == expected
 if h:
     pin=ET.parse(base/'OpsisWpfPin.props').getroot().find('PropertyGroup')

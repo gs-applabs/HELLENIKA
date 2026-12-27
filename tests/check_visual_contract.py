@@ -62,14 +62,14 @@ dll=base/'libs/Opsis.UI.Wpf.dll'
 pin=ET.parse(base/'OpsisWpfPin.props').getroot().find('PropertyGroup')
 assert manifest['version']=='0.7.0' and manifest['fileVersion']=='0.7.0.0' and manifest['assemblyVersion']=='0.6.1.0' and manifest['targetFramework']=='net11.0-windows', 'Wrong Opsis WPF manifest'
 digest=hashlib.sha256(dll.read_bytes()).hexdigest()
-assert digest==manifest['sha256'].lower()==pin.findtext('OpsisWpfPinnedSha256').lower()=='308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590', 'Opsis WPF DLL hash mismatch'
+assert digest==manifest['sha256'].lower()==pin.findtext('OpsisWpfPinnedSha256').lower()=='2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51', 'Opsis WPF DLL hash mismatch'
 assert pin.findtext('OpsisWpfPinnedFileVersion')==manifest['fileVersion']
 assert pin.findtext('OpsisWpfPinnedSource')==manifest['source']
 admission=json.loads((base/'libs/Opsis.UI.Wpf.admission.json').read_text(encoding='utf-8'))
 assert admission['fileVersion']==manifest['fileVersion'] and admission['sha256']==digest
 assert admission['producerCommit']==manifest['source'] and str(admission['producerRun'])==str(manifest['run'])
 assert admission['transferCommit']==pin.findtext('OpsisWpfPinnedDeliveryCommit')
-assert admission['scope']=='HELLENIKA normal build only; no upstream release'
+assert admission['scope']=='HELLENIKA normal build: official stable upstream WPF dependency'
 assert hashlib.sha1(f'blob {dll.stat().st_size}\0'.encode()+dll.read_bytes()).hexdigest()==admission['gitBlob']
 project=(base/'Hellenika.Desktop.Wpf.csproj').read_text(encoding='utf-8')
 project_xml=ET.fromstring(project)
