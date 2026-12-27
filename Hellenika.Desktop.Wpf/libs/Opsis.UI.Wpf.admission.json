@@ -1,35 +1,68 @@
 {
   "schema": 1,
-  "scope": "HELLENIKA normal build only; no upstream release",
+  "scope": "HELLENIKA normal build: official stable upstream WPF dependency",
   "version": "0.7.0",
   "fileVersion": "0.7.0.0",
   "assemblyVersion": "0.6.1.0",
   "targetFramework": "net11.0-windows",
-  "sha256": "308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590",
-  "gitBlob": "2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3",
+  "sha256": "2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51",
+  "gitBlob": "e29f0d18f3a5946c62b6f4d7f6bcebfb3fb0d09f",
   "producerRepository": "gs-applabs/Opsis.UI-public",
-  "producerCommit": "71b99b5e4cdab0fd5bd8091f9e75e1795e966418",
-  "producerRun": 50595698856,
-  "producerArtifact": 17353442069,
-  "artifactSha256": "7ae206f18f85ebd16451a0cb67d70d0b43c275d1d593698ca53ccc7539415c38",
-  "consumerCommit": "4fc1c54a2ebb7a7b586a2a8f273b46a3f5938a5f",
-  "consumerRun": 50968669270,
+  "producerCommit": "d96d01df75d681255cb981ecb022971816c794ea",
+  "producerRun": 52057591603,
+  "producerArtifact": 17954818340,
+  "artifactSha256": "e2138532af739e3f6586940051cd0d4db5dc224f4a4772bb60922a393d8a103c",
+  "consumerCommit": "41ad752abbc098401b0d852a58485d80f11d93f7",
+  "consumerRun": 52057591603,
   "unitTests": {
-    "passed": 128,
-    "total": 128
+    "passed": 131,
+    "total": 131
   },
-  "nativeSmoke": [
-    "ui",
-    "reader"
-  ],
-  "visualEvidenceCount": 25,
-  "transferCommit": "2ff3d0039ec8f1410bd33821f976e683661e989d",
-  "transferRun": 50973717528,
-  "approval": "Explicit owner instruction to adopt 0.7.0 in HELLENIKA",
-  "upstreamManifestStatus": "verified-candidate",
+  "nativeSmoke": [],
+  "visualEvidenceCount": 0,
+  "transferCommit": "72ac15fadd9a8d97c528f6468166944a73bf9e69",
+  "transferRun": 52059825637,
+  "approval": "Owner requests adoption of official stable 0.7.0 across applications",
+  "upstreamManifestStatus": "stable-core-library",
   "rollback": {
-    "sourceCommit": "4fc1c54a2ebb7a7b586a2a8f273b46a3f5938a5f",
-    "fileVersion": "0.6.1.0",
-    "sha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab"
+    "sourceCommit": "41ad752abbc098401b0d852a58485d80f11d93f7",
+    "fileVersion": "0.7.0.0",
+    "sha256": "308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590"
+  },
+  "release": "https://github.com/gs-applabs/Opsis.UI-public/releases/tag/v0.7.0",
+  "previousAdmission": {
+    "schema": 1,
+    "scope": "HELLENIKA normal build only; no upstream release",
+    "version": "0.7.0",
+    "fileVersion": "0.7.0.0",
+    "assemblyVersion": "0.6.1.0",
+    "targetFramework": "net11.0-windows",
+    "sha256": "308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590",
+    "gitBlob": "2c2f4ce382cd4b19fbec9fb0a354ce7f1b192aa3",
+    "producerRepository": "gs-applabs/Opsis.UI-public",
+    "producerCommit": "71b99b5e4cdab0fd5bd8091f9e75e1795e966418",
+    "producerRun": 50595698856,
+    "producerArtifact": 17353442069,
+    "artifactSha256": "7ae206f18f85ebd16451a0cb67d70d0b43c275d1d593698ca53ccc7539415c38",
+    "consumerCommit": "4fc1c54a2ebb7a7b586a2a8f273b46a3f5938a5f",
+    "consumerRun": 50968669270,
+    "unitTests": {
+      "passed": 128,
+      "total": 128
+    },
+    "nativeSmoke": [
+      "ui",
+      "reader"
+    ],
+    "visualEvidenceCount": 25,
+    "transferCommit": "2ff3d0039ec8f1410bd33821f976e683661e989d",
+    "transferRun": 50973717528,
+    "approval": "Explicit owner instruction to adopt 0.7.0 in HELLENIKA",
+    "upstreamManifestStatus": "verified-candidate",
+    "rollback": {
+      "sourceCommit": "4fc1c54a2ebb7a7b586a2a8f273b46a3f5938a5f",
+      "fileVersion": "0.6.1.0",
+      "sha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab"
+    }
   }
 }

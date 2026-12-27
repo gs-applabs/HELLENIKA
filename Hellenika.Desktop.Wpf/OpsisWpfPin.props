@@ -1,13 +1,9 @@
 <Project>
-  <!-- HELLENIKA's normal build pin. Exact producer candidate bytes accepted
-       for this consumer after explicit owner approval and 128/128 + native QA.
-       DeliveryCommit identifies the local verified artifact transfer, not an
-       upstream public release. The ABI remains 0.6.1.0; file version is 0.7.0.0.
-       See libs/Opsis.UI.Wpf.admission.json for upstream and rollback provenance. -->
+  <!-- Stable public v0.7.0: exact accepted bytes, unchanged WPF ABI. See libs/Opsis.UI.Wpf.admission.json. -->
   <PropertyGroup>
     <OpsisWpfPinnedFileVersion>0.7.0.0</OpsisWpfPinnedFileVersion>
-    <OpsisWpfPinnedSha256>308DC500B729CBDAC19B126D841D52DDEDC7925AF32B3DA2E138EECBD3E91590</OpsisWpfPinnedSha256>
-    <OpsisWpfPinnedSource>71b99b5e4cdab0fd5bd8091f9e75e1795e966418</OpsisWpfPinnedSource>
-    <OpsisWpfPinnedDeliveryCommit>2ff3d0039ec8f1410bd33821f976e683661e989d</OpsisWpfPinnedDeliveryCommit>
+    <OpsisWpfPinnedSha256>2361D9AA10C08FAA7D6854E59B11920E846F85728E69803839940984B201FA51</OpsisWpfPinnedSha256>
+    <OpsisWpfPinnedSource>d96d01df75d681255cb981ecb022971816c794ea</OpsisWpfPinnedSource>
+    <OpsisWpfPinnedDeliveryCommit>72ac15fadd9a8d97c528f6468166944a73bf9e69</OpsisWpfPinnedDeliveryCommit>
   </PropertyGroup>
 </Project>
