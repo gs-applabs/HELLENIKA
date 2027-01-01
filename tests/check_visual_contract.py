@@ -20,6 +20,18 @@ print('PASS: WPF cover/export visual contract')
 # v0.6: Alphabetical author/work catalogs, editorial backcovers, notes and running print heads.
 book=(base/'Views/BookBackcoverView.xaml').read_text(encoding='utf-8')
 ET.fromstring(book)
+# Owner 2027-01-01: preserve ancient teal; medieval navy must not reuse PGK burgundy.
+series_bg=['#172E33','#24365B']
+for face in (cover,book):
+    root=ET.fromstring(face)
+    xns={'w':'http://schemas.microsoft.com/winfx/2006/xaml/presentation'}
+    surface=root.find('.//w:Grid',xns)
+    style=surface.find('w:Grid.Style/w:Style',xns)
+    assert style.find('w:Setter',xns).get('Value')==series_bg[0]
+    trigger=style.find('w:Style.Triggers/w:DataTrigger',xns)
+    assert trigger.get('Binding')=='{Binding IsMedievalSeries}' and trigger.get('Value')=='True'
+    assert trigger.find('w:Setter',xns).get('Value')==series_bg[1]
+    assert not any(token in face for token in ('#481C2C','#311320','#703047')), 'Retired burgundy palette'
 models=(base/'ViewModels/MainViewModel.cs').read_text(encoding='utf-8')
 printcode=(base/'Services/BookHeaderFooterPaginator.cs').read_text(encoding='utf-8')
 index=(base/'Services/GreekAlphabet.cs').read_text(encoding='utf-8')

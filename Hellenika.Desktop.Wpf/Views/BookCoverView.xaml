@@ -7,7 +7,7 @@
    <Grid.Style>
     <Style TargetType="Grid">
      <Setter Property="Background" Value="#172E33"/>
-     <Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Background" Value="#481C2C"/></DataTrigger></Style.Triggers>
+     <Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Background" Value="#24365B"/></DataTrigger></Style.Triggers>
     </Style>
    </Grid.Style>
    <Border Margin="14.19" BorderThickness="0.91" BorderBrush="#C7A46A"/>
@@ -20,7 +20,7 @@
     <Border Canvas.Left="34.0541" Canvas.Top="107.8378" Width="351.8919" Height="0.7095" Background="#C7A46A"/>
     <!-- Owner-approved R5 Γ: keep the verified portrait; never substitute a portrait or a scene. -->
     <Border x:Name="PortraitSlot" Canvas.Left="156" Canvas.Top="125" Width="108" Height="115.2" BorderThickness="0.68" BorderBrush="#C7A46A">
-     <Border.Style><Style TargetType="Border"><Setter Property="Background" Value="#102329"/><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Background" Value="#311320"/></DataTrigger><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Border.Style>
+     <Border.Style><Style TargetType="Border"><Setter Property="Background" Value="#102329"/><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Background" Value="#15233E"/></DataTrigger><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Border.Style>
      <Image Source="{Binding AuthorPortrait}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Εγκεκριμένη προτομή συγγραφέα"/>
     </Border>
     <Viewbox Canvas.Left="36.8919" Width="346.2162" Stretch="Uniform" StretchDirection="DownOnly">

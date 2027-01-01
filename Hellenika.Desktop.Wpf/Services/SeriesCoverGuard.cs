@@ -27,6 +27,15 @@ internal static class SeriesCoverGuard
         face.Width=size.Width;face.Height=size.Height;
         face.Measure(size);face.Arrange(new Rect(new Point(),size));face.UpdateLayout();
         var safe=new Rect(5*96/25.4,5*96/25.4,size.Width-10*96/25.4,size.Height-10*96/25.4);
+        bool isMedieval=face.DataContext switch
+        {
+            WorkRecord work=>work.IsMedievalSeries,
+            BackcoverPrintData data=>data.IsMedievalSeries,
+            _=>throw new InvalidDataException("Δεν αναγνωρίζεται η εκδοτική σειρά της μακέτας.")
+        };
+        if(face.FindName("CoverSurface") is not Grid coverSurface||coverSurface.Background is not SolidColorBrush seriesBrush||
+           seriesBrush.Color!=ExpectedSeriesColor(isMedieval))
+            throw new InvalidDataException("Λανθασμένη χρωματική ταυτότητα εκδοτικής σειράς.");
         if(face.FindName("SeriesEmblem") is not Image {Source:BitmapSource emblem}||emblem.PixelWidth<248)
             throw new InvalidDataException("Λείπει το εγκεκριμένο εκδοτικό έμβλημα R4.");
         foreach(string name in new[]{"AuthorText","TitleText"})
@@ -86,6 +95,8 @@ internal static class SeriesCoverGuard
         }
     }
 
+    private static Color ExpectedSeriesColor(bool medieval)=>medieval?Color.FromRgb(0x24,0x36,0x5B):Color.FromRgb(0x17,0x2E,0x33);
+
     // Synthetic geometry fixture: the resource is used as a test bitmap only, never as a production portrait.
     internal static void VerifyFixture()
     {
@@ -119,7 +130,7 @@ internal static class SeriesCoverGuard
             foreach(var face in new FrameworkElement[]{front,back})
                 if(face.FindName("CoverSurface") is not Grid surface||
                    surface.Background is not SolidColorBrush brush||
-                   brush.Color!=(medieval?Color.FromRgb(0x48,0x1C,0x2C):Color.FromRgb(0x17,0x2E,0x33)))
+                   brush.Color!=ExpectedSeriesColor(medieval))
                     throw new InvalidDataException("Incorrect editorial series palette.");
         }
     }
