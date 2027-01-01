@@ -18,6 +18,8 @@ internal static class EditorialAudit
 {
     private static readonly string[] Modes=["Αρχαίο","Νέα ελληνικά","English","Παράλληλα · Νέα ελληνικά","Παράλληλα · English"];
     private sealed record FaceResult(int width,int height,int colors,double opaqueFraction,double minimumDynamicFontPt,bool outsidePage);
+    private sealed record CoverBookResult(string workId,string title,int volume,bool frontRendered,bool backRendered,bool hasSynopsis,string? error);
+    private sealed record AuthorCoverResult(string authorId,string author,int works,int volumes,int renderedPairs,int missingSynopsis,int failures,string status,CoverBookResult[] books);
     private sealed record SampleResult(string name,string workId,string mode,int pages,int[] tocTargets,string probe,string pdf,string docx,string epub,string html);
     private static IEnumerable<DependencyObject> Visuals(DependencyObject node)
     {
@@ -26,7 +28,7 @@ internal static class EditorialAudit
         for(int i=0;i<VisualTreeHelper.GetChildrenCount(node);i++)
             foreach(var child in Visuals(VisualTreeHelper.GetChild(node,i)))yield return child;
     }
-    private static FaceResult CheckFace(FrameworkElement view,IReadOnlyCollection<string> dynamicText)
+    private static FaceResult CheckFace(FrameworkElement view,IReadOnlyCollection<string> dynamicText,string? previewPath=null)
     {
         var bitmap=CoverArtworkExport.RenderBitmap(view,96);
         int stride=bitmap.PixelWidth*4;
@@ -52,6 +54,11 @@ internal static class EditorialAudit
         double fraction=(double)opaque/count;
         if(bitmap.PixelWidth!=(int)Math.Ceiling(A5BookPrintService.Width)||bitmap.PixelHeight!=(int)Math.Ceiling(A5BookPrintService.Height)||
            colors.Count<8||fraction<0.97)throw new InvalidDataException("Blank, transparent or wrongly sized cover.");
+        if(previewPath!=null)
+        {
+            var encoder=new PngBitmapEncoder();encoder.Frames.Add(BitmapFrame.Create(bitmap));
+            using var stream=File.Create(previewPath);encoder.Save(stream);
+        }
         return new FaceResult(bitmap.PixelWidth,bitmap.PixelHeight,colors.Count,fraction,double.IsFinite(min)?min:0,outside);
     }
     private static string Csv(string s)=>"\""+s.Replace("\"","\"\"")+"\"";
@@ -119,6 +126,93 @@ internal static class EditorialAudit
         if(probe.Length>50)probe=probe[..50];
         return new SampleResult(name,work.Id,mode,plan.Pages.Count,targets.ToArray(),probe,pdf,docx,epub,html);
     }
+    // Audit generated faces, not legacy artwork files. Group by stable author ID,
+    // including all volume editions before the next author; preserve incomplete status.
+    private static void AuditAuthors(LibraryRepository repository,string output)
+    {
+        var authors=repository.Works.GroupBy(w=>w.AuthorId)
+            .OrderBy(g=>GreekAlphabet.Key(g.First().AuthorName),StringComparer.Ordinal)
+            .ThenBy(g=>g.Key,StringComparer.Ordinal).ToArray();
+        var results=new List<AuthorCoverResult>();
+        string directory=Path.Combine(output,"author-covers");
+        Directory.CreateDirectory(directory);
+        string SafeId(string value)
+        {
+            if(string.IsNullOrWhiteSpace(value)||value.Any(ch=>!char.IsAsciiLetterOrDigit(ch)&&ch!='-'&&ch!='_'))
+                throw new InvalidDataException("Unsafe catalogue identifier.");
+            return value;
+        }
+        foreach(var author in authors)
+        {
+            var books=new List<CoverBookResult>();
+            var ordered=author.OrderBy(w=>GreekAlphabet.Key(w.Title),StringComparer.Ordinal).ThenBy(w=>w.Id,StringComparer.Ordinal).ToArray();
+            string folder=Path.Combine(directory,SafeId(author.Key));
+            Directory.CreateDirectory(folder);
+            void Capture(WorkRecord work,BookDetail detail,int volume)
+            {
+                bool front=false,back=false;
+                bool synopsis=detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
+                string? error=null;
+                try
+                {
+                    if(volume>0&&detail.Sections.Count==0)throw new InvalidDataException("Empty volume.");
+                    string stem=Path.Combine(folder,SafeId(work.Id));
+                    var texts=new[]{work.DisplayTitle,work.DisplayAuthor};
+                    var f=CheckFace(new BookCoverView{DataContext=work},texts,stem+"-front.png");
+                    front=true;
+                    var b=CheckFace(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)},texts.Concat(detail.BackcoverParagraphs).ToArray(),stem+"-back.png");
+                    back=true;
+                    if(f.outsidePage||b.outsidePage||f.minimumDynamicFontPt<=0||b.minimumDynamicFontPt<=0)
+                        throw new InvalidDataException("Invalid cover text bounds.");
+                }
+                catch(Exception ex){error=ex.GetType().Name+": "+ex.Message;}
+                books.Add(new(work.Id,work.DisplayTitle,volume,front,back,synopsis,error));
+            }
+            foreach(var work in ordered)
+            {
+                try
+                {
+                    work.AuthorPortrait=repository.PortraitFor(work);
+                    var detail=repository.ReadBook(work);
+                    Capture(work,detail,0);
+                    for(int volume=1;volume<=ThucydidesEditions.CountFor(work.Id);volume++)
+                    {
+                        try
+                        {
+                            var (edition,volumeDetail)=ThucydidesEditions.Create(work,detail,volume);
+                            Capture(edition,volumeDetail,volume);
+                        }
+                        catch(Exception ex){books.Add(new(work.Id+"-"+volume,work.DisplayTitle,volume,false,false,false,ex.Message));}
+                    }
+                }
+                catch(Exception ex)
+                {
+                    books.Add(new(work.Id,work.DisplayTitle,0,false,false,false,ex.Message));
+                    for(int volume=1;volume<=ThucydidesEditions.CountFor(work.Id);volume++)
+                        books.Add(new(work.Id+"-"+volume,work.DisplayTitle,volume,false,false,false,"Parent edition unavailable."));
+                }
+                finally{work.AuthorPortrait=null;work.SeriesSeal=null;work.CoverImage=null;}
+            }
+            int failures=books.Count(b=>b.error!=null||!b.frontRendered||!b.backRendered);
+            int missing=books.Count(b=>!b.hasSynopsis);
+            int expected=ordered.Length+ordered.Sum(w=>ThucydidesEditions.CountFor(w.Id));
+            if(books.Count!=expected||books.Select(b=>b.workId).Distinct(StringComparer.Ordinal).Count()!=expected)
+                throw new InvalidDataException("Author inventory mismatch: "+author.Key);
+            var result=new AuthorCoverResult(author.Key,author.First().AuthorName,ordered.Length,expected-ordered.Length,
+                books.Count(b=>b.frontRendered&&b.backRendered&&b.error==null),missing,failures,
+                failures>0?"RENDER_FAILED":missing>0?"SYNOPSIS_PENDING":"RENDERED_REVIEW_PENDING",books.ToArray());
+            results.Add(result);
+            File.WriteAllText(Path.Combine(folder,"receipt.json"),JsonSerializer.Serialize(result,new JsonSerializerOptions{WriteIndented=true}));
+            Console.WriteLine($"Cover author {result.authorId}: {result.renderedPairs}/{expected}; missing synopsis {missing}; {result.status}");
+        }
+        File.WriteAllText(Path.Combine(output,"author-cover-index.json"),JsonSerializer.Serialize(new{
+            authors=results.Count,works=results.Sum(a=>a.works),volumes=results.Sum(a=>a.volumes),
+            renderedPairs=results.Sum(a=>a.renderedPairs),missingSynopses=results.Sum(a=>a.missingSynopsis),
+            failures=results.Sum(a=>a.failures),scope="96 DPI native WPF front/back captures; visual and editorial approval remain separate.",results
+        },new JsonSerializerOptions{WriteIndented=true}));
+        if(results.Any(a=>a.failures>0))throw new InvalidDataException("Author cover render failures; inspect author-cover-index.json.");
+    }
+
     internal static void Run(string output)
     {
         if(!OverlayResources.IsAvailable)throw new InvalidDataException("Production corpus required.");
@@ -126,6 +220,7 @@ internal static class EditorialAudit
         using var repository=new LibraryRepository(OverlayResources.OpenLibrary());
         if(repository.Works.Count!=4067||repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)))
             throw new InvalidDataException("Production catalogue required.");
+        AuditAuthors(repository,output);
         int good=0,bad=0,small=0,missing=0;
         using(var csv=new StreamWriter(Path.Combine(output,"faces.csv"),false,new UTF8Encoding(true)))
         {
