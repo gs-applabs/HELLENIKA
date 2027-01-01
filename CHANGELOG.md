@@ -1,5 +1,10 @@
 # Ιστορικό
 
+### 2027-01-01 — Historical portrait source research
+- Recorded three additional source candidates in the existing author inventory: Lysias (marble), Constantine Manasses (Vienna manuscript), Photius (Madrid Skylitzes). Source/rights metadata recorded; actual image download, byte SHA-256, crop review and cover admission remain pending. No new author IDs or fabricated likenesses.
+<!-- R5-CONTINUITY {"id":"HELLENIKA-AUTHOR-PORTRAIT-SOURCES","baseline":"3e496dd17c75ac07927ee3cf19ad40f363a40369","requirements":["Owner historical portrait inventory"],"paths":["data/catalogue-scope/author-portrait-inventory.json","CHANGELOG.md"],"existing":"Canonical author inventory and cover resolver","delta":"Three source-only candidates","tests":"JSON parse, exact existing IDs, recounted statuses; no image bytes or native tests","limitations":"Download and visual verification pending"} -->
+
+
 ## Μη δημοσιευμένες αλλαγές
 - Κατεστραμμένο αρχείο σημειώσεων διατηρείται στην άκρη και γίνεται επαναφορά από αντίγραφο ασφαλείας (`.bak`)· αρχείο που δεν διαβάζεται δεν αντικαθίσταται.
 - Οι σημειώσεις και η θέση ανάγνωσης αποθηκεύονται αυτόματα· η αποτυχία αποθήκευσης εμφανίζεται και ζητείται επιβεβαίωση πριν το κλείσιμο.

@@ -5,9 +5,9 @@
   "scope_manifest": "data/catalogue-scope/ancient-only-exclusions.json",
   "policy": "One documented historical image per identified author where available; no fabricated likeness, no seal counted as portrait, no unrelated image for anonymous collections. Recorded archived assets must still be checked in the actual production archive. Source-only candidates are not installed artwork. Download original files, record byte SHA-256, license and modifications; inspect identity/crop/resolution, then admit using the existing canonical portrait map and shared cover layout.",
   "counts": {
-    "PORTRAIT_RESEARCH_REQUIRED": 1328,
+    "PORTRAIT_RESEARCH_REQUIRED": 1325,
     "ARCHIVED_PORTRAIT_RECORDED": 25,
-    "SOURCE_IDENTIFIED_DOWNLOAD_PENDING": 3,
+    "SOURCE_IDENTIFIED_DOWNLOAD_PENDING": 6,
     "COMPILATION_NO_INDIVIDUAL_PORTRAIT": 4
   },
   "authors": [
@@ -2663,8 +2663,16 @@
       "work_count": 36,
       "historical_identity": "ANCIENT_AUTHOR",
       "archive_portrait_paths": [],
-      "status": "PORTRAIT_RESEARCH_REQUIRED",
-      "candidate": null
+      "status": "SOURCE_IDENTIFIED_DOWNLOAD_PENDING",
+      "candidate": {
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lysias,_Colosseum.jpg",
+        "artist": "Unknown ancient sculptor; photograph Szilas, 2013",
+        "date": "Early Roman Imperial copy of early 4th-century BCE Greek original",
+        "kind": "marble_portrait",
+        "license": "Photograph released into public domain by copyright holder",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lysias,_Colosseum.jpg#Licensing",
+        "note": "2077×3820 source. Naples museum collection, photographed on exhibition in Rome. Confirm museum inventory number and crop before admission."
+      }
     },
     {
       "author_id": "ejm",
@@ -12214,8 +12222,16 @@
       "work_count": 3,
       "historical_identity": "LATER",
       "archive_portrait_paths": [],
-      "status": "PORTRAIT_RESEARCH_REQUIRED",
-      "candidate": null
+      "status": "SOURCE_IDENTIFIED_DOWNLOAD_PENDING",
+      "candidate": {
+        "source": "https://commons.wikimedia.org/wiki/File:Patriarch_Photius,_Madrid_Skylitzes.jpg",
+        "artist": "Unknown Madrid Skylitzes illuminator",
+        "date": "Medieval manuscript; Commons records 11th century",
+        "kind": "manuscript_portrait_detail",
+        "license": "Public Domain Mark 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "note": "Biblioteca Nacional de España, Madrid Skylitzes fol. 107; 378×697 source. Later historical portrayal; seek higher-resolution original folio and verify crop and rights."
+      }
     },
     {
       "author_id": "wus",
@@ -12232,8 +12248,16 @@
       "work_count": 1,
       "historical_identity": "LATER",
       "archive_portrait_paths": [],
-      "status": "PORTRAIT_RESEARCH_REQUIRED",
-      "candidate": null
+      "status": "SOURCE_IDENTIFIED_DOWNLOAD_PENDING",
+      "candidate": {
+        "source": "https://commons.wikimedia.org/wiki/File:Constantine_Manasses,_Vienna,_Cod._hist._gr._91.jpg",
+        "artist": "Unknown manuscript illuminator",
+        "date": "15th century",
+        "kind": "manuscript_author_portrait",
+        "license": "Public Domain Mark 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "note": "Österreichische Nationalbibliothek Cod. Hist. gr. 91 fol. 1r; 1793×2660 full folio. Later historical portrayal, not contemporary likeness. Crop and review author figure."
+      }
     },
     {
       "author_id": "xia",
