@@ -61,15 +61,28 @@ def historical_series_inventory(rows, manifest):
         if aid in later or not expected or actual!=expected or len(expected)!=len(entry["work_ids"]):
             raise ValueError("Historical scope inventory mismatch: "+aid)
         later[aid]=entry
+    ancient={}
+    for entry in manifest.get("verified_ancient_authors",[]):
+        aid=entry["author_id"]
+        actual={w["work_id"] for w in authors.get(aid,[])}
+        checked={w["work_id"] for w in entry["verified_ancient_works"]}
+        if aid in ancient or aid in later or not actual or actual!=set(entry["catalogue_work_ids"]) or not checked<=actual:
+            raise ValueError("Ancient identity/work inventory mismatch: "+aid)
+        if len(checked)!=len(entry["verified_ancient_works"]):
+            raise ValueError("Duplicate verified ancient work: "+aid)
+        ancient[aid]=entry
     groups=[]
     for aid, works in authors.items():
         known=later.get(aid)
+        old=ancient.get(aid)
+        checked={w["work_id"] for w in old["verified_ancient_works"]} if old else set()
         groups.append({
             "author_id":aid,"author":works[0]["author"],
-            "status":"VERIFIED_LATER" if known else "HISTORICAL_REVIEW_REQUIRED",
-            "series":"Μεσαιωνική Ελληνική Γραμματεία" if known else None,
-            "period":known["period"] if known else None,
-            "evidence":known["evidence"] if known else None,
+            "status":"VERIFIED_LATER" if known else "VERIFIED_ANCIENT_AUTHOR" if old else "HISTORICAL_REVIEW_REQUIRED",
+            "series":"Μεσαιωνική Ελληνική Γραμματεία" if known else "Αρχαία Ελληνική Γραμματεία" if old else None,
+            "verified_ancient_work_ids":sorted(checked),
+            "period":known["period"] if known else old["period"] if old else None,
+            "evidence":known["evidence"] if known else old["author_evidence"] if old else None,
             "work_ids":sorted(w["work_id"] for w in works),
             "missing_synopses":sum(w["backcover_paragraphs"]!=2 for w in works)
         })
@@ -347,15 +360,19 @@ def main():
     historical=historical_series_inventory(rows,scope)
     by_author={g["author_id"]:g for g in historical}
     known=[g for g in historical if g["status"]=="VERIFIED_LATER"]
+    verified_ancient=[g for g in historical if g["status"]=="VERIFIED_ANCIENT_AUTHOR"]
+    ancient_ids={wid for g in verified_ancient for wid in g["verified_ancient_work_ids"]}
     pending=[g for g in historical if g["status"]=="HISTORICAL_REVIEW_REQUIRED"]
     series_summary={
         "status":"PARTIAL_HISTORICAL_CLASSIFICATION",
         "catalogue_works":len(rows),"catalogue_identities":len(historical),
         "verified_later_identities":len(known),"verified_later_works":sum(len(g["work_ids"]) for g in known),
-        "pending_identities":len(pending),"pending_works":sum(len(g["work_ids"]) for g in pending),
+        "verified_ancient_identities":len(verified_ancient),"works_attributed_to_verified_ancient_authors":sum(len(g["work_ids"]) for g in verified_ancient),
+        "verified_ancient_works":len(ancient_ids),
+        "pending_identities":len(pending),"pending_works":sum(len(g["work_ids"]) for g in pending)+sum(len(g["work_ids"])-len(g["verified_ancient_work_ids"]) for g in verified_ancient),
         "verified_later_missing_synopses":sum(g["missing_synopses"] for g in known),
-        "pending_missing_synopses":sum(g["missing_synopses"] for g in pending)}
-    assert series_summary["verified_later_works"]+series_summary["pending_works"]==len(rows)
+        "pending_missing_synopses":sum(w["backcover_paragraphs"]!=2 and w["work_id"] not in ancient_ids and by_author[w["author_id"]]["status"]!="VERIFIED_LATER" for w in rows)}
+    assert series_summary["verified_later_works"]+series_summary["verified_ancient_works"]+series_summary["pending_works"]==len(rows)
     write_json(args.output/"historical-series-inventory.json",{**series_summary,"authors":historical})
     summary["historical_series"]=series_summary
     groups=synopsis_author_groups(rows)
@@ -369,9 +386,10 @@ def main():
     keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
     def editorial_row(w):
         status=by_author[w["author_id"]]
-        return {**{k:w[k] for k in keys},"historical_status":status["status"],
-                "editorial_series":status["series"],"historical_period":status["period"],
-                "eligible_for_synopsis":status["status"]=="VERIFIED_LATER" and bool(w["source_sections"])}
+        verified=status["status"]=="VERIFIED_LATER" or w["work_id"] in ancient_ids
+        return {**{k:w[k] for k in keys},"historical_status":status["status"] if status["status"]=="VERIFIED_LATER" else "VERIFIED_ANCIENT_WORK" if verified else "HISTORICAL_REVIEW_REQUIRED",
+                "editorial_series":status["series"] if verified else None,"historical_period":status["period"],
+                "eligible_for_synopsis":verified and bool(w["source_sections"])}
     for number,batch in enumerate(batches,1):
         write_json(args.output/f"editorial-queue-{number:03}.json",[editorial_row(w) for w in batch])
     for path in args.output.glob("editorial-queue-*.json"):
@@ -382,7 +400,7 @@ def main():
         "author_id":aid,"author":works[0]["author"],"catalogue_works":len(works),
         "existing_two_paragraphs":len(works)-len(missing),"missing_synopses":len(missing),
         "historical_status":by_author[aid]["status"],"editorial_series":by_author[aid]["series"],
-        "status":"HISTORICAL_REVIEW_REQUIRED" if by_author[aid]["status"]!="VERIFIED_LATER"
+        "status":"HISTORICAL_REVIEW_REQUIRED" if any(not (by_author[aid]["status"]=="VERIFIED_LATER" or w["work_id"] in ancient_ids) for w in missing)
                  else "SOURCE_REVIEW_REQUIRED" if any(not w["source_sections"] for w in missing) else "EDITORIAL_PENDING",
         "works":[editorial_row(w) for w in missing]
     } for aid,works,missing in groups]
