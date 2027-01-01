@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Read-only, per-work production corpus audit. No change to source or translations."""
 import argparse, csv, hashlib, json, re, zipfile
-from collections import Counter
+from collections import Counter, defaultdict
+import unicodedata
 from pathlib import Path
 from apply_translation_deltas import ROOT, BASE_NAME, stage, apply_base_corrections
 from english_overlay import active_rows
@@ -15,6 +16,36 @@ def phase(n, t):
     return "NO_SOURCE" if not t else "COMPLETE_COVERAGE" if n==t else "PARTIAL" if n else "NOT_STARTED"
 def write_json(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+def synopsis_author_groups(rows):
+    """Stable author-first work queue. A complete author is never split across shards."""
+    groups=defaultdict(list)
+    for row in rows:
+        groups[row["author_id"]].append(row)
+    def folded(s):
+        return "".join(c for c in unicodedata.normalize("NFD", s.casefold()) if not unicodedata.combining(c))
+    result=[]
+    for aid, works in groups.items():
+        missing=[w for w in works if w["backcover_paragraphs"]!=2]
+        if not missing:
+            continue
+        missing.sort(key=lambda w:(folded(w["title"]),w["work_id"]))
+        result.append((aid, works, missing))
+    # Prefer authors whose remaining books can all be addressed using available
+    # source; finish the whole group rather than rank individual translated works.
+    result.sort(key=lambda g:(any(not w["source_sections"] for w in g[2]),
+        len(g[2]), folded(g[1][0]["author"]), g[0]))
+    return result
+
+def synopsis_shards(groups, target=50):
+    batch=[]
+    for _, _, missing in groups:
+        if batch and len(batch)+len(missing)>target:
+            yield batch
+            batch=[]
+        batch.extend(missing)
+    if batch:
+        yield batch
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",type=Path,required=True)
@@ -280,13 +311,33 @@ def main():
     write_json(args.output/"short-next-untranslated-index.json",{"status":"SOURCE_ONLY_NOT_TRANSLATED","excluded_processed_records":len(short_seen),"exported_works":len(next_index),"ranking":"estimated Greek word count, section count, work ID","works":next_index})
     summary["short_drafts"]={"first_group_total":len(first_ids),"first_group_processed":len(first_done),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"reviewed_integration_candidates":len(short_reviewed),"next_group_exported":len(next_index)}
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
-    # Translation coverage affects priority, but every catalogue work can receive a synopsis.
-    queue=[r for r in rows if not r["backcover_paragraphs"]]
-    queue.sort(key=lambda r:(not (r["el_phase"]=="COMPLETE_COVERAGE" and r["en_phase"]=="COMPLETE_COVERAGE"),not (r["el_covered"] or r["en_covered"]),not r["source_sections"],r["portrait_kind"]!="AUTHOR_PORTRAIT",r["author"].casefold(),r["title"].casefold(),r["work_id"]))
-    for offset in range(0,len(queue),50):
-        batch=queue[offset:offset+50]
-        keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
-        write_json(args.output/f"editorial-queue-{offset//50+1:03}.json",[{k:r[k] for k in keys} for r in batch])
+    # Owner directive: finish all missing synopses of a single author first.
+    # Preserve the existing queue filenames/schema for editorial consumers.
+    groups=synopsis_author_groups(rows)
+    queue=[w for _,_,missing in groups for w in missing]
+    assert len(queue)==sum(r["backcover_paragraphs"]!=2 for r in rows)
+    assert len({w["work_id"] for w in queue})==len(queue)
+    batches=list(synopsis_shards(groups))
+    keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
+    for number,batch in enumerate(batches,1):
+        write_json(args.output/f"editorial-queue-{number:03}.json",[{k:r[k] for k in keys} for r in batch])
+    # Do not let stale shards from a previous audit appear as current work.
+    for path in args.output.glob("editorial-queue-*.json"):
+        match=re.fullmatch(r"editorial-queue-(\d+)\.json",path.name)
+        if match and int(match.group(1))>len(batches):
+            path.unlink()
+    author_queue=[{
+        "author_id":aid,"author":works[0]["author"],"catalogue_works":len(works),
+        "existing_two_paragraphs":len(works)-len(missing),
+        "missing_synopses":len(missing),
+        "status":"SOURCE_REVIEW_REQUIRED" if any(not w["source_sections"] for w in missing) else "EDITORIAL_PENDING",
+        "works":[{k:w[k] for k in keys if k not in ("illustration_kind","illustration_asset")} for w in missing]
+    } for aid,works,missing in groups]
+    write_json(args.output/"editorial-author-queue.json",{
+        "status":"INVENTORY_ONLY_NOT_EDITORIAL_APPROVAL",
+        "catalogue_works":len(rows),"remaining_authors":len(groups),"missing_synopses":len(queue),
+        "ordering":"source availability, missing works per author, normalized author name, stable ID",
+        "authors":author_queue})
     assert len(extra_ranked)==483 and len({w["work_id"] for w in extra_ranked})==483
     extra_ranked.sort(key=lambda w:(w["greek_source_tokens"]==0,w["greek_source_tokens"],w["source_characters"],w["source_sections"],w["work_id"]))
     extra_index = []
@@ -323,7 +374,7 @@ def main():
         "metric_note":"Greek-bearing text may be illegible; Latin text may contain substantive testimonia. No category is automatically translated or certified.",
         "entries":remaining_short_gaps})
     summary["short_historical_residual_gaps"]=gap_summary
-    summary["editorial_queue"]={"remaining":len(queue),"shard_size":50,"shards":(len(queue)+49)//50}
+    summary["editorial_queue"]={"remaining":len(queue),"remaining_authors":len(groups),"target_shard_size":50,"shard_size":50,"shards":len(batches),"author_groups_indivisible":True}
     summary["translated_works"]=aggregate(translated)
     write_json(args.output/"summary.json",summary)
     print(json.dumps(summary,ensure_ascii=False))
