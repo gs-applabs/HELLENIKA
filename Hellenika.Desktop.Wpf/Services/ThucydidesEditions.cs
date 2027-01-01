@@ -259,6 +259,7 @@ internal static class ThucydidesEditions
         var art=artwork[volume-1].Value;
         return (new WorkRecord {
             Id=work.Id+"-"+volume,Title=work.Title+" · "+VolumeName(volume),
+            ParentCatalogueWorkId=work.ParentCatalogueWorkId??work.Id,
             AuthorId=work.AuthorId,AuthorName=work.AuthorName,Genre=work.Genre,Bundle=work.Bundle,
             SeriesSeal=work.SeriesSeal,AuthorPortrait=work.AuthorPortrait,CoverImage=work.CoverImage,
             IllustrationCaption=work.CoverImage is null?"":"ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΥΝΟΛΙΚΟΥ ΕΡΓΟΥ",

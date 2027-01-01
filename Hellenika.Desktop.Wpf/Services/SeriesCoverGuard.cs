@@ -93,7 +93,7 @@ internal static class SeriesCoverGuard
         foreach(bool medieval in new[]{false,true})
         foreach(bool portrait in new[]{false,true})
         {
-            var work=new WorkRecord{Id="r4-fixture",AuthorId=medieval?"ttc":"fixture",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
+            var work=new WorkRecord{Id=medieval?"ttc-aa":"abe-ac",AuthorId=medieval?"ttc":"abe",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
                 Title="ΔΟΚΙΜΗ ΤΙΤΛΟΥ",Genre="fixture",Bundle="fixture",AuthorPortrait=portrait?bitmap:null,CoverImage=bitmap,
                 IllustrationCaption="ΔΟΚΙΜΑΣΤΙΚΗ ΕΙΚΟΝΑ"};
             var front=new BookCoverView{DataContext=work};

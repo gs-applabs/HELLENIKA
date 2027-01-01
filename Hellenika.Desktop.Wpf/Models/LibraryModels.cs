@@ -18,9 +18,16 @@ public sealed class WorkRecord
     private string? _searchKey;
     /// <summary>Everything the library search looks at, folded once per work.</summary>
     public string SearchKey => _searchKey ??= GreekAlphabet.Key($"{Title} {EnglishTitle} {AuthorName} {Genre}");
-    public bool IsMedievalSeries => CatalogueSeries.IsMedieval(AuthorId);
-    public string EditorialSeries => CatalogueSeries.ForAuthor(AuthorId);
-    public string SeriesHeading => CatalogueSeries.IsMedieval(AuthorId)?"ΜΕΣΑΙΩΝΙΚΗ ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ":"ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ";
+    // Only the trusted volume factory assigns a parent identity.
+    internal string? ParentCatalogueWorkId { get; init; }
+    public bool IsMedievalSeries => EditorialSeries==CatalogueSeries.Medieval;
+    public string EditorialSeries => CatalogueSeries.ForWork(AuthorId,ParentCatalogueWorkId??Id);
+    public string SeriesHeading => EditorialSeries switch
+    {
+        CatalogueSeries.Medieval=>"ΜΕΣΑΙΩΝΙΚΗ ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ",
+        CatalogueSeries.Ancient=>"ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ",
+        _=>"ΕΡΓΟ ΥΠΟ ΕΞΑΚΡΙΒΩΣΗ"
+    };
     public string DisplayTitle => GreekTypography.UpperTitle(Title);
     public string DisplayAuthor => GreekTypography.UpperTitle(AuthorName);
     public string CoverageText => $"EL {(GreekTotal>0?$"{GreekTranslated}/{GreekTotal}":"—")} · EN {(EnglishTotal>0?$"{EnglishTranslated}/{EnglishTotal}":"—")}";

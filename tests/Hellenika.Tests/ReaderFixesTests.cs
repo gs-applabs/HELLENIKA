@@ -382,18 +382,23 @@ public sealed class ReaderFixesTests : IDisposable
     }
 
     [Fact]
-    public void EditorialSeriesSeparatesAncientCandidatesAndMedievalWorks() => OnUiThread(() =>
+    public void EditorialSeriesSeparatesAncientMedievalAndPendingWorks() => OnUiThread(() =>
     {
         using var repository=Library(includeMedieval:true);
         var model=Model(repository);
-        Assert.Equal(2,repository.Works.Count);
-        Assert.Equal("soul",Assert.Single(model.PageItems).Id);
+        Assert.Equal(3,repository.Works.Count);
+        Assert.Equal("hgw-bq",Assert.Single(model.PageItems).Id);
         model.SelectedSeries=CatalogueSeries.Medieval;
         Assert.Equal("ttc-aa",Assert.Single(model.PageItems).Id);
         Assert.Equal("ΜΕΣΑΙΩΝΙΚΗ ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ",model.SelectedWork!.SeriesHeading);
         Assert.Equal(model.SelectedWork.SeriesHeading,new Hellenika.Desktop.Wpf.Views.BackcoverPrintData(model.SelectedWork,repository.ReadBook(model.SelectedWork)).SeriesHeading);
+        model.SelectedSeries=CatalogueSeries.Pending;
+        Assert.Equal("hgw-aa",Assert.Single(model.PageItems).Id);
+        Assert.Equal("ΕΡΓΟ ΥΠΟ ΕΞΑΚΡΙΒΩΣΗ",model.SelectedWork!.SeriesHeading);
         model.SelectedSeries=CatalogueSeries.Ancient;
-        Assert.Equal("soul",Assert.Single(model.PageItems).Id);
+        Assert.Equal("hgw-bq",Assert.Single(model.PageItems).Id);
+        Assert.Equal(CatalogueSeries.Pending,CatalogueSeries.ForWork("hgw","ttc-aa"));
+        Assert.Equal(CatalogueSeries.Pending,CatalogueSeries.ForWork("ttc","unknown"));
     });
 
     private static LibraryRepository Library(bool corruptHistoricalScene=false,bool includeMedieval=false)
@@ -416,8 +421,9 @@ public sealed class ReaderFixesTests : IDisposable
             if(includeMedieval)
             {
                 Add("catalog.json", """
-                    {"authors":{"ar":{"name":"Ἀριστοτέλης"},"ttc":{"name":"Ἰωάννης Ἀργυρόπουλος"}},
-                     "works":[{"id":"soul","author":"ar","title":"Περὶ Ψυχῆς","bundle":"b"},
+                    {"authors":{"hgw":{"name":"Ἀριστοτέλης"},"ttc":{"name":"Ἰωάννης Ἀργυρόπουλος"}},
+                     "works":[{"id":"hgw-bq","author":"hgw","title":"Περὶ ποιητικῆς","bundle":"b"},
+                              {"id":"hgw-aa","author":"hgw","title":"Φυσικὰ προβλήματα","bundle":"b"},
                               {"id":"ttc-aa","author":"ttc","title":"Προλεγόμενα","bundle":"b"}]}
                     """);
             }
