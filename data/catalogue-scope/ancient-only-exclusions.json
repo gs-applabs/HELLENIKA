@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "policy": "ANCIENT_GREEK_LITERATURE_ONLY",
-  "review_status": "PARTIAL_REVIEW_NOT_FULL_CATALOGUE_CERTIFICATION",
+  "review_status": "PARTIAL_AUTHOR_AND_WORK_REVIEW_NOT_PHILOLOGICAL_CERTIFICATION",
   "inventory_reference": "data/library-audit/P981/a4e67255499b/works.csv",
   "excluded_authors": [
     {
@@ -172,5 +172,632 @@
   ],
   "target_series": "Μεσαιωνική Ελληνική Γραμματεία",
   "routing_status": "PARTIAL_HISTORICAL_CLASSIFICATION",
-  "note": "Owner-defined separate series for non-ancient material. Retain accurate period metadata (including Renaissance), original texts and stable IDs. Remaining archive is the ancient-series candidate pending verification, not certified ancient."
+  "note": "Owner-defined separate series for non-ancient material. Retain accurate period metadata (including Renaissance), original texts and stable IDs. Remaining archive is the ancient-series candidate pending verification, not certified ancient.",
+  "verified_ancient_authors": [
+    {
+      "author_id": "abe",
+      "author": "Ὅμηρος",
+      "period": "περ. 8ος αι. π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "abe-aa",
+        "abe-ab",
+        "abe-ac"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "abe-ac",
+          "title": "Ἰλιάς"
+        },
+        {
+          "work_id": "abe-ab",
+          "title": "Ὀδύσσεια"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "aau",
+      "author": "Ἡσίοδος",
+      "period": "περ. 8ος–7ος αι. π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "aau-aa",
+        "aau-ab",
+        "aau-ac",
+        "aau-ad",
+        "aau-ae",
+        "aau-af",
+        "aau-ag"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "aau-ag",
+          "title": "Θεογονία"
+        },
+        {
+          "work_id": "aau-ac",
+          "title": "Ἔργα καὶ Ἡμέραι"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "apu",
+      "author": "Σαπφώ ἡ Λεσβία",
+      "period": "περ. 620–570 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "apu-aa",
+        "apu-ab",
+        "apu-ac",
+        "apu-ad"
+      ],
+      "verified_ancient_works": [],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "emo",
+      "author": "Αἰσχύλος ὁ τραγικός",
+      "period": "περ. 525–456 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "emo-aa",
+        "emo-ab",
+        "emo-ac",
+        "emo-ad",
+        "emo-ae",
+        "emo-af",
+        "emo-ag",
+        "emo-ah",
+        "emo-ai",
+        "emo-aj"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "emo-ae",
+          "title": "Ἀγαμέμνων"
+        },
+        {
+          "work_id": "emo-af",
+          "title": "Εὐμενίδες"
+        },
+        {
+          "work_id": "emo-aj",
+          "title": "Πέρσαι"
+        },
+        {
+          "work_id": "emo-ab",
+          "title": "Χοηφόροι"
+        },
+        {
+          "work_id": "emo-aa",
+          "title": "Ἑπτὰ ἐπὶ Θήβας"
+        },
+        {
+          "work_id": "emo-ad",
+          "title": "Ἱκέτιδες"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "buo",
+      "author": "Σοφοκλῆς",
+      "period": "περ. 497–405 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "buo-aa",
+        "buo-ab",
+        "buo-ac",
+        "buo-ad",
+        "buo-ae",
+        "buo-af",
+        "buo-ag",
+        "buo-ah",
+        "buo-ai",
+        "buo-aj"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "buo-aa",
+          "title": "Αἴας"
+        },
+        {
+          "work_id": "buo-ad",
+          "title": "Οἰδίπους Τύραννος"
+        },
+        {
+          "work_id": "buo-ac",
+          "title": "Οἰδίπους ἐπὶ Κολωνῷ"
+        },
+        {
+          "work_id": "buo-ab",
+          "title": "Τραχίνιαι"
+        },
+        {
+          "work_id": "buo-ae",
+          "title": "Φιλοκτήτης"
+        },
+        {
+          "work_id": "buo-ah",
+          "title": "Ἀντιγόνη"
+        },
+        {
+          "work_id": "buo-aj",
+          "title": "Ἠλέκτρα"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "elu",
+      "author": "Ἡρόδοτος ὁ Ἁλικαρνασσεύς",
+      "period": "περ. 484–425 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "elu-aa"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "elu-aa",
+          "title": "Ἱστορίαι"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "cbm",
+      "author": "Εὐριπίδης",
+      "period": "περ. 480–406 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "cbm-aa",
+        "cbm-ab",
+        "cbm-ac",
+        "cbm-ad",
+        "cbm-ae",
+        "cbm-af",
+        "cbm-ag",
+        "cbm-ah",
+        "cbm-ai",
+        "cbm-aj",
+        "cbm-ak",
+        "cbm-al",
+        "cbm-am",
+        "cbm-an",
+        "cbm-ao",
+        "cbm-ap",
+        "cbm-aq",
+        "cbm-ar",
+        "cbm-as",
+        "cbm-at",
+        "cbm-au",
+        "cbm-av",
+        "cbm-aw",
+        "cbm-ax",
+        "cbm-ay",
+        "cbm-az",
+        "cbm-ba",
+        "cbm-bb",
+        "cbm-bc",
+        "cbm-bd",
+        "cbm-be",
+        "cbm-bf"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "cbm-av",
+          "title": "Βάκχαι"
+        },
+        {
+          "work_id": "cbm-be",
+          "title": "Μήδεια"
+        },
+        {
+          "work_id": "cbm-aw",
+          "title": "Κύκλωψ"
+        },
+        {
+          "work_id": "cbm-bb",
+          "title": "Ἑλένη"
+        },
+        {
+          "work_id": "cbm-ak",
+          "title": "Ἱππόλυτος"
+        },
+        {
+          "work_id": "cbm-ad",
+          "title": "Ἰφιγένεια ἐν Αὐλίδι"
+        },
+        {
+          "work_id": "cbm-ay",
+          "title": "Ὀρέστης"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "dny",
+      "author": "Θουκυδίδης",
+      "period": "περ. 460–400 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "dny-aa",
+        "dny-ab"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "dny-aa",
+          "title": "Ἱστορίαι"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "daw",
+      "author": "Ἀριστοφάνης ὁ Ἀθηναῖος",
+      "period": "5ος–4ος αι. π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "daw-aa",
+        "daw-ab",
+        "daw-ac",
+        "daw-ad",
+        "daw-ae",
+        "daw-af",
+        "daw-ag",
+        "daw-ah",
+        "daw-ai",
+        "daw-aj",
+        "daw-ak",
+        "daw-al",
+        "daw-am",
+        "daw-an",
+        "daw-ao",
+        "daw-ap",
+        "daw-aq",
+        "daw-ar"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "daw-aq",
+          "title": "Βάτραχοι"
+        },
+        {
+          "work_id": "daw-ad",
+          "title": "Λυσιστράτη"
+        },
+        {
+          "work_id": "daw-ac",
+          "title": "Ἀχαρνῆς"
+        },
+        {
+          "work_id": "daw-ap",
+          "title": "Ὄρνιθες"
+        },
+        {
+          "work_id": "daw-an",
+          "title": "Νεφέλαι"
+        },
+        {
+          "work_id": "daw-ar",
+          "title": "Εἰρήνη"
+        },
+        {
+          "work_id": "daw-aa",
+          "title": "Θεσμοφοριάζουσαι"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "ffk",
+      "author": "Πλάτων ὁ Ἀθηναῖος",
+      "period": "περ. 428–347 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "ffk-aa",
+        "ffk-ac",
+        "ffk-ad",
+        "ffk-ae",
+        "ffk-af",
+        "ffk-ag",
+        "ffk-ah",
+        "ffk-ai",
+        "ffk-aj",
+        "ffk-ak",
+        "ffk-al",
+        "ffk-am",
+        "ffk-an",
+        "ffk-ao",
+        "ffk-ap",
+        "ffk-aq",
+        "ffk-ar",
+        "ffk-as",
+        "ffk-at",
+        "ffk-au",
+        "ffk-av",
+        "ffk-aw",
+        "ffk-ax",
+        "ffk-ay",
+        "ffk-az",
+        "ffk-ba",
+        "ffk-bb",
+        "ffk-bc",
+        "ffk-bd",
+        "ffk-be",
+        "ffk-bf",
+        "ffk-bg",
+        "ffk-bh",
+        "ffk-bi",
+        "ffk-bj",
+        "ffk-bk",
+        "ffk-bl",
+        "ffk-bm",
+        "ffk-bn",
+        "ffk-bo"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "ffk-aa",
+          "title": "Ἀπολογία Σωκράτους"
+        },
+        {
+          "work_id": "ffk-ag",
+          "title": "Πολιτεία"
+        },
+        {
+          "work_id": "ffk-as",
+          "title": "Συμπόσιον"
+        },
+        {
+          "work_id": "ffk-bo",
+          "title": "Ἴων"
+        },
+        {
+          "work_id": "ffk-ax",
+          "title": "Φαῖδρος"
+        },
+        {
+          "work_id": "ffk-al",
+          "title": "Πρωταγόρας"
+        },
+        {
+          "work_id": "ffk-bb",
+          "title": "Γοργίας"
+        },
+        {
+          "work_id": "ffk-ap",
+          "title": "Εὐθύφρων"
+        },
+        {
+          "work_id": "ffk-bi",
+          "title": "Φαίδων"
+        },
+        {
+          "work_id": "ffk-ak",
+          "title": "Παρμενίδης"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "hgw",
+      "author": "Ἀριστοτέλης",
+      "period": "384–322 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "hgw-aa",
+        "hgw-ab",
+        "hgw-ac",
+        "hgw-ad",
+        "hgw-ae",
+        "hgw-af",
+        "hgw-ag",
+        "hgw-ah",
+        "hgw-ai",
+        "hgw-aj",
+        "hgw-ak",
+        "hgw-al",
+        "hgw-am",
+        "hgw-an",
+        "hgw-ao",
+        "hgw-ap",
+        "hgw-aq",
+        "hgw-ar",
+        "hgw-as",
+        "hgw-at",
+        "hgw-au",
+        "hgw-av",
+        "hgw-aw",
+        "hgw-ax",
+        "hgw-ay",
+        "hgw-az",
+        "hgw-ba",
+        "hgw-bb",
+        "hgw-bc",
+        "hgw-bd",
+        "hgw-be",
+        "hgw-bf",
+        "hgw-bg",
+        "hgw-bh",
+        "hgw-bi",
+        "hgw-bj",
+        "hgw-bk",
+        "hgw-bl",
+        "hgw-bm",
+        "hgw-bn",
+        "hgw-bo",
+        "hgw-bp",
+        "hgw-bq",
+        "hgw-br",
+        "hgw-bs",
+        "hgw-bt",
+        "hgw-bu",
+        "hgw-bv",
+        "hgw-bw",
+        "hgw-bx",
+        "hgw-by",
+        "hgw-bz",
+        "hgw-ca",
+        "hgw-cb",
+        "hgw-cc",
+        "hgw-cd"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "hgw-bq",
+          "title": "Περὶ ποιητικῆς"
+        },
+        {
+          "work_id": "hgw-ca",
+          "title": "Ῥητορική"
+        },
+        {
+          "work_id": "hgw-bz",
+          "title": "Πολιτικά"
+        },
+        {
+          "work_id": "hgw-bp",
+          "title": "Κατηγορίαι"
+        },
+        {
+          "work_id": "hgw-bj",
+          "title": "τὰ Μετὰ τὰ Φυσικά"
+        },
+        {
+          "work_id": "hgw-aw",
+          "title": "Ἠθικὰ Νικομάχεια"
+        },
+        {
+          "work_id": "hgw-ad",
+          "title": "Ἀθηναίων πολιτεία"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    },
+    {
+      "author_id": "hps",
+      "author": "Μένανδρος ὁ Ἀθηναῖος",
+      "period": "περ. 342–292 π.Χ.",
+      "author_evidence": "https://libguides.brooklyn.cuny.edu/classics1110/authors",
+      "catalogue_work_ids": [
+        "hps-aa",
+        "hps-ab",
+        "hps-ac",
+        "hps-ad",
+        "hps-ae",
+        "hps-af",
+        "hps-ag",
+        "hps-ah",
+        "hps-ai",
+        "hps-aj",
+        "hps-ak",
+        "hps-al",
+        "hps-am",
+        "hps-an",
+        "hps-ao",
+        "hps-ap",
+        "hps-aq",
+        "hps-ar",
+        "hps-as",
+        "hps-at",
+        "hps-au",
+        "hps-av",
+        "hps-aw",
+        "hps-ax",
+        "hps-ay",
+        "hps-az",
+        "hps-ba",
+        "hps-bb",
+        "hps-bc",
+        "hps-bd",
+        "hps-be",
+        "hps-bf",
+        "hps-bg",
+        "hps-bh",
+        "hps-bi",
+        "hps-bj",
+        "hps-bk",
+        "hps-bl",
+        "hps-bm",
+        "hps-bn",
+        "hps-bo",
+        "hps-bp",
+        "hps-bq"
+      ],
+      "verified_ancient_works": [
+        {
+          "work_id": "hps-at",
+          "title": "Σαμία"
+        },
+        {
+          "work_id": "hps-bm",
+          "title": "Δύσκολος"
+        }
+      ],
+      "work_evidence": [
+        "https://classics.fas.harvard.edu/philology-reading-list",
+        "https://classics.fas.harvard.edu/philosophy-reading-list",
+        "https://classics.fas.harvard.edu/history-reading-list"
+      ],
+      "note": "Author identity is ancient. Explicit work-title matches only; other attributed works, fragments and specific textual editions remain pending. No claim of philological certification."
+    }
+  ]
 }
