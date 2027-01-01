@@ -1,5 +1,10 @@
 # Ιστορικό
 
+### 2027-01-01 — Historical scope and portrait source verification
+- Pseudo-Sphrantzes (Chronicon Maius, post-Byzantine sixteenth century) and Arsenios Apostolis (Renaissance proverb collection): three stable records routed to the later editorial series by the existing manifest, not deleted. Six existing portrait source pages checked, original pixel dimensions recorded; download remains pending. Preserve all source texts and IDs. No native acceptance.
+<!-- R5-CONTINUITY {"id":"HELLENIKA-HISTORICAL-SCOPE-PASS","baseline":"3568e329ea4c95e0ec9725bde09df7f877fae150","requirements":["Owner two editorial series","Historical portrait provenance"],"paths":["data/catalogue-scope/ancient-only-exclusions.json","data/catalogue-scope/author-portrait-inventory.json","CHANGELOG.md"],"existing":"Existing series routing manifest and portrait inventory","delta":"Route three catalogue records of two documented later authors; record original source dimensions for six existing image candidates","tests":"JSON parse; unique routed work IDs; author identity/count and inventory reconciliation in isolated checks; exact catalogue CSV titles inspected","limitations":"No new image bytes, SHA-256, native UI or per-book certification; direct download unavailable"} -->
+
+
 ### 2027-01-01 — Historical portrait source research
 - Recorded three additional source candidates in the existing author inventory: Lysias (marble), Constantine Manasses (Vienna manuscript), Photius (Madrid Skylitzes). Source/rights metadata recorded; actual image download, byte SHA-256, crop review and cover admission remain pending. No new author IDs or fabricated likenesses.
 <!-- R5-CONTINUITY {"id":"HELLENIKA-AUTHOR-PORTRAIT-SOURCES","baseline":"3e496dd17c75ac07927ee3cf19ad40f363a40369","requirements":["Owner historical portrait inventory"],"paths":["data/catalogue-scope/author-portrait-inventory.json","CHANGELOG.md"],"existing":"Canonical author inventory and cover resolver","delta":"Three source-only candidates","tests":"JSON parse, exact existing IDs, recounted statuses; no image bytes or native tests","limitations":"Download and visual verification pending"} -->
