@@ -46,6 +46,36 @@ def synopsis_shards(groups, target=50):
     if batch:
         yield batch
 
+def historical_series_inventory(rows, manifest):
+    """Classify only explicitly verified later records. Unknown is not ancient."""
+    if manifest["policy"]!="ANCIENT_GREEK_LITERATURE_ONLY" or manifest["target_series"]!="Μεσαιωνική Ελληνική Γραμματεία":
+        raise ValueError("Unexpected historical scope policy")
+    authors=defaultdict(list)
+    for row in rows:
+        authors[row["author_id"]].append(row)
+    later={}
+    for entry in manifest["excluded_authors"]:
+        aid=entry["author_id"]
+        actual={w["work_id"] for w in authors.get(aid,[])}
+        expected=set(entry["work_ids"])
+        if aid in later or not expected or actual!=expected or len(expected)!=len(entry["work_ids"]):
+            raise ValueError("Historical scope inventory mismatch: "+aid)
+        later[aid]=entry
+    groups=[]
+    for aid, works in authors.items():
+        known=later.get(aid)
+        groups.append({
+            "author_id":aid,"author":works[0]["author"],
+            "status":"VERIFIED_LATER" if known else "HISTORICAL_REVIEW_REQUIRED",
+            "series":"Μεσαιωνική Ελληνική Γραμματεία" if known else None,
+            "period":known["period"] if known else None,
+            "evidence":known["evidence"] if known else None,
+            "work_ids":sorted(w["work_id"] for w in works),
+            "missing_synopses":sum(w["backcover_paragraphs"]!=2 for w in works)
+        })
+    groups.sort(key=lambda g:(g["status"]!="VERIFIED_LATER",g["author"].casefold(),g["author_id"]))
+    return groups
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",type=Path,required=True)
@@ -311,32 +341,55 @@ def main():
     write_json(args.output/"short-next-untranslated-index.json",{"status":"SOURCE_ONLY_NOT_TRANSLATED","excluded_processed_records":len(short_seen),"exported_works":len(next_index),"ranking":"estimated Greek word count, section count, work ID","works":next_index})
     summary["short_drafts"]={"first_group_total":len(first_ids),"first_group_processed":len(first_done),"draft_records":len(short_report),"draft_sections":sum(x["sections"] for x in short_report),"reviewed_integration_candidates":len(short_reviewed),"next_group_exported":len(next_index)}
     translated=[r for r in rows if r["el_covered"] or r["en_covered"]]
-    # Owner directive: finish all missing synopses of a single author first.
-    # Preserve the existing queue filenames/schema for editorial consumers.
+    # Route verified later material to its own series; keep the rest explicitly
+    # provisional rather than mistaking absence from the list for ancient authorship.
+    scope=json.loads((ROOT/"data/catalogue-scope/ancient-only-exclusions.json").read_text(encoding="utf-8"))
+    historical=historical_series_inventory(rows,scope)
+    by_author={g["author_id"]:g for g in historical}
+    known=[g for g in historical if g["status"]=="VERIFIED_LATER"]
+    pending=[g for g in historical if g["status"]=="HISTORICAL_REVIEW_REQUIRED"]
+    series_summary={
+        "status":"PARTIAL_HISTORICAL_CLASSIFICATION",
+        "catalogue_works":len(rows),"catalogue_identities":len(historical),
+        "verified_later_identities":len(known),"verified_later_works":sum(len(g["work_ids"]) for g in known),
+        "pending_identities":len(pending),"pending_works":sum(len(g["work_ids"]) for g in pending),
+        "verified_later_missing_synopses":sum(g["missing_synopses"] for g in known),
+        "pending_missing_synopses":sum(g["missing_synopses"] for g in pending)}
+    assert series_summary["verified_later_works"]+series_summary["pending_works"]==len(rows)
+    write_json(args.output/"historical-series-inventory.json",{**series_summary,"authors":historical})
+    summary["historical_series"]=series_summary
     groups=synopsis_author_groups(rows)
     queue=[w for _,_,missing in groups for w in missing]
     assert len(queue)==sum(r["backcover_paragraphs"]!=2 for r in rows)
     assert len({w["work_id"] for w in queue})==len(queue)
+    # Legacy queue files remain complete inventories, not a permission to draft.
+    # Process each author as one unit and preserve all verified existing synopses.
+    groups.sort(key=lambda g:by_author[g[0]]["status"]!="VERIFIED_LATER")
     batches=list(synopsis_shards(groups))
     keys=("work_id","author_id","author","title","genre","bundle","source_sections","el_covered","en_covered","portrait_asset","illustration_kind","illustration_asset")
+    def editorial_row(w):
+        status=by_author[w["author_id"]]
+        return {**{k:w[k] for k in keys},"historical_status":status["status"],
+                "editorial_series":status["series"],"historical_period":status["period"],
+                "eligible_for_synopsis":status["status"]=="VERIFIED_LATER" and bool(w["source_sections"])}
     for number,batch in enumerate(batches,1):
-        write_json(args.output/f"editorial-queue-{number:03}.json",[{k:r[k] for k in keys} for r in batch])
-    # Do not let stale shards from a previous audit appear as current work.
+        write_json(args.output/f"editorial-queue-{number:03}.json",[editorial_row(w) for w in batch])
     for path in args.output.glob("editorial-queue-*.json"):
-        match=re.fullmatch(r"editorial-queue-(\d+)\.json",path.name)
+        match=re.fullmatch(r"editorial-queue-(\\d+)\\.json",path.name)
         if match and int(match.group(1))>len(batches):
             path.unlink()
     author_queue=[{
         "author_id":aid,"author":works[0]["author"],"catalogue_works":len(works),
-        "existing_two_paragraphs":len(works)-len(missing),
-        "missing_synopses":len(missing),
-        "status":"SOURCE_REVIEW_REQUIRED" if any(not w["source_sections"] for w in missing) else "EDITORIAL_PENDING",
-        "works":[{k:w[k] for k in keys if k not in ("illustration_kind","illustration_asset")} for w in missing]
+        "existing_two_paragraphs":len(works)-len(missing),"missing_synopses":len(missing),
+        "historical_status":by_author[aid]["status"],"editorial_series":by_author[aid]["series"],
+        "status":"HISTORICAL_REVIEW_REQUIRED" if by_author[aid]["status"]!="VERIFIED_LATER"
+                 else "SOURCE_REVIEW_REQUIRED" if any(not w["source_sections"] for w in missing) else "EDITORIAL_PENDING",
+        "works":[editorial_row(w) for w in missing]
     } for aid,works,missing in groups]
     write_json(args.output/"editorial-author-queue.json",{
         "status":"INVENTORY_ONLY_NOT_EDITORIAL_APPROVAL",
         "catalogue_works":len(rows),"remaining_authors":len(groups),"missing_synopses":len(queue),
-        "ordering":"source availability, missing works per author, normalized author name, stable ID",
+        "ordering":"verified series first; source availability, missing works per author, normalized name, stable ID",
         "authors":author_queue})
     assert len(extra_ranked)==483 and len({w["work_id"] for w in extra_ranked})==483
     extra_ranked.sort(key=lambda w:(w["greek_source_tokens"]==0,w["greek_source_tokens"],w["source_characters"],w["source_sections"],w["work_id"]))
@@ -374,7 +427,7 @@ def main():
         "metric_note":"Greek-bearing text may be illegible; Latin text may contain substantive testimonia. No category is automatically translated or certified.",
         "entries":remaining_short_gaps})
     summary["short_historical_residual_gaps"]=gap_summary
-    summary["editorial_queue"]={"remaining":len(queue),"remaining_authors":len(groups),"target_shard_size":50,"shard_size":50,"shards":len(batches),"author_groups_indivisible":True}
+    summary["editorial_queue"]={"remaining":len(queue),"remaining_authors":len(groups),"shard_size":50,"target_shard_size":50,"shards":len(batches),"author_groups_indivisible":True,"verified_later_missing":series_summary["verified_later_missing_synopses"],"historical_review_pending":series_summary["pending_missing_synopses"]}
     summary["translated_works"]=aggregate(translated)
     write_json(args.output/"summary.json",summary)
     print(json.dumps(summary,ensure_ascii=False))
