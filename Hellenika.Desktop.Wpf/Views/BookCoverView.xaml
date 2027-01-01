@@ -12,27 +12,25 @@
      <TextBlock Text="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ" FontFamily="Georgia" FontWeight="Bold" FontSize="12" TextAlignment="Center" Foreground="#C7A46A" Margin="0,2.8378,0,0"/>
     </StackPanel>
     <Border Canvas.Left="34.0541" Canvas.Top="107.8378" Width="351.8919" Height="0.7095" Background="#C7A46A"/>
-    <!-- R4: fixed art rectangle; collapse the portrait frame, never substitute the seal for a portrait. -->
-    <Border x:Name="PortraitSlot" Canvas.Left="167.4324" Canvas.Top="116.3514" Width="85.1351" Height="90.8108" BorderThickness="0.68" BorderBrush="#C7A46A" Background="#102329">
+    <!-- Owner-approved R5 Γ: keep the verified portrait; never substitute a portrait or a scene. -->
+    <Border x:Name="PortraitSlot" Canvas.Left="156" Canvas.Top="125" Width="108" Height="115.2" BorderThickness="0.68" BorderBrush="#C7A46A" Background="#102329">
      <Border.Style><Style TargetType="Border"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Border.Style>
      <Image Source="{Binding AuthorPortrait}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Εγκεκριμένη προτομή συγγραφέα"/>
     </Border>
     <Viewbox Canvas.Left="36.8919" Width="346.2162" Stretch="Uniform" StretchDirection="DownOnly">
-     <Viewbox.Style><Style TargetType="Viewbox"><Setter Property="Canvas.Top" Value="210.0000"/><Setter Property="Height" Value="31.2162"/><Style.Triggers><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Canvas.Top" Value="136.2162"/><Setter Property="Height" Value="36.8919"/></DataTrigger></Style.Triggers></Style></Viewbox.Style>
-     <TextBlock x:Name="AuthorText" Tag="series-min-10" Text="{Binding DisplayAuthor}" Width="346.2162" FontSize="13" FontFamily="Georgia" Foreground="#C7A46A" TextAlignment="Center" TextWrapping="Wrap"/>
+     <Viewbox.Style><Style TargetType="Viewbox"><Setter Property="Canvas.Top" Value="250"/><Setter Property="Height" Value="48"/><Style.Triggers><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Canvas.Top" Value="170"/><Setter Property="Height" Value="60"/></DataTrigger></Style.Triggers></Style></Viewbox.Style>
+     <TextBlock x:Name="AuthorText" Tag="series-min-10" Text="{Binding DisplayAuthor}" Width="346.2162" FontSize="18" FontFamily="Georgia" Foreground="#C7A46A" TextAlignment="Center" TextWrapping="Wrap"/>
     </Viewbox>
     <Viewbox Canvas.Left="36.8919" Width="346.2162" Stretch="Uniform" StretchDirection="DownOnly">
-     <Viewbox.Style><Style TargetType="Viewbox"><Setter Property="Canvas.Top" Value="244.0541"/><Setter Property="Height" Value="53.9189"/><Style.Triggers><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Canvas.Top" Value="178.7838"/><Setter Property="Height" Value="119.1892"/></DataTrigger></Style.Triggers></Style></Viewbox.Style>
-     <TextBlock x:Name="TitleText" Tag="series-min-15" Text="{Binding DisplayTitle}" Width="346.2162" FontSize="25" FontWeight="Bold" FontFamily="Georgia" Foreground="#F5EDDB" TextAlignment="Center" TextWrapping="Wrap"/>
+     <Viewbox.Style><Style TargetType="Viewbox"><Setter Property="Canvas.Top" Value="305"/><Setter Property="Height" Value="164"/><Style.Triggers><DataTrigger Binding="{Binding AuthorPortrait}" Value="{x:Null}"><Setter Property="Canvas.Top" Value="240"/><Setter Property="Height" Value="229"/></DataTrigger></Style.Triggers></Style></Viewbox.Style>
+     <TextBlock x:Name="TitleText" Tag="series-min-15" Text="{Binding DisplayTitle}" Width="346.2162" FontSize="38" FontWeight="Bold" FontFamily="Georgia" Foreground="#F5EDDB" TextAlignment="Center" TextWrapping="Wrap"/>
     </Viewbox>
-    <Border x:Name="IllustrationSlot" Canvas.Left="36.8919" Canvas.Top="303.6486" Width="346.2162" Height="187.2973" BorderBrush="#C7A46A" BorderThickness="0.62" Background="#102329" Padding="0">
-     <Image Source="{Binding CoverImage}" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Εικονογράφηση έργου"/>
-    </Border>
-    <Viewbox Canvas.Left="36.89" Canvas.Top="499.46" Width="346.22" Height="19.86" Stretch="Uniform" StretchDirection="DownOnly">
-     <TextBlock Tag="series-min-7" Width="346.22" FontSize="8" TextAlignment="Center" TextWrapping="Wrap" Foreground="#D5C7AB">
-      <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Text" Value="{Binding IllustrationCaption}"/><Style.Triggers><DataTrigger Binding="{Binding CoverImage}" Value="{x:Null}"><Setter Property="Text" Value="ΕΚΚΡΕΜΕΙ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΕΡΓΟΥ Ή ΤΟΜΟΥ"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
-     </TextBlock>
-    </Viewbox>
+    <!-- Γ ornament in the freed area, fixed below the title. No per-work illustration. -->
+    <Canvas x:Name="TitleOrnament" Canvas.Left="108" Canvas.Top="483" Width="204" Height="14" IsHitTestVisible="False">
+     <Border Canvas.Left="0" Canvas.Top="6.5" Width="91" Height="0.9" Background="#C7A46A"/>
+     <Path Data="M102,0 L109,7 L102,14 L95,7 Z" Fill="#C7A46A"/>
+     <Border Canvas.Left="113" Canvas.Top="6.5" Width="91" Height="0.9" Background="#C7A46A"/>
+    </Canvas>
     <Border Canvas.Left="36.89" Canvas.Top="525" Width="346.22" Height="0.62" Background="#C7A46A"/>
     <StackPanel Canvas.Left="36.8919" Canvas.Top="533" Width="346.2162" Height="38">
      <TextBlock Text="Η ΒΙΒΛΙΟΘΗΚΗ ΤΗΣ ΕΛΛΗΝΙΚΗΣ ΣΚΕΨΗΣ" FontSize="9.5" FontFamily="Georgia" Foreground="#C7A46A" TextAlignment="Center"/>

@@ -17,7 +17,7 @@ public static class CoverArtworkExport
     public static byte[] Front(WorkRecord work)
     {
         var key=new { work.DisplayTitle,work.DisplayAuthor,
-            work.SeriesSeal,work.AuthorPortrait,work.CoverImage,work.IllustrationCaption };
+            work.AuthorPortrait };
         if(lastFront is not { } entry||!entry.Key.Equals(key))
             lastFront=(key,Render(new BookCoverView{DataContext=work}));
         return (byte[])lastFront.Value.Bytes.Clone();

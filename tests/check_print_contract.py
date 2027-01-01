@@ -20,7 +20,7 @@ cover=(root/'Views/BookCoverView.xaml').read_text(encoding='utf-8')
 lib=(root/'Services/LibraryRepository.cs').read_text(encoding='utf-8')
 export=files['ReadingExportService.cs']
 art=(root/'Services/CoverArtworkExport.cs').read_text(encoding='utf-8')
-assert 'SeriesEmblem' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' in cover
+assert 'SeriesEmblem' in cover and 'AuthorPortrait' in cover and 'IllustrationCaption' not in cover
 assert 'TryGetProperty("seal"' in lib and 'ΓΕΝΙΚΗ ΕΙΚΟΝΟΓΡΑΦΗΣΗ ΣΕΙΡΑΣ' in lib
 assert 'SeriesSeal' in printcode and 'ΕΚΔΟΤΙΚΗ ΕΙΣΑΓΩΓΗ' in printcode
 assert 'At(page,footer,Mm(19)' in printcode and 'At(page,running,Mm(19)' in printcode
@@ -56,9 +56,13 @@ for face in (front,back):
     assert face.find(".//w:Image[@x:Name='SeriesEmblem']",ns).get('Source') is None
     assert any(t.get('Text')=='Η ΒΙΒΛΙΟΘΗΚΗ ΤΗΣ ΕΛΛΗΝΙΚΗΣ ΣΚΕΨΗΣ' for t in face.iter('{'+ns['w']+'}TextBlock'))
     assert 'FrontArtwork' not in ET.tostring(face,encoding='unicode') and 'BackArtwork' not in ET.tostring(face,encoding='unicode')
-artslot=front.find(".//w:Border[@x:Name='IllustrationSlot']",ns)
-assert abs(float(artslot.get('Width'))*148/420-122)<.001
-assert abs(float(artslot.get('Height'))*148/420-66)<.001
+assert front.find(".//w:Border[@x:Name='IllustrationSlot']",ns) is None
+assert 'Binding CoverImage' not in cover and 'IllustrationCaption' not in cover
+ornament=front.find(".//w:Canvas[@x:Name='TitleOrnament']",ns)
+assert ornament is not None
+assert float(ornament.get('Canvas.Top'))>469
+assert front.find(".//w:TextBlock[@x:Name='TitleText']",ns).get('FontFamily')=='Georgia'
+assert float(front.find(".//w:TextBlock[@x:Name='TitleText']",ns).get('FontSize'))==38
 portrait=front.find(".//w:Border[@x:Name='PortraitSlot']",ns)
 assert portrait is not None and 'Collapsed' in ET.tostring(portrait,encoding='unicode')
 assert 'return null;' in lib[lib.index('public BitmapImage? PortraitFor'):lib.index('private BitmapImage? ImageByName')]
@@ -68,7 +72,7 @@ assert 'double dpi=300' in art and 'SeriesCoverGuard.Validate(element)' in art
 assert 'page.Tag is "cover" or "backcover"?300:Dpi' in pdf
 assert 'SeriesCoverGuard.VerifyFixture()' in (root/'App.xaml.cs').read_text(encoding='utf-8')
 assert 'if(work.FrontArtwork==null)' not in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
-print('PASS: R4 common cover geometry, portrait absence, asset hash and print/export wiring (static)')
+print('PASS: R5 Γ common cover geometry, portrait absence, asset hash and print/export wiring (static)')
 
 # Assembly-owned image stream must work in the xUnit entry assembly as well as the app.
 assets=(root/'Services/SeriesCoverAssets.cs').read_text(encoding='utf-8')

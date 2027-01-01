@@ -14,7 +14,7 @@ assert 'BookCoverView' in main and 'BookCoverView' in (base/'Services/A5BookPrin
 assert 'PrintPdf_OnClick(exportMode)' in code and 'ExportFormat_OnClick' in code
 assert 'ExportMenuButton' in main and 'Content="⎙  PDF"' not in main, 'Export buttons must be merged'
 assert main.count('Tag="pdf|')==5
-assert 'Α5' in main and 'CoverImage' in cover
+assert 'Α5' in main and 'AuthorPortrait' in cover and 'TitleOrnament' in cover and 'Binding CoverImage' not in cover
 print('PASS: WPF cover/export visual contract')
 
 # v0.6: Alphabetical author/work catalogs, editorial backcovers, notes and running print heads.

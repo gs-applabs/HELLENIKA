@@ -9,7 +9,7 @@ using Hellenika.Desktop.Wpf.Views;
 
 namespace Hellenika.Desktop.Wpf.Services;
 
-/// <summary>Validate the shared R4 visual at physical A5 size before print or export.</summary>
+/// <summary>Validate the shared R5 Γ visual at physical A5 size before print or export.</summary>
 internal static class SeriesCoverGuard
 {
     private static IEnumerable<DependencyObject> Descendants(DependencyObject node)
@@ -32,6 +32,16 @@ internal static class SeriesCoverGuard
         foreach(string name in new[]{"AuthorText","TitleText"})
             if(face.FindName(name) is not TextBlock text||string.IsNullOrWhiteSpace(text.Text))
                 throw new InvalidDataException("Λείπει τίτλος ή συγγραφέας από τη μακέτα Α5.");
+        if(face is BookCoverView)
+        {
+            if(face.FindName("IllustrationSlot")!=null||face.FindName("TitleOrnament") is not FrameworkElement ornament||
+               face.FindName("TitleText") is not FrameworkElement title||face.FindName("AuthorText") is not FrameworkElement author)
+                throw new InvalidDataException("Μη έγκυρη μακέτα εξωφύλλου Γ.");
+            Rect Bounds(FrameworkElement element)=>element.TransformToAncestor(face).TransformBounds(new Rect(new Point(),element.RenderSize));
+            var titleBounds=Bounds(title);var authorBounds=Bounds(author);var ornamentBounds=Bounds(ornament);
+            if(!safe.Contains(ornamentBounds)||titleBounds.Bottom>ornamentBounds.Top||authorBounds.Bottom>titleBounds.Top)
+                throw new InvalidDataException("Επικάλυψη τίτλου, συγγραφέα ή διακοσμητικού Γ.");
+        }
         if(face is BookBackcoverView)
         {
             if(face.FindName("SeriesBackMotif") is not FrameworkElement motif||
@@ -71,7 +81,6 @@ internal static class SeriesCoverGuard
     internal static void VerifyFixture()
     {
         var bitmap=SeriesCoverAssets.Emblem;
-        Rect? first=null;
         foreach(bool portrait in new[]{false,true})
         {
             var work=new WorkRecord{Id="r4-fixture",AuthorId="fixture",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
@@ -85,12 +94,15 @@ internal static class SeriesCoverGuard
             var slot=(FrameworkElement)front.FindName("PortraitSlot");
             if(slot.Visibility!=(portrait?Visibility.Visible:Visibility.Collapsed))
                 throw new InvalidDataException("R4 portrait did not collapse.");
-            var art=(FrameworkElement)front.FindName("IllustrationSlot");
-            var rect=art.TransformToAncestor(front).TransformBounds(new Rect(new Point(),art.RenderSize));
-            if(Math.Abs(rect.Width-122*96/25.4)>0.1||Math.Abs(rect.Height-66*96/25.4)>0.1||
-               (first is Rect previous&&previous!=rect))
-                throw new InvalidDataException("R4 artwork rectangle changed.");
-            first=rect;
+            if(front.FindName("IllustrationSlot")!=null||front.FindName("TitleOrnament")==null)
+                throw new InvalidDataException("R5 Γ must not render a work illustration.");
+            // A historical illustration must not influence the new cover pixels.
+            work.CoverImage=null;work.IllustrationCaption="";
+            var withoutArt=CoverArtworkExport.RenderBitmap(new BookCoverView{DataContext=work});
+            int stride=rendered.PixelWidth*4;
+            byte[] before=new byte[stride*rendered.PixelHeight],after=new byte[stride*withoutArt.PixelHeight];
+            rendered.CopyPixels(before,stride,0);withoutArt.CopyPixels(after,stride,0);
+            if(!before.SequenceEqual(after))throw new InvalidDataException("Legacy scene affected Γ cover.");
             var detail=new BookDetail{BackcoverParagraphs=["Πρώτη δοκιμαστική παράγραφος.","Δεύτερη δοκιμαστική παράγραφος."]};
             _=CoverArtworkExport.RenderBitmap(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)});
         }

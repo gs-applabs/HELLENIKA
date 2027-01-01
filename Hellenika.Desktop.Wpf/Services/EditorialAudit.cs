@@ -130,15 +130,14 @@ internal static class EditorialAudit
         using(var csv=new StreamWriter(Path.Combine(output,"faces.csv"),false,new UTF8Encoding(true)))
         {
             csv.WriteLine("work_id,front_rendered,back_rendered,has_two_paragraphs,front_min_font_pt,back_min_font_pt,warning");
-            foreach(var work in repository.Works)
+            foreach(var work in repository.Works.OrderBy(w=>GreekAlphabet.Key(w.AuthorName),StringComparer.Ordinal).ThenBy(w=>w.AuthorId,StringComparer.Ordinal).ThenBy(w=>GreekAlphabet.Key(w.Title),StringComparer.Ordinal).ThenBy(w=>w.Id,StringComparer.Ordinal))
             {
                 bool front=false,back=false,synopsis=false;double minFront=0,minBack=0;
                 var warnings=new List<string>();
                 try
                 {
-                    work.CoverImage=repository.CoverFor(work);
-                    if(work.SeriesSeal==null||work.CoverImage==null)
-                        throw new InvalidDataException("Missing resolved image.");
+                    // The shared embedded seal is validated by SeriesCoverGuard. Only a verified author portrait is optional.
+                    work.AuthorPortrait=repository.PortraitFor(work);
                     var detail=repository.ReadBook(work);
                     synopsis=detail.BackcoverParagraphs.Count==2&&detail.BackcoverParagraphs.All(p=>!string.IsNullOrWhiteSpace(p));
                     if(!synopsis)missing++;
