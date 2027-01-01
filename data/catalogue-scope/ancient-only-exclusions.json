@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "policy": "ANCIENT_GREEK_LITERATURE_ONLY",
+  "review_status": "PARTIAL_REVIEW_NOT_FULL_CATALOGUE_CERTIFICATION",
+  "inventory_reference": "data/library-audit/P981/a4e67255499b/works.csv",
+  "excluded_authors": [
+    {
+      "author_id": "ttc",
+      "author": "Ἰωάννης Ἀργυρόπουλος",
+      "period": "15th century",
+      "work_ids": [
+        "ttc-aa"
+      ],
+      "evidence": "https://www.searchculture.gr/aggregator/edm/pandektis_prosopa/000085-10442_64292?language=el"
+    },
+    {
+      "author_id": "woy",
+      "author": "Φώτιος ὁ Κωνσταντινουπόλεως",
+      "period": "9th century Byzantine",
+      "work_ids": [
+        "woy-aa",
+        "woy-an",
+        "woy-ao"
+      ],
+      "evidence": "https://doi.org/10.1017/S0022046901008727"
+    },
+    {
+      "author_id": "scu",
+      "author": "Μιχαὴλ Ψελλός",
+      "period": "11th century Byzantine",
+      "work_ids": [
+        "scu-aa"
+      ],
+      "evidence": "https://www.cambridge.org/core/books/abs/guide-to-byzantine-historical-writing/psellos/BCAF2A05D238915205FD54E20730575D"
+    },
+    {
+      "author_id": "xpw",
+      "author": "Εὐστάθιος ὁ Θεσσαλονίκης",
+      "period": "12th century Byzantine",
+      "work_ids": [
+        "xpw-ac",
+        "xpw-ad"
+      ],
+      "evidence": "https://doi.org/10.1017/CBO9780511735424.005"
+    }
+  ]
+}
