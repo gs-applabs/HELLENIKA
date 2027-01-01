@@ -86,15 +86,29 @@ for name in ('BookCoverView','BookBackcoverView'):
 motif=back.find(".//w:Border[@x:Name='SeriesBackMotif']",ns)
 copy=back.find(".//w:Border[@x:Name='SynopsisSlot']",ns)
 assert motif is not None and copy is not None
-assert abs(float(motif.get('Width'))*148/420-18)<.001
+motif_style=motif.find('w:Border.Style/w:Style',ns)
+assert motif_style is not None
+default_width=motif_style.find("w:Setter[@Property='Width']",ns)
+default_left=motif_style.find("w:Setter[@Property='Canvas.Left']",ns)
+medieval_trigger=motif_style.find('w:Style.Triggers/w:DataTrigger',ns)
+wide=medieval_trigger.find("w:Setter[@Property='Width']",ns)
+wide_left=medieval_trigger.find("w:Setter[@Property='Canvas.Left']",ns)
+assert abs(float(default_width.get('Value'))*148/420-18)<.001
+assert abs(float(wide.get('Value'))*148/420-34)<.001
+assert abs(float(wide_left.get('Value'))+float(wide.get('Value'))/2-210)<.001
 assert abs(float(motif.get('Height'))*148/420-19)<.001
-assert abs((float(motif.get('Canvas.Left'))+float(motif.get('Width'))/2)-210)<.001
+assert abs(float(default_left.get('Value'))+float(default_width.get('Value'))/2-210)<.001
 assert float(motif.get('Canvas.Top'))-float(copy.get('Canvas.Top'))-float(copy.get('Height'))>=2*420/148
 ancient=motif.find(".//w:Canvas[@x:Name='AncientAmphora']",ns)
 medieval=motif.find(".//w:Canvas[@x:Name='MedievalCodex']",ns)
 assert ancient is not None and medieval is not None
 assert len(list(ancient.iter('{'+ns['w']+'}Path')))==4
 assert len(list(medieval.iter('{'+ns['w']+'}Path')))>=8
+writing=motif.find(".//w:Canvas[@x:Name='MedievalWritingSet']",ns)
+assert writing is not None
+assert writing.find(".//w:Canvas[@x:Name='MedievalInkwell']",ns) is not None
+assert writing.find(".//w:Path[@x:Name='QuillFeather']",ns) is not None
+assert 'Binding IsMedievalSeries' in ET.tostring(writing,encoding='unicode')
 assert 'Binding IsMedievalSeries' in ET.tostring(ancient,encoding='unicode')
 assert 'Binding IsMedievalSeries' in ET.tostring(medieval,encoding='unicode')
 for face in (front,back):

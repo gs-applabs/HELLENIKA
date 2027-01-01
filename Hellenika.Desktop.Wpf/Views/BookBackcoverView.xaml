@@ -36,10 +36,20 @@
      </Viewbox>
     </Border>
     <!-- Ancient: approved original amphora. Medieval: original stylized bound manuscript codex. Same physical slot. -->
-    <Border x:Name="SeriesBackMotif" Canvas.Left="184.4594594595" Canvas.Top="459.7297297297" Width="51.0810810811" Height="53.9189189189" ClipToBounds="True" IsHitTestVisible="False">
-     <Border.Style><Style TargetType="Border"><Setter Property="AutomationProperties.Name" Value="Διακοσμητικό αγγείο εκδοτικής σειράς"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="AutomationProperties.Name" Value="Διακοσμητικός χειρόγραφος κώδικας εκδοτικής σειράς"/></DataTrigger></Style.Triggers></Style></Border.Style>
+    <Border x:Name="SeriesBackMotif" Canvas.Top="459.7297297297" Height="53.9189189189" ClipToBounds="True" IsHitTestVisible="False">
+     <Border.Style><Style TargetType="Border">
+      <Setter Property="Canvas.Left" Value="184.4594594595"/><Setter Property="Width" Value="51.0810810811"/>
+      <Setter Property="AutomationProperties.Name" Value="Διακοσμητικό αγγείο εκδοτικής σειράς"/>
+      <Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True">
+       <Setter Property="Canvas.Left" Value="161.7567567568"/><Setter Property="Width" Value="96.4864864865"/>
+       <Setter Property="AutomationProperties.Name" Value="Χειρόγραφος κώδικας, μελανοδοχείο και φτερωτή πένα"/>
+      </DataTrigger></Style.Triggers>
+     </Style></Border.Style>
      <Viewbox Stretch="Uniform" Opacity="0.94">
-     <Canvas Width="230" Height="242">
+     <Canvas Height="242">
+      <Canvas.Style><Style TargetType="Canvas"><Setter Property="Width" Value="230"/><Style.Triggers>
+       <DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Width" Value="433.052631579"/></DataTrigger>
+      </Style.Triggers></Style></Canvas.Style>
       <Canvas x:Name="AncientAmphora" Width="230" Height="242">
        <Canvas.Style><Style TargetType="Canvas"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Canvas.Style>
        <Canvas.RenderTransform><TranslateTransform X="-245" Y="-125"/></Canvas.RenderTransform>
@@ -48,7 +58,7 @@
        <Path Data="M305 165H415M313 183H407M294 232Q360 218 426 232M286 273Q360 286 434 273M321 327H399M326 345H394M320 358H400" Stroke="#442E25" StrokeThickness="5"/>
        <Path Data="M305 246H415M305 255H415" Stroke="#F1D0A1" StrokeThickness="2.5" Opacity="0.45"/>
       </Canvas>
-      <Canvas x:Name="MedievalCodex" Width="230" Height="242">
+      <Canvas x:Name="MedievalCodex" Width="230" Height="242" Canvas.Left="21">
        <Canvas.Style><Style TargetType="Canvas"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></Canvas.Style>
        <!-- Original geometric bookbinding motif: spine, parchment leaves, gilt frame, lozenge and two clasps. Not a replica of a particular historical object. -->
        <Path Data="M43 32 L177 32 Q191 32 191 46 L191 208 L53 220 Q34 219 34 202 L34 47 Q34 32 43 32 Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="4"/>
@@ -61,6 +71,24 @@
        <Path Data="M74 43 L86 43 L74 55 Z M168 43 L156 43 L168 55 Z M74 174 L86 173 L74 162 Z M168 165 L156 166 L168 153 Z" Fill="#DFBD83"/>
        <Path Data="M174 70 L199 70 L199 86 L174 86 Z M174 137 L199 137 L199 153 L174 153 Z" Fill="#C7A46A" Stroke="#DFBD83" StrokeThickness="2"/>
        <Path Data="M49 57 L58 57 M49 91 L58 91 M49 125 L58 125 M49 159 L58 159" Stroke="#F1D0A1" StrokeThickness="3"/>
+      </Canvas>
+      <Canvas x:Name="MedievalWritingSet" Width="180" Height="242" Canvas.Left="232">
+       <Canvas.Style><Style TargetType="Canvas"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers>
+        <DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+       </Style.Triggers></Style></Canvas.Style>
+       <!-- Original stylized feather quill, nib resting in an open gilt inkwell. -->
+       <Path x:Name="QuillFeather" Data="M70 154 Q67 123 82 92 Q108 40 158 15 Q166 53 148 81 Q137 98 116 111 L119 96 L100 123 L94 111 Q79 136 70 154 Z" Fill="#E8D3A7" Stroke="#DFBD83" StrokeThickness="2.8" StrokeLineJoin="Round"/>
+       <Path Data="M63 176 Q94 95 158 15 M84 126 L83 104 M96 108 L99 76 M111 88 L127 53 M116 83 L145 71 M99 106 L126 95" Stroke="#A77F48" StrokeThickness="2.5" StrokeStartLineCap="Round"/>
+       <Path Data="M63 176 L72 153" Stroke="#F1D0A1" StrokeThickness="3" StrokeStartLineCap="Round"/>
+       <Canvas x:Name="MedievalInkwell">
+        <Path Data="M42 155 L105 155 L105 174 Q120 182 124 200 L124 219 Q84 232 24 219 L24 200 Q28 182 42 174 Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="3.5" StrokeLineJoin="Round"/>
+        <Path Data="M31 198 Q74 210 117 198 L117 216 Q74 226 31 216 Z" Fill="#703047" Stroke="#DFBD83" StrokeThickness="2"/>
+        <Ellipse Canvas.Left="39" Canvas.Top="145" Width="69" Height="22" Fill="#DFBD83" Stroke="#F1D0A1" StrokeThickness="2"/>
+        <Ellipse Canvas.Left="48" Canvas.Top="151" Width="51" Height="12" Fill="#311320"/>
+        <Path Data="M63 158 L72 140" Stroke="#F1D0A1" StrokeThickness="3" StrokeStartLineCap="Round"/>
+        <Path Data="M42 174 Q73 185 105 174 M40 185 Q73 195 108 185" Stroke="#DFBD83" StrokeThickness="2"/>
+        <Path Data="M74 202 L82 210 L74 218 L66 210 Z" Fill="#DFBD83"/>
+       </Canvas>
       </Canvas>
      </Canvas>
      </Viewbox>

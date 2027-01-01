@@ -47,8 +47,11 @@ internal static class SeriesCoverGuard
             bool medieval=(face.DataContext as BackcoverPrintData)?.IsMedievalSeries==true;
             if(face.FindName("AncientAmphora") is not FrameworkElement amphora||
                face.FindName("MedievalCodex") is not FrameworkElement codex||
+               face.FindName("MedievalWritingSet") is not FrameworkElement writingSet||
                amphora.Visibility!=(medieval?Visibility.Collapsed:Visibility.Visible)||
-               codex.Visibility!=(medieval?Visibility.Visible:Visibility.Collapsed))
+               codex.Visibility!=(medieval?Visibility.Visible:Visibility.Collapsed)||
+               writingSet.Visibility!=(medieval?Visibility.Visible:Visibility.Collapsed)||
+               face.FindName("MedievalInkwell")==null||face.FindName("QuillFeather")==null)
                 throw new InvalidDataException("Λανθασμένο διακοσμητικό εκδοτικής σειράς.");
             if(face.FindName("SeriesBackMotif") is not FrameworkElement motif||
                face.FindName("SynopsisSlot") is not FrameworkElement synopsis)
@@ -56,12 +59,12 @@ internal static class SeriesCoverGuard
             var motifBounds=motif.TransformToAncestor(face).TransformBounds(new Rect(new Point(),motif.RenderSize));
             var synopsisBounds=synopsis.TransformToAncestor(face).TransformBounds(new Rect(new Point(),synopsis.RenderSize));
             double mm=96/25.4;
-            // A fixed physical slot is measured independently of the inner Viewbox's
+            // The series-specific physical slot is measured independently of the inner Viewbox's
             // aspect ratio. Permit at most one 96-DPI device pixel of layout variation.
             const double tolerance=1.0;
             double gap=motifBounds.Top-synopsisBounds.Bottom;
             if(!safe.Contains(motifBounds)||!safe.Contains(synopsisBounds)||
-               Math.Abs(motifBounds.Width-18*mm)>tolerance||
+               Math.Abs(motifBounds.Width-(medieval?34:18)*mm)>tolerance||
                Math.Abs(motifBounds.Height-19*mm)>tolerance||
                Math.Abs(motifBounds.Top-162*mm)>tolerance||
                Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>tolerance||
