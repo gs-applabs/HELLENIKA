@@ -1,6 +1,7 @@
 # Reuse the existing production corpus and native editorial gates on one Windows runner.
 param([Parameter(Mandatory)][ValidateSet('Prepare','Build','Render','Validate')][string]$Phase)
 $ErrorActionPreference='Stop'
+$env:PYTHONUTF8='1'
 if ($env:GITHUB_ACTIONS -ne 'true') { throw 'Production audit is restricted to isolated CI' }
 switch ($Phase) {
     'Prepare' {
@@ -50,6 +51,18 @@ switch ($Phase) {
         dotnet publish "$stage/Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj" -c Release -r win-x64 --self-contained true -p:PublishSingleFile=false -p:DebugType=None -p:HellenikaProduction=true -p:TreatWarningsAsErrors=true -o "$stage/publish"
         if ($LASTEXITCODE -ne 0) { throw 'Windows publish failed' }
         Copy-Item Hellenika.Desktop.Wpf/Data "$stage/publish" -Recurse
+        # The compile-time fixture must never substitute for the real sidecar.
+        $manifest=Get-Content 'data/consolidated-manifest.json' -Raw | ConvertFrom-Json
+        foreach ($name in @('hellenika-content.zip','Manuscripts-Volume-A.pdf')) {
+          $expected=$manifest."Hellenika.Desktop.Wpf/Data/$name"
+          if ($expected -notmatch '^[a-fA-F0-9]{64}$') { throw "Missing production hash: $name" }
+          $installed=Join-Path "$stage/publish/Data" $name
+          if (!(Test-Path -LiteralPath $installed -PathType Leaf) -or
+              (Get-FileHash -LiteralPath $installed -Algorithm SHA256).Hash -ne $expected) {
+            throw "Production sidecar SHA256 mismatch: $name"
+          }
+          Write-Host "Verified production sidecar $name SHA256 $expected"
+        }
         $env:EDITORIAL_EXE="$stage/publish/Hellenika.Desktop.Wpf.exe"
         echo "EDITORIAL_EXE=$env:EDITORIAL_EXE" >> $env:GITHUB_ENV
     }
@@ -61,6 +74,14 @@ switch ($Phase) {
         $p=Start-Process $env:EDITORIAL_EXE -ArgumentList @('--audit-edition-visuals', ('"'+$output+'"')) -Wait -PassThru
         if ($p.ExitCode -ne 0) {
           Get-Content "$output/audit-error.txt" -ErrorAction SilentlyContinue
+          $failureFile=Join-Path $output 'author-cover-failures.json'
+          if (Test-Path -LiteralPath $failureFile -PathType Leaf) {
+            $failures=Get-Content -LiteralPath $failureFile -Raw | ConvertFrom-Json
+            Write-Host "Failed cover/volume pairs: $($failures.count)"
+            $failures.failures | Select-Object -First 30 | ForEach-Object {
+              Write-Host ("Cover failure {0} ({1}) phase={2}: {3}" -f $_.workId,$_.authorId,$_.phase,$_.error)
+            }
+          }
           throw 'Real visual audit failed; inspect the artifact'
         }
     }

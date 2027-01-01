@@ -223,7 +223,14 @@ internal static class EditorialAudit
             renderedPairs=results.Sum(a=>a.renderedPairs),missingSynopses=results.Sum(a=>a.missingSynopsis),
             failures=results.Sum(a=>a.failures),scope="96 DPI native WPF front/back captures; visual and editorial approval remain separate.",results
         },new JsonSerializerOptions{WriteIndented=true}));
-        if(results.Any(a=>a.failures>0))throw new InvalidDataException("Author cover render failures; inspect author-cover-index.json.");
+        var failedBooks=results.SelectMany(author=>author.books
+            .Where(book=>book.error!=null||!book.frontRendered||!book.backRendered)
+            .Select(book=>new{author.authorId,book.workId,book.title,book.volume,
+                phase=!book.frontRendered?"front-or-source":!book.backRendered?"back":"bounds",
+                book.error})).ToArray();
+        File.WriteAllText(Path.Combine(output,"author-cover-failures.json"),
+            JsonSerializer.Serialize(new{count=failedBooks.Length,failures=failedBooks},new JsonSerializerOptions{WriteIndented=true}));
+        if(failedBooks.Length>0)throw new InvalidDataException($"Author cover render failures: {failedBooks.Length}; inspect author-cover-failures.json.");
         return (good,bad,small,missing);
     }
 
@@ -232,7 +239,8 @@ internal static class EditorialAudit
         if(!OverlayResources.IsAvailable)throw new InvalidDataException("Production corpus required.");
         Directory.CreateDirectory(output);
         using var repository=new LibraryRepository(OverlayResources.OpenLibrary());
-        if(repository.Works.Count!=4067||repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)))
+        if(repository.Works.Count!=4067||repository.Works.Select(w=>w.Id).Distinct(StringComparer.Ordinal).Count()!=4067||
+           repository.Works.Any(w=>w.Id.StartsWith("ci-",StringComparison.Ordinal)||w.Bundle=="ci-synthetic"||!repository.HasInstalledEdition(w)))
             throw new InvalidDataException("Production catalogue required.");
         var (good,bad,small,missing)=AuditAuthors(repository,output);
         var thucydides=repository.Works.Single(work=>work.Id=="dny-aa");

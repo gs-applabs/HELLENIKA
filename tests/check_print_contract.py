@@ -72,7 +72,7 @@ assert 'double dpi=300' in art and 'SeriesCoverGuard.Validate(element)' in art
 assert 'page.Tag is "cover" or "backcover"?300:Dpi' in pdf
 assert 'SeriesCoverGuard.VerifyFixture()' in (root/'App.xaml.cs').read_text(encoding='utf-8')
 assert 'if(work.FrontArtwork==null)' not in (root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
-print('PASS: R5 Γ common cover geometry, portrait absence, asset hash and print/export wiring (static)')
+print('PASS: R5 Gamma common cover geometry, portrait absence, asset hash and print/export wiring (static)')
 
 # Assembly-owned image stream must work in the xUnit entry assembly as well as the app.
 assets=(root/'Services/SeriesCoverAssets.cs').read_text(encoding='utf-8')
