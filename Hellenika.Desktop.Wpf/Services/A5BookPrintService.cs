@@ -343,7 +343,7 @@ public static class A5BookPrintService
         {
             var line=Text(value,size,true);line.TextAlignment=TextAlignment.Center;line.Margin=new Thickness(0,0,0,Mm(bottom));titlePanel.Children.Add(line);
         }
-        TitleLine("ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ",17,10);
+        TitleLine(work.SeriesHeading,17,10);
         TitleLine(GreekTypography.UpperTitle(work.AuthorName),14,6);
         TitleLine(GreekTypography.UpperTitle(work.Title),20,10);
         TitleLine(GreekTypography.UpperTitle(mode),10,4);

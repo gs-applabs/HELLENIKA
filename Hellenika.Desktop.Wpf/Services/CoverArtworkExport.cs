@@ -16,7 +16,7 @@ public static class CoverArtworkExport
 
     public static byte[] Front(WorkRecord work)
     {
-        var key=new { work.DisplayTitle,work.DisplayAuthor,
+        var key=new { work.DisplayTitle,work.DisplayAuthor,work.SeriesHeading,
             work.AuthorPortrait };
         if(lastFront is not { } entry||!entry.Key.Equals(key))
             lastFront=(key,Render(new BookCoverView{DataContext=work}));
@@ -26,7 +26,7 @@ public static class CoverArtworkExport
     public static byte[] Back(WorkRecord work,BookDetail detail)
     {
         var data=new BackcoverPrintData(work,detail);
-        var key=new { data.SelectedTitleUpper,data.SelectedAuthorUpper,
+        var key=new { data.SelectedTitleUpper,data.SelectedAuthorUpper,data.SeriesHeading,
             data.BackcoverOne,data.BackcoverTwo,data.BackcoverText,data.HasBackcover };
         if(lastBack is not { } entry||!entry.Key.Equals(key))
             lastBack=(key,Render(new BookBackcoverView{DataContext=data}));

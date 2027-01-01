@@ -323,7 +323,7 @@ public static class ReadingExportService
             if(page.Tag is string kind&&kind=="title")
             {
                 if(work.SeriesSeal!=null)paragraphs.Add(DocxBookArtwork.Seal("rIdSeal"));
-                paragraphs.Add(paragraph("ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ","Title"));
+                paragraphs.Add(paragraph(work.SeriesHeading,"Title"));
                 paragraphs.Add(paragraph(GreekTypography.UpperTitle(work.AuthorName),"Title"));
                 paragraphs.Add(paragraph(GreekTypography.UpperTitle(work.Title),"Title"));
                 paragraphs.Add(paragraph(GreekTypography.UpperTitle(mode),"Heading2"));

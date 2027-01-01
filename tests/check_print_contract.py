@@ -105,3 +105,9 @@ assert 'SeriesCoverAssets.Emblem' in prepare and 'PortraitFor(work)' in prepare
 assert 'ImageByName(' not in prepare and 'CoverFor(' not in prepare
 assert window.count('_repository.PrepareCover(work);')==4 and '_repository.CoverFor(' not in window
 assert '_repository.PrepareCover(value)' in vm and '_repository.PrepareCover(work)' in vm and '_repository.CoverFor(' not in vm
+
+# The two series share the exact same geometry and change only the header text.
+assert 'Binding SeriesHeading' in cover
+assert 'Binding SeriesHeading' in (root/'Views/BookBackcoverView.xaml').read_text(encoding='utf-8')
+assert 'work.SeriesHeading' in art and 'data.SeriesHeading' in art
+assert 'TitleLine(work.SeriesHeading' in printcode and 'paragraph(work.SeriesHeading' in export

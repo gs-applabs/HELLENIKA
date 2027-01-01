@@ -9,7 +9,7 @@
    <Canvas Width="420" Height="595.9459459459">
     <StackPanel Canvas.Left="36.8919" Canvas.Top="25.5405" Width="346.2162" HorizontalAlignment="Center">
      <Image x:Name="SeriesEmblem" Width="59.5946" Height="59.5946" Stretch="Uniform" HorizontalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Έμβλημα σειράς με υδρόγειο"><Image.Clip><EllipseGeometry Center="29.7973,29.7973" RadiusX="29.7973" RadiusY="29.7973"/></Image.Clip></Image>
-     <TextBlock Text="ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ" FontFamily="Georgia" FontWeight="Bold" FontSize="12" TextAlignment="Center" Foreground="#C7A46A" Margin="0,2.8378,0,0"/>
+     <TextBlock Text="{Binding SeriesHeading,FallbackValue='ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ'}" FontFamily="Georgia" FontWeight="Bold" FontSize="12" TextAlignment="Center" Foreground="#C7A46A" Margin="0,2.8378,0,0"/>
     </StackPanel>
     <Border Canvas.Left="34.0541" Canvas.Top="107.8378" Width="351.8919" Height="0.7095" Background="#C7A46A"/>
     <Viewbox Canvas.Left="39.7297" Canvas.Top="113.5135" Width="340.5405" Height="53.9189" Stretch="Uniform" StretchDirection="DownOnly">

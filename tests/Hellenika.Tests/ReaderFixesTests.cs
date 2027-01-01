@@ -381,7 +381,22 @@ public sealed class ReaderFixesTests : IDisposable
         if (failure != null) ExceptionDispatchInfo.Capture(failure).Throw();
     }
 
-    private static LibraryRepository Library(bool corruptHistoricalScene=false)
+    [Fact]
+    public void EditorialSeriesSeparatesAncientCandidatesAndMedievalWorks() => OnUiThread(() =>
+    {
+        using var repository=Library(includeMedieval:true);
+        var model=Model(repository);
+        Assert.Equal(2,repository.Works.Count);
+        Assert.Equal("soul",Assert.Single(model.PageItems).Id);
+        model.SelectedSeries=CatalogueSeries.Medieval;
+        Assert.Equal("ttc-aa",Assert.Single(model.PageItems).Id);
+        Assert.Equal("ΜΕΣΑΙΩΝΙΚΗ ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ",model.SelectedWork!.SeriesHeading);
+        Assert.Equal(model.SelectedWork.SeriesHeading,new Hellenika.Desktop.Wpf.Views.BackcoverPrintData(model.SelectedWork,repository.ReadBook(model.SelectedWork)).SeriesHeading);
+        model.SelectedSeries=CatalogueSeries.Ancient;
+        Assert.Equal("soul",Assert.Single(model.PageItems).Id);
+    });
+
+    private static LibraryRepository Library(bool corruptHistoricalScene=false,bool includeMedieval=false)
     {
         var memory = new MemoryStream();
         using (var zip = new ZipArchive(memory, ZipArchiveMode.Create, true))
@@ -391,13 +406,21 @@ public sealed class ReaderFixesTests : IDisposable
                 using var writer = new StreamWriter(zip.CreateEntry(name).Open(), new UTF8Encoding(false));
                 writer.Write(json);
             }
-            Add("catalog.json", """
+            if(!includeMedieval)Add("catalog.json", """
                 {"authors":{"ar":{"name":"Ἀριστοτέλης"},"pl":{"name":"Πλάτων ὁ Ἀθηναῖος"}},
                  "works":[{"id":"latin","author":"pl","title":"Dogmatic Poems","bundle":"b"},
                           {"id":"republic","author":"pl","title":"Πολιτεία","en":"Republic Plato","bundle":"b"},
                           {"id":"soul","author":"ar","title":"Περὶ Ψυχῆς & τ' \"ἄλλα\" <α>","bundle":"b"},
                           {"id":"brackets","author":"pl","title":"〈Ὑπὲρ τοῦ λέγειν〉","bundle":"b"}]}
                 """);
+            if(includeMedieval)
+            {
+                Add("catalog.json", """
+                    {"authors":{"ar":{"name":"Ἀριστοτέλης"},"ttc":{"name":"Ἰωάννης Ἀργυρόπουλος"}},
+                     "works":[{"id":"soul","author":"ar","title":"Περὶ Ψυχῆς","bundle":"b"},
+                              {"id":"ttc-aa","author":"ttc","title":"Προλεγόμενα","bundle":"b"}]}
+                    """);
+            }
             Add("cover-designs.json", "{}");
             Add("editions/b.json", """
                 {"sections":[{"ref":"1","label":"Α","grc":"ἀρετὴ καὶ ἀρετή"},{"ref":"2","label":"Β","grc":"λόγος"}],
