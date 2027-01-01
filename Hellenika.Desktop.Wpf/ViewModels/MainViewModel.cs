@@ -13,6 +13,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private readonly LibraryRepository _repository;
     // The offline catalogue is immutable during a reader session. Sort once, not for every search/filter.
     private readonly IReadOnlyList<WorkRecord> _sortedWorks;
+    private readonly IReadOnlyDictionary<string,WorkRecord[]> _worksBySeries;
+    private readonly IReadOnlyDictionary<string,AuthorIndexItem[]> _authorsBySeries;
     private readonly ReaderStateStore _state;
     private (string Work,string Section)? _noteTarget; // the section the note box belongs to
     private bool _noteDirty;
@@ -162,7 +164,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;
         _query="";_genre="Όλα τα είδη";_coverage="Όλες οι μεταφράσεις";
         Changed(nameof(SelectedSeries));Changed(nameof(SearchText));Changed(nameof(SelectedGenre));Changed(nameof(SelectedCoverage));
-        Changed(nameof(TotalWorkCount));Changed(nameof(CatalogCaption));Changed(nameof(InstalledLibraryCaption));Changed(nameof(CurrentSeriesAuthors));
+        Changed(nameof(TotalWorkCount));Changed(nameof(CatalogCaption));Changed(nameof(CurrentSeriesAuthors));Changed(nameof(SelectedAuthorMeta));
         ChangeView(false);RefreshFilter();
     }
     public IReadOnlyList<string> GenreOptions {get;}
@@ -201,8 +203,14 @@ public sealed class MainViewModel : INotifyPropertyChanged
         LibraryProgress=InstalledWorkProgress(repository.Works,repository.HasInstalledEdition,repository.SynopsisCount);
         _sortedWorks=repository.Works.OrderBy(w=>GreekAlphabet.SortKey(w.Title),StringComparer.Ordinal)
             .ThenBy(w=>GreekAlphabet.SortKey(w.AuthorName),StringComparer.Ordinal).ToArray();
-        if(!_sortedWorks.Any(w=>w.EditorialSeries==_selectedSeries))
-            _selectedSeries=_sortedWorks.Any(w=>w.EditorialSeries==CatalogueSeries.Pending)?CatalogueSeries.Pending:CatalogueSeries.Medieval;
+        // Immutable installed catalogue: reuse series indexes for binding and filtering.
+        _worksBySeries=SeriesOptions.ToDictionary(series=>series,
+            series=>_sortedWorks.Where(w=>w.EditorialSeries==series).ToArray(),StringComparer.Ordinal);
+        _authorsBySeries=_worksBySeries.ToDictionary(pair=>pair.Key,pair=>pair.Value
+            .GroupBy(w=>w.AuthorId).Select(g=>new AuthorIndexItem{Id=g.Key,Name=g.First().AuthorName,WorkCount=g.Count()})
+            .OrderBy(a=>GreekAlphabet.SortKey(a.Name),StringComparer.Ordinal).ToArray(),StringComparer.Ordinal);
+        if(_worksBySeries[_selectedSeries].Length==0)
+            _selectedSeries=_worksBySeries[CatalogueSeries.Pending].Length>0?CatalogueSeries.Pending:CatalogueSeries.Medieval;
         GenreOptions=["Όλα τα είδη",..repository.Works.Select(w=>w.Genre).Where(g=>!string.IsNullOrWhiteSpace(g)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(g=>g,StringComparer.CurrentCultureIgnoreCase)];
         AllAuthors=repository.Works.GroupBy(w=>w.AuthorId).Select(g=>new AuthorIndexItem {
             Id=g.Key, Name=g.First().AuthorName, WorkCount=g.Count()
@@ -250,31 +258,14 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
     public string LibraryHeader=>_isAuthorView?"Συγγραφείς · "+SelectedSeries:_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":SelectedSeries+" · Όλα τα έργα";
-    public int TotalWorkCount=>_repository.Works.Count(w=>w.EditorialSeries==SelectedSeries);
-    private WorkRecord? UniqueWorkFor(string? id)
-    {
-        if(string.IsNullOrWhiteSpace(id))return null;
-        var matches=_repository.Works.Where(w=>w.Id==id).Take(2).ToArray();
-        return matches.Length==1?matches[0]:null;
-    }
-    public IReadOnlyList<WorkRecord> RecentWorks15=>_state.RecentWorkIds.Select(UniqueWorkFor).OfType<WorkRecord>().ToArray();
-    public (int Added,int Conflicts,bool Saved) MergeReaderSnapshot(string path)
-    {
-        CommitNote();
-        var result=_state.MergeSnapshot(path);
-        RefreshSection();Changed(nameof(CollectionNames));Changed(nameof(FavoriteLabel));RefreshFilter();
-        return result;
-    }
-    public IReadOnlyList<AuthorIndexItem> CurrentSeriesAuthors=>_sortedWorks
-        .Where(w=>w.EditorialSeries==SelectedSeries).GroupBy(w=>w.AuthorId)
-        .Select(g=>new AuthorIndexItem{Id=g.Key,Name=g.First().AuthorName,WorkCount=g.Count()})
-        .OrderBy(a=>GreekAlphabet.SortKey(a.Name),StringComparer.Ordinal).ToArray();
+    public int TotalWorkCount=>_worksBySeries[SelectedSeries].Length;
+    public IReadOnlyList<AuthorIndexItem> CurrentSeriesAuthors=>_authorsBySeries[SelectedSeries];
     public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {CurrentSeriesAuthors.Count:N0} συγγραφείς";
     public string SelectedWorkMeta=>SelectedWork is { } w?$"{w.Genre} · {w.CoverageText}":"";
-    public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
+    public string SelectedAuthorMeta=>SelectedWork is { } w?$"{_authorsBySeries[w.EditorialSeries].FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στη συγκεκριμένη σειρά":"";
     public string SelectionActionLabel=>SelectedWork is { } w&&!string.IsNullOrEmpty(_state.PositionFor(w.Id))?"Συνέχεια ανάγνωσης":"Άνοιγμα βιβλίου";
     public IReadOnlyList<ProgressMetric> LibraryProgress { get; }
-    public string InstalledLibraryCaption=>$"Τοπική βιβλιοθήκη · {TotalWorkCount:N0} καταχωρίσεις";
+    public string InstalledLibraryCaption=>$"Τοπική βιβλιοθήκη · {_repository.Works.Count:N0} καταχωρίσεις (σύνολο)";
     // Catalog and admitted translation overlays belong to this installed build.
     // Unknown, ambiguous or inconsistent counts do not qualify as complete.
     internal static IReadOnlyList<ProgressMetric> InstalledWorkProgress(IEnumerable<WorkRecord> source,Func<WorkRecord,bool> installed,int? synopsisCount=null)
@@ -735,7 +726,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
     private void ShowBookmarkedWorks(){_collectionFilter=null;_bookmarksOnly=true;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();}
     private void RefreshFilter()
     {
-        IEnumerable<WorkRecord> q=_sortedWorks.Where(w=>w.EditorialSeries==SelectedSeries);
+        IEnumerable<WorkRecord> q=_worksBySeries[SelectedSeries];
         if(!string.IsNullOrEmpty(_authorFilter))q=q.Where(w=>w.AuthorId==_authorFilter);
         if(_bookmarksOnly)q=q.Where(w=>_state.HasBookmarks(w.Id));
         if(_favoritesOnly)q=q.Where(w=>_state.IsFavorite(w.Id));
