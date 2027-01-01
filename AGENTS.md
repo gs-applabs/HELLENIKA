@@ -14,3 +14,8 @@ HELLENIKA contains two separate editorial series: Αρχαία Ελληνική 
 ## Author artwork inventory — owner requirement 2027-01-01
 
 Maintain a complete offline author portrait collection in the repository and production archive wherever a documented likeness survives. Ancient series: prefer authenticated busts/statues; medieval series: authenticated historical paintings, engravings or manuscript portraits. Use one stable author ID and the existing cover portrait resolver for all works and volumes; never duplicate images per book. Keep original source, creator, rights URL, SHA-256, crop provenance and visual review. Never invent a likeness or count the Delphic emblem as an author's portrait. Anonymous collections and unknown subjects must not receive fictitious faces. The inventory `data/catalogue-scope/author-portrait-inventory.json` distinguishes archived assets, source-only candidates and research gaps. A source URL alone is not a downloaded or admitted asset.
+
+
+## Editorial palette separation — owner requirement 2027-01-01
+
+Keep HELLENIKA cover and backcover color identities distinct from the approved burgundy/gold R4 World Literature series. Inspect the live approved source of both products before changing designs. Preserve the existing ancient teal background `#172E33`; medieval navy `#24365B` (with dark `#15233E` and motif `#405883`) is the development proposal replacing the conflicting burgundy, pending native rendered review. Keep the approved emblem, Γ layout, typography, artwork and physical geometry; no changes to World Literature or approved historical raster assets. Both shared WPF faces, print/export and their regression guard must agree. No release without actual review.
