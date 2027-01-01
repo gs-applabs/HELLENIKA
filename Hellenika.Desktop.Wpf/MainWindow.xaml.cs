@@ -380,6 +380,7 @@ public partial class MainWindow : Window
         if(wordMode&&!App15WordIndex.IsWord(query)){MessageBox.Show(this,"Για ακριβή λέξη εισαγάγετε μία μόνο λέξη. Για φράσεις χρησιμοποιήστε το πλήρες κείμενο.");return;}
         var scope=SelectCorpusSearchScope15(query,wordMode);
         if(scope==null)return;
+        string editorialSeries=_viewModel.SelectedSeries;
         string author=scope.AuthorId==null?"Όλοι οι συγγραφείς":_viewModel.AllAuthors.FirstOrDefault(a=>a.Id==scope.AuthorId)?.Name??scope.AuthorId;
         var surface=CreateCorpusResults15(query,scope.Language+" · "+author+" · "+(scope.Genre??"Όλα τα είδη"),wordMode);
         var (dialog,rows,status,progress,cancel,open)=surface;
@@ -414,7 +415,7 @@ public partial class MainWindow : Window
                 // Cache keys are now edition-specific, so unchanged books survive a corpus update.
                 using var repo=new LibraryRepository(source);
                 return CorpusScanner15.Scan(repo,ProfilePaths.SearchIndex,query,wordMode,
-                    scope.Includes,scope.IncludesLanguage,stop.Token,report);
+                    w=>w.EditorialSeries==editorialSeries&&scope.Includes(w),scope.IncludesLanguage,stop.Token,report);
             },stop.Token);
             if(!closed)ShowCorpusResult15(surface,result);
         }

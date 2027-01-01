@@ -142,6 +142,29 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public IReadOnlyList<AuthorIndexItem> AllAuthors {get;}
     public IReadOnlyList<AlphabetEntry> AlphabetLetters {get;}=
        [new AlphabetEntry{Label="Όλα",Letter=null}, ..GreekAlphabet.Letters.Select(c=>new AlphabetEntry{Label=c.ToString(),Letter=c.ToString()})];
+    public IReadOnlyList<string> SeriesOptions {get;}=[CatalogueSeries.Ancient,CatalogueSeries.Medieval];
+    private string _selectedSeries=CatalogueSeries.Ancient;
+    public string SelectedSeries
+    {
+        get=>_selectedSeries;
+        set
+        {
+            if(value==_selectedSeries||!SeriesOptions.Contains(value))return;
+            CommitNote();
+            ChangeSeries(value);
+            SelectedWork=PageItems.FirstOrDefault();
+        }
+    }
+    private void ChangeSeries(string series)
+    {
+        if(_selectedSeries==series)return;
+        _selectedSeries=series;
+        _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;
+        _query="";_genre="Όλα τα είδη";_coverage="Όλες οι μεταφράσεις";
+        Changed(nameof(SelectedSeries));Changed(nameof(SearchText));Changed(nameof(SelectedGenre));Changed(nameof(SelectedCoverage));
+        Changed(nameof(TotalWorkCount));Changed(nameof(CatalogCaption));
+        ChangeView(false);RefreshFilter();
+    }
     public IReadOnlyList<string> GenreOptions {get;}
     public IReadOnlyList<string> CoverageOptions {get;}=["Όλες οι μεταφράσεις","Νέα ελληνικά πλήρη","English πλήρη","Και οι δύο πλήρεις","Χωρίς πλήρεις μεταφράσεις"];
     public string SelectedGenre {get=>_genre;set{if(string.IsNullOrWhiteSpace(value)||_genre==value)return;_genre=value;Changed();RefreshFilter();}}
@@ -223,8 +246,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
     public Visibility WorksVisibility=>_isAuthorView?Visibility.Collapsed:Visibility.Visible;
     public string AuthorCaption=>$"{AuthorItems.Count} συγγραφείς · Α–Ω";
     public string SearchText {get=>_query;set{if(_query==value)return;_query=value;Changed();RefreshFilter();}}
-    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · Α–Ω":_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":"Ἑλληνικὴ Γραμματεία · Όλα τα έργα";
-    public int TotalWorkCount=>_repository.Works.Count;
+    public string LibraryHeader=>_isAuthorView?"Συγγραφείς · "+SelectedSeries:_collectionFilter!=null?"Συλλογή · "+_collectionFilter:_favoritesOnly?"Αγαπημένα έργα":_bookmarksOnly?"Σελιδοδείκτες · Επιλεγμένα έργα":_authorFilter is { } id?$"{AllAuthors.FirstOrDefault(a=>a.Id==id)?.Name??id} · έργα":SelectedSeries+" · Όλα τα έργα";
+    public int TotalWorkCount=>_repository.Works.Count(w=>w.EditorialSeries==SelectedSeries);
     private WorkRecord? UniqueWorkFor(string? id)
     {
         if(string.IsNullOrWhiteSpace(id))return null;
@@ -239,7 +262,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         RefreshSection();Changed(nameof(CollectionNames));Changed(nameof(FavoriteLabel));RefreshFilter();
         return result;
     }
-    public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {AllAuthors.Count:N0} συγγραφείς";
+    public string CatalogCaption=>$"{TotalWorkCount:N0} έργα · {AllAuthors.Count(a=>CatalogueSeries.ForAuthor(a.Id)==SelectedSeries):N0} συγγραφείς";
     public string SelectedWorkMeta=>SelectedWork is { } w?$"{w.Genre} · {w.CoverageText}":"";
     public string SelectedAuthorMeta=>SelectedWork is { } w?$"{AllAuthors.FirstOrDefault(a=>a.Id==w.AuthorId)?.WorkCount??0} έργα στον κατάλογο":"";
     public string SelectionActionLabel=>SelectedWork is { } w&&!string.IsNullOrEmpty(_state.PositionFor(w.Id))?"Συνέχεια ανάγνωσης":"Άνοιγμα βιβλίου";
@@ -317,6 +340,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         set
         {
             if(ReferenceEquals(_selectedWork,value))return;
+            if(value!=null&&value.EditorialSeries!=SelectedSeries)ChangeSeries(value.EditorialSeries);
             var previous=_selectedWork;
             _selectedWork=value;
             if(previous!=null&&!PageItems.Contains(previous)){previous.CoverImage=null;previous.AuthorPortrait=null;previous.SeriesSeal=null;}
@@ -693,12 +717,13 @@ public sealed class MainViewModel : INotifyPropertyChanged
     }
     private void SelectAuthor(string? author)
     {
+        if(author!=null&&CatalogueSeries.ForAuthor(author)!=SelectedSeries)ChangeSeries(CatalogueSeries.ForAuthor(author));
         _collectionFilter=null;_bookmarksOnly=false;_favoritesOnly=false;_authorFilter=author;_letterFilter=null;ChangeView(false);RefreshFilter();
     }
     private void ShowBookmarkedWorks(){_collectionFilter=null;_bookmarksOnly=true;_favoritesOnly=false;_authorFilter=null;_letterFilter=null;ChangeView(false);RefreshFilter();}
     private void RefreshFilter()
     {
-        IEnumerable<WorkRecord> q=_sortedWorks;
+        IEnumerable<WorkRecord> q=_sortedWorks.Where(w=>w.EditorialSeries==SelectedSeries);
         if(!string.IsNullOrEmpty(_authorFilter))q=q.Where(w=>w.AuthorId==_authorFilter);
         if(_bookmarksOnly)q=q.Where(w=>_state.HasBookmarks(w.Id));
         if(_favoritesOnly)q=q.Where(w=>_state.IsFavorite(w.Id));
@@ -719,7 +744,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         AuthorItems.Clear();
         if(_isAuthorView)
         {
-            var authors=AllAuthors.AsEnumerable();
+            var authors=AllAuthors.Where(a=>CatalogueSeries.ForAuthor(a.Id)==SelectedSeries);
             if(_letterFilter!=null)authors=authors.Where(a=>GreekAlphabet.StartsWith(a.Name,_letterFilter));
             if(words.Length>0)authors=authors.Where(a=>GreekAlphabet.HasAll(GreekAlphabet.Key(a.Name),words));
             foreach(var a in authors)AuthorItems.Add(a);

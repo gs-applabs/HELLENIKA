@@ -21,7 +21,7 @@ switch ($Phase) {
         Copy-Item Hellenika.Desktop.Wpf,tests,installer $stage -Recurse
         New-Item -ItemType Directory -Force "$stage/data" | Out-Null
         Copy-Item data/translation-deltas "$stage/data" -Recurse
-        foreach ($dir in @('editorial-corrections','english-overlays','english-integration-candidates')) {
+        foreach ($dir in @('editorial-corrections','english-overlays','english-integration-candidates','catalogue-scope')) {
           $source=Join-Path 'data' $dir
           if (-not (Test-Path $source -PathType Container)) { throw "Missing production resource directory: $source" }
           Copy-Item -LiteralPath $source -Destination "$stage/data" -Recurse

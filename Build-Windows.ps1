@@ -35,7 +35,7 @@ try {
   New-Item -ItemType Directory -Path "$stage/data" -Force | Out-Null
   # Stage the exact reader's canonical inputs, including recovery records and
   # consultation bibliography; never silently drop these in the staged build.
-  foreach($name in @('translation-deltas','editorial-corrections','english-overlays','english-integration-candidates','source-recovery','source-bibliography')) {
+  foreach($name in @('translation-deltas','editorial-corrections','english-overlays','english-integration-candidates','source-recovery','source-bibliography','catalogue-scope')) {
     $source=Join-Path "$root/data" $name
     if(!(Test-Path -LiteralPath $source -PathType Container)){throw "Missing canonical reader input: $name"}
     Copy-Item -LiteralPath $source -Destination "$stage/data" -Recurse
