@@ -3,7 +3,13 @@
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
  Focusable="False" UseLayoutRounding="False" SnapsToDevicePixels="False">
  <Viewbox Stretch="Uniform" StretchDirection="Both">
-  <Grid Width="420" Height="595.9459459459" Background="#172E33">
+  <Grid x:Name="CoverSurface" Width="420" Height="595.9459459459">
+   <Grid.Style>
+    <Style TargetType="Grid">
+     <Setter Property="Background" Value="#172E33"/>
+     <Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Background" Value="#481C2C"/></DataTrigger></Style.Triggers>
+    </Style>
+   </Grid.Style>
    <Border Margin="14.19" BorderThickness="0.91" BorderBrush="#C7A46A"/>
    <Border Margin="19.86" BorderThickness="0.34" BorderBrush="#AF915F"/>
    <Canvas Width="420" Height="595.9459459459">
@@ -29,16 +35,32 @@
      </StackPanel>
      </Viewbox>
     </Border>
-    <!-- Owner-approved option A. Exact original local SVG geometry, not a stock photograph. -->
-    <Border x:Name="SeriesBackMotif" Canvas.Left="184.4594594595" Canvas.Top="459.7297297297" Width="51.0810810811" Height="53.9189189189" ClipToBounds="True" IsHitTestVisible="False" AutomationProperties.Name="Διακοσμητικό αγγείο εκδοτικής σειράς">
+    <!-- Ancient: approved original amphora. Medieval: original stylized bound manuscript codex. Same physical slot. -->
+    <Border x:Name="SeriesBackMotif" Canvas.Left="184.4594594595" Canvas.Top="459.7297297297" Width="51.0810810811" Height="53.9189189189" ClipToBounds="True" IsHitTestVisible="False">
+     <Border.Style><Style TargetType="Border"><Setter Property="AutomationProperties.Name" Value="Διακοσμητικό αγγείο εκδοτικής σειράς"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="AutomationProperties.Name" Value="Διακοσμητικός χειρόγραφος κώδικας εκδοτικής σειράς"/></DataTrigger></Style.Triggers></Style></Border.Style>
      <Viewbox Stretch="Uniform" Opacity="0.94">
      <Canvas Width="230" Height="242">
-      <Canvas Width="230" Height="242">
+      <Canvas x:Name="AncientAmphora" Width="230" Height="242">
+       <Canvas.Style><Style TargetType="Canvas"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Canvas.Style>
        <Canvas.RenderTransform><TranslateTransform X="-245" Y="-125"/></Canvas.RenderTransform>
        <Path Data="M303 151Q360 127 417 151L414 169Q407 192 402 205Q445 213 441 255Q437 306 389 336L386 354H334L331 336Q283 306 279 255Q275 213 318 205Q313 190 306 169Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="2.5"/>
        <Path Data="M316 210Q270 180 260 219Q250 258 282 272M404 210Q450 180 460 219Q470 258 438 272" Stroke="#DFBD83" StrokeThickness="9"/>
        <Path Data="M305 165H415M313 183H407M294 232Q360 218 426 232M286 273Q360 286 434 273M321 327H399M326 345H394M320 358H400" Stroke="#442E25" StrokeThickness="5"/>
        <Path Data="M305 246H415M305 255H415" Stroke="#F1D0A1" StrokeThickness="2.5" Opacity="0.45"/>
+      </Canvas>
+      <Canvas x:Name="MedievalCodex" Width="230" Height="242">
+       <Canvas.Style><Style TargetType="Canvas"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding IsMedievalSeries}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></Canvas.Style>
+       <!-- Original geometric bookbinding motif: spine, parchment leaves, gilt frame, lozenge and two clasps. Not a replica of a particular historical object. -->
+       <Path Data="M43 32 L177 32 Q191 32 191 46 L191 208 L53 220 Q34 219 34 202 L34 47 Q34 32 43 32 Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="4"/>
+       <Path Data="M53 193 L182 181 L182 207 L53 219 Q43 218 43 208 Q43 199 53 193 Z" Fill="#E8D3A7" Stroke="#DFBD83" StrokeThickness="3"/>
+       <Path Data="M53 201 L182 190 M53 209 L182 198" Stroke="#A77F48" StrokeThickness="2"/>
+       <Path Data="M50 24 L185 24 L185 181 L50 196 Q40 195 40 185 L40 39 Q40 24 50 24 Z" Fill="#703047" Stroke="#DFBD83" StrokeThickness="4"/>
+       <Path Data="M58 34 L58 185 M69 38 L173 38 L173 170 L69 181 Z" Stroke="#D5B77C" StrokeThickness="3"/>
+       <Path Data="M121 64 L151 106 L121 148 L91 106 Z M121 80 L138 106 L121 132 L104 106 Z" Fill="#A77F48" Stroke="#DFBD83" StrokeThickness="2"/>
+       <Path Data="M121 95 L132 106 L121 117 L110 106 Z" Fill="#481C2C" Stroke="#DFBD83" StrokeThickness="2"/>
+       <Path Data="M74 43 L86 43 L74 55 Z M168 43 L156 43 L168 55 Z M74 174 L86 173 L74 162 Z M168 165 L156 166 L168 153 Z" Fill="#DFBD83"/>
+       <Path Data="M174 70 L199 70 L199 86 L174 86 Z M174 137 L199 137 L199 153 L174 153 Z" Fill="#C7A46A" Stroke="#DFBD83" StrokeThickness="2"/>
+       <Path Data="M49 57 L58 57 M49 91 L58 91 M49 125 L58 125 M49 159 L58 159" Stroke="#F1D0A1" StrokeThickness="3"/>
       </Canvas>
      </Canvas>
      </Viewbox>

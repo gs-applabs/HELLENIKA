@@ -44,6 +44,12 @@ internal static class SeriesCoverGuard
         }
         if(face is BookBackcoverView)
         {
+            bool medieval=(face.DataContext as BackcoverPrintData)?.IsMedievalSeries==true;
+            if(face.FindName("AncientAmphora") is not FrameworkElement amphora||
+               face.FindName("MedievalCodex") is not FrameworkElement codex||
+               amphora.Visibility!=(medieval?Visibility.Collapsed:Visibility.Visible)||
+               codex.Visibility!=(medieval?Visibility.Visible:Visibility.Collapsed))
+                throw new InvalidDataException("Λανθασμένο διακοσμητικό εκδοτικής σειράς.");
             if(face.FindName("SeriesBackMotif") is not FrameworkElement motif||
                face.FindName("SynopsisSlot") is not FrameworkElement synopsis)
                 throw new InvalidDataException("Λείπει η εγκεκριμένη διάταξη οπισθοφύλλου Α.");
@@ -61,7 +67,7 @@ internal static class SeriesCoverGuard
                Math.Abs(motifBounds.Left+motifBounds.Width/2-size.Width/2)>tolerance||
                gap<2*mm)
                 throw new InvalidDataException(FormattableString.Invariant(
-                    $"Μη ασφαλής χωροθέτηση του διακοσμητικού αγγείου: x={motifBounds.Left/mm:F3}, y={motifBounds.Top/mm:F3}, w={motifBounds.Width/mm:F3}, h={motifBounds.Height/mm:F3}, gap={gap/mm:F3} mm."));
+                    $"Μη ασφαλής χωροθέτηση του διακοσμητικού εκδοτικής σειράς: x={motifBounds.Left/mm:F3}, y={motifBounds.Top/mm:F3}, w={motifBounds.Width/mm:F3}, h={motifBounds.Height/mm:F3}, gap={gap/mm:F3} mm."));
         }
         foreach(var node in Descendants(face))
         {
@@ -81,9 +87,10 @@ internal static class SeriesCoverGuard
     internal static void VerifyFixture()
     {
         var bitmap=SeriesCoverAssets.Emblem;
+        foreach(bool medieval in new[]{false,true})
         foreach(bool portrait in new[]{false,true})
         {
-            var work=new WorkRecord{Id="r4-fixture",AuthorId="fixture",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
+            var work=new WorkRecord{Id="r4-fixture",AuthorId=medieval?"ttc":"fixture",AuthorName="ΔΟΚΙΜΗ ΣΥΓΓΡΑΦΕΑ",
                 Title="ΔΟΚΙΜΗ ΤΙΤΛΟΥ",Genre="fixture",Bundle="fixture",AuthorPortrait=portrait?bitmap:null,CoverImage=bitmap,
                 IllustrationCaption="ΔΟΚΙΜΑΣΤΙΚΗ ΕΙΚΟΝΑ"};
             var front=new BookCoverView{DataContext=work};
@@ -104,7 +111,13 @@ internal static class SeriesCoverGuard
             rendered.CopyPixels(before,stride,0);withoutArt.CopyPixels(after,stride,0);
             if(!before.SequenceEqual(after))throw new InvalidDataException("Legacy scene affected Γ cover.");
             var detail=new BookDetail{BackcoverParagraphs=["Πρώτη δοκιμαστική παράγραφος.","Δεύτερη δοκιμαστική παράγραφος."]};
-            _=CoverArtworkExport.RenderBitmap(new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)});
+            var back=new BookBackcoverView{DataContext=new BackcoverPrintData(work,detail)};
+            _=CoverArtworkExport.RenderBitmap(back);
+            foreach(var face in new FrameworkElement[]{front,back})
+                if(face.FindName("CoverSurface") is not Grid surface||
+                   surface.Background is not SolidColorBrush brush||
+                   brush.Color!=(medieval?Color.FromRgb(0x48,0x1C,0x2C):Color.FromRgb(0x17,0x2E,0x33)))
+                    throw new InvalidDataException("Incorrect editorial series palette.");
         }
     }
 }

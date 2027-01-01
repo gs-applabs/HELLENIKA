@@ -18,6 +18,7 @@ public sealed class WorkRecord
     private string? _searchKey;
     /// <summary>Everything the library search looks at, folded once per work.</summary>
     public string SearchKey => _searchKey ??= GreekAlphabet.Key($"{Title} {EnglishTitle} {AuthorName} {Genre}");
+    public bool IsMedievalSeries => CatalogueSeries.IsMedieval(AuthorId);
     public string EditorialSeries => CatalogueSeries.ForAuthor(AuthorId);
     public string SeriesHeading => CatalogueSeries.IsMedieval(AuthorId)?"ΜΕΣΑΙΩΝΙΚΗ ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ":"ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ";
     public string DisplayTitle => GreekTypography.UpperTitle(Title);

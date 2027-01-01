@@ -90,7 +90,18 @@ assert abs(float(motif.get('Width'))*148/420-18)<.001
 assert abs(float(motif.get('Height'))*148/420-19)<.001
 assert abs((float(motif.get('Canvas.Left'))+float(motif.get('Width'))/2)-210)<.001
 assert float(motif.get('Canvas.Top'))-float(copy.get('Canvas.Top'))-float(copy.get('Height'))>=2*420/148
-assert len(list(motif.iter('{'+ns['w']+'}Path')))==4
+ancient=motif.find(".//w:Canvas[@x:Name='AncientAmphora']",ns)
+medieval=motif.find(".//w:Canvas[@x:Name='MedievalCodex']",ns)
+assert ancient is not None and medieval is not None
+assert len(list(ancient.iter('{'+ns['w']+'}Path')))==4
+assert len(list(medieval.iter('{'+ns['w']+'}Path')))>=8
+assert 'Binding IsMedievalSeries' in ET.tostring(ancient,encoding='unicode')
+assert 'Binding IsMedievalSeries' in ET.tostring(medieval,encoding='unicode')
+for face in (front,back):
+    surface=face.find(".//w:Grid[@x:Name='CoverSurface']",ns)
+    assert surface is not None
+    style=ET.tostring(surface.find('w:Grid.Style',ns),encoding='unicode')
+    assert '#172E33' in style and '#481C2C' in style and 'Binding IsMedievalSeries' in style
 assert front.find(".//*[@x:Name='SeriesBackMotif']",ns) is None
 assert motif.get('ClipToBounds')=='True'
 assert motif.find('w:Viewbox',ns).get('Stretch')=='Uniform'
@@ -106,7 +117,7 @@ assert 'ImageByName(' not in prepare and 'CoverFor(' not in prepare
 assert window.count('_repository.PrepareCover(work);')==4 and '_repository.CoverFor(' not in window
 assert '_repository.PrepareCover(value)' in vm and '_repository.PrepareCover(work)' in vm and '_repository.CoverFor(' not in vm
 
-# The two series share the exact same geometry and change only the header text.
+# Both series share geometry; header, palette and back motif depend on classification.
 assert 'Binding SeriesHeading' in cover
 assert 'Binding SeriesHeading' in (root/'Views/BookBackcoverView.xaml').read_text(encoding='utf-8')
 assert 'work.SeriesHeading' in art and 'data.SeriesHeading' in art

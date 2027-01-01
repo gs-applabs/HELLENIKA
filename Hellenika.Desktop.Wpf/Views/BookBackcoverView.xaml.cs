@@ -16,6 +16,7 @@ public partial class BookBackcoverView : UserControl
 public sealed class BackcoverPrintData(WorkRecord work, BookDetail detail)
 {
     public System.Windows.Media.Imaging.BitmapImage? BackArtwork=>work.BackArtwork;
+    public bool IsMedievalSeries=>work.IsMedievalSeries;
     public string SeriesHeading=>work.SeriesHeading;
     public string SelectedTitleUpper=>GreekTypography.UpperTitle(work.Title);
     public string SelectedAuthorUpper=>GreekTypography.UpperTitle(work.AuthorName);
