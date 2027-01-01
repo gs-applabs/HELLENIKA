@@ -157,9 +157,30 @@ public sealed class ReaderFixesTests : IDisposable
         var model = Model(repository);
         model.SearchText = "Πολιτεία";
         var hidden = repository.Works.Single(w => w.Id == "latin");
-        hidden.CoverImage = null;
+        hidden.SeriesSeal = null;
         model.SelectedWork = hidden;
-        Assert.NotNull(hidden.CoverImage);
+        Assert.Same(SeriesCoverAssets.Emblem,hidden.SeriesSeal);
+        Assert.Null(hidden.CoverImage);
+        Assert.Null(hidden.AuthorPortrait);
+    });
+
+    [Fact]
+    public void GammaCoverDoesNotDecodeHistoricalScene() => OnUiThread(() =>
+    {
+        using var repository=Library(corruptHistoricalScene:true);
+        var model=Model(repository);
+        foreach(var work in model.PageItems)
+        {
+            Assert.Same(SeriesCoverAssets.Emblem,work.SeriesSeal);
+            Assert.Null(work.CoverImage);
+            Assert.Null(work.AuthorPortrait);
+        }
+        var selected=repository.Works.Single(w=>w.Id=="soul");
+        model.SelectedWork=selected;
+        repository.PrepareCover(selected);
+        Assert.Same(SeriesCoverAssets.Emblem,selected.SeriesSeal);
+        Assert.NotEmpty(CoverArtworkExport.Front(selected));
+        Assert.Null(selected.CoverImage);
     });
 
     [Theory]
@@ -360,7 +381,7 @@ public sealed class ReaderFixesTests : IDisposable
         if (failure != null) ExceptionDispatchInfo.Capture(failure).Throw();
     }
 
-    private static LibraryRepository Library()
+    private static LibraryRepository Library(bool corruptHistoricalScene=false)
     {
         var memory = new MemoryStream();
         using (var zip = new ZipArchive(memory, ZipArchiveMode.Create, true))
@@ -384,7 +405,7 @@ public sealed class ReaderFixesTests : IDisposable
                  "views":{"en":[{"ref":"1","en":"excellence"},{"ref":"2","en":"virtue"}]}}
                 """);
             using var art = zip.CreateEntry("art/lyceum.jpg").Open();
-            art.Write(Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="));
+            art.Write(corruptHistoricalScene?new byte[]{0,1,2}:Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="));
         }
         memory.Position = 0;
         return new LibraryRepository(memory, includeEmbeddedTranslations: false);

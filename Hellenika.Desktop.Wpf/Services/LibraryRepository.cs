@@ -168,6 +168,18 @@ public sealed class LibraryRepository : IDisposable
         var entry = _archive.GetEntry(name) ?? throw new InvalidDataException("Λείπει αρχείο: " + name);
         using var s=entry.Open(); return JsonDocument.Parse(s);
     }
+    // The approved Γ layout needs only the authentic embedded emblem and
+    // the catalogue's verified author portrait. Historical scenes are not
+    // decoded by normal library, preview, export or print navigation.
+    internal void PrepareCover(WorkRecord work)
+    {
+        var emblem=SeriesCoverAssets.Emblem;
+        if(ReferenceEquals(work.SeriesSeal,emblem))return;
+        work.AuthorPortrait??=PortraitFor(work);
+        work.SeriesSeal=emblem;
+    }
+
+    // Historical artwork lookup retained for source verification and archival tooling.
     public BitmapImage? CoverFor(WorkRecord work)
     {
         work.SeriesSeal??=ImageByName(_sealFile);

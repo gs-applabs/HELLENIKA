@@ -320,9 +320,9 @@ public sealed class MainViewModel : INotifyPropertyChanged
             var previous=_selectedWork;
             _selectedWork=value;
             if(previous!=null&&!PageItems.Contains(previous)){previous.CoverImage=null;previous.AuthorPortrait=null;previous.SeriesSeal=null;}
-            if(value!=null&&value.CoverImage==null)
+            if(value!=null)
             {
-                try{value.CoverImage=_repository.CoverFor(value);}
+                try{_repository.PrepareCover(value);}
                 catch(Exception ex) when(ex is System.IO.InvalidDataException or NotSupportedException or DllNotFoundException){} // the text still opens
             }
             Changed();Changed(nameof(ActiveTab));Changed(nameof(FavoriteLabel));Changed(nameof(SelectedTitle));Changed(nameof(SelectedAuthor));Changed(nameof(SelectedTitleUpper));Changed(nameof(SelectedAuthorUpper));Changed(nameof(SelectedWorkMeta));Changed(nameof(SelectedAuthorMeta));Changed(nameof(SelectionActionLabel));
@@ -734,7 +734,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         foreach(var old in previous)if(!ReferenceEquals(old,SelectedWork)){old.CoverImage=null;old.AuthorPortrait=null;old.SeriesSeal=null;}
         foreach(var work in _filtered.Skip(_page*PageSize).Take(PageSize))
         {
-            try{work.CoverImage??=_repository.CoverFor(work);}catch(Exception ex) when(ex is System.IO.IOException or NotSupportedException or DllNotFoundException){/* artwork failure must not hide catalogue entry */}
+            try{_repository.PrepareCover(work);}catch(Exception ex) when(ex is System.IO.IOException or NotSupportedException or DllNotFoundException){/* artwork failure must not hide catalogue entry */}
             PageItems.Add(work);
         }
         Changed(nameof(PageCaption));CommandManager.InvalidateRequerySuggested();

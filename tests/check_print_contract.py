@@ -96,3 +96,12 @@ assert motif.get('ClipToBounds')=='True'
 assert motif.find('w:Viewbox',ns).get('Stretch')=='Uniform'
 assert abs(float(motif.get('Canvas.Top'))*148/420-162)<.001
 print('PASS: centered option A vector motif geometry (static only)')
+
+# Γ runtime navigation does not decode historical artwork. Source checks supplement native tests.
+window=(root/'MainWindow.xaml.cs').read_text(encoding='utf-8')
+vm=(root/'ViewModels/MainViewModel.cs').read_text(encoding='utf-8')
+prepare=lib[lib.index('internal void PrepareCover'):lib.index('public BitmapImage? CoverFor')]
+assert 'SeriesCoverAssets.Emblem' in prepare and 'PortraitFor(work)' in prepare
+assert 'ImageByName(' not in prepare and 'CoverFor(' not in prepare
+assert window.count('_repository.PrepareCover(work);')==4 and '_repository.CoverFor(' not in window
+assert '_repository.PrepareCover(value)' in vm and '_repository.PrepareCover(work)' in vm and '_repository.CoverFor(' not in vm

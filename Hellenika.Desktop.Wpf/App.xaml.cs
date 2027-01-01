@@ -239,7 +239,7 @@ public partial class App : Application
                 using var resource=OverlayResources.OpenLibrary();
                 using var repository=new LibraryRepository(resource);
                 var work=repository.Works[0];var detail=repository.ReadBook(work);
-                work.CoverImage??=repository.CoverFor(work);
+                repository.PrepareCover(work);
                 foreach(var mode in new[]{"Αρχαίο","Νέα ελληνικά","English","Παράλληλα · Νέα ελληνικά","Παράλληλα · English"})
                 {
                     var book=A5BookPrintService.Build(work,detail,mode);
